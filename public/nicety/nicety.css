@@ -1,25 +1,26 @@
 /* Nicety's pages on butterfly.farm: the app's own paper, ink and type */
 
 :root {
-  --paper: #fbf8f1;
-  --ink: #23293a;
-  --soft: #5b6273;
-  --blue: #334d8d;
-  --gold: #f7b829;
-  --mark: #fbd9d1;
-  --rule: #e2ddd0;
-  --panel: #f1eee6;
+  --paper: #fdf9ee;
+  --ink: #1d2b29;
+  --soft: #5d6765;
+  --accent: #0a3636;
+  --dot: #4f8a7f;
+  --mark: #e8deec;
+  --rule: #e4dfd1;
+  --panel: #f3efe4;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #1f232b;
-    --ink: #e8e4da;
-    --soft: #a3a7b1;
-    --blue: #93c2f5;
-    --mark: #3d3229;
-    --rule: #343944;
-    --panel: #282d37;
+    --paper: #222624;
+    --ink: #e9e7de;
+    --soft: #a6aba5;
+    --accent: #9ccf6c;
+    --dot: #9ccf6c;
+    --mark: #4b3d66;
+    --rule: #363c38;
+    --panel: #2b312d;
     color-scheme: dark;
   }
 }
@@ -50,7 +51,7 @@ body {
 }
 
 a {
-  color: var(--blue);
+  color: var(--accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.18em;
 }
@@ -58,7 +59,7 @@ a:hover {
   text-decoration-thickness: 2px;
 }
 a:focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--dot);
   outline-offset: 3px;
   border-radius: 2px;
 }
@@ -78,7 +79,7 @@ a:focus-visible {
   text-decoration: none;
 }
 .top a:hover {
-  color: var(--blue);
+  color: var(--accent);
 }
 
 h1,
@@ -86,7 +87,7 @@ h2,
 h3 {
   font-weight: 400;
   line-height: 1.15;
-  color: var(--blue);
+  color: var(--accent);
 }
 h1 {
   font-size: clamp(2.4rem, 8vw, 3.4rem);
@@ -112,7 +113,7 @@ li {
   margin-bottom: 0.5rem;
 }
 li::marker {
-  color: var(--gold);
+  color: var(--dot);
 }
 strong {
   font-weight: 600;
@@ -133,7 +134,7 @@ strong {
 /* a word marked the way the app marks it */
 .w {
   background: var(--mark);
-  color: var(--blue);
+  color: var(--accent);
   font-style: normal;
   padding: 0 0.12em;
 }
@@ -187,7 +188,7 @@ strong {
   width: 0.55rem;
   height: 0.55rem;
   border-radius: 50%;
-  background: var(--gold);
+  background: var(--dot);
   flex: none;
 }
 
@@ -215,7 +216,7 @@ strong {
   aspect-ratio: 603 / 1311;
   border-radius: 1.4rem;
   border: 1px solid var(--rule);
-  box-shadow: 0 10px 30px rgba(35, 41, 58, 0.12);
+  box-shadow: 0 10px 30px rgba(29, 43, 41, 0.12);
 }
 .shots figcaption {
   font: 400 0.85rem/1.4 'DM Sans', system-ui, sans-serif;
