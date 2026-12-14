@@ -248,13 +248,16 @@
     })
     for (const k of kinds) k.addEventListener('click', () => kinds.forEach((x) => x.setAttribute('aria-pressed', String(x === k && k.getAttribute('aria-pressed') !== 'true'))))
     email.addEventListener('input', () => { reply.textContent = email.value.trim() ? reply.dataset.reply : none })
-    let busy = false
+    // One id for a draft, kept while it is sent again, so a note whose answer was lost is kept once.
+    const fresh = () => crypto.randomUUID?.().replaceAll('-', '') ?? Array.from(crypto.getRandomValues(new Uint8Array(16)), (v) => v.toString(16).padStart(2, '0')).join('')
+    let busy = false, id = null
     form.addEventListener('submit', async (e) => {
       e.preventDefault()
       if (busy) return
       const note = { text: text.value.trim(), source: 'web', platform: 'web' }, to = email.value.trim(), kind = kinds.find((k) => k.getAttribute('aria-pressed') === 'true')
       if (!note.text) { tell('Write your note first.'); return text.focus() }
       if (to && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) { tell('That email address doesn’t look right.'); return email.focus() }
+      note.id = id ??= fresh()
       if (to) note.email = to
       if (kind) note.category = kind.dataset.kind
       if (write.dataset.page) note.page = JSON.parse(write.dataset.page)
@@ -266,23 +269,45 @@
         if (r.ok && answer?.result?.ok) {
           const done = write.querySelector('.note-done')
           form.hidden = true; if (open) open.parentElement.hidden = true
-          done.hidden = false; done.focus({ preventScroll: true })
-        } else if (r.status === 429) tell('That is a lot of notes in one hour. Your note is still here: try again later.')
-        else if (answer?.error?.message === 'email') { tell('That email address doesn’t look right.'); email.focus() }
-        else if (answer?.error?.message === 'text') { tell('Write your note first.'); text.focus() }
+          done.hidden = false; done.focus({ preventScroll: true }); id = null
+        } else if (r.status === 429 && answer?.error?.message === 'day-full') tell('We have had a great many notes today. Your note is still here: please try again tomorrow.')
+        else if (r.status === 429) tell('That is a lot of notes in one hour. Your note is still here: try again later.')
+        else if (r.status === 400 && answer?.error?.message === 'email') { tell('That email address doesn’t look right.'); email.focus() }
         else tell('It didn’t send. Your note is still here: try again.')
       } catch { tell('It didn’t send. Your note is still here: try again.') }
       busy = false; send.removeAttribute('aria-disabled'); send.textContent = was
     })
   }
+  // Find a Book: the list narrows to the titles and writers that hold what is typed.
+  const find = d.getElementById('find')
+  if (find) {
+    const rows = [...d.querySelectorAll('.titles li')], none = d.querySelector('.find-none')
+    const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
+    const narrow = () => { const q = fold(find.value).split(/\s+/).filter(Boolean); let n = 0; for (const li of rows) { const on = q.every((w) => li.dataset.find.includes(w)); li.hidden = !on; n += on }; none.hidden = n > 0 }
+    find.parentElement.hidden = false
+    find.addEventListener('input', narrow)
+    narrow() // a box the browser filled again on the way back
+  }
   const next = d.querySelector('a[rel=next]'), prev = d.querySelector('a[rel=prev]')
   // The taught word's sheet: closed by its own link to the note; where a browser has no such sheets, the word goes
-  // straight to the note.
+  // straight to the note, or, on a page with no note below, the sheet opens where it stands.
   const sheet = d.getElementById('word-sheet')
+  const sheetOpen = () => { try { return !!sheet?.matches(':popover-open') } catch { return false } }
   if (sheet) {
-    if (!('popover' in sheet)) d.querySelectorAll('mark button').forEach((b) => b.addEventListener('click', () => d.getElementById('word-h').scrollIntoView()))
+    if (!('popover' in sheet)) {
+      const word = d.querySelector('mark button')
+      word?.addEventListener('click', () => {
+        const note = d.getElementById('word-h')
+        if (note) return note.scrollIntoView()
+        sheet.classList.add('inline'); sheet.tabIndex = -1; sheet.focus({ preventScroll: true }); sheet.scrollIntoView({ block: 'nearest' })
+      })
+      sheet.querySelector('button')?.addEventListener('click', () => { sheet.classList.remove('inline'); word?.focus() })
+    }
     else sheet.querySelector('a').addEventListener('click', () => sheet.hidePopover())
   }
+  // A leaf is not turned from under a note being written: not by a swipe or a key inside the form, and not at all
+  // while the note has words in it.
+  const writing = (el) => !!el.closest?.('.write, input, textarea, select, [contenteditable]') || !!d.querySelector('.note-form:not([hidden]) textarea')?.value.trim()
   // Leaving a page: a leaf goes the way it is turned, and a Book taken down is the one cover drawn apart, so that
   // it grows into its own page. The page arriving does its half in its own head.
   let touched = null
@@ -306,7 +331,7 @@
     d.addEventListener('touchstart', (e) => {
       // not from the screen's edges, which are the browser's own way back and forward, nor over the word's sheet
       const t = e.touches[0], edge = t.clientX < 28 || t.clientX > innerWidth - 28
-      const busy = e.target.closest?.('[popover]') || sheet?.matches(':popover-open')
+      const busy = e.target.closest?.('[popover]') || sheetOpen() || writing(e.target)
       from = e.touches.length === 1 && !edge && !busy ? { x: t.clientX, y: t.clientY, at: e.timeStamp } : null
     }, { passive: true })
     d.addEventListener('touchend', (e) => {
@@ -317,10 +342,11 @@
       const a = dx < 0 ? next : prev
       if (a) a.click()
     }, { passive: true })
+    d.addEventListener('touchcancel', () => { from = null }, { passive: true })
   }
   if (next || prev) d.addEventListener('keydown', (e) => {
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
-    if (/^(INPUT|TEXTAREA|SELECT|SUMMARY)$/.test(e.target.tagName) || e.target.isContentEditable) return
+    if (/^(INPUT|TEXTAREA|SELECT|SUMMARY)$/.test(e.target.tagName) || e.target.isContentEditable || writing(e.target)) return
     const a = e.key === 'ArrowRight' ? next : e.key === 'ArrowLeft' ? prev : null
     if (a) a.click()
   })
