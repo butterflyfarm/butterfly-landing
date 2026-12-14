@@ -140,6 +140,17 @@ stay in the app: show these samples, never more of them.
   order (`id`, `name`), each with its `topics` A to Z (`id`, `name`), each with its `words` A to Z (`word`, `meaning`,
   and `book` and `code`, the first passage in shelf order that teaches it). `words` counts the words taught; `filed`
   counts those filed (a word whose topic Browse does not show is left out).
+- `totals`: what the app holds, as a reader reaches it: `words` (word cards in the topics Browse shows), `distinctions`,
+  `topics` (those Browse shows) in `subjects`, `lessons` (on the road), `books`, `passages` (in the Books) and
+  `quiz_questions` (three for each lesson item and each quizzed card). `words_by_topic.words` counts only the words a
+  Book passage teaches.
+- `road`: the lessons' road, its volumes in order, each `name` and how many `lessons` it has (they sum to
+  `lessons_total`).
+- `topics`: three topics as Browse lists them, by name only, with no meanings: `id`, `name`, `subject`, its
+  `distinctions` in the topic's order (`section`: *Close, but not the same*, *Formal and plain* or *Easily mixed up*;
+  `group`, the heading it stands under in its section (*Mockery*, *Cleverness*; null where the section has none);
+  `words` in the distinction's order, shown as “irony / sarcasm”) and its `words` A to Z. The counts are the lists'
+  lengths. Humor first: the first lesson draws on it.
 
 ## May be null or empty
 

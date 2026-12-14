@@ -38,7 +38,8 @@
     // A shelf too long for the screen. Its Books stand spine out, and the ones in front of the reader are turned to
     // face them; going along the shelf (a swipe, a drag, the arrows at its ends, the Tab key, a touch on a spine)
     // turns the next ones out and the last ones back. The row's sideways scroll says how far along the reader is,
-    // and this sets each Book's place and turn from it. Where less motion is asked for, the shelf is a plain row.
+    // and this sets each Book's place and turn from it. Where less motion is asked for, and on a touch screen, the shelf is a
+    // plain row.
     const calm = matchMedia('(prefers-reduced-motion: reduce)'), mouse = matchMedia('(hover: hover) and (pointer: fine)').matches
     for (const m of d.querySelectorAll('.mood')) {
       const row = m.querySelector('.row'), head = m.querySelector('.mood-head'), items = [...row.children], n = items.length
@@ -60,6 +61,9 @@
         // a Book or two too many: every cover stands out, a little smaller
         const small = (use - (n - 1) * g) / n - 0.05
         if (small >= 0.82 * W) { plain(); m.style.setProperty('--w', `${small}px`); return }
+        // under a finger the Books stay as they are and the row is simply drawn along: Books turning beneath a
+        // moving thumb were hard on the eye (the user, 15 Dec 2026: "makes dizzy")
+        if (!mouse) return plain()
         // a shelf that can show all its Books at once: as many covers as it can, and spines of the width that
         // fills it from end to end, so nothing on it shifts but the Books that turn
         let k = 0, wide = 0
@@ -164,9 +168,9 @@
       }
       blank.textContent = quiz.dataset.answer; blank.classList.add('filled')
       why.hidden = false
-      // the quiz done, the road's next stop opens
-      const opens = d.querySelector('.opens')
-      if (opens) { opens.classList.add('opened'); opens.querySelector('.was').hidden = true; opens.querySelector('.now').hidden = false }
+      // in the notebook: a right answer may be filed as known; a miss comes round again
+      const after = quiz.querySelector(b.classList.contains('fits') ? '.after.right' : '.after.miss')
+      if (after) after.hidden = false
     })
   }
   // The app's page. Its question: two close words, one line, and which it is.
@@ -206,50 +210,69 @@
     // tomorrow's date on the lock screen
     const day = d.querySelector('[data-tomorrow]')
     if (day) day.textContent = new Date(Date.now() + 864e5).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })
-    // the field: the subjects to choose from, and a word's note, which comes up from the bottom
-    const topics = d.querySelector('.topics'), subjects = d.querySelector('.subjects'), note = d.getElementById('field-sheet')
-    const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
-    const got = new Map()
-    const subject = (id) => got.get(id) ?? got.set(id, fetch(`/nicety/words/${id}.json`).then((r) => r.ok ? r.json() : Promise.reject(new Error(r.status)))).get(id)
-    // a subject opens on its first three topics; the rest wait behind a button
-    const fold = () => {
-      const heads = [...topics.querySelectorAll('h3:not(.sr)')], rest = heads.slice(3).flatMap((h) => [h, h.nextElementSibling])
-      if (rest.length < 4) return
-      rest.forEach((x) => { x.hidden = true })
-      const b = d.createElement('button')
-      b.type = 'button'; b.className = 'more-topics'; b.textContent = `${rest.length / 2} more topics`
-      b.addEventListener('click', () => { rest.forEach((x) => { x.hidden = false }); b.remove(); rest[1].querySelector('a').focus({ preventScroll: true }) })
-      topics.append(b)
+    // a row of names to choose from (the first three lessons, three topics): one is shown at a time
+    for (const tabs of d.querySelectorAll('.tabs')) {
+      const panels = [...tabs.parentElement.querySelectorAll('.tab-panel')], show = (n) => panels.forEach((x, i) => { x.hidden = i !== n })
+      show(0); tabs.hidden = false
+      tabs.addEventListener('click', (e) => {
+        const b = e.target.closest('button'); if (!b) return
+        ;[...tabs.children].forEach((x, i) => { x.setAttribute('aria-pressed', String(x === b)); if (x === b) show(i) })
+      })
     }
-    fold()
-    subjects.hidden = false
-    subjects.addEventListener('click', async (e) => {
-      const b = e.target.closest('button'); if (!b || b.getAttribute('aria-pressed') === 'true') return
-      for (const x of subjects.children) x.setAttribute('aria-pressed', String(x === b))
-      topics.classList.add('wait')
-      try {
-        const s = await subject(b.dataset.subject)
-        if (b.getAttribute('aria-pressed') !== 'true') return
-        topics.dataset.subject = b.dataset.subject
-        topics.innerHTML = `<h3 class="sr">${esc(s.name)}</h3>` + s.topics.map((t) => `<h3>${esc(t.name)}</h3><p class="field">${t.words.map((w) => `<a class="b${w.b}" href="${w.href}">${esc(w.word)}</a>`).join(' ')}</p>`).join('')
-        fold()
-      } catch { got.delete(b.dataset.subject) }
-      topics.classList.remove('wait')
+    // the notebook: its quiz is asked for, and a word answered right can be filed as known
+    const book = d.querySelector('.notebook')
+    if (book && quiz) {
+      const ask = book.querySelector('.quiz-all'), know = book.querySelector('[data-know]')
+      quiz.hidden = true; ask.hidden = false
+      ask.firstElementChild.addEventListener('click', () => { ask.hidden = true; quiz.hidden = false; quiz.querySelector('.choices button').focus({ preventScroll: true }) })
+      know.addEventListener('click', () => {
+        book.querySelector('[data-learning]').textContent = '1'; book.querySelector('[data-known]').textContent = '1'
+        const row = book.querySelector('[data-saved="quizzed"]'); row.classList.add('known')
+        row.querySelector('.tag').insertAdjacentHTML('afterend', ' <span class="tag is">Known</span>')
+        know.parentElement.hidden = true
+      })
+    }
+  }
+  // A note to the studio, about this page: unfolded where it stands, and sent only when Send is pressed, to Nicety's
+  // own function and nowhere else. If it does not go, what was written stays.
+  const write = d.querySelector('.write')
+  if (write) {
+    const form = write.querySelector('form'), open = write.querySelector('.write-open button'), text = form.querySelector('textarea'), email = form.querySelector('[type=email]')
+    const say = form.querySelector('.note-say'), send = form.querySelector('[type=submit]'), reply = form.querySelector('[data-reply]'), kinds = [...form.querySelectorAll('[data-kind]')]
+    const tell = (t) => { say.textContent = t; say.hidden = !t }
+    const none = reply.textContent
+    write.hidden = false
+    open?.addEventListener('click', () => {
+      const shut = form.hidden; form.hidden = !shut; open.setAttribute('aria-expanded', String(shut))
+      if (shut) text.focus()
     })
-    if ('popover' in note) topics.addEventListener('click', async (e) => {
-      const a = e.target.closest('a'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+    for (const k of kinds) k.addEventListener('click', () => kinds.forEach((x) => x.setAttribute('aria-pressed', String(x === k && k.getAttribute('aria-pressed') !== 'true'))))
+    email.addEventListener('input', () => { reply.textContent = email.value.trim() ? reply.dataset.reply : none })
+    let busy = false
+    form.addEventListener('submit', async (e) => {
       e.preventDefault()
+      if (busy) return
+      const note = { text: text.value.trim(), source: 'web', platform: 'web' }, to = email.value.trim(), kind = kinds.find((k) => k.getAttribute('aria-pressed') === 'true')
+      if (!note.text) { tell('Write your note first.'); return text.focus() }
+      if (to && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) { tell('That email address doesn’t look right.'); return email.focus() }
+      if (to) note.email = to
+      if (kind) note.category = kind.dataset.kind
+      if (write.dataset.page) note.page = JSON.parse(write.dataset.page)
+      const trap = form.querySelector('.trap input').value; if (trap) note.trap = trap
+      busy = true; tell(''); send.setAttribute('aria-disabled', 'true'); const was = send.textContent; send.textContent = 'Sending…'
       try {
-        const s = await subject(topics.dataset.subject), href = a.getAttribute('href')
-        // a word with two senses stands under two topics: take the note from the topic it was tapped in
-        const topic = a.parentElement.previousElementSibling.textContent
-        const w = s.topics.find((t) => t.name === topic).words.find((x) => x.word === a.textContent && x.href === href)
-        note.setAttribute('aria-label', `The word: ${w.word}`)
-        note.innerHTML = `<p class="headword"><dfn>${esc(w.word)}</dfn>${w.pron ? ` <span class="pron">/${esc(w.pron)}/</span>` : ''}</p>${w.pos ? `<p class="pos">${esc(w.pos)}</p>` : ''}<p class="gloss">${w.meaning}</p>`
-          + (w.line ? `<blockquote class="line">${w.line}</blockquote>` : '') + `<p class="of">${esc(w.book)}</p>`
-          + `<p class="sheet-ways"><a href="${href}">Read the passage</a><button type="button" popovertarget="field-sheet" popovertargetaction="hide">Close</button></p>`
-        note.showPopover()
-      } catch { location.href = a.href }
+        const r = await fetch(write.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ data: note }) })
+        const answer = await r.json().catch(() => null)
+        if (r.ok && answer?.result?.ok) {
+          const done = write.querySelector('.note-done')
+          form.hidden = true; if (open) open.parentElement.hidden = true
+          done.hidden = false; done.focus({ preventScroll: true })
+        } else if (r.status === 429) tell('That is a lot of notes in one hour. Your note is still here: try again later.')
+        else if (answer?.error?.message === 'email') { tell('That email address doesn’t look right.'); email.focus() }
+        else if (answer?.error?.message === 'text') { tell('Write your note first.'); text.focus() }
+        else tell('It didn’t send. Your note is still here: try again.')
+      } catch { tell('It didn’t send. Your note is still here: try again.') }
+      busy = false; send.removeAttribute('aria-disabled'); send.textContent = was
     })
   }
   const next = d.querySelector('a[rel=next]'), prev = d.querySelector('a[rel=prev]')
