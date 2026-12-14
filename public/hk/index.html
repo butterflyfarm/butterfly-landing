@@ -2537,9 +2537,11 @@ function paintFeatures(c, m, poly, line) {
   c.setTransform(T);
 }
 /* land-use painting: one 4 m/px albedo canvas + one 8 m/px mask (R street glow, G lake, B paved) */
-function paintLand() {
-  const lc = mkCanvas(OW, OH), c = lc.getContext('2d'); c.setTransform(1 / OC, 0, 0, 1 / OC, -X0 / OC, -Z0 / OC);
-  const mc = mkCanvas(OW / 2, OH / 2), m = mc.getContext('2d'); m.fillStyle = '#000'; m.fillRect(0, 0, OW / 2, OH / 2); m.setTransform(1 / 8, 0, 0, 1 / 8, -X0 / 8, -Z0 / 8);
+/* (again: painted a second time, on the same two canvases, once the street map is loaded. The side streets are then painted from it: where they are driven,
+   as wide as they are driven, and none that cannot be driven. Before that they come from the survey's simpler lines) */
+function paintLand(again) {
+  const lc = again ? TEX.land.image : mkCanvas(OW, OH), c = lc.getContext('2d'); if (again) { c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1; c.clearRect(0, 0, OW, OH); } c.setTransform(1 / OC, 0, 0, 1 / OC, -X0 / OC, -Z0 / OC);
+  const mc = again ? TEX.mask.image : mkCanvas(OW / 2, OH / 2), m = mc.getContext('2d'); m.setTransform(1, 0, 0, 1, 0, 0); m.globalCompositeOperation = 'source-over'; m.fillStyle = '#000'; m.fillRect(0, 0, OW / 2, OH / 2); m.setTransform(1 / 8, 0, 0, 1 / 8, -X0 / 8, -Z0 / 8);
   const poly = (ctx, pts, grow) => { let cx = 0, cz = 0; for (const p of pts) { cx += p[0]; cz += p[1]; } cx /= pts.length; cz /= pts.length; ctx.beginPath();
     pts.forEach((p, i) => { let x = p[0], z = p[1]; if (grow) { const dx = x - cx, dz = z - cz, l = Math.hypot(dx, dz) || 1; x += dx / l * grow; z += dz / l * grow; } i ? ctx.lineTo(x, z) : ctx.moveTo(x, z); }); ctx.closePath(); ctx.fill(); };
   const line = (ctx, r, w, style) => { ctx.strokeStyle = style; ctx.lineWidth = w; ctx.lineJoin = ctx.lineCap = 'round'; ctx.beginPath(); for (let i = 0; i < r.n; i += 1) i ? ctx.lineTo(r.pts[i * 3], r.pts[i * 3 + 2]) : ctx.moveTo(r.pts[0], r.pts[2]); ctx.stroke(); };
@@ -2550,8 +2552,13 @@ function paintLand() {
   /* the surveyed side streets, pedestrian streets and stairs */
   const SW = [7, 5, 6, 4.5, 3], SC = ['#48484b', '#4b4a4c', '#9c958a', '#525154', '#b1a898'];
   c.lineJoin = c.lineCap = m.lineJoin = m.lineCap = 'round';
-  for (let pass = 0; pass < 2; pass++) for (const st of G.streets) { const k = st.flag; c.strokeStyle = pass ? SC[k] : '#77736b'; c.lineWidth = SW[k] + (pass ? 0 : 2.5); c.beginPath(); st.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.stroke(); }
-  m.globalCompositeOperation = 'lighter'; for (const st of G.streets) { if (st.flag === 4) continue; m.strokeStyle = st.flag === 3 ? '#400000' : '#780000'; m.lineWidth = SW[st.flag] + 2; m.beginPath(); st.forEach((p, i) => i ? m.lineTo(p[0], p[1]) : m.moveTo(p[0], p[1])); m.stroke(); } m.globalCompositeOperation = 'source-over';
+  /* (with the street map: its streets and service lanes, on the ground and in the open; the survey's lines only for pedestrian streets (2) and stairs (4)) */
+  const drv = again && DRIVE.E ? DRIVE.E.filter(e => e.c >= 6 && !e.tun && !e.dead && !e.br) : null, mine = st => !drv || st.flag === 2 || st.flag === 4;
+  const eLine = (ctx, e) => { ctx.beginPath(); ctx.moveTo(e.xs[0], e.zs[0]); for (let i = 1; i <= e.n; i++) ctx.lineTo(e.xs[i], e.zs[i]); ctx.stroke(); };
+  for (let pass = 0; pass < 2; pass++) { for (const st of G.streets) { if (!mine(st)) continue; const k = st.flag; c.strokeStyle = pass ? SC[k] : '#77736b'; c.lineWidth = SW[k] + (pass ? 0 : 2.5); c.beginPath(); st.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.stroke(); }
+    if (drv) for (const e of drv) { c.strokeStyle = pass ? SC[e.c >= 7 ? 3 : 0] : '#77736b'; c.lineWidth = e.hw * 2 + (pass ? 0 : 2.5); eLine(c, e); } }
+  m.globalCompositeOperation = 'lighter'; for (const st of G.streets) { if (st.flag === 4 || !mine(st)) continue; m.strokeStyle = st.flag === 3 ? '#400000' : '#780000'; m.lineWidth = SW[st.flag] + 2; m.beginPath(); st.forEach((p, i) => i ? m.lineTo(p[0], p[1]) : m.moveTo(p[0], p[1])); m.stroke(); }
+  if (drv) for (const e of drv) { m.strokeStyle = e.c >= 7 ? '#400000' : '#780000'; m.lineWidth = e.hw * 2 + 2; eLine(m, e); } m.globalCompositeOperation = 'source-over';
   /* pavement skirt and contact shadow round every surveyed building */
   c.fillStyle = '#76726b'; m.fillStyle = '#1400ff'; for (const b of CITY.recs) { if (b.skip || (b.fl & 2)) continue; poly(c, b.rings[0], 3.5); poly(m, b.rings[0], 3.5); }
   c.fillStyle = 'rgba(22,20,18,.30)'; for (const b of CITY.recs) { if (b.skip || (b.fl & 2)) continue; poly(c, b.rings[0], 1.5); }
@@ -2567,7 +2574,7 @@ function paintLand() {
   /* lakes */
   m.fillStyle = '#00ff00'; for (let j = 0, k = 0; j < GH; j++) for (let i = 0; i < GW; i++, k++) if (LAKE[k]) m.fillRect(X0 + i * CELL - 7, Z0 + j * CELL - 7, 14, 14);
   const mkT = (cv, srgb) => { const t = new THREE.CanvasTexture(cv); t.flipY = false; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.minFilter = THREE.LinearMipmapLinearFilter; t.magFilter = THREE.LinearFilter; t.generateMipmaps = true; t.anisotropy = 8; return t; };
-  TEX.land = mkT(lc, true); TEX.mask = mkT(mc, false);
+  if (again) TEX.land.needsUpdate = TEX.mask.needsUpdate = true; else { TEX.land = mkT(lc, true); TEX.mask = mkT(mc, false); }
 }
 /* land-cover mask (8 m): 32 wood, 64 scrub, 128 grass, 160 rock, 224 mapped urban land — decides where near-tier trees grow */
 const COVER = { a: null, W: 0, H: 0, S: 8 };
@@ -2896,13 +2903,16 @@ function makeRibbons() {
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('aR', new THREE.Float32BufferAttribute(a, 4)); g.setIndex(idx);
   U.uDrv = U.uDrv || { value: 0 };   /* 1 while driving: the map view's road surfaces give way to the drive map's graded ones (tram tracks stay) */
   const m = new THREE.Mesh(g, new THREE.ShaderMaterial({ uniforms: U, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -3, polygonOffsetUnits: -3, side: THREE.DoubleSide,
-    vertexShader: `attribute vec4 aR;varying vec4 vR;varying vec3 vWp;void main(){vR=aR;vWp=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
+    vertexShader: `attribute vec4 aR;attribute vec4 aM;varying vec4 vR;varying vec3 vM;varying vec3 vWp;void main(){vR=aR;vM=aM.xyz;vWp=position;gl_Position=projectionMatrix*viewMatrix*vec4(position,1.);}`,
     fragmentShader: `${GL_COMMON}
-      varying vec4 vR;varying vec3 vWp;uniform float uDrv;
+      varying vec4 vR;varying vec3 vM;varying vec3 vWp;uniform float uDrv;
       float ln(float x,float c,float w,float fw){return 1.-smoothstep(w-fw,w+fw,abs(x-c));}
       void main(){
-        float hw=vR.z,x=vR.x*hw,s=vR.y;int fl=int(vR.w+.5);bool tram=(fl&1)!=0,trunk=(fl&2)!=0,hill=(fl&4)!=0,elev=(fl&16)!=0,ow=(fl&32)!=0;float nl=float(fl/64);
-        if(uDrv>.5&&!tram&&(fl&8)==0)discard;
+        float hw=vR.z,x=vR.x*hw,s=vR.y;int fl=int(vR.w+.5);bool tram=(fl&1)!=0,trunk=(fl&2)!=0,hill=(fl&4)!=0,elev=(fl&16)!=0,ow=(fl&32)!=0,dr=(fl&8)!=0;float nl=float((fl/64)&7);
+        /* the street map's own strips (dr): all of them while driving, and in the city view only those it has no surface of its own for (512) */
+        if(!tram){if(dr){if(uDrv<.5&&(fl&512)==0)discard;}else if(uDrv>.5)discard;}
+        /* where a strip lies in another road its marks stop: mS the edge line and kerb on this side, mC the lane marks. A service lane (dr and 4) has none */
+        float mS=dr?smoothstep(.35,.65,vM.x):1.,mC=dr?smoothstep(.35,.65,vM.y):1.;bool lane=dr&&hill;
         float dist=length(vWp-cameraPosition);float fade=elev?1.:1.-smoothstep(900.,1900.,dist);if(fade<.01)discard;
         float fw=fwidth(x)*.8+.01,fs=fwidth(s);
         float n=texture(uNoise,vWp.xz/7.).r,n2=texture(uNoise,vWp.xz/41.).g;
@@ -2910,12 +2920,13 @@ function makeRibbons() {
         float mk=0.;float ax=abs(x);float md=1.-smoothstep(.12,.5,fw);
         float dash=step(.55,fract(s/9.))*(1.-smoothstep(1.5,4.,fs));
         if(tram){float rl=max(ln(ax,1.07,.07,fw),ln(ax,2.13,.07,fw));alb=mix(alb,vec3(.075,.072,.07),.6);alb=mix(alb,vec3(.30,.29,.28),rl*md);}
-        else{float lw=(2.*hw-1.)/max(nl,1.),t=(x+hw-.5)/lw,k=floor(t+.5),dl=abs(t-k)*lw;float on=step(.5,k)*step(k,nl-.5),solid=(!ow&&abs(k-nl*.5)<.25)?1.:0.;mk=max(mk,ln(dl,0.,.08,fw)*on*max(solid,dash));}
+        else{float lw=(2.*hw-1.)/max(nl,1.),t=(x+hw-.5)/lw,k=floor(t+.5),dl=abs(t-k)*lw;float on=step(.5,k)*step(k,nl-.5),solid=(!ow&&abs(k-nl*.5)<.25)?1.:0.;mk=max(mk,ln(dl,0.,.08,fw)*on*max(solid,dash)*mC);}
         vec3 mcol=vec3(.62,.62,.58);
-        float edge=tram?0.:ln(ax,hw-.45,.09,fw);
-        if(!trunk&&!hill&&!elev&&!tram&&!ow){float zb=1.-smoothstep(1.8,2.3,abs(fract(s/140.)*140.-70.));float st=step(.5,fract(x/1.1));alb=mix(alb,vec3(.60,.52,.12),zb*st*md*.85);mk*=1.-zb;
-          float kerb=smoothstep(hw-1.6,hw-1.3,ax);alb=mix(alb,vec3(.26,.25,.24)*(.8+.4*n),kerb);edge=ln(ax,hw-1.75,.07,fw);mcol=mix(mcol,vec3(.70,.58,.10),step(hw-2.2,ax));}
-        mk=max(mk,edge*.8);
+        float edge=(tram||lane)?0.:ln(ax,hw-.45,.09,fw);
+        if(lane)alb=mix(alb,vec3(.084,.082,.078)*(.75+.5*n),.8);
+        if(!trunk&&!hill&&!elev&&!tram&&!ow){float zb=dr?(1.-smoothstep(1.8,2.3,abs(vM.z-.5)*40.))*mC:1.-smoothstep(1.8,2.3,abs(fract(s/140.)*140.-70.));float st=step(.5,fract(x/1.1));alb=mix(alb,vec3(.60,.52,.12),zb*st*md*.85);mk*=1.-zb;
+          float kerb=smoothstep(hw-1.6,hw-1.3,ax)*mS;alb=mix(alb,vec3(.26,.25,.24)*(.8+.4*n),kerb);edge=ln(ax,hw-1.75,.07,fw);mcol=mix(mcol,vec3(.70,.58,.10),step(hw-2.2,ax));}
+        mk=max(mk,edge*.8*mS);
         alb=mix(alb,mcol,mk*md);
         vec3 N=vec3(0.,1.,0.);float sh=sunShadow(vWp,N,2.)*cloudSh(vWp.xz);
         vec3 col=alb*(uSunCol*max(uSunDir.y,0.)*sh+uAmbS*.9);
@@ -4721,14 +4732,27 @@ function buildDriveGraph(H) {
       if (!any) continue;
       if (e.c >= 6) { if (best > 10) { e.dead = true; dropped++; for (const nd of [N[e.a], N[e.b]]) { const k = nd.adj.indexOf(e.i); if (k >= 0) nd.adj.splice(k, 1); } } }
       else { e.cov = inn; cov++; } }
-    /* stubs: dead-end side lanes under 30 m (driveways, bays) are only clutter at junctions */
-    let stubs = 0; for (const e of E) { if (e.dead || e.tun || e.c < 6 || e.L >= 30 || e.a === e.b) continue; if (N[e.a].adj.length === 1 || N[e.b].adj.length === 1) { e.dead = true; stubs++; for (const q of [N[e.a], N[e.b]]) { const k = q.adj.indexOf(e.i); if (k >= 0) q.adj.splice(k, 1); } } }
+    /* stubs: short dead-end side lanes (driveways, bays, yards) are only clutter: they look like roads branching off to nowhere. Each is followed from its
+       dead end to the first junction, and goes if the whole of it is short: under 100 m of nameless service lane, under 40 m of anything else (a lane with a name is a street: a minibus
+       terminus stands on one). Again until nothing more goes, as taking one off can leave the next a dead end */
+    const kill = e => { e.dead = true; for (const q of [N[e.a], N[e.b]]) { const k = q.adj.indexOf(e.i); if (k >= 0) q.adj.splice(k, 1); } };
+    let stubs = 0;
+    for (let pass = 0, any = true; any && pass < 8; pass++) { any = false;
+      for (let s0 = 0; s0 < N.length; s0++) { if (N[s0].adj.length !== 1) continue; const run = []; let nd = s0, q = N[s0].adj[0], L = 0, lim = 100, ok = true;
+        for (;;) { const e = E[q]; if (e.dead || e.tun || e.c < 6 || e.a === e.b || run.length > 12) { ok = false; break; } run.push(e); L += e.L; if (e.c < 8 || DRIVE.names[e.nm]) lim = 40; if (L >= lim) { ok = false; break; }
+          nd = e.a === nd ? e.b : e.a; const adj = N[nd].adj; if (adj.length !== 2) break; q = adj[0] === e.i ? adj[1] : adj[0]; }
+        if (ok) { for (const e of run) kill(e); stubs += run.length; any = true; } } }
     DRIVE.stubs = stubs;
+    /* pieces cut off from the rest (a yard whose only way in ran through a building) cannot be driven to: out they go as well */
+    { const comp = new Int32Array(N.length).fill(-1), len = [];
+      for (let s0 = 0; s0 < N.length; s0++) { if (comp[s0] >= 0 || !N[s0].adj.length) continue; const ci = len.length, st = [s0]; comp[s0] = ci; let L = 0; while (st.length) { const i = st.pop(); for (const q of N[i].adj) { const e = E[q]; L += e.L; const o = e.a === i ? e.b : e.a; if (comp[o] < 0) { comp[o] = ci; st.push(o); } } } len.push(L); }
+      let big = 0; for (let ci = 1; ci < len.length; ci++) if (len[ci] > len[big]) big = ci;
+      let cut = 0; for (const e of E) if (!e.dead && comp[e.a] !== big) { kill(e); cut++; } DRIVE.cut = cut; }
     DRIVE.dropped = dropped; DRIVE.covered = cov; DRIVE.lowered = lower.size;
     DRIVE.inBld = (x, y, z) => { for (const ri of RG.get(Math.floor(x / cs) * 65536 + Math.floor(z / cs)) || []) { const b = CITY.recs[ri]; if (!b.flat && y > b.base + .5 && y < b.top && inPoly(x, z, b.rings[0])) return true; } return false; }; }
   /* main-road stretches the city view never drew (one carriageway of a split flyover, many ramps) get their own surface */
   { const near = (x, y, z) => { const gx = Math.floor(x / rc), gz = Math.floor(z / rc); for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) { const c = RG.get((gx + a) * 65536 + gz + b); if (!c) continue; for (let j = 0; j < c.length; j += 2) { const r = c[j], i = c[j + 1]; if (Math.hypot(r.pts[i * 3] - x, r.pts[i * 3 + 2] - z) < 4 && Math.abs(r.pts[i * 3 + 1] - y) < 2.5) return true; } } return false; };
-    for (const e of E) { if (e.c > 5 || e.tun || e.dead) continue; let miss = 0, tot = 0; for (let i = 0; i <= e.n; i += 2) { tot++; if (!near(e.xs[i], e.ys[i], e.zs[i])) miss++; } e.bare = miss > tot * .5; }
+    for (const e of E) { if (e.c > 5 || e.tun || e.dead) continue; let miss = 0, tot = 0; for (let i = 0; i <= e.n; i += 2) { tot++; if (!near(e.xs[i], e.ys[i], e.zs[i])) miss++; } e.bare = e.lone = miss > tot * .5; }
     /* now that the roads are graded, every one is drawn with its own surface while driving */
     for (const e of E) if (e.c <= 5 && !e.tun && !e.dead) e.bare = true; }
   DRIVE.N = N; DRIVE.E = E;
@@ -4741,10 +4765,64 @@ function buildDriveGraph(H) {
   dCore();
 }
 /* side streets have no ribbons in the city view (only painted lines): give them proper surfaces near the car */
+/* ---------- how the strips meet. Each stretch of road between two junctions is a strip of its own, and nothing used to join them: the ends were square, and
+   every strip kept its edge lines, kerb and lane marks to its very end, so one road's lines ran across the mouth of the next, and a slip road's lay over
+   the carriageway it joined. Now:
+   - the two stretches that run on through a junction (and the two either side of a plain bend) end on one shared line across the road, at one width,
+     and a road changes width over its last 16 m, not at a step
+   - every strip knows, point by point, where it lies in another road: its edge line and kerb stop where its edge is in another road, its lane marks
+     where its middle is in a road at least as important
+   - lesser roads are laid first, so a through road's marks run on unbroken over a side road's mouth
+   - a crossing is painted on the way into a junction, not every 140 m wherever that fell ---------- */
+function ribbonJoins() {
+  const E = DRIVE.E, N = DRIVE.N, SG = DRIVE.SG, live = e => !(e.tun || e.dead);
+  /* the way a strip leaves a junction: over its first 6 m (to choose which two run on), or its first step (for the line they share) */
+  const out = (e, end, far) => { const n = e.n, k = far ? Math.min(n, Math.max(1, Math.round(6 / e.st))) : 1, i0 = end ? n : 0, i1 = end ? n - k : k, dx = e.xs[i1] - e.xs[i0], dz = e.zs[i1] - e.zs[i0], l = Math.hypot(dx, dz) || 1; return [dx / l, dz / l]; };
+  for (const e of E) e.jn = [null, null];
+  N.forEach((nd, ni) => { const arms = []; for (const q of nd.adj) { const e = E[q]; if (!live(e) || e.a === e.b) continue; const end = e.b === ni ? 1 : 0; arms.push({ e, end, d: out(e, end, true) }); }
+    nd.arms = arms; if (arms.length < 2) return;
+    const cand = []; for (let i = 0; i < arms.length; i++) for (let j = i + 1; j < arms.length; j++) { const A = arms[i], B = arms[j], st = -(A.d[0] * B.d[0] + A.d[1] * B.d[1]); if (st < (arms.length === 2 ? -.17 : .34)) continue;
+      cand.push([st + (DRIVE.names[A.e.nm] && A.e.nm === B.e.nm ? .25 : 0) + (A.e.c === B.e.c ? .1 : 0) + (8 - Math.max(A.e.c, B.e.c)) * .05 - Math.abs(A.e.hw - B.e.hw) * .02, A, B]); }
+    cand.sort((p, q) => q[0] - p[0]);
+    for (const [, A, B] of cand) { if (A.e.jn[A.end] || B.e.jn[B.end]) continue;
+      const a = out(A.e, A.end, false), b = out(B.e, B.end, false); let mx = b[0] - a[0], mz = b[1] - a[1]; const l = Math.hypot(mx, mz); if (l < .3) continue; mx /= l; mz /= l;   /* the way through, from A's side to B's */
+      const k = 1 / Math.max(.7, -(a[0] * mx + a[1] * mz)), hw = (A.e.hw + B.e.hw) / 2;
+      A.e.jn[A.end] = { tx: A.end ? mx : -mx, tz: A.end ? mz : -mz, k, hw, o: B.e.i }; B.e.jn[B.end] = { tx: B.end ? -mx : mx, tz: B.end ? -mz : mz, k, hw, o: A.e.i }; } });
+  /* is a point in another road's surface (pad metres beyond its edge)? Not the strip's own continuation (skip); for the middle of a strip, only roads at
+     least as important; and two one-way carriageways side by side, running opposite ways, keep the lines between them */
+  const hit = (x, z, y, e, skip, pad, mid, dx, dz) => { const a = SG.get(Math.floor(x / LANE_CS) * 65536 + Math.floor(z / LANE_CS)); if (!a) return false;
+    for (let j = 0; j < a.length; j += 2) { const f = E[a[j]]; if (f === e || (mid && f.c > e.c) || (skip && skip.includes(f.i))) continue;
+      const i = a[j + 1], ax = f.xs[i], az = f.zs[i], fx = f.xs[i + 1] - ax, fz = f.zs[i + 1] - az, l = Math.hypot(fx, fz) || 1, t = ((x - ax) * fx + (z - az) * fz) / l;
+      if (t < (i === 0 ? -1 : -.4) || t > l + (i === f.n - 1 ? 1 : .4)) continue;
+      if (Math.abs(f.ys[i] + (f.ys[i + 1] - f.ys[i]) * clamp(t / l, 0, 1) - y) > 1.2) continue;
+      if (Math.abs((x - ax) * fz - (z - az) * fx) / l > f.hw + pad) continue;
+      if (!mid && e.ow && f.ow && (dx * fx + dz * fz) / l < -.96) continue;
+      return true; }
+    return false; };
+  /* the strips a stretch runs on into within 14 m of one of its ends: its own road, not another one lying over it */
+  const chain = (e, end) => { const o = []; let cur = e, en = end, len = 0; for (let h = 0; h < 5; h++) { const j = cur.jn[en]; if (!j) break; const f = E[j.o], nd = en ? cur.b : cur.a; o.push(f.i); len += f.L; if (len > 14) break; en = f.a === nd ? 1 : 0; cur = f; } return o; };
+  /* is this end of a stretch the way into a junction of streets that should have a crossing? (the stem of a T, every arm of a crossroads) How far back it lies */
+  const zebraAt = (e, end) => { const arms = N[end ? e.b : e.a].arms || [], st = arms.filter(q => q.e.c <= 6); if (st.length < 3 || (st.length === 3 && e.jn[end])) return -1; let w = 0; for (const q of st) if (q.e !== e) w = Math.max(w, q.e.hw); return Math.min(w, 12) + 4.5; };
+  const sm = t => t * t * (3 - 2 * t);
+  return e => { const n = e.n, tx = new Float32Array(n + 1), tz = new Float32Array(n + 1), hw = new Float32Array(n + 1), mk = new Uint8Array((n + 1) * 4), j0 = e.jn[0], j1 = e.jn[1], Lt = Math.min(16, e.L / 2);
+    for (let i = 0; i <= n; i++) { const j = Math.min(i + 1, n), k = Math.max(i - 1, 0), dx = e.xs[j] - e.xs[k], dz = e.zs[j] - e.zs[k], l = Math.hypot(dx, dz) || 1; tx[i] = dx / l; tz[i] = dz / l;
+      const s = i * e.st; let h = e.hw; if (j0) h += (j0.hw - e.hw) * sm(Math.max(0, 1 - s / Lt)); if (j1) h += (j1.hw - e.hw) * sm(Math.max(0, 1 - (e.L - s) / Lt)); hw[i] = h; }
+    if (j0) { tx[0] = j0.tx; tz[0] = j0.tz; } if (j1) { tx[n] = j1.tx; tz[n] = j1.tz; }
+    const sk0 = chain(e, 0), sk1 = chain(e, 1), both = sk0.concat(sk1);
+    /* crossings: only on a street with kerbs (as the shader draws them), and long enough to have one */
+    const kerbed = e.c <= 5 ? e.c >= 2 && !e.ow && !e.br : e.c === 6 && e.lanes >= 2, z0 = kerbed && e.L >= 40 ? zebraAt(e, 0) : -1, z1 = kerbed && e.L >= 40 ? zebraAt(e, 1) : -1;
+    for (let i = 0; i <= n; i++) { const s = i * e.st, x = e.xs[i], z = e.zs[i], y = e.ys[i], dx = tx[i], dz = tz[i], r = hw[i] * (i === 0 && j0 ? j0.k : i === n && j1 ? j1.k : 1) - .2;
+      const skip = s < 12 ? (e.L - s < 12 ? both : sk0) : e.L - s < 12 ? sk1 : null;
+      mk[i * 4] = hit(x + dz * r, z - dx * r, y, e, skip, .6, false, dx, dz) ? 0 : 255; mk[i * 4 + 1] = hit(x - dz * r, z + dx * r, y, e, skip, .6, false, dx, dz) ? 0 : 255; mk[i * 4 + 2] = hit(x, z, y, e, skip, -.3, true, dx, dz) ? 0 : 255;
+      let zc = 20; if (z0 > 0) zc = s - z0; if (z1 > 0 && Math.abs(e.L - s - z1) < Math.abs(zc)) zc = e.L - s - z1; mk[i * 4 + 3] = Math.round((clamp(zc, -20, 20) / 40 + .5) * 255); }
+    return { tx, tz, hw, mk }; };
+}
 function buildStreetRibbons() {
-  const p = [], a = [], idx = [];
+  const p = [], a = [], am = [], idx = [];
   const deck = new GB();
-  for (const e of DRIVE.E) { if ((e.c <= 5 && !e.bare) || e.tun || e.dead) continue; const hw = e.hw, one = e.c >= 7 || e.lanes < 2, fl = 8 + (e.c <= 5 ? (e.c <= 1 ? 2 : 0) + (e.ow ? 32 : 0) + Math.max(e.lanes, 1) * 64 + (e.br ? 16 : 0) : (one ? 32 : 0) + (one ? 1 : 2) * 64); let base = p.length / 3;
+  /* lesser roads first: service lanes, then streets, slip roads, and the main roads over them all */
+  const tJ = performance.now(), joinOf = ribbonJoins(), order = DRIVE.E.filter(e => !((e.c <= 5 && !e.bare) || e.tun || e.dead)).sort((p, q) => q.c - p.c || p.i - q.i); let zebras = 0, plain = 0, tot = 0;
+  for (const e of order) { const hw = e.hw, one = e.c >= 7 || e.lanes < 2, fl = 8 + (e.c >= 7 ? 4 : 0) + (e.c >= 6 || e.lone ? 512 : 0) + (e.c <= 5 ? (e.c <= 1 ? 2 : 0) + (e.ow ? 32 : 0) + clamp(e.lanes, 1, 7) * 64 + (e.br ? 16 : 0) : (one ? 32 : 0) + (one ? 1 : 2) * 64); let base = p.length / 3;
     /* a deck under every stretch that stands clear of the ground: bridges, and roads the grading left on an embankment */
     for (let i = 0; i < e.n; i += 2) { const j = Math.min(i + 2, e.n), dx = e.xs[j] - e.xs[i], dz = e.zs[j] - e.zs[i], L = Math.hypot(dx, dz); if (L < .5) continue; const y = (e.ys[i] + e.ys[j]) / 2, gy = dGround(e.xs[i], e.zs[i]);
       if (y - gy < 2.5) continue;
@@ -4755,10 +4833,13 @@ function buildStreetRibbons() {
       { const mx = (e.xs[i] + e.xs[j]) / 2, mz = (e.zs[i] + e.zs[j]) / 2, nx = dz / L, nz = -dx / L, o = hw + .3; deck.M(C(.66, .65, .62));
         for (const sd of [-1, 1]) { let clear = true; for (const t of [.15, .5, .85]) { const qx = e.xs[i] + dx * t - nx * o * sd, qz = e.zs[i] + dz * t - nz * o * sd; if (laneIn(qx, qz, y + 3.6, y + .7, -.7) > 0) { clear = false; break; }   /* lanes within a metre of this deck's own level */ } if (clear) deck.box(0, y - .1, o * sd, L + .4, 1.0, .45); } }
       if (i % 8 === 0 && !(laneIn((e.xs[i] + e.xs[j]) / 2, (e.zs[i] + e.zs[j]) / 2, gy - 1, y - 2, 1.3) > 0)) deck.box(0, gy - 2, 0, 2, y - 1.6 - gy + 2, 2); }   /* a column, unless it would stand in a road below */
-    for (let i = 0; i <= e.n; i++) { const j = Math.min(i + 1, e.n), k = Math.max(i - 1, 0); let dx = e.xs[j] - e.xs[k], dz = e.zs[j] - e.zs[k]; const l = Math.hypot(dx, dz) || 1; dx /= l; dz /= l; const y = e.ys[i] + (e.br ? .12 : .3);
-      p.push(e.xs[i] + dz * hw, y, e.zs[i] - dx * hw, e.xs[i] - dz * hw, y, e.zs[i] + dx * hw); a.push(-1, i * e.st, hw, fl, 1, i * e.st, hw, fl);
+    const J = joinOf(e), mk = J.mk;
+    for (let i = 0; i <= e.n; i++) { const dx = J.tx[i], dz = J.tz[i], h = J.hw[i], w = h * (i === 0 && e.jn[0] ? e.jn[0].k : i === e.n && e.jn[1] ? e.jn[1].k : 1), y = e.ys[i] + (e.br ? .12 : .3);
+      p.push(e.xs[i] + dz * w, y, e.zs[i] - dx * w, e.xs[i] - dz * w, y, e.zs[i] + dx * w); a.push(-1, i * e.st, h, fl, 1, i * e.st, h, fl);
+      am.push(mk[i * 4], mk[i * 4 + 2], mk[i * 4 + 3], 0, mk[i * 4 + 1], mk[i * 4 + 2], mk[i * 4 + 3], 0); tot++; if (!mk[i * 4 + 2]) plain++; if (i && Math.abs(mk[i * 4 + 3] - 128) < 7 && Math.abs(mk[i * 4 - 1] - 128) >= 7) zebras++;
       if (i < e.n) { const b = base + i * 2; idx.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); } } }
-  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('aR', new THREE.Float32BufferAttribute(a, 4)); g.setIndex(idx);
+  DRIVE.joinStats = { strips: order.length, samples: tot, plain, zebras, ms: Math.round(performance.now() - tJ) };
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('aR', new THREE.Float32BufferAttribute(a, 4)); g.setAttribute('aM', new THREE.BufferAttribute(new Uint8Array(am), 4, true)); g.setIndex(idx);
   const m = new THREE.Mesh(g, DYN.ribMat); m.frustumCulled = false; m.renderOrder = 19; scene.add(m); DRIVE.ribbons = m;
   if (deck.p.length) { const dm = deck.mesh(propMat); dm.layers.enable(1); scene.add(dm); DRIVE.decks = dm; }
   /* the city view's own flyover decks stand at the heights the roads had before grading (up to a few metres off, over or under the car): out they go */
@@ -5897,7 +5978,7 @@ async function enterDrive0() {
     ctlHint.show(['Loading every street…'], 30000);
     /* let the menu close and the message show before the heavy lifting, and breathe between steps */
     const breathe = () => new Promise(r => { let done = false; const go = () => { if (!done) { done = true; setTimeout(r, 0); } }; requestAnimationFrame(go); setTimeout(go, 80); });
-    try { await breathe(); if (!DRIVE.loading) DRIVE.loading = loadHKD('hk-drive.bin'); const H = await DRIVE.loading; await breathe(); buildDriveGraph(H); drivePrefs(); await breathe(); buildStreetRibbons(); await breathe(); buildMiniBase(); await breathe(); makeSideTraffic(); DRIVE.ready = true; }
+    try { await breathe(); if (!DRIVE.loading) DRIVE.loading = loadHKD('hk-drive.bin'); const H = await DRIVE.loading; await breathe(); buildDriveGraph(H); drivePrefs(); await breathe(); buildStreetRibbons(); await breathe(); if (TEX.land && TEX.land.image && TEX.land.image.getContext) { const t0 = performance.now(); paintLand(true); DRIVE.tPaint = performance.now() - t0; } await breathe(); buildMiniBase(); await breathe(); makeSideTraffic(); DRIVE.ready = true; }
     catch (err) { ctlHint.show(['Could not load the street map'], 5000); DRIVE.loading = null; return; }
   }
   /* start where you are looking, or in Central when looking at the whole island */
