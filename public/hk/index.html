@@ -68,9 +68,9 @@
   #more{position:absolute;right:0;bottom:calc(100% + 8px);display:none;flex-direction:column;gap:9px;min-width:240px;padding:11px 12px;background:rgba(9,20,28,.92);border:1px solid rgba(255,196,128,.32);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
   body.menu #more{display:flex} body.menu #ui{opacity:1;z-index:8} body.menu #hint{opacity:0}
   #more .mr{display:flex;gap:6px;align-items:center}
-  #more .mr button{flex:1;white-space:nowrap;padding:7px 10px}
+  #more .mr button{flex:1;white-space:nowrap;padding:7px 10px;touch-action:manipulation}   /* (two quick taps on Next must not make the phone zoom in) */
   #more label.mr{justify-content:space-between;gap:12px} #more label.mr input{flex:1;width:auto}
-  #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #mName.nx::before{content:"Next: ";color:#b9c6cf} #more #bNext{flex:0 0 auto}
+  #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #mName.nx{opacity:.55} #more #bNext{flex:0 0 auto}
   #bQ::before{content:"Detail: "}
   #tourS{position:fixed;z-index:7;left:50%;top:max(12px,env(safe-area-inset-top));transform:translate(-50%,-8px);max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;padding:9px 12px 9px 16px;border-radius:20px;
     border:1px solid rgba(255,196,128,.45);background:rgba(9,20,28,.86);color:#fff4df;font:inherit;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;touch-action:manipulation}
@@ -6875,8 +6875,7 @@ function cruiseMini() {
 }
 
 /* ═════════════ 9d. MUSIC: made as it plays ═════════════ */
-/* The music is two recorded songs, with music the page makes itself between them (further down: "the songs, and what is played between them").
-   First the page's own piece, which plays if the songs cannot be fetched, and whose instruments the in-between music uses. It is made as it plays (Web Audio): a bright pop song without words, 124 beats a minute, in D: a verse
+/* The music is recorded songs (further down: "the songs"). First the page's own piece, which plays only if the songs cannot be fetched. It is made as it plays (Web Audio): a bright pop song without words, 124 beats a minute, in D: a verse
    (eight bars), four bars that climb, and a chorus played twice, round and round after four bars of introduction. The plucked instruments (a guitar that
    strums the chords, a bass, and the one that carries the tune, an octave doubled) are not plain electronic tones but modelled strings: a burst of noise
    going round a delay as long as one wave of the note, losing its brightness each time round, as a plucked string does (`mKS`; each note is worked out once
@@ -6885,7 +6884,7 @@ function cruiseMini() {
    first touch (a browser lets no page make a sound before one; with a phone's silent switch on there is none at all); it stops while the page is hidden. `musicBar` writes one bar ahead of where the music has got to */
 const MUSIC = { on: false, ctx: null, n: null, ks: {}, t: 0, bar: 0, tm: 0, pulse: 0, seed: 20261116, pat: 0, vol: .6 };
 const mR = M => { M.seed = (M.seed * 16807) % 2147483647; return M.seed / 2147483647; };   /* (its own dice: the scene's are not disturbed, and a test hears the same piece twice) */
-const M_TR = 2, M_BPM = 124, mHz = (M, n) => 440 * Math.pow(2, (n + (M.tr ?? M_TR) - 69) / 12);   /* (written in C, played a tone higher; what is played between the songs, a minor third higher: `M.tr`) */
+const M_TR = 2, M_BPM = 124, mHz = n => 440 * Math.pow(2, (n + M_TR - 69) / 12);   /* (written in C, played a tone higher) */
 /* the chords: the bass note, and the four strings the guitar plays, low to high */
 const M_CH = { C: { b: 36, p: [48, 55, 60, 64] }, Em7: { b: 40, p: [52, 59, 62, 67] }, F: { b: 41, p: [53, 57, 60, 64] }, G: { b: 43, p: [55, 59, 62, 67] }, Am7: { b: 45, p: [57, 60, 64, 67] }, Dm7: { b: 38, p: [50, 57, 60, 65] } };
 /* verse, climb and chorus: a chord to each bar, and the tune as [eighth note it begins on, how many it lasts, the note]; `alt`: what the second chorus ends on, to lead back to the verse */
@@ -6907,12 +6906,12 @@ function musicBuild(M, ctx) {
   const dl = ctx.createDelay(1), fb = ctx.createGain(), dlp = ctx.createBiquadFilter(); dl.delayTime.value = 45 / M_BPM; fb.gain.value = .25; dlp.type = 'lowpass'; dlp.frequency.value = 2600; dl.connect(dlp); dlp.connect(fb); fb.connect(dl); dlp.connect(dry); dlp.connect(send);
   const nz = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 1.5), ctx.sampleRate), nd = nz.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = mR(M) * 2 - 1;
   const bus = (pan, room, echo) => { const g = ctx.createGain(); let o = g; if (pan && ctx.createStereoPanner) { o = ctx.createStereoPanner(); o.pan.value = pan; g.connect(o); } o.connect(dry); for (const [amt, to] of [[room, send], [echo, dl]]) if (amt) { const w = ctx.createGain(); w.gain.value = amt; o.connect(w); w.connect(to); } return g; };
-  M.ctx = ctx; M.ks = {}; M.n = { out, nz, dl, gtr: bus(-.4, .2), lead: bus(0, .3, .28), bell: bus(.4, .4, .25), bass: bus(0, 0), pad: bus(0, .5), drum: bus(0, .06), clap: bus(.12, .35), hat: bus(-.15, .05) };
+  M.ctx = ctx; M.ks = {}; M.n = { out, nz, gtr: bus(-.4, .2), lead: bus(0, .3, .28), bell: bus(.4, .4, .25), bass: bus(0, 0), pad: bus(0, .5), drum: bus(0, .06), clap: bus(.12, .35), hat: bus(-.15, .05) };
 }
 /* a plucked string at note n, worked out once: noise (dulled for a softer pluck, and with the notch that plucking part-way along the string makes) fills one wave's length, and then goes
    round and round, each sample the weighted mean of the two a wave back. The loop is a whole number of samples long, so the note comes out a shade flat or sharp: `rate` plays it back in tune */
-function mKS(M, n, kind) { const key = kind + (n + (M.tr ?? M_TR)); if (M.ks[key]) return M.ks[key];
-  const ctx = M.ctx, sr = ctx.sampleRate, f = mHz(M, n), K = M_KS[kind], N = Math.max(4, Math.floor(sr / f)), len = Math.floor(sr * K.dur), d = new Float32Array(len), ex = new Float32Array(N); let lp = 0, mean = 0, pk = 0;
+function mKS(M, n, kind) { const key = kind + n; if (M.ks[key]) return M.ks[key];
+  const ctx = M.ctx, sr = ctx.sampleRate, f = mHz(n), K = M_KS[kind], N = Math.max(4, Math.floor(sr / f)), len = Math.floor(sr * K.dur), d = new Float32Array(len), ex = new Float32Array(N); let lp = 0, mean = 0, pk = 0;
   for (let i = 0; i < N; i++) { lp += K.br * (mR(M) * 2 - 1 - lp); ex[i] = lp; } const pp = Math.max(1, Math.round(N * K.pick)); for (let i = 0; i < N; i++) { d[i] = ex[i] - .8 * ex[(i + N - pp) % N]; mean += d[i] / N; } for (let i = 0; i < N; i++) d[i] -= mean;
   const g = Math.pow(10, -3 * N / (sr * K.t60)); for (let i = N; i < len; i++) d[i] = g * ((1 - K.s) * d[i - N] + K.s * d[Math.max(0, i - N - 1)]);
   for (let i = 0; i < len; i++) if (Math.abs(d[i]) > pk) pk = Math.abs(d[i]); const fade = Math.floor(sr * .03); for (let i = 0; i < len; i++) d[i] = Math.tanh(d[i] / (pk || 1) * 2.5) * (i > len - fade ? (len - i) / fade : 1);   /* (the pluck's first spike is rounded off, so that the ringing after it is not small beside it) */
@@ -6924,11 +6923,11 @@ function mStrum(M, t, notes, vel, up, kind, dur) { const ns = up ? notes.slice(1
 const mOsc = (ctx, type, f, det) => { const o = ctx.createOscillator(); o.type = type; o.frequency.value = f; if (det) o.detune.value = det; return o; };
 /* the strings under it all: two slightly mistuned saw waves to a note behind a filter that opens through the bar; brighter in the chorus, with the top two notes doubled an octave up */
 function mPad(M, t, notes, dur, bright) { const ctx = M.ctx, voices = []; for (const n of notes.slice(1)) voices.push([n, -7, 1], [n, 6, 1]); if (bright) voices.push([notes[2] + 12, 4, .6], [notes[3] + 12, -3, .6]);
-  for (const [n, det, lv] of voices) { const o = mOsc(ctx, 'sawtooth', mHz(M, n), det), f = ctx.createBiquadFilter(), g = ctx.createGain(), lo = bright ? 900 : 600, hi = bright ? 2600 : 1500; f.type = 'lowpass'; f.Q.value = .4;
+  for (const [n, det, lv] of voices) { const o = mOsc(ctx, 'sawtooth', mHz(n), det), f = ctx.createBiquadFilter(), g = ctx.createGain(), lo = bright ? 900 : 600, hi = bright ? 2600 : 1500; f.type = 'lowpass'; f.Q.value = .4;
     f.frequency.setValueAtTime(lo, t); f.frequency.linearRampToValueAtTime(hi, t + dur * .6); f.frequency.linearRampToValueAtTime(lo, t + dur + .5);
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.02 * lv, t + .25); g.gain.setValueAtTime(.02 * lv, t + dur - .1); g.gain.linearRampToValueAtTime(0, t + dur + .5); o.connect(f); f.connect(g); g.connect(M.n.pad); o.start(t); o.stop(t + dur + .55); } }
 /* (a small bell: a pure tone with the two overtones a struck metal bar has, the higher ones gone sooner) */
-function mBell(M, t, n, vel) { const ctx = M.ctx, f = mHz(M, n); for (const [r, lv, d] of [[1, 1, 1.1], [2.76, .28, .5], [5.4, .1, .25]]) { const o = mOsc(ctx, 'sine', f * r), g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vel * lv, t + .003); g.gain.exponentialRampToValueAtTime(.0004, t + d); o.connect(g); g.connect(M.n.bell); o.start(t); o.stop(t + d + .02); } }
+function mBell(M, t, n, vel) { const ctx = M.ctx, f = mHz(n); for (const [r, lv, d] of [[1, 1, 1.1], [2.76, .28, .5], [5.4, .1, .25]]) { const o = mOsc(ctx, 'sine', f * r), g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vel * lv, t + .003); g.gain.exponentialRampToValueAtTime(.0004, t + d); o.connect(g); g.connect(M.n.bell); o.start(t); o.stop(t + d + .02); } }
 /* the drums, all of noise and falling tones: `type`/`f` the filter the noise goes through, `d` the seconds it lasts */
 function mNoise(M, t, dur, type, f, q) { const ctx = M.ctx, b = ctx.createBufferSource(), fl = ctx.createBiquadFilter(), g = ctx.createGain(); b.buffer = M.n.nz; b.loop = true; fl.type = type; fl.frequency.value = f; fl.Q.value = q || .7; b.connect(fl); fl.connect(g); b.start(t, mR(M) * 1.2); b.stop(t + dur + .02); return [g, fl]; }
 function mHat(M, t, vel, open) { const d = open ? .2 : .045, [g] = mNoise(M, t, d, 'highpass', 7200); g.gain.setValueAtTime(.06 * vel, t); g.gain.exponentialRampToValueAtTime(.0004, t + d); g.connect(M.n.hat); }
@@ -6944,7 +6943,7 @@ function mCrash(M, t, vel) { const [g] = mNoise(M, t, 1.4, 'highpass', 5200); g.
 function mRise(M, t, dur) { const [g, f] = mNoise(M, t, dur, 'bandpass', 900, 1.5); f.frequency.setValueAtTime(900, t); f.frequency.exponentialRampToValueAtTime(7000, t + dur); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.05, t + dur); g.gain.linearRampToValueAtTime(0, t + dur + .02); g.connect(M.n.clap); }
 /* one bar, beginning at t: four bars of introduction (the guitar alone, then the drums), then round and round: verse (8 bars), climb (4), chorus (8), chorus (8). `only` (a test's) lets one instrument be heard by itself */
 function musicBar(M, t) {
-  M.tr = M_TR; const p = M.pulse, b = 60 / M_BPM, e = b / 2, k = M.bar - 4, intro = k < 0, r = intro ? 0 : k % 28, si = intro ? 2 : r < 8 ? 0 : r < 12 ? 1 : 2, bi = intro ? k + 4 : !si ? r : si === 1 ? r - 8 : (r - 12) & 7, rep = r >= 20, S = M_SEC[si];
+  const p = M.pulse, b = 60 / M_BPM, e = b / 2, k = M.bar - 4, intro = k < 0, r = intro ? 0 : k % 28, si = intro ? 2 : r < 8 ? 0 : r < 12 ? 1 : 2, bi = intro ? k + 4 : !si ? r : si === 1 ? r - 8 : (r - 12) & 7, rep = r >= 20, S = M_SEC[si];
   if (!bi) M.pat = Math.floor(mR(M) * 2);
   const name = intro ? M_INTRO[bi] : rep && bi === 7 ? 'G' : S.ch[bi], ch = M_CH[name], dv = .4 + .3 * p, on = v => !M.only || M.only === v, T = s => t + s * e, last = !intro && bi === S.ch.length - 1;
   if (on('pad') && !intro) mPad(M, t, ch.p, 4 * b, si === 2);
@@ -6966,109 +6965,61 @@ function musicBar(M, t) {
       else if (last) { mSnare(M, T(7), dv * .5); mSnare(M, T(7.5), dv * .7); } } }
   M.t = t + 4 * b; M.bar++;
 }
-/* ---------- the songs, and what is played between them ----------
-   Two recordings (AAC, about 4 MB each; fetched only once the music is on, and played as they arrive). Both are in E flat at about 129 beats a minute, felt
-   in half time, their tunes mostly on the five-note scale: so what the page plays between them is in that key, at that speed and on that scale, over the
-   songs' own runs of chords, on the instruments above. As a song ends the strings come in under it (two bars); then eight bars with a tune (one of three,
-   in turn), a bar that leads in, and the next song begins so that its first full bar falls where the next bar would have. While the next song is still on
-   its way the eight bars come round again with the next tune. The music opens the same way (four bars at least). If no song can be fetched (two failures
-   running) the page's own piece above plays instead. `M.mode`: 'song', 'inter' (between songs) or 'old' (the page's own piece); `M.it`: where the
-   in-between music has got to */
-const M_SONGS = [{ name: '老友飲杯茶先啦', lang: 'zh-HK', file: 'lo-yau-yam-bui-cha.m4a', first: 1.26 }, { name: 'Harbor of a Million Tides', lang: 'en', file: 'harbor-of-a-million-tides.m4a', first: 1.32 }];   /* (first: the seconds to its first full bar) */
+/* ---------- the songs ----------
+   Five recordings (AAC, 3 to 5 MB each; nothing is fetched until the music is on), played one after another, round and round; a visit opens with the song
+   after the one the last visit opened with (`hk-song`). Each is fetched whole and handed to the player from memory: an iPhone plays a recording straight
+   from a server only if the server can send it in parts, and this site's does not. While one plays the next is fetched, so that it follows at once. If no
+   song can be fetched (two failures running) the page's own piece above plays instead. `M.mode`: 'song' or 'old' (the page's own piece); `M.si`: the song
+   whose turn it is; `M.cur`: the song the player holds */
+const M_SONGS = [{ name: '老友飲杯茶先啦', lang: 'zh-HK', file: 'lo-yau-yam-bui-cha.m4a' }, { name: 'Harbor of a Million Tides', lang: 'en', file: 'harbor-of-a-million-tides.m4a' }, { name: '預你一個位', lang: 'zh-HK', file: 'yu-nei-yat-go-wai.m4a' },
+  { name: 'Harbour Lights', lang: 'en', file: 'harbour-lights.m4a' }, { name: 'Neon Memories', lang: 'en', file: 'neon-memories.m4a' }];
+const M_SVOL = .6;   /* (how loud a recording is played) */
 const mSongURL = f => (/\/$|\.html?$/.test(location.pathname) ? new URL('music/' + f, location.href) : new URL('/hk/music/' + f, location.href)).href;
-/* (written in C like the piece above, played a minor third higher: E flat. `svol`: how loud a recording is played, to sit level with the page's own instruments) */
-const M_INT = { bpm: 129, tr: 3, svol: .6, lead: [[0, 2, 74], [2, 2, 76], [4, 4, 79]], body: [
-  { ch: ['Am7', 'Em7', 'F', 'C', 'Dm7', 'G', 'C', 'G'], mel: [[0, 3, 76], [3, 1, 74], [4, 2, 72], [6, 2, 69], [8, 3, 67], [11, 1, 69], [12, 4, 71], [16, 3, 69], [19, 1, 72], [20, 2, 74], [22, 2, 72], [24, 4, 76], [28, 2, 79], [30, 2, 76],
-    [32, 3, 74], [35, 1, 76], [36, 2, 74], [38, 2, 69], [40, 2, 71], [42, 2, 74], [44, 4, 79], [48, 1, 76], [49, 1, 79], [50, 2, 81], [52, 2, 79], [54, 2, 76], [56, 6, 74]] },
-  { ch: ['C', 'C', 'Em7', 'Em7', 'F', 'C', 'G', 'G'], mel: [[0, 2, 67], [2, 2, 72], [4, 4, 76], [8, 1, 74], [9, 1, 76], [10, 2, 79], [12, 4, 76], [16, 3, 76], [19, 1, 74], [20, 4, 71], [24, 2, 67], [26, 2, 71], [28, 2, 74], [30, 2, 76],
-    [32, 3, 81], [35, 1, 79], [36, 4, 72], [40, 2, 76], [42, 2, 79], [44, 4, 84], [48, 3, 83], [51, 1, 81], [52, 2, 79], [54, 2, 74], [56, 6, 79]] },
-  { ch: ['Am7', 'Am7', 'G', 'Am7', 'Dm7', 'Dm7', 'G', 'G'], mel: [[0, 1, 69], [1, 1, 72], [2, 6, 76], [8, 1, 74], [9, 1, 72], [10, 6, 69], [16, 1, 71], [17, 1, 74], [18, 4, 79], [22, 2, 74], [24, 3, 76], [27, 1, 72], [28, 4, 69],
-    [32, 2, 74], [34, 2, 69], [36, 2, 74], [38, 2, 76], [40, 4, 81], [44, 2, 79], [46, 2, 76], [48, 3, 74], [51, 1, 76], [52, 4, 79], [56, 2, 81], [58, 4, 79]] }] };
-/* one bar of it, beginning at t. The drums are the songs' own kind: felt at half the speed, the clap on the third beat */
-function interBar(M, t) {
-  M.tr = M_INT.tr; const I = M.it, b = 60 / M_INT.bpm, e = b / 2, T = s => t + s * e, dv = .34 + .22 * M.pulse, on = v => !M.only || M.only === v;
-  const tune = (mel, bi, bell) => { if (on('lead')) for (const [s, n, note] of mel) if (s >> 3 === bi) { const d = n >= 3 ? 0 : n * e * 1.05, v = .85 + .15 * mR(M); mPl(M, T(s & 7), note, 'lead', .4 * v, M.n.lead, d); mPl(M, T(s & 7), note - 12, 'lead', .19 * v, M.n.lead, d); if (bell || n >= 4) mBell(M, T(s & 7), note, .08 * v); } };
-  if (I.stage === 'pre') {   /* (the strings alone, under the end of the song) */
-    if (on('pad')) mPad(M, t, M_CH.C.p, 4 * b, false);
-    if (I.k === I.pre - 1 && on('drum')) for (const s of [4, 6, 7]) mHat(M, T(s), dv * .7);
-    if (++I.k >= I.pre) { I.stage = 'body'; I.k = 0; }
-  } else if (I.stage === 'body') {
-    const S = M_INT.body[I.mel % M_INT.body.length], bi = I.k, ch = M_CH[S.ch[bi]], full = bi >= 4 || I.n > 0, quiet = !I.n && bi < 2;
-    if (on('pad')) mPad(M, t, ch.p, 4 * b, full);
-    if (on('gtr')) { mStrum(M, t, ch.p, .16, false, 'gtr', 3 * e); const O = [0, 0, 1, 2, 3, 2, 1, 2]; for (let s = 2; s < 8; s++) mPl(M, T(s), ch.p[O[s]], 'gtr', s & 1 ? .1 : .13, M.n.gtr, 2 * e); }
-    if (on('bass') && !quiet) { const bv = .17 * (.8 + .2 * M.pulse); for (const [s, d, up] of [[0, 3, 0], [4, 1.9, 0], [6, 1.8, 7]]) mPl(M, T(s), ch.b + up, 'bass', bv * (s ? .85 : 1), M.n.bass, d * e); }
-    tune(S.mel, bi, full);
-    if (on('drum')) { for (let s = 0; s < 8; s++) mHat(M, T(s), dv * (s & 1 ? .45 : .9));
-      if (!quiet) { for (const s of bi & 1 ? [0, 5, 6] : [0, 6]) mKick(M, T(s), dv * (s ? .7 : 1)); mClap(M, T(4), dv * .8); if (M.pulse > .5) for (let s = 0; s < 16; s++) mShk(M, t + s * e / 2, dv * (s & 3 ? .5 : .9)); } }
-    /* (the end of the eight bars, or of the first four when the music opens: on to the song if it has come, else round again) */
-    if (++I.k >= 8 || (I.k === 4 && I.min <= 4 && !I.n)) { if (I.ready && I.ready()) I.stage = 'lead'; else if (I.k >= 8) { I.k = 0; I.n++; I.mel++; } }
-  } else if (I.stage === 'lead') {   /* (the bar that leads in: the chord a song opens from, left ringing, the drums gone by its middle) */
-    const ch = M_CH.G; if (on('pad')) mPad(M, t, ch.p, 4 * b, true);
-    if (on('gtr')) { mStrum(M, t, ch.p, .18, false, 'gtr'); mStrum(M, T(4), ch.p, .12, true, 'gtr'); }
-    if (on('bass')) mPl(M, t, ch.b, 'bass', .17, M.n.bass, 6 * e);
-    tune(M_INT.lead, 0, true);
-    if (on('drum')) { mKick(M, t, dv); for (const s of [0, 1, 2, 3, 4]) mHat(M, T(s), dv * (s & 1 ? .45 : .9)); mClap(M, T(4), dv * .6); }
-    I.stage = 'hand'; I.at = t + 4 * b;
-  }
-  M.t = t + 4 * b;
-}
-/* (begin the in-between music: `pre` bars of strings first, `min` bars of tune at least) */
-function mInter(M, pre, min) { const c = M.ctx; M.it = { stage: pre ? 'pre' : 'body', k: 0, pre, min, n: 0, mel: M.melN = (M.melN || 0) + 1, ready: () => !M.locked && !M.hold && M.mode !== 'song' && M.cur === M.si && M.el.readyState >= 3 && !M.el.error }; M.t = c.currentTime + .12; M.n.dl.delayTime.setValueAtTime(45 / M_INT.bpm, c.currentTime); }
-function mShow(M) { const r = document.getElementById('mNow'), s = M_SONGS[M.si]; r.hidden = !(M.on && M.el && M.mode !== 'old'); if (!s) return; const nm = document.getElementById('mName'); nm.textContent = s.name; nm.lang = s.lang; nm.classList.toggle('nx', !(M.mode === 'song' && M.el && !M.el.paused));
+/* (the row in More: the song's name, dim until it is playing) */
+function mShow(M) { const r = document.getElementById('mNow'), s = M_SONGS[M.si]; r.hidden = !(M.on && M.el && M.mode !== 'old'); if (!s) return; const nm = document.getElementById('mName'); nm.textContent = s.name; nm.lang = s.lang; nm.classList.toggle('nx', !(M.cur === M.si && !M.el.paused));
   try { if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: s.name }); } catch (e) { /* not on this browser */ } }
-/* (the whole file is fetched and handed to the player in one piece, kept for the next time round: an iPhone plays a recording straight from a server only
-   if the server can send it in parts, and this site's does not) */
-function mLoad(M, i) { const el = M.el, s = M_SONGS[i], k = M.lk = (M.lk || 0) + 1; M.si = i; mShow(M); const set = () => { if (k !== M.lk) return; el.src = s.url; el.load(); M.cur = i; };   /* (M.cur: the song the player holds) */
-  if (M.cur === i) { try { el.pause(); if (el.currentTime > .05) el.currentTime = 0; } catch (e) { /* not seekable */ } return; }
-  if (M.cur != null) try { el.pause(); } catch (e) { /* nothing playing */ }
-  if (s.url) { set(); return; }
-  fetch(mSongURL(s.file)).then(r => { if (!r.ok) throw new Error('no file'); return r.arrayBuffer(); }).then(b => { s.url = URL.createObjectURL(new Blob([b], { type: 'audio/mp4' })); set(); }).catch(() => { if (k === M.lk) mSongFail(M); }); }
-/* (a moment of silence, as a recording: what the first touch plays, see mUnlock) */
+/* (a song's file, whole, as an address the player can take) */
+function mFetch(s) { return s.p || (s.p = fetch(mSongURL(s.file)).then(r => { if (!r.ok) throw new Error('no file'); return r.arrayBuffer(); }).then(b => { s.url = URL.createObjectURL(new Blob([b], { type: 'audio/mp4' })); }).catch(e => { s.p = null; throw e; })); }
+/* (a moment of silence, as a recording: a phone lets a recording begin only from a touch, so the touch that puts the music on plays this; after that the page may start the songs itself) */
 function mHush() { const n = 2400, b = new Uint8Array(44 + n * 2), d = new DataView(b.buffer), w = (o, t) => { for (let i = 0; i < t.length; i++) b[o + i] = t.charCodeAt(i); }; w(0, 'RIFF'); d.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true); d.setUint32(24, 24000, true); d.setUint32(28, 48000, true); d.setUint16(32, 2, true); d.setUint16(34, 16, true); w(36, 'data'); d.setUint32(40, n * 2, true); return URL.createObjectURL(new Blob([b], { type: 'audio/wav' })); }
-/* (a phone lets a recording begin only from a touch: so on the touch that puts the music on the player plays a moment of silence, or the song, unheard, if it has come; after that the page may start it itself) */
-function mUnlock(M) { const el = M.el; M.locked = false; if (!el.getAttribute('src')) el.src = mHush(); try { const p = el.play(); if (p && p.then) p.then(() => { if (M.mode !== 'song') el.pause(); }, e => { if (e && e.name === 'NotAllowedError') M.locked = true; }); } catch (e) { /* no sound */ } }
+/* (start, or go on with, the song the player holds: not while the music is off or the page hidden) */
+function mGo(M) { const el = M.el; if (!M.on || document.hidden || M.cur !== M.si) return; try { const p = el.play(); if (p && p.catch) p.catch(e => { if (e && (e.name === 'NotAllowedError' || e.name === 'AbortError')) return; mSongFail(M); }); } catch (e) { mSongFail(M); } }
+/* song i's turn: fetched if it is not here yet, then played from its beginning; the one after it is fetched meanwhile, and those further off are let go */
+function mPlay(M, i) { const el = M.el, c = M.ctx, s = M_SONGS[i], n = M_SONGS.length, k = M.lk = (M.lk || 0) + 1; clearTimeout(M.goT); M.goT = 0; M.si = i; try { if (M.cur != null) el.pause(); } catch (e) { /* nothing playing */ } mShow(M);
+  mFetch(s).then(() => { if (k !== M.lk || M.mode !== 'song') return; const nx = (i + 1) % n;
+    M_SONGS.forEach((o, j) => { if (j !== i && j !== nx && o.url) { URL.revokeObjectURL(o.url); o.url = o.p = null; } });
+    if (M.cur !== i) { el.src = s.url; el.load(); M.cur = i; } else try { el.currentTime = 0; } catch (e) { /* not seekable */ }
+    const g = M.n.sg.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(M_SVOL, c.currentTime);
+    try { localStorage.setItem('hk-song', String(nx)); } catch (e) { /* storage blocked */ }
+    mGo(M); mShow(M); if (nx !== i) mFetch(M_SONGS[nx]).catch(() => { /* tried again when its turn comes */ }); }, () => { if (k === M.lk) mSongFail(M); }); }
+/* (a song that cannot be fetched or played: the next is tried; after two failures running, the page's own piece) */
+function mSongFail(M) { if (M.mode !== 'song' || !M.el) return; const c = M.ctx; M.fail = (M.fail || 0) + 1;
+  if (M.fail >= 2) { M.mode = 'old'; M.lk++; clearTimeout(M.goT); M.goT = 0; M.bar = 0; M.t = c.currentTime + .1; try { M.el.pause(); } catch (e) { /* nothing playing */ } mShow(M); return; }
+  mPlay(M, (M.si + 1) % M_SONGS.length); }
+/* (the Next button: the song fades out and the one after it begins) */
+function mNext(M) { const c = M.ctx; if (!c || !M.el || M.mode !== 'song') return; const nx = (M.si + 1) % M_SONGS.length, now = c.currentTime, g = M.n.sg.gain; g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + .35);
+  M.lk++; clearTimeout(M.goT); M.si = nx; mShow(M); M.goT = setTimeout(() => mPlay(M, nx), 380); }
 function mSongs(M) { const c = M.ctx, n = M.n; M.mode = 'old';
   try { const el = new Audio(); el.preload = 'auto'; el.setAttribute('playsinline', ''); n.sg = c.createGain(); n.sg.gain.value = 0; n.sout = c.createGain(); n.sout.gain.value = 0; c.createMediaElementSource(el).connect(n.sg); n.sg.connect(n.sout); n.sout.connect(c.destination); M.el = el;
-    el.addEventListener('ended', () => mEnded(M)); el.addEventListener('error', () => mSongFail(M)); el.addEventListener('playing', () => { if (M.mode === 'song') M.fail = 0; mShow(M); }); el.addEventListener('pause', () => mShow(M));
+    /* (a song has ended: a short pause, then the next) */
+    el.addEventListener('ended', () => { mShow(M); if (M.mode === 'song' && M.cur === M.si && !M.goT) M.goT = setTimeout(() => mPlay(M, (M.si + 1) % M_SONGS.length), 900); });
+    el.addEventListener('error', () => { if (M.cur === M.si) mSongFail(M); }); el.addEventListener('playing', () => { if (M.cur === M.si) M.fail = 0; mShow(M); }); el.addEventListener('pause', () => mShow(M));
     let i = 0; try { i = (+localStorage.getItem('hk-song') || 0) % M_SONGS.length; } catch (e) { /* storage blocked */ }
-    M.mode = 'inter'; M.si = i; mUnlock(M); mInter(M, 0, 4); mLoad(M, i); } catch (e) { M.mode = 'old'; M.el = null; } }
-/* (the song begins: timed so that its first full bar falls on the bar line after the bar that led in) */
-function mSongGo(M) { const I = M.it, c = M.ctx, el = M.el; clearTimeout(M.goT); M.goT = 0; if (!I || I.stage !== 'hand') return; M.it = null; M.mode = 'song'; M.fo = false;
-  try { if (el.currentTime > .05) el.currentTime = 0; } catch (e) { /* not seekable yet */ }
-  const g = n => n.gain; g(M.n.sg).cancelScheduledValues(c.currentTime); g(M.n.sg).setValueAtTime(M_INT.svol, c.currentTime);
-  try { const p = el.play(); if (p && p.catch) p.catch(e => { if (e && e.name === 'NotAllowedError') { M.locked = true; M.mode = 'inter'; mInter(M, 0, 4); } else if (!e || e.name !== 'AbortError') mSongFail(M); }); } catch (e) { mSongFail(M); }
-  mShow(M); try { localStorage.setItem('hk-song', String((M.si + 1) % M_SONGS.length)); } catch (e) { /* storage blocked */ } }
-function mEnded(M) { if (M.mode !== 'song') return; const c = M.ctx; M.mode = 'inter'; M.fo = false; M.n.sg.gain.cancelScheduledValues(c.currentTime); M.n.sg.gain.setValueAtTime(0, c.currentTime); if (!M.it) mInter(M, 0, 8); mLoad(M, (M.si + 1) % M_SONGS.length); }
-/* (a song that cannot be fetched or played: the other is tried; after two failures running, the page's own piece) */
-function mSongFail(M) { if (M.mode === 'old' || !M.el) return; const c = M.ctx; M.fail = (M.fail || 0) + 1; clearTimeout(M.goT); M.goT = 0;
-  if (M.fail >= 2) { M.mode = 'old'; M.it = null; M.bar = 0; M.t = Math.max(M.t, c.currentTime + .1); M.n.dl.delayTime.setValueAtTime(45 / M_BPM, c.currentTime); try { M.el.pause(); } catch (e) { /* nothing playing */ } mShow(M); return; }
-  M.mode = 'inter'; if (!M.it || M.it.stage === 'hand') mInter(M, 0, 8); mLoad(M, (M.si + 1) % M_SONGS.length); }
-/* (the Next song button: the song fades, four bars or more of the in-between music, then the other song) */
-function mNext(M) { const c = M.ctx; if (!c || !M.el || M.mode === 'old' || c.state !== 'running') return; const nx = (M.si + 1) % M_SONGS.length, now = c.currentTime; clearTimeout(M.goT); M.goT = 0;
-  if (M.mode === 'song') { const g = M.n.sg.gain; g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + .5); M.mode = 'inter'; M.it = null; mInter(M, 0, 4); M.hold = true; setTimeout(() => { M.hold = false; if (M.mode !== 'song') mLoad(M, nx); }, 520); M.si = nx; mShow(M); }
-  else { if (!M.it || M.it.stage === 'hand') mInter(M, 0, 4); mLoad(M, nx); } }
-function musicTick() { const M = MUSIC, c = M.ctx; if (!c || c.state !== 'running') return; M.pulse = lerp(M.pulse, DRIVE.on && !DRIVE.garage ? 1 : 0, .5); const now = c.currentTime;
-  if (M.mode === 'old') { if (M.t < now) M.t = now + .1; while (M.t < now + 1.2) musicBar(M, M.t); return; }
-  const el = M.el;
-  if (M.mode === 'song') { const rem = el.duration - el.currentTime;
-    if (el.ended || rem <= .03) mEnded(M);
-    else { if (!M.it && rem < 480 / M_INT.bpm + .3) mInter(M, 2, 8);   /* (two bars from its end: the strings come in) */
-      if (!M.fo && rem < 1.6) { M.fo = true; const g = M.n.sg.gain; g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + Math.max(.2, rem)); } } }
-  const I = M.it; if (!I) return;
-  if (I.stage !== 'hand') { if (M.t < now) M.t = now + .1; while (M.t < now + 1.2 && I.stage !== 'hand') interBar(M, M.t); }
-  if (I.stage === 'hand' && !M.goT) { const w = I.at - M_SONGS[M.si].first - now; if (w < .6) M.goT = setTimeout(() => mSongGo(M), Math.max(0, w * 1000)); } }
+    M.mode = 'song'; el.src = mHush(); try { const p = el.play(); if (p && p.catch) p.catch(() => { /* the next touch starts the song */ }); } catch (e) { /* no sound */ }
+    mPlay(M, i); } catch (e) { M.mode = 'old'; M.el = null; } }
+function musicTick() { const M = MUSIC, c = M.ctx; if (!c || c.state !== 'running') return; M.pulse = lerp(M.pulse, DRIVE.on && !DRIVE.garage ? 1 : 0, .5); if (M.mode !== 'old') return; if (M.t < c.currentTime) M.t = c.currentTime + .1; while (M.t < c.currentTime + 1.2) musicBar(M, M.t); }
 function musicStart() { const M = MUSIC; if (!M.on) return; try { if (!M.ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; musicBuild(M, new AC()); M.t = M.ctx.currentTime + .15; mSongs(M); M.tm = setInterval(musicTick, 250); }
     const c = M.ctx; if (c.state !== 'running') c.resume(); for (const [n, v] of [[M.n.out, M.vol], [M.n.sout, 1]]) if (n) { const g = n.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(v, c.currentTime + (n === M.n.out ? 3 : .8)); }
-    if (M.el) { if (M.locked) mUnlock(M); if (M.mode === 'song' && M.el.paused) { const p = M.el.play(); if (p && p.catch) p.catch(() => { /* the next touch tries again */ }); } } mShow(M); } catch (e) { /* no sound on this device */ } }
-function musicStop() { const M = MUSIC, c = M.ctx; if (!c) return; try { for (const n of [M.n.out, M.n.sout]) if (n) { const g = n.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(0, c.currentTime + .6); } clearTimeout(M.goT); M.goT = 0;
-    setTimeout(() => { if (!M.on || document.hidden) { c.suspend(); if (M.el && M.mode === 'song') M.el.pause(); } }, 750); mShow(M); } catch (e) { /* no sound */ } }
+    if (M.el && M.mode === 'song' && M.el.paused && !M.el.ended) mGo(M); mShow(M); } catch (e) { /* no sound on this device */ } }
+function musicStop() { const M = MUSIC, c = M.ctx; if (!c) return; try { for (const n of [M.n.out, M.n.sout]) if (n) { const g = n.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(0, c.currentTime + .6); }
+    setTimeout(() => { if (!M.on || document.hidden) { c.suspend(); if (M.el && M.mode === 'song' && M.cur === M.si) M.el.pause(); } }, 750); mShow(M); } catch (e) { /* no sound */ } }
 function initMusic() {
   const M = MUSIC, b = document.getElementById('bMusic'); try { M.on = localStorage.getItem('hk-music') === '1'; } catch (e) { /* storage blocked */ }
   const show = () => { b.classList.toggle('on', M.on); b.setAttribute('aria-pressed', M.on ? 'true' : 'false'); b.textContent = M.on ? 'Music on' : 'Music off'; mShow(M); }; show();
   b.onclick = () => { M.on = !M.on; try { localStorage.setItem('hk-music', M.on ? '1' : '0'); } catch (e) { /* storage blocked */ } show(); M.on ? musicStart() : musicStop(); show(); };
   document.getElementById('bNext').onclick = () => mNext(M);
   /* (a phone's Safari lets sound begin when a finger is lifted, on a click or a key, not when the finger goes down; the same touches start it again after a call has stopped it) */
-  const touch = () => { if (M.on && !document.hidden && (!M.ctx || M.ctx.state !== 'running' || M.locked || (M.mode === 'song' && M.el && M.el.paused))) musicStart(); }; for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, touch, true);
+  const touch = () => { if (M.on && !document.hidden && (!M.ctx || M.ctx.state !== 'running' || (M.mode === 'song' && M.el && M.cur === M.si && M.el.paused && !M.el.ended))) musicStart(); }; for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, touch, true);
   document.addEventListener('visibilitychange', () => { if (!M.ctx) return; if (document.hidden) musicStop(); else if (M.on) musicStart(); });
 }
 /* (for a check from outside: the piece written into a buffer from bar `bar0` on, not played, all of it or `only` one instrument (`nbars`: that many bars and no more, at full loudness from the start, so that a long stretch can be made in pieces and joined), and what it measures: how loud each second is, and the loudest sample) */
@@ -7261,7 +7212,7 @@ async function boot() {
   hooks.push(() => { DYN.uTraffic.value = ST.traffic * Q.traffic; DYN.uPx.value = 2 * Math.tan(camera.fov * RAD / 2) / renderer.getDrawingBufferSize(_sz).y; });
   requestAnimationFrame(t => { lastT = t; loop(t); bootDone(); }); setTimeout(bootDone, 1500);   /* (the screen lifts once the first picture is drawn; the timer is for a tab in the background) */
 }
-window.__hk = { CRUISE, MUSIC, musicTest, musicFns: { musicBuild, musicBar, interBar, mNext }, M_SONGS, M_INT, SFX, TA, NT, NT_KINDS, sfxFns: { sfxDrive, sfxOne }, RIDE, busPlanTest: async (ln, from) => { if (!DRIVE.on || !DRIVE.ready || !DRIVE.car) return null; const keep = DRIVE.bus, B = DRIVE.bus = { ln, from, li: 0, legs: null, wait: 0, at: from, hudT: 0, shown: '' }, s0 = ln.stops[from]; let ok = false; try { DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); ok = await busPlan(B); } catch (e) { B.err = String(e && e.message || e); } railOff(); DRIVE.bus = keep; return { ok, legs: B.legs ? B.legs.map(l => l.stop) : null, brk: B.brk || null, err: B.err || null }; }, sd: (x, z) => sdAt(x, z), cruisePath: () => cruisePath(),
+window.__hk = { CRUISE, MUSIC, musicTest, musicFns: { mPlay, mNext }, M_SONGS, SFX, TA, NT, NT_KINDS, sfxFns: { sfxDrive, sfxOne }, RIDE, busPlanTest: async (ln, from) => { if (!DRIVE.on || !DRIVE.ready || !DRIVE.car) return null; const keep = DRIVE.bus, B = DRIVE.bus = { ln, from, li: 0, legs: null, wait: 0, at: from, hudT: 0, shown: '' }, s0 = ln.stops[from]; let ok = false; try { DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); ok = await busPlan(B); } catch (e) { B.err = String(e && e.message || e); } railOff(); DRIVE.bus = keep; return { ok, legs: B.legs ? B.legs.map(l => l.stop) : null, brk: B.brk || null, err: B.err || null }; }, sd: (x, z) => sdAt(x, z), cruisePath: () => cruisePath(),
   THREE, TRAMS, TOD, TOUR, LABELS, HAND, GOVX, setTime, startTour, stopTour, viewHash, flyTo, scene, camera, renderer, cam, U, ST, L, ROADS, DAMS, LAKES, LL, SH, STATS, BI, FA, G, SITES, PATHS, CITY, get GEO() { return GEO; },
   get terr() { return terr; }, QUALS, resize, get composer() { return composer; }, get scenePass() { return scenePass; }, NEAR, hooks, hAt: (x, z) => hAt(x, z), pick: (x, y) => pickGround(x, y), GS, FOCUS, DRIVE, keys, HIT, PROPS, TRAFS, B3D, dPlan, navStart, navRoute, navPlaces, dPaths, get TRAF() { return TRAF; }, trafAt, goPreset, setLight, setQuality,
   pose(o) { userInput(); Object.assign(cam, o); cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0; placeCamera(0); },
