@@ -43,16 +43,93 @@
       }
       blank.textContent = quiz.dataset.answer; blank.classList.add('filled')
       why.hidden = false
+      // the quiz done, the road's next stop opens
+      const opens = d.querySelector('.opens')
+      if (opens) { opens.classList.add('opened'); opens.querySelector('.was').hidden = true; opens.querySelector('.now').hidden = false }
     })
   }
-  // A distinction's card: under In the books, one word's passages at a time, as in the app.
-  const pick = d.querySelector('.pick')
-  if (pick) {
-    const words = [...pick.children], groups = [...pick.parentNode.querySelectorAll('.for')]
-    const choose = (i) => { words.forEach((b, n) => b.setAttribute('aria-pressed', String(n === i))); groups.forEach((g, n) => { g.hidden = n !== i }) }
-    for (const g of groups) g.querySelector('.for-word').hidden = true
-    pick.hidden = false; choose(0)
-    pick.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) choose(words.indexOf(b)) })
+  // The app's page. Its question: two close words, one line, and which it is.
+  const slip = d.querySelector('.slip')
+  if (slip) {
+    const two = slip.querySelector('.two'), told = slip.querySelector('.told')
+    slip.querySelector('.unscripted').hidden = true; two.hidden = false
+    two.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b || b.hasAttribute('aria-disabled')) return
+      for (const x of two.children) {
+        const fits = x.textContent === slip.dataset.answer
+        x.setAttribute('aria-disabled', 'true')
+        x.classList.add(fits ? 'fits' : x === b ? 'miss' : 'out')
+        if (fits || x === b) x.insertAdjacentHTML('beforeend', `<span class="sr">: ${fits ? 'fits' : 'does not fit'}</span>`)
+      }
+      told.querySelector(b.textContent.startsWith(slip.dataset.answer) ? '.wrong' : '.right').hidden = true
+      told.hidden = false
+      told.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    })
+    // its own road: a stop lights at each step reached
+    const steps = d.querySelector('.steps'), acts = [...d.querySelectorAll('.act[id]')]
+    if (steps && 'IntersectionObserver' in window) {
+      steps.hidden = false
+      const io = new IntersectionObserver((seen) => {
+        for (const e of seen) if (e.isIntersecting) [...steps.children].forEach((x, n) => x.classList.toggle('on', n <= acts.indexOf(e.target)))
+      }, { rootMargin: '-45% 0px -45% 0px' })
+      acts.forEach((a) => io.observe(a))
+    }
+    // each step comes up as it is reached
+    if ('IntersectionObserver' in window) {
+      const all = [...d.querySelectorAll('.act')], seen = (a) => a.classList.add('seen')
+      seen(all[0]); d.querySelector('.lesson').classList.add('live')
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { seen(e.target); io.unobserve(e.target) } }), { rootMargin: '0px 0px -12% 0px' })
+      all.slice(1).forEach((a) => io.observe(a))
+      addEventListener('beforeprint', () => all.forEach(seen))
+    }
+    // tomorrow's date on the lock screen
+    const day = d.querySelector('[data-tomorrow]')
+    if (day) day.textContent = new Date(Date.now() + 864e5).toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' })
+    // the field: the subjects to choose from, and a word's note, which comes up from the bottom
+    const topics = d.querySelector('.topics'), subjects = d.querySelector('.subjects'), note = d.getElementById('field-sheet')
+    const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
+    const got = new Map()
+    const subject = (id) => got.get(id) ?? got.set(id, fetch(`/nicety/words/${id}.json`).then((r) => r.ok ? r.json() : Promise.reject(new Error(r.status)))).get(id)
+    // a subject opens on its first three topics; the rest wait behind a button
+    const fold = () => {
+      const heads = [...topics.querySelectorAll('h3:not(.sr)')], rest = heads.slice(3).flatMap((h) => [h, h.nextElementSibling])
+      if (rest.length < 4) return
+      rest.forEach((x) => { x.hidden = true })
+      const b = d.createElement('button')
+      b.type = 'button'; b.className = 'more-topics'; b.textContent = `${rest.length / 2} more topics`
+      b.addEventListener('click', () => { rest.forEach((x) => { x.hidden = false }); b.remove(); rest[1].querySelector('a').focus({ preventScroll: true }) })
+      topics.append(b)
+    }
+    fold()
+    subjects.hidden = false
+    subjects.addEventListener('click', async (e) => {
+      const b = e.target.closest('button'); if (!b || b.getAttribute('aria-pressed') === 'true') return
+      for (const x of subjects.children) x.setAttribute('aria-pressed', String(x === b))
+      topics.classList.add('wait')
+      try {
+        const s = await subject(b.dataset.subject)
+        if (b.getAttribute('aria-pressed') !== 'true') return
+        topics.dataset.subject = b.dataset.subject
+        topics.innerHTML = `<h3 class="sr">${esc(s.name)}</h3>` + s.topics.map((t) => `<h3>${esc(t.name)}</h3><p class="field">${t.words.map((w) => `<a class="b${w.b}" href="${w.href}">${esc(w.word)}</a>`).join(' ')}</p>`).join('')
+        fold()
+      } catch { got.delete(b.dataset.subject) }
+      topics.classList.remove('wait')
+    })
+    if ('popover' in note) topics.addEventListener('click', async (e) => {
+      const a = e.target.closest('a'); if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
+      e.preventDefault()
+      try {
+        const s = await subject(topics.dataset.subject), href = a.getAttribute('href')
+        // a word with two senses stands under two topics: take the note from the topic it was tapped in
+        const topic = a.parentElement.previousElementSibling.textContent
+        const w = s.topics.find((t) => t.name === topic).words.find((x) => x.word === a.textContent && x.href === href)
+        note.setAttribute('aria-label', `The word: ${w.word}`)
+        note.innerHTML = `<p class="headword"><dfn>${esc(w.word)}</dfn>${w.pron ? ` <span class="pron">/${esc(w.pron)}/</span>` : ''}</p>${w.pos ? `<p class="pos">${esc(w.pos)}</p>` : ''}<p class="gloss">${w.meaning}</p>`
+          + (w.line ? `<blockquote class="line">${w.line}</blockquote>` : '') + `<p class="of">${esc(w.book)}</p>`
+          + `<p class="sheet-ways"><a href="${href}">Read the passage</a><button type="button" popovertarget="field-sheet" popovertargetaction="hide">Close</button></p>`
+        note.showPopover()
+      } catch { location.href = a.href }
+    })
   }
   const next = d.querySelector('a[rel=next]'), prev = d.querySelector('a[rel=prev]')
   // The taught word's sheet: closed by its own link to the note; where a browser has no such sheets, the word goes
@@ -62,13 +139,18 @@
     if (!('popover' in sheet)) d.querySelectorAll('mark button').forEach((b) => b.addEventListener('click', () => d.getElementById('word-h').scrollIntoView()))
     else sheet.querySelector('a').addEventListener('click', () => sheet.hidePopover())
   }
-  // The leaf leaves the way it is turned; the page arriving does its half in its own head.
+  // Leaving a page: a leaf goes the way it is turned, and a Book taken down is the one cover drawn apart, so that
+  // it grows into its own page. The page arriving does its half in its own head.
   addEventListener('pageswap', (e) => {
     const to = e.viewTransition && e.activation?.entry?.url
     if (!to) return
-    if (next && next.href === to) e.viewTransition.types.add('onward')
-    else if (prev && prev.href === to) e.viewTransition.types.add('back')
+    if (next && next.href === to) return e.viewTransition.types.add('onward')
+    if (prev && prev.href === to) return e.viewTransition.types.add('back')
+    for (const i of d.querySelectorAll('a.bk img')) i.style.viewTransitionName = ''
+    const cover = [...d.querySelectorAll('a.bk img')].find((i) => i.closest('a').href === to && i.offsetParent)
+    if (cover) cover.style.viewTransitionName = 'cover'
   })
+  addEventListener('pageshow', () => d.querySelectorAll('a.bk img[style]').forEach((i) => { i.style.viewTransitionName = '' }))
   // A swipe turns the leaf, as the arrow keys do: sideways, quick, and not while choosing text.
   if (next || prev) {
     let from = null

@@ -150,8 +150,7 @@ body.world { background: var(--hall); color: var(--on); }
 .sheet {
   width: calc(100% - 0.75rem); max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 2rem clamp(1rem, 5vw, 2.5rem);
   color: var(--ink); border-radius: 1rem; box-shadow: 0 1.6rem 2.6rem -1.6rem rgb(0 0 0 / 0.45), 0 0 0 1px rgb(0 0 0 / 0.05);
-  /* the paper's grain */
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .13 0 0 0 0 .06 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E") var(--paper);
+  background: var(--paper);
 }
 .sheet .pill { background: var(--accent); color: var(--paper); }
 
@@ -306,7 +305,7 @@ details[open] > summary::after { content: "\2212"; }
 .end p a { font: 400 1rem/1.5 var(--sans); color: var(--on); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 
 /* ---- a writer */
-.writer, .app { max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 1.5rem var(--side) 2rem; }
+.writer { max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 1.5rem var(--side) 2rem; }
 .writer header { text-align: center; }
 .frame.large { width: clamp(10.5rem, 42vw, 14.5rem); margin: 0 auto 1.75rem; padding: 0.4rem; border-width: 0.4rem; }
 .writer h1 { margin: 0; font: 400 clamp(2.25rem, 7.5vw, 3.25rem)/1.1 var(--display); text-wrap: balance; }
@@ -323,65 +322,73 @@ details[open] > summary::after { content: "\2212"; }
 .their .meta { display: block; margin-top: 0.15rem; font: 400 0.9375rem/1.5 var(--sans); color: var(--faint); }
 .their p { margin: 0.35rem 0 0; font-size: 1.0625rem; color: var(--soft); }
 
-/* ---- the app */
-.app-head { display: flex; align-items: center; gap: 1.5rem; }
-.app-head img { width: 6.5rem; height: 6.5rem; border-radius: 22.5%; box-shadow: 0 0.8rem 1.4rem -0.6rem rgb(var(--shade) / 0.55); }
-.app-head h1 { margin: 0; font: 400 clamp(3rem, 10vw, 4.25rem)/1 var(--poster); letter-spacing: -0.015em; }
-.sub { margin: 0.35rem 0 0; font: 400 1.0625rem/1.5 var(--sans); color: var(--soft); }
-.app > .lede { margin-top: 2rem; max-width: none; font-size: 1.375rem; color: var(--ink); }
-.store { margin: 1.25rem 0 0; font: 400 1rem/1.5 var(--sans); color: var(--soft); }
-.store span { display: block; margin-top: 0.75rem; }
+/* ---- the app: a small lesson done on the page. The room at dusk, whatever the hour, with its cards lit. */
+body.k-app {
+  --paper: #17110D; --ink: #F3EAD8; --soft: #CDC1AB; --faint: #B0A38C; --accent: #E9CF8E;
+  --uline: #8C7A51; --rule: #4B3D2C; --hairline: #352A1F; --surface: #231B15; --tint: #30251A; --no: #E59A8C; --shade: 0 0 0;
+  background: var(--paper); color-scheme: dark;
+}
+.lesson { padding: 0 var(--side); }
+.eyebrow { margin: 0.25rem 0 0; text-align: center; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.26em; text-transform: uppercase; color: var(--faint); }
+/* each step has the screen to itself */
+.act { display: flex; flex-direction: column; justify-content: center; max-width: 34rem; min-height: 100svh; margin: 0 auto; padding: 3.5rem 0; }
+.a-ask { min-height: calc(100svh - 5.5rem); padding-top: 0.75rem; }
+.cue { margin: 0; text-align: center; font: 400 clamp(1.875rem, 8vw, 2.5rem)/1.1 var(--poster); letter-spacing: -0.01em; text-wrap: balance; }
+.say { margin: 0.6rem 0 0; text-align: center; font-size: 1.125rem; line-height: 1.45; color: var(--soft); text-wrap: balance; }
+/* the page's own road: a stop lights at each step reached */
+.steps { position: fixed; right: 0.4rem; top: 50%; translate: 0 -50%; display: grid; gap: 0.6rem; margin: 0; padding: 0; list-style: none; }
+.steps li { width: 0.3rem; height: 0.3rem; border-radius: 50%; background: var(--rule); }
+.steps .on { background: var(--accent); }
+
+/* the question: a slip in its Book's color */
+.slip { padding: 1.25rem 1.3rem 1.4rem; border-radius: 1.4rem; background: var(--hall); color: var(--on); box-shadow: 0 2rem 3.5rem -1.5rem rgb(0 0 0 / 0.7); }
+.slip :focus-visible { outline-color: var(--on); }
+.slip .from { margin: 0; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--onsoft); }
+.slip .from cite { font-style: normal; }
+.slip .ctx { margin: 0.5rem 0 0; font-size: 0.9375rem; line-height: 1.45; color: var(--onsoft); }
+.slip blockquote { margin: 0.75rem 0 0; font-size: clamp(1.125rem, 5vw, 1.3125rem); line-height: 1.42; }
+.slip blockquote p { margin: 0; }
+.slip h2 { margin: 1.1rem 0 0; font: 400 clamp(2rem, 9vw, 2.625rem)/1.05 var(--poster); letter-spacing: -0.015em; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin-top: 0.85rem; }
+.two button { -webkit-appearance: none; appearance: none; min-height: 3.25rem; margin: 0; padding: 0.4rem 0.5rem; border: 2px solid var(--on); border-radius: 999px; background: var(--on); color: var(--hall); font: italic 400 1.5rem/1 var(--display); cursor: pointer; }
+.two [aria-disabled] { cursor: default; }
+.two .fits::after { content: " \2605"; font-style: normal; font-size: 0.75em; }
+.two .miss, .two .out { background: none; color: var(--on); }
+.two .miss::after { content: " \2715"; font-style: normal; font-size: 0.75em; }
+.two .out { border-color: var(--onsoft); color: var(--onsoft); }
+.told, .slip .unscripted { margin-top: 1.1rem; }
+.verdict { margin: 0; font: italic 400 1.75rem/1.2 var(--display); }
+.slip .verdict ~ p { margin: 0.4rem 0 0; font-size: 1.0625rem; line-height: 1.55; color: var(--on); }
+.slip .reply { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--onsoft); }
+.told { scroll-margin-bottom: 1.5rem; }
+.slip .unscripted summary { margin: 0; color: var(--on); }
+
 /* a distinction, as the app's card shows it: cream card stock and a catalogue card's red (its colors are set on .card
    by the page, from the app's own) */
-.nuance { margin-top: 3rem; }
-.card { margin: 1.5rem 0 0; padding: 1.1rem 1.5rem 1.5rem; font-size: 1.0625rem; line-height: 1.55; background: var(--paper); color: var(--ink); border-radius: 0.4rem; box-shadow: 0 0 0 1px var(--hairline), 0 1.4rem 2rem -1rem rgb(var(--shade) / 0.5); }
+.card { margin: 1.75rem 0 0; padding: 1.1rem 1.5rem 1rem; font-size: 1.0625rem; line-height: 1.55; background: var(--paper); color: var(--ink); border-radius: 0.4rem; box-shadow: 0 2rem 3.5rem -1.5rem rgb(0 0 0 / 0.7); }
+.card :focus-visible { outline-color: var(--accent); }
 .plate-q { margin: 0 -0.4rem; padding: 1.2rem 1.25rem 1.1rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 1.25rem; }
-.prose .plate-q .kind { margin: 0.15rem 0 0; font-style: italic; color: var(--soft); }
+.plate-q .kind { margin: 0.15rem 0 0; font-style: italic; color: var(--soft); }
 .plate-q .test { margin-top: 0.9rem; }
 .plate-q .test dd { font: 400 2.25rem/1.15 var(--display); color: var(--ink); }
-.prose .plate-q .closing { margin: 0; padding-top: 0.8rem; border-top: 1px solid var(--hairline); font-size: 1.0625rem; color: var(--soft); }
-.plate-q .alone { margin: 0.6rem 0 0; font: 400 2.25rem/1.15 var(--display); }
-.prose .card > p { margin: 0.9rem 0 0; }
-.card > h3 { margin-top: 1.75rem; }
-.prose .card > h3 + p { margin-top: 0.3rem; }
-.pick { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 0.2rem; }
-.pick button { appearance: none; min-height: 2.75rem; margin: 0; padding: 0; border: 0; background: none; cursor: pointer; font: italic 400 1.5625rem/1.2 var(--display); color: var(--faint); }
-.pick button[aria-pressed="true"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-.prose .for-word { margin: 0.6rem 0 0; font: italic 400 1.5625rem/1.2 var(--display); color: var(--accent); }
-.card figure { margin: 0.7rem 0 0; padding-left: 1rem; border-left: 4px solid var(--rule); }
-.card figcaption .work { display: block; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--soft); }
-.card figcaption i { color: var(--soft); }
-.prose .card .ctx { margin: 0.5rem 0 0; font-size: 1rem; line-height: 1.5; color: var(--soft); }
-.card blockquote { margin: 0.7rem 0 0 0.5rem; font-size: 1.1875rem; line-height: 1.55; }
-.prose .card blockquote p { margin: 0; }
-.prose .card blockquote p + p { margin-top: 0.7em; }
-.card details { margin-top: 0.5rem; }
-.card summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; color: var(--accent); font: 400 1rem/1.5 var(--sans); }
-.prose .card details p { margin: 0 0 0.6rem; font-size: 1rem; line-height: 1.55; }
-.prose .card .open { margin: 0.2rem 0 0; font: 400 1rem/1.5 var(--sans); }
-.card .open a { display: inline-flex; align-items: center; gap: 0.3em; min-height: 2.75rem; color: var(--accent); text-decoration: none; }
-/* the first lessons, and a question from a quiz */
-.sample { margin-top: 3rem; }
-.road { list-style: none; margin: 1.25rem 0 0; padding: 0; }
-.road > li { padding: 1.1rem 0; border-top: 1px solid var(--hairline); }
-.road h3 { margin: 0.1rem 0 0; font: italic 400 1.625rem/1.25 var(--display); }
-.prose .road p { margin: 0.3rem 0 0; color: var(--soft); }
-.items { list-style: none; margin: 0.9rem 0 0; padding: 0.2rem 1.1rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.6rem; }
-.items li { padding: 0.6rem 0; }
-.items li + li { border-top: 1px solid var(--hairline); }
-.items .ws { font: italic 400 1.3125rem/1.3 var(--display); }
-.items .ws i { font-style: normal; color: var(--faint); }
-.items .note { display: block; font: 400 0.9375rem/1.45 var(--sans); color: var(--soft); }
-.items .note a { text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
-.prose .road .more-items { margin-top: 0.7rem; font: 400 0.9375rem/1.45 var(--sans); }
-body.room { --no: #8E2F25; }
-@media (prefers-color-scheme: dark) { body.room { --no: #E59A8C; } }
-.quiz { margin-top: 1.25rem; padding: 1.4rem 1.5rem 1.5rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.7rem; }
-.quiz .stem { margin: 0.6rem 0 0; font-size: 1.25rem; line-height: 1.6; }
+.plate-q .closing { margin: 0; padding-top: 0.8rem; border-top: 1px solid var(--hairline); font-size: 1.0625rem; color: var(--soft); }
+.card details { margin-top: 0.4rem; }
+.card details p { margin: 0 0 0.8rem; }
+.card details .label { margin: 1.2rem 0 0.3rem; }
+
+/* a passage: the leaf, on its Book's paper */
+.a-leaf .page { margin-top: 1.75rem; padding: 2rem 1.5rem 1rem; border-radius: 1rem; background: var(--paper); color: var(--ink); box-shadow: 0 2rem 3.5rem -1.5rem rgb(0 0 0 / 0.7); }
+.a-leaf .page :focus-visible { outline-color: var(--accent); }
+.a-leaf .context { margin-bottom: 1.25rem; }
+.a-leaf details p { margin: 0 0 0.8rem; font-size: 1.0625rem; line-height: 1.55; color: var(--soft); }
+
+/* a quiz question, and the road it opens */
+.quiz { margin-top: 1.75rem; padding: 1.4rem 1.5rem 1.5rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 1rem; }
+.quiz .stem { margin: 0; font-size: 1.25rem; line-height: 1.6; }
 .blank { display: inline-block; min-width: 5.5em; border-bottom: 2px solid currentColor; text-align: center; line-height: 1.25; vertical-align: baseline; }
 .blank.filled { font-style: italic; color: var(--accent); border-bottom-color: var(--ink); }
 .choices { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
-.choices button { appearance: none; min-height: 2.75rem; margin: 0; padding: 0.4rem 1.3rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.2 var(--serif); cursor: pointer; }
+.choices button { -webkit-appearance: none; appearance: none; min-height: 2.75rem; margin: 0; padding: 0.4rem 1.3rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.2 var(--serif); cursor: pointer; }
 .choices button:hover { border-color: var(--accent); }
 .choices [aria-disabled] { cursor: default; }
 .choices [aria-disabled]:hover { border-color: var(--rule); }
@@ -389,17 +396,64 @@ body.room { --no: #8E2F25; }
 .choices .fits::after { content: " \2605"; }
 .choices .miss, .choices .miss:hover { border: 2px solid var(--no); color: var(--no); }
 .choices .miss::after { content: " \2715"; }
-.quiz .why, .unscripted p { margin: 1rem 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--soft); }
+.quiz .why, .quiz .unscripted p { margin: 1rem 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--soft); }
 .unscripted summary { margin-top: 0.5rem; cursor: pointer; color: var(--accent); font: 400 1rem/1.5 var(--sans); min-height: 2.75rem; display: flex; align-items: center; }
+.opens { margin-top: 2rem; }
+.road { display: block; width: 100%; height: auto; overflow: visible; }
+.road path { fill: none; stroke: var(--rule); stroke-width: 1.25; }
+.road .stop { fill: var(--rule); transform-box: fill-box; transform-origin: center; }
+.road .done { fill: var(--accent); }
+.road .here { fill: var(--accent); transform: scale(2.2); }
+.opened .road .here { transform: none; }
+.opened .road .next { fill: var(--accent); transform: scale(2.2); }
+.next { margin: 0 0 1rem; text-align: center; font: 600 0.8125rem/1.5 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); text-wrap: balance; }
+.next .now { color: var(--accent); }
 
-.prose h2 { margin: 3rem 0 0.75rem; font: 400 1.875rem/1.2 var(--display); }
-.prose p { margin: 1.5rem 0 0; }
-.prose h2 + p { margin-top: 0; }
-.adds { margin: 0; }
-.adds div { padding: 1rem 0; border-top: 1px solid var(--hairline); }
-.adds dt { font: italic 400 1.4375rem/1.3 var(--display); }
-.adds dd { margin: 0.25rem 0 0; color: var(--soft); }
-.prose .small { font-size: 1rem; color: var(--soft); }
+/* tomorrow: the top of a phone, its lock screen at first light */
+.phone {
+  display: flex; flex-direction: column; align-items: center; width: min(100%, 19.5rem); height: 24rem; margin: 1.75rem auto 0; padding: 3.4rem 0.75rem 0;
+  border: 0.45rem solid #060403; border-bottom: 0; border-radius: 3rem 3rem 0 0; box-shadow: 0 0 0 1.5px #4A3D30;
+  background: linear-gradient(172deg, #1E2A52 0%, #5B4477 38%, #C77B6B 70%, #F1B988 100%); color: #FFF;
+  -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent);
+  position: relative; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-variant-numeric: lining-nums;
+}
+.phone::before { content: ""; position: absolute; top: 0.7rem; left: 50%; width: 5.4rem; height: 1.5rem; translate: -50% 0; border-radius: 999px; background: #060403; }
+.phone .day { margin: 0; font-size: 1.125rem; font-weight: 600; line-height: 1.2; }
+.phone .clock { margin: 0; font-size: 5rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
+.phone .note { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); gap: 0.6rem; align-items: center; width: 100%; margin-top: 1.5rem; padding: 0.7rem 0.8rem 0.75rem 0.7rem; border-radius: 1.35rem; background: rgb(250 246 240 / 0.9); color: #1B1714; text-align: left; text-decoration: none; font-size: 0.9375rem; line-height: 1.3; }
+.phone .note:focus-visible { outline-color: #FFF; }
+.phone .note img { width: 2.4rem; height: 2.4rem; border-radius: 22.5%; }
+.phone .note b { display: block; font-weight: 600; }
+.phone .note .b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+.a-tomorrow .say { margin-top: 0.25rem; }
+
+/* every word, by topic: each in its Book's color */
+.a-field { max-width: 46rem; min-height: 0; padding-bottom: 1rem; }
+.subjects { display: flex; gap: 0.5rem; margin: 1.5rem calc(-1 * var(--side)) 0; padding: 0.25rem var(--side); overflow-x: auto; scrollbar-width: none; }
+.subjects::-webkit-scrollbar { display: none; }
+.subjects button { -webkit-appearance: none; appearance: none; flex: none; min-height: 2.75rem; margin: 0; padding: 0.3rem 1.1rem; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--soft); font: 400 1rem/1.2 var(--sans); white-space: nowrap; cursor: pointer; }
+.subjects button:hover { border-color: var(--accent); }
+.subjects [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+@media (min-width: 48em) { .subjects { flex-wrap: wrap; justify-content: center; margin-inline: 0; padding-inline: 0; overflow: visible; } }
+.topics { min-height: 32rem; margin-top: 0.5rem; }
+.topics.wait { opacity: 0.45; }
+.topics h3 { margin: 1.5rem 0 0; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--faint); }
+.field { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin: 0; font: italic 400 1.3125rem/1 var(--display); }
+.field a { display: inline-flex; align-items: center; min-height: 2.5rem; text-decoration: none; }
+.field a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.pill.quiet, .more-topics { -webkit-appearance: none; appearance: none; cursor: pointer; display: inline-flex; align-items: center; min-height: 3rem; padding: 0.4rem 1.75rem; border: 1px solid var(--rule); border-radius: 999px; background: none; box-shadow: none; color: var(--ink); font: 600 0.8125rem/1.3 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; }
+.pill.quiet:hover, .more-topics:hover { border-color: var(--accent); }
+.more-topics { display: flex; margin: 1.75rem auto 0; }
+#field-sheet .line { margin: 0.9rem 0 0; padding-left: 0.9rem; border-left: 2px solid var(--rule); font-size: 1.0625rem; line-height: 1.5; color: var(--soft); }
+#field-sheet .line mark { font-weight: 400; }
+#field-sheet .of { margin: 0.4rem 0 0 0.9rem; font: italic 400 0.9375rem/1.4 var(--serif); color: var(--faint); }
+
+.a-end { min-height: 70svh; align-items: center; text-align: center; }
+.a-end img { width: 6rem; height: 6rem; border-radius: 22.5%; box-shadow: 0 1.2rem 2rem -0.8rem rgb(0 0 0 / 0.8); }
+.a-end p { margin: 1.5rem 0 0; }
+.a-end .name { margin-top: 1.1rem; font: 400 3.25rem/1 var(--poster); letter-spacing: -0.015em; }
+.a-end .store { margin-top: 0.6rem; font: 600 0.8125rem/1.5 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+.a-end .small { max-width: 25rem; margin-top: 2.5rem; font: 400 0.875rem/1.5 var(--sans); color: var(--faint); }
 
 /* ---- wider than a phone */
 @media (min-width: 30em) { .case { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -421,20 +475,31 @@ body.room { --no: #8E2F25; }
 
 /* ---- motion: taking a Book down, and turning to its pages; none where the reader prefers none */
 @media (prefers-reduced-motion: no-preference) {
+  /* One page gives way to the next in a short fade; a Book taken down grows from its place on the shelf into its
+     own page; a leaf turned goes the way it was turned. Only the one cover is drawn apart from its page. */
   @view-transition { navigation: auto; }
-  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.3s; }
-  ::view-transition-group(*) { animation-duration: 0.46s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
-  .leaf { view-transition-name: leaf; }
-  ::view-transition-old(leaf) { animation: 0.18s ease-in both leaf-out; }
-  ::view-transition-new(leaf) { animation: 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s both leaf-in; }
-  /* a leaf turned goes the way it was turned */
-  html:active-view-transition-type(onward)::view-transition-old(leaf) { animation: 0.2s ease-in both turn-off-left; }
-  html:active-view-transition-type(onward)::view-transition-new(leaf) { animation: 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.08s both turn-on-right; }
-  html:active-view-transition-type(back)::view-transition-old(leaf) { animation: 0.2s ease-in both turn-off-right; }
-  html:active-view-transition-type(back)::view-transition-new(leaf) { animation: 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.08s both turn-on-left; }
+  ::view-transition { background: var(--hall, var(--paper)); }
+  ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.2s; }
+  ::view-transition-group(cover) { animation-duration: 0.36s; animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .cover img { view-transition-name: cover; }
+  html:active-view-transition-type(onward)::view-transition-old(root) { animation: 0.16s ease-in both turn-off-left; }
+  html:active-view-transition-type(onward)::view-transition-new(root) { animation: 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) 0.06s both turn-on-right; }
+  html:active-view-transition-type(back)::view-transition-old(root) { animation: 0.16s ease-in both turn-off-right; }
+  html:active-view-transition-type(back)::view-transition-new(root) { animation: 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) 0.06s both turn-on-left; }
   .stand > *, .pill { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), rotate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
   a.bk:hover .stand > *, a.bk:focus-visible .stand > *, a.portrait:hover .stand > * { transform: translateY(-0.55rem) rotate(-1.4deg); }
   .pill:hover { transform: translateY(-1px); }
+  .road .stop { transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), fill 0.6s; }
+  .steps li { transition: background 0.4s; }
+  .told, .quiz .why, .topics { transition: opacity 0.2s; }
+  /* each step of the app's page comes up as it is reached, and tomorrow's passage arrives on the lock screen */
+  .live .act > :not(.word-sheet) { transition: opacity 0.6s, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .live .act > :nth-child(2) { transition-delay: 0.08s; }
+  .live .act > :nth-child(n+3) { transition-delay: 0.16s; }
+  .live .act:not(.seen) > :not(.word-sheet) { opacity: 0; transform: translateY(1.25rem); }
+  .live .phone .note { transition: opacity 0.5s 0.7s, transform 0.7s 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .live .act:not(.seen) .phone .note { opacity: 0; transform: translateY(-1.5rem) scale(0.96); }
+  .told, .quiz .why { animation: rise 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
   .quotation mark { animation: draw 0.7s 0.4s both cubic-bezier(0.2, 0.8, 0.2, 1); }
   @supports selector(:popover-open) {
     .word-sheet { translate: 0 100%; transition: translate 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), overlay 0.32s allow-discrete, display 0.32s allow-discrete; }
@@ -445,13 +510,12 @@ body.room { --no: #8E2F25; }
     @starting-style { .word-sheet:popover-open::backdrop { opacity: 0; } }
   }
 }
+@keyframes rise { from { opacity: 0; transform: translateY(0.5rem); } }
 @keyframes draw { from { background-size: 0 0.08em; } }
-@keyframes turn-off-left { to { opacity: 0; transform: translateX(-16%); } }
-@keyframes turn-on-right { from { opacity: 0; transform: translateX(20%); } }
-@keyframes turn-off-right { to { opacity: 0; transform: translateX(16%); } }
-@keyframes turn-on-left { from { opacity: 0; transform: translateX(-20%); } }
-@keyframes leaf-out { to { opacity: 0; } }
-@keyframes leaf-in { from { opacity: 0; transform: translateY(0.6rem); } }
+@keyframes turn-off-left { to { opacity: 0; transform: translateX(-7%); } }
+@keyframes turn-on-right { from { opacity: 0; transform: translateX(9%); } }
+@keyframes turn-off-right { to { opacity: 0; transform: translateX(7%); } }
+@keyframes turn-on-left { from { opacity: 0; transform: translateX(-9%); } }
 
 @media print {
   .top, .foot nav, .onward, .app-line, .skip, details > summary::after { display: none; }

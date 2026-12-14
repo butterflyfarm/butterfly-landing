@@ -1,0 +1,15 @@
+# What a browser may keep without asking again. Pages are always asked for afresh (the default); what they are made
+# of is kept, so that going from page to page fetches only the page.
+#
+# The stylesheet and script are named by pages with their contents' mark (?v=...), so a change is a new address.
+# A font or a picture changed under the same name reaches readers within the time given here.
+/nicety/books.css
+  Cache-Control: public, max-age=31536000, immutable
+/nicety/books.js
+  Cache-Control: public, max-age=31536000, immutable
+/nicety/nicety.css
+  Cache-Control: public, max-age=86400
+/nicety/fonts/*
+  Cache-Control: public, max-age=2592000
+/nicety/img/*
+  Cache-Control: public, max-age=604800
