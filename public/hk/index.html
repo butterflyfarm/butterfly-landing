@@ -70,6 +70,7 @@
   #more .mr{display:flex;gap:6px;align-items:center}
   #more .mr button{flex:1;white-space:nowrap;padding:7px 10px}
   #more label.mr{justify-content:space-between;gap:12px} #more label.mr input{flex:1;width:auto}
+  #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #more #bNext{flex:0 0 auto}
   #bQ::before{content:"Detail: "}
   #tourS{position:fixed;z-index:7;left:50%;top:max(12px,env(safe-area-inset-top));transform:translate(-50%,-8px);max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;padding:9px 12px 9px 16px;border-radius:20px;
     border:1px solid rgba(255,196,128,.45);background:rgba(9,20,28,.86);color:#fff4df;font:inherit;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;touch-action:manipulation}
@@ -478,6 +479,7 @@
     <div class="mr"><button id="bLabels" class="on" title="Place names on or off">Place names</button><button id="bQ" title="How much detail is drawn">High</button></div>
     <label class="mr">Traffic<input id="sTraf" type="range" min="0" max="100" value="70"></label>
     <div class="mr"><button id="bMusic" type="button" aria-pressed="false" title="Background music, on or off">Music off</button><button id="bSfx" type="button" class="on" aria-pressed="true" title="The sounds of driving (engine, tyres, horn), on or off">Sound on</button></div>
+    <div class="mr" id="mNow" hidden><span id="mName"></span><button id="bNext" type="button" title="Play the next song">Next</button></div>
     <div class="mr"><button id="bHelp" type="button" title="What each touch does">Controls</button><button id="bInfo" type="button" title="Who made this, and where its data comes from">Information</button></div>
     <div class="mr"><button id="tpSh" type="button" class="on" aria-pressed="true" title="Shadows cast by the sun, on or off">Shadows on</button><button id="bLink" title="Copy a link to this view">Copy link</button></div>
   </div>
@@ -2865,7 +2867,7 @@ function updateShadows(focus, radius) {
 }
 
 /* ═════════════ 7. LIFE: roads, traffic, trams, harbour, air ═════════════ */
-const DYN = { uHitT: { value: null }, uNoNear: { value: 0 }, uTraffic: { value: .7 }, uPx: { value: .001 }, uRoad: { value: null }, uNearFade: { value: new THREE.Vector2(250, 380) } };
+const DYN = { uSim: { value: new THREE.Vector3() }, uHitT: { value: null }, uNoNear: { value: 0 }, uTraffic: { value: .7 }, uPx: { value: .001 }, uRoad: { value: null }, uNearFade: { value: new THREE.Vector2(250, 380) } };
 /* ---------- road ribbons: lane markings, tram rails, crossings; cross-faded in near the camera ---------- */
 function makeRibbons() {
   const p = [], a = [], idx = [];
@@ -2922,7 +2924,7 @@ function vehGeo(wheels) {
   box(0, true); box(1, true); if (wheels) { box(2, false); box(3, false); }
   const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(n, 3)); g.setAttribute('aPt', new THREE.Float32BufferAttribute(pt, 1)); g.setIndex(idx); return g;
 }
-const TRAF_VS = `uniform sampler2D uRoad;uniform float uTraffic,uPx,uTime,uNight,uNoNear;attribute vec4 aA,aB;varying vec3 vWp,vN,vL,vNl;varying vec4 vK;varying float vTw,vPt;
+const TRAF_VS = `uniform sampler2D uRoad;uniform vec3 uSim;uniform float uTraffic,uPx,uTime,uNight,uNoNear;attribute vec4 aA,aB;varying vec3 vWp,vN,vL,vNl;varying vec4 vK;varying float vTw,vPt;
       #ifdef VEH
       uniform sampler2D uHitT;attribute float aH,aPt;
       #endif
@@ -2946,6 +2948,7 @@ const TRAF_VS = `uniform sampler2D uRoad;uniform float uTraffic,uPx,uTime,uNight
         vec3 sz=type==0?vec3(1.8,1.5,4.5):type==1?vec3(1.8,1.45,4.3):type==2?vec3(2.5,4.4,11.4):type==3?vec3(2.05,2.6,7.):type==4?vec3(2.4,3.2,8.4):type==5?vec3(2.05,4.6,9.6):vec3(.48,1.68,.34);
         float dist=distance(p,cameraPosition);
         float vis=type<5?step(seed,uTraffic)*grow:1.;
+        if(type<5&&uSim.z>0.)vis*=smoothstep(uSim.z*.9,uSim.z,distance(p.xz,uSim.xy));   /* round the driven car the simulated vehicles take the place of these */
         if(type>=5&&type!=7)vis*=smoothstep(0.,.006,t)*smoothstep(1.,.994,t);
         if(type>=6)vis*=smoothstep(uNoNear,uNoNear*1.5+1.,dist);   /* people step clear of the driven car */
         float k=1.;
@@ -5081,9 +5084,9 @@ function closeGarage(dest) {
   DRIVE.run = dest && dest.id && DRIVE.start && DRIVE.start !== 'here' ? { key: runEnd(DRIVE.start) + '>' + runEnd(dest.id) + '|m', dest: dest.id, t0: ST.t } : null;
   /* (the first drive of all, whichever way it is begun: the card with the picture of the controls. A timed trip's clock starts when the card is closed) */
   const card = !DRIVE.dashGo && !DRIVE.bus && helpFirst('drive', () => { if (DRIVE.run) DRIVE.run.t0 = ST.t; });   /* (not a ride, which begins through here too and has a card of its own: it used to use up Drive's) */
-  if (dest) { setAuto(false); navStart(dest); if (card) return; ctlHint.first = true; ctlHint.show(['Follow the arrows to ' + dest.name].concat(COARSE ? ['Hold anywhere to drive', 'Slide sideways to turn at the next junction'] : ['↑ drive', '← → steer']), 9000); return; }
+  if (dest) { setAuto(false); navStart(dest); if (card) return; ctlHint.first = true; ctlHint.show(['Follow the arrows to ' + dest.name].concat(COARSE ? ['Hold anywhere to drive', 'Slide sideways and hold to turn: the gold arrow shows the way'] : ['↑ drive', '← → hold to turn: the gold arrow shows the way']), 9000); return; }
   setAuto(false); navStop(); if (card) return;
-  ctlHint.first = true; ctlHint.show(COARSE ? ['Hold anywhere to drive', 'Slide sideways to turn at the next junction', 'Pull back to brake', 'Boost: tap for a burst of speed', 'Horn clears traffic ahead'] : ['↑ drive', '↓ brake', '← → steer', 'Space boost (a burst of speed)', 'H horn', 'U turn round', 'Esc leave'], 9000);
+  ctlHint.first = true; ctlHint.show(COARSE ? ['Hold anywhere to drive', 'Slide sideways and hold to turn: the gold arrow shows the way', 'Pull back to brake', 'Boost: tap for a burst of speed', 'Horn clears traffic ahead'] : ['↑ drive', '↓ brake', '← → hold to turn: the gold arrow shows the way', 'Space boost (a burst of speed)', 'H horn', 'U turn round', 'Esc leave'], 9000);
 }
 /* ---------- the place pickers: the island map with every place on it; swipe (or the arrows, or tap a dot) to go from one to the next ---------- */
 const PICK = { start: { i: 0 }, dest: { i: 0 }, box: null };
@@ -5199,6 +5202,8 @@ function autoPilot(car, e, plan, vmax, V, dt) {
   else if (plan && plan.dead) vt = Math.min(vt, Math.sqrt(2 * DEC * Math.max(0, plan.left - 4)));
   /* the destination */
   const left = navLeft(); vt = Math.min(vt, Math.sqrt(2 * (BUS ? 2.2 : 5) * Math.max(0, left - 6)) + 2);
+  /* a ride keeps its distance from the vehicle ahead (not under Boost, which is full speed whatever is in the way) */
+  if (BUS && !BUS.boost && NT.on && NT.pGap && NT.pGap[0] < 90) vt = Math.min(vt, Math.sqrt(Math.max(0, NT.pGap[1]) ** 2 + 4.4 * Math.max(0, NT.pGap[0] - 3)));
   const clear = vt >= cruise - .5;   /* nothing ahead to slow for: a car running over its cruising speed (after a burst of boost) coasts down and does not brake */
   /* a ride is not driven by pedals pressed all the way or not at all: that gave a bus the full throttle (12 m/s2) and the full brake (11 m/s2) of the game
      in turn, a lurch at every bend and a shiver at cruising speed. It is given the acceleration itself: towards the speed wanted, gently, within what a bus does */
@@ -5245,7 +5250,7 @@ function dScore(p, ctx) {
   const E = DRIVE.E, ex = E[p.exit], cur = E[ctx.q], dead = ctx.inCore && !DRIVE.N[p.far].core, out = !ctx.inCore && DRIVE.N[p.far].core, ut = Math.abs(p.rel) > 2.4;
   /* the wrong way up a one-way street: only on a long, deliberate steer; otherwise anything else, even turning round, comes first */
   let sc = (p.against ? (ctx.req && (DRIVE.reqHold || 0) > .9 ? 6 : 40) : 0) + (ut ? 8 : 0) + p.steps.length * .12 - (out ? .5 : 0);
-  if (ctx.req) sc += Math.abs(p.rel - ctx.req * 1.35) * 1.2 + (Math.abs(p.rel) < .4 ? 1.2 : 0) + (dead ? 1 : 0);   /* (a dead end that is asked for is taken: it used to lose to going straight on) */
+  if (ctx.req) sc += Math.abs(p.rel - ctx.req * 1.35) * 1.2 + (Math.abs(p.rel) < .4 ? 1.2 : 0) + (dead ? 1 : 0) + (ctx.skipMinor && Math.sign(p.rel) === ctx.req && Math.abs(p.rel) > .3 ? 3 : 0);   /* (a dead end that is asked for is taken: it used to lose to going straight on) */
   else sc += Math.abs(p.rel) * .7 + (cur.nm && ex.nm === cur.nm ? 0 : .6) + Math.max(0, ex.c - cur.c) * .2 + (dead ? 3 : 0);
   if (ctx.nav && !ctx.req) { let m = 0; for (let i = 0; i < p.steps.length && i < ctx.nav.length; i++) { if (p.steps[i].c === ctx.nav[i].c) m++; else break; } const full = m === Math.min(p.steps.length, ctx.nav.length); if (m) sc -= full ? 10 + m : 2 * m; }
   /* (a junction where the plain rule goes wrong has the way straight on written down: see drivePrefs. It counts for less than a route, and not at all against a steer) */
@@ -5266,32 +5271,46 @@ function drivePrefs() {
 function dPlan() {
   const car = DRIVE.car, e = DRIVE.E[car.e], nd = car.d > 0 ? e.b : e.a, left = car.d > 0 ? e.L - car.u : car.u, h = car.d > 0 ? dTan(e, e.L - .01) : dTan(e, 0) + PI;
   if (DRIVE.queue.length && DRIVE.queue[0].nd === nd && DRIVE.nav && !DRIVE.req) { const na = navAhead(nd); if (na && na[0].c !== DRIVE.queue[0].c) DRIVE.queue = []; }
-  if (DRIVE.queue.length && DRIVE.queue[0].nd === nd) return { nd, left, path: { steps: DRIVE.queue, rel: DRIVE.queueRel, exit: DRIVE.queue[DRIVE.queue.length - 1].c }, queued: true, opts: 1 };
+  /* (the way through a big junction is settled on the way in; a steer made since then settles it again from the next node, so a roundabout's exit can still be changed on it) */
+  if (DRIVE.queue.length && DRIVE.queue[0].nd === nd && !(DRIVE.req && DRIVE.req.t > (DRIVE.queueT || 0))) return { nd, left, path: { steps: DRIVE.queue, rel: DRIVE.queueRel, exit: DRIVE.queue[DRIVE.queue.length - 1].c }, queued: true, opts: 1, choices: 2 };
   if (DRIVE.lock && DRIVE.lock.nd === nd && DRIVE.lock.e === car.e && (!DRIVE.req || DRIVE.req.t <= DRIVE.lock.t)) return DRIVE.lock.plan;
   const ps = dPaths(car.e, nd, h); if (!ps.length) return { nd, left, dead: true, opts: 0 };
   const ctx = { q: car.e, req: DRIVE.req ? DRIVE.req.s : 0, inCore: DRIVE.N[e.a].core && DRIVE.N[e.b].core, nav: navAhead(nd), pref: DRIVE.pref && car.d > 0 ? DRIVE.pref.get(car.e) : null };
+  /* a steer made well before the junction, from a road: if the only way that side here is a lane or a dead end, and a proper road that side follows within 80 m, the lane is passed */
+  if (ctx.req && !DRIVE.req.near && e.c < 7) { const minor = p => DRIVE.E[p.exit].c >= 7 || !DRIVE.N[p.far].core, side = ps.filter(p => Math.sign(p.rel) === ctx.req && Math.abs(p.rel) > .3 && Math.abs(p.rel) < 2.4 && !p.against);
+    if (side.length && side.every(minor)) { let p0 = null, bd = .6; for (const p of ps) if (Math.abs(p.rel) < bd && !p.against) { bd = Math.abs(p.rel); p0 = p; } if (p0 && dTurnSoon(p0, ctx.req)) ctx.skipMinor = true; } }
   for (const p of ps) p.sc = dScore(p, ctx); ps.sort((a, b) => a.sc - b.sc);
   return { nd, left, path: ps[0], opts: ps.length, choices: ps.filter(p => Math.abs(p.rel) < 2.4).length };
 }
-/* turn requests. A firm steer asks for a turn, and one steer is one turn:
-   - it may be made early: within four seconds' driving of the junction (90 m at the least), and a steer that is held is kept until the junction comes;
-   - it lasts 6 s after the steer is let go, and is used up only by a junction that has a road that way (one that has none passes it on, for 2.5 s more);
-   - after a turn the stick must come back towards the middle before it can ask again: a thumb left over to one side does not turn at every corner;
-   - a thumb that has crept across slowly, as thumbs do while they hold the accelerator, asks for nothing: it takes a move of the stick */
+/* turn requests. The stick says which way: while it is held firmly to one side the turn that way is asked for, and the arrow on the road shows it.
+   - it may be asked early: within five seconds' driving of the junction (110 m at the least);
+   - let go, the stick takes the turn back: the request ends 1.5 s after the stick comes back to the middle (a flick just before the corner still
+     turns). It used to last 6 s, so a nudge to one side made a turn nobody meant, and nothing short of steering the other way undid it;
+   - one steer is one turn: after a turn the stick must come back towards the middle, or be held on for 0.7 s more, before it asks again;
+   - any firm hold counts. (A slow push used to be taken for a thumb creeping while it held the accelerator, and asked for nothing);
+   - a tap on a turn button asks as before: for 8 s, and a second tap takes it back */
 function dRequest(steer, dt, plan) {
-  const a = Math.abs(steer), s = Math.sign(steer), now = ST.t, sp = Math.abs(DRIVE.car.v), was = DRIVE.reqHold || 0, lag = DRIVE.reqLag || 0;
+  const a = Math.abs(steer), s = Math.sign(steer), now = ST.t, sp = Math.abs(DRIVE.car.v);
   if (DRIVE.req && now > DRIVE.req.x) DRIVE.req = null;
-  if (a < .3 || (DRIVE.reqSign && s !== DRIVE.reqSign)) DRIVE.reqArm = true;
-  if (a > .55) { if (!was && Math.abs(steer - lag) < .15) DRIVE.reqArm = false; DRIVE.reqHold = was + dt; DRIVE.reqSign = s; } else DRIVE.reqHold = 0;
-  DRIVE.reqLag = lerp(lag, steer, Math.min(1, dt / .3));   /* (where the stick was a third of a second ago: a move is told from a creep by it) */
-  if (DRIVE.reqHold > .1 && DRIVE.reqArm !== false && plan && (plan.left < Math.max(90, sp * 4) || DRIVE.queue.length)) { if (!DRIVE.req || DRIVE.req.s !== s) DRIVE.req = { s, t: now, x: now + 6 }; else DRIVE.req.x = now + 6; }
+  if (a < .3 || (DRIVE.reqSign && s !== DRIVE.reqSign) || (DRIVE.reqArm === false && now > (DRIVE.reqOff || 0) + .7)) DRIVE.reqArm = true;
+  if (a > .5) { DRIVE.reqHold = (DRIVE.reqHold || 0) + dt; DRIVE.reqSign = s; } else DRIVE.reqHold = 0;
+  if (DRIVE.reqHold > .1 && DRIVE.reqArm !== false && plan && (plan.left < Math.max(110, sp * 5) || DRIVE.queue.length)) {
+    if (!DRIVE.req || DRIVE.req.s !== s) DRIVE.req = { s, t: now, x: now + 1.5, near: plan.left < 35 }; else if (!DRIVE.req.btn) DRIVE.req.x = now + 1.5; }
+}
+/* is there a proper road to side s within 80 m along the way straight on from path p0? (then a lane or a yard entrance that comes first is passed) */
+function dTurnSoon(p0, s) {
+  const E = DRIVE.E; let q = p0.exit, nd = p0.far, dist = E[q].L;
+  for (let i = 0; i < 3 && dist < 80; i++) { const e = E[q], h = e.b === nd ? dTan(e, e.L - .01) : dTan(e, 0) + PI, ps = dPaths(q, nd, h); let nx = null, bd = 9;
+    for (const p of ps) { if (p.against) continue; const r = Math.abs(p.rel); if (Math.sign(p.rel) === s && r > .5 && r < 2.4 && E[p.exit].c < 7 && DRIVE.N[p.far].core) return true; if (r < bd) { bd = r; nx = p; } }
+    if (!nx || bd > .6) return false; q = nx.exit; nd = nx.far; for (const st of nx.steps) dist += E[st.c].L; }
+  return false;
 }
 /* crossing node nd: take the planned way; any further steps through the cluster are queued */
 function dCross(nd, plan) {
-  if (DRIVE.queue.length && DRIVE.queue[0].nd === nd) { const s = DRIVE.queue.shift(); return s; }
-  const p = plan && plan.nd === nd && plan.path ? plan.path : null; if (!p) return null;
-  DRIVE.queue = p.steps.slice(1); DRIVE.queueRel = p.rel; DRIVE.lock = null;
-  if (DRIVE.req) { if (Math.sign(p.rel) === DRIVE.req.s && Math.abs(p.rel) > .3) { DRIVE.req = null; DRIVE.reqArm = false; } else DRIVE.req.x = Math.min(DRIVE.req.x, ST.t + 2.5); }   /* (the turn made: the steer is spent. No road that way here: it is kept a little longer, for the junction just beyond) */
+  const p = plan && plan.nd === nd && plan.path && !plan.queued ? plan.path : null;
+  if (!p) { if (DRIVE.queue.length && DRIVE.queue[0].nd === nd) return DRIVE.queue.shift(); return null; }
+  DRIVE.queue = p.steps.slice(1); DRIVE.queueRel = p.rel; DRIVE.queueT = ST.t; DRIVE.lock = null;
+  if (DRIVE.req) { if (Math.sign(p.rel) === DRIVE.req.s && Math.abs(p.rel) > .3) { DRIVE.req = null; DRIVE.reqArm = false; DRIVE.reqOff = ST.t; } else DRIVE.req.x = Math.min(DRIVE.req.x, ST.t + (DRIVE.req.btn ? 6 : 2.5)); }   /* (the turn made: the steer is spent. No road that way here: it is kept a little longer, for the junction just beyond) */
   return p.steps[0];
 }
 /* ---------- the way your steering will take you, painted on the road: a gold arrow from 30 m before the next junction, through it (all of it, where
@@ -5446,9 +5465,10 @@ function driveStep(dt) {
   const kt = (keys.ArrowUp || keys.KeyW ? 1 : 0), kb = (keys.ArrowDown || keys.KeyS ? 1 : 0), ks = (keys.ArrowRight || keys.KeyD ? 1 : 0) - (keys.ArrowLeft || keys.KeyA ? 1 : 0);
   const G0 = DRIVE.garage, RD = !!DRIVE.bus   /* (on a ride nobody steers or brakes: a hold is the accelerator, and only while the vehicle is on its way) */, V = DRIVE.V || VEHICLES[0], j = G0 ? null : DRIVE.joy, steer = G0 || RD ? 0 : clamp(ks + (j ? j.steer : 0), -1, 1);
   let thr = G0 ? 0 : RD ? (DRIVE.nav && !DRIVE.autoStop && (kt || DRIVE.bus.boost) ? 1 : 0) : Math.max(kt, j ? j.thr : 0), brk = G0 || RD ? 0 : Math.max(kb, j ? j.brk : 0);
-  let plan = G0 ? null : dPlan(); if (!G0) { const had = DRIVE.req; dRequest(steer, dt, plan); if (DRIVE.req !== had) plan = dPlan(); }
-  /* within 25 m of the node the choice is locked (a new turn request can still change it) */
-  if (plan && !plan.queued && plan.path && plan.left < 25 && !(DRIVE.lock && DRIVE.lock.nd === plan.nd && DRIVE.lock.e === car.e && (!DRIVE.req || DRIVE.req.t <= DRIVE.lock.t))) DRIVE.lock = { nd: plan.nd, e: car.e, t: ST.t, plan };
+  let plan = G0 ? null : dPlan(); if (!G0) { const had = DRIVE.req; dRequest(steer, dt, plan); if (DRIVE.req !== had) plan = dPlan(); } DRIVE.plan0 = plan;
+  /* in the last metres before the node (7 m, or 0.4 s of driving) the choice is fixed; a new steer can still change it. It was 25 m: at town speeds
+     nearly two seconds in which taking the stick back changed nothing */
+  if (plan && !plan.queued && plan.path && plan.left < Math.max(7, Math.abs(car.v) * .4) && !(DRIVE.lock && DRIVE.lock.nd === plan.nd && DRIVE.lock.e === car.e && (!DRIVE.req || DRIVE.req.t <= DRIVE.lock.t))) DRIVE.lock = { nd: plan.nd, e: car.e, t: ST.t, plan };
   /* speed: throttle, brakes, drag, rolling, and the hill */
   let e = E[car.e]; const grade = (() => { const p0 = dPos(e, car.u - 3 * car.d), p1 = dPos(e, car.u + 3 * car.d); return (p1[1] - p0[1]) / 6; })();
   const vmax0 = V.top * [1, 1, .85, .85, .8, .85, .62, .45, .45][e.c];
@@ -5527,7 +5547,7 @@ function driveStep(dt) {
     DRIVE.mesh.renderOrder = 27; gh.geometry = DRIVE.mesh.geometry; gh.visible = !G0;
     if (G0) { if (DRIVE.roadGhost) DRIVE.roadGhost.visible = false; } else if (ST.t - RG.t > .1 || RG.e !== car.e) { RG.e = car.e; dRoadGhost(plan); } }
   M.setPosition(car.x, yD + (e.br ? .14 : .32), car.z); DRIVE.ghost.matrix.copy(M); DRIVE.ghost.matrixWorldNeedsUpdate = true;   /* road surfaces are drawn just above the height profile (0.3 m, 0.12 m on decks) */ DRIVE.mesh.matrixWorldNeedsUpdate = true;
-  if (!G0) { crashStep(); propStep(dt, car, V, sp, h0); }
+  ntStep(dt, G0); if (!G0) { crashStep(); propStep(dt, car, V, sp, h0); }
   /* the combo runs out a couple of seconds after the last knock */
   if (DRIVE.comboT > 0 && (DRIVE.comboT -= dt) <= 0) { if (DRIVE.combo >= 8) dMsg('Combo ×' + DRIVE.combo); DRIVE.combo = 0; }
   DRIVE.punch = Math.max(0, (DRIVE.punch || 0) - dt * 2.2);
@@ -5798,7 +5818,9 @@ function trafAt(S, k, T) {
   const ph = TAU * (_frac(tt) * L / 240 - T * .045 * dir + row * .37), t = _frac(tt + 8 / L * Math.sin(ph)), ez = 16 / L; if (t < ez || t > 1 - ez) return null;
   const tp = dir > 0 ? t : 1 - t, s = tp * (cnt - 1), i = Math.min(Math.floor(s), cnt - 2), f = s - i, q0 = (row * W + i) * 4, q1 = q0 + 4;
   let fx = (data[q1] - data[q0]) * dir, fz = (data[q1 + 2] - data[q0 + 2]) * dir; const l = Math.hypot(fx, fz) || 1; fx /= l; fz /= l;
-  const lat = A[o + 3], P = _trafP; P.x = lerp(data[q0], data[q1], f) + fz * lat; P.y = lerp(data[q0 + 1], data[q1 + 1], f); P.z = lerp(data[q0 + 2], data[q1 + 2], f) - fx * lat; P.fx = fx; P.fz = fz; P.type = type; return P;
+  const lat = A[o + 3], P = _trafP; P.x = lerp(data[q0], data[q1], f) + fz * lat; P.y = lerp(data[q0 + 1], data[q1 + 1], f); P.z = lerp(data[q0 + 2], data[q1 + 2], f) - fx * lat; P.fx = fx; P.fz = fz; P.type = type;
+  if (NT.on) { const c = DRIVE.car; if (Math.hypot(P.x - c.x, P.z - c.z) < NT.R) return null; }   /* (not drawn there: the simulated vehicles are) */
+  return P;
 }
 /* separating-axis test for two rectangles on the ground: centre, unit heading, half length, half width */
 function rectsHit(ax, az, ux, uz, al, aw, bx, bz, vx, vz, bl, bw) {
@@ -5833,6 +5855,250 @@ function launchCar(S, k, pos, dx, dz, sp, T, o = {}) {
   S.aH.array[k] = si + 1; S.aH.needsUpdate = true;
   const d = HIT.data, w = HITN * 4, c = si * 4; d[c] = 0; d[c + 1] = T; d[c + 2] = spin; d[c + 3] = yL; d[w + c] = pos.x; d[w + c + 1] = pos.y; d[w + c + 2] = pos.z; d[w + c + 3] = Math.atan2(pos.fz, pos.fx); d[2 * w + c] = vx; d[2 * w + c + 1] = vy; d[2 * w + c + 2] = vz; d[2 * w + c + 3] = tl; HIT.tex.needsUpdate = true;
 }
+/* ---------- the traffic round the driven car. Within 240 m the boxes of the far traffic are not drawn; in their place are real vehicles (modelled in
+   Blender: vehicles/t-<kind>.glb, a few thousand triangles each, their paint coloured per vehicle) that are simulated one by one on the street map:
+   - each keeps its lane and its distance: it follows the vehicle ahead, the driven car included, and stops behind it (the "intelligent driver" rule);
+   - it slows for bends and turns, gives way when it turns or comes out of a lesser road, and after five seconds' wait edges out;
+   - a stopped car or a wreck in its lane is driven round when there is room; the horn makes those ahead pull over to the kerb and slow;
+   - nothing appears or vanishes in view near by: vehicles join at the edge of the ring (200 m and more ahead, where a far box leaves off, or
+     behind the camera) and leave beyond it;
+   - a hit is a collision of two masses: the impulse along the line between them, shared by mass (a taxi 1.4 t, a bus 16 t), with a little bounce. The
+     struck vehicle is then a loose body: it flies or slides, spins from a blow off its centre, rolls over from a hard one to its side, falls under
+     gravity, rubs to a stop on the road, and strikes others on the way. The driven car loses the speed it gave. A vehicle that stops on its wheels on
+     its road drives on; a wreck stays where it lies until it is out of sight ---------- */
+const NT = { on: false, ready: false, cars: [], all: [], cap: 64, R: 240, by: new Map(), cand: [], candW: 0, tC: -9, pGap: null, P: { isP: true, mode: 0 }, stats: { spawned: 0, gone: 0, hits: 0, rejoined: 0 } };
+const NT_COL = [[.62, .63, .65], [.03, .03, .035], [.28, .29, .31], [.86, .86, .84], [.05, .10, .26], [.32, .03, .03], [.10, .10, .11], [.42, .36, .27], [.10, .22, .16]];
+/* kind: size (m), mass (t), how common on roads and on side streets, the colours its paint may take (and its second paint) */
+const NT_KINDS = [
+  { id: 'taxi', len: 4.6, wid: 1.72, h: 1.52, m: 1.4, w: [.30, .36], tint: [[.62, .03, .03]] },
+  { id: 'car', len: 4.5, wid: 1.8, h: 1.45, m: 1.4, w: [.24, .28], tint: NT_COL },
+  { id: 'hatch', len: 4.3, wid: 1.82, h: 1.62, m: 1.6, w: [.16, .20], tint: NT_COL },
+  { id: 'van', len: 5.2, wid: 1.9, h: 2.1, m: 2.4, w: [.09, .09], tint: [[.80, .80, .78], [.75, .76, .78], [.16, .26, .46], [.55, .56, .58]] },
+  { id: 'lorry', len: 8.2, wid: 2.4, h: 3.2, m: 9, w: [.06, .02], tint: [[.16, .30, .52], [.66, .66, .64], [.50, .08, .06], [.12, .34, .20]], tint2: [[.80, .80, .78], [.62, .64, .66], [.30, .42, .30], [.70, .62, .44]] },
+  { id: 'bus', len: 11.6, wid: 2.5, h: 4.4, m: 16, w: [.09, 0], tint: [[.80, .57, .05], [.64, .06, .05], [.84, .80, .18]] },
+  { id: 'minibus', len: 7.0, wid: 2.05, h: 2.75, m: 4.5, w: [.06, .05], tint: [[.05, .36, .13], [.58, .04, .04]] } ];
+const NT_SPD = [22, 22, 14, 14, 13, 12, 9, 5.5, 4], NT_W = [3, 3, 2.6, 2.6, 2, 1.6, 1, .25, 0];
+function ntLoad() {
+  if (NT.loading) return; NT.loading = true; NT.cap = COARSE ? 44 : 64;   /* (fewer on a phone) */
+  const vs = BLD_VS.replace('attribute vec3 aCol;', 'attribute vec3 aCol;\n#ifdef TINT\nattribute vec3 aTint,aTint2;attribute float aPaint;\n#endif\n').replace('vCol=aCol;', 'vCol=aCol;\n#ifdef TINT\nif(aPaint>.5)vCol=aPaint>1.5?aTint2:aTint;\n#endif\n');
+  NT.mat = new THREE.ShaderMaterial({ uniforms: U, defines: { TINT: 1 }, vertexShader: vs, fragmentShader: PROP_FS(), side: THREE.DoubleSide });
+  NT_KINDS.forEach(K => gltfLoader().load(vehicleURL('t-' + K.id), gl => {
+    const P = [], N = [], Cc = [], A = [], Pt = [], I = [], _p = new THREE.Vector3(), _n = new THREE.Vector3(), nm = new THREE.Matrix3(); gl.scene.updateMatrixWorld(true);
+    gl.scene.traverse(o => { if (!o.isMesh) return; const g = o.geometry, pos = g.attributes.position, nor = g.attributes.normal, mt = Array.isArray(o.material) ? o.material[0] : o.material, base = P.length / 3, name = mt.name || ''; nm.getNormalMatrix(o.matrixWorld);
+      const col = mt.color || new THREE.Color(1, 1, 1), em = /^(lamp|sign)/.test(name) || (mt.emissive && mt.emissive.r + mt.emissive.g + mt.emissive.b > .05) ? 1 : 0, shiny = name === 'glass' || (mt.roughness ?? 1) < .3 ? 1 : 0, paint = name === 'paint' ? 1 : name === 'paint2' ? 2 : 0;
+      for (let k = 0; k < pos.count; k++) { _p.fromBufferAttribute(pos, k).applyMatrix4(o.matrixWorld); P.push(_p.x, _p.y, _p.z); if (nor) { _n.fromBufferAttribute(nor, k).applyMatrix3(nm).normalize(); N.push(_n.x, _n.y, _n.z); } else N.push(0, 1, 0); Cc.push(col.r, col.g, col.b); A.push(em, shiny, 0, 0); Pt.push(paint); }
+      if (g.index) for (let k = 0; k < g.index.count; k++) I.push(base + g.index.getX(k)); else for (let k = 0; k < pos.count; k++) I.push(base + k); });
+    /* (a dark patch on the road under it, as the driven car has) */
+    { const b = P.length / 3, hl = K.len / 2 + .1, hw = K.wid / 2 + .12; for (const [x, z] of [[-hl, -hw], [hl, -hw], [hl, hw], [-hl, hw]]) { P.push(x, .03, z); N.push(0, 1, 0); Cc.push(0, 0, 0); A.push(0, 0, 0, 0); Pt.push(0); } I.push(b, b + 2, b + 1, b, b + 3, b + 2); }
+    const n = P.length / 3, geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); geo.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3));
+    geo.setAttribute('aCol', new THREE.Float32BufferAttribute(Cc, 3)); geo.setAttribute('aP', new THREE.Float32BufferAttribute(A, 4)); geo.setAttribute('aQ', new THREE.Float32BufferAttribute(new Float32Array(n * 4), 4)); geo.setAttribute('aF', new THREE.Float32BufferAttribute(new Float32Array(n), 1)); geo.setAttribute('aPaint', new THREE.Float32BufferAttribute(Pt, 1)); geo.setIndex(I);
+    K.t1 = new THREE.InstancedBufferAttribute(new Float32Array(NT.cap * 3), 3); K.t2 = new THREE.InstancedBufferAttribute(new Float32Array(NT.cap * 3), 3); K.t1.setUsage(THREE.DynamicDrawUsage); K.t2.setUsage(THREE.DynamicDrawUsage); geo.setAttribute('aTint', K.t1); geo.setAttribute('aTint2', K.t2);
+    const mesh = new THREE.InstancedMesh(geo, NT.mat, NT.cap); mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage); mesh.frustumCulled = false; mesh.count = 0; mesh.visible = false; scene.add(mesh); K.mesh = mesh; K.tris = I.length / 3; NT.ready = true;
+    gl.scene.traverse(o => { if (o.isMesh) o.geometry.dispose(); });
+  }, undefined, err => console.warn('traffic model ' + K.id + ': ' + (err && err.message))));
+}
+function ntOff() { NT.on = false; if (NT.tok) NT.tok.clear(); NT.cars.length = 0; NT.all.length = 0; NT.by.clear(); NT.pGap = null; DYN.uSim.value.z = 0; for (const K of NT_KINDS) if (K.mesh) { K.mesh.visible = false; K.mesh.count = 0; } }
+/* the big junctions: nodes joined by short pieces of road (a roundabout, a crossing of dual carriageways) are one junction. NT.cl: each node's junction
+   (-1 where the node stands alone) */
+function ntClusters() { const E = DRIVE.E, N = DRIVE.N, p = new Int32Array(N.length), cnt = new Int32Array(N.length); for (let i = 0; i < p.length; i++) p[i] = i;
+  const f = i => { while (p[i] !== i) { p[i] = p[p[i]]; i = p[i]; } return i; }; for (const e of E) { if (e.dead || e.a === e.b || e.L >= SHORT) continue; const a = f(e.a), b = f(e.b); if (a !== b) p[a] = b; }
+  for (let i = 0; i < p.length; i++) cnt[f(i)]++; NT.cl = new Int32Array(N.length); for (let i = 0; i < p.length; i++) NT.cl[i] = cnt[f(i)] > 1 ? f(i) : -1; NT.tok = new Map();
+  /* NT.box: the pieces of road inside such a junction (a roundabout's longer arcs too) */
+  NT.box = new Uint8Array(E.length); for (const e of E) if (!e.dead && e.a !== e.b && (e.L < SHORT || (e.L < 60 && NT.cl[e.a] >= 0 && NT.cl[e.a] === NT.cl[e.b]))) NT.box[e.i] = 1; }
+const ntTokOut = a => { a.inC = null; };
+/* where across the road a vehicle keeps: the left half of a two-way road (its lanes shared out), any lane of a wide one-way road, the middle of a narrow one */
+function ntLane(e, a) {
+  /* (only as many lanes as the width holds at 2.7 m each: the map's lane counts are sometimes more than its widths) */
+  let lat; if (e.ow && e.lanes >= 2 && e.c < 7) { const nl = clamp(Math.floor((2 * e.hw - .5) / 2.7), 1, e.lanes); lat = ((nl - 1) / 2 - (a.ln % nl)) * Math.min(3.3, (2 * e.hw - .8) / nl); }
+  else if (laneOf(e) === 0) lat = 0; else { const lpd = clamp(Math.floor((e.hw - .2) / 2.7), 1, Math.max(1, Math.floor((e.lanes || 2) / 2))); lat = e.hw * ((a.ln % lpd) + .5) / lpd; }
+  const lim = Math.max(0, e.hw - a.wid / 2 - .15); return clamp(lat, -lim, lim);
+}
+/* the road taken at the end of this one: mostly straight on and along the bigger road, sometimes a turn; never the wrong way up a one-way street, a tramway or a dead end */
+function ntPick(a) {
+  const E = DRIVE.E, N = DRIVE.N, e = E[a.e], nd = a.d > 0 ? e.b : e.a, h = a.d > 0 ? dTan(e, e.L - .01) : dTan(e, 0) + PI, opt = []; let tot = 0, minC = 9, stop = 2.5;
+  for (const c of N[nd].adj) { if (c === a.e) continue; const x = E[c]; if (x.dead || x.a === x.b) continue; minC = Math.min(minC, x.c); stop = Math.max(stop, Math.min(x.hw, 9) + 1.5); if (x.rail || (x.ow && x.a !== nd)) continue;
+    const rel = Math.abs(wrapA(dLeave15(c, nd) - h)); if (rel > 2.5) continue;
+    const w = (rel < .5 ? 5 : rel < 1.9 ? 1.1 : .1) * [3, 3, 2.4, 2.4, 2, 2, 1, .3, .05][x.c] * (x.nm === e.nm && DRIVE.names[e.nm] ? 2 : 1) * (N[x.a === nd ? x.b : x.a].core ? 1 : .04) * (a.K.len > 7 && x.c > 6 ? .05 : 1);
+    opt.push(c, w, rel, x.a === nd ? 1 : -1); tot += w; }
+  a.latT = ntLane(e, a); a.next = null; if (!opt.length) return;
+  let r = Math.random() * tot, k = 0; for (; k < opt.length - 4; k += 4) { r -= opt[k + 1]; if (r <= 0) break; }
+  a.next = { c: opt[k], d: opt[k + 3], rel: opt[k + 2], minC, nd, stop: Math.min(stop, e.L * .5), C: NT.cl[nd] };   /* (stop: how far short of the junction's middle the line is: clear of the road that crosses) */ a.latN = ntLane(E[opt[k]], a);
+}
+function ntSpawn(T, fill) {
+  const car = DRIVE.car, E = DRIVE.E, R = NT.R;
+  if (T - NT.tC > 1.2 || !NT.cand.length) { NT.tC = T; NT.cand.length = 0; let tw = 0; for (const e of E) { if (e.dead || e.rail || e.a === e.b || e.c > 7 || e.L < 14) continue; const i = e.n >> 1, dx = e.xs[i] - car.x, dz = e.zs[i] - car.z, m = R + e.L / 2; if (Math.abs(dx) > m || Math.abs(dz) > m) continue; tw += e.L * NT_W[e.c]; NT.cand.push(e.i, tw); } NT.candW = tw; }
+  if (!NT.candW) return false; const fx = Math.cos(car.h ?? car.yaw) * Math.sign(car.v || 1), fz = Math.sin(car.h ?? car.yaw) * Math.sign(car.v || 1);
+  for (let tr = 0; tr < 8; tr++) { const r = Math.random() * NT.candW, C = NT.cand; let lo = 0, hi = C.length / 2 - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (C[m * 2 + 1] < r) lo = m + 1; else hi = m; }
+    const e = E[C[lo * 2]], u = 4 + Math.random() * (e.L - 8), p = dPos(e, u), dx = p[0] - car.x, dz = p[2] - car.z, d = Math.hypot(dx, dz); if (d > R - 6) continue;
+    /* in view it joins far off; behind the camera it may join nearer; at the start of a drive anywhere that is not right by the car */
+    const ahead = (dx * fx + dz * fz) / (d || 1); if (d < (fill ? 45 : ahead > .1 ? 200 : ahead > -.35 ? 150 : 95)) continue;
+    let near = false; for (const o of NT.cars) if (Math.abs(o.x - p[0]) < 14 && Math.abs(o.z - p[2]) < 14) { near = true; break; } if (near) continue;
+    const road = e.c <= 5 ? 0 : 1; let tw = 0; for (const K of NT_KINDS) if (K.mesh) tw += K.w[road]; if (!tw) return false; let q = Math.random() * tw, K = null; for (const X of NT_KINDS) { if (!X.mesh) continue; K = X; q -= X.w[road]; if (q <= 0) break; }
+    let dd = e.ow ? 1 : Math.random() < .5 ? 1 : -1, h = dTan(e, u) + (dd < 0 ? PI : 0);
+    /* (most come towards the car's part of town: one that sets off outwards from the edge of the ring is gone again in seconds) */
+    if (!fill && (dx * Math.cos(h) + dz * Math.sin(h)) / (d || 1) > .2) { if (!e.ow) { dd = -dd; h += PI; } else if (Math.random() < .75) continue; }
+    const a = { id: NT.seq = (NT.seq || 0) + 1, K, len: K.len, wid: K.wid, h: K.h, m: K.m, tint: K.tint[Math.floor(Math.random() * K.tint.length)], tint2: K.tint2 ? K.tint2[Math.floor(Math.random() * K.tint2.length)] : NT_COL[0], ln: Math.floor(Math.random() * 4), vk: .78 + Math.random() * .3,
+      e: e.i, d: dd, u, v: 0, lat: 0, latT: 0, next: null, mode: 0, x: 0, y: p[1] + (e.br ? .14 : .32), z: 0, yaw: h, pitch: 0, roll: 0, vx: 0, vy: 0, vz: 0, wy: 0, wr: 0, yc: 0, wait: 0, grow: fill ? 1 : 0, imm: 0, aside: 0, passT: 0, passLat: 0, yield: -1, block: null, tRest: 0 };
+    ntPick(a); a.lat = a.latT; a.v = NT_SPD[e.c] * a.vk * .8; a.x = p[0] + Math.sin(h) * a.lat; a.z = p[2] - Math.cos(h) * a.lat; NT.cars.push(a); NT.stats.spawned++; return true; }
+  return false;
+}
+/* how far to whatever is ahead of a in its way, and how fast that is going the same way: [gap from bumper to bumper, its speed] */
+const _ntL = [1e9, 0];
+function ntLead(a) {
+  const E = DRIVE.E, e = E[a.e]; let gap = 1e9, lv = 0, src = 0; a.block = null; const hwid = o => (a.wid + o.wid) / 2 + .25;
+  const L0 = NT.by.get(a.e); if (L0) for (const o of L0) { if (o === a) continue; const s = (o.u - a.u) * a.d; if (s <= 0 || s > 80) continue; const same = o.d === a.d;
+    if (Math.abs((same ? o.lat : -o.lat) - a.lat) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); if (Math.abs(o.v) < .4) a.block = o; } } }
+  const rem = a.d > 0 ? e.L - a.u : a.u;
+  if (rem < 70 && a.next) { const L1 = NT.by.get(a.next.c), e1 = E[a.next.c]; if (L1) for (const o of L1) { if (o === a) continue; const s = rem + (a.next.d > 0 ? o.u : e1.L - o.u); if (s > 80) continue; const same = o.d === a.next.d;
+      if (Math.abs((same ? o.lat : -o.lat) - (a.latN ?? a.lat)) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); if (Math.abs(o.v) < .4) a.block = o; } } } }
+  /* whatever else stands in the way, wherever it is on the map: a wreck, a body sliding by, a vehicle crossing */
+  const hx = Math.cos(a.yaw), hz = Math.sin(a.yaw); for (const o of NT.all) { if (o === a || (!o.mode && o.e === a.e)) continue;
+    /* (two that stand in each other's way on roads that run together: the elder goes; and one held up a quarter of a minute stops minding the others) */
+    if (!o.mode && !o.isP && !a.isP && ((o.block === a && a.id < o.id) || a.stuck > 8)) continue;
+    const dx = o.x - a.x, dz = o.z - a.z; if (Math.abs(dx) > 28 || Math.abs(dz) > 28 || Math.abs(o.y - a.y) > 3) continue;
+    const f = dx * hx + dz * hz, l = dx * hz - dz * hx, reach = (a.len + o.len) / 2; if (f < reach * .4 || f > reach + 3 + Math.abs(a.v) * 1.1 || Math.abs(l) > hwid(o)) continue;
+    const g = f - reach; if (g < gap) { gap = g; src = o.mode || o.isP ? 0 : 1; lv = o.mode ? o.vx * hx + o.vz * hz : o.v * Math.cos(o.yaw - a.yaw); if (Math.abs(lv) < .4) { a.block = o; a.blockL = l; } } }
+  /* and along the way it will actually take, round the corner too: three points 5, 9 and 13 m on are looked at for anything standing there (the driven
+     car waiting by a junction, a wreck). Straight ahead alone let a turning vehicle sweep through them */
+  if (!a.isP) { const reachV = 5 + Math.abs(a.v) * 1.3; for (let k = 0; k < 3; k++) { const sA = 5 + k * 4; if (sA > reachV + 4) break; let ee = e, uu, la = a.lat, dd = a.d;
+      if (sA < rem) uu = a.u + a.d * sA; else if (a.next) { ee = E[a.next.c]; dd = a.next.d; const s2 = Math.min(sA - rem, ee.L); uu = dd > 0 ? s2 : ee.L - s2; la = a.latN ?? a.lat; } else break;
+      const p = dPos(ee, uu), h = dTan(ee, uu) + (dd < 0 ? PI : 0), fx = p[0] + Math.sin(h) * la, fz = p[2] - Math.cos(h) * la;
+      for (const o of NT.all) { if (o === a || (!o.mode && !o.isP) || (o.isP && (o.e === a.e || Math.abs(o.v) > 3))) continue;
+        const dx = fx - o.x, dz = fz - o.z; if (Math.abs(dx) > 9 || Math.abs(dz) > 9 || Math.abs(o.y - p[1]) > 3) continue; const ox = Math.cos(o.yaw), oz = Math.sin(o.yaw);
+        if (Math.abs(dx * ox + dz * oz) < o.len / 2 + .8 && Math.abs(dx * oz - dz * ox) < (o.wid + a.wid) / 2 + .2) { const g = Math.max(0, sA - a.len / 2 - 2); if (g < gap) { gap = g; lv = 0; a.block = o; a.blockL = (o.x - a.x) * hz - (o.z - a.z) * hx; } } } } }
+  /* giving way: a vehicle that turns, or comes out of a lesser road, waits at the line while anything else is within about three seconds of the junction */
+  a.yield = -1;
+  /* (a vehicle already inside a big junction, on one of its short pieces, clears it: it neither gives way nor waits there, or a roundabout locks solid) */
+  const inBox = NT.box[a.e] === 1;
+  /* a big junction is entered in turns: one approach at a time has it, for five seconds, and the next gets it when those inside have left. (Giving way
+     by eye, as at a plain junction, locked a busy roundabout solid.) While the driven car is moving through or up to it, nobody else sets off into it */
+  if (!a.isP && !inBox && a.next && a.next.C >= 0 && a.wait < 20 && rem < 7 + a.next.stop + a.v * a.v / 6) { const C = a.next.C, T = ST.t; let tk = NT.tok.get(C); if (!tk) NT.tok.set(C, tk = { edge: -1, until: 0, inside: 0, last: 0, want: -9 });
+    const g = rem - a.next.stop - a.len / 2; let go = (tk.edge === a.e && T < tk.until) || g < -.5 || a.inC === C;   /* (one already over the line clears the junction: it does not stop in its mouth) */
+    /* (its turn is over and the junction is empty: the next approach takes it; the same one again only if nobody else has asked) */
+    if (!go && T >= tk.until && tk.inside === 0 && !(NT.pC0 === C || NT.pC1 === C) && !(tk.edge === a.e && T - tk.want < 1.5)) { tk.edge = a.e; tk.until = T + 6; go = true; }
+    if (!go) { if (tk.edge !== a.e) tk.want = T; if (g < gap) { gap = g; lv = 0; src = 2; } } else if (g < 0) a.inC = C; }
+  if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 9 + a.v * a.v / 5 && (a.next.rel > .5 || e.c > a.next.minC) && a.wait < 5) { const nd = a.next.nd; let threat = false;
+    for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if ((o.d > 0 ? e2.b : e2.a) !== nd || o.yield === nd) continue; const dn = o.d > 0 ? e2.L - o.u : o.u; if (dn < 55 && dn / Math.max(Math.abs(o.v), 2) < 3.2) { threat = true; break; } } if (threat) break; }
+    if (threat) { a.yield = nd; const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; } } }
+  /* merging: of two vehicles coming by different roads into the same lane of the same road, the one nearer the junction leads the other */
+  if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 60) { const nd = a.next.nd; for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c];
+      for (const o of L2) { if (!o.next || o.next.nd !== nd || o.next.c !== a.next.c || Math.abs((o.latN ?? 0) - (a.latN ?? 0)) >= hwid(o)) continue; const ro = o.d > 0 ? e2.L - o.u : o.u; if (ro > rem || (ro === rem && o.u > a.u)) continue;
+        const g = rem - ro - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = Math.max(0, o.v); src = 2; } } } }
+  /* and nobody drives into a junction while a vehicle that came in by another road is still crossing it */
+  if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 7 + a.next.stop + a.v * a.v / 6 && a.wait < 6) { const nd = a.next.nd; let busy = false;
+    for (const c of DRIVE.N[nd].adj) { if (c === a.e || c === a.next.c) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if ((o.d > 0 ? e2.a : e2.b) !== nd) continue; if ((o.d > 0 ? o.u : e2.L - o.u) < a.next.stop + 1 + o.len / 2) { busy = true; break; } } if (busy) break; }
+    if (busy) { const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; } } }
+  a.src = src; _ntL[0] = gap; _ntL[1] = lv; return _ntL;
+}
+/* the road deck or the ground under a loose body: the highest deck that is not above it (so a car under a flyover stays under it, and one knocked off a
+   flyover falls to the road below), else the land; in a tunnel, where the land is the hill overhead, the level it was on */
+function ntGround(x, z, yb, fb) { const RH = DRIVE.RH; let y = -1e9; if (RH) { const gx = Math.floor(x / 16), gz = Math.floor(z / 16);
+    for (let a = -1; a <= 1; a++) for (let c2 = -1; c2 <= 1; c2++) { const c = RH.get((gx + a) * 65536 + gz + c2); if (!c) continue; for (let j = 0; j < c.length; j += 4) { const yy = c[j + 3]; if (yy > yb + 1.2 || yy <= y) continue; if (Math.hypot(c[j] - x, c[j + 1] - z) - c[j + 2] < 1) y = yy; } } }
+  if (y > -1e8) return y; const g = groundY(x, z); return Number.isFinite(g) && g <= yb + 2.5 ? g : fb; }
+/* a struck vehicle becomes a loose body */
+function ntLoose(a, vx, vz, vy, wy, wr, T) { ntTokOut(a); if (!a.mode) { a.yc = a.y + a.h / 2; a.roll = 0; } a.mode = 1; a.vx = vx; a.vz = vz; a.vy = Math.max(a.vy || 0, vy); a.wy = wy; a.wr = wr; a.imm = T + .35; a.grow = 1; a.wait = 0; }
+const _ntM = new THREE.Matrix4(), _ntM2 = new THREE.Matrix4(), _ntS = new THREE.Vector3();
+function ntStep(dt, G0) {
+  const car = DRIVE.car, E = DRIVE.E; if (!car || !E || !NT.ready) return; if (!NT.cl) ntClusters(); const T = ST.t, V = DRIVE.V || VEHICLES[0], R = NT.R, cars = NT.cars; dt = Math.min(dt, .05);
+  if (!NT.on) { NT.on = true; NT.fill = T + .6; }
+  for (const K of NT_KINDS) if (K.mesh) K.mesh.visible = true;
+  /* (the car has been put down somewhere else: the ring is filled afresh) */
+  if (NT.px !== undefined && Math.hypot(car.x - NT.px, car.z - NT.pz) > 60) NT.fill = T + .6; NT.px = car.x; NT.pz = car.z;
+  DYN.uSim.value.set(car.x, car.z, R);
+  const ph = car.h ?? car.yaw, pfx = Math.cos(ph), pfz = Math.sin(ph), cy = car.fly ? car.fly.y : car.y, P = NT.P;
+  P.e = car.e; P.d = car.d; P.u = car.u; P.lat = car.lat; P.v = car.v; P.len = V.len; P.wid = V.wid; P.x = car.x; P.y = cy; P.z = car.z; P.yaw = car.yaw; P.still = Math.abs(car.v) < .5 ? (P.still || 0) + dt : 0;
+  { const pe = E[car.e], mov = !G0 && P.still < 3; NT.pC0 = mov && (pe.L < SHORT || car.u < 14) ? NT.cl[pe.a] : -2; NT.pC1 = mov && (pe.L < SHORT || pe.L - car.u < 14) ? NT.cl[pe.b] : -2; } P.m = V.mass || (V.mass = Math.max(.9, V.len * V.wid * V.h * .11));
+  /* who is here: those gone beyond the ring leave; new ones join at its edge */
+  const want = Math.round(NT.cap * clamp(DYN.uTraffic.value / .7, 0, 1)), fill = T < NT.fill;
+  for (let i = cars.length - 1; i >= 0; i--) { const a = cars[i], dx = a.x - car.x, dz = a.z - car.z, d = Math.hypot(dx, dz), behind = dx * pfx + dz * pfz < -20;
+    if (d > R + 30 || (a.mode === 2 && T - a.tRest > 4 && (d > 150 || (d > 80 && behind))) || (a.wreck && T - a.tRest > 20 && behind && d > 40) || (a.wait > 30 && behind && d > 90) || i >= want + 6) { ntTokOut(a); cars[i] = cars[cars.length - 1]; cars.pop(); NT.stats.gone++; } }
+  for (let k = fill ? 6 : 2; k > 0 && cars.length < want; k--) if (!ntSpawn(T, fill)) break;
+  /* who is on which road */
+  for (const tk of NT.tok.values()) tk.inside = 0;
+  const by = NT.by; by.clear(); const all = NT.all; all.length = 0; for (const a of cars) { all.push(a); if (a.mode) continue; if (a.inC != null) { const tk = NT.tok.get(a.inC); if (tk) tk.inside++; } let L = by.get(a.e); if (!L) by.set(a.e, L = []); L.push(a); }
+  if (!G0 && !car.fly) { all.push(P); let L = by.get(P.e); if (!L) by.set(P.e, L = []); L.push(P); }
+  for (const a of cars) {
+    if (a.grow < 1) a.grow = Math.min(1, a.grow + dt * 2);
+    if (!a.mode) {   /* driving */
+      let e = E[a.e]; const rem = a.d > 0 ? e.L - a.u : a.u, ld = ntLead(a), gap = ld[0], lv = ld[1]; a.gap = gap;
+      let v0 = NT_SPD[e.c] * a.vk; { const h1 = dTan(e, a.u), h2 = dTan(e, clamp(a.u + 12 * a.d, 0, e.L)), kq = Math.abs(wrapA(h2 - h1)) / 12; if (kq > .004) v0 = Math.min(v0, Math.sqrt(2.6 / kq)); }
+      if (!a.next) v0 = Math.min(v0, 1.5 + rem * .3); else if (rem < 40) { const r = a.next.rel; if (r > 1.2) v0 = Math.min(v0, 4 + rem * .25); else if (r > .6) v0 = Math.min(v0, 6.5 + rem * .25); }
+      const lim = Math.max(0, e.hw - a.wid / 2 - .15); let latT = a.latT;
+      if (a.aside > T) { latT = lim; v0 = Math.min(v0, 3); }   /* the horn: over to the kerb, and slow */
+      else if (a.passT > T) latT = a.passLat;
+      /* something that will not move stands in the lane (a wreck, the driven car stopped for two seconds): it is driven round, if the road is wide enough.
+         A queue of traffic is not: it is waited behind */
+      else if (a.block && a.yield < 0 && (a.block.mode || (a.block.isP && P.still > 2))) { const o = a.block, l = o.mode || o.e !== a.e ? a.blockL || 0 : (o.d === a.d ? o.lat : -o.lat) - a.lat, need = (a.wid + o.wid) / 2 + .7, sg = Math.sign(l) || -Math.sign(a.lat || 1), tl = clamp(a.lat - sg * (need - Math.abs(l)), -lim, lim);
+        if (Math.abs(tl - a.lat) > .3 && Math.abs(tl - a.lat) + Math.abs(l) > need - .1) { a.passLat = tl; a.passT = T + 6; latT = tl; } }
+      /* across the road only as fast as it moves along it (a standing car cannot go sideways), and never into a vehicle alongside */
+      { let dl = clamp(clamp(latT, -lim, lim) - a.lat, -1, 1) * Math.min(1.6, .3 * a.v) * dt; const L0 = by.get(a.e);
+        if (dl && L0) for (const o of L0) { if (o === a || Math.abs(o.u - a.u) > (o.len + a.len) / 2 + 1.5) continue; const ol = o.d === a.d ? o.lat : -o.lat, need = (a.wid + o.wid) / 2 + .3, now = Math.abs(ol - a.lat); if (now >= need - .05 && Math.abs(ol - a.lat - dl) < need) { dl = 0; break; } }
+        a.lat += dl; }
+      const A = a.m > 4 ? 1.3 : 2.4; let acc = A * (1 - (a.v / Math.max(v0, .5)) ** 4);
+      if (gap < 1e8) { const ss = 2 + a.v * 1.0 + a.v * (a.v - lv) / (2 * Math.sqrt(A * 3.2)); acc -= A * (Math.max(ss, 0) / Math.max(gap, .1)) ** 2; }
+      a.v = Math.max(0, a.v + clamp(acc, -9, A) * dt); if (gap < .25) a.v = Math.min(a.v, Math.max(lv, 0));
+      if (a.passT > T && gap > .7 && a.v < .7 && Math.abs(a.passLat - a.lat) > .2) a.v = .7;   /* (pulling out from close behind what it passes: a crawl, turning out) */
+      a.wait = a.v < .5 ? a.wait + dt : a.v > 2 ? 0 : a.wait; a.stuck = a.v > 2 ? 0 : a.v < .5 && a.src === 1 ? (a.stuck || 0) + dt : a.stuck || 0;   /* (stuck: held up by a vehicle across its way, not in a queue or at a line) */
+      let du = a.v * dt; for (let g = 0; g < 6 && du > 0; g++) { const rm = a.d > 0 ? e.L - a.u : a.u; if (du < rm) { a.u += a.d * du; break; } du -= rm;
+        if (!a.next) { a.d = -a.d; a.u = a.d > 0 ? .01 : e.L - .01; a.lat = -a.lat; a.v = 0; ntPick(a); break; }
+        if (a.next.C >= 0) { a.inC = a.next.C; const tk = NT.tok.get(a.inC); if (tk) tk.inside++; } else if (!NT.box[a.next.c]) a.inC = null;
+        a.e = a.next.c; a.d = a.next.d; e = E[a.e]; a.u = a.d > 0 ? 0 : e.L; ntPick(a); }
+      if (a.inC != null && !NT.box[a.e] && (a.d > 0 ? a.u : e.L - a.u) > 6 && !(a.next && a.next.C === a.inC)) ntTokOut(a);   /* (out of the big junction: its turn can pass on) */
+      /* where that is: the place on the road is followed a little behind, which rounds the corners at junctions; it faces the way it moves */
+      const p = dPos(e, a.u), h = dTan(e, a.u) + (a.d < 0 ? PI : 0), tx = p[0] + Math.sin(h) * a.lat, tz = p[2] - Math.cos(h) * a.lat, ty = p[1] + (e.br ? .14 : .32), k = 1 - Math.exp(-dt * 11), ox = a.x, oz = a.z;
+      a.x += (tx - a.x) * k; a.z += (tz - a.z) * k; a.y += (ty - a.y) * (1 - Math.exp(-dt * 14)); const mv = Math.hypot(a.x - ox, a.z - oz);
+      if (mv > .3 * dt) { a.yaw += wrapA(Math.atan2(a.z - oz, a.x - ox) - a.yaw) * Math.min(1, dt * 9); const p2 = dPos(e, clamp(a.u + 3 * a.d, 0, e.L)); a.pitch += (Math.atan2(p2[1] - p[1], 3) - a.pitch) * Math.min(1, dt * 5); }
+      a.yc = a.y + a.h / 2;
+    } else {   /* a loose body, or a wreck at rest */
+      const he = Math.abs(Math.cos(a.roll)) * a.h / 2 + Math.abs(Math.sin(a.roll)) * a.wid / 2;
+      if (a.mode === 1) {
+        a.vy -= 9.8 * dt; a.x += a.vx * dt; a.z += a.vz * dt; a.yc += a.vy * dt; const gy = (a.gy = ntGround(a.x, a.z, a.yc - he, a.gy ?? a.y - .3)) + .3;
+        if (a.yc - he <= gy) { a.yc = gy + he; a.vy = a.vy < -2.5 ? -a.vy * .22 : 0;
+          /* on the ground: on its wheels it rolls on along its length and scrubs sideways; on its side or roof it slides on metal */
+          const up = Math.cos(a.roll) > .7, hx = Math.cos(a.yaw), hz = Math.sin(a.yaw); let al = a.vx * hx + a.vz * hz, la = a.vx * hz - a.vz * hx;
+          const dec = (v, d) => Math.abs(v) <= d ? 0 : v - Math.sign(v) * d; al = dec(al, (up ? 3.2 : 6) * dt); la = dec(la, (up ? 7.5 : 6) * dt); a.vx = al * hx + la * hz; a.vz = al * hz - la * hx;
+          a.wy *= Math.exp(-dt * (up ? 2.6 : 1.8)); const q = Math.round(a.roll / (PI / 2)) * (PI / 2); if (Math.abs(a.wr) < 2.2) { a.wr = 0; a.roll += (q - a.roll) * Math.min(1, dt * 7); } else a.wr *= Math.exp(-dt * 2.2);
+          a.pitch *= Math.exp(-dt * 6);
+          if (Math.hypot(a.vx, a.vz) < .35 && Math.abs(a.wy) < .25 && a.wr === 0 && Math.abs(q - a.roll) < .04) { a.mode = 2; a.tRest = T; a.vx = a.vz = a.wy = 0; a.v = 0; a.wreck = Math.abs(wrapA(a.roll)) > .2; } }
+        a.yaw += a.wy * dt; a.roll += a.wr * dt; a.y = a.yc - he;
+        /* it strikes what it meets */
+        const sp = Math.hypot(a.vx, a.vz); if (sp > 2 && a.imm < T) for (const o of cars) { if (o === a || o.imm > T) continue; const dx = o.x - a.x, dz = o.z - a.z, rr = (a.len + o.len) * .36; if (Math.abs(dx) > rr || Math.abs(dz) > rr || Math.abs(o.yc - a.yc) > 2.2) continue; const d = Math.hypot(dx, dz); if (d > rr || d < .01) continue;
+          const nx = dx / d, nz = dz / d, ovx = o.mode ? o.vx : Math.cos(o.yaw) * o.v, ovz = o.mode ? o.vz : Math.sin(o.yaw) * o.v, vr = (a.vx - ovx) * nx + (a.vz - ovz) * nz; if (vr < 1) continue;
+          const J = 1.25 * vr * a.m * o.m / (a.m + o.m); a.vx -= nx * J / a.m; a.vz -= nz * J / a.m; a.imm = T + .25;
+          ntLoose(o, ovx + nx * J / o.m, ovz + nz * J / o.m, Math.min(3, vr * .08), clamp((Math.cos(o.yaw) * nz - Math.sin(o.yaw) * nx) * vr * .2, -4, 4), 0, T); NT.stats.hits++;
+          if (vr > 4 && !G0) { DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); } break; }
+      } else if (!a.wreck && T - a.tRest > 1.5) {
+        /* at rest on its wheels: if that is on its road, it drives on from there */
+        const e = E[a.e]; let bu = a.u, bd = 1e9; for (let u = Math.max(0, a.u - 40); u <= Math.min(e.L, a.u + 40); u += 2) { const p = dPos(e, u), d = (p[0] - a.x) ** 2 + (p[2] - a.z) ** 2; if (d < bd) { bd = d; bu = u; } }
+        if (Math.sqrt(bd) < e.hw + 1) { const p = dPos(e, bu), h = dTan(e, bu) + (a.d < 0 ? PI : 0); a.u = bu; a.lat = clamp((a.x - p[0]) * Math.sin(h) - (a.z - p[2]) * Math.cos(h), -e.hw, e.hw); a.mode = 0; a.v = 0; a.wait = 0; a.roll = 0; a.y = a.yc - a.h / 2; ntPick(a); NT.stats.rejoined++; }
+        else a.wreck = true;   /* (off the road: a wreck) */ }
+    }
+  }
+  /* the driven car strikes one: two masses, the impulse along the line between them, a little bounce */
+  if (!G0) { const ux = Math.cos(car.yaw), uz = Math.sin(car.yaw), al = V.len / 2, aw = V.wid / 2, pvx = pfx * car.v, pvz = pfz * car.v, pc = cy + V.h / 2;
+    for (const a of cars) { if (a.imm > T || Math.abs(a.x - car.x) > 14 || Math.abs(a.z - car.z) > 14 || Math.abs(a.yc - pc) > 2.4 || a.grow < 1) continue; const hx = Math.cos(a.yaw), hz = Math.sin(a.yaw);
+      if (!rectsHit(car.x, car.z, ux, uz, al, aw, a.x, a.z, hx, hz, a.len / 2, a.wid / 2)) continue;
+      let nx = a.x - car.x, nz = a.z - car.z; const d = Math.hypot(nx, nz) || 1; nx /= d; nz /= d; const avx = a.mode ? a.vx : hx * a.v, avz = a.mode ? a.vz : hz * a.v, vr = (pvx - avx) * nx + (pvz - avz) * nz;
+      if (vr < .4) { a.imm = T + .1; continue; }
+      const mp = P.m, J = 1.3 * vr * mp * a.m / (mp + a.m), dva = J / a.m, latN = nx * hz - nz * hx, heavy = a.m > 4;
+      ntLoose(a, avx + nx * dva, avz + nz * dva, clamp(vr * .11, 0, 6) * (heavy ? .35 : 1), clamp((hx * nz - hz * nx) * vr * .22 + (Math.random() - .5) * .6, -5, 5), Math.abs(latN) > .5 && dva > 6.5 && !heavy ? -Math.sign(latN) * clamp(dva * .45, 2.4, 7) : 0, T);
+      { const along = nx * pfx + nz * pfz, nv = car.v - (J / mp) * along * .85; car.v = Math.sign(nv) === Math.sign(car.v) ? nv : 0; }
+      NT.stats.hits++;
+      if (vr > 4) { DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); DRIVE.boost = Math.min(1, (DRIVE.boost || 0) + .05); }
+      DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + clamp(vr / 40, .1, .5) * (heavy ? 1.4 : 1)); sfxOne('hit', clamp(vr / 14, .3, 1));
+      if (vr > 8 && navigator.vibrate) try { navigator.vibrate(18); } catch (err) { /* not allowed */ } } }
+  /* what is ahead of the driven vehicle (a ride's bus keeps its distance by it) */
+  if (!G0) { P.next = null; const pl = DRIVE.plan0; if (pl && pl.path && pl.path.steps && pl.path.steps[0]) { const s0 = pl.path.steps[0]; P.next = { c: s0.c, d: s0.d, rel: 0, minC: 0, nd: pl.nd, stop: 2.5 }; P.latN = car.lat; } P.isP = true; const ld = ntLead(P); NT.pGap = ld[0] < 1e8 ? [ld[0], ld[1]] : null; } else NT.pGap = null;
+  /* draw them */
+  for (const K of NT_KINDS) K.n = 0;
+  for (const a of cars) { const K = a.K, i = K.n++; if (i >= NT.cap) { K.n--; continue; } const m = _ntM; m.makeRotationY(-a.yaw); if (a.pitch) m.multiply(_ntM2.makeRotationZ(a.pitch)); if (a.roll) m.multiply(_ntM2.makeRotationX(a.roll));
+    const te = m.elements, hh = a.h / 2; if (a.grow < 1) m.scale(_ntS.set(a.grow, a.grow, a.grow)); const g = a.grow; m.setPosition(a.x - te[4] / g * hh * g, a.yc - te[5] / g * hh * g, a.z - te[6] / g * hh * g);
+    m.toArray(K.mesh.instanceMatrix.array, i * 16); K.t1.array.set(a.tint, i * 3); K.t2.array.set(a.tint2, i * 3); }
+  for (const K of NT_KINDS) if (K.mesh) { K.mesh.count = K.n; K.mesh.instanceMatrix.needsUpdate = true; K.t1.needsUpdate = true; K.t2.needsUpdate = true; }
+}
+/* the horn, for the vehicles of the ring: those ahead in the way pull over to the kerb and slow */
+function ntHorn() { const car = DRIVE.car, T = ST.t, fx = Math.cos(car.h ?? car.yaw), fz = Math.sin(car.h ?? car.yaw); let n = 0;
+  for (const a of NT.cars) { if (a.mode) continue; const dx = a.x - car.x, dz = a.z - car.z, f = dx * fx + dz * fz, l = dx * fz - dz * fx; if (f < 2 || f > 70 || Math.abs(l) > 5 || Math.abs(a.y - car.y) > 3.5) continue; a.aside = T + 4; n++; } return n; }
 /* the driven car hits something: it flies off to the side; you keep your speed, the combo grows and the boost tank fills a little */
 function playerHit(S, k, pos, car, V, T) {
   const sp = Math.abs(car.v), sg = Math.sign(car.v || 1), cfx = Math.cos(car.h ?? car.yaw) * sg, cfz = Math.sin(car.h ?? car.yaw) * sg, heavy = pos.type >= 2;
@@ -5869,15 +6135,15 @@ function crashStep() {
 /* the horn: vehicles ahead in your way hop aside and land on their wheels */
 function dHorn() {
   const car = DRIVE.car; if (!car || DRIVE.garage) return; const V = DRIVE.V || VEHICLES[0], T = ST.t, fx = Math.cos(car.h ?? car.yaw), fz = Math.sin(car.h ?? car.yaw), lx = fz, lz = -fx;
-  sfx(V.id === 'icecream' ? 'jingle' : V.id === 'tram' ? 'bell' : 'horn'); let n = 0;
+  sfx(V.id === 'icecream' ? 'jingle' : V.id === 'tram' ? 'bell' : 'horn'); let n = 0; if (NT.on) ntHorn();
   for (const S of TRAFS) { trafIndex(S); const rows = S.hash.get(Math.floor(car.x / 256) * 65536 + Math.floor(car.z / 256)); if (!rows) continue;
     for (const j of rows) for (const k of S.rowInst[j]) { if (S.aH.array[k]) continue; const p = trafAt(S, k, T); if (!p) continue; const dx = p.x - car.x, dz = p.z - car.z, f = dx * fx + dz * fz, l = dx * lx + dz * lz;
       if (f < 2 || f > 60 || Math.abs(l) > 4.6 || Math.abs(p.y - car.y) > 3.5) continue; const sd = Math.sign(l) || (Math.random() < .5 ? -1 : 1); let ax = lx * sd + fx * .25, az = lz * sd + fz * .25; const al = Math.hypot(ax, az); launchCar(S, k, p, ax / al, az / al, 6, T, { soft: true }); n++; } }
   const b = document.getElementById('dHorn'); if (b) { b.classList.remove('pop'); void b.offsetWidth; b.classList.add('hot', 'pop'); clearTimeout(DRIVE.hornTo); DRIVE.hornTo = setTimeout(() => b.classList.remove('hot'), 260); }
   try { if (navigator.vibrate) navigator.vibrate(18); } catch (e) { /* no haptics */ }
 }
-/* ---------- the sounds of driving, all made here (no files): the horn, bell and chimes; an engine whose note climbs through five gears; the wind;
-   tyres that squeal in a drift, a slide or a hard stop; a thump from a kerb, a landing or a knock; the rush of a boost. Sound in More puts them all
+/* ---------- the sounds of driving, all made here (no files): the horn, bell and chimes; a motor's soft hum that glides up through four gears; the wind;
+   tyres that hiss in a drift or a slide; a thump from a kerb, a landing or a knock; the rush of a boost. Sound in More puts them all
    off (kept in `hk-sfx`); a phone's silent switch mutes them too. They begin with the touch that starts a drive, and stop when the page is hidden ---------- */
 const SFX = { ac: null, on: true, eng: null, gear: 0, last: {} };
 function sfxWake() { if (!SFX.on || document.hidden) return null; try { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; const ac = SFX.ac || (SFX.ac = new AC()); if (ac.state !== 'running') ac.resume(); return ac; } catch (e) { return null; } }
@@ -5885,25 +6151,27 @@ function sfxEngine(ac) {
   const out = ac.createGain(); out.gain.value = 1; out.connect(ac.destination);
   const nb = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate), d = nb.getChannelData(0); let r = 20261215; for (let i = 0; i < d.length; i++) { r = (r * 1664525 + 1013904223) >>> 0; d[i] = r / 2147483648 - 1; }
   const noise = ac.createBufferSource(); noise.buffer = nb; noise.loop = true; noise.start();
-  const osc = (type, v) => { const o = ac.createOscillator(), g = ac.createGain(); o.type = type; o.frequency.value = 60; g.gain.value = v; o.connect(g); o.start(); return [o, g]; };
-  const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 300; lp.Q.value = 1.4; const eg = ac.createGain(); eg.gain.value = 0; lp.connect(eg); eg.connect(out);
-  const o1 = osc('sawtooth', .5), o2 = osc('square', .3), o3 = osc('sawtooth', .3); for (const o of [o1, o2, o3]) o[1].connect(lp); o3[0].detune.value = 9;
+  /* the motor: a soft hum, four pure tones (the note, its octave, and a little of the two above) under a low-pass at 900 Hz. The first try was saw and
+     square waves: a buzz, and harsh from a phone's small speaker. The octave carries it there, where the note itself is too low to be heard */
+  const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 900; lp.Q.value = .5; const eg = ac.createGain(); eg.gain.value = 0; lp.connect(eg); eg.connect(out);
+  const o = [.5, .42, .12, .05].map(v => { const q = ac.createOscillator(), g = ac.createGain(); q.type = 'sine'; q.frequency.value = 80; g.gain.value = v; q.connect(g); g.connect(lp); q.start(); return q; });
   const wl = ac.createBiquadFilter(); wl.type = 'lowpass'; wl.frequency.value = 500; const wg = ac.createGain(); wg.gain.value = 0; noise.connect(wl); wl.connect(wg); wg.connect(out);
-  const q1 = ac.createBiquadFilter(); q1.type = 'bandpass'; q1.frequency.value = 1650; q1.Q.value = 9; const q2 = ac.createBiquadFilter(); q2.type = 'bandpass'; q2.frequency.value = 2300; q2.Q.value = 12; const qg = ac.createGain(); qg.gain.value = 0; noise.connect(q1); noise.connect(q2); q1.connect(qg); q2.connect(qg); qg.connect(out);
-  SFX.eng = { out, noise, nb, lp, eg, o: [o1[0], o2[0], o3[0]], wl, wg, qg, q1 };
+  const q1 = ac.createBiquadFilter(); q1.type = 'bandpass'; q1.frequency.value = 1000; q1.Q.value = 3.5; const qg = ac.createGain(); qg.gain.value = 0; noise.connect(q1); q1.connect(qg); qg.connect(out);
+  SFX.eng = { out, noise, nb, lp, eg, o, wl, wg, qg, q1 };
 }
-/* every frame of a drive (st null: no drive, or the start screen: silence). The note: speed as a share of the vehicle's top, cut into five gears,
-   each climbing from a low note to a high one; a long vehicle's is lower, the tram and the steel truck hum like the electric things they are */
+/* every frame of a drive (st null: no drive, or the start screen: silence). The note: speed as a share of the vehicle's top, cut into four gears,
+   each gliding from a low note to one not quite an octave above; a long vehicle's is lower; the tram and the steel truck have a higher, fainter hum.
+   Quiet when cruising, fuller under power. The tyres are a soft hiss in a drift or a slide, not a squeal */
 function sfxDrive(dt, st) {
   const ac = SFX.ac, E = SFX.eng; if (!ac || ac.state !== 'running' || !SFX.on) return; if (!E) { if (st) sfxEngine(ac); return; }
   const T = ac.currentTime, set = (p, v, k) => p.setTargetAtTime(v, T, k || .06);
   if (!st) { set(E.eg.gain, 0, .08); set(E.wg.gain, 0, .08); set(E.qg.gain, 0, .05); return; }
-  const V = st.V, x = st.sp / (V.top * 1.05), GR = [0, .13, .29, .5, .74, 9]; let g = SFX.gear; while (g < 4 && x > GR[g + 1]) g++; while (g > 0 && x < GR[g] * .9) g--; SFX.gear = g;
-  const rpm = clamp(.18 + .82 * (x - GR[g] * .9) / ((g < 4 ? GR[g + 1] : 1.3) - GR[g] * .9), .12, 1.15), elec = V.id === 'tram' || V.id === 'cyber', big = V.len > 7, load = st.air ? .5 : st.thr ? 1 : st.brk ? .25 : .4;
-  if (elec) { const f = 150 + st.sp * 11; set(E.o[0].frequency, f); set(E.o[1].frequency, f * .5); set(E.o[2].frequency, f * 1.5); set(E.lp.frequency, 500 + st.sp * 30); set(E.eg.gain, (.006 + .012 * load) * clamp(st.sp / 6, .2, 1)); }
-  else { const f = (big ? 33 : V.id === 'super' ? 62 : 46) * (1 + 1.75 * rpm); set(E.o[0].frequency, f); set(E.o[1].frequency, f * .5); set(E.o[2].frequency, f * 1.006); set(E.lp.frequency, 180 + (500 + 1500 * load) * rpm + st.boost * 700, .09); set(E.eg.gain, (.02 + .034 * load) * (.6 + .4 * rpm) + st.boost * .012, .08); }
-  set(E.wl.frequency, 350 + st.sp * 20); set(E.wg.gain, Math.min(1, st.sp / 45) ** 2 * .05, .2);
-  const sq = st.sp > 6 && !st.air ? (st.drift ? .05 : 0) + Math.min(.05, st.slide * .012) + (st.brk && st.sp > 14 ? .022 : 0) : 0; set(E.qg.gain, Math.min(.075, sq), sq ? .04 : .09); set(E.q1.frequency, 1500 + st.sp * 9, .1);
+  const V = st.V, x = st.sp / (V.top * 1.05), GR = [0, .17, .4, .7, 9]; let g = SFX.gear; while (g < 3 && x > GR[g + 1]) g++; while (g > 0 && x < GR[g] * .88) g--; SFX.gear = g;
+  const rpm = clamp(.15 + .85 * (x - GR[g] * .88) / ((g < 3 ? GR[g + 1] : 1.25) - GR[g] * .88), .1, 1.1), elec = V.id === 'tram' || V.id === 'cyber', big = V.len > 7, load = st.air ? .5 : st.thr ? 1 : st.brk ? .15 : .35;
+  const f = elec ? 110 + st.sp * 5 : (big ? 55 : V.id === 'super' ? 82 : 68) * (1 + .85 * rpm), lvl = elec ? (.004 + .008 * load) * clamp(st.sp / 6, .2, 1) : (.009 + .02 * load) * (.75 + .25 * rpm) + st.boost * .006;
+  for (let i = 0; i < 4; i++) set(E.o[i].frequency, f * (i + 1), .14); set(E.lp.frequency, 500 + 400 * load, .2); set(E.eg.gain, lvl, .12);
+  set(E.wl.frequency, 300 + st.sp * 14); set(E.wg.gain, Math.min(1, st.sp / 45) ** 2 * .03, .25);
+  const sq = st.sp > 6 && !st.air ? (st.drift ? .022 : 0) + Math.min(.02, st.slide * .006) : 0; set(E.qg.gain, Math.min(.03, sq), sq ? .06 : .12); set(E.q1.frequency, 900 + st.sp * 6, .15);
 }
 /* a single sound: kerb, land, hit (thumps), boost (a rush). Not more often than every 0.18 s each */
 function sfxOne(kind, vol = 1) {
@@ -6002,7 +6270,8 @@ function dPointer(e) {
   if (e.type === 'pointerdown') { if (J) return; try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* synthetic */ }
     DRIVE.joy = { id: e.pointerId, x0: e.clientX, y0: e.clientY, thr: .8, brk: 0, steer: 0 }; dJoyDraw(); ctlHint.done(); return; }
   if (!J || e.pointerId !== J.id) return;
-  if (e.type === 'pointermove') { const R = Math.min(90, innerWidth * .2), dx = e.clientX - J.x0, dy = e.clientY - J.y0;
+  if (e.type === 'pointermove') { const R = Math.min(90, innerWidth * .2); if (Math.abs(e.clientX - J.x0) > R) J.x0 = e.clientX - Math.sign(e.clientX - J.x0) * R;   /* (the stick's middle follows a thumb that slides past its edge: the way back to the middle is never more than its radius) */
+    const dx = e.clientX - J.x0, dy = e.clientY - J.y0;
     J.steer = clamp(dx / R, -1, 1); J.steer = Math.sign(J.steer) * Math.max(0, Math.abs(J.steer) - .08) / .92;
     if (dy > 26) { J.thr = 0; J.brk = clamp((dy - 26) / 50, .3, 1); } else { J.brk = 0; J.thr = clamp(.8 - dy / 120, .55, 1); }
     J.dx = clamp(dx, -R, R); J.dy = clamp(dy, -R, R); dJoyDraw(); return; }
@@ -6019,7 +6288,7 @@ async function enterDrive0() {
     ctlHint.show(['Loading every street…'], 30000);
     /* let the menu close and the message show before the heavy lifting, and breathe between steps */
     const breathe = () => new Promise(r => { let done = false; const go = () => { if (!done) { done = true; setTimeout(r, 0); } }; requestAnimationFrame(go); setTimeout(go, 80); });
-    try { await breathe(); if (!DRIVE.loading) DRIVE.loading = loadHKD('hk-drive.bin'); const H = await DRIVE.loading; await breathe(); buildDriveGraph(H); drivePrefs(); await breathe(); buildStreetRibbons(); await breathe(); if (TEX.land && TEX.land.image && TEX.land.image.getContext) { const t0 = performance.now(); paintLand(true); DRIVE.tPaint = performance.now() - t0; } await breathe(); buildMiniBase(); await breathe(); makeSideTraffic(); DRIVE.ready = true; }
+    try { await breathe(); if (!DRIVE.loading) DRIVE.loading = loadHKD('hk-drive.bin'); const H = await DRIVE.loading; await breathe(); buildDriveGraph(H); ntLoad(); drivePrefs(); await breathe(); buildStreetRibbons(); await breathe(); if (TEX.land && TEX.land.image && TEX.land.image.getContext) { const t0 = performance.now(); paintLand(true); DRIVE.tPaint = performance.now() - t0; } await breathe(); buildMiniBase(); await breathe(); makeSideTraffic(); DRIVE.ready = true; }
     catch (err) { ctlHint.show(['Could not load the street map'], 5000); DRIVE.loading = null; return; }
   }
   /* start where you are looking, or in Central when looking at the whole island */
@@ -6029,7 +6298,7 @@ async function enterDrive0() {
   document.body.classList.add('driving'); DYN.uNoNear.value = 12; trafDetail(qi > 0); U.uDrv.value = 1;   /* (at the lowest quality the traffic keeps its plain shapes: half the triangles of 27,000 vehicles) */ cam.dist = 30; openGarage(); dStart(DRIVE.pendingStart);
 }
 function exitDrive() {
-  if (!DRIVE.on) return; dashOff(); DRIVE.on = false; DRIVE.joy = null; dJoyDraw(); LABELS.on = DRIVE.labelsWas; document.body.classList.remove('driving', 'garage', 'busride'); DRIVE.garage = false; if (DRIVE.bus) { if (DRIVE.bus.prevVi !== undefined) DRIVE.vi = DRIVE.bus.prevVi; DRIVE.bus = null; if (DRIVE.gmb) minibusLivery(false); DRIVE.autoStop = false; DRIVE.auto = false; } if (DRIVE.ghost) DRIVE.ghost.visible = false; if (DRIVE.roadGhost) DRIVE.roadGhost.visible = false; if (DRIVE.turnM) { DRIVE.turnM.visible = false; TA.key = ''; TA.a = 0; } sfxDrive(0, null); setTimeout(() => { if (!DRIVE.on && !DRIVE.entering && SFX.ac) SFX.ac.suspend(); }, 500); if (DRIVE.veil) DRIVE.veil.visible = false; if (DRIVE.mesh) DRIVE.mesh.visible = false; DYN.uNoNear.value = 0; trafDetail(false); U.uDrv.value = 0; for (let i = 0; i < HITN; i++) hitFree(i); for (const k of [...PROPS.spots.keys()]) propDrop(k); if (TRL.mesh) { TRL.hist.length = 0; TRL.mesh.visible = false; } dFx(0, 0, 0); DRIVE.boosting = false; DRIVE.combo = 0; DRIVE.run = null; if (DRIVE.car) DRIVE.car.fly = null; navStop(); navClose(); setAuto(false); DRIVE.autoStop = false;
+  if (!DRIVE.on) return; dashOff(); DRIVE.on = false; DRIVE.joy = null; dJoyDraw(); LABELS.on = DRIVE.labelsWas; document.body.classList.remove('driving', 'garage', 'busride'); DRIVE.garage = false; if (DRIVE.bus) { if (DRIVE.bus.prevVi !== undefined) DRIVE.vi = DRIVE.bus.prevVi; DRIVE.bus = null; if (DRIVE.gmb) minibusLivery(false); DRIVE.autoStop = false; DRIVE.auto = false; } if (DRIVE.ghost) DRIVE.ghost.visible = false; if (DRIVE.roadGhost) DRIVE.roadGhost.visible = false; if (DRIVE.turnM) { DRIVE.turnM.visible = false; TA.key = ''; TA.a = 0; } sfxDrive(0, null); ntOff(); setTimeout(() => { if (!DRIVE.on && !DRIVE.entering && SFX.ac) SFX.ac.suspend(); }, 500); if (DRIVE.veil) DRIVE.veil.visible = false; if (DRIVE.mesh) DRIVE.mesh.visible = false; DYN.uNoNear.value = 0; trafDetail(false); U.uDrv.value = 0; for (let i = 0; i < HITN; i++) hitFree(i); for (const k of [...PROPS.spots.keys()]) propDrop(k); if (TRL.mesh) { TRL.hist.length = 0; TRL.mesh.visible = false; } dFx(0, 0, 0); DRIVE.boosting = false; DRIVE.combo = 0; DRIVE.run = null; if (DRIVE.car) DRIVE.car.fly = null; navStop(); navClose(); setAuto(false); DRIVE.autoStop = false;
   const c = DRIVE.car; flyTo({ tx: c.x, tz: c.z, dist: 700, pol: 62 * RAD, az: cam.az, fov: 40, ty: 0, dur: 2.2 }); railOff();
 }
 function dUturn() { const c = DRIVE.car; if (!c) return; c.d = -c.d; c.lat = -c.lat; c.v = 0; c.yaw += PI; DRIVE.req = null; DRIVE.queue = []; DRIVE.lock = null; if (DRIVE.nav) navStart(DRIVE.nav.dest); }
@@ -6280,7 +6549,7 @@ function helpPic(m) {
 }
 function helpShow(m, then) {
   const T = { drive: 'Driving', run: 'Random run', ride: 'Riding', cruise: 'Cruising', map: 'The map' }, k = COARSE;
-  const L = { drive: k ? ['<b>Hold</b> anywhere to drive; let go to coast.', '<b>Slide sideways</b>, or tap ◀ ▶, before a junction to turn there. Chevrons blink when a turn is set.', '<b>Pull back</b> to brake.', '<b>Boost</b> is a burst of speed; <b>Horn</b> clears the traffic ahead.'] : ['<b>↑</b> or <b>W</b> drives, <b>↓</b> or <b>S</b> brakes.', '<b>← →</b> (or ◀ ▶) before a junction turns there. Chevrons blink when a turn is set.', '<b>Space</b> boosts, <b>H</b> sounds the horn, <b>U</b> turns round, <b>Esc</b> leaves.'],
+  const L = { drive: k ? ['<b>Hold</b> anywhere to drive; let go to coast.', '<b>Slide sideways and hold</b>, or tap ◀ ▶, to turn at the next junction. The gold arrow on the road shows the way; let go to go straight on.', '<b>Pull back</b> to brake.', '<b>Boost</b> is a burst of speed; <b>Horn</b> clears the traffic ahead.'] : ['<b>↑</b> or <b>W</b> drives, <b>↓</b> or <b>S</b> brakes.', 'Hold <b>←</b> or <b>→</b> (or tap ◀ ▶) to turn at the next junction. The gold arrow on the road shows the way; let go to go straight on.', '<b>Space</b> boosts, <b>H</b> sounds the horn, <b>U</b> turns round, <b>Esc</b> leaves.'],
     run: k ? ['<b>No route is shown.</b> The arrow, the dot on the small map and the pillar of light point to where you are going.', '<b>Hold</b> to drive, <b>slide sideways</b> or tap ◀ ▶ to turn at the next junction, <b>pull back</b> to brake.', 'The clock starts when you close this.'] : ['<b>No route is shown.</b> The arrow, the dot on the small map and the pillar of light point to where you are going.', '<b>↑</b> drives, <b>← →</b> turn at the next junction, <b>↓</b> brakes, <b>Space</b> boosts.', 'The clock starts when you close this.'],
     ride: ['Nothing to steer: it follows its own route.', '<b>Boost</b> is full speed, on or off' + (k ? '.' : ' (Space).'), '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom.', '<b>Stop</b> asks for the next stop; <b>Get off</b> ends the ride.'],
     cruise: ['Nothing to steer: the boat keeps its course round the island.', '<b>Boost</b> is full speed, on or off' + (k ? '.' : ' (Space).'), '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom; two quick taps put the view back.'],
@@ -6606,7 +6875,8 @@ function cruiseMini() {
 }
 
 /* ═════════════ 9d. MUSIC: made as it plays ═════════════ */
-/* No recording: the page makes the music itself (Web Audio), so there is nothing to fetch. A bright pop song without words, 124 beats a minute, in D: a verse
+/* The music is two recorded songs, with music the page makes itself between them (further down: "the songs, and what is played between them").
+   First the page's own piece, which plays if the songs cannot be fetched, and whose instruments the in-between music uses. It is made as it plays (Web Audio): a bright pop song without words, 124 beats a minute, in D: a verse
    (eight bars), four bars that climb, and a chorus played twice, round and round after four bars of introduction. The plucked instruments (a guitar that
    strums the chords, a bass, and the one that carries the tune, an octave doubled) are not plain electronic tones but modelled strings: a burst of noise
    going round a delay as long as one wave of the note, losing its brightness each time round, as a plucked string does (`mKS`; each note is worked out once
@@ -6615,7 +6885,7 @@ function cruiseMini() {
    first touch (a browser lets no page make a sound before one; with a phone's silent switch on there is none at all); it stops while the page is hidden. `musicBar` writes one bar ahead of where the music has got to */
 const MUSIC = { on: false, ctx: null, n: null, ks: {}, t: 0, bar: 0, tm: 0, pulse: 0, seed: 20261116, pat: 0, vol: .6 };
 const mR = M => { M.seed = (M.seed * 16807) % 2147483647; return M.seed / 2147483647; };   /* (its own dice: the scene's are not disturbed, and a test hears the same piece twice) */
-const M_TR = 2, M_BPM = 124, mHz = n => 440 * Math.pow(2, (n + M_TR - 69) / 12);   /* (written in C, played a tone higher) */
+const M_TR = 2, M_BPM = 124, mHz = (M, n) => 440 * Math.pow(2, (n + (M.tr ?? M_TR) - 69) / 12);   /* (written in C, played a tone higher; what is played between the songs, a minor third higher: `M.tr`) */
 /* the chords: the bass note, and the four strings the guitar plays, low to high */
 const M_CH = { C: { b: 36, p: [48, 55, 60, 64] }, Em7: { b: 40, p: [52, 59, 62, 67] }, F: { b: 41, p: [53, 57, 60, 64] }, G: { b: 43, p: [55, 59, 62, 67] }, Am7: { b: 45, p: [57, 60, 64, 67] }, Dm7: { b: 38, p: [50, 57, 60, 65] } };
 /* verse, climb and chorus: a chord to each bar, and the tune as [eighth note it begins on, how many it lasts, the note]; `alt`: what the second chorus ends on, to lead back to the verse */
@@ -6637,12 +6907,12 @@ function musicBuild(M, ctx) {
   const dl = ctx.createDelay(1), fb = ctx.createGain(), dlp = ctx.createBiquadFilter(); dl.delayTime.value = 45 / M_BPM; fb.gain.value = .25; dlp.type = 'lowpass'; dlp.frequency.value = 2600; dl.connect(dlp); dlp.connect(fb); fb.connect(dl); dlp.connect(dry); dlp.connect(send);
   const nz = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 1.5), ctx.sampleRate), nd = nz.getChannelData(0); for (let i = 0; i < nd.length; i++) nd[i] = mR(M) * 2 - 1;
   const bus = (pan, room, echo) => { const g = ctx.createGain(); let o = g; if (pan && ctx.createStereoPanner) { o = ctx.createStereoPanner(); o.pan.value = pan; g.connect(o); } o.connect(dry); for (const [amt, to] of [[room, send], [echo, dl]]) if (amt) { const w = ctx.createGain(); w.gain.value = amt; o.connect(w); w.connect(to); } return g; };
-  M.ctx = ctx; M.ks = {}; M.n = { out, nz, gtr: bus(-.4, .2), lead: bus(0, .3, .28), bell: bus(.4, .4, .25), bass: bus(0, 0), pad: bus(0, .5), drum: bus(0, .06), clap: bus(.12, .35), hat: bus(-.15, .05) };
+  M.ctx = ctx; M.ks = {}; M.n = { out, nz, dl, gtr: bus(-.4, .2), lead: bus(0, .3, .28), bell: bus(.4, .4, .25), bass: bus(0, 0), pad: bus(0, .5), drum: bus(0, .06), clap: bus(.12, .35), hat: bus(-.15, .05) };
 }
 /* a plucked string at note n, worked out once: noise (dulled for a softer pluck, and with the notch that plucking part-way along the string makes) fills one wave's length, and then goes
    round and round, each sample the weighted mean of the two a wave back. The loop is a whole number of samples long, so the note comes out a shade flat or sharp: `rate` plays it back in tune */
-function mKS(M, n, kind) { const key = kind + n; if (M.ks[key]) return M.ks[key];
-  const ctx = M.ctx, sr = ctx.sampleRate, f = mHz(n), K = M_KS[kind], N = Math.max(4, Math.floor(sr / f)), len = Math.floor(sr * K.dur), d = new Float32Array(len), ex = new Float32Array(N); let lp = 0, mean = 0, pk = 0;
+function mKS(M, n, kind) { const key = kind + (n + (M.tr ?? M_TR)); if (M.ks[key]) return M.ks[key];
+  const ctx = M.ctx, sr = ctx.sampleRate, f = mHz(M, n), K = M_KS[kind], N = Math.max(4, Math.floor(sr / f)), len = Math.floor(sr * K.dur), d = new Float32Array(len), ex = new Float32Array(N); let lp = 0, mean = 0, pk = 0;
   for (let i = 0; i < N; i++) { lp += K.br * (mR(M) * 2 - 1 - lp); ex[i] = lp; } const pp = Math.max(1, Math.round(N * K.pick)); for (let i = 0; i < N; i++) { d[i] = ex[i] - .8 * ex[(i + N - pp) % N]; mean += d[i] / N; } for (let i = 0; i < N; i++) d[i] -= mean;
   const g = Math.pow(10, -3 * N / (sr * K.t60)); for (let i = N; i < len; i++) d[i] = g * ((1 - K.s) * d[i - N] + K.s * d[Math.max(0, i - N - 1)]);
   for (let i = 0; i < len; i++) if (Math.abs(d[i]) > pk) pk = Math.abs(d[i]); const fade = Math.floor(sr * .03); for (let i = 0; i < len; i++) d[i] = Math.tanh(d[i] / (pk || 1) * 2.5) * (i > len - fade ? (len - i) / fade : 1);   /* (the pluck's first spike is rounded off, so that the ringing after it is not small beside it) */
@@ -6654,11 +6924,11 @@ function mStrum(M, t, notes, vel, up, kind, dur) { const ns = up ? notes.slice(1
 const mOsc = (ctx, type, f, det) => { const o = ctx.createOscillator(); o.type = type; o.frequency.value = f; if (det) o.detune.value = det; return o; };
 /* the strings under it all: two slightly mistuned saw waves to a note behind a filter that opens through the bar; brighter in the chorus, with the top two notes doubled an octave up */
 function mPad(M, t, notes, dur, bright) { const ctx = M.ctx, voices = []; for (const n of notes.slice(1)) voices.push([n, -7, 1], [n, 6, 1]); if (bright) voices.push([notes[2] + 12, 4, .6], [notes[3] + 12, -3, .6]);
-  for (const [n, det, lv] of voices) { const o = mOsc(ctx, 'sawtooth', mHz(n), det), f = ctx.createBiquadFilter(), g = ctx.createGain(), lo = bright ? 900 : 600, hi = bright ? 2600 : 1500; f.type = 'lowpass'; f.Q.value = .4;
+  for (const [n, det, lv] of voices) { const o = mOsc(ctx, 'sawtooth', mHz(M, n), det), f = ctx.createBiquadFilter(), g = ctx.createGain(), lo = bright ? 900 : 600, hi = bright ? 2600 : 1500; f.type = 'lowpass'; f.Q.value = .4;
     f.frequency.setValueAtTime(lo, t); f.frequency.linearRampToValueAtTime(hi, t + dur * .6); f.frequency.linearRampToValueAtTime(lo, t + dur + .5);
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.02 * lv, t + .25); g.gain.setValueAtTime(.02 * lv, t + dur - .1); g.gain.linearRampToValueAtTime(0, t + dur + .5); o.connect(f); f.connect(g); g.connect(M.n.pad); o.start(t); o.stop(t + dur + .55); } }
 /* (a small bell: a pure tone with the two overtones a struck metal bar has, the higher ones gone sooner) */
-function mBell(M, t, n, vel) { const ctx = M.ctx, f = mHz(n); for (const [r, lv, d] of [[1, 1, 1.1], [2.76, .28, .5], [5.4, .1, .25]]) { const o = mOsc(ctx, 'sine', f * r), g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vel * lv, t + .003); g.gain.exponentialRampToValueAtTime(.0004, t + d); o.connect(g); g.connect(M.n.bell); o.start(t); o.stop(t + d + .02); } }
+function mBell(M, t, n, vel) { const ctx = M.ctx, f = mHz(M, n); for (const [r, lv, d] of [[1, 1, 1.1], [2.76, .28, .5], [5.4, .1, .25]]) { const o = mOsc(ctx, 'sine', f * r), g = ctx.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vel * lv, t + .003); g.gain.exponentialRampToValueAtTime(.0004, t + d); o.connect(g); g.connect(M.n.bell); o.start(t); o.stop(t + d + .02); } }
 /* the drums, all of noise and falling tones: `type`/`f` the filter the noise goes through, `d` the seconds it lasts */
 function mNoise(M, t, dur, type, f, q) { const ctx = M.ctx, b = ctx.createBufferSource(), fl = ctx.createBiquadFilter(), g = ctx.createGain(); b.buffer = M.n.nz; b.loop = true; fl.type = type; fl.frequency.value = f; fl.Q.value = q || .7; b.connect(fl); fl.connect(g); b.start(t, mR(M) * 1.2); b.stop(t + dur + .02); return [g, fl]; }
 function mHat(M, t, vel, open) { const d = open ? .2 : .045, [g] = mNoise(M, t, d, 'highpass', 7200); g.gain.setValueAtTime(.06 * vel, t); g.gain.exponentialRampToValueAtTime(.0004, t + d); g.connect(M.n.hat); }
@@ -6674,7 +6944,7 @@ function mCrash(M, t, vel) { const [g] = mNoise(M, t, 1.4, 'highpass', 5200); g.
 function mRise(M, t, dur) { const [g, f] = mNoise(M, t, dur, 'bandpass', 900, 1.5); f.frequency.setValueAtTime(900, t); f.frequency.exponentialRampToValueAtTime(7000, t + dur); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.05, t + dur); g.gain.linearRampToValueAtTime(0, t + dur + .02); g.connect(M.n.clap); }
 /* one bar, beginning at t: four bars of introduction (the guitar alone, then the drums), then round and round: verse (8 bars), climb (4), chorus (8), chorus (8). `only` (a test's) lets one instrument be heard by itself */
 function musicBar(M, t) {
-  const p = M.pulse, b = 60 / M_BPM, e = b / 2, k = M.bar - 4, intro = k < 0, r = intro ? 0 : k % 28, si = intro ? 2 : r < 8 ? 0 : r < 12 ? 1 : 2, bi = intro ? k + 4 : !si ? r : si === 1 ? r - 8 : (r - 12) & 7, rep = r >= 20, S = M_SEC[si];
+  M.tr = M_TR; const p = M.pulse, b = 60 / M_BPM, e = b / 2, k = M.bar - 4, intro = k < 0, r = intro ? 0 : k % 28, si = intro ? 2 : r < 8 ? 0 : r < 12 ? 1 : 2, bi = intro ? k + 4 : !si ? r : si === 1 ? r - 8 : (r - 12) & 7, rep = r >= 20, S = M_SEC[si];
   if (!bi) M.pat = Math.floor(mR(M) * 2);
   const name = intro ? M_INTRO[bi] : rep && bi === 7 ? 'G' : S.ch[bi], ch = M_CH[name], dv = .4 + .3 * p, on = v => !M.only || M.only === v, T = s => t + s * e, last = !intro && bi === S.ch.length - 1;
   if (on('pad') && !intro) mPad(M, t, ch.p, 4 * b, si === 2);
@@ -6696,16 +6966,101 @@ function musicBar(M, t) {
       else if (last) { mSnare(M, T(7), dv * .5); mSnare(M, T(7.5), dv * .7); } } }
   M.t = t + 4 * b; M.bar++;
 }
-function musicTick() { const M = MUSIC, c = M.ctx; if (!c || c.state !== 'running') return; M.pulse = lerp(M.pulse, DRIVE.on && !DRIVE.garage ? 1 : 0, .5); if (M.t < c.currentTime) M.t = c.currentTime + .1; while (M.t < c.currentTime + 1.2) musicBar(M, M.t); }
-function musicStart() { const M = MUSIC; if (!M.on) return; try { if (!M.ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; musicBuild(M, new AC()); M.t = M.ctx.currentTime + .15; M.tm = setInterval(musicTick, 250); }
-    const c = M.ctx; if (c.state !== 'running') c.resume(); const g = M.n.out.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(M.vol, c.currentTime + 3); } catch (e) { /* no sound on this device */ } }
-function musicStop() { const M = MUSIC, c = M.ctx; if (!c) return; try { const g = M.n.out.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(0, c.currentTime + .6); setTimeout(() => { if (!M.on || document.hidden) c.suspend(); }, 750); } catch (e) { /* no sound */ } }
+/* ---------- the songs, and what is played between them ----------
+   Two recordings (AAC, about 4 MB each; fetched only once the music is on, and played as they arrive). Both are in E flat at about 129 beats a minute, felt
+   in half time, their tunes mostly on the five-note scale: so what the page plays between them is in that key, at that speed and on that scale, over the
+   songs' own runs of chords, on the instruments above. As a song ends the strings come in under it (two bars); then eight bars with a tune (one of three,
+   in turn), a bar that leads in, and the next song begins so that its first full bar falls where the next bar would have. While the next song is still on
+   its way the eight bars come round again with the next tune. The music opens the same way (four bars at least). If no song can be fetched (two failures
+   running) the page's own piece above plays instead. `M.mode`: 'song', 'inter' (between songs) or 'old' (the page's own piece); `M.it`: where the
+   in-between music has got to */
+const M_SONGS = [{ name: '老友飲杯茶先啦', lang: 'zh-HK', file: 'lo-yau-yam-bui-cha.m4a', first: 1.26 }, { name: 'Harbor of a Million Tides', lang: 'en', file: 'harbor-of-a-million-tides.m4a', first: 1.32 }];   /* (first: the seconds to its first full bar) */
+const mSongURL = f => (/\/$|\.html?$/.test(location.pathname) ? new URL('music/' + f, location.href) : new URL('/hk/music/' + f, location.href)).href;
+/* (written in C like the piece above, played a minor third higher: E flat. `svol`: how loud a recording is played, to sit level with the page's own instruments) */
+const M_INT = { bpm: 129, tr: 3, svol: .6, lead: [[0, 2, 74], [2, 2, 76], [4, 4, 79]], body: [
+  { ch: ['Am7', 'Em7', 'F', 'C', 'Dm7', 'G', 'C', 'G'], mel: [[0, 3, 76], [3, 1, 74], [4, 2, 72], [6, 2, 69], [8, 3, 67], [11, 1, 69], [12, 4, 71], [16, 3, 69], [19, 1, 72], [20, 2, 74], [22, 2, 72], [24, 4, 76], [28, 2, 79], [30, 2, 76],
+    [32, 3, 74], [35, 1, 76], [36, 2, 74], [38, 2, 69], [40, 2, 71], [42, 2, 74], [44, 4, 79], [48, 1, 76], [49, 1, 79], [50, 2, 81], [52, 2, 79], [54, 2, 76], [56, 6, 74]] },
+  { ch: ['C', 'C', 'Em7', 'Em7', 'F', 'C', 'G', 'G'], mel: [[0, 2, 67], [2, 2, 72], [4, 4, 76], [8, 1, 74], [9, 1, 76], [10, 2, 79], [12, 4, 76], [16, 3, 76], [19, 1, 74], [20, 4, 71], [24, 2, 67], [26, 2, 71], [28, 2, 74], [30, 2, 76],
+    [32, 3, 81], [35, 1, 79], [36, 4, 72], [40, 2, 76], [42, 2, 79], [44, 4, 84], [48, 3, 83], [51, 1, 81], [52, 2, 79], [54, 2, 74], [56, 6, 79]] },
+  { ch: ['Am7', 'Am7', 'G', 'Am7', 'Dm7', 'Dm7', 'G', 'G'], mel: [[0, 1, 69], [1, 1, 72], [2, 6, 76], [8, 1, 74], [9, 1, 72], [10, 6, 69], [16, 1, 71], [17, 1, 74], [18, 4, 79], [22, 2, 74], [24, 3, 76], [27, 1, 72], [28, 4, 69],
+    [32, 2, 74], [34, 2, 69], [36, 2, 74], [38, 2, 76], [40, 4, 81], [44, 2, 79], [46, 2, 76], [48, 3, 74], [51, 1, 76], [52, 4, 79], [56, 2, 81], [58, 4, 79]] }] };
+/* one bar of it, beginning at t. The drums are the songs' own kind: felt at half the speed, the clap on the third beat */
+function interBar(M, t) {
+  M.tr = M_INT.tr; const I = M.it, b = 60 / M_INT.bpm, e = b / 2, T = s => t + s * e, dv = .34 + .22 * M.pulse, on = v => !M.only || M.only === v;
+  const tune = (mel, bi, bell) => { if (on('lead')) for (const [s, n, note] of mel) if (s >> 3 === bi) { const d = n >= 3 ? 0 : n * e * 1.05, v = .85 + .15 * mR(M); mPl(M, T(s & 7), note, 'lead', .4 * v, M.n.lead, d); mPl(M, T(s & 7), note - 12, 'lead', .19 * v, M.n.lead, d); if (bell || n >= 4) mBell(M, T(s & 7), note, .08 * v); } };
+  if (I.stage === 'pre') {   /* (the strings alone, under the end of the song) */
+    if (on('pad')) mPad(M, t, M_CH.C.p, 4 * b, false);
+    if (I.k === I.pre - 1 && on('drum')) for (const s of [4, 6, 7]) mHat(M, T(s), dv * .7);
+    if (++I.k >= I.pre) { I.stage = 'body'; I.k = 0; }
+  } else if (I.stage === 'body') {
+    const S = M_INT.body[I.mel % M_INT.body.length], bi = I.k, ch = M_CH[S.ch[bi]], full = bi >= 4 || I.n > 0, quiet = !I.n && bi < 2;
+    if (on('pad')) mPad(M, t, ch.p, 4 * b, full);
+    if (on('gtr')) { mStrum(M, t, ch.p, .16, false, 'gtr', 3 * e); const O = [0, 0, 1, 2, 3, 2, 1, 2]; for (let s = 2; s < 8; s++) mPl(M, T(s), ch.p[O[s]], 'gtr', s & 1 ? .1 : .13, M.n.gtr, 2 * e); }
+    if (on('bass') && !quiet) { const bv = .17 * (.8 + .2 * M.pulse); for (const [s, d, up] of [[0, 3, 0], [4, 1.9, 0], [6, 1.8, 7]]) mPl(M, T(s), ch.b + up, 'bass', bv * (s ? .85 : 1), M.n.bass, d * e); }
+    tune(S.mel, bi, full);
+    if (on('drum')) { for (let s = 0; s < 8; s++) mHat(M, T(s), dv * (s & 1 ? .45 : .9));
+      if (!quiet) { for (const s of bi & 1 ? [0, 5, 6] : [0, 6]) mKick(M, T(s), dv * (s ? .7 : 1)); mClap(M, T(4), dv * .8); if (M.pulse > .5) for (let s = 0; s < 16; s++) mShk(M, t + s * e / 2, dv * (s & 3 ? .5 : .9)); } }
+    /* (the end of the eight bars, or of the first four when the music opens: on to the song if it has come, else round again) */
+    if (++I.k >= 8 || (I.k === 4 && I.min <= 4 && !I.n)) { if (I.ready && I.ready()) I.stage = 'lead'; else if (I.k >= 8) { I.k = 0; I.n++; I.mel++; } }
+  } else if (I.stage === 'lead') {   /* (the bar that leads in: the chord a song opens from, left ringing, the drums gone by its middle) */
+    const ch = M_CH.G; if (on('pad')) mPad(M, t, ch.p, 4 * b, true);
+    if (on('gtr')) { mStrum(M, t, ch.p, .18, false, 'gtr'); mStrum(M, T(4), ch.p, .12, true, 'gtr'); }
+    if (on('bass')) mPl(M, t, ch.b, 'bass', .17, M.n.bass, 6 * e);
+    tune(M_INT.lead, 0, true);
+    if (on('drum')) { mKick(M, t, dv); for (const s of [0, 1, 2, 3, 4]) mHat(M, T(s), dv * (s & 1 ? .45 : .9)); mClap(M, T(4), dv * .6); }
+    I.stage = 'hand'; I.at = t + 4 * b;
+  }
+  M.t = t + 4 * b;
+}
+/* (begin the in-between music: `pre` bars of strings first, `min` bars of tune at least) */
+function mInter(M, pre, min) { const c = M.ctx; M.it = { stage: pre ? 'pre' : 'body', k: 0, pre, min, n: 0, mel: M.melN = (M.melN || 0) + 1, ready: () => !M.locked && !M.hold && M.mode !== 'song' && M.el.readyState >= 3 && !M.el.error }; M.t = c.currentTime + .12; M.n.dl.delayTime.setValueAtTime(45 / M_INT.bpm, c.currentTime); }
+function mShow(M) { const r = document.getElementById('mNow'), s = M_SONGS[M.si]; r.hidden = !(M.on && M.el && M.mode !== 'old'); if (!s) return; const nm = document.getElementById('mName'); nm.textContent = s.name; nm.lang = s.lang;
+  try { if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: s.name }); } catch (e) { /* not on this browser */ } }
+function mLoad(M, i) { M.si = i; M.el.src = mSongURL(M_SONGS[i].file); M.el.load(); mShow(M); }
+/* (a phone lets a recording begin only from a touch: so on the touch that puts the music on it is begun, silent, and stopped again; after that the page may start it itself) */
+function mUnlock(M) { const el = M.el; M.locked = false; try { const p = el.play(); if (p && p.then) p.then(() => { if (M.mode !== 'song') el.pause(); }, e => { if (e && e.name === 'NotAllowedError') M.locked = true; }); } catch (e) { /* no sound */ } }
+function mSongs(M) { const c = M.ctx, n = M.n; M.mode = 'old';
+  try { const el = new Audio(); el.preload = 'auto'; el.setAttribute('playsinline', ''); n.sg = c.createGain(); n.sg.gain.value = 0; n.sout = c.createGain(); n.sout.gain.value = 0; c.createMediaElementSource(el).connect(n.sg); n.sg.connect(n.sout); n.sout.connect(c.destination); M.el = el;
+    el.addEventListener('ended', () => mEnded(M)); el.addEventListener('error', () => mSongFail(M)); el.addEventListener('playing', () => { if (M.mode === 'song') M.fail = 0; });
+    let i = 0; try { i = (+localStorage.getItem('hk-song') || 0) % M_SONGS.length; } catch (e) { /* storage blocked */ }
+    M.mode = 'inter'; mLoad(M, i); mInter(M, 0, 4); mUnlock(M); } catch (e) { M.mode = 'old'; M.el = null; } }
+/* (the song begins: timed so that its first full bar falls on the bar line after the bar that led in) */
+function mSongGo(M) { const I = M.it, c = M.ctx, el = M.el; clearTimeout(M.goT); M.goT = 0; if (!I || I.stage !== 'hand') return; M.it = null; M.mode = 'song'; M.fo = false;
+  try { if (el.currentTime > .05) el.currentTime = 0; } catch (e) { /* not seekable yet */ }
+  const g = n => n.gain; g(M.n.sg).cancelScheduledValues(c.currentTime); g(M.n.sg).setValueAtTime(M_INT.svol, c.currentTime);
+  try { const p = el.play(); if (p && p.catch) p.catch(e => { if (e && e.name === 'NotAllowedError') { M.locked = true; M.mode = 'inter'; mInter(M, 0, 4); } else if (!e || e.name !== 'AbortError') mSongFail(M); }); } catch (e) { mSongFail(M); }
+  mShow(M); try { localStorage.setItem('hk-song', String((M.si + 1) % M_SONGS.length)); } catch (e) { /* storage blocked */ } }
+function mEnded(M) { if (M.mode !== 'song') return; const c = M.ctx; M.mode = 'inter'; M.fo = false; M.n.sg.gain.cancelScheduledValues(c.currentTime); M.n.sg.gain.setValueAtTime(0, c.currentTime); if (!M.it) mInter(M, 0, 8); mLoad(M, (M.si + 1) % M_SONGS.length); }
+/* (a song that cannot be fetched or played: the other is tried; after two failures running, the page's own piece) */
+function mSongFail(M) { if (M.mode === 'old' || !M.el) return; const c = M.ctx; M.fail = (M.fail || 0) + 1; clearTimeout(M.goT); M.goT = 0;
+  if (M.fail >= 2) { M.mode = 'old'; M.it = null; M.bar = 0; M.t = Math.max(M.t, c.currentTime + .1); M.n.dl.delayTime.setValueAtTime(45 / M_BPM, c.currentTime); try { M.el.pause(); } catch (e) { /* nothing playing */ } mShow(M); return; }
+  M.mode = 'inter'; if (!M.it || M.it.stage === 'hand') mInter(M, 0, 8); mLoad(M, (M.si + 1) % M_SONGS.length); }
+/* (the Next song button: the song fades, four bars or more of the in-between music, then the other song) */
+function mNext(M) { const c = M.ctx; if (!c || !M.el || M.mode === 'old' || c.state !== 'running') return; const nx = (M.si + 1) % M_SONGS.length, now = c.currentTime; clearTimeout(M.goT); M.goT = 0;
+  if (M.mode === 'song') { const g = M.n.sg.gain; g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + .5); M.mode = 'inter'; M.it = null; mInter(M, 0, 4); M.hold = true; setTimeout(() => { M.hold = false; if (M.mode !== 'song') mLoad(M, nx); }, 520); M.si = nx; mShow(M); }
+  else { if (!M.it || M.it.stage === 'hand') mInter(M, 0, 4); mLoad(M, nx); } }
+function musicTick() { const M = MUSIC, c = M.ctx; if (!c || c.state !== 'running') return; M.pulse = lerp(M.pulse, DRIVE.on && !DRIVE.garage ? 1 : 0, .5); const now = c.currentTime;
+  if (M.mode === 'old') { if (M.t < now) M.t = now + .1; while (M.t < now + 1.2) musicBar(M, M.t); return; }
+  const el = M.el;
+  if (M.mode === 'song') { const rem = el.duration - el.currentTime;
+    if (el.ended || rem <= .03) mEnded(M);
+    else { if (!M.it && rem < 480 / M_INT.bpm + .3) mInter(M, 2, 8);   /* (two bars from its end: the strings come in) */
+      if (!M.fo && rem < 1.6) { M.fo = true; const g = M.n.sg.gain; g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + Math.max(.2, rem)); } } }
+  const I = M.it; if (!I) return;
+  if (I.stage !== 'hand') { if (M.t < now) M.t = now + .1; while (M.t < now + 1.2 && I.stage !== 'hand') interBar(M, M.t); }
+  if (I.stage === 'hand' && !M.goT) { const w = I.at - M_SONGS[M.si].first - now; if (w < .6) M.goT = setTimeout(() => mSongGo(M), Math.max(0, w * 1000)); } }
+function musicStart() { const M = MUSIC; if (!M.on) return; try { if (!M.ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; musicBuild(M, new AC()); M.t = M.ctx.currentTime + .15; mSongs(M); M.tm = setInterval(musicTick, 250); }
+    const c = M.ctx; if (c.state !== 'running') c.resume(); for (const [n, v] of [[M.n.out, M.vol], [M.n.sout, 1]]) if (n) { const g = n.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(v, c.currentTime + (n === M.n.out ? 3 : .8)); }
+    if (M.el) { if (M.locked) mUnlock(M); if (M.mode === 'song' && M.el.paused) { const p = M.el.play(); if (p && p.catch) p.catch(() => { /* the next touch tries again */ }); } } mShow(M); } catch (e) { /* no sound on this device */ } }
+function musicStop() { const M = MUSIC, c = M.ctx; if (!c) return; try { for (const n of [M.n.out, M.n.sout]) if (n) { const g = n.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(0, c.currentTime + .6); } clearTimeout(M.goT); M.goT = 0;
+    setTimeout(() => { if (!M.on || document.hidden) { c.suspend(); if (M.el && M.mode === 'song') M.el.pause(); } }, 750); mShow(M); } catch (e) { /* no sound */ } }
 function initMusic() {
   const M = MUSIC, b = document.getElementById('bMusic'); try { M.on = localStorage.getItem('hk-music') === '1'; } catch (e) { /* storage blocked */ }
-  const show = () => { b.classList.toggle('on', M.on); b.setAttribute('aria-pressed', M.on ? 'true' : 'false'); b.textContent = M.on ? 'Music on' : 'Music off'; }; show();
-  b.onclick = () => { M.on = !M.on; try { localStorage.setItem('hk-music', M.on ? '1' : '0'); } catch (e) { /* storage blocked */ } show(); M.on ? musicStart() : musicStop(); };
+  const show = () => { b.classList.toggle('on', M.on); b.setAttribute('aria-pressed', M.on ? 'true' : 'false'); b.textContent = M.on ? 'Music on' : 'Music off'; mShow(M); }; show();
+  b.onclick = () => { M.on = !M.on; try { localStorage.setItem('hk-music', M.on ? '1' : '0'); } catch (e) { /* storage blocked */ } show(); M.on ? musicStart() : musicStop(); show(); };
+  document.getElementById('bNext').onclick = () => mNext(M);
   /* (a phone's Safari lets sound begin when a finger is lifted, on a click or a key, not when the finger goes down; the same touches start it again after a call has stopped it) */
-  const touch = () => { if (M.on && !document.hidden && (!M.ctx || M.ctx.state !== 'running')) musicStart(); }; for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, touch, true);
+  const touch = () => { if (M.on && !document.hidden && (!M.ctx || M.ctx.state !== 'running' || M.locked || (M.mode === 'song' && M.el && M.el.paused))) musicStart(); }; for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, touch, true);
   document.addEventListener('visibilitychange', () => { if (!M.ctx) return; if (document.hidden) musicStop(); else if (M.on) musicStart(); });
 }
 /* (for a check from outside: the piece written into a buffer from bar `bar0` on, not played, all of it or `only` one instrument (`nbars`: that many bars and no more, at full loudness from the start, so that a long stretch can be made in pieces and joined), and what it measures: how loud each second is, and the loudest sample) */
@@ -6898,7 +7253,7 @@ async function boot() {
   hooks.push(() => { DYN.uTraffic.value = ST.traffic * Q.traffic; DYN.uPx.value = 2 * Math.tan(camera.fov * RAD / 2) / renderer.getDrawingBufferSize(_sz).y; });
   requestAnimationFrame(t => { lastT = t; loop(t); bootDone(); }); setTimeout(bootDone, 1500);   /* (the screen lifts once the first picture is drawn; the timer is for a tab in the background) */
 }
-window.__hk = { CRUISE, MUSIC, musicTest, SFX, TA, sfxFns: { sfxDrive, sfxOne }, RIDE, busPlanTest: async (ln, from) => { if (!DRIVE.on || !DRIVE.ready || !DRIVE.car) return null; const keep = DRIVE.bus, B = DRIVE.bus = { ln, from, li: 0, legs: null, wait: 0, at: from, hudT: 0, shown: '' }, s0 = ln.stops[from]; let ok = false; try { DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); ok = await busPlan(B); } catch (e) { B.err = String(e && e.message || e); } railOff(); DRIVE.bus = keep; return { ok, legs: B.legs ? B.legs.map(l => l.stop) : null, brk: B.brk || null, err: B.err || null }; }, sd: (x, z) => sdAt(x, z), cruisePath: () => cruisePath(),
+window.__hk = { CRUISE, MUSIC, musicTest, musicFns: { musicBuild, musicBar, interBar, mNext }, M_SONGS, M_INT, SFX, TA, NT, NT_KINDS, sfxFns: { sfxDrive, sfxOne }, RIDE, busPlanTest: async (ln, from) => { if (!DRIVE.on || !DRIVE.ready || !DRIVE.car) return null; const keep = DRIVE.bus, B = DRIVE.bus = { ln, from, li: 0, legs: null, wait: 0, at: from, hudT: 0, shown: '' }, s0 = ln.stops[from]; let ok = false; try { DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); ok = await busPlan(B); } catch (e) { B.err = String(e && e.message || e); } railOff(); DRIVE.bus = keep; return { ok, legs: B.legs ? B.legs.map(l => l.stop) : null, brk: B.brk || null, err: B.err || null }; }, sd: (x, z) => sdAt(x, z), cruisePath: () => cruisePath(),
   THREE, TRAMS, TOD, TOUR, LABELS, HAND, GOVX, setTime, startTour, stopTour, viewHash, flyTo, scene, camera, renderer, cam, U, ST, L, ROADS, DAMS, LAKES, LL, SH, STATS, BI, FA, G, SITES, PATHS, CITY, get GEO() { return GEO; },
   get terr() { return terr; }, QUALS, resize, get composer() { return composer; }, get scenePass() { return scenePass; }, NEAR, hooks, hAt: (x, z) => hAt(x, z), pick: (x, y) => pickGround(x, y), GS, FOCUS, DRIVE, keys, HIT, PROPS, TRAFS, B3D, dPlan, navStart, navRoute, navPlaces, dPaths, get TRAF() { return TRAF; }, trafAt, goPreset, setLight, setQuality,
   pose(o) { userInput(); Object.assign(cam, o); cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0; placeCamera(0); },
