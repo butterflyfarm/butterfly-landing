@@ -234,7 +234,7 @@ ${main}
 <footer class="foot">
 ${FLOWER}
 <nav aria-label="More">
-<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a><a href="mailto:hello@butterfly.farm">hello@butterfly.farm</a>
+<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
 </nav>
 <p>© 2026 <a href="/">Butterfly Farm Studio</a> Limited</p>
 </footer>
@@ -437,6 +437,7 @@ ${w ? `<section class="writer-note" aria-labelledby="writer-h">
 <p><a class="more" href="/nicety/writers/${w.id}/">More on ${esc(w.name)}</a></p>
 </div>
 </section>` : ''}
+${noteForm({ kind: 'book', id: b.id, title: b.title }, `About <cite>${esc(b.title)}</cite>.`)}
 </div>
 </article>`
 }
@@ -452,6 +453,34 @@ function quotation(p, sheet = false) {
 /** A paraphrase's lines; a line that is only a name and a colon is its speaker. */
 function paraphrase(text) {
   return text.replace(/^\n+|\s+$/g, '').split(/\n{2,}/).map((block) => `<p class="v">${block.split('\n').map((l) => /^[\p{Lu}][\p{L} .’'-]{0,30}:$/u.test(l) ? `<span class="speaker">${esc(l.slice(0, -1))}</span>` : verseLine(l)).join('\n')}</p>`).join('\n')
+}
+
+/** A note to the studio, written on the page it is about: the app's *A note to us*, sent by the page's own script to
+ *  Nicety's `sendNote` function (nicety/notes.config.json) and nowhere else, and only when Send is pressed. It is on
+ *  the site once that function is live (`deployed`), or with NICETY_NOTES=1 to try it. `page` is what the note is
+ *  about, as the function knows pages (`kind`, `id`, `title`), or null for a note about nothing in particular;
+ *  `about` is the line that says so; `open` is the link that unfolds the form, or null for a form that stands open. */
+const notes = JSON.parse(await readFile(join(HERE, 'notes.config.json'), 'utf8'))
+const NOTES = notes.deployed || process.env.NICETY_NOTES === '1'
+function noteForm(page, about, open = 'Write to us about this page') {
+  if (!NOTES) return ''
+  return `<section class="write" data-endpoint="${esc(notes.endpoint)}"${page ? ` data-page="${esc(JSON.stringify(page))}"` : ''} hidden>
+${open ? `<p class="write-open"><button type="button" aria-expanded="false" aria-controls="note-form">${open}</button></p>` : ''}
+<form id="note-form" class="note-form" novalidate${open ? ' hidden' : ''}>
+<h2 class="label">A note to us</h2>
+<p class="write-about">${about ? `${about} ` : ''}We read every note and are grateful for each one.</p>
+<label class="sr" for="note-text">Your note</label>
+<textarea id="note-text" rows="5" maxlength="4000" required placeholder="Anything at all: something you liked, a mistake, an idea"></textarea>
+<div class="kinds" role="group" aria-label="What kind of note it is, if you like">${[['note', 'A note'], ['mistake', 'A mistake'], ['idea', 'An idea']].map(([k, t]) => `<button type="button" aria-pressed="false" data-kind="${k}">${t}</button>`).join('')}</div>
+<label for="note-email">Your email, if you would like a reply</label>
+<input id="note-email" type="email" maxlength="254" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Optional">
+<div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="sent-with">${page ? 'Sent with your note: which page this is. Nothing else.' : 'Only your note is sent.'} <span data-reply="Your email is used only to reply to this note.">With no email, we cannot reply.</span></p>
+<p class="note-say" role="alert" hidden></p>
+<p><button type="submit" class="pill">Send</button></p>
+</form>
+<p class="note-done" role="status" tabindex="-1" hidden>Sent. Thank you: we read every note.</p>
+</section>`
 }
 
 function passagePage(b, p) {
@@ -511,6 +540,7 @@ ${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p
 <p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a>${p.next ? '' : ` <span aria-hidden="true">·</span> <a href="/nicety/">The shelf</a>`}</p>
 </nav>
 ${p.next ? `<p class="app-line">${invite('passage', 'Get the Nicety app', 'The Nicety app')}${LIVE ? ' for lessons, a notebook and quizzes.' : ' adds lessons, a notebook and quizzes. Coming soon for iPhone and Android.'}</p>` : ''}
+${noteForm({ kind: 'passage', id: p.id, title: `${b.title}: ${p.title}` }, `About the passage from <cite>${esc(b.title)}</cite>.`)}
 </article>`
 }
 
@@ -549,60 +579,29 @@ ${w.part_of_speech || w.register ? `<p class="pos">${[w.part_of_speech, w.regist
 <p class="sheet-ways">${more}<button type="button" popovertarget="word-sheet" popovertargetaction="hide">Close</button></p>
 </div>`
 
-/** Every word the Books teach, filed as the app's Browse files them: by subject, then topic. Each word carries what
- *  its note shows: how it is said, its part of speech, and the opening of the passage that teaches it. */
-const filed = app.words_by_topic.subjects
-const fieldBooks = shelf.books.map((b) => b.id).filter((id) => filed.some((s) => s.topics.some((t) => t.words.some((w) => w.book === id))))
-const fieldCount = new Set(filed.flatMap((s) => s.topics.flatMap((t) => t.words.map((w) => w.word)))).size
-const fieldWord = (w) => `<a class="b${fieldBooks.indexOf(w.book)}" href="/nicety/${w.book}/${w.code}/">${esc(w.word)}</a>`
-const fieldTopics = (s) => s.topics.map((t) => `<h3>${esc(t.name)}</h3>\n<p class="field">${t.words.map(fieldWord).join(' ')}</p>`).join('\n')
-/** The sentence (or line of verse) of a passage that holds one of its words, whole, with the word marked: what the
- *  word's note in the field quotes. Null where the word stands in no sentence short enough to show whole. */
-function lineWith(p, w) {
-  const stem = w.word.length > 4 ? w.word.replace(/(e|y)$/, '') : w.word
-  const find = w.lead ? new RegExp(`(?<![\\p{L}\\p{N}])(${[...p.marked].sort((a, b) => b.length - a.length).map(escRe).join('|')})(?![\\p{L}\\p{N}])`, 'iu')
-    : new RegExp(`(?<![\\p{L}\\p{N}])${escRe(stem)}[\\p{L}’-]*`, 'iu')
-  for (const body of p.turns ? p.turns.map((t) => t.body) : [p.text]) {
-    const units = p.opening_is_verse ? body.split('\n') : body.split(/\n+/).flatMap((par) => par.match(/[^.!?…]+(?:[.!?…]+["”’)*]*|$)/g) ?? [par])
-    const hit = units.map((u) => u.trim()).find((u) => find.test(u))
-    if (!hit || plain(hit).length > 200) continue
-    let line = hit
-    if ((line.match(/\*/g)?.length ?? 0) % 2) line = line.replace(/\*/g, '')
-    const open = (line.match(/“/g)?.length ?? 0) - (line.match(/”/g)?.length ?? 0)
-    if (open > 0) line += '”'; else if (open < 0) line = '“' + line
-    return rich(line, { forms: [line.match(find)[0]] })
+/** A topic of the app's, by name only (app.json `topics`): some of its distinctions and some of its words, and how
+ *  many more of each the app holds. Meanings stay in the app. */
+function topicSample(t) {
+  // up to ten of *Close, but not the same*, in the topic's order, two from a heading at most; four *Easily mixed up*
+  const close = [], from = new Map()
+  for (const x of t.distinctions.filter((x) => x.section === 'Close, but not the same')) {
+    if (close.length === 10) break
+    if (x.group && (from.get(x.group) ?? 0) === 2) continue
+    from.set(x.group, (from.get(x.group) ?? 0) + 1); close.push(x)
   }
-  return null
-}
-/** What the field's script fetches: one subject's topics, and each word's note. */
-const fieldFiles = () => filed.map((s) => [`words/${s.id}.json`, JSON.stringify({
-  name: s.name,
-  topics: s.topics.map((t) => ({
-    name: t.name,
-    words: t.words.map((w) => {
-      const b = books.get(w.book), p = b?.passages.find((x) => x.code === w.code), full = p?.words.find((x) => x.word === w.word)
-      if (!full) throw new Error(`The field: ${w.word} is not taught in ${w.book}/${w.code}`)
-      return {
-        word: w.word, b: fieldBooks.indexOf(w.book), href: `/nicety/${w.book}/${w.code}/`, book: b.title, meaning: rich(w.meaning),
-        pron: full.pronunciation ?? '', pos: [full.part_of_speech, full.register].filter(Boolean).join(' · '),
-        line: lineWith(p, full),
-      }
-    }),
-  })),
-})])
-
-/** The road of lessons: a hundred stops in rows of ten, turning at each row's end. `at` is the lesson in hand. */
-function road(total, at) {
-  const per = 10, dx = 32, dy = 30, x0 = 16, y0 = 16, rows = Math.ceil(total / per)
-  const xy = (i) => { const r = Math.floor(i / per), c = i % per; return [x0 + (r % 2 ? per - 1 - c : c) * dx, y0 + r * dy] }
-  let path = `M${xy(0).join(' ')}`
-  for (let i = 1; i < total; i++) {
-    const [x, y] = xy(i), [px, py] = xy(i - 1)
-    path += y === py ? `H${x}` : `C${px + (px > x0 ? 15 : -15)} ${py} ${x + (x > x0 ? 15 : -15)} ${y} ${x} ${y}`
-  }
-  const kind = (n) => (n < at ? ' done' : n === at ? ' here' : n === at + 1 ? ' next' : '')
-  const stops = Array.from({ length: total }, (_, i) => { const [x, y] = xy(i); return `<circle class="stop${kind(i + 1)}" cx="${x}" cy="${y}" r="3.5"/>` }).join('')
-  return `<svg class="road" viewBox="0 0 ${x0 * 2 + (per - 1) * dx} ${y0 * 2 + (rows - 1) * dy}" role="img" aria-label="The road of ${total} lessons"><path d="${path}"/>${stops}</svg>`
+  const mixed = t.distinctions.filter((x) => x.section === 'Easily mixed up').slice(0, 4)
+  // twenty words, spread from A to Z
+  const n = Math.min(20, t.words.length), words = Array.from({ length: n }, (_, i) => t.words[Math.round(i * (t.words.length - 1) / Math.max(1, n - 1))])
+  const pairs = (list) => `<ul class="pairs-list">${list.map((x) => `<li>${x.words.map(esc).join(' <i aria-hidden="true">/</i> ')}</li>`).join('')}</ul>`
+  const more = [[t.distinctions.length - close.length - mixed.length, 'distinction'], [t.words.length - words.length, 'word']].filter(([k]) => k > 0).map(([k, what]) => `${k} more ${what}${k === 1 ? '' : 's'}`)
+  return `<h3>${esc(t.name)}</h3>
+<p class="count">${count(t.words.length, 'word')} · ${count(t.distinctions.length, 'distinction')}</p>
+<p class="label">Close, but not the same</p>
+${pairs(close)}
+${mixed.length ? `<p class="label">Easily mixed up</p>\n${pairs(mixed)}` : ''}
+<p class="label">Words</p>
+<p class="wordrun">${words.map((w) => `<span>${esc(w)}</span>`).join(' ')}</p>
+${more.length ? `<p class="rest">${more.join(' and ')}, with what each means, in the app.</p>` : ''}`
 }
 
 function appPage() {
@@ -617,9 +616,27 @@ function appPage() {
   const list = [...q.choices].sort()
   const or = `${list.slice(0, -1).join(', ')} or ${list.at(-1)}`
   const [bookLine, ...quoted] = note.body.split('\n')
+  const T = app.totals, num = (k) => k.toLocaleString('en')
+  if (app.road.reduce((k, v) => k + v.lessons, 0) !== T.lessons) throw new Error('The road: its volumes do not add up to the lessons')
+  // a lesson's readings by name, as its contents list them: a distinction's words, or a passage's word and its Book
+  const reading = (it) => it.kind === 'distinction' ? `<li><b>${it.words.map(esc).join(' <i aria-hidden="true">/</i> ')}</b></li>`
+    : `<li><b>${esc(it.words[0])}</b>${it.work ? ` <span><cite>${esc(it.work)}</cite></span>` : ''}</li>`
+  const lessonCard = (l, i) => `<div class="tab-panel lesson-card" data-tab="${i}">
+<p class="label">Lesson ${l.number} · ${esc(l.volume)}</p>
+<h3>${esc(l.title)}</h3>
+<p class="intro">${rich(l.intro)}</p>
+<ol class="readings">${l.items.map(reading).join('')}</ol>
+<p class="then">${count(l.items.length, 'reading')} and a quiz</p>
+</div>`
+  let stop = 0
+  const volume = (v) => `<li><span class="vn">${esc(v.name)}</span><span class="dots" aria-hidden="true">${Array.from({ length: v.lessons }, () => `<i${++stop <= app.lessons.length ? ' class="on"' : ''}></i>`).join('')}</span><span class="sr">, ${count(v.lessons, 'lesson')}</span></li>`
+  const tabs = (label, names) => `<div class="tabs" role="group" aria-label="${label}" hidden>${names.map((n, i) => `<button type="button" aria-pressed="${i === 0}">${esc(n)}</button>`).join('')}</div>`
+  // the notebook's rows: what the visitor has just read, as the app would file them
+  const savedLine = plain(leaf.opening ?? leaf.text)
+  const few = shelf.books.filter((b) => b.published).slice(0, 5)
   return `<article class="lesson">
 <h1 class="eyebrow">Nicety for iPhone and Android</h1>
-<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(6)}</ol>
+<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(8)}</ol>
 
 <section class="act a-ask" id="ask" aria-labelledby="ask-h">
 <div class="slip" data-answer="${esc(o.answer)}">
@@ -663,18 +680,44 @@ ${shown.explanation ? `<details><summary>Why it is ${esc(other)}</summary>${para
 ${wordSheet(lead, `<a href="/nicety/${leafBook.id}/${leaf.code}/">Open this passage</a>`)}
 </section>
 
-<section class="act a-quiz" id="quiz" aria-labelledby="quiz-h">
-<h2 id="quiz-h" class="cue">A quiz ends each lesson</h2>
+<section class="act a-lessons" id="lessons" aria-labelledby="lessons-h">
+<h2 id="lessons-h" class="cue">${num(T.lessons)} lessons</h2>
+<p class="say">Each is twelve readings like those two, then a quiz. These are the first three.</p>
+${tabs('Lessons', app.lessons.map((l) => l.title))}
+${app.lessons.map(lessonCard).join('\n')}
+<ol class="volumes" aria-label="The road: ${num(T.lessons)} lessons in ${app.road.length} volumes">
+${app.road.map(volume).join('\n')}
+</ol>
+</section>
+
+<section class="act a-notebook" id="notebook" aria-labelledby="notebook-h">
+<h2 id="notebook-h" class="cue">Your notebook</h2>
+<p class="say">Save a word, a distinction or a passage. Then quiz yourself on what you saved.</p>
+<div class="notebook">
+<p class="filed" role="status"><span class="on">Learning <b data-learning>2</b></span><span>Known <b data-known>0</b></span><span>All 2</span></p>
+<ul class="saved">
+<li data-saved="quizzed"><p class="sw">${c.words.map(esc).join(' <i aria-hidden="true">/</i> ')} <span class="tag">Distinction</span></p><p class="sg">${esc(cap(c.gloss))}</p></li>
+<li><p class="sw">${esc(lead.word)} <span class="tag">Passage</span></p><p class="sq">${esc(savedLine)}</p><p class="sg"><cite>${esc(leaf.credit.work)}</cite> · ${esc(leaf.credit.writer)}</p></li>
+</ul>
+<p class="quiz-all" hidden><button type="button" class="pill">Quiz all</button></p>
 <div class="quiz" data-answer="${esc(q.answer)}">
 <p class="stem">${esc(q.gap.before)}<span class="blank"><span class="sr">blank</span></span>${esc(q.gap.after)}</p>
 <div class="choices" role="group" aria-label="Which word fits?" hidden>${list.map((x) => `<button type="button">${esc(x)}</button>`).join('')}</div>
 <p class="why" role="status" hidden>${rich(q.why)}</p>
+<p class="after right" hidden><button type="button" class="pill quiet" data-know>I know this now</button></p>
+<p class="after miss" hidden>A miss comes round again until you get it right.</p>
 <div class="unscripted"><p>${esc(cap(or))}?</p><details><summary>The answer</summary><p>${rich(q.why)}</p></details></div>
 </div>
-<div class="opens">
-<p class="next"><span class="was">Lesson ${q.lesson_number} of ${app.lessons_total} · ${esc(q.lesson)}</span><span class="now" hidden>Lesson ${q.lesson_number + 1} opens</span></p>
-${road(app.lessons_total, q.lesson_number)}
 </div>
+</section>
+
+<section class="act a-books" id="books" aria-labelledby="books-h">
+<h2 id="books-h" class="cue">${num(T.books)} Books</h2>
+<p class="say">Read in their best passages, ${num(T.passages)} of them. You can read them here too.</p>
+<ul class="few">
+${few.map((b) => `<li>${standing(b, { sizes: '(min-width: 40em) 7em, 18vw', bare: true })}</li>`).join('\n')}
+</ul>
+<p class="to-shelf"><a class="pill" href="/nicety/">Open the shelf</a></p>
 </section>
 
 <section class="act a-tomorrow" id="tomorrow" aria-labelledby="tomorrow-h">
@@ -687,37 +730,27 @@ ${road(app.lessons_total, q.lesson_number)}
 <p class="say">Up to four passages a day, if you choose.</p>
 </section>
 
-<section class="act a-field" id="words" aria-labelledby="words-h">
-<h2 id="words-h" class="cue">${fieldCount.toLocaleString('en')} words</h2>
-<p class="say">By topic. Tap one.</p>
-<div class="subjects" role="group" aria-label="Subjects" hidden>${filed.map((s, i) => `<button type="button" data-subject="${s.id}" aria-pressed="${i === 0}">${esc(s.name)}</button>`).join('')}</div>
-<div class="topics" data-subject="${filed[0].id}" aria-live="polite">
-<h3 class="sr">${esc(filed[0].name)}</h3>
-${fieldTopics(filed[0])}
-</div>
-<div id="field-sheet" class="word-sheet" popover role="dialog" aria-label="A word"></div>
+<section class="act a-topics" id="words" aria-labelledby="words-h">
+<h2 id="words-h" class="cue">${num(T.words)} words</h2>
+<p class="say">And ${num(T.distinctions)} distinctions between them, in ${num(T.topics)} topics. Here are three.</p>
+${tabs('Topics', app.topics.map((t) => t.name))}
+${app.topics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${topicSample(t)}\n</div>`).join('\n')}
 </section>
 
 <section class="act a-end" aria-label="Nicety for iPhone and Android">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="The Nicety app icon: a small red leather book">
 <p class="name">Nicety</p>
 <p class="store">${stores('app', ' class="pill"') ?? SOON}</p>
-<p><a class="pill quiet" href="/nicety/">Read the Books</a></p>
 <p class="small">The quotations are in the public domain. The notes, covers and portraits are © 2026 Butterfly Farm Studio Limited.</p>
 </section>
 </article>`
 }
-/** The page's own colors: the card's stock, the slip in its Book's color, the leaf's paper, and each Book's color for
- *  its words in the field. The page itself is the room at dusk, whatever the hour. */
+/** The page's own colors: the card's stock, the slip in its Book's color, and the leaf's paper.
+ *  The page itself is the room at dusk, whatever the hour. */
 function appCss() {
   const slip = worldStyle(app.opening.passage.book).light
   const shown = app.distinction.in_the_books.find((g) => g.word !== app.opening.answer).passages[0]
-  const field = fieldBooks.map((id, i) => {
-    const a = bookLook(true, colors[id] ?? '#84590F').accent
-    if (contrast(a, DUSK) < 4.5) throw new Error(`Contrast: ${id}'s words read ${contrast(a, DUSK).toFixed(2)} on the field`)
-    return `.b${i}{color:${a}}`
-  }).join('')
-  return `<style>.card{${vars(cardLook(false))}}.slip{--hall:${slip.hall};--on:${slip.on};--onsoft:${slip.onsoft}}.a-leaf .page{${vars(bookLook(false, colors[shown.book]))}}${field}</style>`
+  return `<style>.card{${vars(cardLook(false))}}.slip{--hall:${slip.hall};--on:${slip.on};--onsoft:${slip.onsoft}}.a-leaf .page{${vars(bookLook(false, colors[shown.book]))}}</style>`
 }
 const DUSK = '#17110D'
 
@@ -737,7 +770,7 @@ add('/nicety/gone/', page({
 }), false)
 add('/nicety/app/', page({
   path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone and Android',
-  description: 'Try Nicety here: tell two close words apart, read the passage, take the quiz. A free vocabulary app for iPhone and Android, taught through a hundred classic Books.',
+  description: 'Try Nicety here: tell two close words apart, read the passage, then see its lessons, notebook and Books. A free vocabulary app for iPhone and Android.',
   main: appPage(),
   stage: DUSK, head: appCss() + ld({
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Nicety: Words & Nuance', operatingSystem: 'iOS, Android',
@@ -882,6 +915,22 @@ function accountPage(backend) {
 </div>
 </article>`
 }
+// The pages of plain text. Their words are kept in nicety/pages/, and are not this file's to change.
+for (const [name, title, description] of [
+  ['privacy', 'Nicety Privacy Policy', 'Nicety collects nothing about you unless you send us a note: no account, no analytics, ads or tracking.'],
+  ['support', 'Nicety Support', 'Help with Nicety, the vocabulary app for iPhone and Android. Write to us from this page.'],
+]) {
+  let words = (await readFile(join(HERE, 'pages', `${name}.html`), 'utf8')).replace(/<!--[\s\S]*?-->\n?/, '')
+  // Support, once notes are live: the note form, already open, stands where the address was. (The wording around it
+  // is the user's to approve before `deployed` is set.)
+  if (name === 'support' && NOTES) {
+    const panel = /<div class="panel">[\s\S]*?<\/div>\n/
+    if (!panel.test(words)) throw new Error('Support: the panel with the address is not where the note form expects it')
+    words = words.replace(panel, (m) => `${noteForm(null, '', null)}\n<noscript>\n${m}</noscript>\n`)
+  }
+  add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${words}</article>` }))
+}
+
 const accountFiles = []
 if (process.env.NICETY_REHEARSE === '1' || account.deployed || process.env.NICETY_ACCOUNT === '1') {
   const rehearse = process.env.NICETY_REHEARSE === '1'
@@ -903,10 +952,9 @@ if (existsSync(manifest)) for (const f of JSON.parse(await readFile(manifest, 'u
 const written = []
 const put = async (rel, text) => { await mkdir(dirname(join(OUT, rel)), { recursive: true }); await writeFile(join(OUT, rel), text); written.push(rel) }
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
-for (const [rel, text] of fieldFiles()) await put(rel, text)
 for (const [rel, text] of accountFiles) await put(rel, text)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
-  ...pages.filter((p) => p.listed).map((p) => p.path), '/nicety/privacy/', '/nicety/support/',
+  ...pages.filter((p) => p.listed).map((p) => p.path),
 ].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join('\n')}\n</urlset>\n`)
 await writeFile(manifest, JSON.stringify(written))
 await writeFile(join(HERE, '.posters.json'), JSON.stringify(posters))

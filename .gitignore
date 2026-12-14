@@ -30,13 +30,10 @@ dist-ssr
 .env*
 !.env.example
 
-# Nicety's pages are written at each build by nicety/build.mjs (privacy and support are kept by hand)
+# Nicety's pages are written at each build by nicety/build.mjs (the words of privacy and support are in nicety/pages/)
 public/nicety/**/index.html
-!public/nicety/privacy/index.html
-!public/nicety/support/index.html
 public/nicety/sitemap.xml
 public/nicety/.generated.json
 nicety/.posters.json
-public/nicety/words/
 public/nicety/delete-account-firebase.js
 public/nicety/delete-account-rehearsal.js

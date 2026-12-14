@@ -526,7 +526,7 @@ body.k-app {
 .a-leaf .context { margin-bottom: 1.25rem; }
 .a-leaf details p { margin: 0 0 0.8rem; font-size: 1.0625rem; line-height: 1.55; color: var(--soft); }
 
-/* a quiz question, and the road it opens */
+/* a quiz question */
 .quiz { margin-top: 1.75rem; padding: 1.4rem 1.5rem 1.5rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 1rem; }
 .quiz .stem { margin: 0; font-size: 1.25rem; line-height: 1.6; }
 .blank { display: inline-block; min-width: 5.5em; border-bottom: 2px solid currentColor; text-align: center; line-height: 1.25; vertical-align: baseline; }
@@ -542,16 +542,6 @@ body.k-app {
 .choices .miss::after { content: " \2715"; }
 .quiz .why, .quiz .unscripted p { margin: 1rem 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--soft); }
 .unscripted summary { margin-top: 0.5rem; cursor: pointer; color: var(--accent); font: 400 1rem/1.5 var(--sans); min-height: 2.75rem; display: flex; align-items: center; }
-.opens { margin-top: 2rem; }
-.road { display: block; width: 100%; height: auto; overflow: visible; }
-.road path { fill: none; stroke: var(--rule); stroke-width: 1.25; }
-.road .stop { fill: var(--rule); transform-box: fill-box; transform-origin: center; }
-.road .done { fill: var(--accent); }
-.road .here { fill: var(--accent); transform: scale(2.2); }
-.opened .road .here { transform: none; }
-.opened .road .next { fill: var(--accent); transform: scale(2.2); }
-.next { margin: 0 0 1rem; text-align: center; font: 600 0.8125rem/1.5 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--soft); text-wrap: balance; }
-.next .now { color: var(--accent); }
 
 /* tomorrow: the top of a phone, its lock screen at first light */
 .phone {
@@ -572,25 +562,66 @@ body.k-app {
 .a-tomorrow .say { margin-top: 0.25rem; }
 
 /* every word, by topic: each in its Book's color */
-.a-field { max-width: 46rem; min-height: 0; padding-bottom: 1rem; }
-.subjects { display: flex; gap: 0.5rem; margin: 1.5rem calc(-1 * var(--side)) 0; padding: 0.25rem var(--side); overflow-x: auto; scrollbar-width: none; }
-.subjects::-webkit-scrollbar { display: none; }
-.subjects button { -webkit-appearance: none; appearance: none; flex: none; min-height: 2.75rem; margin: 0; padding: 0.3rem 1.1rem; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--soft); font: 400 1rem/1.2 var(--sans); white-space: nowrap; cursor: pointer; }
-.subjects button:hover { border-color: var(--accent); }
-.subjects [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-@media (min-width: 48em) { .subjects { flex-wrap: wrap; justify-content: center; margin-inline: 0; padding-inline: 0; overflow: visible; } }
-.topics { min-height: 32rem; margin-top: 0.5rem; }
-.topics.wait { opacity: 0.45; }
-.topics h3 { margin: 1.5rem 0 0; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--faint); }
-.field { display: flex; flex-wrap: wrap; gap: 0 1.1rem; margin: 0; font: italic 400 1.3125rem/1 var(--display); }
-.field a { display: inline-flex; align-items: center; min-height: 2.5rem; text-decoration: none; }
-.field a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
-.pill.quiet, .more-topics { -webkit-appearance: none; appearance: none; cursor: pointer; display: inline-flex; align-items: center; min-height: 3rem; padding: 0.4rem 1.75rem; border: 1px solid var(--rule); border-radius: 999px; background: none; box-shadow: none; color: var(--ink); font: 600 0.8125rem/1.3 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; }
-.pill.quiet:hover, .more-topics:hover { border-color: var(--accent); }
-.more-topics { display: flex; margin: 1.75rem auto 0; }
-#field-sheet .line { margin: 0.9rem 0 0; padding-left: 0.9rem; border-left: 2px solid var(--rule); font-size: 1.0625rem; line-height: 1.5; color: var(--soft); }
-#field-sheet .line mark { font-weight: 400; }
-#field-sheet .of { margin: 0.4rem 0 0 0.9rem; font: italic 400 0.9375rem/1.4 var(--serif); color: var(--faint); }
+.pill.quiet { -webkit-appearance: none; appearance: none; cursor: pointer; display: inline-flex; align-items: center; min-height: 3rem; padding: 0.4rem 1.75rem; border: 1px solid var(--rule); border-radius: 999px; background: none; box-shadow: none; color: var(--ink); font: 600 0.8125rem/1.3 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; }
+.pill.quiet:hover { border-color: var(--accent); }
+
+/* a row of names to choose from: the lessons, the topics */
+.tabs { display: flex; gap: 0.5rem; margin: 1.5rem calc(-1 * var(--side)) 0; padding: 0.25rem var(--side); overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tabs button { -webkit-appearance: none; appearance: none; flex: none; min-height: 2.75rem; margin: 0; padding: 0.3rem 1.1rem; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--soft); font: 400 1rem/1.2 var(--sans); cursor: pointer; }
+.tabs button:hover { border-color: var(--accent); }
+.tabs [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+@media (min-width: 40em) { .tabs { flex-wrap: wrap; justify-content: center; margin-inline: 0; padding-inline: 0; overflow: visible; } }
+
+/* the lessons: one lesson's readings by name, and the road's volumes, a dot to a lesson */
+.a-lessons, .a-notebook, .a-books, .a-topics { min-height: 0; }
+.lesson-card, .notebook, .topic { margin-top: 1.25rem; padding: 1.4rem 1.5rem 1.3rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 1rem; }
+.lesson-card h3, .topic h3 { margin: 0.3rem 0 0; font: 400 clamp(1.75rem, 7vw, 2.125rem)/1.15 var(--poster); letter-spacing: -0.01em; }
+.lesson-card .intro { margin: 0.5rem 0 0; font-size: 1.0625rem; line-height: 1.5; color: var(--soft); }
+.readings { margin: 1rem 0 0; padding: 0; list-style: none; counter-reset: reading; }
+.readings li { counter-increment: reading; display: grid; grid-template-columns: 1.9rem auto 1fr; align-items: baseline; column-gap: 0.1rem; padding: 0.5rem 0; border-top: 1px solid var(--hairline); }
+.readings li::before { content: counter(reading) "."; font: 400 0.9375rem/1 var(--sans); color: var(--faint); }
+.readings b { font: italic 400 1.3125rem/1.3 var(--display); }
+.readings li i, .pairs-list i, .saved i { font-style: normal; color: var(--faint); }
+.readings li span { margin-left: 0.7rem; font: 400 0.9375rem/1.4 var(--sans); color: var(--faint); }
+.lesson-card .then { margin: 0; padding-top: 0.8rem; border-top: 1px solid var(--hairline); font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+.volumes { margin: 2rem 0 0; padding: 0; list-style: none; }
+.volumes li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.1rem 1rem; padding: 0.4rem 0; }
+.volumes .vn { font-size: 1.0625rem; line-height: 1.3; color: var(--soft); }
+.dots { display: flex; gap: 0.4rem; }
+.dots i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--rule); }
+.dots .on { background: var(--accent); }
+
+/* the notebook: what was saved, and its quiz */
+.filed { display: flex; gap: 0.4rem; margin: 0; font: 400 0.9375rem/1.2 var(--sans); color: var(--soft); }
+.filed span { padding: 0.45rem 0.7rem; border-radius: 0.5rem; }
+.filed .on { background: var(--tint); color: var(--ink); font-weight: 600; }
+.filed b { font-weight: inherit; }
+.saved { margin: 0.9rem 0 0; padding: 0; list-style: none; }
+.saved li { padding: 0.8rem 0; border-top: 1px solid var(--hairline); }
+.saved p { margin: 0; }
+.saved .sw { font: italic 400 1.4375rem/1.25 var(--display); color: var(--accent); }
+.saved .tag { margin-left: 0.4rem; font: 600 0.6875rem/1 var(--sans); font-style: normal; letter-spacing: 0.2em; text-transform: uppercase; color: var(--faint); }
+.saved .tag.is { color: var(--accent); }
+.saved .sq { margin-top: 0.3rem; font-style: italic; font-size: 1.0625rem; line-height: 1.45; color: var(--soft); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.saved .sg { margin-top: 0.25rem; font: 400 0.9375rem/1.4 var(--sans); color: var(--soft); }
+.quiz-all { margin: 0.5rem 0 0; }
+.notebook .quiz { margin-top: 0.5rem; padding: 1.2rem 0 0; background: none; border: 0; border-top: 1px solid var(--hairline); border-radius: 0; }
+.quiz .after { margin: 1rem 0 0; font: 400 0.9375rem/1.5 var(--sans); color: var(--soft); }
+
+/* the Books: a few of their covers, and the way to the shelf */
+.few { display: grid; grid-template-columns: repeat(5, 1fr); gap: clamp(0.4rem, 2vw, 0.9rem); margin: 1.75rem 0 0; padding: 0; list-style: none; }
+.few .bk { padding: 0; }
+.few .stand { padding-top: 0; }
+.few .stand::after { display: none; }
+.to-shelf { margin: 1.75rem 0 0; text-align: center; }
+
+/* the words: three topics by name, with some of what each holds */
+.topic .count { margin: 0.3rem 0 0; font: 400 0.9375rem/1.4 var(--sans); color: var(--soft); }
+.topic .label { margin-top: 1.4rem; color: var(--faint); }
+.pairs-list { display: flex; flex-wrap: wrap; gap: 0.2rem 1.4rem; margin: 0.5rem 0 0; padding: 0; list-style: none; font: italic 400 1.3125rem/1.5 var(--display); }
+.wordrun { display: flex; flex-wrap: wrap; gap: 0.1rem 1rem; margin: 0.5rem 0 0 !important; font: italic 400 1.1875rem/1.6 var(--display); color: var(--soft); }
+.topic .rest { margin: 1.4rem 0 0; padding-top: 0.9rem; border-top: 1px solid var(--hairline); font: 400 0.9375rem/1.5 var(--sans); color: var(--soft); }
 
 .a-end { min-height: 70svh; align-items: center; text-align: center; }
 .a-end img { width: 6rem; height: 6rem; border-radius: 22.5%; box-shadow: 0 1.2rem 2rem -0.8rem rgb(0 0 0 / 0.8); }
@@ -654,9 +685,8 @@ body.k-app {
   .spine { transition: translate 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .spines li.out .spine { translate: 0 -0.35rem; }
   .spines li.out .face { translate: calc(-50% + var(--shift, 0px)) 0.35rem; }
-  .road .stop { transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), fill 0.6s; }
   .steps li { transition: background 0.4s; }
-  .told, .quiz .why, .topics { transition: opacity 0.2s; }
+  .told, .quiz .why { transition: opacity 0.2s; }
   /* each step of the app's page comes up as it is reached, and tomorrow's passage arrives on the lock screen */
   .live .act > :not(.word-sheet) { transition: opacity 0.6s, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .live .act > :nth-child(2) { transition-delay: 0.08s; }
@@ -682,6 +712,55 @@ body.k-app {
 @keyframes turn-on-left { from { opacity: 0; transform: translateX(-9%); } }
 
 /* ---- deleting an account: the one page with a sign-in */
+/* ---- a note to the studio, written on the page it is about */
+.write { width: min(100% - 2 * var(--side), var(--measure)); margin: 2.5rem auto 0; }
+.sheet .write, .text .write { width: auto; }
+.write-open { margin: 0; text-align: center; }
+.write-open button { -webkit-appearance: none; appearance: none; min-height: 2.75rem; margin: 0; padding: 0 0.5rem; border: 0; background: none; cursor: pointer; font: 400 1rem/1.4 var(--sans); color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.note-form { margin-top: 0.75rem; padding: 1.4rem 1.5rem 1.5rem; border: 1px solid var(--hairline); border-radius: 1.2rem; background: var(--surface); color: var(--ink); text-align: left; }
+.text .note-form { margin: 0 0 1.5rem; }
+.note-form h2.label { margin: 0; }
+.note-form p { margin: 0.6rem 0 0; }
+.note-form .write-about, .note-form .sent-with { font: 400 0.9375rem/1.5 var(--sans); color: var(--soft); }
+.note-form textarea, .note-form input[type=email] { display: block; width: 100%; margin: 0.9rem 0 0; padding: 0.7rem 0.85rem; border: 1px solid var(--rule); border-radius: 0.6rem; background: var(--paper); color: var(--ink); font: 400 1.0625rem/1.5 var(--serif); }
+.note-form textarea { min-height: 8.5rem; resize: vertical; }
+.note-form ::placeholder { color: var(--faint); opacity: 1; }
+.note-form textarea:focus-visible, .note-form input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.note-form label { display: block; margin: 1.1rem 0 0; font: 400 0.9375rem/1.4 var(--sans); color: var(--soft); }
+.note-form label + input[type=email] { margin-top: 0.4rem; }
+.kinds { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.8rem; }
+.kinds button { -webkit-appearance: none; appearance: none; min-height: 2.75rem; margin: 0; padding: 0.3rem 1.1rem; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--soft); font: 400 1rem/1.2 var(--sans); cursor: pointer; }
+.kinds button:hover { border-color: var(--accent); }
+.kinds [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.trap { position: absolute; left: -200vw; width: 1px; height: 1px; overflow: hidden; }
+.note-form .sent-with { margin-top: 1rem; }
+.note-form .note-say { padding: 0.7rem 0.9rem; border-radius: 0.6rem; background: var(--tint); color: var(--ink); font: 400 0.9375rem/1.5 var(--sans); }
+.note-form .pill { -webkit-appearance: none; appearance: none; margin-top: 0.5rem; border: 0; cursor: pointer; }
+.note-form [aria-disabled="true"] { cursor: default; opacity: 0.7; }
+.note-done { margin: 0.75rem 0 0; text-align: center; font: italic 400 1.3125rem/1.4 var(--display); color: var(--ink); }
+.note-done:focus { outline: none; }
+
+/* ---- the pages of plain text: privacy and support */
+.text { max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 1.5rem var(--side) 2.5rem; }
+.text h1 { margin: 0 0 0.5rem; font: 400 clamp(2.25rem, 9vw, 3.25rem)/1.1 var(--poster); letter-spacing: -0.012em; }
+.text .dated { margin: 0 0 1.75rem; font: 600 0.75rem/1.6 var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: var(--faint); }
+.text .lede { margin: 0 0 1.75rem; font: 400 clamp(1.3125rem, 5.2vw, 1.5rem)/1.4 var(--display); text-wrap: pretty; }
+.text h2 { margin: 2.75rem 0 0.7rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+.text h3 { margin: 1.9rem 0 0.35rem; font: italic 400 1.4375rem/1.3 var(--display); text-wrap: balance; }
+.text h2 + h3 { margin-top: 0.9rem; }
+.text p { margin: 0 0 0.9em; }
+.text ul { margin: 0 0 1em; padding: 0; list-style: none; }
+.text li { position: relative; padding: 0.55rem 0 0.55rem 1.4rem; border-top: 1px solid var(--hairline); }
+.text li:last-child { border-bottom: 1px solid var(--hairline); }
+.text li::before { content: ""; position: absolute; left: 0.2rem; top: 1.2rem; width: 0.4rem; height: 0.4rem; rotate: 45deg; background: var(--accent); }
+.text a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.text .panel { margin: 0 0 1.5rem; padding: 1.2rem 1.5rem 1.3rem; border: 1px solid var(--hairline); border-radius: 1.2rem; background: var(--surface); }
+.text .panel p { margin: 0; }
+.text .panel .small { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+.text .addr { margin-top: 0.2rem !important; font: italic 400 clamp(1.5rem, 6.4vw, 1.875rem)/1.3 var(--display); overflow-wrap: anywhere; }
+.text .addr a { text-decoration: none; }
+.text .addr a:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+
 .account { max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 1.5rem var(--side) 3rem; }
 .account h1 { margin: 0 0 1.25rem; font: 400 clamp(2rem, 7vw, 2.75rem)/1.1 var(--poster); letter-spacing: -0.01em; text-wrap: balance; }
 .account-about p { margin: 0 0 0.9em; }
