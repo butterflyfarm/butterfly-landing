@@ -21,10 +21,11 @@ const STORE = { url: null, pt: null }
 /** Names under /nicety/ that are not Books. */
 const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'img', 'fonts', 'gone', 'search', 'sitemap.xml']
 /** The Books shown in hand at the top of the shelf, where they are published. */
-const IN_HAND = ['twelfth-night', 'shakespeare-sonnets', 'dubliners']
 
 const json = async (path) => JSON.parse(await readFile(join(DATA, path), 'utf8'))
 const shelf = await json('shelf.json')
+/** Samples of what the app adds (the first lessons, one quiz question), for the app's page; shown as given, no more. */
+const app = await json('app.json').catch(() => null)
 const colors = Object.fromEntries(shelf.books.map((b) => [b.id, b.color]))
 const books = new Map()
 for (const b of shelf.books.filter((b) => b.published)) books.set(b.id, await json(`books/${b.id}.json`))
@@ -106,8 +107,10 @@ function step(color, paper, target) {
   return least(paper, base, (c) => contrast(c, paper) >= target)
 }
 /** A Book's world: its pages' paper, ink and accent from its cover's colour, light or dark. */
-function bookLook(dark, cover) {
-  const page = dark ? mix('#17151A', cover, 0.1) : mix('#FCFAF6', cover, 0.13)
+const bookLook = (dark, cover) => world(dark, cover, dark ? mix('#17151A', cover, 0.1) : mix('#FCFAF6', cover, 0.13))
+/** The app's card (a word, a distinction): cream card stock, and the red of a catalogue card's rule. */
+const cardLook = (dark) => world(dark, '#8E2F25', dark ? '#1C1815' : '#F6EFDD')
+function world(dark, cover, page) {
   const seed = contrast(cover, page) >= (dark ? 7 : 5.6) ? cover
     : least(cover, dark ? '#FFFFFF' : '#000000', (c) => contrast(c, page) >= (dark ? 7 : 5.6))
   const ink = dark ? mix('#ECE6DA', cover, 0.1) : mix('#161616', seed, 0.28)
@@ -138,6 +141,8 @@ const FLOWER = '<span class="flower" aria-hidden="true">❦\uFE0E</span>'
 
 const storeHref = (ct) => STORE.url ? `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8` : '/nicety/app/'
 /** The words of an invitation: what it offers where the app can be had, and what it says until then. */
+// what the app has that this site does not, said the same way wherever the app is mentioned
+const ADDS = 'a hundred lessons, every word to browse by topic, a notebook for what you save, and quizzes'
 const invite = (ct, live, soon = live) => `<a href="${storeHref(ct)}">${STORE.url ? live : soon}</a>`
 
 const SHAPES = { covers: { w: 720, h: 900, widths: [360, 720] }, writers: { w: 400, h: 500, widths: [400] } }
@@ -173,8 +178,8 @@ function page({ path, title, description, world, kind, head = '', main, image, n
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}${image ?? '/nicety/img/icon-book.png'}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="${SITE}${image ?? '/nicety/img/link-preview.jpg'}">${image ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta name="twitter:card" content="${image ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
 <link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/Newsreader-N16-400.woff2" crossorigin>
@@ -219,22 +224,15 @@ function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, 
 
 function shelfPage(notice = '') {
   const open = shelf.books.filter((b) => b.published)
-  const inHand = [...IN_HAND.map((id) => open.find((b) => b.id === id)).filter(Boolean), ...open.filter((b) => !IN_HAND.includes(b.id))].slice(0, 3)
   const byWriter = new Map()
   for (const b of shelf.books) byWriter.set(b.writer_id, [...(byWriter.get(b.writer_id) ?? []), b])
   const groups = [...byWriter.values()].sort((a, b) => a[0].writer_sort.localeCompare(b[0].writer_sort))
   const list = (ids) => { const t = ids.map((b) => `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>`); return t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0] }
   const main = `${notice ? `<p class="notice" role="status">${notice}</p>` : ''}
-<section class="hero">
-<div class="hero-text">
-<h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books, read through their most memorable passages.</h1>
-<p class="lede">Nicety teaches the words just beyond everyday English. Each Book is here to read, passage by passage, with a note on the word each passage turns on. The app is where you keep them.</p>
-<p class="hero-app">${invite('shelf', 'Get Nicety for iPhone', 'Nicety for iPhone')} <span>${STORE.url ? 'Free, with no ads and nothing to buy.' : 'Coming soon to the App Store. Free, with no ads and nothing to buy.'}</span></p>
+<div class="hero">
+<h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
+<p>Each passage teaches a word worth knowing. Fine points show how close words differ.</p>
 </div>
-<div class="hand">
-${inHand.map((b, i) => `<a class="held h${i}" href="/nicety/${b.id}/">${picture('covers', b.id, { alt: `${b.title}, by ${b.writer}`, sizes: '(min-width: 56em) 17em, 44vw', eager: true })}</a>`).join('\n')}
-</div>
-</section>
 <section class="shelf" aria-labelledby="shelf-h">
 <div class="shelf-head">
 <h2 id="shelf-h" class="label">The shelf</h2>
@@ -256,7 +254,12 @@ ${[...g].sort((a, b) => a.year - b.year).map((b) => standing(b, { sizes: '8em', 
 </section>`
   }).join('\n')}
 </div>
-</section>`
+</section>
+<aside class="app-band" aria-labelledby="app-h">
+<h2 id="app-h" class="label">Nicety for iPhone</h2>
+<p>The app adds ${ADDS}.</p>
+<p class="small">${invite('shelf', 'Get it on the App Store', 'Coming soon to the App Store')}</p>
+</aside>`
   return main
 }
 
@@ -300,7 +303,7 @@ ${eachItsOwn || parts.length === 1 ? `<ol class="entries">${P.map(entry).join('\
 ${rows.length ? `<aside class="keep" aria-labelledby="keep-h">
 <h2 id="keep-h" class="label">The notebook</h2>
 <ul>${rows.map((p) => `<li><span class="kw">${esc(p.words[0].word)}</span><span class="km">${rich(p.words[0].meaning)}</span><span class="kq">${rich(p.opening.trim()).replace(/\n/g, '<br>')}</span></li>`).join('')}</ul>
-<p>${invite('book', 'Keep passages like these in Nicety for iPhone', 'Keep passages like these in Nicety for iPhone, coming soon')}</p>
+<p>${invite('book', 'Nicety for iPhone', 'Nicety for iPhone')} lets you save words like these and quiz yourself on them, and adds a hundred lessons and every word to browse by topic.${STORE.url ? '' : ' Coming soon.'}</p>
 </aside>` : ''}
 ${w ? `<section class="writer-note" aria-labelledby="writer-h">
 <a class="portrait-link" href="/nicety/writers/${w.id}/" tabindex="-1" aria-hidden="true">${portrait(w.id, w.name, { sizes: '9em' })}</a>
@@ -373,7 +376,7 @@ ${fine}
 ${p.next ? `<a class="pill" rel="next" href="${at}${p.next}/">Next passage</a>` : `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon to iPhone')}</p></div>`}
 <p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a>${p.next ? '' : ` <span aria-hidden="true">·</span> <a href="/nicety/">The shelf</a>`}</p>
 </nav>
-${p.next ? `<p class="app-line">${invite('passage', 'Get Nicety for iPhone', 'Nicety for iPhone')}${STORE.url ? ' and keep your place in this Book.' : ' keeps your place in this Book. Coming soon.'}</p>` : ''}
+${p.next ? `<p class="app-line">${invite('passage', 'Get Nicety for iPhone', 'Nicety for iPhone')}${STORE.url ? ' for lessons, a notebook and quizzes.' : ' adds lessons, a notebook and quizzes. Coming soon.'}</p>` : ''}
 </article>`
 }
 
@@ -400,13 +403,87 @@ ${paragraphs(w.intro)}
 
 // ---------------------------------------------------------------- the app
 
+/** One distinction's card as the app shows it, chosen and written out by Nicety (`distinction` in app.json): the plate
+ *  of questions, how the words part, and under *In the books* one word's passage at a time. The words in full are
+ *  left out here, and each passage's note is folded, to keep the card to a phone's length. */
+function distinctionCard() {
+  const c = app?.distinction
+  if (!c) return ''
+  const passage = (p, word) => `<figure>
+<figcaption><span class="work">${esc(p.work)}</span> <i>${esc(p.writer)}${p.translator ? `, tr. ${esc(p.translator)}` : ''}${p.date ? `, ${esc(p.date)}` : ''}</i></figcaption>
+${p.context ? `<p class="ctx">${rich(p.context)}</p>` : ''}
+${p.scene ? `<p class="ctx">${rich(p.scene)}</p>` : ''}
+<blockquote>${quotation({ ...p, marked: p.mark })}</blockquote>
+${p.explanation ? `<details><summary>Why it shows ${esc(word)}</summary>${paragraphs(p.explanation)}</details>` : ''}
+${books.has(p.book) ? `<p class="open"><a href="/nicety/${p.book}/${p.code}/">Open <cite>${esc(p.work)}</cite></a></p>` : ''}
+</figure>`
+  return `<section class="nuance" aria-labelledby="nuance-h">
+<h2 id="nuance-h">Nuance, on a card</h2>
+<p>Close words share a card in the app: a question that picks each one, how they part, and passages where great writers show the difference.</p>
+<div class="card" aria-label="${esc(c.title)}">
+<div class="plate-q">
+<p class="label">A fine point</p>
+<p class="kind">${esc(c.kind)}</p>
+${c.plate ? `<dl class="test">${c.plate.rungs.map((t) => `<div><dt>${rich(t.question)}</dt><dd>${esc(t.word)}</dd></div>`).join('')}</dl>${c.plate.rest ? `<p class="closing">${rich(c.plate.rest)}</p>` : ''}` : `<p class="alone">${c.words.map(esc).join(' <i aria-hidden="true">·</i> ')}</p>`}
+</div>
+${c.in_use && c.in_use_first ? `<h3 class="label">In use</h3>\n${paragraphs(c.in_use)}` : ''}
+${c.parting ? paragraphs(c.parting) : ''}
+${c.overlap ? `<p><i>Where they meet.</i> ${rich(c.overlap)}</p>` : ''}
+${c.which_word ? `<h3 class="label">Which word?</h3>\n${paragraphs(c.which_word)}` : ''}
+${c.in_use && !c.in_use_first ? `<h3 class="label">In use</h3>\n${paragraphs(c.in_use)}` : ''}
+<h3 class="label">In the books</h3>
+<div class="pick" role="group" aria-label="Choose a word" hidden>${c.in_the_books.map((g, i) => `<button type="button" aria-pressed="${i === 0}">${esc(g.word)}</button>`).join('')}</div>
+${c.in_the_books.map((g) => `<div class="for"><p class="for-word">${esc(g.word)}</p>\n${g.passages.map((p) => passage(p, g.word)).join('\n')}</div>`).join('\n')}
+</div>
+</section>`
+}
+const cardCss = `<style>.card{${vars(cardLook(false))}}@media (prefers-color-scheme:dark){.card{${vars(cardLook(true))}}}</style>`
+
+/** The road's first lessons: the first with what it holds, in order; the next two by name. */
+function lessonsSample() {
+  if (!app?.lessons?.length) return ''
+  const onShelf = (work) => shelf.books.find((b) => b.published && b.title === work)
+  const item = (it) => {
+    const ws = `<span class="ws">${it.words.map(esc).join(' <i aria-hidden="true">·</i> ')}</span>`
+    if (it.kind === 'distinction') return `<li>${ws}<span class="note">${rich(it.gloss)}</span></li>`
+    if (it.kind !== 'passage') return `<li>${ws}</li>`
+    const b = onShelf(it.work), work = `<cite>${esc(it.work)}</cite>`
+    return `<li>${ws}<span class="note">a passage from ${b ? `<a href="/nicety/${b.id}/">${work}</a>` : work}, by ${esc(it.writer)}</span></li>`
+  }
+  const [first, ...rest] = app.lessons
+  return `<section class="sample" aria-labelledby="lessons-h">
+<h2 id="lessons-h">${app.lessons_total === 100 ? 'A hundred' : app.lessons_total} lessons</h2>
+<p>Each lesson takes one subject, such as wit, love or ambition, and pairs passages with the differences between close words. It ends in a short quiz that opens the next.</p>
+<ol class="road">
+<li><p class="label">Lesson ${first.number}</p><h3>${esc(first.title)}</h3><p>${rich(first.intro)}</p>
+<ol class="items">${first.items.slice(0, 5).map(item).join('')}</ol>
+${first.items.length > 5 ? `<p class="more-items">And ${first.items.length - 5} more: ${count(first.distinctions, 'distinction')} and ${count(first.passages, 'passage')} in all, then the quiz.</p>` : ''}</li>
+${rest.map((l) => `<li><p class="label">Lesson ${l.number}</p><h3>${esc(l.title)}</h3><p>${rich(l.description)}</p></li>`).join('\n')}
+</ol>
+</section>`
+}
+
+/** One question from the first lesson's quiz. The page's script shuffles the choices and answers a choice as the app
+ *  does; without it, the question and its answer are simply read. */
+function quizSample() {
+  const q = app?.question
+  if (!q?.gap) return ''
+  const list = [...q.choices].sort()
+  const or = `${list.slice(0, -1).join(', ')} or ${list.at(-1)}`
+  return `<section class="sample" aria-labelledby="quiz-h">
+<h2 id="quiz-h">Quizzes</h2>
+<p>Quiz yourself on the words you are learning, on a topic or on a Book. Nothing is scored, and there are no streaks, points or badges.</p>
+<div class="quiz" data-answer="${esc(q.answer)}">
+<p class="label">From lesson ${q.lesson_number}, ${esc(q.lesson)}</p>
+<p class="stem">${esc(q.gap.before)}<span class="blank"><span class="sr">blank</span></span>${esc(q.gap.after)}</p>
+<div class="choices" role="group" aria-label="Which word fits?" hidden>${list.map((c) => `<button type="button">${esc(c)}</button>`).join('')}</div>
+<p class="why" role="status" hidden>${rich(q.why)}</p>
+<div class="unscripted"><p>${esc(or[0].toUpperCase() + or.slice(1))}?</p><details><summary>The answer</summary><p>${rich(q.why)}</p></details></div>
+</div>
+</section>`
+}
+
 function appPage() {
-  const shots = [
-    ['room', 'The Reading Room: a Book in hand over a shelf of cloth spines', 'The Reading Room'],
-    ['title-page', 'The title page of Moby-Dick, its pages tinted by its cover', 'A Book’s title page'],
-    ['passage', 'A passage from Pride and Prejudice, with the word slight marked and noted beneath', 'A passage and its word'],
-    ['lessons', 'The lessons, hung as framed prints on the wall of the room', 'The lessons'],
-  ]
   return `<article class="app">
 <header class="app-head">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="The Nicety app icon: a small red leather book">
@@ -415,23 +492,22 @@ function appPage() {
 <p class="sub">Words &amp; Nuance, for iPhone</p>
 </div>
 </header>
-<p class="lede">The Books are free to read on this site. The app is where you keep them.</p>
+<p class="lede">The Books are free to read on this site. The app adds ${ADDS}.</p>
 <p class="store">${STORE.url ? `<a class="pill" href="${storeHref('app')}">Get Nicety on the App Store</a> <span>Free, with no ads and nothing to buy.</span>` : 'Coming soon to the App Store. Free, with no ads and nothing to buy.'}</p>
-<ul class="shots" aria-label="Screenshots">
-${shots.map(([f, alt, cap]) => `<li><figure><img src="/nicety/img/app/${f}.jpg" width="644" height="1400" loading="lazy" alt="${esc(alt)}"><figcaption>${cap}</figcaption></figure></li>`).join('\n')}
-</ul>
 <div class="prose">
 <p>Nicety is for readers who know everyday English well and want the words just beyond it: the exact word for a judgment, a feeling or a manner, and the difference between two words that almost mean the same thing. It teaches them through a hundred classic Books, each read through its most memorable passages.</p>
 
-<h2>What the app adds</h2>
+${distinctionCard()}
+
+${lessonsSample()}
+
+${quizSample()}
+
+<h2>Also in the app</h2>
 <dl class="adds">
-<div><dt>The Reading Room</dt><dd>The app opens on a lamp-lit room: the Book in hand, and the hundred Books as cloth spines on the shelf. It keeps your place in every Book, and a Book read to its end wears a star.</dd></div>
-<div><dt>A notebook</dt><dd>Keep the passages and words you want to meet again, and read back through them.</dd></div>
-<div><dt>Lessons</dt><dd>A road of a hundred short lessons on subjects such as wit, love and power, combining passages with distinctions between close words. Each opens when the last one’s quiz is done.</dd></div>
-<div><dt>Quizzes</dt><dd>Each lesson ends in a short quiz, and you can quiz yourself on your notebook, a topic or a Book. Nothing is scored, and there are no streaks, points or badges.</dd></div>
-<div><dt>A passage on the lock screen</dt><dd>If you ask for them, Nicety sends passages from the Books as notifications, up to four a day.</dd></div>
-<div><dt>Sharing</dt><dd>Send a passage to a friend as a picture or as text.</dd></div>
-<div><dt>Reading your way</dt><dd>Five reading sizes, light or dark rooms and pages, and spelling and pronunciation in American or British English.</dd></div>
+<div><dt>Browse</dt><dd>Every word gathered by topic. Search finds any word, Book or lesson, and shows what a word means, how it differs from its neighbors, and where great writers used it.</dd></div>
+<div><dt>A notebook</dt><dd>Tap the bookmark on any word, distinction or passage to save it.</dd></div>
+<div><dt>Your place</dt><dd>The app keeps your place in every Book, and can put up to four passages a day on your lock screen, if you choose.</dd></div>
 </dl>
 
 <h2>Quiet by design</h2>
@@ -447,10 +523,10 @@ ${shots.map(([f, alt, cap]) => `<li><figure><img src="/nicety/img/app/${f}.jpg" 
 
 const pages = [] // { path, html, listed }
 const add = (path, html, listed = true) => pages.push({ path, html, listed })
-const describe = 'Classic Books to read through their most memorable passages, each with a note on the word it teaches. Free to read, from Nicety, the iPhone vocabulary app.'
+const describe = 'Read a hundred classic Books through their most memorable passages and learn the words in them: what each means, and how close words differ. Free to read, from Nicety, the iPhone vocabulary app.'
 
 add('/nicety/', page({
-  path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books, read through their most memorable passages', description: describe, main: shelfPage(),
+  path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(),
   head: ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Nicety', url: `${SITE}/nicety/`, publisher: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` } }),
 }))
 add('/nicety/gone/', page({
@@ -461,7 +537,7 @@ add('/nicety/app/', page({
   path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone',
   description: 'A free iPhone vocabulary app for readers who want the words just beyond everyday English, taught through passages from a hundred classic Books.',
   main: appPage(),
-  head: ld({
+  head: cardCss + ld({
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Nicety: Words & Nuance', operatingSystem: 'iOS',
     applicationCategory: 'EducationalApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url: `${SITE}/nicety/app/`,
     author: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` },

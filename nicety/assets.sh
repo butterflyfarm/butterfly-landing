@@ -12,7 +12,7 @@ SRC=$NICETY/build/web-books
 
 # The data, as written (never edited here).
 rm -rf nicety/data && mkdir -p nicety/data/books nicety/data/writers
-cp $SRC/shelf.json $SRC/FORMAT.md nicety/data/
+cp $SRC/shelf.json $SRC/app.json $SRC/FORMAT.md nicety/data/
 cp $SRC/books/*.json nicety/data/books/
 cp $SRC/writers/*.json nicety/data/writers/
 # Pictures, at the size they were made (covers 720 by 900, portraits 400 by 500): the JPEG as given, for browsers

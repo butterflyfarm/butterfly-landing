@@ -18,6 +18,7 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
 - `covers/<id>.jpg`, `writers/<id>.jpg`: every Book's cover and every shelf writer's portrait, published or not, at
   the masters' full size: a cover is 720 by 900, a portrait 400 by 500. There is nothing larger: a cover is lettered art
   made at that size.
+- `app.json`: samples of what the app adds, for the app's page (see *The app's samples*).
 
 ## A Book
 
@@ -63,6 +64,56 @@ at a glance; chosen by rule), and `passages` in reading order.
   `question` and the `answer` that picks a word, then `rest`, the editor's closing remark, always shown, set a little
   smaller and upright; or null, and then set `test` whole as written), `overlap` (where the words meet, or null), `id`.
   `fine_points` is empty for most passages.
+
+## The app's samples
+
+`app.json` holds real content from the app, to show on its page what the app adds to the Books. Lessons and quizzes
+stay in the app: show these samples, never more of them.
+
+- `lessons_total`: how many lessons the road has (100).
+- `lessons`: the road's first three, in order. Each has `number` (its place on the road, from 1), `id`, `title`,
+  `intro` (one or two sentences, the lesson's own), `description` (one line, what the lesson tells apart), `volume` (the
+  part of the road it opens on, as *Good Company*), `distinctions` and `passages` (how many of each it holds),
+  `quizzed` (how many questions its quiz has: three for each item), and `items` in the lesson's order:
+  - a distinction: `kind` `"distinction"`, `id`, `gloss` (one line covering its words), `words` (the close words, in
+    order, as the lesson shows them);
+  - a passage: `kind` `"passage"`, `words` (the words it teaches, the lead first), `writer`, `work`;
+  - a word: `kind` `"word"`, `words` (one word). The first lessons hold none at present.
+- `question`: one question from the first lesson's quiz, on one of its distinctions, chosen by rule (the shortest
+  sentence with a gap). `lesson`, `lesson_number`, `distinction` (as in `items`), `stem` (the sentence as stored, its
+  gap written “…”), `gap` (`before` and `after`, the sentence parted at the gap by the app's own code; null for a
+  sentence that ends in a question instead), `choices` (always three, the answer first: shuffle them, as the app does
+  each time), `answer`, `why` (shown once a choice is made, right or wrong).
+  The app draws the gap as a blank of one fixed length, underlined; once answered, the word that fits stands in the
+  blank in the accent's italic, the underline kept. The word that fits fills with the accent and a star; a wrong choice
+  takes a dry red rim and a cross. Nothing is scored.
+- `distinction`: one distinction's card, as the app shows it on a page of its own (`RowCardView` in Nicety's
+  `app/src/components/cards.tsx`), chosen to show what nuance means in Nicety (now *irony / sarcasm*). Draw it in this
+  order, leaving out what is null:
+  1. **The plate.** A rounded panel (radius 20) of the page's lifted surface with a hairline: *A fine point* in the
+     accent's letterspaced capitals, then `kind` in italic, softened (*close, but not the same*). Then each of
+     `plate.rungs` under a hairline: its `question` in italic (16.5 points, softened), and under it its `word` in the
+     display face at 36 points, in the ink (not the accent). Then `plate.rest`, the editor's closing remark, under a
+     hairline, upright and a little smaller, in the soft ink: it is part of the test, not a third question. Where
+     `plate` is null, the plate holds the `words` alone at 36 points, and `which_word` is set below as text.
+  2. `parting`, the body text, just under the plate (14 points below): how the words part.
+  3. `overlap` as a run-in, *Where they meet* then the text (none on this card).
+  4. `which_word` under the heading *Which word?* (only where the test is not questions).
+  5. `in_use` under the heading *In use* (before the parting's place only where `in_use_first`).
+  6. *In the books*, a heading in the accent's capitals; under it the words of `in_the_books` as a row to choose
+     from, each in the italic at 25 points, the chosen one in the word colour and underlined, the others faint; the
+     first is chosen. Beneath, the chosen word's `passages`, each as a quotation on a card: a 4-point rule at its left
+     in the page's quotation-rule colour; `work` in letterspaced capitals; `writer` in italic, with `translator` and
+     `date`; `context`; then `scene` where present (the sentence that says the passage shows the word without using
+     it; `*word*` is italic); the `text` set 8 points in, with no panel, its `mark` forms in the word colour (none
+     here, as the passage shows the word without printing it); then the `explanation`, unmarked; then the way into
+     the Book, *Open* and the Book's title, linking to `/nicety/<book>/<code>/` (the app opens the Book's page; on the
+     site the passage itself serves better).
+  7. The printer's flower, then *The words in full*: `words_in_full` as small index cards (a 3-point radius, the
+     accent's rule at the head, the word in the reading face). In the app each opens the word's card; on the site
+     show `pronunciation` between slashes, `part_of_speech`, and `definition`, or link nowhere.
+  `title` is the words parted by “ / ”, as a screen reader hears the plate; `gloss` is the one-line description used
+  where the distinction is listed, not shown on its card.
 
 ## May be null or empty
 
