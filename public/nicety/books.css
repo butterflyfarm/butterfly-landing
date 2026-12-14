@@ -48,10 +48,10 @@ body {
   font: 400 1.125rem/1.6 var(--serif); font-variant-numeric: oldstyle-nums;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
-/* The lamp's light: from above the reader's left shoulder, on the wall of the room and on a Book's cloth, and it stays
-   as the page moves under it. It fades out before the screen's top and bottom edges, where the page is its own plain
+/* The lamp's light: from above the reader's left shoulder, on the wall of the room, and it stays as the page moves
+   under it. It fades out before the screen's top and bottom edges, where the page is its own plain
    color: a phone's browser colors its bars from the page, and anything else shows there as a box. */
-body.room::before, body.world::before {
+body.room::before {
   content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(var(--reach) at 8% 5.5rem, rgb(var(--glow) / var(--lit, 1)) 0%, rgb(var(--glow) / 0) var(--turn), rgb(var(--dim) / 0) var(--turn), rgb(var(--dim) / var(--dimmed, 1)) 100%);
   -webkit-mask-image: linear-gradient(transparent, #000 3.5rem, #000 calc(100% - 7rem), transparent); mask-image: linear-gradient(transparent, #000 3.5rem, #000 calc(100% - 7rem), transparent);
@@ -209,23 +209,40 @@ a.bk:hover .t, a.portrait:hover .n { color: var(--accent); }
 .frame img { display: block; width: 100%; height: auto; }
 
 /* ---- a Book's title page */
-/* A Book's world. Its cloth, the cover's colour, fills the page; its paper lies on the cloth in sheets. The page's
-   own edges are the cloth's colour, top and bottom, so a phone's bars are one with it. */
-body.world { --glow: 255 255 255; --dim: 0 0 0; --reach: 130% 110%; --turn: 46%; background: var(--hall); color: var(--on); }
+/* A Book's world. Its cloth, the cover's colour, is at the top of its pages, in the lamp's light, and melts into its
+   paper; below, the page is the paper itself and what is written on it is in the paper's inks. `--on` and `--onsoft`
+   are the lettering of whatever is underfoot: the cloth's at the top, the paper's everywhere else. The page's top
+   edge is the plain cloth and its bottom edge the plain paper, so a phone's bars are one with it. */
+body.world { --c-hall: var(--hall); --c-on: var(--on); --c-soft: var(--onsoft); background: var(--paper); color: var(--ink); }
+body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); }
+.world .top, .world .running { --hall: var(--c-hall); --on: var(--c-on); --onsoft: var(--c-soft); }
+.world .cover, .world .running { position: relative; }
+.world .cover::before, .world .running::before, .world .hall::before {
+  content: ""; position: absolute; z-index: -1; left: 50%; width: 100vw; translate: -50% 0; top: -30rem; pointer-events: none;
+  /* from the top: the plain cloth at the page's top edge, the lamp's light, the shade far from it, the cloth */
+  background:
+    linear-gradient(var(--c-hall), rgb(0 0 0 / 0)) 0 var(--sky) / 100% 3.5rem no-repeat,
+    radial-gradient(125vw 24rem at 8% var(--lamp), rgb(255 255 255 / var(--lit)) 0%, rgb(255 255 255 / 0) 70%),
+    radial-gradient(140vw 70rem at 8% var(--lamp), rgb(0 0 0 / 0) 40%, rgb(0 0 0 / var(--dimmed)) 100%),
+    var(--c-hall);
+  -webkit-mask-image: linear-gradient(#000 var(--hold), transparent); mask-image: linear-gradient(#000 var(--hold), transparent);
+}
+/* under a Book's cover: whole behind its upper half, gone by its foot */
+.world .cover { --cover-h: calc(min(72vw, 19rem) * 1.25); }
+.world .cover::before { bottom: -1.4rem; --sky: 25.8rem; --lamp: 32rem; --hold: calc(100% - 1.4rem - var(--cover-h) * 0.55); }
+/* over a passage: whole behind the Book's name, gone before the passage begins */
+.world .running::before { bottom: -5.4rem; --sky: 26rem; --lamp: 32rem; --hold: calc(100% - 5.6rem); }
+.world .hall::before { display: none; }
 .world :focus-visible { outline-color: var(--on); }
 .world .sheet :focus-visible, .word-sheet :focus-visible { outline-color: var(--accent); }
 .world .wordmark, .world .top nav a[aria-current], .world .foot .flower { color: var(--on); }
 .world .top nav a, .world .foot, .world .foot nav a { color: var(--onsoft); }
 .world .top nav a:hover, .world .foot nav a:hover { color: var(--on); }
-.world .pill { background: var(--on); color: var(--hall); box-shadow: 0 0.8rem 1.4rem -0.6rem rgb(0 0 0 / 0.5); }
-.sheet {
-  width: calc(100% - 0.75rem); max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 2rem clamp(1rem, 5vw, 2.5rem);
-  color: var(--ink); border-radius: 1rem; box-shadow: 0 1.6rem 2.6rem -1.6rem rgb(0 0 0 / 0.45), 0 0 0 1px rgb(0 0 0 / 0.05);
-  background: var(--paper);
-}
+.world .pill { background: var(--accent); color: var(--paper); box-shadow: 0 0.8rem 1.4rem -0.7rem rgb(var(--shade) / 0.6); }
+.sheet { width: 100%; max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 2rem var(--side); color: var(--ink); }
 .sheet .pill { background: var(--accent); color: var(--paper); }
 
-/* the title page: the Book itself, whole, on its cloth */
+/* the title page: the Book itself, whole, on its cloth; its name on its paper */
 .hall { padding: 0.25rem var(--side) 2rem; text-align: center; }
 .hall .notice { color: var(--ink); }
 .cover { width: min(72vw, 19rem); margin: 0 auto; }
@@ -242,7 +259,12 @@ body.world { --glow: 255 255 255; --dim: 0 0 0; --reach: 130% 110%; --turn: 46%;
 .counts { margin: 1.1rem 0 0; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--onsoft); }
 .date.roman { letter-spacing: 0.32em; }
 @media (min-width: 52em) {
-  .hall { display: grid; grid-template-columns: auto minmax(0, 28rem); gap: 0 4.5rem; justify-content: center; align-items: center; padding: 2rem var(--side) 4.5rem; text-align: left; }
+  /* side by side, the cover and the Book's name are both on the cloth, which melts into the paper below them */
+  .hall { position: relative; display: grid; grid-template-columns: auto minmax(0, 28rem); gap: 0 4.5rem; justify-content: center; align-items: center; padding: 2rem var(--side) 8rem; text-align: left; }
+  .world .cover::before { display: none; }
+  .world .hall::before { display: block; bottom: 0; --sky: 26rem; --lamp: 32rem; --hold: calc(100% - 7rem); }
+  .world .title-page { --hall: var(--c-hall); --on: var(--c-on); --onsoft: var(--c-soft); color: var(--on); }
+  .world .title-page .pill { background: var(--on); color: var(--hall); box-shadow: 0 0.8rem 1.4rem -0.6rem rgb(0 0 0 / 0.5); }
   .hall .notice { grid-column: 1 / -1; }
   .cover { width: 22rem; margin: 0; }
   .title-page { margin: 0; }
@@ -296,8 +318,8 @@ body.world { --glow: 255 255 255; --dim: 0 0 0; --reach: 130% 110%; --turn: 46%;
 /* ---- a passage: a leaf of the Book */
 .leaf { padding: 0 0 2rem; }
 /* the leaf: the quotation on its page, as tall as the screen allows, the note's sheet showing beneath it */
-.sheet.page { display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 17.5rem); padding-top: 2.25rem; padding-bottom: 1.5rem; }
-.sheet.notes { margin-top: 0.7rem; padding-top: 1.75rem; }
+.sheet.page { display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 17.5rem); padding-top: 5rem; padding-bottom: 1.5rem; }
+.sheet.notes { padding-top: 1.75rem; }
 .sheet.notes > .fine:first-child { margin-top: 0; }
 .running { margin: 0 0 0.9rem; text-align: center; font: 600 0.8125rem/1.5 var(--sans); text-transform: uppercase; }
 .running .in { display: inline-flex; align-items: center; min-height: 2.75rem; letter-spacing: 0.3em; text-decoration: none; }
@@ -603,6 +625,29 @@ body.k-app {
 @keyframes turn-on-right { from { opacity: 0; transform: translateX(9%); } }
 @keyframes turn-off-right { to { opacity: 0; transform: translateX(7%); } }
 @keyframes turn-on-left { from { opacity: 0; transform: translateX(-9%); } }
+
+/* ---- deleting an account: the one page with a sign-in */
+.account { max-width: calc(var(--measure) + 2 * var(--side)); margin: 0 auto; padding: 1.5rem var(--side) 3rem; }
+.account h1 { margin: 0 0 1.25rem; font: 400 clamp(2rem, 7vw, 2.75rem)/1.1 var(--poster); letter-spacing: -0.01em; text-wrap: balance; }
+.account-about p { margin: 0 0 0.9em; }
+.account-steps { --danger: #A3271F; --danger-on: #FFFFFF; margin-top: 2rem; padding: 1.5rem clamp(1.1rem, 5vw, 1.75rem) 1.6rem; border: 1px solid var(--rule); border-radius: 1.2rem; background: var(--surface); }
+.account-steps h2 { margin: 0 0 0.6rem; font: 400 1.5rem/1.2 var(--poster); text-wrap: balance; }
+.account-steps h2:focus { outline: none; }
+.account-steps p { margin: 0 0 0.9em; }
+.account-steps section > :last-child { margin-bottom: 0; }
+.account-steps button { -webkit-appearance: none; appearance: none; margin: 0; border: 0; cursor: pointer; }
+.account-steps [aria-disabled="true"] { cursor: default; }
+.account:not(.ready) [data-go] { display: none; }
+.signin { display: grid; gap: 0.75rem; max-width: 22rem; }
+/* the two sign-ins, alike: white, as Apple and Google each allow on any ground */
+.signin button { display: flex; align-items: center; justify-content: center; gap: 0.6rem; min-height: 3.25rem; padding: 0.5rem 1.25rem; border: 1px solid #747775; border-radius: 999px; background: #FFFFFF; color: #1F1F1F; font: 500 1.0625rem/1.2 var(--sans); }
+.signin svg { flex: none; width: 1.25rem; height: 1.25rem; }
+.account .aside { font: 400 0.9375rem/1.5 var(--sans); color: var(--soft); }
+.choice { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; }
+.account .danger { background: var(--danger); color: var(--danger-on); }
+.account .cancel { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.5rem; background: none; color: var(--soft); font: 600 0.8125rem/1.2 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; }
+.account-note { margin: 1.1rem 0 0 !important; padding-top: 1rem; border-top: 1px solid var(--rule); font: 400 1rem/1.5 var(--sans); }
+@media (prefers-color-scheme: dark) { .account-steps { --danger: #F2A196; --danger-on: #2A0C08; } }
 
 @media print {
   .top, .foot nav, .onward, .app-line, .skip, details > summary::after { display: none; }

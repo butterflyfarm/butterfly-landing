@@ -1,0 +1,70 @@
+// The account-deletion page (/nicety/delete-account/). Until the reader presses Continue nothing is fetched from
+// anywhere but this site; Continue fetches the page's way to Firebase (data-backend), and only then can they sign in.
+(() => {
+  const root = document.querySelector('.account')
+  if (!root) return
+  const steps = [...root.querySelectorAll('[data-step]')]
+  const note = root.querySelector('.account-note')
+  const names = { apple: 'Apple', google: 'Google' }
+  let backend = null, busy = false
+
+  const say = (text) => { note.textContent = text; note.hidden = !text }
+  function show(name, focus = true) {
+    for (const s of steps) s.hidden = s.dataset.step !== name
+    root.dataset.at = name
+    if (focus) root.querySelector(`[data-step="${name}"] h2`)?.focus({ preventScroll: true })
+    // the step in hand is brought to the middle of the screen
+    if (focus) root.querySelector('.account-steps').scrollIntoView({ block: 'center' })
+  }
+  // one press at a time: a button stays in place and says it is working
+  async function working(button, text, job) {
+    if (busy) return
+    busy = true
+    const was = button.textContent
+    button.setAttribute('aria-disabled', 'true'); button.textContent = text
+    try { await job() } finally { busy = false; button.removeAttribute('aria-disabled'); button.textContent = was }
+  }
+
+  root.querySelector('[data-go]').addEventListener('click', (e) => working(e.currentTarget, 'One moment…', async () => {
+    say('')
+    try {
+      backend ??= (await import(root.dataset.backend)).start(JSON.parse(root.dataset.config))
+      show('choose')
+    } catch { say('Sign-in couldn’t be loaded. Check your connection and try again.') }
+  }))
+
+  for (const b of root.querySelectorAll('[data-with]')) b.addEventListener('click', async () => {
+    if (busy) return
+    busy = true; say('')
+    try {
+      const { email } = await backend.signIn(b.dataset.with)
+      root.querySelector('[data-who]').textContent = `You’re signed in with ${names[b.dataset.with]}${email ? ` as ${email}` : ''}.`
+      show('confirm')
+    } catch (err) {
+      if (err.reason === 'blocked') say('Your browser stopped the sign-in window from opening. Press the button again.')
+      else if (err.reason !== 'closed') say('Sign-in didn’t work. Try again.')
+    } finally { busy = false }
+  })
+
+  root.querySelector('[data-cancel]').addEventListener('click', async () => {
+    if (busy) return
+    await backend.leave()
+    show('start', false); say('Nothing was deleted, and you’ve been signed out.')
+    root.querySelector('[data-go]').focus()
+  })
+
+  root.querySelector('[data-delete]').addEventListener('click', async () => {
+    if (busy) return
+    busy = true; say('')
+    show('deleting')
+    try {
+      const status = await backend.remove()
+      show(status === 'pending' ? 'pending' : 'done')
+    } catch (err) {
+      if (err.reason === 'expired') { show('choose'); say('Your sign-in ran out before the account could be deleted. Sign in again.') }
+      else { show('confirm'); say('We couldn’t confirm the deletion. Try again; if it keeps failing, write to hello@butterfly.farm.') }
+    } finally { busy = false }
+  })
+
+  root.classList.add('ready')
+})()
