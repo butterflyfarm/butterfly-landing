@@ -28,7 +28,7 @@
   #helpOK{align-self:center;margin-top:4px;padding:13px 54px;border-radius:28px;border:1px solid rgba(255,224,176,.95);background:rgba(255,176,84,.95);color:#241405;font:inherit;font-size:15px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;cursor:pointer;touch-action:manipulation}
   #drv #dHelp,#rideHelp{width:38px;min-width:38px;padding:0;height:38px;border-radius:50%;font-size:16px;font-weight:700;letter-spacing:0}
   /* Drive: a button for each way to turn, at the lower left (a tap asks for that turn at the next junction, as a slide of the thumb does) */
-  #dTurn{position:fixed;z-index:6;left:max(14px,env(safe-area-inset-left));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 8px);display:flex;gap:10px} body.garage #dTurn,body.busride #dTurn,body.dashcard #dTurn,body.navopen #dTurn,body.isle #dTurn{display:none}
+  #dTurn{display:none !important;position:fixed;z-index:6;left:max(14px,env(safe-area-inset-left));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 8px);display:flex;gap:10px} body.garage #dTurn,body.busride #dTurn,body.dashcard #dTurn,body.navopen #dTurn,body.isle #dTurn{display:none}
   #drv #dTurn button{width:62px;height:62px;border-radius:50%;padding:0;font-size:26px;line-height:1;color:#fff4df;background:rgba(9,20,28,.62);border:2px solid rgba(255,206,140,.6);touch-action:manipulation} #drv #dTurn button.on{background:rgba(255,176,84,.94);color:#2a1606;border-color:#fff4df}
   /* Information (under More): who made the page and where its data comes from. The same credits are on the opening screen; they are not on the view itself */
   #info{position:fixed;inset:0;z-index:9;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(5,12,18,.5)} body.info #info{display:flex}
@@ -70,6 +70,11 @@
   #more .mr{display:flex;gap:6px;align-items:center}
   #more .mr button{flex:1;white-space:nowrap;padding:7px 10px;touch-action:manipulation}   /* (two quick taps on Next must not make the phone zoom in) */
   #more label.mr{justify-content:space-between;gap:12px} #more label.mr input{flex:1;width:auto}
+  /* the music switch: a round button on the main screen (under the compass and the zoom) and one in Drive, under U-turn. Off, the note is struck through */
+  .mus{position:relative;width:42px;height:42px;padding:0;border-radius:50%;border:1px solid rgba(255,196,128,.4);background:rgba(9,20,28,.84);color:#b9c6cf;font:inherit;font-size:20px;line-height:1;cursor:pointer;touch-action:manipulation;flex:none}
+  .mus::after{content:"";position:absolute;left:9px;right:9px;top:50%;height:2px;margin-top:-1px;border-radius:1px;background:currentColor;transform:rotate(-45deg)}
+  .mus.on{color:#fff4df;background:rgba(255,176,84,.42);border-color:rgba(255,206,140,.7)} .mus.on::after{display:none}
+  #drv #dMus{border-radius:50%;color:#b9c6cf;font-size:20px;pointer-events:auto} #drv #dMus.on{color:#fff4df;background:rgba(255,176,84,.42);border-color:rgba(255,206,140,.7)}
   #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #mName.nx{opacity:.55} #more #bNext{flex:0 0 auto}
   #bQ::before{content:"Detail: "}
   #tourS{position:fixed;z-index:7;left:50%;top:max(12px,env(safe-area-inset-top));transform:translate(-50%,-8px);max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;padding:9px 12px 9px 16px;border-radius:20px;
@@ -101,7 +106,7 @@
   #ride .rgo2{padding:11px 14px;border-radius:16px;border:1px solid rgba(255,196,128,.45);background:rgba(255,190,110,.1);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}   /* (the whole line from its first stop, whichever stop is chosen above) */
   @media (max-width:560px){#rideDirs button em{display:none}}
   /* a ride (the tram, a bus): Drive as it is, on a fixed route. The steering and the buttons a driver needs are put away; the strip names the next stop */
-  body.busride #dTop,body.busride #dBoost,body.busride #dHorn{display:none !important} body.busride #tramS{display:flex}
+  body.busride #dTop,body.busride #dHorn{display:none !important} body.busride #tramS{display:flex}
   body.busride #dJoy i{transform:none !important}   /* (on a ride a hold is the accelerator and nothing steers: the ring shows the hold, its knob stays put) */
   body.busride #tClock{top:calc(max(12px,env(safe-area-inset-top)) + 64px)} body.busride #tPanel{top:calc(max(12px,env(safe-area-inset-top)) + 52px)}
   @media (max-width:560px){body.busride #tClock{top:calc(max(12px,env(safe-area-inset-top)) + 104px)} body.busride #tPanel{top:calc(max(12px,env(safe-area-inset-top)) + 92px)} body.busride #mini{transform:translateY(34px)}}   /* (the little map clear of the strip, which takes two lines on a phone) */
@@ -260,9 +265,17 @@
   /* a cruise: the ride's strip (no Stop: a boat calls nowhere), a small chart of its own, and nothing else of the page's controls */
   body.cruising #ui,body.cruising #nav,body.cruising #fc,body.cruising #pm,body.cruising #pin,body.cruising #tourS{display:none !important} body.cruising #brand{opacity:0} body.cruising #labels *{pointer-events:none !important}
   body.cruising #tramS{display:flex} body.cruising #rideStopB{display:none} body.cruising canvas#c{cursor:grab}
-  /* Boost: full speed on or off, a round button at the lower right (where Drive has its own) */
-  #cBoost{position:fixed;z-index:7;right:max(14px,env(safe-area-inset-right));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 8px);width:84px;height:84px;border-radius:50%;padding:0;display:none;align-items:center;justify-content:center;font:inherit;border:2px solid rgba(255,206,140,.6);background:rgba(9,20,28,.62);color:#fff4df;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none;box-shadow:0 2px 12px rgba(0,0,0,.45)}
-  body.cruising #cBoost,body.busride #cBoost{display:flex} #cBoost b{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase} #cBoost.on{background:rgba(255,176,84,.94);border-color:#fff4df;color:#2a1606;box-shadow:0 0 24px rgba(255,176,84,.6)}
+  /* a ride's handle (four notches: Fast, its own pace, Slow, Hold) at the lower right, and its line along the bottom */
+  #rHandle{position:fixed;z-index:7;right:max(12px,env(safe-area-inset-right));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 8px);width:66px;height:184px;display:none;flex-direction:column;border-radius:16px;border:2px solid rgba(255,206,140,.5);background:rgba(9,20,28,.8);box-shadow:0 2px 12px rgba(0,0,0,.45);cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;outline:none}
+  #rHandle b{position:relative;z-index:1;flex:1;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#b9c6cf;pointer-events:none;transition:color .15s}
+  #rHandle u{position:absolute;left:4px;right:4px;top:4px;height:calc(25% - 6px);border-radius:11px;background:rgba(255,176,84,.94);box-shadow:0 0 14px rgba(255,176,84,.45);transition:transform .16s cubic-bezier(.3,1.3,.5,1);pointer-events:none}
+  #rHandle[data-g="3"] u{transform:translateY(0)} #rHandle[data-g="2"] u{transform:translateY(calc(100% + 6px))} #rHandle[data-g="1"] u{transform:translateY(calc(200% + 12px))} #rHandle[data-g="0"] u{transform:translateY(calc(300% + 18px));background:rgba(232,90,70,.92);box-shadow:0 0 14px rgba(232,90,70,.4)}
+  #rHandle[data-g="3"] b:nth-child(1),#rHandle[data-g="2"] b:nth-child(2),#rHandle[data-g="1"] b:nth-child(3){color:#2a1606} #rHandle[data-g="0"] b:nth-child(4){color:#fff}
+  #rHandle:focus-visible{border-color:#fff4df} body.cruising #rHandle,body.busride #rHandle{display:flex} body.cruising #rHandle .ln{font-size:0} body.cruising #rHandle .ln::after{content:"Cruise";font-size:10.5px}
+  #rStrip{position:fixed;z-index:7;left:max(12px,env(safe-area-inset-left));right:calc(max(12px,env(safe-area-inset-right)) + 76px);bottom:calc(max(18px,env(safe-area-inset-bottom)) + 8px);height:44px;display:none;border-radius:14px;border:1px solid rgba(255,196,128,.4);background:rgba(9,20,28,.8);cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none}
+  body.cruising #rStrip,body.busride #rStrip{display:block} #rStripC{display:block;width:100%;height:100%}
+  #rStripN{position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);max-width:70vw;padding:6px 11px;border-radius:12px;background:rgba(9,20,28,.94);border:1px solid rgba(255,206,140,.6);color:#fff4df;font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;pointer-events:none;transition:opacity .12s} #rStripN.show{opacity:1}
+  #rVeil{position:fixed;inset:0;z-index:4;background:#06131c;opacity:0;pointer-events:none;transition:opacity .24s} body.rjump #rVeil{opacity:1}
   body.cruising #tClock{top:calc(max(12px,env(safe-area-inset-top)) + 64px)} body.cruising #tPanel{top:calc(max(12px,env(safe-area-inset-top)) + 52px)}
   #cmini{position:fixed;z-index:6;left:max(12px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 54px);width:156px;display:none;flex-direction:column;align-items:center;gap:5px;pointer-events:none}
   body.cruising #cmini{display:flex} #cmC{display:block;width:156px;height:156px;border-radius:50%;box-shadow:0 2px 12px rgba(0,0,0,.55)}
@@ -289,6 +302,7 @@
   #dSide{display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:none}
   #dSpdBox{min-width:66px;padding:4px 8px 5px;border-radius:10px;background:rgba(9,20,28,.66);border:1px solid rgba(255,196,128,.3);text-align:center;color:#fff4df;line-height:1}
   #dSpd{display:block;font-size:26px;font-weight:600;font-variant-numeric:tabular-nums}
+  #dFlow{display:block;height:4px;margin:5px 0 0;border-radius:2px;background:rgba(255,255,255,.16);overflow:hidden} #dFlow u{display:block;height:100%;width:0;border-radius:2px;background:#4fc3f2;transition:width .18s linear} #dFlow.hot u{background:#e2f5ff;box-shadow:0 0 6px #7fd0ff}
   #dSpdBox small{font-size:9px;letter-spacing:.14em;opacity:.7}
   #dU{padding:8px 10px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
   #dU.hot{background:rgba(64,170,220,.6);border-color:rgba(160,225,255,.95);color:#fff;animation:dUhot 1s ease-in-out infinite alternate}
@@ -373,22 +387,9 @@
   .glist .nv b{font-size:14px}
   #drv .gsub{grid-column:1/-1;margin:6px 2px 0;color:#9fdcff;font-size:11px;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
   #drv .nv.fav{background:rgba(64,170,220,.22);border-color:rgba(140,215,255,.45)}
-  /* boost tank (a ring that fills), horn, combo counter, speed streaks */
+  /* horn, combo counter, speed streaks */
   #dFx{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
-  #drv #dBoost{position:fixed;z-index:6;right:max(14px,env(safe-area-inset-right));bottom:calc(max(18px,env(safe-area-inset-bottom)) + 8px);width:84px;height:84px;border-radius:50%;padding:0;border:none;
-    background:rgba(9,20,28,.92);color:#7f95a1;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 4px 16px rgba(0,0,0,.45);-webkit-backdrop-filter:none;backdrop-filter:none}
-  /* (three charges, drawn as three arcs of a ring: lit when held, a fainter arc growing where the next one is coming back. An SVG stroke, which
-     stays steady where a repainted gradient shimmered) */
-  #dBoost svg{position:absolute;left:0;top:0;width:100%;height:100%;transform:rotate(-90deg);pointer-events:none}
-  #dBoost circle{fill:none;stroke-width:7}
-  #dBoost .bt{stroke:rgba(255,255,255,.13)} #dBoost .bn{stroke:rgba(79,195,242,.38)} #dBoost .bf{stroke:#4fc3f2}
-  #dBoost b{position:relative;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-  #drv #dBoost.ready{color:#e9f8ff}
-  #drv #dBoost.on{color:#fff;background:rgba(34,118,176,.96);box-shadow:0 0 0 3px rgba(120,205,255,.35),0 4px 16px rgba(0,0,0,.45)} #dBoost.on .bf{stroke:#e2f5ff}
-  #drv #dBoost.pop{animation:hornPop .32s cubic-bezier(.2,1.5,.4,1)}
-  #drv #dBoost.no{animation:boostNo .26s ease-out}
-  @keyframes boostNo{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-  #drv #dHorn{position:fixed;z-index:6;right:calc(max(14px,env(safe-area-inset-right)) + 9px);bottom:calc(max(18px,env(safe-area-inset-bottom)) + 106px);width:66px;height:66px;border-radius:50%;padding:0;
+  #drv #dHorn{position:fixed;z-index:6;right:calc(max(14px,env(safe-area-inset-right)) + 9px);bottom:calc(max(18px,env(safe-area-inset-bottom)) + 12px);width:66px;height:66px;border-radius:50%;padding:0;
     border:2px solid rgba(255,196,128,.55);background:rgba(9,20,28,.9);color:#f3d9b4;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 4px 16px rgba(0,0,0,.45);-webkit-backdrop-filter:none;backdrop-filter:none}
   #dHorn b{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
   #drv #dHorn.hot{background:rgba(255,176,84,.95);color:#241405}
@@ -403,7 +404,7 @@
   #dCombo em{font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#fff4df;margin-top:2px}
   #dCombo.pop b{animation:cbPop .22s ease-out}
   @keyframes cbPop{from{transform:scale(1.35)}to{transform:scale(1)}}
-  body.garage #dBoost,body.garage #dHorn,body.garage #dCombo,body.garage #dFx,body.navopen #dBoost,body.navopen #dHorn{display:none}
+  body.garage #dHorn,body.garage #dCombo,body.garage #dFx,body.navopen #dHorn{display:none}
   #mini{position:fixed;z-index:6;left:max(12px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 54px);width:156px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;touch-action:manipulation}
   #mmC{display:block;width:156px;height:156px;border-radius:50%;box-shadow:0 2px 12px rgba(0,0,0,.55)}
   #mmD{max-width:100%;padding:3px 9px;border-radius:9px;background:rgba(9,20,28,.66);color:#fff4df;font-size:10px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -445,7 +446,8 @@
 
     #dSt{font-size:12px;letter-spacing:.07em;padding:6px 10px}
     #dTop{gap:8px}
-    #hint{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 62px);font-size:10px}
+    #hint{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 104px);font-size:10px}
+    body.busride #hint,body.cruising #hint{bottom:calc(max(12px,env(safe-area-inset-bottom)) + 210px)}   /* (above a ride's handle and its line) */
     body:not(.driving) #hint{bottom:calc(max(10px,env(safe-area-inset-bottom)) + 130px)}   /* above the two rows of buttons */
     #ui{right:max(8px,env(safe-area-inset-right));bottom:max(10px,env(safe-area-inset-bottom));gap:6px;padding:3px;opacity:.92;flex-wrap:nowrap}
     #ui>button{padding:8px 11px}
@@ -511,19 +513,20 @@
   <svg viewBox="-32 -32 64 64" aria-hidden="true"><circle class="bz" r="30" fill="rgba(9,20,28,.78)" stroke="rgba(255,196,128,.4)"/>
   <g id="cpR"><circle r="20" fill="none" stroke="rgba(255,206,140,.3)" stroke-dasharray="2 3.2"/><path d="M0-18L5 0H-5Z" fill="#ff8a52"/><path d="M0 18L5 0H-5Z" fill="rgba(243,217,180,.6)"/><circle r="2" fill="#2a1a0c"/></g>
   <text id="cpN">N</text></svg></div>
-  <div id="zm"><button id="zIn" title="Zoom in" aria-label="Zoom in">+</button><button id="zOut" title="Zoom out" aria-label="Zoom out">−</button></div></div>
+  <div id="zm"><button id="zIn" title="Zoom in" aria-label="Zoom in">+</button><button id="zOut" title="Zoom out" aria-label="Zoom out">−</button></div><button id="bMus" class="mus" type="button" aria-pressed="false" title="Music, on or off" aria-label="Music, on or off">♪</button></div>
 <div id="brand"><b>Hong Kong: <span>Golden Hour</span></b><em>© 2026 Butterfly Farm Studio Limited</em></div>
 <button id="tourS" type="button" title="End the tour" aria-live="polite"><span></span><i>✕</i></button>
 <div id="cmini" aria-hidden="true"><canvas id="cmC"></canvas><span id="cmD"></span></div>
-<button id="cBoost" type="button" aria-pressed="false" title="Boost: full speed, on or off (Space)"><b>Boost</b></button>
+<div id="rHandle" role="slider" tabindex="0" aria-label="Speed" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="3" aria-valuenow="2" data-g="2" title="Speed: drag, or tap a notch (Space: fast, or back)"><b>Fast</b><b class="ln">Line</b><b>Slow</b><b>Hold</b><u></u></div>
+<div id="rStrip" title="The line: tap a stop to jump there"><canvas id="rStripC" aria-label="The stops of the line: tap one to jump there"></canvas><span id="rStripN"></span></div><div id="rVeil" aria-hidden="true"></div>
 <div id="tramS" aria-live="polite"><b id="rideTag">Tram</b><span></span><i id="rideSpd" title="Speed"><b>0</b><small>km/h</small></i><button id="rideStopB" type="button" title="Stop at the next stop (it does not stop unless asked)">Stop</button><button id="rideHelp" type="button" title="Controls" aria-label="Controls">?</button><button id="tramOff" type="button" title="Get off (Esc)">Get off ✕</button></div>
 <div id="pin"><div class="pb"><div class="pt"><b></b><em></em></div><button type="button" aria-label="Remove this label">✕</button></div><i></i><u></u></div>
 <div id="hint" aria-live="polite"></div>
 <div id="bigs"><button id="bigDrive" class="big" type="button" aria-label="Drive around Hong Kong Island"><i><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="24" cy="24" r="4.5" fill="currentColor"/><path d="M8 21.5c5-2.6 10.4-3.6 16-3.6s11 1 16 3.6M24 28.5v11.5M20 26l-9.5 9M28 26l9.5 9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></i><span><b>Drive</b><em>Every street on the island</em></span></button><button id="bPlaces" class="big sm" type="button" aria-label="Places: search, fly or drive anywhere on the island"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 4.2a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6Z"/></svg></i><span><b>Places</b><em>Search, fly or drive there</em></span></button><button id="bRide" class="big" type="button" aria-label="Ride: the tram, a bus or a minibus along its real route"><i><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M6.5 4.5h11a2 2 0 0 1 2 2v9.5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2V6.500a2 2 0 0 1 2-2ZM4.500 11.500h15M4.500 8h15M8 18l-1 2.500M16 18l1 2.500M8 15h.010M16 15h.010"/></svg></i><span><b>Ride</b><em>The tram, buses and minibuses</em></span></button><button id="bCruise" class="big" type="button" aria-label="Cruise: a junk or a yacht round the island's shore"><i><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M2.500 17.500h19l-2.300 3.500H4.800L2.500 17.500ZM12 3v12M12 4.500l6.500 10H12M10 7.500l-4.800 7H10"/></svg></i><span><b>Cruise</b><em>A junk or a yacht round the shore</em></span></button><button id="bTour" class="big sm" type="button" aria-label="Tour: a flight round the island"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></i><span><b>Tour</b><em>Sit back and watch</em></span></button><button id="bReset" class="big sm" type="button" aria-label="Whole island: back to the full view"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></i><span><b>Island</b><em>The whole view</em></span></button></div>
 <div id="drv"><div id="dTop"><button id="dExit" title="Stop driving (Esc)" aria-label="Stop driving">✕</button><button id="dNavB" title="Go somewhere" aria-label="Navigate"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 4.9-5.6 11.2-6.3 12a1 1 0 0 1-1.4 0C10.6 20.2 5 13.9 5 9a7 7 0 0 1 7-7zm0 4.2A2.8 2.8 0 1 0 12 11.8 2.8 2.8 0 0 0 12 6.2z"/></svg></button><button id="dCar" title="Change vehicle (G)" aria-label="Change vehicle"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 11l1.5-4.2A2 2 0 0 1 8.4 5.5h7.2a2 2 0 0 1 1.9 1.3L19 11h.5A1.5 1.5 0 0 1 21 12.5V17h-2v1.5a1 1 0 0 1-2 0V17H7v1.5a1 1 0 0 1-2 0V17H3v-4.5A1.5 1.5 0 0 1 4.5 11zm2.2 0h9.6l-1.1-3.2a.5.5 0 0 0-.5-.3H8.8a.5.5 0 0 0-.5.3zM6.5 15a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6zm11 0a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6z"/></svg></button><button id="dHelp" type="button" title="Controls" aria-label="Controls">?</button>
   <div id="dInfo"><span id="dSt"></span><span id="dNx"><i id="dArr">↑</i><b id="dNxD"></b><em id="dNxN"></em></span><span id="dGo"><i>➤</i><em></em></span></div>
-  <div id="dSide"><div id="dSpdBox"><b id="dSpd">0</b><small>km/h</small></div><button id="dU" title="Turn round (U)">U-turn</button></div></div>
-  <canvas id="dFx" aria-hidden="true"></canvas><div id="dInd" aria-hidden="true"></div><div id="dTurn"><button id="dTL" type="button" title="Turn left at the next junction" aria-label="Turn left at the next junction">◀</button><button id="dTR" type="button" title="Turn right at the next junction" aria-label="Turn right at the next junction">▶</button></div><button id="dBoost" title="Boost: a burst of speed. Three charges; they come back with time, and faster from drifts, jumps and knocks (Space)" aria-label="Boost"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bt" cx="42" cy="42" r="37" stroke-dasharray="71.5 6"/><circle class="bn" id="dBoostN" cx="42" cy="42" r="37" stroke-dasharray="0 232.5"/><circle class="bf" id="dBoostF" cx="42" cy="42" r="37" stroke-dasharray="0 232.5"/></svg><b>Boost</b></button><button id="dHorn" title="Horn: traffic ahead jumps aside (H)" aria-label="Horn"><b>Horn</b></button><div id="dCombo" aria-live="off"><b id="dComboN"></b><em>combo</em></div>
+  <div id="dSide"><div id="dSpdBox"><b id="dSpd">0</b><small>km/h</small><i id="dFlow" title="Earned speed: it builds while you keep going fast, and from near misses, drifts, jumps and knocks"><u></u></i></div><button id="dU" title="Turn round on the spot (U)">U-turn</button><button id="dMus" class="mus" type="button" aria-pressed="false" title="Music, on or off" aria-label="Music, on or off">♪</button></div></div>
+  <canvas id="dFx" aria-hidden="true"></canvas><div id="dInd" aria-hidden="true"></div><div id="dTurn"><button id="dTL" type="button" title="Turn left at the next junction" aria-label="Turn left at the next junction">◀</button><button id="dTR" type="button" title="Turn right at the next junction" aria-label="Turn right at the next junction">▶</button></div><button id="dHorn" title="Horn: traffic ahead jumps aside (H)" aria-label="Horn"><b>Horn</b></button><div id="dCombo" aria-live="off"><b id="dComboN"></b><em>combo</em></div>
   <div id="mini" title="Tap for the whole island"><canvas id="mmC"></canvas><span id="mmD"></span></div><div id="isle"><div class="ic"><div class="ih"><b>Hong Kong Island</b><button id="isleGo" type="button">Choose destination</button><button id="isleX" type="button" aria-label="Close the map">✕</button></div><canvas id="isleC" aria-label="Map of Hong Kong Island: where you are, your route, and the places to drive to"></canvas></div></div><div id="dJoy"><i></i></div><div id="dTun"></div><div id="dMsg"></div>
   <div id="dash" data-step="a" role="dialog" aria-label="Random run"><div class="dc">
     <div id="dashA" class="ds"><b class="dh">Random run</b>
@@ -2911,7 +2914,7 @@ function makeRibbons() {
       }` }));
   m.frustumCulled = false; m.renderOrder = 20; scene.add(m); DYN.ribMat = m.material; DYN.ribMesh = m;
 }
-/* ---------- GPU traffic: vehicles and pedestrians ride the road-sample texture ---------- */
+/* ---------- GPU traffic: vehicles ride the road-sample texture ---------- */
 let trafficMesh, TRAF = null;
 const TRAFS = [];   /* the traffic sets a driven car can hit: the main roads, and (once the street map is loaded) the side streets */
 const HITN = 64;    /* how many knocked-away vehicles can be in flight or lying about at once */
@@ -3032,7 +3035,7 @@ function makeTraffic() {
   pieces.forEach((pc, j) => { for (let i = 0; i < W; i++) { const k = pc.s + Math.min(i, pc.cnt - 1), o = k * 3, q = (j * W + i) * 4; data[q] = pc.r.pts[o]; data[q + 1] = pc.r.pts[o + 1]; data[q + 2] = pc.r.pts[o + 2]; data[q + 3] = pc.r.el[k]; } });
   const tex = new THREE.DataTexture(data, W, pieces.length, THREE.RGBAFormat, THREE.FloatType); tex.minFilter = tex.magFilter = THREE.NearestFilter; tex.needsUpdate = true; DYN.uRoad.value = tex;
   HIT.data = new Float32Array(HITN * 3 * 4); HIT.tex = new THREE.DataTexture(HIT.data, HITN, 3, THREE.RGBAFormat, THREE.FloatType); HIT.tex.minFilter = HIT.tex.magFilter = THREE.NearestFilter; HIT.tex.needsUpdate = true; DYN.uHitT.value = HIT.tex;
-  const A = [], B = [], PA = [], PB = [], R = mulberry(31337);
+  const A = [], B = [], R = mulberry(31337);
   let tw = 0; for (const pc of pieces) { pc.wt = pc.cnt * 8 * pc.r.traffic * Math.max(1, pc.r.lanes / 2); tw += pc.wt; }
   const NV = 26000;
   pieces.forEach((pc, j) => { const r = pc.r, L = pc.cnt * 8, n = r.tram ? 0 : Math.round(NV * pc.wt / tw), lpd = r.ow ? r.lanes : Math.max(1, r.lanes / 2), lw = (r.w - 1) / r.lanes;
@@ -3040,15 +3043,11 @@ function makeTraffic() {
       const v = r.cls === 'trunk' ? 15 + R() * 7 : r.cls === 'hill' ? 8 + R() * 5 : 6.5 + R() * 4.5, t = R(), tp = r.cls === 'trunk' ? [.25, .7, .8, .88, 1] : r.cls === 'hill' ? [.25, .8, .88, .98, 1] : [.36, .66, .84, .95, 1];
       const type = t < tp[0] ? 0 : t < tp[1] ? 1 : t < tp[2] ? 2 : t < tp[3] ? 3 : 4;
       A.push(j, R(), v / L, lane); B.push(type, R(), dir, pc.cnt); }
-    if (r.cls === 'main' && L > 120) { let urb = 0, tot = 0; for (let i = pc.s; i < pc.s + pc.cnt; i += 6) { tot++; if (occAt(r.pts[i * 3], r.pts[i * 3 + 2] - 22) & 16 || occAt(r.pts[i * 3] + 22, r.pts[i * 3 + 2]) & 16 || occAt(r.pts[i * 3] - 22, r.pts[i * 3 + 2] + 22) & 16) urb++; }
-      if (urb > tot * .5) { const np = Math.round(L / (r.ow ? 8 : 5)); for (let k = 0; k < np; k++) { PA.push(j, R(), (.9 + R() * .6) / L, r.w / 2 + .9 + R() * 2.4); PB.push(6, R(), r.ow ? 1 : R() < .5 ? 1 : -1, pc.cnt); }
-        if (!r.ow) for (let s = 70; s < L - 20; s += 140) for (let k = 0; k < 16; k++) { PA.push(j, s / L, R(), r.w / 2 - .6); PB.push(7, R(), 1, pc.cnt); } } }
   });
-  /* vehicles: shaped bodies that can be knocked away; pedestrians: plain boxes on the same road samples */
+  /* vehicles: shaped bodies that can be knocked away. (There were people too, plain boxes walking the pavements and crossing: they drew the eye from the
+     road, and are gone) */
   TRAF = trafSet(A, B, data, W, pieces.length, tex); trafficMesh = TRAF.mesh;
-  { const g = boxGeo(true); g.setAttribute('aA', new THREE.InstancedBufferAttribute(new Float32Array(PA), 4)); g.setAttribute('aB', new THREE.InstancedBufferAttribute(new Float32Array(PB), 4)); g.instanceCount = PA.length / 4;
-    const m = new THREE.Mesh(g, new THREE.ShaderMaterial({ uniforms: { ...U, ...DYN }, vertexShader: TRAF_VS, fragmentShader: TRAF_FS() })); m.frustumCulled = false; scene.add(m); }
-  STATS.vehicles = A.length / 4; STATS.people = PA.length / 4;
+  STATS.vehicles = A.length / 4;
 }
 /* side streets get their own, sparser traffic once the street map is loaded: a few cars and taxis, the odd van, at a gentler pace */
 function makeSideTraffic() {
@@ -3157,7 +3156,7 @@ function makeTrams() {
         const sp = Math.abs(car.v), h = car.h ?? car.yaw, cfx = Math.cos(h) * Math.sign(car.v), cfz = Math.sin(h) * Math.sign(car.v), lx = cfz, lz = -cfx, side = Math.sign((px - car.x) * lx + (pz - car.z) * lz) || (Math.random() < .5 ? -1 : 1);
         let dx = cfx * .55 + lx * side, dz = cfz * .55 + lz * side; const dl = Math.hypot(dx, dz) || 1, v0 = 5 + sp * .45; dx /= dl; dz /= dl;
         t.fly = { x: px, y: py, z: pz, y0: py, vx: dx * v0, vy: 4.5 + Math.min(sp, 30) * .16, vz: dz * v0, yaw: Math.atan2(fz, fx), spin: (2 + Math.random() * 3) * side, pit: 0, tum: (Math.random() - .5) * 3, t: 0, land: false };
-        DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + .5); DRIVE.boost = Math.min(1, (DRIVE.boost || 0) + .05); sfxOne('hit', .6);
+        DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + .5); flowAdd(.07); sfxOne('hit', .6);
         if (navigator.vibrate) try { navigator.vibrate(18); } catch (e) { /* not allowed */ } }
     }
     for (const m of movers) m.flush();
@@ -3987,7 +3986,7 @@ async function busRideStart(ln, from) {
   document.body.classList.add('busride'); document.getElementById('rideTag').textContent = ln.tag; document.querySelector('#tramS span').textContent = 'At ' + ln.stops[from][2]; dSelect(Math.max(0, VEHICLES.findIndex(v => v.id === ln.veh))); minibusLivery(!!ln.green);
   const s0 = ln.stops[from]; DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); closeGarage(null); ctlHint.hide();
   const ok = await busPlan(B); if (DRIVE.bus !== B) return; if (!ok) { dMsg('No road found for this line from here', 5); return; }
-  setAuto(true); B.wait = ST.t + 2.5; B.board = ST.t; ctlHint.first = false; if (!helpFirst('ride')) ctlHint.show([COARSE ? 'Boost: full speed' : 'Boost or Space: full speed', 'Drag to look round', 'Stop asks for the next stop'], 9000);
+  setAuto(true); B.wait = ST.t + 2.5; B.board = ST.t; ctlHint.first = false; if (!helpFirst('ride')) ctlHint.show(['The handle sets the speed', 'Tap a stop on the line to jump there', 'Drag to look round'], 9000);
 }
 async function busPlan(B) {
   const E = DRIVE.E, N = DRIVE.N, P = B.ln.path, np = P.length / 2, cum = new Float64Array(np); for (let i = 1; i < np; i++) cum[i] = cum[i - 1] + Math.hypot(P[i * 2] - P[i * 2 - 2], P[i * 2 + 1] - P[i * 2 - 1]);
@@ -4064,9 +4063,64 @@ function busAhead(B) { const R = DRIVE.nav, car = DRIVE.car; if (!B.run || !R) r
 function busStopBtn() { const B = DRIVE.bus; if (!B || !B.legs) return; if (B.held) { B.held = false; B.wait = ST.t; busHud(); return; } if (!B.run || !DRIVE.nav) return;
   if (B.req) { B.req = false; busAim(B, B.run.i0 + B.run.ends.length - 1); } else { const j = busAhead(B); if (j >= 0) { B.req = true; busAim(B, j); } } busHud(); }
 function busArrive() { const B = DRIVE.bus, L = B.legs[B.aim]; if (L.stop >= 0) B.at = L.stop; B.turning = L.stop < 0; B.turn = !!L.turn; B.li = B.aim + 1; B.held = !!B.req && B.li < B.legs.length; B.req = false; B.run = null; navStop(); DRIVE.autoStop = true; }
-/* a ride's Boost (full speed, on or off: the button a cruise has, in the same place), and its view: a drag swings it to either side of the road behind and
-   tilts it, and it swings back behind when the finger lifts (the streets are too narrow for a view from the side to be left standing); two fingers zoom */
-function busBoost(on) { const B = DRIVE.bus, el = document.getElementById('cBoost'); const v = B ? (on === undefined ? !B.boost : !!on) : false; if (B) B.boost = v; el.classList.toggle('on', v); el.setAttribute('aria-pressed', v ? 'true' : 'false'); if (on === undefined) ctlHint.done(); }
+/* ---------- a ride's pace, and a jump along its line ----------
+   The handle at the right is the driver's: four notches that stay where they are put. Hold stops the vehicle where it is; Slow is about 20 km/h; the third
+   is its own pace (the default); Fast is full speed (94 km/h at the most on the road), whatever is in the way. A boat has the same handle.
+   The strip along the bottom is the line: a dot for each stop, the part behind dimmed, a marker where the vehicle is. A touch on it names the stop under
+   the finger, and lifting the finger there puts the vehicle down at that stop (the view fades out and in). */
+const RGEAR = ['Hold', 'Slow', 'Line speed', 'Fast'];
+const rGear = () => CRUISE.on ? CRUISE.gear ?? 2 : DRIVE.bus ? DRIVE.bus.gear ?? 2 : 2;
+function speedGear(g, user) { g = clamp(Math.round(g), 0, 3); if (CRUISE.on) { CRUISE.gear = g; CRUISE.boost = g === 3; } else if (DRIVE.bus) { DRIVE.bus.gear = g; DRIVE.bus.boost = g === 3; }
+  const el = document.getElementById('rHandle'); el.dataset.g = g; el.setAttribute('aria-valuenow', g); el.setAttribute('aria-valuetext', g === 2 && CRUISE.on ? 'Cruising speed' : RGEAR[g]); if (user) ctlHint.done(); }
+function busBoost(on) { speedGear(on === undefined ? (rGear() === 3 ? 2 : 3) : on ? 3 : 2, on === undefined); }
+/* the stops of the line being ridden, the one the vehicle is at or last left, and how far it is on the way to the next (0 to 1) */
+function stripState() {
+  if (CRUISE.on && CRUISE.ln) { const Cz = CRUISE, st = Cz.ln.stops, L = Cz.path.L; let at = 0, best = 1e9; for (let i = 0; i < st.length; i++) { const d = (((Cz.s - st[i][3]) * Cz.dir) % L + L) % L; if (d < best) { best = d; at = i; } }   /* (the stop most lately passed, going its way) */
+    const nx = (at + 1) % st.length, gap = (((st[nx][3] - st[at][3]) * Cz.dir) % L + L) % L || L; return { st, at, f: clamp(best / gap, 0, 1), loop: true }; }
+  const B = DRIVE.bus; if (!B || !B.ln) return null; const st = B.ln.stops, car = DRIVE.car, at = clamp(B.at ?? B.from, 0, st.length - 1), nx = B.ln.loop ? (at + 1) % st.length : Math.min(at + 1, st.length - 1);
+  const D = Math.hypot(st[nx][0] - st[at][0], st[nx][1] - st[at][1]) || 1, d = car ? Math.hypot(st[nx][0] - car.x, st[nx][1] - car.z) : D; return { st, at, f: nx === at || !DRIVE.nav ? 0 : clamp(1 - d / D, 0, .95), loop: !!B.ln.loop }; }
+const STRIP = { pick: -1, id: null, key: '' };
+function stripDraw(force) {
+  const cv = document.getElementById('rStripC'), S = stripState(); if (!S || !cv.clientWidth) return; const n = S.st.length, w = cv.clientWidth, h = cv.clientHeight, key = [n, S.at, Math.round(S.f * 40), STRIP.pick, w].join();
+  if (!force && key === STRIP.key) return; STRIP.key = key; const dpr = Math.min(2, devicePixelRatio || 1); if (cv.width !== Math.round(w * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+  const c = cv.getContext('2d'); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, w, h); const x0 = 14, x1 = w - 14, X = i => x0 + (x1 - x0) * (n > 1 ? i / (n - 1) : 0), y = h / 2, pos = Math.min(S.at + S.f, n - 1), r = n > 40 ? 2 : n > 24 ? 2.6 : 3.4;
+  c.lineCap = 'round'; c.lineWidth = 3; c.strokeStyle = 'rgba(255,255,255,.2)'; c.beginPath(); c.moveTo(x0, y); c.lineTo(x1, y); c.stroke();
+  c.strokeStyle = 'rgba(255,196,128,.95)'; c.beginPath(); c.moveTo(X(pos), y); c.lineTo(x1, y); c.stroke();
+  for (let i = 0; i < n; i++) { const end = i === 0 || i === n - 1; c.fillStyle = i <= S.at ? 'rgba(210,218,224,.55)' : '#fff4df'; c.beginPath(); c.arc(X(i), y, end ? r + 1.4 : r, 0, TAU); c.fill(); }
+  c.fillStyle = '#ffb054'; c.strokeStyle = '#2a1606'; c.lineWidth = 1.5; c.beginPath(); c.arc(X(pos), y, 6.5, 0, TAU); c.fill(); c.stroke();
+  if (STRIP.pick >= 0) { c.strokeStyle = '#fff'; c.lineWidth = 2; c.beginPath(); c.arc(X(STRIP.pick), y, 8.5, 0, TAU); c.stroke(); }
+}
+/* (the stop under the finger: for a line that ends, not its last stop, where there is nothing left to ride) */
+function stripPick(e) { const cv = document.getElementById('rStripC'), S = stripState(); if (!S) return -1; const b = cv.getBoundingClientRect(), n = S.st.length, i = Math.round(clamp((e.clientX - b.left - 14) / Math.max(1, b.width - 28), 0, 1) * (n - 1)); return S.loop ? i : Math.min(i, n - 2); }
+function stripTouch(e) {
+  const el = document.getElementById('rStrip'), nm = document.getElementById('rStripN'), S = stripState(); if (!S) return; e.stopPropagation();
+  if (e.type === 'pointerdown') { if (STRIP.id !== null || STRIP.busy) return; STRIP.id = e.pointerId; try { el.setPointerCapture(e.pointerId); } catch (err) { /* synthetic */ } }
+  if (e.pointerId !== STRIP.id) return;
+  if (e.type === 'pointerdown' || e.type === 'pointermove') { const i = stripPick(e); if (i !== STRIP.pick) { STRIP.pick = i; nm.textContent = S.st[i][2] || 'Stop ' + (i + 1); const b = el.getBoundingClientRect(); nm.style.left = clamp(e.clientX - b.left, 60, b.width - 60) + 'px'; nm.classList.add('show'); stripDraw(true); } return; }
+  const i = STRIP.pick, inside = (() => { const b = el.getBoundingClientRect(); return e.clientY > b.top - 30 && e.clientY < b.bottom + 30; })(); STRIP.id = null; STRIP.pick = -1; nm.classList.remove('show'); stripDraw(true);
+  if (e.type === 'pointerup' && inside && i >= 0) rideJump(i);   /* (a finger slid well off the strip, or a touch the system took back, jumps nowhere) */
+}
+/* put the vehicle down at stop si of its line: the view goes dark, the ride is planned afresh from there, and it comes back */
+async function rideJump(si) {
+  if (STRIP.busy) return; const wait = ms => new Promise(r => setTimeout(r, ms));
+  if (CRUISE.on) { const Cz = CRUISE; STRIP.busy = true; document.body.classList.add('rjump'); await wait(260); if (Cz.on) { Cz.s = Cz.ln.stops[si][3]; Cz.v = 0; Cz.hudT = 9; cruiseStep(0); placeCamera(0); } await wait(120); document.body.classList.remove('rjump'); STRIP.busy = false; stripDraw(true); return; }
+  const B = DRIVE.bus; if (!B || !B.legs) return; STRIP.busy = true; document.body.classList.add('rjump'); await wait(260);
+  if (DRIVE.bus === B && DRIVE.car) { navStop(); DRIVE.autoStop = false; setAuto(false); B.from = B.at = si; B.li = 0; B.legs = null; B.run = null; B.req = B.held = B.turn = B.turning = false; B.vt = undefined; B.acc = 0; B.wait = 0; DRIVE.car.v = 0;
+    const s0 = B.ln.stops[si]; DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); busHud(); const ok = await busPlan(B);
+    if (DRIVE.bus === B) { if (ok) { setAuto(true); B.wait = ST.t + 1.5; B.board = ST.t; } else dMsg('No road found for this line from here', 5); } }
+  await wait(120); document.body.classList.remove('rjump'); STRIP.busy = false; stripDraw(true);
+}
+function initHandle() {
+  const el = document.getElementById('rHandle'), at = e => { const b = el.getBoundingClientRect(); speedGear(3 - Math.floor(clamp((e.clientY - b.top) / b.height, 0, .999) * 4), true); };
+  let id = null; el.addEventListener('pointerdown', e => { e.stopPropagation(); e.preventDefault(); id = e.pointerId; try { el.setPointerCapture(id); } catch (err) { /* synthetic */ } at(e); });
+  el.addEventListener('pointermove', e => { if (e.pointerId === id) { e.stopPropagation(); at(e); } }); for (const t of ['pointerup', 'pointercancel']) el.addEventListener(t, e => { if (e.pointerId === id) id = null; e.stopPropagation(); });
+  el.addEventListener('keydown', e => { if (e.code === 'ArrowUp' || e.code === 'ArrowDown') { e.preventDefault(); e.stopPropagation(); speedGear(rGear() + (e.code === 'ArrowUp' ? 1 : -1), true); } });
+  for (const t of ['touchstart', 'mousedown', 'click']) el.addEventListener(t, e => e.stopPropagation(), { passive: true });
+  const st = document.getElementById('rStrip'); for (const t of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel']) st.addEventListener(t, stripTouch); for (const t of ['touchstart', 'mousedown', 'click']) st.addEventListener(t, e => e.stopPropagation(), { passive: true });
+  addEventListener('resize', () => stripDraw(true));
+}
+/* a ride's view: a drag swings it to either side of the road behind and tilts it, and it swings back behind when the finger lifts (the streets are too
+   narrow for a view from the side to be left standing); two fingers zoom */
 function busLook(e) { const B = DRIVE.bus, P = B.ptr;
   if (e.type === 'pointerdown') { try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* synthetic */ } P.set(e.pointerId, { x: e.clientX, y: e.clientY }); if (P.size === 2) { const [a, b] = [...P.values()]; B.pd = Math.hypot(a.x - b.x, a.y - b.y); } return; }
   const p = P.get(e.pointerId); if (!p) return;
@@ -4074,7 +4128,7 @@ function busLook(e) { const B = DRIVE.bus, P = B.ptr;
     if (P.size === 1) { B.laz = clamp(B.laz + dx * .0046, -.8, .8); B.lpol = clamp(B.lpol - dy * .003, -.3, .16); ctlHint.done(); }
     else if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a.x - b.x, a.y - b.y); if (d > 1 && B.pd > 1) DRIVE.zoom = clamp(DRIVE.zoom + (B.pd - d) * .08, -7, 45); B.pd = d; } return; }
   P.delete(e.pointerId); }
-function busHud() { const B = DRIVE.bus, car = DRIVE.car, R = DRIVE.nav; let txt; rideBtn(B.req, B.held); if (!B.legs) txt = 'At ' + B.ln.stops[B.from][2]; else if (R) { const j = busAhead(B), q = j >= 0 ? B.ln.stops[B.legs[j].stop] : null, d = q ? Math.hypot(q[0] - car.x, q[1] - car.z) : 0; txt = q ? (B.req ? 'Stopping at ' : 'Next: ') + (q[2] || 'the next stop') + ' · ' + (d < 1000 ? Math.max(10, Math.round(d / 10) * 10) + ' m' : (d / 1000).toFixed(1) + ' km') : 'Turning round ahead'; }
+function busHud() { const B = DRIVE.bus, car = DRIVE.car, R = DRIVE.nav; let txt; rideBtn(B.req, B.held); stripDraw(); if (!B.legs) txt = 'At ' + B.ln.stops[B.from][2]; else if (R) { const j = busAhead(B), q = j >= 0 ? B.ln.stops[B.legs[j].stop] : null, d = q ? Math.hypot(q[0] - car.x, q[1] - car.z) : 0; txt = q ? (B.req ? 'Stopping at ' : 'Next: ') + (q[2] || 'the next stop') + ' · ' + (d < 1000 ? Math.max(10, Math.round(d / 10) * 10) + ' m' : (d / 1000).toFixed(1) + ' km') : 'Turning round ahead'; }
   else txt = B.turning && B.li < B.legs.length ? 'Turning round' : B.board && ST.t > B.wait ? 'Loading the streets round the stop…' : (B.li >= B.legs.length ? 'End of the line: ' : 'At ') + (B.ln.stops[B.at][2] || 'the stop'); if (txt !== B.shown) { B.shown = txt; document.querySelector('#tramS span').textContent = txt; } }
 function rideBtn(req, held) { const b = document.getElementById('rideStopB'), tx = held ? 'Go on' : req ? 'Stopping' : 'Stop'; if (b.textContent !== tx) b.textContent = tx; b.classList.toggle('on', !!req && !held); b.classList.toggle('held', !!held); }
 function flyArc(a, b) { const move = Math.hypot(b.tx - a.tx, b.tz - a.tz); return clamp(Math.log(Math.max(move * .85, 1) / Math.max(Math.sqrt(a.dist * b.dist), 1)), 0, 5); }
@@ -4576,7 +4630,7 @@ function gradeRoads(N, E) {
   live.forEach((e, k) => { if (e.tun) return; const u = U.vals[k], l = L.vals[k]; for (let i = 0; i <= e.n; i++) { const y = (u[i] - l[i]) / 2; if (Math.abs(y - e.ys[i]) > .5) moved++; e.ys[i] = y; } e.ys[0] = N[e.a].y; e.ys[e.n] = N[e.b].y; });
   return moved;
 }
-/* the map view's roads (their surfaces, lamps, pedestrians and traffic ride these) take the graded heights too, so both views show one road model */
+/* the map view's roads (their surfaces, lamps and traffic ride these) take the graded heights too, so both views show one road model */
 function syncRoads() {
   if (!DRIVE.E || !DYN.ribMesh) return; const pos = DYN.ribMesh.geometry.attributes.position; let v = 0, moved = 0;
   /* the drive map's samples by place, with whether each is on a bridge: a ground-level road takes a ground-level height, a flyover a deck's */
@@ -5084,9 +5138,9 @@ function closeGarage(dest) {
   DRIVE.run = dest && dest.id && DRIVE.start && DRIVE.start !== 'here' ? { key: runEnd(DRIVE.start) + '>' + runEnd(dest.id) + '|m', dest: dest.id, t0: ST.t } : null;
   /* (the first drive of all, whichever way it is begun: the card with the picture of the controls. A timed trip's clock starts when the card is closed) */
   const card = !DRIVE.dashGo && !DRIVE.bus && helpFirst('drive', () => { if (DRIVE.run) DRIVE.run.t0 = ST.t; });   /* (not a ride, which begins through here too and has a card of its own: it used to use up Drive's) */
-  if (dest) { setAuto(false); navStart(dest); if (card) return; ctlHint.first = true; ctlHint.show(['Follow the arrows to ' + dest.name].concat(COARSE ? ['Hold anywhere to drive', 'Slide sideways and hold to turn: the gold arrow shows the way'] : ['↑ drive', '← → hold to turn: the gold arrow shows the way']), 9000); return; }
+  if (dest) { setAuto(false); navStart(dest); if (card) return; ctlHint.first = true; ctlHint.show(['Follow the line on the road to ' + dest.name].concat(COARSE ? ['Hold anywhere: slide sideways to steer', 'Up for more speed, down to brake'] : ['← → steer', '↑ drive', '↓ brake']), 9000); return; }
   setAuto(false); navStop(); if (card) return;
-  ctlHint.first = true; ctlHint.show(COARSE ? ['Hold anywhere to drive', 'Slide sideways and hold to turn: the gold arrow shows the way', 'Pull back to brake', 'Boost: tap for a burst of speed', 'Horn clears traffic ahead'] : ['↑ drive', '↓ brake', '← → hold to turn: the gold arrow shows the way', 'Space boost (a burst of speed)', 'H horn', 'U turn round', 'Esc leave'], 9000);
+  ctlHint.first = true; ctlHint.show(COARSE ? ['Hold anywhere: slide sideways to steer', 'Up for more speed, down to brake', 'Any road, either way', 'Horn clears traffic ahead'] : ['← → steer', '↑ drive', '↓ brake, then reverse', 'H horn', 'U turn round', 'Esc leave'], 9000);
 }
 /* ---------- the place pickers: the island map with every place on it; swipe (or the arrows, or tap a dot) to go from one to the next ---------- */
 const PICK = { start: { i: 0 }, dest: { i: 0 }, box: null };
@@ -5202,14 +5256,15 @@ function autoPilot(car, e, plan, vmax, V, dt) {
   else if (plan && plan.dead) vt = Math.min(vt, Math.sqrt(2 * DEC * Math.max(0, plan.left - 4)));
   /* the destination */
   const left = navLeft(); vt = Math.min(vt, Math.sqrt(2 * (BUS ? 2.2 : 5) * Math.max(0, left - 6)) + 2);
-  /* a ride keeps its distance from the vehicle ahead (not under Boost, which is full speed whatever is in the way) */
+  /* a ride keeps its distance from the vehicle ahead (not on Fast, which is full speed whatever is in the way) */
   if (BUS && !BUS.boost && NT.on && NT.pGap && NT.pGap[0] < 90) vt = Math.min(vt, Math.sqrt(Math.max(0, NT.pGap[1]) ** 2 + 4.4 * Math.max(0, NT.pGap[0] - 3)));
   const clear = vt >= cruise - .5;   /* nothing ahead to slow for: a car running over its cruising speed (after a burst of boost) coasts down and does not brake */
   /* a ride is not driven by pedals pressed all the way or not at all: that gave a bus the full throttle (12 m/s2) and the full brake (11 m/s2) of the game
      in turn, a lurch at every bend and a shiver at cruising speed. It is given the acceleration itself: towards the speed wanted, gently, within what a bus does */
   /* (the speed wanted is read from the bends ahead in 10 m steps, so it wavers from frame to frame: it is followed down at once and up slowly, and the
      acceleration itself changes over a quarter of a second, not in a frame) */
-  if (BUS) { const vs = BUS.vt = BUS.vt === undefined || vt < BUS.vt ? vt : BUS.vt + (vt - BUS.vt) * (1 - Math.exp(-dt * 1.5)); return { thr: 0, brk: 0, acc: BUS.acc = lerp(BUS.acc || 0, clamp((vs - sp) * 1.4, -3.2, 2.4), 1 - Math.exp(-dt * 5)) }; }
+  if (BUS) { const g = BUS.gear ?? 2; if (g === 0) vt = 0; else if (g === 1) vt = Math.min(vt, 5.5);   /* (the handle: Hold, Slow) */
+    const vs = BUS.vt = BUS.vt === undefined || vt < BUS.vt ? vt : BUS.vt + (vt - BUS.vt) * (1 - Math.exp(-dt * 1.5)); return { thr: 0, brk: 0, acc: BUS.acc = lerp(BUS.acc || 0, clamp((vs - sp) * 1.4, -3.2, 2.4), 1 - Math.exp(-dt * 5)) }; }
   if (sp < vt - .5) return { thr: 1, brk: 0 };
   if (sp > vt + 1.5) return { thr: 0, brk: clear ? 0 : 1 };
   return { thr: .5, brk: 0 };
@@ -5367,7 +5422,7 @@ function navRoute(fromE, fromD, fromU, tx, tz) {
   };
   /* straight on first; if nothing is reachable that way (a dead-end branch, say), turn round where you are */
   const ahead = search(fromD > 0 ? e0.b : e0.a, (fromD > 0 ? e0.L - fromU : fromU) / NAVSPD[e0.c]);
-  if (ahead || e0.ow) return ahead;
+  if (ahead || (e0.ow && fromD > 0)) return ahead;   /* (facing the wrong way up a one-way street, which a car steered freely may be: the way is back round) */
   const back = search(fromD > 0 ? e0.a : e0.b, 20 + (fromD > 0 ? fromU : e0.L - fromU) / NAVSPD[e0.c]);
   if (back) back.turn = true; return back;
 }
@@ -5459,37 +5514,97 @@ function dAlong(car, off, plan) {
   const ue = clamp(u, 0, e.L), q = dPos(e, ue), h = dTan(e, ue), sgn = u > e.L ? over : -over; return [q[0] + Math.cos(h) * sgn, q[1], q[2] + Math.sin(h) * sgn];
 }
 const _wm = new THREE.Matrix4(), CALM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ---------- free driving ----------
+   The driven car is not on rails. It has a place and a heading of its own: the stick steers it, and it may go anywhere that is road, on either side, either
+   way, across a junction as it likes, round on the spot and backwards. No rule of the road is kept for it. What holds it is the edge of the road: beyond
+   the kerb of every street it is put back on the kerb and turned along it, losing speed by how squarely it struck (head on at speed is a crash).
+   "Road" is every piece of the street map as a strip of its own width with rounded ends, so junctions are open ground; only pieces at the car's own level
+   count (a flyover is not the street under it). The piece it is on, how far along and across, and which way it faces along it are worked out each frame
+   from where it is, for everything that still thinks in roads: the traffic that follows it, the route to a destination, the tunnel dimming, the map.
+   Rides (the tram, a bus, a minibus) and the garage keep the rails. */
+function freeHash() { let FH = DRIVE.FH; if (FH && FH.E === DRIVE.E) return FH; FH = DRIVE.FH = new Map(); FH.E = DRIVE.E;
+  for (const e of DRIVE.E) { if (e.dead) continue; for (let i = 0; i < e.n; i++) { const k = Math.floor((e.xs[i] + e.xs[i + 1]) / 32) * 65536 + Math.floor((e.zs[i] + e.zs[i + 1]) / 32); let a = FH.get(k); if (!a) FH.set(k, a = []); a.push(e.i, i); } } return FH; }
+/* the piece of road a point is on, or nearest to: over > 0 is how far beyond its edge the point lies (hwid: half the car's width, less what may overhang) */
+const _ff = { e: -1, i: 0, t: 0, qx: 0, qz: 0, y: 0, over: 0, tx: 1, tz: 0 };
+function freeFind(x, z, y, cur, hwid) { const FH = freeHash(), E = DRIVE.E, gx = Math.floor(x / 16), gz = Math.floor(z / 16), F = _ff; let best = 1e9;
+  for (let pass = 0; pass < 2 && best > 1e8; pass++) for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) { const c = FH.get((gx + a) * 65536 + gz + b); if (!c) continue;
+    for (let j = 0; j < c.length; j += 2) { const e = E[c[j]], i = c[j + 1]; if (e.rail && e.i !== cur) continue;
+      const ax = e.xs[i], az = e.zs[i], bx = e.xs[i + 1] - ax, bz = e.zs[i + 1] - az, l2 = bx * bx + bz * bz || 1e-6, t = clamp(((x - ax) * bx + (z - az) * bz) / l2, 0, 1), qx = ax + bx * t, qz = az + bz * t, yy = e.ys[i] + (e.ys[i + 1] - e.ys[i]) * t;
+      if (!pass && Math.abs(yy - y) > 4) continue;   /* (another level: the second pass, if nothing is found on this one, takes any) */
+      const over = Math.hypot(x - qx, z - qz) - Math.max(e.hw - hwid, .7), sc = over - (e.i === cur ? .5 : 0);   /* (the piece it is on already is kept while it is nearly as good: no flicker between two) */
+      if (sc < best) { best = sc; const l = Math.sqrt(l2); F.e = e.i; F.i = i; F.t = t; F.qx = qx; F.qz = qz; F.y = yy; F.over = over; F.tx = bx / l; F.tz = bz / l; } } }
+  return best < 1e8 ? F : null; }
+const flowAdd = x => { DRIVE.flow = clamp((DRIVE.flow || 0) + x, 0, 1); };
+function freeStep(car, V, steer, dt) {
+  const E = DRIVE.E, T = ST.t; let e = E[car.e];
+  /* (put down somewhere, or turned round, by something else: the place and the heading are taken from the road) */
+  { const K = car.fk; if (!K || K[0] !== car.e || K[1] !== car.u || K[2] !== car.d || K[3] !== car.lat) { const p = dPos(e, car.u), h = dTan(e, car.u) + (car.d < 0 ? PI : 0); car.x = p[0] + Math.sin(h) * car.lat; car.z = p[2] - Math.cos(h) * car.lat; car.y = p[1]; car.fh = h; car.fw = 0; car.g8 = 0; } }
+  const sp = Math.abs(car.v), sg = car.v < 0 ? -1 : 1, DR = DRIVE.drift || (DRIVE.drift = { t: 0, off: 0, ang: 0, dir: 0 });
+  /* steering: the stick is the wheel. The car turns as tightly as its speed lets it (5 m at a crawl, wider the faster, by what the tyres hold);
+     hard over at speed the tail steps out and it turns tighter: hold that for a push of speed on the way out */
+  const wantD = sp > 13 && Math.abs(steer) > .75 && !car.fly && sg > 0;
+  if (wantD) { DR.t += dt; DR.off = 0; DR.dir = Math.sign(steer); }
+  else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 1.5 + g * 1.5; flowAdd(.06 * g); DRIVE.punch = Math.max(DRIVE.punch || 0, .6); if (g >= 1.5) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
+  DR.ang = lerp(DR.ang, wantD ? DR.dir * Math.min(.6, .22 + DR.t * .5) : 0, 1 - Math.exp(-dt * (wantD ? 5 : 7)));
+  const wmax = Math.min(sp / 5, (V.grip * 1.5 + 3) * (DR.t > 0 ? 1.7 : 1) / Math.max(sp, 2));
+  car.fw = lerp(car.fw || 0, car.fly ? 0 : steer * wmax, 1 - Math.exp(-dt * 10)); car.fh = wrapA(car.fh + car.fw * sg * dt);
+  /* the move, and the edge of the road */
+  let nx = car.x + Math.cos(car.fh) * car.v * dt, nz = car.z + Math.sin(car.fh) * car.v * dt, slide = DR.t > 0 ? 3 : 0;
+  const hwid = Math.max(.3, V.wid / 2 - .35); let F = freeFind(nx, nz, car.y, car.e, hwid);
+  if (!F) { nx = car.x; nz = car.z; car.v = 0; F = freeFind(nx, nz, car.y, car.e, hwid); }
+  if (F && F.over > 0) {
+    const d = Math.hypot(nx - F.qx, nz - F.qz) || 1, ux = (nx - F.qx) / d, uz = (nz - F.qz) / d; nx -= ux * F.over; nz -= uz * F.over;
+    const hx = Math.cos(car.fh) * sg, hz = Math.sin(car.fh) * sg, into = hx * ux + hz * uz;   /* (how squarely it runs at the edge: 1 is head on) */
+    if (into > 0 && sp > .3) { const tx = -uz, tz = ux, s = hx * tx + hz * tz >= 0 ? 1 : -1, ht = Math.atan2(tz * s, tx * s) + (sg < 0 ? PI : 0);
+      car.fh = wrapA(car.fh + wrapA(ht - car.fh) * Math.min(1, dt * (5 + into * 9))); car.v *= Math.exp(-dt * (.6 + into * into * 8)); slide = Math.max(slide, into * sp);
+      if (into > .72 && sp > 9 && (car.wallT || 0) < T) { car.wallT = T + .8; car.v *= .4; DRIVE.flow = 0; DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + .7); sfxOne('hit', clamp(sp / 20, .4, 1)); if (navigator.vibrate) try { navigator.vibrate(22); } catch (err) { /* not allowed */ } }
+      else if (sp > 4 && into > .12) sfxOne('kerb', Math.min(1, into * sp / 9)); }
+    F = freeFind(nx, nz, car.y, car.e, hwid) || F; }
+  car.x = nx; car.z = nz;
+  /* what road that is, for everything that asks */
+  if (F) { const ne = E[F.e], dot = Math.cos(car.fh) * F.tx + Math.sin(car.fh) * F.tz, was = car.e, wasD = car.d; let d = car.d; if (F.e !== was || Math.abs(dot) > .3) d = dot >= 0 ? 1 : -1;
+    const he = Math.atan2(F.tz, F.tx) + (d < 0 ? PI : 0); car.e = F.e; car.d = d; car.u = clamp((F.i + F.t) * ne.st, 0, ne.L); car.lat = (nx - F.qx) * Math.sin(he) - (nz - F.qz) * Math.cos(he); car.y = F.y; e = ne;
+    /* the slope under it, along the way it goes (read over 8 m of the road, as far as the piece reaches) */
+    const u0 = Math.max(0, car.u - 4), u1 = Math.min(ne.L, car.u + 4), g = u1 - u0 > 1 ? (dPos(ne, u1)[1] - dPos(ne, u0)[1]) / (u1 - u0) * dot : 0; car.g8 = lerp(car.g8 || 0, g, 1 - Math.exp(-dt * 9));
+    if (F.e !== was) { DRIVE.prev = { e: was, d: wasD, to: car.e, d2: d }; DRIVE.queue = []; DRIVE.lock = null; if (DRIVE.nav) navAfterCross(car.e); }
+    else if (d !== wasD && DRIVE.nav) navAfterCross(-1); }
+  car.fk = [car.e, car.u, car.d, car.lat]; car.latRate = 0; car.h = car.fh;
+  const yaw = car.fh + DR.ang + clamp(car.fw * .1, -.12, .12); car.yaw = car.yaw + wrapA(yaw - car.yaw) * (1 - Math.exp(-dt * 12));
+  return { h0: car.fh, kap: car.fw * sg / Math.max(sp, 4), sp, g8: car.g8 || 0, slide, DR, e };
+}
 function driveStep(dt) {
   const car = DRIVE.car; if (!car) return; const K = DRIVE.k, E = DRIVE.E;
   /* input: keys add to the touch stick */
   const kt = (keys.ArrowUp || keys.KeyW ? 1 : 0), kb = (keys.ArrowDown || keys.KeyS ? 1 : 0), ks = (keys.ArrowRight || keys.KeyD ? 1 : 0) - (keys.ArrowLeft || keys.KeyA ? 1 : 0);
   const G0 = DRIVE.garage, RD = !!DRIVE.bus   /* (on a ride nobody steers or brakes: a hold is the accelerator, and only while the vehicle is on its way) */, V = DRIVE.V || VEHICLES[0], j = G0 ? null : DRIVE.joy, steer = G0 || RD ? 0 : clamp(ks + (j ? j.steer : 0), -1, 1);
   let thr = G0 ? 0 : RD ? (DRIVE.nav && !DRIVE.autoStop && (kt || DRIVE.bus.boost) ? 1 : 0) : Math.max(kt, j ? j.thr : 0), brk = G0 || RD ? 0 : Math.max(kb, j ? j.brk : 0);
-  let plan = G0 ? null : dPlan(); if (!G0) { const had = DRIVE.req; dRequest(steer, dt, plan); if (DRIVE.req !== had) plan = dPlan(); } DRIVE.plan0 = plan;
+  const FREE = !G0 && !RD;   /* (you drive: the car goes where it is steered. A ride and the garage keep the rails) */
+  let plan = G0 ? null : dPlan(); if (RD) { const had = DRIVE.req; dRequest(steer, dt, plan); if (DRIVE.req !== had) plan = dPlan(); } else DRIVE.req = null; DRIVE.plan0 = plan;
   /* in the last metres before the node (7 m, or 0.4 s of driving) the choice is fixed; a new steer can still change it. It was 25 m: at town speeds
      nearly two seconds in which taking the stick back changed nothing */
-  if (plan && !plan.queued && plan.path && plan.left < Math.max(7, Math.abs(car.v) * .4) && !(DRIVE.lock && DRIVE.lock.nd === plan.nd && DRIVE.lock.e === car.e && (!DRIVE.req || DRIVE.req.t <= DRIVE.lock.t))) DRIVE.lock = { nd: plan.nd, e: car.e, t: ST.t, plan };
+  if (!FREE && plan && !plan.queued && plan.path && plan.left < Math.max(7, Math.abs(car.v) * .4) && !(DRIVE.lock && DRIVE.lock.nd === plan.nd && DRIVE.lock.e === car.e && (!DRIVE.req || DRIVE.req.t <= DRIVE.lock.t))) DRIVE.lock = { nd: plan.nd, e: car.e, t: ST.t, plan };
   /* speed: throttle, brakes, drag, rolling, and the hill */
   let e = E[car.e]; const grade = (() => { const p0 = dPos(e, car.u - 3 * car.d), p1 = dPos(e, car.u + 3 * car.d); return (p1[1] - p0[1]) / 6; })();
   const vmax0 = V.top * [1, 1, .85, .85, .8, .85, .62, .45, .45][e.c];
   /* self-driving: the car sets its own pace (your brake or throttle still wins, steering still turns) */
   const manBrk = brk > 0; let rideA; if (!G0 && (DRIVE.auto || DRIVE.autoStop) && !thr && !brk) { const ap = autoPilot(car, e, plan, vmax0, V, dt); thr = ap.thr; brk = ap.brk; rideA = ap.acc; }
-  /* boost: three charges. A tap spends one on a burst of 2.2 s: full throttle with more shove and a third more top speed; holding spends the next when
-     one ends. A charge comes back about every ten seconds, and sooner from knocks, drifts and air. Braking yourself ends a burst. The self-driving
-     car never spends a charge by itself: tap, and it hurries along its route, still slowing for bends and traffic as it must */
-  const wantB = !G0 && (keys.Space || keys.ShiftLeft || keys.ShiftRight || DRIVE.boostBtn || DRIVE.boostTap), tapB = DRIVE.boostTap; DRIVE.boostTap = false;
-  if (DRIVE.burst > 0) { DRIVE.burst -= dt; if (car.fly || manBrk || G0) DRIVE.burst = 0; }
-  if (!(DRIVE.burst > 0) && wantB && !car.fly && !manBrk) { if ((DRIVE.boost ?? .67) >= 1 / 3 - .004) { DRIVE.boost = Math.max(0, DRIVE.boost - 1 / 3); DRIVE.burst = 2.2; DRIVE.punch = Math.max(DRIVE.punch || 0, .7); DRIVE.boostFx = 'pop'; sfxOne('boost'); } else if (tapB) DRIVE.boostFx = 'no'; }
-  DRIVE.boosting = DRIVE.burst > 0 && !brk;
-  const B = DRIVE.boosting ? 1 : 0; DRIVE.boost = clamp((DRIVE.boost ?? .67) + (DRIVE.burst > 0 ? 0 : .035) * dt, 0, 1); DRIVE.boostK = lerp(DRIVE.boostK || 0, B, 1 - Math.exp(-dt * 5));
-  const vmax = (RD ? Math.min(vmax0, 26) : vmax0) * (1 + .32 * B); if (B) thr = 1;   /* (a ride's Boost stays on until it is put off: 94 km/h at the most, not the vehicle's own top speed through the streets) */
-  let a = thr * (car.v < vmax ? V.acc * (1 + 1.3 * B) * (1 - car.v / (vmax * 1.08)) + .6 : -2) - grade * 9.8 * .55 - V.acc * .45 / (V.top * V.top) * car.v * Math.abs(car.v) - (car.v > 0 ? .35 : car.v < 0 ? -.35 : 0);
-  DRIVE.stopT = brk && Math.abs(car.v) < .5 ? (DRIVE.stopT || 0) + dt : 0;
-  if (brk) a = car.v > .4 ? -11 : RD ? -car.v / Math.max(dt, .001) : DRIVE.stopT > .6 && car.v > -4 ? -3.2 : car.v < -.4 ? 0 : -car.v / Math.max(dt, .001);   /* brake to a stop; keep holding to back up (a ride held at its stop stands still: it backed slowly away from it) */
+  /* earned speed ("flow"): there is no boost button. Top speed rises by up to 40% the longer the car is kept going fast without braking; a near miss, a
+     drift, time in the air and every vehicle sent flying add to it at once; braking costs some of it, a crash into the roadside or a stop all of it */
+  if (FREE) { let f = DRIVE.flow || 0; const av = Math.abs(car.v); if (thr > .5 && av > .55 * vmax0) f += dt / 20; if (manBrk && av > 3) f -= dt * .6; if (av < 2) f -= dt * .4; DRIVE.flow = clamp(f, 0, 1); } else DRIVE.flow = 0;
+  const FL = DRIVE.flow || 0; DRIVE.burst = 0; DRIVE.boosting = false; DRIVE.boostK = lerp(DRIVE.boostK || 0, Math.abs(car.v) > vmax0 * .85 ? clamp((FL - .4) / .5, 0, 1) : 0, 1 - Math.exp(-dt * 3));
+  const vmax = (RD ? Math.min(vmax0, 26) : vmax0) * (1 + .4 * FL);   /* (a ride's full speed: 94 km/h at the most, not the vehicle's own top speed through the streets) */
+  /* the pedal: how far up the thumb is says what speed is asked for (a key is the whole pedal). Under that speed the car pulls, well over it it eases off */
+  const vt = thr * vmax, dem = FREE ? clamp((vt - car.v) / 2.5, 0, 1) : thr, ease = FREE && thr > 0 && car.v > vt + 1.5 ? 2.5 : 0;
+  let a = dem * (car.v < vmax ? V.acc * (1 - car.v / (vmax * 1.08)) + .6 : -2) - ease - grade * 9.8 * .55 - V.acc * .45 / (V.top * V.top) * car.v * Math.abs(car.v) - (car.v > 0 ? .35 : car.v < 0 ? -.35 : 0);
+  DRIVE.stopT = brk && (Math.abs(car.v) < .5 || (FREE && car.v < 0)) ? (DRIVE.stopT || 0) + dt : 0;   /* (you drive: held on, the brake backs the car up to 25 km/h) */
+  if (brk) a = car.v > .4 ? -11 : RD ? -car.v / Math.max(dt, .001) : DRIVE.stopT > .6 && car.v > (FREE ? -7 : -4) ? -3.2 : car.v < -.4 ? 0 : -car.v / Math.max(dt, .001);   /* brake to a stop; keep holding to back up (a ride held at its stop stands still: it backed slowly away from it) */
   if (!thr && !brk) a -= car.v > .3 ? 2.2 : car.v < -.3 ? -2.2 : 0;   /* let go: slow down */
   if (rideA !== undefined) a = rideA;   /* (a ride left to itself: the autopilot's own gentle acceleration) */
   if (car.fly) a = -.4;   /* in the air: no drive, no brakes */
   car.v += a * dt; if (rideA !== undefined) { if (car.v < 0) car.v = 0; } else if (!thr && !brk && Math.abs(car.v) < .35) car.v = 0;
+  let h0, kap, sp, g8, slide, DR;
+  if (FREE) { const r = freeStep(car, V, steer, dt); h0 = r.h0; kap = r.kap; sp = r.sp; g8 = r.g8; slide = r.slide; DR = r.DR; e = r.e; }
+  else { const r = (() => {
   /* along the road, through junctions */
   let du = car.v * dt * car.d; car.u += du; let hops = 0;
   while ((car.u > e.L || car.u < 0) && hops++ < 4) {
@@ -5524,12 +5639,13 @@ function driveStep(dt) {
   const p = dPos(e, car.u), hx = Math.cos(h0), hz = Math.sin(h0); car.x = p[0] + hz * car.lat; car.z = p[2] - hx * car.lat; car.y = p[1];
   car.h = h0; const yaw = h0 - Math.atan2(car.latRate * Math.sign(car.v || 1), Math.max(sp, 3)) * .8 + DR.ang; car.yaw = car.yaw + wrapA(yaw - car.yaw) * (1 - Math.exp(-dt * 12));
   const g8 = (() => { const p0 = dAlong(car, -4, plan), p1 = dAlong(car, 4, plan); return (p1[1] - p0[1]) / 8; })();
+  return { h0, kap, sp, g8, slide, DR }; })(); h0 = r.h0; kap = r.kap; sp = r.sp; g8 = r.g8; slide = r.slide; DR = r.DR; }
   /* air: over a crest that falls away faster than the car can follow, or off a ramp, it flies; time in the air fills the boost tank */
   const vyR = g8 * car.v, vyP = car.vyR ?? vyR; car.vyR = vyR;
   if (!car.fly && !G0 && dt > 0 && sp > 15 && vyP > -3 && (vyP - vyR) / dt > 7.5) car.fly = { y: car.y, vy: Math.min(vyP * 1.15 + .6, 8), t: 0 };
   /* gravity pulls harder the higher the car gets above the road, so flights stay a few metres high; landing compresses the suspension */
   if (car.fly) { const F = car.fly; F.vy -= (13 + Math.max(0, F.y - car.y - 4) * 4) * dt; F.y += F.vy * dt; F.t += dt;
-    if (F.y <= car.y && F.t > .05) { sfxOne('land', clamp(-F.vy / 9, .3, 1)); car.sqV = -clamp(-F.vy * .16, .5, 2.4); car.sq = 0; if (F.t > .45) { DRIVE.boost = Math.min(1, DRIVE.boost + Math.min(.4, F.t * .2)); DRIVE.punch = Math.max(DRIVE.punch || 0, .8); dMsg('Air ' + F.t.toFixed(1) + ' s'); } car.fly = null; car.yR = car.y; car.vyR = undefined; } }
+    if (F.y <= car.y && F.t > .05) { sfxOne('land', clamp(-F.vy / 9, .3, 1)); car.sqV = -clamp(-F.vy * .16, .5, 2.4); car.sq = 0; if (F.t > .45) { flowAdd(Math.min(.3, F.t * .15)); DRIVE.punch = Math.max(DRIVE.punch || 0, .8); dMsg('Air ' + F.t.toFixed(1) + ' s'); } car.fly = null; car.yR = car.y; car.vyR = undefined; } }
   car.pitch = lerp(car.pitch ?? 0, car.fly ? Math.atan2(car.fly.vy, Math.max(sp, 8)) * .7 : Math.atan(g8 * .9), 1 - Math.exp(-dt * 8)); const pitch = car.pitch;
   /* weight: the body leans out of a bend and away from a change of lane, dips its nose under the brakes and sits back under power, each on a spring
      of its own that overshoots a little and settles (slower for a bus than for a car). The wheels stay on the road: only a few degrees */
@@ -5576,10 +5692,10 @@ function driveStep(dt) {
   if (!G0 && !CALM) { const k = (clamp((sp - 27) / 22, 0, 1) * .03 + BK * .035 + DRIVE.punch * .06) * (RD ? .4 : 1), t = ST.t;
     if (k > .001) { cam.ty += (Math.sin(t * 37.1) + .6 * Math.sin(t * 61.7)) * k; const sx = (Math.sin(t * 29.3) + .6 * Math.sin(t * 53.9)) * k * .7; cam.tx -= chz * sx; cam.tz += chx * sx; } }
   if (!G0) { dTrails(dt, car, V, sp, yD); dFx(dt, sp, BK); }
-  dTurnArrow(G0 || RD ? null : plan || dPlan(), dt);
+  dTurnArrow(null, dt);   /* (there is no turn to show: the car goes where it is steered, and a route to a destination has its own ribbon on the road) */
   sfxDrive(dt, G0 ? null : { sp, thr, brk, V, slide, drift: DR.t > 0, air: !!car.fly, boost: BK });
   /* the next junction, as a nav app would show it */
-  { const P = plan || dPlan(); DRIVE.plan = P && P.path && P.left < 120 && (P.choices > 1 || P.queued || Math.abs(P.path.rel) > .5 || DRIVE.nav) ? { c: P.path.exit, rel: P.path.rel } : null; DRIVE.planLeft = P ? P.left : 0; }
+  { const P = plan || dPlan(); DRIVE.plan = P && P.path && P.left < 120 && (FREE ? DRIVE.nav : P.choices > 1 || P.queued || Math.abs(P.path.rel) > .5 || DRIVE.nav) ?   /* (steered freely, only a route to a destination has a next turn to show) */ { c: P.path.exit, rel: P.path.rel } : null; DRIVE.planLeft = P ? P.left : 0; }
   if (DRIVE.dash) dashStep(dt, car);
   if (DRIVE.nav) { navCheck(); if (DRIVE.nav && (DRIVE.nav.meshK !== DRIVE.nav.k || (!DRIVE.bus && DRIVE.nav.meshAt && Math.hypot(car.x - DRIVE.nav.meshAt[0], car.z - DRIVE.nav.meshAt[1]) > 600))) navMesh(); if ((DRIVE.navT = (DRIVE.navT || 0) + dt) > .3) { DRIVE.navT = 0; dHudNav(); } }
   /* the tunnel veil: while the car (or the camera trailing it) is below the hillside */
@@ -5651,7 +5767,7 @@ function propStep(dt, car, V, sp, h0) {
     if (!b.moving) { const dx = b.x - car.x, dz = b.z - car.z; if (Math.abs(dx) > 9 || Math.abs(dz) > 9) continue; const f = dx * fx + dz * fz, l = dx * fz - dz * fx;
       if (Math.abs(f) < hl + b.r && Math.abs(l) < hw + b.r && Math.abs(b.y - b.hh - cy) < 1.7 && sp > 1.5) { const sd = Math.sign(l) || 1, k = .85 + Math.random() * .6, sw = 1.5 + Math.random() * sp * .28;
         b.vx = fx * sp * k + fz * sd * sw; b.vz = fz * sp * k - fx * sd * sw; b.vy = 2.6 + Math.random() * 2.4 + sp * .17; b.w.set((Math.random() - .5) * 15, (Math.random() - .5) * 8, (Math.random() - .5) * 15); b.moving = true; b.life = 0;
-        DRIVE.smash = (DRIVE.smash || 0) + 1; DRIVE.boost = Math.min(1, DRIVE.boost + .012); } continue; }
+        DRIVE.smash = (DRIVE.smash || 0) + 1; flowAdd(.01); } continue; }
     b.vy -= 17 * dt; b.x += b.vx * dt; b.y += b.vy * dt; b.z += b.vz * dt; b.life += dt;
     const wl = b.w.length(); if (wl > .01) { _pq.setFromAxisAngle(_pv.copy(b.w).multiplyScalar(1 / wl), wl * dt); b.q.premultiply(_pq); }
     const g0 = landY(b.x, b.z, b.y - 1) + .3, gy = g0 + Math.max(b.hh, b.K.hw) * .8;
@@ -5760,7 +5876,7 @@ function dashFinish() {
 }
 /* what the card (and the picture of it) says of a run */
 function dashRows(R) { return [['Car', R.car], ['Time', fmtT(R.t)], ['Cars kicked', String(R.kicked), R.kicked ? '−' + fmtT(R.bonus) : ''], ['Score', fmtT(R.score), R.isBest ? (R.prev ? 'new best' : 'first time') : 'best ' + fmtT(R.prev)], ['Three stars', 'under ' + fmtT(R.par)],
-  ['Driven', dashKm(R.dist), 'shortest ' + dashKm(R.road)], ['Top speed', Math.round(R.top) + ' km/h'], ['Best combo', '×' + R.combo], ['Boosts', String(R.boosts)]]; }
+  ['Driven', dashKm(R.dist), 'shortest ' + dashKm(R.road)], ['Top speed', Math.round(R.top) + ' km/h'], ['Best combo', '×' + R.combo]]; }
 /* the map of a run on a canvas (or, for the picture, into a box of one): the roads, the way driven if there is one, where it began and where it ended */
 function dashMap(cv, trace, S, goal, g0, bx) {
   const a = placeXZ(S); let w, h, g, ox0 = 0, oy0 = 0; if (g0) { g = g0; [ox0, oy0, w, h] = bx; } else { if (!cv || !cv.clientWidth) return; const dpr = Math.min(devicePixelRatio || 1, 2); w = cv.clientWidth; h = cv.clientHeight; const W = Math.round(w * dpr), H = Math.round(h * dpr); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; } g = cv.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); }
@@ -5862,10 +5978,10 @@ function launchCar(S, k, pos, dx, dz, sp, T, o = {}) {
    - a stopped car or a wreck in its lane is driven round when there is room; the horn makes those ahead pull over to the kerb and slow;
    - nothing appears or vanishes in view near by: vehicles join at the edge of the ring (200 m and more ahead, where a far box leaves off, or
      behind the camera) and leave beyond it;
-   - a hit is a collision of two masses: the impulse along the line between them, shared by mass (a taxi 1.4 t, a bus 16 t), with a little bounce. The
-     struck vehicle is then a loose body: it flies or slides, spins from a blow off its centre, rolls over from a hard one to its side, falls under
-     gravity, rubs to a stop on the road, and strikes others on the way. The driven car loses the speed it gave. A vehicle that stops on its wheels on
-     its road drives on; a wreck stays where it lies until it is out of sight ---------- */
+   - a hit at speed (over 29 km/h) throws the struck vehicle into the air, forward and aside, tumbling: you keep your speed. A slower one is a collision
+     of two masses: the impulse along the line between them, shared by mass (a taxi 1.4 t, a bus 16 t). Either way the struck vehicle is then a loose
+     body: it flies or slides, spins, rolls over, falls under gravity, rubs to a stop on the road, and strikes others on the way (which fly in their
+     turn). A vehicle that stops on its wheels on its road drives on; a wreck lies there until it is behind you or far off ---------- */
 const NT = { on: false, ready: false, cars: [], all: [], cap: 64, R: 240, by: new Map(), cand: [], candW: 0, tC: -9, pGap: null, P: { isP: true, mode: 0 }, stats: { spawned: 0, gone: 0, hits: 0, rejoined: 0 } };
 const NT_COL = [[.62, .63, .65], [.03, .03, .035], [.28, .29, .31], [.86, .86, .84], [.05, .10, .26], [.32, .03, .03], [.10, .10, .11], [.42, .36, .27], [.10, .22, .16]];
 /* kind: size (m), mass (t), how common on roads and on side streets, the colours its paint may take (and its second paint) */
@@ -5877,9 +5993,11 @@ const NT_KINDS = [
   { id: 'lorry', len: 8.2, wid: 2.4, h: 3.2, m: 9, w: [.06, .02], tint: [[.16, .30, .52], [.66, .66, .64], [.50, .08, .06], [.12, .34, .20]], tint2: [[.80, .80, .78], [.62, .64, .66], [.30, .42, .30], [.70, .62, .44]] },
   { id: 'bus', len: 11.6, wid: 2.5, h: 4.4, m: 16, w: [.09, 0], tint: [[.80, .57, .05], [.64, .06, .05], [.84, .80, .18]] },
   { id: 'minibus', len: 7.0, wid: 2.05, h: 2.75, m: 4.5, w: [.06, .05], tint: [[.05, .36, .13], [.58, .04, .04]] } ];
+const NT_FLY = 8;      /* (m/s, 29 km/h: a hit harder than this throws the struck vehicle into the air; a softer one shoves it) */
+const NT_WRECKS = 14;   /* (how many knocked-away vehicles may lie about) */
 const NT_SPD = [22, 22, 14, 14, 13, 12, 9, 5.5, 4], NT_W = [3, 3, 2.6, 2.6, 2, 1.6, 1, .25, 0];
 function ntLoad() {
-  if (NT.loading) return; NT.loading = true; NT.cap = COARSE ? 44 : 64;   /* (fewer on a phone) */
+  if (NT.loading) return; NT.loading = true; NT.cap = COARSE ? 96 : 130;   /* (fewer on a phone) */
   const vs = BLD_VS.replace('attribute vec3 aCol;', 'attribute vec3 aCol;\n#ifdef TINT\nattribute vec3 aTint,aTint2;attribute float aPaint;\n#endif\n').replace('vCol=aCol;', 'vCol=aCol;\n#ifdef TINT\nif(aPaint>.5)vCol=aPaint>1.5?aTint2:aTint;\n#endif\n');
   NT.mat = new THREE.ShaderMaterial({ uniforms: U, defines: { TINT: 1 }, vertexShader: vs, fragmentShader: PROP_FS(), side: THREE.DoubleSide });
   NT_KINDS.forEach(K => gltfLoader().load(vehicleURL('t-' + K.id), gl => {
@@ -5892,8 +6010,8 @@ function ntLoad() {
     { const b = P.length / 3, hl = K.len / 2 + .1, hw = K.wid / 2 + .12; for (const [x, z] of [[-hl, -hw], [hl, -hw], [hl, hw], [-hl, hw]]) { P.push(x, .03, z); N.push(0, 1, 0); Cc.push(0, 0, 0); A.push(0, 0, 0, 0); Pt.push(0); } I.push(b, b + 2, b + 1, b, b + 3, b + 2); }
     const n = P.length / 3, geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); geo.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3));
     geo.setAttribute('aCol', new THREE.Float32BufferAttribute(Cc, 3)); geo.setAttribute('aP', new THREE.Float32BufferAttribute(A, 4)); geo.setAttribute('aQ', new THREE.Float32BufferAttribute(new Float32Array(n * 4), 4)); geo.setAttribute('aF', new THREE.Float32BufferAttribute(new Float32Array(n), 1)); geo.setAttribute('aPaint', new THREE.Float32BufferAttribute(Pt, 1)); geo.setIndex(I);
-    K.t1 = new THREE.InstancedBufferAttribute(new Float32Array(NT.cap * 3), 3); K.t2 = new THREE.InstancedBufferAttribute(new Float32Array(NT.cap * 3), 3); K.t1.setUsage(THREE.DynamicDrawUsage); K.t2.setUsage(THREE.DynamicDrawUsage); geo.setAttribute('aTint', K.t1); geo.setAttribute('aTint2', K.t2);
-    const mesh = new THREE.InstancedMesh(geo, NT.mat, NT.cap); mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage); mesh.frustumCulled = false; mesh.count = 0; mesh.visible = false; scene.add(mesh); K.mesh = mesh; K.tris = I.length / 3; NT.ready = true;
+    const CAP = NT.cap + NT_WRECKS + 8; K.t1 = new THREE.InstancedBufferAttribute(new Float32Array(CAP * 3), 3); K.t2 = new THREE.InstancedBufferAttribute(new Float32Array(CAP * 3), 3); K.t1.setUsage(THREE.DynamicDrawUsage); K.t2.setUsage(THREE.DynamicDrawUsage); geo.setAttribute('aTint', K.t1); geo.setAttribute('aTint2', K.t2);
+    const mesh = new THREE.InstancedMesh(geo, NT.mat, CAP); mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage); mesh.frustumCulled = false; mesh.count = 0; mesh.visible = false; scene.add(mesh); K.mesh = mesh; K.tris = I.length / 3; NT.ready = true;
     gl.scene.traverse(o => { if (o.isMesh) o.geometry.dispose(); });
   }, undefined, err => console.warn('traffic model ' + K.id + ': ' + (err && err.message))));
 }
@@ -5925,10 +6043,11 @@ function ntPick(a) {
   a.next = { c: opt[k], d: opt[k + 3], rel: opt[k + 2], minC, nd, stop: Math.min(stop, e.L * .5), C: NT.cl[nd] };   /* (stop: how far short of the junction's middle the line is: clear of the road that crosses) */ a.latN = ntLane(E[opt[k]], a);
 }
 function ntSpawn(T, fill) {
-  const car = DRIVE.car, E = DRIVE.E, R = NT.R;
-  if (T - NT.tC > 1.2 || !NT.cand.length) { NT.tC = T; NT.cand.length = 0; let tw = 0; for (const e of E) { if (e.dead || e.rail || e.a === e.b || e.c > 7 || e.L < 14) continue; const i = e.n >> 1, dx = e.xs[i] - car.x, dz = e.zs[i] - car.z, m = R + e.L / 2; if (Math.abs(dx) > m || Math.abs(dz) > m) continue; tw += e.L * NT_W[e.c]; NT.cand.push(e.i, tw); } NT.candW = tw; }
-  if (!NT.candW) return false; const fx = Math.cos(car.h ?? car.yaw) * Math.sign(car.v || 1), fz = Math.sin(car.h ?? car.yaw) * Math.sign(car.v || 1);
-  for (let tr = 0; tr < 8; tr++) { const r = Math.random() * NT.candW, C = NT.cand; let lo = 0, hi = C.length / 2 - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (C[m * 2 + 1] < r) lo = m + 1; else hi = m; }
+  const car = DRIVE.car, E = DRIVE.E, R = NT.R, fx = Math.cos(car.h ?? car.yaw) * Math.sign(car.v || 1), fz = Math.sin(car.h ?? car.yaw) * Math.sign(car.v || 1);
+  /* (the roads ahead of the car count for more: that is where the traffic is seen and met) */
+  if (T - NT.tC > 1.2 || !NT.cand.length) { NT.tC = T; NT.cand.length = 0; let tw = 0; for (const e of E) { if (e.dead || e.rail || e.a === e.b || e.c > 7 || e.L < 14) continue; const i = e.n >> 1, dx = e.xs[i] - car.x, dz = e.zs[i] - car.z, m = R + e.L / 2; if (Math.abs(dx) > m || Math.abs(dz) > m) continue; tw += e.L * NT_W[e.c] * (dx * fx + dz * fz > .5 * Math.hypot(dx, dz) ? 3 : 1); NT.cand.push(e.i, tw); } NT.candW = tw; }
+  if (!NT.candW) return false;
+  for (let tr = 0; tr < 14; tr++) { const r = Math.random() * NT.candW, C = NT.cand; let lo = 0, hi = C.length / 2 - 1; while (lo < hi) { const m = (lo + hi) >> 1; if (C[m * 2 + 1] < r) lo = m + 1; else hi = m; }
     const e = E[C[lo * 2]], u = 4 + Math.random() * (e.L - 8), p = dPos(e, u), dx = p[0] - car.x, dz = p[2] - car.z, d = Math.hypot(dx, dz); if (d > R - 6) continue;
     /* in view it joins far off; behind the camera it may join nearer; at the start of a drive anywhere that is not right by the car */
     const ahead = (dx * fx + dz * fz) / (d || 1); if (d < (fill ? 45 : ahead > .1 ? 200 : ahead > -.35 ? 150 : 95)) continue;
@@ -6010,15 +6129,18 @@ function ntStep(dt, G0) {
   { const pe = E[car.e], mov = !G0 && P.still < 3; NT.pC0 = mov && (pe.L < SHORT || car.u < 14) ? NT.cl[pe.a] : -2; NT.pC1 = mov && (pe.L < SHORT || pe.L - car.u < 14) ? NT.cl[pe.b] : -2; } P.m = V.mass || (V.mass = Math.max(.9, V.len * V.wid * V.h * .11));
   /* who is here: those gone beyond the ring leave; new ones join at its edge */
   const want = Math.round(NT.cap * clamp(DYN.uTraffic.value / .7, 0, 1)), fill = T < NT.fill;
+  /* (what has been knocked away is extra to the traffic: the streets do not empty as the wrecks pile up. A wreck goes once it is behind the car or far
+     off, and where more than NT_WRECKS lie about the oldest shrink away) */
+  let live = 0, wrecks = 0, oldest = null; for (const a of cars) { if (a.mode) { wrecks++; if (a.mode === 2 && !a.die && (!oldest || a.tRest < oldest.tRest)) oldest = a; } else live++; } if (wrecks > NT_WRECKS && oldest) oldest.die = true;
   for (let i = cars.length - 1; i >= 0; i--) { const a = cars[i], dx = a.x - car.x, dz = a.z - car.z, d = Math.hypot(dx, dz), behind = dx * pfx + dz * pfz < -20;
-    if (d > R + 30 || (a.mode === 2 && T - a.tRest > 4 && (d > 150 || (d > 80 && behind))) || (a.wreck && T - a.tRest > 20 && behind && d > 40) || (a.wait > 30 && behind && d > 90) || i >= want + 6) { ntTokOut(a); cars[i] = cars[cars.length - 1]; cars.pop(); NT.stats.gone++; } }
-  for (let k = fill ? 6 : 2; k > 0 && cars.length < want; k--) if (!ntSpawn(T, fill)) break;
+    if (d > R + 30 || (a.mode === 2 && T - a.tRest > 4 && (d > 150 || (d > 80 && behind))) || (a.wreck && T - a.tRest > 6 && behind && d > 40) || (a.wait > 30 && behind && d > 90) || (a.die && a.grow <= .02) || (!a.mode && live > want + 6 && behind && live-- > 0)) { ntTokOut(a); cars[i] = cars[cars.length - 1]; cars.pop(); NT.stats.gone++; } }
+  for (let k = fill ? 8 : 3; k > 0 && live < want; k--) { if (!ntSpawn(T, fill)) break; live++; }
   /* who is on which road */
   for (const tk of NT.tok.values()) tk.inside = 0;
   const by = NT.by; by.clear(); const all = NT.all; all.length = 0; for (const a of cars) { all.push(a); if (a.mode) continue; if (a.inC != null) { const tk = NT.tok.get(a.inC); if (tk) tk.inside++; } let L = by.get(a.e); if (!L) by.set(a.e, L = []); L.push(a); }
   if (!G0 && !car.fly) { all.push(P); let L = by.get(P.e); if (!L) by.set(P.e, L = []); L.push(P); }
   for (const a of cars) {
-    if (a.grow < 1) a.grow = Math.min(1, a.grow + dt * 2);
+    if (a.die) a.grow = Math.max(.01, a.grow - dt * 2.5); else if (a.grow < 1) a.grow = Math.min(1, a.grow + dt * 2);
     if (!a.mode) {   /* driving */
       let e = E[a.e]; const rem = a.d > 0 ? e.L - a.u : a.u, ld = ntLead(a), gap = ld[0], lv = ld[1]; a.gap = gap;
       let v0 = NT_SPD[e.c] * a.vk; { const h1 = dTan(e, a.u), h2 = dTan(e, clamp(a.u + 12 * a.d, 0, e.L)), kq = Math.abs(wrapA(h2 - h1)) / 12; if (kq > .004) v0 = Math.min(v0, Math.sqrt(2.6 / kq)); }
@@ -6065,7 +6187,7 @@ function ntStep(dt, G0) {
         const sp = Math.hypot(a.vx, a.vz); if (sp > 2 && a.imm < T) for (const o of cars) { if (o === a || o.imm > T) continue; const dx = o.x - a.x, dz = o.z - a.z, rr = (a.len + o.len) * .36; if (Math.abs(dx) > rr || Math.abs(dz) > rr || Math.abs(o.yc - a.yc) > 2.2) continue; const d = Math.hypot(dx, dz); if (d > rr || d < .01) continue;
           const nx = dx / d, nz = dz / d, ovx = o.mode ? o.vx : Math.cos(o.yaw) * o.v, ovz = o.mode ? o.vz : Math.sin(o.yaw) * o.v, vr = (a.vx - ovx) * nx + (a.vz - ovz) * nz; if (vr < 1) continue;
           const J = 1.25 * vr * a.m * o.m / (a.m + o.m); a.vx -= nx * J / a.m; a.vz -= nz * J / a.m; a.imm = T + .25;
-          ntLoose(o, ovx + nx * J / o.m, ovz + nz * J / o.m, Math.min(3, vr * .08), clamp((Math.cos(o.yaw) * nz - Math.sin(o.yaw) * nx) * vr * .2, -4, 4), 0, T); NT.stats.hits++;
+          ntLoose(o, ovx + nx * J / o.m, ovz + nz * J / o.m, Math.min(7, vr * .3), clamp((Math.cos(o.yaw) * nz - Math.sin(o.yaw) * nx) * vr * .2, -4, 4), vr > 9 && o.m < 4 ? (Math.random() < .5 ? -1 : 1) * (3 + Math.random() * 4) : 0, T); NT.stats.hits++;
           if (vr > 4 && !G0) { DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); } break; }
       } else if (!a.wreck && T - a.tRest > 1.5) {
         /* at rest on its wheels: if that is on its road, it drives on from there */
@@ -6077,21 +6199,33 @@ function ntStep(dt, G0) {
   /* the driven car strikes one: two masses, the impulse along the line between them, a little bounce */
   if (!G0) { const ux = Math.cos(car.yaw), uz = Math.sin(car.yaw), al = V.len / 2, aw = V.wid / 2, pvx = pfx * car.v, pvz = pfz * car.v, pc = cy + V.h / 2;
     for (const a of cars) { if (a.imm > T || Math.abs(a.x - car.x) > 14 || Math.abs(a.z - car.z) > 14 || Math.abs(a.yc - pc) > 2.4 || a.grow < 1) continue; const hx = Math.cos(a.yaw), hz = Math.sin(a.yaw);
-      if (!rectsHit(car.x, car.z, ux, uz, al, aw, a.x, a.z, hx, hz, a.len / 2, a.wid / 2)) continue;
+      if (!rectsHit(car.x, car.z, ux, uz, al, aw, a.x, a.z, hx, hz, a.len / 2, a.wid / 2)) {
+        /* (a near miss: past a vehicle at speed with less than a metre to spare, once for each) */
+        if (!a.mode && Math.abs(car.v) > 11 && (a.nm || 0) < T) { const rx = a.x - car.x, rz = a.z - car.z, l = Math.abs(rx * uz - rz * ux); if (Math.abs(rx * ux + rz * uz) < al + a.len / 2 && l < aw + a.wid / 2 + 1) { a.nm = T + 4; flowAdd(.1); DRIVE.near = (DRIVE.near || 0) + 1; } }
+        continue; }
       let nx = a.x - car.x, nz = a.z - car.z; const d = Math.hypot(nx, nz) || 1; nx /= d; nz /= d; const avx = a.mode ? a.vx : hx * a.v, avz = a.mode ? a.vz : hz * a.v, vr = (pvx - avx) * nx + (pvz - avz) * nz;
       if (vr < .4) { a.imm = T + .1; continue; }
       const mp = P.m, J = 1.3 * vr * mp * a.m / (mp + a.m), dva = J / a.m, latN = nx * hz - nz * hx, heavy = a.m > 4;
-      ntLoose(a, avx + nx * dva, avz + nz * dva, clamp(vr * .11, 0, 6) * (heavy ? .35 : 1), clamp((hx * nz - hz * nx) * vr * .22 + (Math.random() - .5) * .6, -5, 5), Math.abs(latN) > .5 && dva > 6.5 && !heavy ? -Math.sign(latN) * clamp(dva * .45, 2.4, 7) : 0, T);
-      { const along = nx * pfx + nz * pfz, nv = car.v - (J / mp) * along * .85; car.v = Math.sign(nv) === Math.sign(car.v) ? nv : 0; }
+      if (vr > NT_FLY) {
+        /* at speed it is thrown: up, forward and to the side it was struck on, tumbling, the further the faster you came and the longer the combo; a bus
+           or a lorry less far. You keep nearly all your speed */
+        const sg = Math.sign(car.v || 1), fx = pfx * sg, fz = pfz * sg, lx = fz, lz = -fx, side = Math.sign((a.x - car.x) * lx + (a.z - car.z) * lz) || (Math.random() < .5 ? -1 : 1);
+        let tx = fx * .6 + lx * side * .8, tz = fz * .6 + lz * side * .8; const tl = Math.hypot(tx, tz) || 1; tx /= tl; tz /= tl;
+        const mult = (V.knock || 1) * (1 + Math.min(DRIVE.combo || 0, 25) * .035), vy = clamp((4 + vr * (heavy ? .16 : .3)) * Math.sqrt(mult), 4, 17), reach = ((heavy ? 9 : 14) + vr * (heavy ? .4 : .7)) * mult, hs = reach / (2 * vy / 9.8) * (.9 + Math.random() * .25);
+        ntLoose(a, tx * hs, tz * hs, vy, (Math.random() - .5) * 7, (heavy ? 3 + Math.random() * 3 : 6 + Math.random() * 6) * (Math.random() < .5 ? -1 : 1), T); a.vy = vy; a.imm = T + .5;
+        car.v *= heavy ? .9 : .97;
+      } else {
+        ntLoose(a, avx + nx * dva, avz + nz * dva, clamp(vr * .11, 0, 6) * (heavy ? .35 : 1), clamp((hx * nz - hz * nx) * vr * .22 + (Math.random() - .5) * .6, -5, 5), Math.abs(latN) > .5 && dva > 6.5 && !heavy ? -Math.sign(latN) * clamp(dva * .45, 2.4, 7) : 0, T);
+        const along = nx * pfx + nz * pfz, nv = car.v - (J / mp) * along * .5; car.v = Math.sign(nv) === Math.sign(car.v) ? nv : 0; }
       NT.stats.hits++;
-      if (vr > 4) { DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); DRIVE.boost = Math.min(1, (DRIVE.boost || 0) + .05); }
+      if (vr > 4) { DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); flowAdd(.07); }
       DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + clamp(vr / 40, .1, .5) * (heavy ? 1.4 : 1)); sfxOne('hit', clamp(vr / 14, .3, 1));
       if (vr > 8 && navigator.vibrate) try { navigator.vibrate(18); } catch (err) { /* not allowed */ } } }
   /* what is ahead of the driven vehicle (a ride's bus keeps its distance by it) */
   if (!G0) { P.next = null; const pl = DRIVE.plan0; if (pl && pl.path && pl.path.steps && pl.path.steps[0]) { const s0 = pl.path.steps[0]; P.next = { c: s0.c, d: s0.d, rel: 0, minC: 0, nd: pl.nd, stop: 2.5 }; P.latN = car.lat; } P.isP = true; const ld = ntLead(P); NT.pGap = ld[0] < 1e8 ? [ld[0], ld[1]] : null; } else NT.pGap = null;
   /* draw them */
   for (const K of NT_KINDS) K.n = 0;
-  for (const a of cars) { const K = a.K, i = K.n++; if (i >= NT.cap) { K.n--; continue; } const m = _ntM; m.makeRotationY(-a.yaw); if (a.pitch) m.multiply(_ntM2.makeRotationZ(a.pitch)); if (a.roll) m.multiply(_ntM2.makeRotationX(a.roll));
+  for (const a of cars) { const K = a.K, i = K.n++; if (i >= NT.cap + NT_WRECKS + 8) { K.n--; continue; } const m = _ntM; m.makeRotationY(-a.yaw); if (a.pitch) m.multiply(_ntM2.makeRotationZ(a.pitch)); if (a.roll) m.multiply(_ntM2.makeRotationX(a.roll));
     const te = m.elements, hh = a.h / 2; if (a.grow < 1) m.scale(_ntS.set(a.grow, a.grow, a.grow)); const g = a.grow; m.setPosition(a.x - te[4] / g * hh * g, a.yc - te[5] / g * hh * g, a.z - te[6] / g * hh * g);
     m.toArray(K.mesh.instanceMatrix.array, i * 16); K.t1.array.set(a.tint, i * 3); K.t2.array.set(a.tint2, i * 3); }
   for (const K of NT_KINDS) if (K.mesh) { K.mesh.count = K.n; K.mesh.instanceMatrix.needsUpdate = true; K.t1.needsUpdate = true; K.t2.needsUpdate = true; }
@@ -6108,7 +6242,7 @@ function playerHit(S, k, pos, car, V, T) {
   if (sp < 2) { launchCar(S, k, pos, dx, dz, 5, T, { mult: .7 }); return; }
   DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo);
   launchCar(S, k, pos, dx, dz, sp, T, { mult: (V.knock || 1) * (1 + Math.min(DRIVE.combo, 25) * .035) });
-  DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + (heavy ? .5 : .28)); DRIVE.boost = Math.min(1, (DRIVE.boost || 0) + .05); sfxOne('hit', heavy ? 1 : .6);
+  DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + (heavy ? .5 : .28)); flowAdd(.07); sfxOne('hit', heavy ? 1 : .6);
   if (heavy && navigator.vibrate) try { navigator.vibrate(18); } catch (e) { /* not allowed */ }
 }
 function crashStep() {
@@ -6254,11 +6388,7 @@ function dHud(e, sp) {
   else H.nx.classList.remove('show');
   H.tun.style.opacity = DRIVE.tun.toFixed(3); H.tun.textContent = DRIVE.tun > .5 ? (DRIVE.names[e.nm] || 'Tunnel') : '';
   if (DRIVE.msgT > 0 && (DRIVE.msgT -= 1 / 60) <= 0) H.msg.classList.remove('show');
-  { const t3 = (DRIVE.boost || 0) * 3 + .012, n = Math.min(3, Math.floor(t3)), bp = n * 100 + (n < 3 ? Math.floor((t3 - n) * 12) : 0);      /* (redrawn only when a charge or a twelfth of one changes) */
-    if (bp !== H.bp) { H.bp = bp; const S = 71.5, C = 232.5; H.bF.setAttribute('stroke-dasharray', n === 0 ? '0 ' + C : n === 1 ? S + ' ' + (C - S) : n === 2 ? S + ' 6 ' + S + ' ' + (C - 2 * S - 6) : S + ' 6');
-      H.bN.setAttribute('stroke-dasharray', ((bp % 100) / 12 * S).toFixed(1) + ' ' + C); H.bN.setAttribute('stroke-dashoffset', (-n * (S + 6)).toFixed(1)); H.boost.classList.toggle('ready', n > 0); }
-    H.boost.classList.toggle('on', DRIVE.burst > 0);
-    if (DRIVE.boostFx) { const c = DRIVE.boostFx; DRIVE.boostFx = null; H.boost.classList.remove('pop', 'no'); void H.boost.offsetWidth; H.boost.classList.add(c); } }
+  { const fp = Math.round((DRIVE.flow || 0) * 50); if (fp !== H.fp) { H.fp = fp; H.flow.style.width = fp * 2 + '%'; H.flow.parentNode.classList.toggle('hot', fp >= 40); } }   /* (the earned speed, as a bar under the speed) */
   { const rq = DRIVE.bus ? null : DRIVE.req, P = DRIVE.plan, k = rq ? (rq.s < 0 ? 'l' : 'r') + (P && DRIVE.planLeft < 120 && !(Math.sign(P.rel) === rq.s && Math.abs(P.rel) > .3) ? ' no' : '') : '';
     if (k !== H.ind) { H.ind = k; const el = H.indEl || (H.indEl = document.getElementById('dInd')); el.className = k; el.textContent = rq ? (rq.s < 0 ? '‹‹' : '››') : ''; document.getElementById('dTL').classList.toggle('on', !!rq && rq.s < 0); document.getElementById('dTR').classList.toggle('on', !!rq && rq.s > 0); } }
   const cb = DRIVE.combo || 0; if (cb !== H.cb) { H.cb = cb; H.combo.classList.toggle('show', cb >= 2); if (cb >= 2) { H.comboN.textContent = '×' + cb; H.combo.classList.remove('pop'); void H.combo.offsetWidth; H.combo.classList.add('pop'); } }
@@ -6268,12 +6398,13 @@ function dPointer(e) {
   if (DRIVE.garage) return; if (DRIVE.bus) { busLook(e); return; }
   const J = DRIVE.joy;
   if (e.type === 'pointerdown') { if (J) return; try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* synthetic */ }
-    DRIVE.joy = { id: e.pointerId, x0: e.clientX, y0: e.clientY, thr: .8, brk: 0, steer: 0 }; dJoyDraw(); ctlHint.done(); return; }
+    DRIVE.joy = { id: e.pointerId, x0: e.clientX, y0: e.clientY, thr: .4, brk: 0, steer: 0 }; dJoyDraw(); ctlHint.done(); return; }
   if (!J || e.pointerId !== J.id) return;
   if (e.type === 'pointermove') { const R = Math.min(90, innerWidth * .2); if (Math.abs(e.clientX - J.x0) > R) J.x0 = e.clientX - Math.sign(e.clientX - J.x0) * R;   /* (the stick's middle follows a thumb that slides past its edge: the way back to the middle is never more than its radius) */
     const dx = e.clientX - J.x0, dy = e.clientY - J.y0;
     J.steer = clamp(dx / R, -1, 1); J.steer = Math.sign(J.steer) * Math.max(0, Math.abs(J.steer) - .08) / .92;
-    if (dy > 26) { J.thr = 0; J.brk = clamp((dy - 26) / 50, .3, 1); } else { J.brk = 0; J.thr = clamp(.8 - dy / 120, .55, 1); }
+    /* the pedal: where the thumb came down asks for two fifths of top speed; 90 px above it, all of it; a little below, none (the car coasts); further down, the brake, and held there at a stand, reverse */
+    if (dy > 26) { J.thr = 0; J.brk = clamp((dy - 26) / 50, .3, 1); } else { J.brk = 0; J.thr = dy <= 0 ? .4 + .6 * Math.min(1, -dy / 90) : .4 * (1 - dy / 26); }
     J.dx = clamp(dx, -R, R); J.dy = clamp(dy, -R, R); dJoyDraw(); return; }
   DRIVE.joy = null; dJoyDraw();
 }
@@ -6385,8 +6516,8 @@ function initMini() {
   hooks.push(dt => { if (DRIVE.on && cv.width < 8) size(); drawMini(dt); });
 }
 function initDrive() {
-  const H = DRIVE.hud, q = id => document.getElementById(id); Object.assign(H, { rs: document.querySelector('#rideSpd b'), spd: q('dSpd'), st: q('dSt'), nx: q('dNx'), arr: q('dArr'), nxd: q('dNxD'), nxn: q('dNxN'), tun: q('dTun'), msg: q('dMsg'), joy: q('dJoy'), boost: q('dBoost'), bF: q('dBoostF'), bN: q('dBoostN'), combo: q('dCombo'), comboN: q('dComboN') });
-  { const b = q('dBoost'), on = e => { e.preventDefault(); DRIVE.boostBtn = true; DRIVE.boostTap = true; }, off = () => { DRIVE.boostBtn = false; }; b.addEventListener('pointerdown', on); for (const t of ['pointerup', 'pointercancel', 'pointerleave']) b.addEventListener(t, off); { const hb = q('dHorn'); hb.addEventListener('pointerdown', e => { e.preventDefault(); dHorn(); }); hb.addEventListener('keydown', e => { if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); if (!e.repeat) dHorn(); } }); } }
+  const H = DRIVE.hud, q = id => document.getElementById(id); Object.assign(H, { rs: document.querySelector('#rideSpd b'), spd: q('dSpd'), st: q('dSt'), nx: q('dNx'), arr: q('dArr'), nxd: q('dNxD'), nxn: q('dNxN'), tun: q('dTun'), msg: q('dMsg'), joy: q('dJoy'), flow: document.querySelector('#dFlow u'), combo: q('dCombo'), comboN: q('dComboN') });
+  { { const hb = q('dHorn'); hb.addEventListener('pointerdown', e => { e.preventDefault(); dHorn(); }); hb.addEventListener('keydown', e => { if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); if (!e.repeat) dHorn(); } }); } }
   q('dNavB').onclick = () => openDest(); q('navX').onclick = navClose;
   q('bigDrive').onclick = () => enterDrive(); q('bigDrive').classList.add('ready'); q('dExit').onclick = exitDrive; q('dU').onclick = dUturn;
   addEventListener('keydown', e => { if (!DRIVE.on) return; if (e.code === 'KeyU' && !DRIVE.garage) dUturn(); if (e.code === 'KeyH' && !DRIVE.garage && !e.repeat) dHorn(); if (e.code === 'KeyG' && !DRIVE.garage && !DRIVE.bus) openGarage(); if (e.code === 'Space' && DRIVE.bus && !e.repeat) busBoost(); if (e.code === 'Escape') exitDrive(); });
@@ -6524,7 +6655,7 @@ canvas.addEventListener('wheel', e => {
 /* ---------- the controls cards. Each is a small drawing of the screen (a phone's, or with the keys on a computer) and a few lines. A mode shows its card
    the first time it is entered (kept in `hk-help2`: the first key was spent on Drive's card by a ride, before that was put right); its ? shows it again; More > Controls shows the map's own ---------- */
 const HELP = { seen: null, then: null, mode: '' };
-function helpSeen(m, set) { if (!HELP.seen) { try { HELP.seen = JSON.parse(localStorage.getItem('hk-help2') || '{}') || {}; } catch (e) { HELP.seen = {}; } } if (set) { HELP.seen[m] = 1; try { localStorage.setItem('hk-help2', JSON.stringify(HELP.seen)); } catch (e) { /* storage blocked */ } } return !!HELP.seen[m]; }
+function helpSeen(m, set) { if (!HELP.seen) { try { HELP.seen = JSON.parse(localStorage.getItem('hk-help3') || '{}') || {}; } catch (e) { HELP.seen = {}; } } if (set) { HELP.seen[m] = 1; try { localStorage.setItem('hk-help3', JSON.stringify(HELP.seen)); } catch (e) { /* storage blocked */ } } return !!HELP.seen[m]; }
 function helpPic(m) {
   const A = '#ffb054', W = '#fff4df', D = 'rgba(255,206,140,.55)', o = [];
   const touch = (x, y) => o.push(`<circle cx="${x}" cy="${y}" r="21" fill="none" stroke="${D}" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="12" fill="${A}"/>`);
@@ -6535,12 +6666,12 @@ function helpPic(m) {
   const tag = (side, y, t, tx, ty) => { const x = side < 0 ? 98 : 242; o.push(`<path d="M${side < 0 ? 101 : 239} ${y - 3}L${tx} ${ty}" stroke="${D}" stroke-width="1" fill="none"/><text x="${x}" y="${y}" font-size="9.5" font-weight="700" letter-spacing=".6" text-anchor="${side < 0 ? 'end' : 'start'}" fill="${W}">${t}</text>`); };
   o.push(`<rect x="110" y="8" width="120" height="234" rx="17" fill="rgba(22,58,80,.55)" stroke="${D}" stroke-width="2"/>`);
   if (m === 'drive' || m === 'run') {
-    disc(128, 38, 13, '', false); pill(196, 20, 26, 15, '80', false); touch(170, 150); arrow(146, 150, 124, 150); arrow(194, 150, 216, 150); arrow(170, 174, 170, 196); disc(128, 222, 10, '◀', false); disc(152, 222, 10, '▶', false); disc(210, 220, 13, 'BOOST', true); disc(212, 190, 9, 'HORN', false);
-    tag(-1, 132, 'HOLD = GO', 158, 146); tag(-1, 158, 'SLIDE = TURN', 124, 152); tag(-1, 190, 'PULL BACK = BRAKE', 166, 194); tag(-1, 226, 'OR TAP TO TURN', 119, 223); tag(1, 224, 'BOOST', 223, 221); tag(1, 192, 'HORN', 221, 190); tag(-1, 42, 'MAP', 116, 39);
+    disc(128, 38, 13, '', false); pill(196, 20, 26, 15, '80', false); touch(170, 150); arrow(146, 150, 124, 150); arrow(194, 150, 216, 150); arrow(170, 174, 170, 196); arrow(170, 126, 170, 104); disc(210, 220, 12, 'HORN', false);
+    tag(-1, 112, 'UP = FASTER', 166, 108); tag(-1, 158, 'SIDEWAYS = STEER', 124, 152); tag(-1, 190, 'DOWN = BRAKE', 166, 194); tag(1, 224, 'HORN', 223, 221); tag(-1, 42, 'MAP', 116, 39);
     if (m === 'run') { pill(140, 44, 60, 13, '1.2 km  ↑', true); tag(1, 54, 'WHICH WAY', 200, 51); } else tag(1, 30, 'SPEED', 222, 28);
   } else if (m === 'ride' || m === 'cruise') {
-    pill(120, 18, 100, 16, m === 'ride' ? 'STOP    GET OFF' : 'GET OFF', false); touch(150, 130); arrow(172, 130, 204, 130); arrow(150, 108, 150, 86); disc(206, 218, 14, 'BOOST', true); o.push(`<circle cx="140" cy="190" r="6" fill="${A}"/><circle cx="172" cy="172" r="6" fill="${A}"/>`); arrow(133, 194, 122, 201); arrow(179, 168, 190, 161);
-    tag(-1, 126, 'DRAG = LOOK ROUND', 139, 130); tag(-1, 196, 'PINCH = ZOOM', 133, 191); tag(1, 222, 'BOOST = FULL SPEED', 220, 219); tag(1, 30, m === 'ride' ? 'STOP, GET OFF' : 'GET OFF', 220, 26);
+    pill(120, 18, 100, 16, m === 'ride' ? 'STOP    GET OFF' : 'GET OFF', false); touch(150, 130); arrow(172, 130, 204, 130); arrow(150, 108, 150, 86); o.push(`<rect x="198" y="176" width="20" height="52" rx="6" fill="none" stroke="${A}" stroke-width="1.5"/><rect x="201" y="191" width="14" height="10" rx="3" fill="${A}"/>`); o.push(`<circle cx="140" cy="190" r="6" fill="${A}"/><circle cx="172" cy="172" r="6" fill="${A}"/>`); arrow(133, 194, 122, 201); arrow(179, 168, 190, 161);
+    tag(-1, 126, 'DRAG = LOOK ROUND', 139, 130); tag(-1, 196, 'PINCH = ZOOM', 133, 191); tag(1, 206, 'HANDLE = SPEED', 220, 203); tag(1, 30, m === 'ride' ? 'STOP, GET OFF' : 'GET OFF', 220, 26);
   } else {
     touch(160, 96); arrow(182, 96, 208, 96); arrow(160, 74, 160, 52); o.push(`<circle cx="140" cy="176" r="6" fill="${A}"/><circle cx="182" cy="176" r="6" fill="${A}"/><path d="M134 162A30 30 0 0 1 188 162" stroke="${W}" stroke-width="2.2" fill="none" stroke-linecap="round"/>`); arrow(186, 160, 189, 164); disc(160, 220, 11, '×2', false);
     tag(-1, 92, 'DRAG = MOVE', 149, 96); tag(-1, 172, 'TWIST = TURN', 133, 176); tag(1, 150, 'TWO FINGERS UP = TILT', 182, 170); tag(1, 224, 'DOUBLE-TAP = ZOOM', 171, 221);
@@ -6549,10 +6680,10 @@ function helpPic(m) {
 }
 function helpShow(m, then) {
   const T = { drive: 'Driving', run: 'Random run', ride: 'Riding', cruise: 'Cruising', map: 'The map' }, k = COARSE;
-  const L = { drive: k ? ['<b>Hold</b> anywhere to drive; let go to coast.', '<b>Slide sideways and hold</b>, or tap ◀ ▶, to turn at the next junction. The gold arrow on the road shows the way; let go to go straight on.', '<b>Pull back</b> to brake.', '<b>Boost</b> is a burst of speed; <b>Horn</b> clears the traffic ahead.'] : ['<b>↑</b> or <b>W</b> drives, <b>↓</b> or <b>S</b> brakes.', 'Hold <b>←</b> or <b>→</b> (or tap ◀ ▶) to turn at the next junction. The gold arrow on the road shows the way; let go to go straight on.', '<b>Space</b> boosts, <b>H</b> sounds the horn, <b>U</b> turns round, <b>Esc</b> leaves.'],
+  const L = { drive: k ? ['<b>Hold</b> anywhere and <b>slide sideways</b> to steer.', '<b>Slide up</b> for more speed, <b>down</b> to brake; keep holding down to reverse. Let go to coast.', 'Go anywhere on the road, either way. The kerb turns you along it and costs speed.', 'The blue bar under the speed is <b>earned speed</b>: it grows while you keep going fast, and from near misses, drifts, jumps and knocks.', '<b>Horn</b> clears the traffic ahead.'] : ['<b>←</b> <b>→</b> steer. <b>↑</b> or <b>W</b> drives; <b>↓</b> or <b>S</b> brakes, then reverses.', 'Go anywhere on the road, either way. The kerb turns you along it and costs speed.', 'The blue bar under the speed is <b>earned speed</b>: it grows while you keep going fast, and from near misses, drifts, jumps and knocks.', '<b>H</b> sounds the horn, <b>U</b> turns round, <b>Esc</b> leaves.'],
     run: k ? ['<b>No route is shown.</b> The arrow, the dot on the small map and the pillar of light point to where you are going.', '<b>Hold</b> to drive, <b>slide sideways</b> or tap ◀ ▶ to turn at the next junction, <b>pull back</b> to brake.', 'The clock starts when you close this.'] : ['<b>No route is shown.</b> The arrow, the dot on the small map and the pillar of light point to where you are going.', '<b>↑</b> drives, <b>← →</b> turn at the next junction, <b>↓</b> brakes, <b>Space</b> boosts.', 'The clock starts when you close this.'],
-    ride: ['Nothing to steer: it follows its own route.', '<b>Boost</b> is full speed, on or off' + (k ? '.' : ' (Space).'), '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom.', '<b>Stop</b> asks for the next stop; <b>Get off</b> ends the ride.'],
-    cruise: ['Nothing to steer: the boat keeps its course round the island.', '<b>Boost</b> is full speed, on or off' + (k ? '.' : ' (Space).'), '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom; two quick taps put the view back.'],
+    ride: ['Nothing to steer: it follows its own route.', 'The <b>handle</b> sets the speed: Hold, Slow, the line\'s own pace, Fast' + (k ? '.' : ' (Space: Fast, or back).'), 'The strip is the <b>line</b>: tap a stop to jump there.', '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom.', '<b>Stop</b> asks for the next stop; <b>Get off</b> ends the ride.'],
+    cruise: ['Nothing to steer: the boat keeps its course round the island.', 'The <b>handle</b> sets the speed: Hold, Slow, Cruise, Fast' + (k ? '.' : ' (Space: Fast, or back).'), 'The strip is the <b>course</b>: tap a place to jump there.', '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom; two quick taps put the view back.'],
     map: k ? ['<b>Drag</b> to move over the island.', '<b>Twist</b> two fingers to turn; slide two fingers <b>up or down</b> to tilt.', '<b>Double-tap</b> or pinch to zoom.'] : ['<b>Drag</b> to move over the island.', '<b>Right-drag</b> or Shift-drag to turn and tilt.', '<b>Scroll</b> to zoom.'] };
   if (!L[m]) m = 'map'; HELP.mode = m; HELP.then = then || null; helpSeen(m, true);
   document.getElementById('helpT').textContent = T[m]; document.getElementById('helpP').innerHTML = helpPic(m); document.getElementById('helpL').innerHTML = L[m].map(t => '<li>' + t + '</li>').join('');
@@ -6648,7 +6779,7 @@ function goPreset(i, instant) {
 /* A junk or a motor yacht, of one speed, on a fixed course all the way round the island: well out (430 m from the shore, across the mouths of the bays),
    in long bends, clear of the piers, the breakwaters and what is moored, and close in at three places only: Central Pier 9, the mouth of Aberdeen's harbour
    and Blake Pier at Stanley. The course is traced from the map of distance to the shore (the one that keeps the harbour's own boats off the land); the sights
-   are piers and named places on the water's edge, each at the nearest point of the course (those more than 1.5 km from it are not on the list). Nothing steers: left alone the boat keeps a good pace, Boost (a button, or Space) is full speed on or off, and the screen is the
+   are piers and named places on the water's edge, each at the nearest point of the course (those more than 1.5 km from it are not on the list). Nothing steers: left alone the boat keeps a good pace, the handle (or Space) sets it from a stand to full speed, and the screen is the
    view's: it begins to seaward of the boat, looking across it at the shore, and a drag turns it about the boat. */
 const BOATSPEC = { junk: { tag: 'Junk', name: 'Junk', len: 28, cruise: 18, top: 42, acc: 5, camD: 66, tgt: 10, wake: 6, lean: .5, squat: .006 }, yacht: { tag: 'Yacht', name: 'Yacht', len: 26, cruise: 18, top: 42, acc: 5, camD: 50, tgt: 5, wake: 7, lean: 1.6, squat: .045 } };
 const CRUISE = { on: false, x: 0, z: 0, h: 0, v: 0, s: 0, dir: 1, boost: false, path: null, lines: null, mesh: {}, ln: null, spec: null, azV: 0, hudT: 0, mm: 0, turn: 0, caz: 0, cpol: 1.38, zf: 1, hc: 0, ptr: new Map(), tap: null, pd: 0 };
@@ -6813,7 +6944,7 @@ function cruiseBoat(kind) {
 /* the view as a cruise begins, and as two quick taps leave it: from the seaward quarter, a little above, so that the boat is in front and the shore behind
    it (the land is to port going west first, to starboard going east first) */
 function cruiseView() { const Cz = CRUISE; Cz.caz = -Cz.dir * 1.15; Cz.cpol = 78 * RAD; Cz.zf = 2.5; }
-function cruiseBoost(on) { const Cz = CRUISE, el = document.getElementById('cBoost'); Cz.boost = on === undefined ? !Cz.boost : !!on; el.classList.toggle('on', Cz.boost); el.setAttribute('aria-pressed', Cz.boost ? 'true' : 'false'); ctlHint.done(); }
+const cruiseBoost = busBoost;   /* (a boat has the ride's handle) */
 function cruiseStart(ln, si) {
   if (DRIVE.on || DRIVE.entering || CRUISE.on) return; if (TOUR.on) stopTour(); if (FOCUS.label) exitFocus(); pinClear(); cam.fly = null; cam.tour = null;
   const Cz = CRUISE; cruisePath(); Cz.ln = ln; Cz.spec = BOATSPEC[ln.veh]; Cz.dir = ln.cdir; Cz.s = ln.stops[si][3]; Cz.v = 0; Cz.azV = 0; Cz.turn = 0; Cz.hudT = 9; Cz.shown = ''; Cz.ptr.clear(); Cz.tap = null; cruiseBoost(false); cruiseView();
@@ -6821,7 +6952,7 @@ function cruiseStart(ln, si) {
   for (const k in Cz.mesh) Cz.mesh[k].visible = false; (Cz.mesh[ln.veh] || (Cz.mesh[ln.veh] = cruiseBoat(ln.veh))).visible = true; cruiseModel(ln.veh); Cz.on = true;
   cam.az = Cz.hc + PI + Cz.caz; cam.dist = Cz.spec.camD * .8; cam.pol = 80 * RAD; Cz.t0 = ST.t;   /* (close on the boat: the view draws back from it over the first seconds) */ cam.tx = Cz.x; cam.tz = Cz.z; cam.ty = Cz.spec.tgt; cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0;
   document.body.classList.remove('menu', 'tp'); document.body.classList.add('cruising'); document.getElementById('rideTag').textContent = Cz.spec.tag; document.querySelector('#rideSpd small').textContent = 'knots'; document.querySelector('#tramS span').textContent = 'From ' + ln.stops[si][2];
-  ctlHint.first = false; if (!helpFirst('cruise')) ctlHint.show(COARSE ? ['Boost: full speed', 'Drag to look round', 'Pinch to zoom'] : ['Boost or Space: full speed', 'Drag to look round', 'Scroll to zoom'], 10000); cruiseStep(0); placeCamera(0);
+  ctlHint.first = false; if (!helpFirst('cruise')) ctlHint.show(['The handle sets the speed', 'Tap a place on the course to jump there', 'Drag to look round', COARSE ? 'Pinch to zoom' : 'Scroll to zoom'], 10000); cruiseStep(0); placeCamera(0);
 }
 function cruiseExit() {
   const Cz = CRUISE; if (!Cz.on) return; Cz.on = false; Cz.ptr.clear(); cruiseBoost(false); for (const k in Cz.mesh) Cz.mesh[k].visible = false; document.body.classList.remove('cruising'); document.querySelector('#rideSpd small').textContent = 'km/h'; ctlHint.hide();
@@ -6841,7 +6972,7 @@ function cruisePointer(e) {
 }
 const _cm1 = new THREE.Matrix4(), _cm2 = new THREE.Matrix4();
 function cruiseStep(dt) {
-  const Cz = CRUISE, S = Cz.spec, P = Cz.path, fast = Cz.boost || keys.ArrowUp || keys.KeyW, vt = Math.min(fast ? S.top : S.cruise, Math.max(8, P.vmax[Math.floor(Cz.s / P.st) % P.n]));   /* (it slows for the course's closer turns) */
+  const Cz = CRUISE, S = Cz.spec, P = Cz.path, g = Cz.gear ?? 2, fast = g === 3 || keys.ArrowUp || keys.KeyW, vt = g === 0 && !fast ? 0 : Math.min(fast ? S.top : g === 1 ? S.cruise * .4 : S.cruise, Math.max(8, P.vmax[Math.floor(Cz.s / P.st) % P.n]));   /* (it slows for the course's closer turns) */
   Cz.v += clamp(vt - Cz.v, -4 * dt, (fast ? S.acc : 2) * dt); Cz.s = (((Cz.s + Cz.v * dt * Cz.dir) % P.L) + P.L) % P.L;
   /* where it is, and where it heads: read a little way on (more the faster it goes), so the course's corners come as slow turns */
   const q = cruiseAt(Cz.s), a = cruiseAt(Cz.s + Math.max(30, Cz.v * 1.1) * Cz.dir), dh = wrapA(Math.atan2(a[1] - q[1], a[0] - q[0]) - Cz.h), k = dt ? 1 - Math.exp(-dt * 1.6) : 1; Cz.h += dh * k; Cz.turn = lerp(Cz.turn, dh, dt ? 1 - Math.exp(-dt * 2) : 1); Cz.x = q[0]; Cz.z = q[1];
@@ -6852,7 +6983,7 @@ function cruiseStep(dt) {
   { const w = 1.9, sdt = Math.min(dt, .05); Cz.azV += (wrapA(Cz.h - Cz.hc) * w * w - 2 * w * Cz.azV) * sdt; Cz.hc += Cz.azV * sdt; }
   const e3 = dt ? 1 - Math.exp(-dt * 2.2) : 1; cam.az = Cz.hc + PI + Cz.caz; cam.pol = lerp(cam.pol, Cz.cpol, dt ? 1 - Math.exp(-dt * 12) : 1); cam.tx = Cz.x + Math.cos(Cz.h) * S.len * .15; cam.tz = Cz.z + Math.sin(Cz.h) * S.len * .15; cam.ty = S.tgt;
   cam.dist = lerp(cam.dist, (S.camD + Cz.v * .5) * Cz.zf, dt ? 1 - Math.exp(-dt * (ST.t - Cz.t0 < 7 && !Cz.ptr.size ? .55 : 4)) : 0); cam.fov = lerp(cam.fov, 50 + u * 12, e3); cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0;
-  if ((Cz.hudT += dt) > .25) { Cz.hudT = 0; cruiseHud(); } if (dt && (Cz.mm ^= 1)) cruiseMini();
+  if ((Cz.hudT += dt) > .25) { Cz.hudT = 0; cruiseHud(); stripDraw(); } if (dt && (Cz.mm ^= 1)) cruiseMini();
 }
 function cruiseHud() {
   const Cz = CRUISE, P = Cz.path, S = P.sights; let best = null, bd = 1e9; for (const q of S) { const d = (((q[3] - Cz.s) * Cz.dir) % P.L + P.L) % P.L; if (d < bd) { bd = d; best = q; } }
@@ -6966,15 +7097,19 @@ function musicBar(M, t) {
   M.t = t + 4 * b; M.bar++;
 }
 /* ---------- the songs ----------
-   Five recordings (AAC, 3 to 5 MB each; nothing is fetched until the music is on), played one after another, round and round; a visit opens with the song
-   after the one the last visit opened with (`hk-song`). Each is fetched whole and handed to the player from memory: an iPhone plays a recording straight
+   Five recordings (AAC, 3 to 5 MB each; nothing is fetched until the music is on), played one after another in no fixed order: all five in a shuffled
+   round, then a new round, and never the same song twice running (nor, to open a visit, the song the last visit heard last: `hk-song`). Each is fetched whole and handed to the player from memory: an iPhone plays a recording straight
    from a server only if the server can send it in parts, and this site's does not. While one plays the next is fetched, so that it follows at once. If no
    song can be fetched (two failures running) the page's own piece above plays instead. `M.mode`: 'song' or 'old' (the page's own piece); `M.si`: the song
-   whose turn it is; `M.cur`: the song the player holds */
+   whose turn it is; `M.cur`: the song the player holds; `M.q`: the songs to come, in order */
 const M_SONGS = [{ name: '老友飲杯茶先啦', lang: 'zh-HK', file: 'lo-yau-yam-bui-cha.m4a' }, { name: 'Harbor of a Million Tides', lang: 'en', file: 'harbor-of-a-million-tides.m4a' }, { name: '預你一個位', lang: 'zh-HK', file: 'yu-nei-yat-go-wai.m4a' },
   { name: 'Harbour Lights', lang: 'en', file: 'harbour-lights.m4a' }, { name: 'Neon Memories', lang: 'en', file: 'neon-memories.m4a' }];
 const M_SVOL = .6;   /* (how loud a recording is played) */
 const mSongURL = f => (/\/$|\.html?$/.test(location.pathname) ? new URL('music/' + f, location.href) : new URL('/hk/music/' + f, location.href)).href;
+/* the songs to come: `M.q` always holds at least the next one. A round is the five in shuffled order; the next round does not begin with the song just heard */
+function mQueue(M, last) { const n = M_SONGS.length, q = M.q || (M.q = []); while (q.length < 2) { const o = M_SONGS.map((s, i) => i); for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)), t = o[i]; o[i] = o[j]; o[j] = t; }
+    const prev = q.length ? q[q.length - 1] : last; if (n > 1 && o[0] === prev) { o[0] = o[1]; o[1] = prev; } q.push(...o); } return q; }
+const mTake = M => { const i = mQueue(M, M.si).shift(); mQueue(M, i); return i; };
 /* (the row in More: the song's name, dim until it is playing) */
 function mShow(M) { const r = document.getElementById('mNow'), s = M_SONGS[M.si]; r.hidden = !(M.on && M.el && M.mode !== 'old'); if (!s) return; const nm = document.getElementById('mName'); nm.textContent = s.name; nm.lang = s.lang; nm.classList.toggle('nx', !(M.cur === M.si && !M.el.paused));
   try { if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: s.name }); } catch (e) { /* not on this browser */ } }
@@ -6985,28 +7120,28 @@ function mHush() { const n = 2400, b = new Uint8Array(44 + n * 2), d = new DataV
 /* (start, or go on with, the song the player holds: not while the music is off or the page hidden) */
 function mGo(M) { const el = M.el; if (!M.on || document.hidden || M.cur !== M.si) return; try { const p = el.play(); if (p && p.catch) p.catch(e => { if (e && (e.name === 'NotAllowedError' || e.name === 'AbortError')) return; mSongFail(M); }); } catch (e) { mSongFail(M); } }
 /* song i's turn: fetched if it is not here yet, then played from its beginning; the one after it is fetched meanwhile, and those further off are let go */
-function mPlay(M, i) { const el = M.el, c = M.ctx, s = M_SONGS[i], n = M_SONGS.length, k = M.lk = (M.lk || 0) + 1; clearTimeout(M.goT); M.goT = 0; M.si = i; try { if (M.cur != null) el.pause(); } catch (e) { /* nothing playing */ } mShow(M);
-  mFetch(s).then(() => { if (k !== M.lk || M.mode !== 'song') return; const nx = (i + 1) % n;
+function mPlay(M, i) { const el = M.el, c = M.ctx, s = M_SONGS[i], k = M.lk = (M.lk || 0) + 1; clearTimeout(M.goT); M.goT = 0; M.si = i; try { if (M.cur != null) el.pause(); } catch (e) { /* nothing playing */ } mShow(M);
+  mFetch(s).then(() => { if (k !== M.lk || M.mode !== 'song') return; const nx = mQueue(M, i)[0];
     M_SONGS.forEach((o, j) => { if (j !== i && j !== nx && o.url) { URL.revokeObjectURL(o.url); o.url = o.p = null; } });
     if (M.cur !== i) { el.src = s.url; el.load(); M.cur = i; } else try { el.currentTime = 0; } catch (e) { /* not seekable */ }
     const g = M.n.sg.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(M_SVOL, c.currentTime);
-    try { localStorage.setItem('hk-song', String(nx)); } catch (e) { /* storage blocked */ }
+    try { localStorage.setItem('hk-song', String(i)); } catch (e) { /* storage blocked */ }
     mGo(M); mShow(M); if (nx !== i) mFetch(M_SONGS[nx]).catch(() => { /* tried again when its turn comes */ }); }, () => { if (k === M.lk) mSongFail(M); }); }
 /* (a song that cannot be fetched or played: the next is tried; after two failures running, the page's own piece) */
 function mSongFail(M) { if (M.mode !== 'song' || !M.el) return; const c = M.ctx; M.fail = (M.fail || 0) + 1;
   if (M.fail >= 2) { M.mode = 'old'; M.lk++; clearTimeout(M.goT); M.goT = 0; M.bar = 0; M.t = c.currentTime + .1; try { M.el.pause(); } catch (e) { /* nothing playing */ } mShow(M); return; }
-  mPlay(M, (M.si + 1) % M_SONGS.length); }
-/* (the Next button: the song fades out and the one after it begins) */
-function mNext(M) { const c = M.ctx; if (!c || !M.el || M.mode !== 'song') return; const nx = (M.si + 1) % M_SONGS.length, now = c.currentTime, g = M.n.sg.gain; g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + .35);
+  mPlay(M, mTake(M)); }
+/* (the Next button: the song fades out and another begins) */
+function mNext(M) { const c = M.ctx; if (!c || !M.el || M.mode !== 'song') return; const nx = mTake(M), now = c.currentTime, g = M.n.sg.gain; g.cancelScheduledValues(now); g.setValueAtTime(g.value, now); g.linearRampToValueAtTime(0, now + .35);
   M.lk++; clearTimeout(M.goT); M.si = nx; mShow(M); M.goT = setTimeout(() => mPlay(M, nx), 380); }
 function mSongs(M) { const c = M.ctx, n = M.n; M.mode = 'old';
   try { const el = new Audio(); el.preload = 'auto'; el.setAttribute('playsinline', ''); n.sg = c.createGain(); n.sg.gain.value = 0; n.sout = c.createGain(); n.sout.gain.value = 0; c.createMediaElementSource(el).connect(n.sg); n.sg.connect(n.sout); n.sout.connect(c.destination); M.el = el;
     /* (a song has ended: a short pause, then the next) */
-    el.addEventListener('ended', () => { mShow(M); if (M.mode === 'song' && M.cur === M.si && !M.goT) M.goT = setTimeout(() => mPlay(M, (M.si + 1) % M_SONGS.length), 900); });
+    el.addEventListener('ended', () => { mShow(M); if (M.mode === 'song' && M.cur === M.si && !M.goT) M.goT = setTimeout(() => mPlay(M, mTake(M)), 900); });
     el.addEventListener('error', () => { if (M.cur === M.si) mSongFail(M); }); el.addEventListener('playing', () => { if (M.cur === M.si) M.fail = 0; mShow(M); }); el.addEventListener('pause', () => mShow(M));
-    let i = 0; try { i = (+localStorage.getItem('hk-song') || 0) % M_SONGS.length; } catch (e) { /* storage blocked */ }
+    let last = -1; try { const v = localStorage.getItem('hk-song'); if (v !== null) last = +v; } catch (e) { /* storage blocked */ } M.si = last;
     M.mode = 'song'; el.src = mHush(); try { const p = el.play(); if (p && p.catch) p.catch(() => { /* the next touch starts the song */ }); } catch (e) { /* no sound */ }
-    mPlay(M, i); } catch (e) { M.mode = 'old'; M.el = null; } }
+    mPlay(M, mTake(M)); } catch (e) { M.mode = 'old'; M.el = null; } }
 function musicTick() { const M = MUSIC, c = M.ctx; if (!c || c.state !== 'running') return; M.pulse = lerp(M.pulse, DRIVE.on && !DRIVE.garage ? 1 : 0, .5); if (M.mode !== 'old') return; if (M.t < c.currentTime) M.t = c.currentTime + .1; while (M.t < c.currentTime + 1.2) musicBar(M, M.t); }
 function musicStart() { const M = MUSIC; if (!M.on) return; try { if (!M.ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; musicBuild(M, new AC()); M.t = M.ctx.currentTime + .15; mSongs(M); M.tm = setInterval(musicTick, 250); }
     const c = M.ctx; if (c.state !== 'running') c.resume(); for (const [n, v] of [[M.n.out, M.vol], [M.n.sout, 1]]) if (n) { const g = n.gain; g.cancelScheduledValues(c.currentTime); g.setValueAtTime(g.value, c.currentTime); g.linearRampToValueAtTime(v, c.currentTime + (n === M.n.out ? 3 : .8)); }
@@ -7015,11 +7150,14 @@ function musicStop() { const M = MUSIC, c = M.ctx; if (!c) return; try { for (co
     setTimeout(() => { if (!M.on || document.hidden) { c.suspend(); if (M.el && M.mode === 'song' && M.cur === M.si) M.el.pause(); } }, 750); mShow(M); } catch (e) { /* no sound */ } }
 function initMusic() {
   const M = MUSIC, b = document.getElementById('bMusic'); try { M.on = localStorage.getItem('hk-music') === '1'; } catch (e) { /* storage blocked */ }
-  const show = () => { b.classList.toggle('on', M.on); b.setAttribute('aria-pressed', M.on ? 'true' : 'false'); b.textContent = M.on ? 'Music on' : 'Music off'; mShow(M); }; show();
-  b.onclick = () => { M.on = !M.on; try { localStorage.setItem('hk-music', M.on ? '1' : '0'); } catch (e) { /* storage blocked */ } show(); M.on ? musicStart() : musicStop(); show(); };
+  const tog = [...document.querySelectorAll('.mus')];   /* (the same switch on the main screen and in Drive) */
+  const show = () => { for (const x of [b, ...tog]) { x.classList.toggle('on', M.on); x.setAttribute('aria-pressed', M.on ? 'true' : 'false'); } b.textContent = M.on ? 'Music on' : 'Music off'; mShow(M); }; show();
+  for (const x of tog) x.onclick = e => { e.stopPropagation(); b.onclick(); };
+  /* (music left on by the last visit is silent until the first touch. If that touch is on a music button, it starts the music: it does not put it off) */
+  b.onclick = () => { if (M.on && performance.now() - (M.kick || -1e9) < 700) return; M.on = !M.on; try { localStorage.setItem('hk-music', M.on ? '1' : '0'); } catch (e) { /* storage blocked */ } show(); M.on ? musicStart() : musicStop(); show(); };
   document.getElementById('bNext').onclick = () => mNext(M);
   /* (a phone's Safari lets sound begin when a finger is lifted, on a click or a key, not when the finger goes down; the same touches start it again after a call has stopped it) */
-  const touch = () => { if (M.on && !document.hidden && (!M.ctx || M.ctx.state !== 'running' || (M.mode === 'song' && M.el && M.cur === M.si && M.el.paused && !M.el.ended))) musicStart(); }; for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, touch, true);
+  const touch = () => { if (M.on && !document.hidden && (!M.ctx || M.ctx.state !== 'running' || (M.mode === 'song' && M.el && M.cur === M.si && M.el.paused && !M.el.ended))) { if (!M.ctx || M.ctx.state !== 'running') M.kick = performance.now(); musicStart(); } }; for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, touch, true);
   document.addEventListener('visibilitychange', () => { if (!M.ctx) return; if (document.hidden) musicStop(); else if (M.on) musicStart(); });
 }
 /* (for a check from outside: the piece written into a buffer from bar `bar0` on, not played, all of it or `only` one instrument (`nbars`: that many bars and no more, at full loudness from the start, so that a long stretch can be made in pieces and joined), and what it measures: how loud each second is, and the loudest sample) */
@@ -7198,7 +7336,7 @@ async function boot() {
   initClock(); initPlaces();
   document.getElementById('bTour').onclick = () => { if (TOUR.on) { stopTour(); cam.fly = null; cam.tour = null; } else { plClose(); pinClear(); if (FOCUS.label) exitFocus(); startTour(); } };
   document.getElementById('tourS').onclick = e => { e.stopPropagation(); stopTour(); cam.fly = null; cam.tour = null; };
-  initRide(); initHelp(); initMusic(); initSfx(); document.getElementById('cBoost').onclick = e => { e.stopPropagation(); if (CRUISE.on) cruiseBoost(); else if (DRIVE.bus) busBoost(); }; document.getElementById('tramOff').onclick = e => { e.stopPropagation(); if (CRUISE.on) cruiseExit(); else exitDrive(); }; document.getElementById('rideStopB').onclick = e => { e.stopPropagation(); busStopBtn(); };
+  initRide(); initHelp(); initMusic(); initSfx(); initHandle(); document.getElementById('tramOff').onclick = e => { e.stopPropagation(); if (CRUISE.on) cruiseExit(); else exitDrive(); }; document.getElementById('rideStopB').onclick = e => { e.stopPropagation(); busStopBtn(); };
   for (const t of ['pointerdown', 'pointerup', 'touchstart', 'mousedown', 'click']) document.getElementById('tramS').addEventListener(t, e => e.stopPropagation(), { passive: true });
   document.getElementById('bLabels').onclick = e => { LABELS.on = !LABELS.on; e.currentTarget.classList.toggle('on', LABELS.on); };
   document.getElementById('bMore').onclick = () => document.body.classList.toggle('menu');
