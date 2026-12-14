@@ -29,3 +29,10 @@ dist-ssr
 !.dev.vars.example
 .env*
 !.env.example
+
+# Nicety's pages are written at each build by nicety/build.mjs (privacy and support are kept by hand)
+public/nicety/**/index.html
+!public/nicety/privacy/index.html
+!public/nicety/support/index.html
+public/nicety/sitemap.xml
+public/nicety/.generated.json

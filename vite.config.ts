@@ -1,41 +1,23 @@
-import { mkdir, rm, writeFile } from 'node:fs/promises'
-import { resolve } from 'node:path'
+import { execFileSync } from 'node:child_process'
 import { defineConfig, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 
 import { cloudflare } from "@cloudflare/vite-plugin";
 
-function sitesWorker(): Plugin {
+// The farm is the Vite app. Nicety's pages are written into public/nicety by nicety/build.mjs before anything is
+// built or served, so they are there however the build is started; worker/index.js answers the addresses no file does.
+let written = false
+function nicetyPages(): Plugin {
   return {
-    name: 'butterfly-farm-sites-worker',
-    apply: 'build',
-    async buildStart() {
-      await rm(resolve('dist'), { recursive: true, force: true })
-    },
-    async closeBundle() {
-      const serverDir = resolve('dist/server')
-      await mkdir(serverDir, { recursive: true })
-      await writeFile(
-        resolve(serverDir, 'index.js'),
-        `export default {
-  async fetch(request, env) {
-    const response = await env.ASSETS.fetch(request)
-    if (response.status !== 404) return response
-
-    const url = new URL(request.url)
-    url.pathname = '/index.html'
-    return env.ASSETS.fetch(new Request(url, request))
-  },
-}
-`,
-      )
+    name: 'nicety-pages',
+    config() {
+      if (written) return
+      written = true
+      execFileSync(process.execPath, ['nicety/build.mjs'], { stdio: 'inherit' })
     },
   }
 }
 
 export default defineConfig({
-  plugins: [react(), sitesWorker(), cloudflare()],
-  build: {
-    outDir: 'dist/client',
-  },
+  plugins: [nicetyPages(), react(), cloudflare()],
 })

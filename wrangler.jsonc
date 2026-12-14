@@ -1,12 +1,15 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "butterfly-landing",
+  "main": "worker/index.js",
   "compatibility_date": "2026-07-26",
   "observability": {
     "enabled": true
   },
+  // Files are served first; worker/index.js answers only what no file does (it serves the farm for an unknown
+  // address, as "single-page-application" did, but never for /.well-known/ or under /nicety/).
   "assets": {
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS"
   },
   "compatibility_flags": [
     "nodejs_compat"

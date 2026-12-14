@@ -1,3 +1,10 @@
+/* The typefaces are served from this site (no request leaves it). */
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader-N16-400.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader-N16-400i.woff2) format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: Newsreader; src: url(fonts/Newsreader-N16-560.woff2) format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Nicety Sans'; src: url(fonts/NicetySans-400.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Nicety Sans'; src: url(fonts/NicetySans-600.woff2) format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+
 /* Nicety's pages on butterfly.farm: the app's own paper, ink and type */
 
 :root {
@@ -71,7 +78,7 @@ a:focus-visible {
   align-items: baseline;
   gap: 1rem;
   padding-block: 1.4rem 0;
-  font: 500 0.82rem/1.3 'DM Sans', system-ui, sans-serif;
+  font: 500 0.82rem/1.3 'Nicety Sans', system-ui, sans-serif;
   letter-spacing: 0.02em;
 }
 .top a {
@@ -126,7 +133,7 @@ strong {
   margin-bottom: 1.6rem;
 }
 .dated {
-  font: 400 0.9rem/1.4 'DM Sans', system-ui, sans-serif;
+  font: 400 0.9rem/1.4 'Nicety Sans', system-ui, sans-serif;
   color: var(--soft);
   margin-bottom: 2rem;
 }
@@ -157,7 +164,7 @@ strong {
 }
 .hero .store {
   margin: 0.2rem 0 0;
-  font: 400 0.95rem/1.4 'DM Sans', system-ui, sans-serif;
+  font: 400 0.95rem/1.4 'Nicety Sans', system-ui, sans-serif;
   color: var(--soft);
 }
 @media (max-width: 30rem) {
@@ -180,7 +187,7 @@ strong {
   padding: 0.6rem 1rem;
   border: 1px solid var(--rule);
   border-radius: 1.4rem;
-  font: 500 0.92rem/1.3 'DM Sans', system-ui, sans-serif;
+  font: 500 0.92rem/1.3 'Nicety Sans', system-ui, sans-serif;
   color: var(--ink);
 }
 .soon::before {
@@ -219,7 +226,7 @@ strong {
   box-shadow: 0 10px 30px rgba(29, 43, 41, 0.12);
 }
 .shots figcaption {
-  font: 400 0.85rem/1.4 'DM Sans', system-ui, sans-serif;
+  font: 400 0.85rem/1.4 'Nicety Sans', system-ui, sans-serif;
   color: var(--soft);
   margin-top: 0.6rem;
   text-align: center;
@@ -258,7 +265,7 @@ strong {
   margin-top: 4rem;
   padding-block: 1.6rem 2.4rem;
   border-top: 1px solid var(--rule);
-  font: 400 0.88rem/1.6 'DM Sans', system-ui, sans-serif;
+  font: 400 0.88rem/1.6 'Nicety Sans', system-ui, sans-serif;
   color: var(--soft);
 }
 .foot nav {
