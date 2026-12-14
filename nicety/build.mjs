@@ -19,7 +19,7 @@ const SITE = 'https://butterfly.farm'
  *  the link stands), which count installs from the site and track nobody on it. */
 const STORE = { url: null, pt: null }
 /** Names under /nicety/ that are not Books. */
-const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words']
+const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words']
 /** The Books shown in hand at the top of the shelf, where they are published. */
 
 const json = async (path) => JSON.parse(await readFile(join(DATA, path), 'utf8'))
@@ -133,14 +133,18 @@ function hallLook(dark, cover) {
 function worldStyle(id) {
   const cover = colors[id] ?? '#84590F'
   const light = { ...bookLook(false, cover), ...hallLook(false, cover) }, dark = { ...bookLook(true, cover), ...hallLook(true, cover) }
-  // The lamp's light on the cloth (books.css draws it): how far it is lit near the lamp and dimmed far from it. Each
-  // only ever helps the cloth's lettering: cloth with dark words is lit, cloth with light words is dimmed.
-  Object.assign(light, light.on === WALNUT ? { lit: 0.24, dimmed: 0 } : { lit: 0, dimmed: 0.22 })
-  Object.assign(dark, { lit: 0.05, dimmed: 0.32 })
-  for (const [name, l] of [['light', light], ['dark', dark]]) {
-    for (const k of ['on', 'onsoft']) for (const c of [mix(l.hall, '#FFFFFF', l.lit), mix(l.hall, '#000000', l.dimmed)]) if (contrast(l[k], c) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], c).toFixed(2)} on its cloth in the lamp's light`)
+  // The lamp's light on the cloth (books.css draws it): how far the cloth is lit near the lamp and dimmed far from it.
+  // One of the two helps the cloth's lettering and the other costs it: the one that costs is held to what the
+  // lettering can bear, and the softer lettering is taken nearer the full where it must be.
+  for (const [name, l, night] of [['light', light, false], ['dark', dark, true]]) {
+    const pale = l.on === WALNUT // dark words on a pale cloth: light helps, shade costs
+    let lit = pale ? 0.32 : night ? 0.07 : 0.1, dimmed = pale ? 0.14 : night ? 0.4 : 0.28, soft = 0.18
+    const reads = (c) => contrast(c, mix(l.hall, '#FFFFFF', lit)) >= 4.5 && contrast(c, mix(l.hall, '#000000', dimmed)) >= 4.5
+    while (!reads(l.on) && (pale ? dimmed : lit) > 0) { if (pale) dimmed = Math.max(0, dimmed - 0.02); else lit = Math.max(0, lit - 0.02) }
+    while (soft > 0 && !reads(mix(l.on, l.hall, soft))) soft = Math.max(0, soft - 0.03)
+    Object.assign(l, { onsoft: mix(l.on, l.hall, soft), lit: +lit.toFixed(2), dimmed: +dimmed.toFixed(2) })
     for (const k of ['ink', 'soft', 'faint', 'accent']) if (contrast(l[k], l.paper) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.paper).toFixed(2)} on its paper`)
-    for (const k of ['on', 'onsoft']) if (contrast(l[k], l.hall) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.hall).toFixed(2)} on its cloth`)
+    for (const k of ['on', 'onsoft']) for (const c of [l.hall, mix(l.hall, '#FFFFFF', l.lit), mix(l.hall, '#000000', l.dimmed)]) if (contrast(l[k], c) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], c).toFixed(2)} on its cloth in the lamp's light`)
   }
   return { light, dark, css: `<style>:root{${vars(light)}}@media (prefers-color-scheme:dark){:root{${vars(dark)}}}</style>` }
 }
@@ -804,6 +808,73 @@ for (const w of writers.values()) {
   }))
 }
 
+// ---- deleting an account (/nicety/delete-account/)
+// The one page that signs a reader in, and only so that they can delete their account: Google Play requires a way to
+// do it without the app. nicety/account.config.json holds the Firebase web config (public values), the function's
+// name and region, and `deployed`: whether the function is live. Until it is, the page is left out of the build,
+// unless asked for:
+//   NICETY_ACCOUNT=1 node nicety/build.mjs     the page with its real way to Firebase, to look at locally
+//   NICETY_REHEARSE=1 node nicety/build.mjs    the page with a stand-in that signs nobody in and deletes nothing
+const APPLE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>'
+const GOOGLE = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>'
+const account = JSON.parse(await readFile(join(HERE, 'account.config.json'), 'utf8'))
+function accountPage(backend) {
+  return `<article class="account" data-backend="${backend}" data-config="${esc(JSON.stringify({ firebase: account.firebase, deleteAccount: account.deleteAccount }))}">
+<h1>Delete your Nicety account</h1>
+<div class="account-about">
+<p>Deleting your account removes the notebook kept in it at once: your saved words, the words you marked as known, your quiz results, your places in the Books and your progress through the lessons.</p>
+<p>Google, which runs the sign-in, clears its own record of the account from its systems and backups within 180 days.</p>
+<p>A notebook that is on a phone stays on that phone until you remove it there or delete the app.</p>
+<p>Reading here and in the app needs no account.</p>
+</div>
+<div class="account-steps">
+<section data-step="start">
+<p>To delete your account, sign in with the Apple or Google account you use in the app.</p>
+<p><button type="button" class="pill" data-go>Continue</button></p>
+<noscript><p>Signing in here needs JavaScript.</p></noscript>
+</section>
+<section data-step="choose" hidden>
+<h2 tabindex="-1">Sign in to the account you want to delete</h2>
+<p class="signin"><button type="button" data-with="apple">${APPLE}Sign in with Apple</button><button type="button" data-with="google">${GOOGLE}Sign in with Google</button></p>
+<p class="aside">Nothing is deleted until you confirm it.</p>
+</section>
+<section data-step="confirm" hidden>
+<h2 tabindex="-1">Delete this account?</h2>
+<p data-who></p>
+<p>Its notebook goes with it. This can’t be undone.</p>
+<p class="choice"><button type="button" class="pill danger" data-delete>Delete my account</button><button type="button" class="cancel" data-cancel>Cancel</button></p>
+</section>
+<section data-step="deleting" hidden>
+<h2 tabindex="-1">Your account is being deleted…</h2>
+</section>
+<section data-step="pending" hidden>
+<h2 tabindex="-1">Your account is being deleted.</h2>
+<p>It will be gone within a day.</p>
+<p><a href="/nicety/">Back to the Books</a></p>
+</section>
+<section data-step="done" hidden>
+<h2 tabindex="-1">Your account has been deleted.</h2>
+<p><a href="/nicety/">Back to the Books</a></p>
+</section>
+<p class="account-note" role="status" hidden></p>
+</div>
+</article>`
+}
+const accountFiles = []
+if (process.env.NICETY_REHEARSE === '1' || account.deployed || process.env.NICETY_ACCOUNT === '1') {
+  const rehearse = process.env.NICETY_REHEARSE === '1'
+  const name = rehearse ? 'delete-account-rehearsal.js' : 'delete-account-firebase.js'
+  const code = rehearse ? await readFile(join(HERE, 'account/rehearsal.js'), 'utf8')
+    : (await (await import('esbuild')).build({ entryPoints: [join(HERE, 'account/firebase.js')], bundle: true, format: 'esm', minify: true, target: 'es2020', legalComments: 'eof', write: false, logLevel: 'error' })).outputFiles[0].text
+  accountFiles.push([name, code])
+  add('/nicety/delete-account/', page({
+    path: '/nicety/delete-account/', kind: 'account', title: 'Delete your Nicety account', noindex: true,
+    description: 'Delete a Nicety account and the notebook kept in it.',
+    head: `<script src="/nicety/delete-account.js?v=${await assetHash('delete-account.js')}" defer></script>`,
+    main: accountPage(`/nicety/${name}?v=${createHash('sha1').update(code).digest('hex').slice(0, 8)}`),
+  }), false)
+}
+
 // take away what the last run wrote, then write
 const manifest = join(OUT, '.generated.json')
 if (existsSync(manifest)) for (const f of JSON.parse(await readFile(manifest, 'utf8'))) await rm(join(OUT, f), { force: true })
@@ -811,6 +882,7 @@ const written = []
 const put = async (rel, text) => { await mkdir(dirname(join(OUT, rel)), { recursive: true }); await writeFile(join(OUT, rel), text); written.push(rel) }
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
 for (const [rel, text] of fieldFiles()) await put(rel, text)
+for (const [rel, text] of accountFiles) await put(rel, text)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
   ...pages.filter((p) => p.listed).map((p) => p.path), '/nicety/privacy/', '/nicety/support/',
 ].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join('\n')}\n</urlset>\n`)
