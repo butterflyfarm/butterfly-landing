@@ -30,7 +30,7 @@ export function start(config) {
       } catch (e) {
         const reason = e.code === 'auth/popup-blocked' ? 'blocked'
           : ['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(e.code) ? 'closed' : 'failed'
-        throw Object.assign(new Error(e.code ?? String(e)), { reason })
+        throw Object.assign(new Error(e.code ?? String(e)), { reason, detail: e.message })
       }
     },
     /** Deletes the signed-in account: Nicety's callable function `deleteAccount`, which takes nothing from the web
@@ -47,7 +47,7 @@ export function start(config) {
         return data.status
       } catch (e) {
         if (e.code === 'functions/unauthenticated') await leave()
-        throw Object.assign(new Error(e.code ?? String(e)), { reason: e.code === 'functions/unauthenticated' ? 'expired' : 'failed' })
+        throw Object.assign(new Error(e.code ?? String(e)), { reason: e.code === 'functions/unauthenticated' ? 'expired' : 'failed', detail: e.message })
       }
     },
     leave,
