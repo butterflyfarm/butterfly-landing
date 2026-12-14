@@ -14,10 +14,11 @@ const DATA = join(HERE, 'data')
 const OUT = resolve(HERE, '../public/nicety')
 const SITE = 'https://butterfly.farm'
 
-/** The App Store. Until the app is there, `url` is null and every invitation says it is coming and opens /nicety/app/.
- *  Once it is: the store address, and App Store Connect's campaign values (`pt` the provider, `ct` named by the place
- *  the link stands), which count installs from the site and track nobody on it. */
-const STORE = { url: null, pt: null }
+/** The app's two stores: the App Store (iPhone) and Google Play (Android). Until the app is in a store, its address
+ *  here is null; with neither, every invitation says the app is coming and opens /nicety/app/.
+ *  `url`: the App Store address, with App Store Connect's campaign values (`pt` the provider, `ct` named by the place
+ *  the link stands), which count installs from the site and track nobody on it. `play`: the Google Play address. */
+const STORE = { url: null, pt: null, play: null }
 /** Names under /nicety/ that are not Books. */
 const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words']
 /** The Books shown in hand at the top of the shelf, where they are published. */
@@ -142,7 +143,13 @@ function worldStyle(id) {
     const reads = (c) => contrast(c, mix(l.hall, '#FFFFFF', lit)) >= 4.5 && contrast(c, mix(l.hall, '#000000', dimmed)) >= 4.5
     while (!reads(l.on) && (pale ? dimmed : lit) > 0) { if (pale) dimmed = Math.max(0, dimmed - 0.02); else lit = Math.max(0, lit - 0.02) }
     while (soft > 0 && !reads(mix(l.on, l.hall, soft))) soft = Math.max(0, soft - 0.03)
-    Object.assign(l, { onsoft: mix(l.on, l.hall, soft), lit: +lit.toFixed(2), dimmed: +dimmed.toFixed(2) })
+    // over a passage the cloth thins out behind the first lines: `tail` is how much of it may still be there where
+    // the passage begins, with everything written on the paper still reading
+    const cloths = [l.hall, mix(l.hall, '#FFFFFF', lit), mix(l.hall, '#000000', dimmed)]
+    const under = (t) => cloths.every((c) => ['ink', 'soft', 'faint', 'accent'].every((k) => contrast(l[k], mix(l.paper, c, t)) >= 4.5))
+    let tail = 0.36
+    while (tail > 0 && !under(tail)) tail = Math.max(0, tail - 0.02)
+    Object.assign(l, { onsoft: mix(l.on, l.hall, soft), lit: +lit.toFixed(2), dimmed: +dimmed.toFixed(2), tail: +tail.toFixed(2) })
     for (const k of ['ink', 'soft', 'faint', 'accent']) if (contrast(l[k], l.paper) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.paper).toFixed(2)} on its paper`)
     for (const k of ['on', 'onsoft']) for (const c of [l.hall, mix(l.hall, '#FFFFFF', l.lit), mix(l.hall, '#000000', l.dimmed)]) if (contrast(l[k], c) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], c).toFixed(2)} on its cloth in the lamp's light`)
   }
@@ -163,11 +170,19 @@ const REVEAL = `<script>addEventListener('pagereveal',function(e){var f=window.n
 const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
 const FLOWER = '<span class="flower" aria-hidden="true">❦\uFE0E</span>'
 
-const storeHref = (ct) => STORE.url ? `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8` : '/nicety/app/'
+const LIVE = Boolean(STORE.url || STORE.play)
+const appleHref = (ct) => `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8`
+/** Where an invitation in a sentence leads: the one store there is, or the app's page, which has both. */
+const storeHref = (ct) => STORE.url && !STORE.play ? appleHref(ct) : STORE.play && !STORE.url ? STORE.play : '/nicety/app/'
+/** The way to the app from a panel: a link to each store it is in, or the word that it is coming. */
+const stores = (ct, cls = '') => LIVE
+  ? [STORE.url && `<a${cls} href="${appleHref(ct)}">${STORE.play ? 'App Store' : 'Get it on the App Store'}</a>`, STORE.play && `<a${cls} href="${STORE.play}">${STORE.url ? 'Google Play' : 'Get it on Google Play'}</a>`].filter(Boolean).join(' ')
+  : null
+const SOON = 'Coming soon for iPhone and Android'
 /** The words of an invitation: what it offers where the app can be had, and what it says until then. */
 // what the app has that this site does not, said the same way wherever the app is mentioned
 const ADDS = 'a hundred lessons, every word to browse by topic, a notebook for what you save, and quizzes'
-const invite = (ct, live, soon = live) => `<a href="${storeHref(ct)}">${STORE.url ? live : soon}</a>`
+const invite = (ct, live, soon = live) => `<a href="${storeHref(ct)}">${LIVE ? live : soon}</a>`
 
 const SHAPES = { covers: { w: 720, h: 900, widths: [360, 720] }, writers: { w: 400, h: 500, widths: [400] } }
 function picture(kind, id, { alt = '', sizes, eager = false, cls = '' }) {
@@ -217,7 +232,7 @@ ${REVEAL}
 <a class="skip" href="#main">Skip to the reading</a>
 <header class="top">
 <a class="wordmark" href="/nicety/" aria-label="Nicety: the shelf">nicety.</a>
-<nav aria-label="Nicety"><a href="/nicety/"${kind === 'shelf' ? ' aria-current="page"' : ''}>Books</a><a href="/nicety/app/"${kind === 'app' ? ' aria-current="page"' : ''}>The app</a></nav>
+<nav aria-label="Nicety"><a href="/nicety/"${kind === 'shelf' ? ' aria-current="page"' : ''}>Read online</a><a href="/nicety/app/"${kind === 'app' ? ' aria-current="page"' : ''}>The app</a></nav>
 </header>
 <main id="main">
 ${main}
@@ -225,7 +240,7 @@ ${main}
 <footer class="foot">
 ${FLOWER}
 <nav aria-label="More">
-<a href="/nicety/">Books</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a><a href="mailto:hello@butterfly.farm">hello@butterfly.farm</a>
+<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a><a href="mailto:hello@butterfly.farm">hello@butterfly.farm</a>
 </nav>
 <p>© 2026 <a href="/">Butterfly Farm Studio</a> Limited</p>
 </footer>
@@ -250,13 +265,18 @@ function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, 
   return b.published ? `<a class="bk" href="/nicety/${b.id}/">${cover}${cap}</a>` : `<div class="bk soon">${cover}${cap}</div>`
 }
 
-/** The line a Book is shown by on the shelf: Nicety's choice (`line` in shelf.json), quoted from one passage, whose
- *  taught word is marked where the line holds it. `band`: its rank among the strongest, for the bands. */
+/** The line a Book is shown by on the shelf: Nicety's choice (`line` in shelf.json), quoted from one passage, with
+ *  the word that passage teaches marked in it. The lines are there for their words, and Nicety chooses them so;
+ *  a Book whose line holds no taught word is one Nicety has let stand (the build names it), and it is kept out of
+ *  the bands. `band`: its rank among the strongest, for the bands. */
 function lineOf(s) {
   const b = s.published && s.line && books.get(s.id), p = b && b.passages.find((x) => x.code === s.line.code)
   if (!p) return null
   const lines = s.line.text.replace(/_([^_]+)_/g, '*$1*').trim().split(/\n+/)
-  return { code: p.code, band: s.line.band ?? null, html: lines.map((l) => rich(l.trim(), { forms: p.marked })).join(lines.length > 1 ? '<br>' : ' ') }
+  const html = lines.map((l) => rich(l.trim(), { forms: p.marked })).join(lines.length > 1 ? '<br>' : ' ')
+  const worded = html.includes('<mark>')
+  if (!worded) console.log(`Nicety: the shelf's line for ${s.id} holds no taught word.`)
+  return { code: p.code, band: worded ? s.line.band ?? null : null, worded, length: s.line.text.length, html }
 }
 const kOf = (id) => `k${shelf.books.findIndex((b) => b.id === id)}`
 
@@ -279,8 +299,10 @@ function hueOrder(list) {
   return [...list].sort((a, b) => { const x = key(a), y = key(b); return x[0] - y[0] || x[1] - y[1] })
 }
 /** A Book's spine: its cloth, its title down the back, and a height of its own. */
+/** A Book's title as its spine carries it. */
+const spineTitle = (b) => b.title.replace(/\s*[,;:(].*$/, '')
 function spine(b, rank) {
-  const short = b.title.replace(/\s*[,;:(].*$/, ''), hash = [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7)
+  const short = spineTitle(b), hash = [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7)
   const tall = 86 + hash % 15
   const inner = `<span class="st${short.length > 24 ? ' long' : ''}" aria-hidden="true">${esc(short)}</span><span class="sr">${esc(b.title)}, by ${esc(b.writer)}${b.published ? '' : ' (not yet here)'}</span>`
     + (b.published ? `<span class="face" hidden><img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></span>` : '')
@@ -300,7 +322,8 @@ const shelves = (() => {
   // a band after every second shelf: the strongest line not yet used from a Book on one of the two shelves above
   // it, else the strongest left
   const bands = new Map(), taken = new Set()
-  const strong = shelf.books.filter((b) => lines.get(b.id)?.band).sort((a, b) => lines.get(a.id).band - lines.get(b.id).band)
+  // the strongest first, as Nicety ranks them; then the rest, the shortest first
+  const strong = shelf.books.filter((b) => lines.get(b.id)?.worded).sort((a, b) => (lines.get(a.id).band ?? 99) - (lines.get(b.id).band ?? 99) || lines.get(a.id).length - lines.get(b.id).length)
   rows.forEach((r, i) => {
     if (i % 2 === 0) return
     const near = new Set([...rows[i - 1].books, ...r.books].map((b) => b.id))
@@ -337,7 +360,7 @@ ${allPublished ? '' : `<p class="shelf-note">Open to read now: ${list(open)}. Th
 ${rows.map((r) => `<section class="mood" aria-labelledby="m-${r.id}">
 <div class="mood-head"><h2 id="m-${r.id}">${esc(r.title)}</h2><p>${r.books.length} ${r.books.length === 1 ? 'Book' : 'Books'}</p></div>
 <ul class="row">
-${r.books.map((b) => `<li>${standing(b, { sizes: '(min-width: 40em) 11em, 38vw', eager: eager-- > 0, bare: true })}</li>`).join('\n')}
+${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}">${standing(b, { sizes: '(min-width: 40em) 11em, 38vw', eager: eager-- > 0, bare: true })}</li>`).join('\n')}
 </ul>
 </section>${bands.has(r.id) ? `\n${band(bands.get(r.id))}` : ''}`).join('\n')}
 <section class="wall" aria-labelledby="wall-h">
@@ -352,9 +375,9 @@ ${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), wr
 <aside class="app-band" aria-labelledby="app-h">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="" loading="lazy" decoding="async">
 <div>
-<h2 id="app-h" class="label">Nicety for iPhone</h2>
+<h2 id="app-h" class="label">The Nicety app</h2>
 <p>The app adds ${ADDS}.</p>
-<p class="app-ways"><a class="pill" href="/nicety/app/">Try a lesson</a> ${STORE.url ? `<a href="${storeHref('shelf')}">Get it on the App Store</a>` : '<span>Coming soon to the App Store</span>'}</p>
+<p class="app-ways"><a class="pill" href="/nicety/app/">Try a lesson</a> ${stores('shelf') ?? `<span>${SOON}</span>`}</p>
 </div>
 </aside>`
 }
@@ -409,7 +432,7 @@ ${eachItsOwn || parts.length === 1 ? `<ol class="entries">${P.map(entry).join('\
 ${rows.length ? `<aside class="keep" aria-labelledby="keep-h">
 <h2 id="keep-h" class="label">The notebook</h2>
 <ul>${rows.map((p) => `<li><span class="kw">${esc(p.words[0].word)}</span><span class="km">${rich(p.words[0].meaning)}</span><span class="kq">${rich(p.opening.trim()).replace(/\n/g, '<br>')}</span></li>`).join('')}</ul>
-<p>${invite('book', 'Nicety for iPhone', 'Nicety for iPhone')} lets you save words like these and quiz yourself on them, and adds a hundred lessons and every word to browse by topic.${STORE.url ? '' : ' Coming soon.'}</p>
+<p>${invite('book', 'The Nicety app', 'The Nicety app')} lets you save words like these and quiz yourself on them, and adds a hundred lessons and every word to browse by topic.${LIVE ? '' : ' Coming soon for iPhone and Android.'}</p>
 </aside>` : ''}
 ${w ? `<section class="writer-note" aria-labelledby="writer-h">
 <a class="portrait-link" href="/nicety/writers/${w.id}/" tabindex="-1" aria-hidden="true">${portrait(w.id, w.name, { sizes: '9em' })}</a>
@@ -485,10 +508,10 @@ ${others.length ? `<h3 class="label also">Also in this passage</h3>\n${others.ma
 ${fine}
 </div>
 <nav class="onward" aria-label="This Book">
-${p.next ? `<a class="pill" rel="next" href="${at}${p.next}/">Next passage</a>` : `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon to iPhone')}</p></div>`}
+${p.next ? `<a class="pill" rel="next" href="${at}${p.next}/">Next passage</a>` : `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon for iPhone and Android')}</p></div>`}
 <p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a>${p.next ? '' : ` <span aria-hidden="true">·</span> <a href="/nicety/">The shelf</a>`}</p>
 </nav>
-${p.next ? `<p class="app-line">${invite('passage', 'Get Nicety for iPhone', 'Nicety for iPhone')}${STORE.url ? ' for lessons, a notebook and quizzes.' : ' adds lessons, a notebook and quizzes. Coming soon.'}</p>` : ''}
+${p.next ? `<p class="app-line">${invite('passage', 'Get the Nicety app', 'The Nicety app')}${LIVE ? ' for lessons, a notebook and quizzes.' : ' adds lessons, a notebook and quizzes. Coming soon for iPhone and Android.'}</p>` : ''}
 </article>`
 }
 
@@ -596,7 +619,7 @@ function appPage() {
   const or = `${list.slice(0, -1).join(', ')} or ${list.at(-1)}`
   const [bookLine, ...quoted] = note.body.split('\n')
   return `<article class="lesson">
-<h1 class="eyebrow">Nicety for iPhone</h1>
+<h1 class="eyebrow">Nicety for iPhone and Android</h1>
 <ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(6)}</ol>
 
 <section class="act a-ask" id="ask" aria-labelledby="ask-h">
@@ -676,10 +699,10 @@ ${fieldTopics(filed[0])}
 <div id="field-sheet" class="word-sheet" popover role="dialog" aria-label="A word"></div>
 </section>
 
-<section class="act a-end" aria-label="Nicety for iPhone">
+<section class="act a-end" aria-label="Nicety for iPhone and Android">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="The Nicety app icon: a small red leather book">
 <p class="name">Nicety</p>
-<p class="store">${STORE.url ? `<a class="pill" href="${storeHref('app')}">Get it on the App Store</a>` : 'Coming soon to the App Store'}</p>
+<p class="store">${stores('app', ' class="pill"') ?? SOON}</p>
 <p><a class="pill quiet" href="/nicety/">Read the Books</a></p>
 <p class="small">The quotations are in the public domain. The notes, covers and portraits are © 2026 Butterfly Farm Studio Limited.</p>
 </section>
@@ -703,7 +726,7 @@ const DUSK = '#17110D'
 
 const pages = [] // { path, html, listed }
 const add = (path, html, listed = true) => pages.push({ path, html, listed })
-const describe = 'Read a hundred classic Books through their most memorable passages and learn the words in them: what each means, and how close words differ. Free to read, from Nicety, the iPhone vocabulary app.'
+const describe = 'Read a hundred classic Books through their most memorable passages and learn the words in them: what each means, and how close words differ. Free to read, from Nicety, the vocabulary app for iPhone and Android.'
 
 add('/nicety/', page({
   path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(),
@@ -714,11 +737,11 @@ add('/nicety/gone/', page({
   main: shelfPage('That page is no longer here. These are the Books on the shelf.'), head: shelfCss(),
 }), false)
 add('/nicety/app/', page({
-  path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone',
-  description: 'Try Nicety here: tell two close words apart, read the passage, take the quiz. A free iPhone vocabulary app taught through a hundred classic Books.',
+  path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone and Android',
+  description: 'Try Nicety here: tell two close words apart, read the passage, take the quiz. A free vocabulary app for iPhone and Android, taught through a hundred classic Books.',
   main: appPage(),
   stage: DUSK, head: appCss() + ld({
-    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Nicety: Words & Nuance', operatingSystem: 'iOS',
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Nicety: Words & Nuance', operatingSystem: 'iOS, Android',
     applicationCategory: 'EducationalApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url: `${SITE}/nicety/app/`,
     author: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` },
   }),
