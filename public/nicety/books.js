@@ -35,14 +35,96 @@
     d.addEventListener('click', (e) => { if (!e.target.closest('.spines')) shut() })
     d.addEventListener('keydown', (e) => { if (e.key === 'Escape') shut() })
     addEventListener('pageshow', (e) => { if (e.persisted) shut() })
-    // with a mouse, a shelf too long for the screen is drawn along by its arrows
-    if (matchMedia('(hover: hover) and (pointer: fine)').matches) for (const m of d.querySelectorAll('.mood')) {
-      const row = m.querySelector('.row'); if (row.scrollWidth <= row.clientWidth + 4) continue
-      const box = d.createElement('div'); box.className = 'along'; box.setAttribute('aria-hidden', 'true')
-      const [back, on] = [['‹', -1], ['›', 1]].map(([t, way]) => { const b = d.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.textContent = t; b.addEventListener('click', () => row.scrollBy({ left: way * row.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })); return b })
-      const ends = () => { back.disabled = row.scrollLeft < 4; on.disabled = row.scrollLeft > row.scrollWidth - row.clientWidth - 4 }
-      row.addEventListener('scroll', ends, { passive: true }); ends()
-      box.append(back, on); m.querySelector('.mood-head').append(box)
+    // A shelf too long for the screen. Its Books stand spine out, and the ones in front of the reader are turned to
+    // face them; going along the shelf (a swipe, a drag, the arrows at its ends, the Tab key, a touch on a spine)
+    // turns the next ones out and the last ones back. The row's sideways scroll says how far along the reader is,
+    // and this sets each Book's place and turn from it. Where less motion is asked for, the shelf is a plain row.
+    const calm = matchMedia('(prefers-reduced-motion: reduce)'), mouse = matchMedia('(hover: hover) and (pointer: fine)').matches
+    for (const m of d.querySelectorAll('.mood')) {
+      const row = m.querySelector('.row'), head = m.querySelector('.mood-head'), items = [...row.children], n = items.length
+      const bks = items.map((li) => li.querySelector('.bk'))
+      const sps = items.map((li) => { const sp = d.createElement('span'), st = d.createElement('span'); sp.className = 'sp'; sp.setAttribute('aria-hidden', 'true'); st.className = 'st'; st.textContent = li.dataset.spine; sp.append(st); li.prepend(sp); return sp })
+      const was = items.map(() => ({}))
+      let S = null, rest = 0, held = false, drag = null
+      const measure = () => {
+        row.classList.add('turns')
+        const pad = parseFloat(getComputedStyle(head).paddingLeft), port = row.clientWidth, use = port - 2 * pad
+        const W = bks[0].offsetWidth, s = sps[0].offsetWidth, g = parseFloat(getComputedStyle(row).columnGap) || 0, sg = 2
+        const fits = Math.floor((use + g) / (W + g))
+        if (calm.matches || !W || n <= fits) {
+          S = null; row.classList.remove('turns')
+          for (const [i, li] of items.entries()) { li.style.transform = bks[i].style.transform = bks[i].style.filter = bks[i].style.opacity = ''; li.classList.remove('far'); was[i] = {} }
+          return
+        }
+        // as many covers as leave every other Book in sight as a spine; on a long shelf, as many as leave room for five
+        let k = 0
+        for (let c = fits; c >= 2 && !k; c--) if (c * (W + g) - g + (n - c) * (s + sg) + g / 2 <= use) k = c
+        if (!k) k = Math.max(Math.min(2, fits), Math.min(fits, Math.floor((use - 5 * (s + sg) + g) / (W + g))))
+        S = { W, g, s, sg, pad, port, k, last: n - k, step: W + g, room: use - (k * (W + g) - g) }
+        row.style.setProperty('--port', `${port}px`); row.style.setProperty('--track', `${port + S.last * S.step}px`)
+      }
+      const at = () => S ? Math.min(S.last, Math.max(0, row.scrollLeft / S.step)) : 0
+      const lay = () => {
+        if (!S) return
+        const { W, g, s, sg, pad, port, k, last, room } = S
+        // a scroll comes to rest a fraction of a pixel off: that near a Book, the shelf is at it
+        const here = at(), p = Math.abs(here - Math.round(here)) < 0.02 ? Math.round(here) : here, L = pad + room * p / last
+        let x = L - p * (s + sg)
+        for (let i = 0; i < n; i++) {
+          const off = i < p ? p - i : i > p + k - 1 ? i - (p + k - 1) : 0, t = off >= 1 ? 0 : 1 - off
+          const w = s + (W - s) * t, e = s + sg + (W + g - s - sg) * t, turn = Math.cos(t * Math.PI / 2), back = turn * s
+          const o = was[i], far = off > 4, li = `translate3d(${(x + (e - w) / 2).toFixed(1)}px,0,0)`
+          if (o.li !== li) items[i].style.transform = o.li = li
+          if (o.t !== t) {
+            o.t = t
+            sps[i].style.transform = `scaleX(${turn.toFixed(3)})`
+            bks[i].style.transform = `translate3d(${back.toFixed(1)}px,0,0) scaleX(${Math.max(0.0001, (w - back) / W).toFixed(4)})`
+            bks[i].style.filter = t > 0 && t < 1 ? `brightness(${(0.7 + 0.3 * t).toFixed(2)})` : ''
+            bks[i].style.opacity = t ? '' : 0 // a cover turned away casts nothing
+            sps[i].style.filter = t > 0 && t < 1 ? `brightness(${(0.72 + 0.28 * turn).toFixed(2)})` : ''
+          }
+          if (o.far !== far) items[i].classList.toggle('far', o.far = far)
+          x += e
+        }
+        // the ends are in shade where Books stand beyond them
+        const l = p * (s + sg) > L + 1 ? 1 : 0, r = (last - p) * (s + sg) > port - (L + k * (W + g) - g) + 1 ? 1 : 0
+        if (S.l !== l) row.style.setProperty('--more-l', S.l = l)
+        if (S.r !== r) row.style.setProperty('--more-r', S.r = r)
+      }
+      const go = (p) => row.scrollTo({ left: Math.min(S.last, Math.max(0, Math.round(p))) * S.step, behavior: calm.matches ? 'auto' : 'smooth' })
+      // let go between two Books, the shelf settles on the nearer
+      const settle = () => { clearTimeout(rest); rest = setTimeout(() => { if (!S || held) return; const to = Math.round(at()) * S.step; if (Math.abs(to - row.scrollLeft) > 1) row.scrollTo({ left: to, behavior: 'smooth' }) }, 140) }
+      let ends = () => {}
+      row.addEventListener('scroll', () => { lay(); settle(); ends() }, { passive: true })
+      row.addEventListener('touchstart', () => { held = true }, { passive: true })
+      for (const up of ['touchend', 'touchcancel']) row.addEventListener(up, () => { held = false; settle() }, { passive: true })
+      // a spine touched is turned out; a Book reached with the Tab key is turned out before it is opened
+      row.addEventListener('click', (e) => {
+        if (drag?.moved) { e.preventDefault(); drag = null; return }
+        const li = S && !e.target.closest('a') && e.target.closest('li'); if (li) go(items.indexOf(li) - Math.floor((S.k - 1) / 2))
+      })
+      row.addEventListener('focusin', (e) => { const i = S ? items.indexOf(e.target.closest('li')) : -1, p = at(); if (i >= 0 && (i < p - 0.01 || i > p + S.k - 0.99)) go(i < p ? i : i - S.k + 1) })
+      // with a mouse the shelf is drawn along by hand, or by a button at each end
+      if (mouse) {
+        row.addEventListener('dragstart', (e) => e.preventDefault())
+        row.addEventListener('pointerdown', (e) => { drag = S && e.pointerType === 'mouse' && e.button === 0 ? { x: e.clientX, left: row.scrollLeft, moved: false } : null })
+        row.addEventListener('pointermove', (e) => {
+          if (!drag || !(e.buttons & 1)) return
+          if (!drag.moved && Math.abs(e.clientX - drag.x) < 5) return
+          if (!drag.moved) { drag.moved = held = true; row.setPointerCapture(e.pointerId) }
+          row.scrollLeft = drag.left - (e.clientX - drag.x)
+        })
+        for (const up of ['pointerup', 'pointercancel']) row.addEventListener(up, () => { if (drag?.moved) { held = false; settle(); setTimeout(() => { drag = null }) } else drag = null })
+        const box = d.createElement('div'); box.className = 'along'; box.setAttribute('aria-hidden', 'true')
+        // one press brings on as many Books as the shelf shows whole
+        const turn = () => { const [a, b] = items, one = b.getBoundingClientRect().left - a.getBoundingClientRect().left, pad = parseFloat(getComputedStyle(row).paddingLeft); return one * Math.max(1, Math.floor((row.clientWidth - 2 * pad + one - a.offsetWidth + 1) / one)) }
+        const [back, on] = [['‹', -1], ['›', 1]].map(([t, way]) => { const b = d.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.textContent = t; b.addEventListener('click', () => S ? go(at() + way * S.k) : row.scrollBy({ left: way * turn(), behavior: calm.matches ? 'auto' : 'smooth' })); return b })
+        ends = () => { box.hidden = row.scrollWidth <= row.clientWidth + 4; back.disabled = row.scrollLeft < 4; on.disabled = row.scrollLeft > row.scrollWidth - row.clientWidth - 4 }
+        box.append(back, on); m.append(box)
+      }
+      const set = () => { const p = at(); measure(); if (S) row.scrollLeft = Math.round(p) * S.step; lay(); ends() }
+      new ResizeObserver(set).observe(m)
+      calm.addEventListener('change', set)
     }
   }
   // A question from a quiz, answered as the app answers it: the choices shuffled, the word that fits set in the

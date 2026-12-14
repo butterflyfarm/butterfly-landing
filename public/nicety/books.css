@@ -135,25 +135,57 @@ cite { font-style: italic; }
 .shelf-note { max-width: 44rem; margin: 1rem auto 0; padding: 0 var(--side); color: var(--soft); font-size: 1.0625rem; }
 
 /* a shelf for each subject: its Books stand on one ledge, and the row is drawn along sideways */
-.mood { margin-top: 2.25rem; }
+.mood { position: relative; margin-top: 2.25rem; --g: clamp(0.8rem, 2.6vw, 1.3rem); --w: clamp(8.25rem, 38vw, 11rem); --s: 1.9rem; }
 .mood-head, .wall-head { display: flex; align-items: baseline; gap: 0 0.8rem; max-width: 80rem; margin: 0 auto; padding: 0 var(--side); }
 .mood h2, .wall h2 { margin: 0; font: 400 clamp(1.875rem, 7vw, 2.5rem)/1.1 var(--poster); letter-spacing: -0.012em; }
 .mood-head p { margin: 0; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--faint); }
-.mood-head .along { display: flex; gap: 0.4rem; margin-left: auto; align-self: center; }
-.along button { -webkit-appearance: none; appearance: none; width: 2.5rem; height: 2.5rem; margin: 0; padding: 0; border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--soft); font: 400 1.25rem/1 var(--sans); cursor: pointer; }
-.along button:hover { border-color: var(--accent); color: var(--accent); }
-.along button:disabled { opacity: 0.35; cursor: default; }
+/* with a mouse, a shelf is drawn along by a round button at each end, there while the mouse is on the shelf */
+.along button {
+  -webkit-appearance: none; appearance: none; position: absolute; z-index: 4; bottom: calc(1.7rem + var(--w) * 0.625 - 1.375rem); width: 2.75rem; height: 2.75rem; margin: 0; padding: 0 0 0.15rem;
+  border: 0; border-radius: 50%; background: var(--paper); color: var(--ink); box-shadow: 0 0 0 1px var(--rule), 0 0.5rem 1.1rem -0.35rem rgb(var(--shade) / 0.7);
+  font: 400 1.375rem/1 var(--sans); cursor: pointer; opacity: 0; transition: opacity 0.2s;
+}
+.along button:first-child { left: max(0.6rem, calc(50% - 40rem + 0.6rem)); }
+.along button:last-child { right: max(0.6rem, calc(50% - 40rem + 0.6rem)); }
+.mood:hover .along button { opacity: 1; }
+.along button:hover { color: var(--accent); }
+.mood .along button:disabled { opacity: 0; pointer-events: none; }
+/* a shelf is as wide as the page and no wider: on a screen wider than the page it stops where the page does */
 .row {
-  --in: max(var(--side), calc(50vw - 40rem + var(--side)));
-  list-style: none; display: flex; gap: clamp(0.8rem, 2.6vw, 1.3rem); margin: 0; padding: 0.9rem var(--in) 1.7rem;
-  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-inline: var(--in); scrollbar-width: none;
+  list-style: none; display: flex; gap: var(--g); max-width: 80rem; margin: 0 auto; padding: 0.9rem var(--side) 1.7rem;
+  overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scroll-padding-inline: var(--side); scrollbar-width: none;
   background: var(--ledge) 0 calc(100% - 1rem) / 100% 0.7rem no-repeat, linear-gradient(rgb(var(--shade) / 0.32), rgb(var(--shade) / 0)) 0 100% / 100% 1rem no-repeat;
 }
 .row::-webkit-scrollbar { display: none; }
-.row li { flex: none; width: clamp(8.25rem, 38vw, 11rem); scroll-snap-align: start; }
+.row li { flex: none; width: var(--w); scroll-snap-align: start; }
 .row .bk { position: relative; padding: 0; }
 .row .stand { padding-top: 0.6rem; }
 .row .stand::after { display: none; }
+.sp { display: none; }
+/* A shelf too long for the screen, with the script (.turns): its Books stand spine out, and the ones in front of
+   the reader are turned to face them. The shelf's own sideways scroll is only how far along it the reader is: the
+   Books stay in place on the screen (sticky) and the script sets each one's place and turn from it. The ends of
+   the shelf are in shade where more Books stand beyond them. */
+.row.turns { display: grid; grid-template-columns: max-content; padding-inline: 0; border-inline: 0; scroll-snap-type: none; cursor: grab; }
+.row.turns::after { content: ""; grid-area: 1 / 1; width: var(--track); height: 1px; }
+.row.turns::before {
+  content: ""; grid-area: 1 / 1; position: sticky; left: 0; z-index: 3; width: var(--port); margin-top: 0.6rem; pointer-events: none;
+  background: linear-gradient(90deg, rgb(var(--shade) / calc(0.5 * var(--more-l, 0))), rgb(var(--shade) / 0)) 0 0 / var(--fade) 100% no-repeat,
+    linear-gradient(270deg, rgb(var(--shade) / calc(0.5 * var(--more-r, 0))), rgb(var(--shade) / 0)) 100% 0 / var(--fade) 100% no-repeat;
+  --fade: clamp(1.5rem, 6vw, 4.5rem);
+}
+.row.turns li { grid-area: 1 / 1; position: sticky; left: 0; width: 0; height: calc(0.6rem + var(--w) * 1.25); }
+.row.turns .bk { position: absolute; left: 0; top: 0; width: var(--w); transform-origin: 0 50%; }
+.row.turns li.far picture { display: none; }
+.row.turns .sp {
+  display: flex; align-items: flex-start; justify-content: center; position: absolute; left: 0; bottom: 0; width: var(--s); height: calc(var(--w) * 1.25); padding: 1rem 0 0;
+  transform-origin: 0 50%; border-radius: 2px; cursor: pointer;
+  background: linear-gradient(90deg, rgb(0 0 0 / 0.22), rgb(0 0 0 / 0) 22%, rgb(255 255 255 / 0.13) 48%, rgb(0 0 0 / 0) 74%, rgb(0 0 0 / 0.26)) var(--hall); color: var(--on);
+  box-shadow: 0 0.9rem 1.2rem -0.7rem rgb(var(--shade) / 0.6);
+}
+.row.turns .sp::before { content: ""; position: absolute; inset: 0.5rem 0; border-block: 1px solid var(--on); opacity: 0.45; pointer-events: none; }
+.row.turns .sp .st { font-size: 0.8125rem; }
+.row.turns img { -webkit-user-drag: none; user-select: none; }
 
 /* a line from a Book, on its cloth, between the shelves */
 .band { position: relative; margin: 2.5rem 0 0; padding: clamp(2.25rem, 8vw, 4.5rem) max(var(--side), calc(50vw - 28rem)); background: var(--hall); color: var(--on); }
@@ -172,7 +204,7 @@ cite { font-style: italic; }
 .spines {
   --row: 11.25rem; --gap: 2.2rem;
   list-style: none; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: 2px; row-gap: var(--gap);
-  margin: 0.9rem 0 0; padding: 0 max(var(--side), calc(50vw - 40rem + var(--side))) var(--gap);
+  max-width: 80rem; margin: 0.9rem auto 0; padding: 0 var(--side) var(--gap);
   background: repeating-linear-gradient(rgb(0 0 0 / 0) 0, rgb(0 0 0 / 0) var(--row), var(--ledge-a) var(--row), var(--ledge-b) calc(var(--row) + 0.1rem), var(--ledge-c) calc(var(--row) + 0.7rem), rgb(var(--shade) / 0.3) calc(var(--row) + 0.7rem), rgb(var(--shade) / 0) calc(var(--row) + 1.6rem), rgb(var(--shade) / 0) calc(var(--row) + var(--gap)));
 }
 .spines li { position: relative; display: flex; align-items: flex-end; min-width: 0; height: var(--row); }
@@ -211,9 +243,13 @@ a.bk:hover .t, a.portrait:hover .n { color: var(--accent); }
 /* ---- a Book's title page */
 /* A Book's world. Its cloth, the cover's colour, is at the top of its pages, in the lamp's light, and melts into its
    paper; below, the page is the paper itself and what is written on it is in the paper's inks. `--on` and `--onsoft`
-   are the lettering of whatever is underfoot: the cloth's at the top, the paper's everywhere else. The page's top
-   edge is the plain cloth and its bottom edge the plain paper, so a phone's bars are one with it. */
-body.world { --c-hall: var(--hall); --c-on: var(--on); --c-soft: var(--onsoft); background: var(--paper); color: var(--ink); }
+   are the lettering of whatever is underfoot: the cloth's at the top, the paper's everywhere else.
+   A phone's browser colors its top bar from the page's own background, so that is the cloth, the color of the page's
+   top edge; the paper is laid over it, the whole length of the page. At the screen's foot a sliver of paper stays in
+   place, for the browser to color its bottom bar from. */
+body.world { --c-hall: var(--hall); --c-on: var(--on); --c-soft: var(--onsoft); position: relative; min-height: 100vh; background: var(--hall); color: var(--ink); }
+body.world::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--paper); }
+@media (hover: none) and (orientation: portrait) { body.world::after { content: ""; position: fixed; inset: auto 0 0; z-index: -1; height: 4px; background: var(--paper); } }
 body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); }
 .world .top, .world .running { --hall: var(--c-hall); --on: var(--c-on); --onsoft: var(--c-soft); }
 .world .cover, .world .running { position: relative; }
@@ -230,8 +266,13 @@ body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); 
 /* under a Book's cover: whole behind its upper half, gone by its foot */
 .world .cover { --cover-h: calc(min(72vw, 19rem) * 1.25); }
 .world .cover::before { bottom: -1.4rem; --sky: 25.8rem; --lamp: 32rem; --hold: calc(100% - 1.4rem - var(--cover-h) * 0.55); }
-/* over a passage: whole behind the Book's name, gone before the passage begins */
-.world .running::before { bottom: -5.4rem; --sky: 26rem; --lamp: 32rem; --hold: calc(100% - 5.6rem); }
+/* over a passage: whole behind the Book's name, then thinning: by the passage's first line only as much is left as
+   the passage reads well on (--tail, worked out for each Book), and that fades out behind it */
+.world .running::before {
+  bottom: -18rem; --sky: 26rem; --lamp: 32rem;
+  --m: linear-gradient(#000 calc(100% - 18rem), rgb(0 0 0 / calc(var(--tail) + (1 - var(--tail)) * 0.4)) calc(100% - 15rem), rgb(0 0 0 / var(--tail)) calc(100% - 11rem), rgb(0 0 0 / calc(var(--tail) * 0.45)) calc(100% - 5.5rem), rgb(0 0 0 / 0));
+  -webkit-mask-image: var(--m); mask-image: var(--m);
+}
 .world .hall::before { display: none; }
 .world :focus-visible { outline-color: var(--on); }
 .world .sheet :focus-visible, .word-sheet :focus-visible { outline-color: var(--accent); }
@@ -318,7 +359,7 @@ body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); 
 /* ---- a passage: a leaf of the Book */
 .leaf { padding: 0 0 2rem; }
 /* the leaf: the quotation on its page, as tall as the screen allows, the note's sheet showing beneath it */
-.sheet.page { display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 17.5rem); padding-top: 5rem; padding-bottom: 1.5rem; }
+.sheet.page { display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 17.5rem); padding-top: 6.1rem; padding-bottom: 1.5rem; }
 .sheet.notes { padding-top: 1.75rem; }
 .sheet.notes > .fine:first-child { margin-top: 0; }
 .running { margin: 0 0 0.9rem; text-align: center; font: 600 0.8125rem/1.5 var(--sans); text-transform: uppercase; }
@@ -557,6 +598,12 @@ body.k-app {
   .st { font-size: 0.9375rem; }
   .st.long { font-size: 0.8125rem; }
   .face { width: 9.5rem; }
+}
+/* where the shelf has stopped growing, six Books fill it from end to end, and its arrows turn six at a time */
+@media (min-width: 80rem) {
+  /* the shelf's ends are bare wood: Books pass out of sight at the page's margins, not at the plank's ends */
+  .row { padding-inline: 0; border-inline: var(--side) solid transparent; background-origin: border-box; scroll-padding-inline: 0; }
+  .mood { --w: calc((80rem - 2 * var(--side) - 5 * var(--g)) / 6); --s: 2.25rem; }
 }
 @media (min-width: 42.5em) { .spines { grid-template-columns: repeat(20, minmax(0, 1fr)); } }
 @media (min-width: 60em) { .spines { grid-template-columns: repeat(25, minmax(0, 1fr)); column-gap: 3px; } }
