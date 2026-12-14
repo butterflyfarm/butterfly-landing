@@ -46,38 +46,57 @@
       const sps = items.map((li) => { const sp = d.createElement('span'), st = d.createElement('span'); sp.className = 'sp'; sp.setAttribute('aria-hidden', 'true'); st.className = 'st'; st.textContent = li.dataset.spine; sp.append(st); li.prepend(sp); return sp })
       const was = items.map(() => ({}))
       let S = null, rest = 0, held = false, drag = null
+      const plain = () => {
+        S = null; row.classList.remove('turns')
+        for (const [i, li] of items.entries()) { li.style.transform = bks[i].style.transform = bks[i].style.filter = bks[i].style.opacity = ''; li.classList.remove('far'); was[i] = {} }
+      }
       const measure = () => {
-        row.classList.add('turns')
+        m.style.removeProperty('--w'); row.style.removeProperty('--s'); row.classList.add('turns')
         const pad = parseFloat(getComputedStyle(head).paddingLeft), port = row.clientWidth, use = port - 2 * pad
-        const W = bks[0].offsetWidth, s = sps[0].offsetWidth, g = parseFloat(getComputedStyle(row).columnGap) || 0, sg = 2
-        const fits = Math.floor((use + g) / (W + g))
-        if (calm.matches || !W || n <= fits) {
-          S = null; row.classList.remove('turns')
-          for (const [i, li] of items.entries()) { li.style.transform = bks[i].style.transform = bks[i].style.filter = bks[i].style.opacity = ''; li.classList.remove('far'); was[i] = {} }
-          return
+        // widths as laid out, to the fraction of a pixel: six Books that fill a shelf exactly do fit it
+        const W = parseFloat(getComputedStyle(bks[0]).width), s = parseFloat(getComputedStyle(sps[0]).width), g = parseFloat(getComputedStyle(row).columnGap) || 0, sg = 2
+        const fits = Math.floor((use + g + 1) / (W + g))
+        if (calm.matches || !W || n <= fits) return plain()
+        // a Book or two too many: every cover stands out, a little smaller
+        const small = (use - (n - 1) * g) / n - 0.05
+        if (small >= 0.82 * W) { plain(); m.style.setProperty('--w', `${small}px`); return }
+        // a shelf that can show all its Books at once: as many covers as it can, and spines of the width that
+        // fills it from end to end, so nothing on it shifts but the Books that turn
+        let k = 0, wide = 0
+        for (let c = fits; c >= Math.max(2, fits - 2) && !k; c--) {
+          const each = (use - c * W - (c - 1) * g - (g + sg) / 2 - (n - c - 1) * sg) / (n - c)
+          if (each >= 0.8 * s && each <= 1.8 * s) { k = c; wide = each }
         }
-        // as many covers as leave every other Book in sight as a spine; on a long shelf, as many as leave room for five
-        let k = 0
-        for (let c = fits; c >= 2 && !k; c--) if (c * (W + g) - g + (n - c) * (s + sg) + g / 2 <= use) k = c
+        // a longer one: as many covers as leave room for five spines, and the rest stand beyond its ends
         if (!k) k = Math.max(Math.min(2, fits), Math.min(fits, Math.floor((use - 5 * (s + sg) + g) / (W + g))))
-        S = { W, g, s, sg, pad, port, k, last: n - k, step: W + g, room: use - (k * (W + g) - g) }
+        if (wide) row.style.setProperty('--s', `${wide}px`)
+        S = { W, g, s: wide || s, sg, pad, port, use, k, whole: wide > 0, last: n - k, step: W + g, room: use - (k * (W + g) - g) }
         row.style.setProperty('--port', `${port}px`); row.style.setProperty('--track', `${port + S.last * S.step}px`)
       }
       const at = () => S ? Math.min(S.last, Math.max(0, row.scrollLeft / S.step)) : 0
       const lay = () => {
         if (!S) return
-        const { W, g, s, sg, pad, port, k, last, room } = S
+        const { W, g, sg, pad, port, use, k, last, room, whole } = S
         // a scroll comes to rest a fraction of a pixel off: that near a Book, the shelf is at it
         const here = at(), p = Math.abs(here - Math.round(here)) < 0.02 ? Math.round(here) : here, L = pad + room * p / last
-        let x = L - p * (s + sg)
+        const turned = (i) => { const off = i < p ? p - i : i > p + k - 1 ? i - (p + k - 1) : 0; return off >= 1 ? 0 : 1 - off }
+        const half = (t) => (sg + (g - sg) * t) / 2
+        // on a shelf shown whole, the spines take up exactly what the covers leave, whichever Books are turning
+        let s = S.s, x
+        if (whole) {
+          let taken = 0, spines = 0
+          for (let i = 0; i < n; i++) { const t = turned(i); taken += W * t + 2 * half(t); spines += 1 - t }
+          s = (use - taken + half(turned(0)) + half(turned(n - 1))) / spines
+          x = pad - half(turned(0))
+        } else x = L - p * (s + sg) - g / 2 // the first cover's edge is the page's margin
         for (let i = 0; i < n; i++) {
-          const off = i < p ? p - i : i > p + k - 1 ? i - (p + k - 1) : 0, t = off >= 1 ? 0 : 1 - off
+          const off = i < p ? p - i : i > p + k - 1 ? i - (p + k - 1) : 0, t = turned(i)
           const w = s + (W - s) * t, e = s + sg + (W + g - s - sg) * t, turn = Math.cos(t * Math.PI / 2), back = turn * s
           const o = was[i], far = off > 4, li = `translate3d(${(x + (e - w) / 2).toFixed(1)}px,0,0)`
           if (o.li !== li) items[i].style.transform = o.li = li
-          if (o.t !== t) {
-            o.t = t
-            sps[i].style.transform = `scaleX(${turn.toFixed(3)})`
+          if (o.t !== t || o.s !== s) {
+            o.t = t; o.s = s
+            sps[i].style.transform = `scaleX(${(turn * s / S.s).toFixed(4)})`
             bks[i].style.transform = `translate3d(${back.toFixed(1)}px,0,0) scaleX(${Math.max(0.0001, (w - back) / W).toFixed(4)})`
             bks[i].style.filter = t > 0 && t < 1 ? `brightness(${(0.7 + 0.3 * t).toFixed(2)})` : ''
             bks[i].style.opacity = t ? '' : 0 // a cover turned away casts nothing
@@ -87,7 +106,7 @@
           x += e
         }
         // the ends are in shade where Books stand beyond them
-        const l = p * (s + sg) > L + 1 ? 1 : 0, r = (last - p) * (s + sg) > port - (L + k * (W + g) - g) + 1 ? 1 : 0
+        const l = !whole && p * (s + sg) > L + 1 ? 1 : 0, r = !whole && (last - p) * (s + sg) > port - (L + k * (W + g) - g) + 1 ? 1 : 0
         if (S.l !== l) row.style.setProperty('--more-l', S.l = l)
         if (S.r !== r) row.style.setProperty('--more-r', S.r = r)
       }

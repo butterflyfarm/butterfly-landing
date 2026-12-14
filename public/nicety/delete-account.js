@@ -8,7 +8,16 @@
   const names = { apple: 'Apple', google: 'Google' }
   let backend = null, busy = false
 
-  const say = (text) => { note.textContent = text; note.hidden = !text }
+  // What went wrong is said plainly; the service's own word for it follows in small print, for the reader to quote
+  // if they write to us, and is put in the console.
+  const say = (text, err) => {
+    note.textContent = text; note.hidden = !text
+    if (!err) return
+    console.error('Nicety account deletion:', err.message, err.detail ?? '')
+    // with the service's own sentence, where it says more than the code does
+    const more = err.detail && err.detail.toLowerCase() !== 'internal' && !err.detail.includes(err.message) ? `: ${err.detail}` : ''
+    const code = document.createElement('small'); code.textContent = ` (${err.message}${more})`; note.append(code)
+  }
   function show(name, focus = true) {
     for (const s of steps) s.hidden = s.dataset.step !== name
     root.dataset.at = name
@@ -42,7 +51,7 @@
       show('confirm')
     } catch (err) {
       if (err.reason === 'blocked') say('Your browser stopped the sign-in window from opening. Press the button again.')
-      else if (err.reason !== 'closed') say('Sign-in didn’t work. Try again.')
+      else if (err.reason !== 'closed') say('Sign-in didn’t work. Try again.', err)
     } finally { busy = false }
   })
 
@@ -62,7 +71,7 @@
       show(status === 'pending' ? 'pending' : 'done')
     } catch (err) {
       if (err.reason === 'expired') { show('choose'); say('Your sign-in ran out before the account could be deleted. Sign in again.') }
-      else { show('confirm'); say('We couldn’t confirm the deletion. Try again; if it keeps failing, write to hello@butterfly.farm.') }
+      else { show('confirm'); say('We couldn’t confirm the deletion. Try again; if it keeps failing, write to hello@butterfly.farm.', err) }
     } finally { busy = false }
   })
 

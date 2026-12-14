@@ -135,7 +135,7 @@ cite { font-style: italic; }
 .shelf-note { max-width: 44rem; margin: 1rem auto 0; padding: 0 var(--side); color: var(--soft); font-size: 1.0625rem; }
 
 /* a shelf for each subject: its Books stand on one ledge, and the row is drawn along sideways */
-.mood { position: relative; margin-top: 2.25rem; --g: clamp(0.8rem, 2.6vw, 1.3rem); --w: clamp(8.25rem, 38vw, 11rem); --s: 1.9rem; }
+.mood { position: relative; container-type: inline-size; margin-top: 2.25rem; --g: clamp(0.8rem, 2.6vw, 1.3rem); --w: clamp(8.25rem, 38vw, 11rem); --s: 1.9rem; }
 .mood-head, .wall-head { display: flex; align-items: baseline; gap: 0 0.8rem; max-width: 80rem; margin: 0 auto; padding: 0 var(--side); }
 .mood h2, .wall h2 { margin: 0; font: 400 clamp(1.875rem, 7vw, 2.5rem)/1.1 var(--poster); letter-spacing: -0.012em; }
 .mood-head p { margin: 0; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--faint); }
@@ -251,9 +251,9 @@ body.world { --c-hall: var(--hall); --c-on: var(--on); --c-soft: var(--onsoft); 
 body.world::before { content: ""; position: absolute; inset: 0; z-index: -2; background: var(--paper); }
 @media (hover: none) and (orientation: portrait) { body.world::after { content: ""; position: fixed; inset: auto 0 0; z-index: -1; height: 4px; background: var(--paper); } }
 body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); }
-.world .top, .world .running { --hall: var(--c-hall); --on: var(--c-on); --onsoft: var(--c-soft); }
-.world .cover, .world .running { position: relative; }
-.world .cover::before, .world .running::before, .world .hall::before {
+.world .top { --hall: var(--c-hall); --on: var(--c-on); --onsoft: var(--c-soft); }
+.world .cover { position: relative; }
+.world .cover::before, .world .hall::before {
   content: ""; position: absolute; z-index: -1; left: 50%; width: 100vw; translate: -50% 0; top: -30rem; pointer-events: none;
   /* from the top: the plain cloth at the page's top edge, the lamp's light, the shade far from it, the cloth */
   background:
@@ -266,13 +266,10 @@ body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); 
 /* under a Book's cover: whole behind its upper half, gone by its foot */
 .world .cover { --cover-h: calc(min(72vw, 19rem) * 1.25); }
 .world .cover::before { bottom: -1.4rem; --sky: 25.8rem; --lamp: 32rem; --hold: calc(100% - 1.4rem - var(--cover-h) * 0.55); }
-/* over a passage: whole behind the Book's name, then thinning: by the passage's first line only as much is left as
-   the passage reads well on (--tail, worked out for each Book), and that fades out behind it */
-.world .running::before {
-  bottom: -18rem; --sky: 26rem; --lamp: 32rem;
-  --m: linear-gradient(#000 calc(100% - 18rem), rgb(0 0 0 / calc(var(--tail) + (1 - var(--tail)) * 0.4)) calc(100% - 15rem), rgb(0 0 0 / var(--tail)) calc(100% - 11rem), rgb(0 0 0 / calc(var(--tail) * 0.45)) calc(100% - 5.5rem), rgb(0 0 0 / 0));
-  -webkit-mask-image: var(--m); mask-image: var(--m);
-}
+/* a passage's page is the app's: one flat paper to the top edge, and the Book's colour in its lettering */
+body.world.k-leaf { background: var(--paper); }
+.world.k-leaf .top { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); }
+.world.k-leaf .wordmark { color: var(--accent); }
 .world .hall::before { display: none; }
 .world :focus-visible { outline-color: var(--on); }
 .world .sheet :focus-visible, .word-sheet :focus-visible { outline-color: var(--accent); }
@@ -358,14 +355,16 @@ body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); 
 
 /* ---- a passage: a leaf of the Book */
 .leaf { padding: 0 0 2rem; }
-/* the leaf: the quotation on its page, as tall as the screen allows, the note's sheet showing beneath it */
-.sheet.page { display: flex; flex-direction: column; justify-content: center; min-height: calc(100svh - 17.5rem); padding-top: 6.1rem; padding-bottom: 1.5rem; }
-.sheet.notes { padding-top: 1.75rem; }
+/* the leaf: the Book's name and the passage's place, then the passage itself, near the top of the screen */
+.sheet.page { padding-top: 1.1rem; padding-bottom: 0; }
+.sheet.notes { padding-top: 0; }
+.sheet.notes > .flower { margin: 2.25rem 0 1.9rem; font-size: 1.375rem; }
 .sheet.notes > .fine:first-child { margin-top: 0; }
-.running { margin: 0 0 0.9rem; text-align: center; font: 600 0.8125rem/1.5 var(--sans); text-transform: uppercase; }
-.running .in { display: inline-flex; align-items: center; min-height: 2.75rem; letter-spacing: 0.3em; text-decoration: none; }
-.running .in { color: var(--on); }
-.running .where { display: block; margin-top: -0.4rem; font-size: 0.75rem; letter-spacing: 0.25em; color: var(--onsoft); }
+.running { margin: 0; padding: 0 var(--side); text-align: center; font: 400 1.1875rem/1.3 var(--serif); text-wrap: balance; }
+.running .in { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; color: var(--accent); }
+.running .in::before { content: "\2039"; margin-right: 0.55em; }
+.running .in:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.running .where { display: block; margin-top: -0.15rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: var(--faint); }
 .context { margin: 0 0 1.75rem; font-size: 1.0625rem; line-height: 1.6; color: var(--soft); }
 .quotation { margin: 0; font-size: 1.3125rem; line-height: 1.55; }
 .quotation.verse { font-size: clamp(1.0625rem, 4.5vw, 1.3125rem); }
@@ -376,9 +375,10 @@ body.world > * { --hall: var(--paper); --on: var(--ink); --onsoft: var(--soft); 
 .v .l { display: block; padding-left: calc(1.6em + var(--i, 0) * 0.55em); text-indent: -1.6em; }
 .hq { margin-left: -0.43em; }
 mark { background: none; color: var(--accent); font-weight: 600; }
-/* in a passage the taught word opens its note; its underline is drawn as the page arrives */
+/* in a passage the taught word opens its note: marked by its colour and weight alone, as in the app, with a line
+   under it only when it is pointed at */
 mark button { display: inline; margin: 0; padding: 0; border: 0; background: none; font: inherit; color: inherit; text-align: inherit; cursor: pointer; -webkit-appearance: none; appearance: none; }
-.quotation mark { padding-bottom: 0.04em; background: linear-gradient(var(--uline), var(--uline)) 0 100% / 100% 0.08em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.quotation mark button:hover, .quotation mark button:focus-visible { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.16em; }
 .word-sheet { display: none; }
 @supports selector(:popover-open) {
   .word-sheet { position: fixed; inset: auto 0 0 0; width: min(100%, 34rem); height: auto; max-width: none; margin: 0 auto; padding: 1.5rem var(--side) calc(1rem + env(safe-area-inset-bottom)); border: 0; border-radius: 1.25rem 1.25rem 0 0; background: var(--paper); color: var(--ink); box-shadow: 0 -1rem 3rem rgb(0 0 0 / 0.35); }
@@ -427,7 +427,16 @@ details[open] > summary::after { content: "\2212"; }
 .test dt { font-style: italic; font-size: 1.0625rem; color: var(--soft); }
 .test dd { margin: 0.1rem 0 0; font: italic 400 1.5rem/1.3 var(--display); color: var(--accent); }
 .test + p { padding-top: 0.8rem; border-top: 1px solid var(--hairline); margin-top: 0; }
-.onward { margin-top: 2.25rem; text-align: center; }
+.onward { margin-top: 2.5rem; text-align: center; }
+/* the way on: an outlined card that names the next passage's word */
+.next-card { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1rem; width: min(100% - 2 * var(--side), var(--measure)); margin: 0 auto; padding: 1rem 1.1rem 1.1rem 1.4rem; border: 1.5px solid var(--accent); border-radius: 1.25rem; text-align: left; text-decoration: none; color: var(--ink); transition: background-color 0.2s; }
+.next-card > * { grid-column: 1; }
+.next-card .nl { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+.next-card .nw { margin-top: 0.3rem; font: italic 400 1.75rem/1.2 var(--display); color: var(--accent); }
+.next-card .ng { margin-top: 0.2rem; font-size: 1.0625rem; line-height: 1.45; }
+.next-card .go { grid-column: 2; grid-row: 1 / span 3; font: 400 1.75rem/1 var(--serif); color: var(--accent); }
+.next-card:hover { background: var(--surface); }
+.leaf .ways a { color: var(--accent); }
 .ways { margin: 1.1rem 0 0; color: var(--onsoft); }
 .ways a { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.4rem; font: 600 0.8125rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; color: var(--on); }
 .app-line a { display: inline-block; padding: 0.7rem 0; }
@@ -603,7 +612,8 @@ body.k-app {
 @media (min-width: 80rem) {
   /* the shelf's ends are bare wood: Books pass out of sight at the page's margins, not at the plank's ends */
   .row { padding-inline: 0; border-inline: var(--side) solid transparent; background-origin: border-box; scroll-padding-inline: 0; }
-  .mood { --w: calc((80rem - 2 * var(--side) - 5 * var(--g)) / 6); --s: 2.25rem; }
+  /* six to a shelf, measured from the shelf itself: a window's scrollbar takes its share from the Books, not from the sixth */
+  .mood { --w: calc((min(100cqw, 80rem) - 2 * var(--side) - 5 * var(--g)) / 6); --s: 2.25rem; }
 }
 @media (min-width: 42.5em) { .spines { grid-template-columns: repeat(20, minmax(0, 1fr)); } }
 @media (min-width: 60em) { .spines { grid-template-columns: repeat(25, minmax(0, 1fr)); column-gap: 3px; } }
@@ -655,7 +665,6 @@ body.k-app {
   .live .phone .note { transition: opacity 0.5s 0.7s, transform 0.7s 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .live .act:not(.seen) .phone .note { opacity: 0; transform: translateY(-1.5rem) scale(0.96); }
   .told, .quiz .why { animation: rise 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
-  .quotation mark { animation: draw 0.7s 0.4s both cubic-bezier(0.2, 0.8, 0.2, 1); }
   @supports selector(:popover-open) {
     .word-sheet { translate: 0 100%; transition: translate 0.32s cubic-bezier(0.2, 0.8, 0.2, 1), overlay 0.32s allow-discrete, display 0.32s allow-discrete; }
     .word-sheet:popover-open { translate: 0 0; }
@@ -667,7 +676,6 @@ body.k-app {
 }
 @keyframes tip { from { transform: scaleX(0.3); opacity: 0.5; } }
 @keyframes rise { from { opacity: 0; transform: translateY(0.5rem); } }
-@keyframes draw { from { background-size: 0 0.08em; } }
 @keyframes turn-off-left { to { opacity: 0; transform: translateX(-7%); } }
 @keyframes turn-on-right { from { opacity: 0; transform: translateX(9%); } }
 @keyframes turn-off-right { to { opacity: 0; transform: translateX(7%); } }
@@ -693,6 +701,7 @@ body.k-app {
 .choice { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; }
 .account .danger { background: var(--danger); color: var(--danger-on); }
 .account .cancel { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 0.5rem; background: none; color: var(--soft); font: 600 0.8125rem/1.2 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; }
+.account-note small { font-size: 0.8125rem; color: var(--faint); overflow-wrap: anywhere; }
 .account-note { margin: 1.1rem 0 0 !important; padding-top: 1rem; border-top: 1px solid var(--rule); font: 400 1rem/1.5 var(--sans); }
 @media (prefers-color-scheme: dark) { .account-steps { --danger: #F2A196; --danger-on: #2A0C08; } }
 

@@ -143,13 +143,7 @@ function worldStyle(id) {
     const reads = (c) => contrast(c, mix(l.hall, '#FFFFFF', lit)) >= 4.5 && contrast(c, mix(l.hall, '#000000', dimmed)) >= 4.5
     while (!reads(l.on) && (pale ? dimmed : lit) > 0) { if (pale) dimmed = Math.max(0, dimmed - 0.02); else lit = Math.max(0, lit - 0.02) }
     while (soft > 0 && !reads(mix(l.on, l.hall, soft))) soft = Math.max(0, soft - 0.03)
-    // over a passage the cloth thins out behind the first lines: `tail` is how much of it may still be there where
-    // the passage begins, with everything written on the paper still reading
-    const cloths = [l.hall, mix(l.hall, '#FFFFFF', lit), mix(l.hall, '#000000', dimmed)]
-    const under = (t) => cloths.every((c) => ['ink', 'soft', 'faint', 'accent'].every((k) => contrast(l[k], mix(l.paper, c, t)) >= 4.5))
-    let tail = 0.36
-    while (tail > 0 && !under(tail)) tail = Math.max(0, tail - 0.02)
-    Object.assign(l, { onsoft: mix(l.on, l.hall, soft), lit: +lit.toFixed(2), dimmed: +dimmed.toFixed(2), tail: +tail.toFixed(2) })
+    Object.assign(l, { onsoft: mix(l.on, l.hall, soft), lit: +lit.toFixed(2), dimmed: +dimmed.toFixed(2) })
     for (const k of ['ink', 'soft', 'faint', 'accent']) if (contrast(l[k], l.paper) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.paper).toFixed(2)} on its paper`)
     for (const k of ['on', 'onsoft']) for (const c of [l.hall, mix(l.hall, '#FFFFFF', l.lit), mix(l.hall, '#000000', l.dimmed)]) if (contrast(l[k], c) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], c).toFixed(2)} on its cloth in the lamp's light`)
   }
@@ -209,8 +203,8 @@ function page({ path, title, description, world, kind, head = '', main, image, n
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
-<meta name="theme-color" content="${paper.light.hall ?? paper.light.paper}" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="${paper.dark.hall ?? paper.dark.paper}" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="${(kind !== 'leaf' && paper.light.hall) || paper.light.paper}" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="${(kind !== 'leaf' && paper.dark.hall) || paper.dark.paper}" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="${kind === 'leaf' ? 'article' : 'website'}">
 <meta property="og:site_name" content="Nicety">
@@ -488,6 +482,10 @@ ${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.
 </details>`
   const credit = [esc(p.credit.writer), `<cite>${esc(p.credit.work)}</cite>`, p.part && !/^[^a-z]+$/.test(p.part) ? esc(p.part) : null, p.credit.translator ? `tr. ${esc(p.credit.translator)}` : null].filter(Boolean).join(', ')
   const size = hasVerse(p.text) || p.turns?.length ? '' : p.text.length <= 150 ? ' short' : p.text.length <= 330 ? ' middling' : ''
+  // the way on names the next passage's word, as the app's does
+  const after = p.next && b.passages.find((q) => q.code === p.next)
+  const word = after && (after.words.find((w) => w.lead) ?? after.words[0])
+  const onward = after && `<a class="next-card" rel="next" href="${at}${p.next}/"><span class="nl">Next passage <span aria-hidden="true">·</span> ${after.number} of ${b.passages.length}</span>${word ? ` <span class="nw">${esc(word.word)}</span> <span class="ng">${rich(word.meaning)}</span>` : ''}<span class="go" aria-hidden="true">›</span></a>`
   return `<article class="leaf">
 <h1 class="running"><a class="in" href="${at}">${esc(b.title)}</a> <span class="where">Passage ${p.number} of ${b.passages.length}</span></h1>
 <div class="sheet page">
@@ -500,6 +498,7 @@ ${pe || ''}
 ${wordSheet(lead, '<a href="#word-h">The note on this word</a>')}
 </div>
 <div class="sheet notes">
+<span class="flower" aria-hidden="true">❦︎</span>
 <section class="word" aria-labelledby="word-h">
 <h2 id="word-h" class="label">The word</h2>
 ${wordNote(lead, true)}
@@ -508,7 +507,7 @@ ${others.length ? `<h3 class="label also">Also in this passage</h3>\n${others.ma
 ${fine}
 </div>
 <nav class="onward" aria-label="This Book">
-${p.next ? `<a class="pill" rel="next" href="${at}${p.next}/">Next passage</a>` : `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon for iPhone and Android')}</p></div>`}
+${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon for iPhone and Android')}</p></div>`}
 <p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a>${p.next ? '' : ` <span aria-hidden="true">·</span> <a href="/nicety/">The shelf</a>`}</p>
 </nav>
 ${p.next ? `<p class="app-line">${invite('passage', 'Get the Nicety app', 'The Nicety app')}${LIVE ? ' for lessons, a notebook and quizzes.' : ' adds lessons, a notebook and quizzes. Coming soon for iPhone and Android.'}</p>` : ''}
