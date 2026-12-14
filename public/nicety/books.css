@@ -28,7 +28,7 @@
 body.room {
   --paper: #F3ECDD; --ink: #2B2119; --soft: #5E4E3E; --faint: #6C5B46; --accent: #7B520C;
   --uline: #B49762; --rule: #CDBD9E; --hairline: #DCCFB5; --surface: #F9F4E8; --tint: #EADFC8;
-  --glow: 253 249 240;
+  --glow: 253 249 240; --dim: 233 222 201; --reach: 130% 110%; --turn: 46%;
   --ledge-a: #EBCB98; --ledge-b: #DDB781; --ledge-c: #9C7042; --ledge: linear-gradient(var(--ledge-a) 0, var(--ledge-b) 14%, var(--ledge-c) 100%);
 }
 @media (prefers-color-scheme: dark) {
@@ -36,7 +36,7 @@ body.room {
   body.room {
     --paper: #19130F; --ink: #F3EAD8; --soft: #CDC1AB; --faint: #B0A38C; --accent: #E9CF8E;
     --uline: #8C7A51; --rule: #4B3D2C; --hairline: #352A1F; --surface: #231B15; --tint: #30251A;
-    --glow: 74 54 37;
+    --glow: 74 54 37; --dim: 13 10 8; --reach: 120% 95%; --turn: 54%;
     --ledge-a: #8A6238; --ledge-b: #6F4C2A; --ledge-c: #3A2715;
   }
 }
@@ -48,9 +48,14 @@ body {
   font: 400 1.125rem/1.6 var(--serif); font-variant-numeric: oldstyle-nums;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
-/* The lamp's light falls on the wall below the page's top edge, and the wall is the paper's own color at every edge:
-   a phone's browser colors its bars from the page, and anything else shows there as a box. */
-body.room { background: radial-gradient(34rem 21rem at 22% 22rem, rgb(var(--glow)) 0%, rgb(var(--glow) / 0) 100%) no-repeat var(--paper); }
+/* The lamp's light: from above the reader's left shoulder, on the wall of the room and on a Book's cloth, and it stays
+   as the page moves under it. It fades out before the screen's top and bottom edges, where the page is its own plain
+   color: a phone's browser colors its bars from the page, and anything else shows there as a box. */
+body.room::before, body.world::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background: radial-gradient(var(--reach) at 8% 5.5rem, rgb(var(--glow) / var(--lit, 1)) 0%, rgb(var(--glow) / 0) var(--turn), rgb(var(--dim) / 0) var(--turn), rgb(var(--dim) / var(--dimmed, 1)) 100%);
+  -webkit-mask-image: linear-gradient(transparent, #000 3.5rem, #000 calc(100% - 7rem), transparent); mask-image: linear-gradient(transparent, #000 3.5rem, #000 calc(100% - 7rem), transparent);
+}
 a { color: inherit; }
 p a, li p a { text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
@@ -206,7 +211,7 @@ a.bk:hover .t, a.portrait:hover .n { color: var(--accent); }
 /* ---- a Book's title page */
 /* A Book's world. Its cloth, the cover's colour, fills the page; its paper lies on the cloth in sheets. The page's
    own edges are the cloth's colour, top and bottom, so a phone's bars are one with it. */
-body.world { background: var(--hall); color: var(--on); }
+body.world { --glow: 255 255 255; --dim: 0 0 0; --reach: 130% 110%; --turn: 46%; background: var(--hall); color: var(--on); }
 .world :focus-visible { outline-color: var(--on); }
 .world .sheet :focus-visible, .word-sheet :focus-visible { outline-color: var(--accent); }
 .world .wordmark, .world .top nav a[aria-current], .world .foot .flower { color: var(--on); }
@@ -392,6 +397,7 @@ details[open] > summary::after { content: "\2212"; }
 body.k-app {
   --paper: #17110D; --ink: #F3EAD8; --soft: #CDC1AB; --faint: #B0A38C; --accent: #E9CF8E;
   --uline: #8C7A51; --rule: #4B3D2C; --hairline: #352A1F; --surface: #231B15; --tint: #30251A; --no: #E59A8C; --shade: 0 0 0;
+  --glow: 74 54 37; --dim: 13 10 8; --reach: 120% 95%; --turn: 54%;
   background: var(--paper); color-scheme: dark;
 }
 .lesson { padding: 0 var(--side); }
@@ -601,4 +607,5 @@ body.k-app {
 @media print {
   .top, .foot nav, .onward, .app-line, .skip, details > summary::after { display: none; }
   body, body.room { background: #fff; color: #000; }
+  body::before { display: none; }
 }
