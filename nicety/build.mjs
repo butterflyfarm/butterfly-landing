@@ -19,7 +19,7 @@ const SITE = 'https://butterfly.farm'
  *  the link stands), which count installs from the site and track nobody on it. */
 const STORE = { url: null, pt: null }
 /** Names under /nicety/ that are not Books. */
-const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'img', 'fonts', 'gone', 'search', 'sitemap.xml']
+const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words']
 /** The Books shown in hand at the top of the shelf, where they are published. */
 
 const json = async (path) => JSON.parse(await readFile(join(DATA, path), 'utf8'))
@@ -147,8 +147,11 @@ const ROOM = { light: { paper: '#F3ECDD' }, dark: { paper: '#19130F' } }
 const assetHash = async (name) => createHash('sha1').update(await readFile(join(OUT, name))).digest('hex').slice(0, 8)
 const CSS = `/nicety/books.css?v=${await assetHash('books.css')}`
 const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
-/** A leaf arriving comes in from the side it was turned from. In the head, since it must be heard before the page is first drawn. */
-const TURN = `\n<script>addEventListener('pagereveal',function(e){var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back')})</script>`
+/** The arriving page's half of a change of page, in the head since it must be heard before the page is first drawn:
+ *  a leaf comes in from the side it was turned from, and a Book put back goes to its own place on the shelf. */
+const REVEAL = `<script>addEventListener('pagereveal',function(e){var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back');else{var a=[].find.call(document.querySelectorAll('a.bk[href="'+new URL(f.url).pathname+'"] img'),function(i){return i.offsetParent});if(a){var c=function(){a.style.viewTransitionName=''};a.style.viewTransitionName='cover';e.viewTransition.finished.then(c,c)}}})</script>`
+/** The cuts of the typefaces a page shows first, fetched at once so its words are set in them from the start. */
+const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
 const FLOWER = '<span class="flower" aria-hidden="true">❦\uFE0E</span>'
 
 const storeHref = (ct) => STORE.url ? `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8` : '/nicety/app/'
@@ -158,11 +161,11 @@ const ADDS = 'a hundred lessons, every word to browse by topic, a notebook for w
 const invite = (ct, live, soon = live) => `<a href="${storeHref(ct)}">${STORE.url ? live : soon}</a>`
 
 const SHAPES = { covers: { w: 720, h: 900, widths: [360, 720] }, writers: { w: 400, h: 500, widths: [400] } }
-function picture(kind, id, { alt = '', sizes, eager = false, cls = '', name = '' }) {
+function picture(kind, id, { alt = '', sizes, eager = false, cls = '' }) {
   const base = `/nicety/img/${kind}/${id}`, shape = SHAPES[kind]
   return `<picture><source type="image/avif" srcset="${shape.widths.map((w) => `${base}-${w}.avif ${w}w`).join(', ')}" sizes="${sizes}">`
     + `<img src="${base}.jpg" width="${shape.w}" height="${shape.h}" alt="${esc(alt)}"${cls ? ` class="${cls}"` : ''}`
-    + `${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}${name ? ` style="view-transition-name:${name}"` : ''}></picture>`
+    + `${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}></picture>`
 }
 /** A writer's portrait in its frame; where none is cleared, a plain plate with their initial. */
 function portrait(id, name, opts, cls = '') {
@@ -171,9 +174,9 @@ function portrait(id, name, opts, cls = '') {
   return `<span class="frame${cls}">${inside}</span>`
 }
 
-function page({ path, title, description, world, kind, head = '', main, image, noindex = false, canonical = path }) {
+function page({ path, title, description, world, kind, head = '', main, image, noindex = false, canonical = path, stage }) {
   const url = SITE + canonical
-  const paper = world ?? ROOM
+  const paper = stage ? { light: { paper: stage }, dark: { paper: stage } } : world ?? ROOM
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -194,9 +197,11 @@ function page({ path, title, description, world, kind, head = '', main, image, n
 <meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
-<link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/Newsreader-N16-400.woff2" crossorigin>
+${[...FACES.all, ...(FACES[kind] ?? [])].map((f) => `<link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/${f}.woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="${CSS}">
 ${world ? world.css : ''}${head}
+${REVEAL}
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/nicety/*"},"eagerness":"moderate"}]}</script>
 <script src="${JS}" defer></script>
 </head>
 <body class="${world ? 'world' : 'room'} k-${kind}">
@@ -228,8 +233,8 @@ const crumbs = (...items) => ld({
 // ---------------------------------------------------------------- the shelf
 
 /** A Book standing on the shelf: its cover, and its name under the ledge. */
-function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, (min-width: 37em) 22vw, (min-width: 30em) 30vw, 45vw', name = true } = {}) {
-  const cover = `<span class="stand">${picture('covers', b.id, { sizes, name: name && b.published ? `cover-${b.id}` : '' })}</span>`
+function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, (min-width: 37em) 22vw, (min-width: 30em) 30vw, 45vw', eager = false } = {}) {
+  const cover = `<span class="stand">${picture('covers', b.id, { sizes, eager })}</span>`
   const cap = `<span class="cap"><span class="t">${esc(b.title)}</span> <span class="w">${esc(b.writer)}</span>${b.published ? '' : ' <span class="sr">(not yet here)</span>'}</span>`
   return b.published ? `<a class="bk" href="/nicety/${b.id}/">${cover}${cap}</a>` : `<div class="bk soon">${cover}${cap}</div>`
 }
@@ -254,7 +259,7 @@ ${allPublished ? '' : `<p class="shelf-note">Open to read now: ${list(open)}. Th
 <div class="tags" role="group" aria-label="Subjects" hidden><button type="button" data-tag="" aria-pressed="true">All</button>${shelf.tags.map((t) => `<button type="button" data-tag="${t.id}" aria-pressed="false">${esc(t.title)}</button>`).join('')}</div>
 <p class="sr" role="status" id="shelf-count"></p>
 <ul class="case" id="by-subject">
-${shelf.books.map((b) => `<li data-tags="${b.tags.join(' ')}">${standing(b)}</li>`).join('\n')}
+${shelf.books.map((b, i) => `<li data-tags="${b.tags.join(' ')}">${standing(b, { eager: i < 4 })}</li>`).join('\n')}
 </ul>
 <div class="case by-writer" id="by-writer" hidden>
 ${groups.map((g) => {
@@ -262,7 +267,7 @@ ${groups.map((g) => {
     const framed = `<span class="stand">${portrait(w.writer_id, w.writer, { sizes: '8em' })}</span>`
     return `<section class="wr" aria-label="${esc(w.writer)}">
 ${has ? `<a class="portrait" href="/nicety/writers/${w.writer_id}/">${framed}<span class="cap"><span class="n">${esc(w.writer)}</span></span></a>` : `<div class="portrait">${framed}<span class="cap"><span class="n">${esc(w.writer)}</span></span></div>`}
-${[...g].sort((a, b) => a.year - b.year).map((b) => standing(b, { sizes: '8em', name: false })).join('\n')}
+${[...g].sort((a, b) => a.year - b.year).map((b) => standing(b, { sizes: '8em' })).join('\n')}
 </section>`
   }).join('\n')}
 </div>
@@ -296,7 +301,7 @@ function bookPage(b, notice = '') {
   return `<article class="book">
 <header class="hall">
 ${notice ? `<p class="notice" role="status">${notice}</p>` : ''}
-<div class="cover">${picture('covers', b.id, { alt: `The cover of ${b.title}`, sizes: '(min-width: 52em) 24em, 72vw', eager: true, name: `cover-${b.id}` })}</div>
+<div class="cover">${picture('covers', b.id, { alt: `The cover of ${b.title}`, sizes: '(min-width: 52em) 24em, 72vw', eager: true })}</div>
 <div class="title-page">
 <h1>${esc(b.title)}</h1>
 ${byline(b)}
@@ -382,12 +387,7 @@ ${quotation(p, true)}
 </blockquote>
 <p class="credit">${credit}</p>
 ${pe || ''}
-<div id="word-sheet" class="word-sheet" popover role="dialog" aria-label="The word: ${esc(lead.word)}">
-<p class="headword"><dfn>${esc(lead.word)}</dfn>${lead.pronunciation ? ` <span class="pron">/${esc(lead.pronunciation)}/</span>` : ''}</p>
-${lead.part_of_speech || lead.register ? `<p class="pos">${[lead.part_of_speech, lead.register].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
-<p class="gloss">${rich(lead.meaning)}</p>
-<p class="sheet-ways"><a href="#word-h">The note on this word</a><button type="button" popovertarget="word-sheet" popovertargetaction="hide">Close</button></p>
-</div>
+${wordSheet(lead, '<a href="#word-h">The note on this word</a>')}
 </div>
 <div class="sheet notes">
 <section class="word" aria-labelledby="word-h">
@@ -428,121 +428,189 @@ ${paragraphs(w.intro)}
 
 // ---------------------------------------------------------------- the app
 
-/** One distinction's card as the app shows it, chosen and written out by Nicety (`distinction` in app.json): the plate
- *  of questions, how the words part, and under *In the books* one word's passage at a time. The words in full are
- *  left out here, and each passage's note is folded, to keep the card to a phone's length. */
-function distinctionCard() {
-  const c = app?.distinction
-  if (!c) return ''
-  const passage = (p, word) => `<figure>
-<figcaption><span class="work">${esc(p.work)}</span> <i>${esc(p.writer)}${p.translator ? `, tr. ${esc(p.translator)}` : ''}${p.date ? `, ${esc(p.date)}` : ''}</i></figcaption>
-${p.context ? `<p class="ctx">${rich(p.context)}</p>` : ''}
-${p.scene ? `<p class="ctx">${rich(p.scene)}</p>` : ''}
-<blockquote>${quotation({ ...p, marked: p.mark })}</blockquote>
-${p.explanation ? `<details><summary>Why it shows ${esc(word)}</summary>${paragraphs(p.explanation)}</details>` : ''}
-${books.has(p.book) ? `<p class="open"><a href="/nicety/${p.book}/${p.code}/">Open <cite>${esc(p.work)}</cite></a></p>` : ''}
-</figure>`
-  return `<section class="nuance" aria-labelledby="nuance-h">
-<h2 id="nuance-h">Nuance, on a card</h2>
-<p>Close words share a card in the app: a question that picks each one, how they part, and passages where great writers show the difference.</p>
+// The app's page is a small lesson the visitor does, not an account of the app: a question on two close words, the
+// card that parts them, a passage with its word, a quiz question and the road it opens, tomorrow's lock screen, and
+// every word in the Books to touch. What it says and shows is Nicety's own (`nicety/data/app.json`).
+
+/** A taught word's short note, as the sheet that comes up from the bottom of the screen. */
+const wordSheet = (w, more) => `<div id="word-sheet" class="word-sheet" popover role="dialog" aria-label="The word: ${esc(w.word)}">
+<p class="headword"><dfn>${esc(w.word)}</dfn>${w.pronunciation ? ` <span class="pron">/${esc(w.pronunciation)}/</span>` : ''}</p>
+${w.part_of_speech || w.register ? `<p class="pos">${[w.part_of_speech, w.register].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
+<p class="gloss">${rich(w.meaning)}</p>
+<p class="sheet-ways">${more}<button type="button" popovertarget="word-sheet" popovertargetaction="hide">Close</button></p>
+</div>`
+
+/** Every word the Books teach, filed as the app's Browse files them: by subject, then topic. Each word carries what
+ *  its note shows: how it is said, its part of speech, and the opening of the passage that teaches it. */
+const filed = app.words_by_topic.subjects
+const fieldBooks = shelf.books.map((b) => b.id).filter((id) => filed.some((s) => s.topics.some((t) => t.words.some((w) => w.book === id))))
+const fieldCount = new Set(filed.flatMap((s) => s.topics.flatMap((t) => t.words.map((w) => w.word)))).size
+const fieldWord = (w) => `<a class="b${fieldBooks.indexOf(w.book)}" href="/nicety/${w.book}/${w.code}/">${esc(w.word)}</a>`
+const fieldTopics = (s) => s.topics.map((t) => `<h3>${esc(t.name)}</h3>\n<p class="field">${t.words.map(fieldWord).join(' ')}</p>`).join('\n')
+/** The sentence (or line of verse) of a passage that holds one of its words, whole, with the word marked: what the
+ *  word's note in the field quotes. Null where the word stands in no sentence short enough to show whole. */
+function lineWith(p, w) {
+  const stem = w.word.length > 4 ? w.word.replace(/(e|y)$/, '') : w.word
+  const find = w.lead ? new RegExp(`(?<![\\p{L}\\p{N}])(${[...p.marked].sort((a, b) => b.length - a.length).map(escRe).join('|')})(?![\\p{L}\\p{N}])`, 'iu')
+    : new RegExp(`(?<![\\p{L}\\p{N}])${escRe(stem)}[\\p{L}’-]*`, 'iu')
+  for (const body of p.turns ? p.turns.map((t) => t.body) : [p.text]) {
+    const units = p.opening_is_verse ? body.split('\n') : body.split(/\n+/).flatMap((par) => par.match(/[^.!?…]+(?:[.!?…]+["”’)*]*|$)/g) ?? [par])
+    const hit = units.map((u) => u.trim()).find((u) => find.test(u))
+    if (!hit || plain(hit).length > 200) continue
+    let line = hit
+    if ((line.match(/\*/g)?.length ?? 0) % 2) line = line.replace(/\*/g, '')
+    const open = (line.match(/“/g)?.length ?? 0) - (line.match(/”/g)?.length ?? 0)
+    if (open > 0) line += '”'; else if (open < 0) line = '“' + line
+    return rich(line, { forms: [line.match(find)[0]] })
+  }
+  return null
+}
+/** What the field's script fetches: one subject's topics, and each word's note. */
+const fieldFiles = () => filed.map((s) => [`words/${s.id}.json`, JSON.stringify({
+  name: s.name,
+  topics: s.topics.map((t) => ({
+    name: t.name,
+    words: t.words.map((w) => {
+      const b = books.get(w.book), p = b?.passages.find((x) => x.code === w.code), full = p?.words.find((x) => x.word === w.word)
+      if (!full) throw new Error(`The field: ${w.word} is not taught in ${w.book}/${w.code}`)
+      return {
+        word: w.word, b: fieldBooks.indexOf(w.book), href: `/nicety/${w.book}/${w.code}/`, book: b.title, meaning: rich(w.meaning),
+        pron: full.pronunciation ?? '', pos: [full.part_of_speech, full.register].filter(Boolean).join(' · '),
+        line: lineWith(p, full),
+      }
+    }),
+  })),
+})])
+
+/** The road of lessons: a hundred stops in rows of ten, turning at each row's end. `at` is the lesson in hand. */
+function road(total, at) {
+  const per = 10, dx = 32, dy = 30, x0 = 16, y0 = 16, rows = Math.ceil(total / per)
+  const xy = (i) => { const r = Math.floor(i / per), c = i % per; return [x0 + (r % 2 ? per - 1 - c : c) * dx, y0 + r * dy] }
+  let path = `M${xy(0).join(' ')}`
+  for (let i = 1; i < total; i++) {
+    const [x, y] = xy(i), [px, py] = xy(i - 1)
+    path += y === py ? `H${x}` : `C${px + (px > x0 ? 15 : -15)} ${py} ${x + (x > x0 ? 15 : -15)} ${y} ${x} ${y}`
+  }
+  const kind = (n) => (n < at ? ' done' : n === at ? ' here' : n === at + 1 ? ' next' : '')
+  const stops = Array.from({ length: total }, (_, i) => { const [x, y] = xy(i); return `<circle class="stop${kind(i + 1)}" cx="${x}" cy="${y}" r="3.5"/>` }).join('')
+  return `<svg class="road" viewBox="0 0 ${x0 * 2 + (per - 1) * dx} ${y0 * 2 + (rows - 1) * dy}" role="img" aria-label="The road of ${total} lessons"><path d="${path}"/>${stops}</svg>`
+}
+
+function appPage() {
+  const c = app.distinction, o = app.opening, q = app.distinction_question, note = app.lock_screen
+  const cap = (w) => w[0].toUpperCase() + w.slice(1)
+  const [said, ...reply] = o.passage.text.split(/\n{2,}/)
+  const answer = (why) => `<p class="verdict">${esc(cap(o.answer))}.</p>${paragraphs(why)}${reply.length ? `\n<blockquote class="reply">${reply.map((t) => `<p>${hang(rich(t))}</p>`).join('')}</blockquote>` : ''}`
+  const other = c.words.find((w) => w !== o.answer)
+  const shown = c.in_the_books.find((g) => g.word === other).passages[0]
+  const leafBook = books.get(shown.book), leaf = leafBook.passages.find((p) => p.code === shown.code)
+  const lead = leaf.words.find((w) => w.lead) ?? leaf.words[0]
+  const list = [...q.choices].sort()
+  const or = `${list.slice(0, -1).join(', ')} or ${list.at(-1)}`
+  const [bookLine, ...quoted] = note.body.split('\n')
+  return `<article class="lesson">
+<h1 class="eyebrow">Nicety for iPhone</h1>
+<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(6)}</ol>
+
+<section class="act a-ask" id="ask" aria-labelledby="ask-h">
+<div class="slip" data-answer="${esc(o.answer)}">
+<p class="from"><cite>${esc(o.passage.work)}</cite> · ${esc(o.passage.writer)}</p>
+<p class="ctx">${rich(o.passage.context)}</p>
+<blockquote><p>${hang(rich(said))}</p></blockquote>
+<h2 id="ask-h">${esc(o.question)}</h2>
+<div class="two" role="group" aria-label="${esc(o.question)}" hidden>${o.choices.map((w) => `<button type="button">${esc(w)}</button>`).join('')}</div>
+<div class="told" role="status" hidden><div class="right">${answer(o.why)}</div><div class="wrong">${answer(o.why_after_irony)}</div></div>
+<details class="unscripted"><summary>The answer</summary>${answer(o.why)}</details>
+</div>
+</section>
+
+<section class="act a-card" id="card" aria-labelledby="card-h">
+<h2 id="card-h" class="cue">How they part</h2>
 <div class="card" aria-label="${esc(c.title)}">
 <div class="plate-q">
 <p class="label">A fine point</p>
 <p class="kind">${esc(c.kind)}</p>
-${c.plate ? `<dl class="test">${c.plate.rungs.map((t) => `<div><dt>${rich(t.question)}</dt><dd>${esc(t.word)}</dd></div>`).join('')}</dl>${c.plate.rest ? `<p class="closing">${rich(c.plate.rest)}</p>` : ''}` : `<p class="alone">${c.words.map(esc).join(' <i aria-hidden="true">·</i> ')}</p>`}
+<dl class="test">${c.plate.rungs.map((t) => `<div><dt>${rich(t.question)}</dt><dd>${esc(t.word)}</dd></div>`).join('')}</dl>
+${c.plate.rest ? `<p class="closing">${rich(c.plate.rest)}</p>` : ''}
 </div>
-${c.in_use && c.in_use_first ? `<h3 class="label">In use</h3>\n${paragraphs(c.in_use)}` : ''}
-${c.parting ? paragraphs(c.parting) : ''}
-${c.overlap ? `<p><i>Where they meet.</i> ${rich(c.overlap)}</p>` : ''}
-${c.which_word ? `<h3 class="label">Which word?</h3>\n${paragraphs(c.which_word)}` : ''}
-${c.in_use && !c.in_use_first ? `<h3 class="label">In use</h3>\n${paragraphs(c.in_use)}` : ''}
-<h3 class="label">In the books</h3>
-<div class="pick" role="group" aria-label="Choose a word" hidden>${c.in_the_books.map((g, i) => `<button type="button" aria-pressed="${i === 0}">${esc(g.word)}</button>`).join('')}</div>
-${c.in_the_books.map((g) => `<div class="for"><p class="for-word">${esc(g.word)}</p>\n${g.passages.map((p) => passage(p, g.word)).join('\n')}</div>`).join('\n')}
+<details><summary>The whole card</summary>
+${paragraphs(c.parting)}
+${c.in_use ? `<h3 class="label">In use</h3>\n${paragraphs(c.in_use)}` : ''}
+</details>
 </div>
-</section>`
-}
-const cardCss = `<style>.card{${vars(cardLook(false))}}@media (prefers-color-scheme:dark){.card{${vars(cardLook(true))}}}</style>`
+</section>
 
-/** The road's first lessons: the first with what it holds, in order; the next two by name. */
-function lessonsSample() {
-  if (!app?.lessons?.length) return ''
-  const onShelf = (work) => shelf.books.find((b) => b.published && b.title === work)
-  const item = (it) => {
-    const ws = `<span class="ws">${it.words.map(esc).join(' <i aria-hidden="true">·</i> ')}</span>`
-    if (it.kind === 'distinction') return `<li>${ws}<span class="note">${rich(it.gloss)}</span></li>`
-    if (it.kind !== 'passage') return `<li>${ws}</li>`
-    const b = onShelf(it.work), work = `<cite>${esc(it.work)}</cite>`
-    return `<li>${ws}<span class="note">a passage from ${b ? `<a href="/nicety/${b.id}/">${work}</a>` : work}, by ${esc(it.writer)}</span></li>`
-  }
-  const [first, ...rest] = app.lessons
-  return `<section class="sample" aria-labelledby="lessons-h">
-<h2 id="lessons-h">${app.lessons_total === 100 ? 'A hundred' : app.lessons_total} lessons</h2>
-<p>Each lesson takes one subject, such as wit, love or ambition, and pairs passages with the differences between close words. It ends in a short quiz that opens the next.</p>
-<ol class="road">
-<li><p class="label">Lesson ${first.number}</p><h3>${esc(first.title)}</h3><p>${rich(first.intro)}</p>
-<ol class="items">${first.items.slice(0, 5).map(item).join('')}</ol>
-${first.items.length > 5 ? `<p class="more-items">And ${first.items.length - 5} more: ${count(first.distinctions, 'distinction')} and ${count(first.passages, 'passage')} in all, then the quiz.</p>` : ''}</li>
-${rest.map((l) => `<li><p class="label">Lesson ${l.number}</p><h3>${esc(l.title)}</h3><p>${rich(l.description)}</p></li>`).join('\n')}
-</ol>
-</section>`
-}
+<section class="act a-leaf" id="leaf" aria-labelledby="leaf-h">
+<h2 id="leaf-h" class="cue">And this is ${esc(other)}</h2>
+<p class="say">Every passage also teaches a word. Tap it.</p>
+<div class="page">
+${leaf.context ? `<p class="context">${rich(leaf.context)}</p>` : ''}
+<blockquote class="quotation short">
+${quotation(leaf, true)}
+</blockquote>
+<p class="credit">${esc(leaf.credit.writer)}, <cite>${esc(leaf.credit.work)}</cite></p>
+${shown.explanation ? `<details><summary>Why it is ${esc(other)}</summary>${paragraphs(shown.explanation)}</details>` : ''}
+</div>
+${wordSheet(lead, `<a href="/nicety/${leafBook.id}/${leaf.code}/">Open this passage</a>`)}
+</section>
 
-/** One question from the first lesson's quiz. The page's script shuffles the choices and answers a choice as the app
- *  does; without it, the question and its answer are simply read. */
-function quizSample() {
-  const q = app?.question
-  if (!q?.gap) return ''
-  const list = [...q.choices].sort()
-  const or = `${list.slice(0, -1).join(', ')} or ${list.at(-1)}`
-  return `<section class="sample" aria-labelledby="quiz-h">
-<h2 id="quiz-h">Quizzes</h2>
-<p>Quiz yourself on the words you are learning, on a topic or on a Book. Nothing is scored, and there are no streaks, points or badges.</p>
+<section class="act a-quiz" id="quiz" aria-labelledby="quiz-h">
+<h2 id="quiz-h" class="cue">A quiz ends each lesson</h2>
 <div class="quiz" data-answer="${esc(q.answer)}">
-<p class="label">From lesson ${q.lesson_number}, ${esc(q.lesson)}</p>
 <p class="stem">${esc(q.gap.before)}<span class="blank"><span class="sr">blank</span></span>${esc(q.gap.after)}</p>
-<div class="choices" role="group" aria-label="Which word fits?" hidden>${list.map((c) => `<button type="button">${esc(c)}</button>`).join('')}</div>
+<div class="choices" role="group" aria-label="Which word fits?" hidden>${list.map((x) => `<button type="button">${esc(x)}</button>`).join('')}</div>
 <p class="why" role="status" hidden>${rich(q.why)}</p>
-<div class="unscripted"><p>${esc(or[0].toUpperCase() + or.slice(1))}?</p><details><summary>The answer</summary><p>${rich(q.why)}</p></details></div>
+<div class="unscripted"><p>${esc(cap(or))}?</p><details><summary>The answer</summary><p>${rich(q.why)}</p></details></div>
 </div>
-</section>`
-}
+<div class="opens">
+<p class="next"><span class="was">Lesson ${q.lesson_number} of ${app.lessons_total} · ${esc(q.lesson)}</span><span class="now" hidden>Lesson ${q.lesson_number + 1} opens</span></p>
+${road(app.lessons_total, q.lesson_number)}
+</div>
+</section>
 
-function appPage() {
-  return `<article class="app">
-<header class="app-head">
+<section class="act a-tomorrow" id="tomorrow" aria-labelledby="tomorrow-h">
+<h2 id="tomorrow-h" class="cue">Tomorrow</h2>
+<div class="phone">
+<p class="day" aria-hidden="true" data-tomorrow>Tomorrow</p>
+<p class="clock" aria-hidden="true">9:41</p>
+<a class="note" href="/nicety/${note.book}/${note.code}/"><img src="/nicety/img/icon-book.png" width="40" height="40" alt="Nicety:"><span><b>${esc(note.title)}</b><span class="b">${esc(bookLine)}<br>${esc(quoted.join(' '))}</span></span></a>
+</div>
+<p class="say">Up to four passages a day, if you choose.</p>
+</section>
+
+<section class="act a-field" id="words" aria-labelledby="words-h">
+<h2 id="words-h" class="cue">${fieldCount.toLocaleString('en')} words</h2>
+<p class="say">By topic. Tap one.</p>
+<div class="subjects" role="group" aria-label="Subjects" hidden>${filed.map((s, i) => `<button type="button" data-subject="${s.id}" aria-pressed="${i === 0}">${esc(s.name)}</button>`).join('')}</div>
+<div class="topics" data-subject="${filed[0].id}" aria-live="polite">
+<h3 class="sr">${esc(filed[0].name)}</h3>
+${fieldTopics(filed[0])}
+</div>
+<div id="field-sheet" class="word-sheet" popover role="dialog" aria-label="A word"></div>
+</section>
+
+<section class="act a-end" aria-label="Nicety for iPhone">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="The Nicety app icon: a small red leather book">
-<div>
-<h1>Nicety</h1>
-<p class="sub">Words &amp; Nuance, for iPhone</p>
-</div>
-</header>
-<p class="lede">The Books are free to read on this site. The app adds ${ADDS}.</p>
-<p class="store">${STORE.url ? `<a class="pill" href="${storeHref('app')}">Get Nicety on the App Store</a> <span>Free, with no ads and nothing to buy.</span>` : 'Coming soon to the App Store. Free, with no ads and nothing to buy.'}</p>
-<div class="prose">
-<p>Nicety is for readers who know everyday English well and want the words just beyond it: the exact word for a judgment, a feeling or a manner, and the difference between two words that almost mean the same thing. It teaches them through a hundred classic Books, each read through its most memorable passages.</p>
-
-${distinctionCard()}
-
-${lessonsSample()}
-
-${quizSample()}
-
-<h2>Also in the app</h2>
-<dl class="adds">
-<div><dt>Browse</dt><dd>Every word gathered by topic. Search finds any word, Book or lesson, and shows what a word means, how it differs from its neighbors, and where great writers used it.</dd></div>
-<div><dt>A notebook</dt><dd>Tap the bookmark on any word, distinction or passage to save it.</dd></div>
-<div><dt>Your place</dt><dd>The app keeps your place in every Book, and can put up to four passages a day on your lock screen, if you choose.</dd></div>
-</dl>
-
-<h2>Quiet by design</h2>
-<p>Nicety is free, with no ads and nothing to buy. There is no account to make, and what you save and read stays on your iPhone. The <a href="/nicety/privacy/">privacy policy</a> has the details.</p>
-
-<h2>Credits</h2>
-<p class="small">The quotations are in the public domain. The notes on them, the covers and the portraits are © 2026 Butterfly Farm Studio Limited.</p>
-</div>
+<p class="name">Nicety</p>
+<p class="store">${STORE.url ? `<a class="pill" href="${storeHref('app')}">Get it on the App Store</a>` : 'Coming soon to the App Store'}</p>
+<p><a class="pill quiet" href="/nicety/">Read the Books</a></p>
+<p class="small">The quotations are in the public domain. The notes, covers and portraits are © 2026 Butterfly Farm Studio Limited.</p>
+</section>
 </article>`
 }
+/** The page's own colors: the card's stock, the slip in its Book's color, the leaf's paper, and each Book's color for
+ *  its words in the field. The page itself is the room at dusk, whatever the hour. */
+function appCss() {
+  const slip = worldStyle(app.opening.passage.book).light
+  const shown = app.distinction.in_the_books.find((g) => g.word !== app.opening.answer).passages[0]
+  const field = fieldBooks.map((id, i) => {
+    const a = bookLook(true, colors[id] ?? '#84590F').accent
+    if (contrast(a, DUSK) < 4.5) throw new Error(`Contrast: ${id}'s words read ${contrast(a, DUSK).toFixed(2)} on the field`)
+    return `.b${i}{color:${a}}`
+  }).join('')
+  return `<style>.card{${vars(cardLook(false))}}.slip{--hall:${slip.hall};--on:${slip.on};--onsoft:${slip.onsoft}}.a-leaf .page{${vars(bookLook(false, colors[shown.book]))}}${field}</style>`
+}
+const DUSK = '#17110D'
 
 // ---------------------------------------------------------------- writing it out
 
@@ -560,9 +628,9 @@ add('/nicety/gone/', page({
 }), false)
 add('/nicety/app/', page({
   path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone',
-  description: 'A free iPhone vocabulary app for readers who want the words just beyond everyday English, taught through passages from a hundred classic Books.',
+  description: 'Try Nicety here: tell two close words apart, read the passage, take the quiz. A free iPhone vocabulary app taught through a hundred classic Books.',
   main: appPage(),
-  head: cardCss + ld({
+  stage: DUSK, head: appCss() + ld({
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Nicety: Words & Nuance', operatingSystem: 'iOS',
     applicationCategory: 'EducationalApplication', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, url: `${SITE}/nicety/app/`,
     author: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` },
@@ -636,7 +704,7 @@ for (const b of books.values()) {
     const path = `${at}${p.code}/`
     const line = opening(p)
     const links = `${p.previous ? `\n<link rel="prev" href="${at}${p.previous}/">` : ''}${p.next ? `\n<link rel="next" href="${at}${p.next}/">` : ''}`
-      + TURN
+      + (p.next ? `\n<script type="speculationrules">{"prefetch":[{"urls":["${at}${p.next}/"]}]}</script>` : '')
     add(path, page({
       path, kind: 'leaf', world, image: poster(`${b.id}/${p.code}.png`, { kind: 'passage', ...cloth, ...posterLines(p), writer: esc(p.credit.writer), work: esc(p.credit.work) }) ?? bookPoster,
       title: `${/^[“‘]/.test(line) ? line : `“${line.replace(/…$/, '')}”`} ${b.title} | Nicety`,
@@ -659,6 +727,7 @@ if (existsSync(manifest)) for (const f of JSON.parse(await readFile(manifest, 'u
 const written = []
 const put = async (rel, text) => { await mkdir(dirname(join(OUT, rel)), { recursive: true }); await writeFile(join(OUT, rel), text); written.push(rel) }
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
+for (const [rel, text] of fieldFiles()) await put(rel, text)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
   ...pages.filter((p) => p.listed).map((p) => p.path), '/nicety/privacy/', '/nicety/support/',
 ].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join('\n')}\n</urlset>\n`)

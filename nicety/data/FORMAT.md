@@ -114,6 +114,25 @@ stay in the app: show these samples, never more of them.
      show `pronunciation` between slashes, `part_of_speech`, and `definition`, or link nowhere.
   `title` is the words parted by “ / ”, as a screen reader hears the plate; `gloss` is the one-line description used
   where the distinction is listed, not shown on its card.
+- `opening`: the page's opening question, on the sarcasm passage of `distinction` (`passage`, shaped as there):
+  `question`, `choices` (two; keep this order or shuffle), `answer`. After a choice, as the app's quiz does: the word
+  that fits heads the answer (*Sarcasm*), then `why` after the right choice, or `why_after_irony` after *irony*, which
+  says irony is there too, since the card says one remark may be both. `*word*` is italic. Written for the site from
+  the card's test and explanation.
+- `distinction_question`: a question on the same distinction from a lesson's quiz (*Irony and Implication*, lesson
+  5), shaped as `question`; it asks *irony*, the word the opening question does not.
+- `lock_screen`: one passage notification as the app writes it (`formatNotification` in Nicety's
+  `app/src/lib/notification-format.ts`). `title` is the passage's word with a capital, the one bold line; `body` is
+  the Book's title on its first line, then the quotation whole, both in the body's weight. There is no subtitle, and
+  the author is not on the lock screen. The app never cuts a passage: iOS shows the title and about four lines of the
+  body, ending in “…”, and the reader expands it to read the rest. `expanded` is the long-press view: the word
+  semibold, the Book under it smaller in the soft ink, the quotation at body size, then `attribution` smaller, all in
+  the system's type on the reader's paper, with no accent or mark. `book` and `code` link to the passage. Notifications
+  are quiet: no sound, no badge, up to four a day, only Book passages.
+- `words_by_topic`: every word a Book passage teaches, filed as Browse files the words: `subjects` in the catalogue's
+  order (`id`, `name`), each with its `topics` A to Z (`id`, `name`), each with its `words` A to Z (`word`, `meaning`,
+  and `book` and `code`, the first passage in shelf order that teaches it). `words` counts the words taught; `filed`
+  counts those filed (a word whose topic Browse does not show is left out).
 
 ## May be null or empty
 
