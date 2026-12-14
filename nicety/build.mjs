@@ -133,7 +133,12 @@ function hallLook(dark, cover) {
 function worldStyle(id) {
   const cover = colors[id] ?? '#84590F'
   const light = { ...bookLook(false, cover), ...hallLook(false, cover) }, dark = { ...bookLook(true, cover), ...hallLook(true, cover) }
+  // The lamp's light on the cloth (books.css draws it): how far it is lit near the lamp and dimmed far from it. Each
+  // only ever helps the cloth's lettering: cloth with dark words is lit, cloth with light words is dimmed.
+  Object.assign(light, light.on === WALNUT ? { lit: 0.24, dimmed: 0 } : { lit: 0, dimmed: 0.22 })
+  Object.assign(dark, { lit: 0.05, dimmed: 0.32 })
   for (const [name, l] of [['light', light], ['dark', dark]]) {
+    for (const k of ['on', 'onsoft']) for (const c of [mix(l.hall, '#FFFFFF', l.lit), mix(l.hall, '#000000', l.dimmed)]) if (contrast(l[k], c) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], c).toFixed(2)} on its cloth in the lamp's light`)
     for (const k of ['ink', 'soft', 'faint', 'accent']) if (contrast(l[k], l.paper) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.paper).toFixed(2)} on its paper`)
     for (const k of ['on', 'onsoft']) if (contrast(l[k], l.hall) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.hall).toFixed(2)} on its cloth`)
   }
