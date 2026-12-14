@@ -1,29 +1,49 @@
-// Nicety's pages work without this. It adds the shelf's two arrangements and its subjects, and the arrow keys
+// Nicety's pages work without this. It adds the shelf's arrangements and its spines' covers, and the arrow keys
 // between a Book's passages. Nothing is stored but the shelf's arrangement, for the visit, in this browser.
 (() => {
   const d = document
-  const arrange = d.querySelector('.arrange')
-  if (arrange) {
-    const tags = d.querySelector('.tags'), subject = d.getElementById('by-subject'), writer = d.getElementById('by-writer')
-    const status = d.getElementById('shelf-count')
-    const press = (group, b) => group.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)))
-    const show = (how) => {
-      const w = how === 'writer'
-      press(arrange, arrange.querySelector(`[data-arrange="${w ? 'writer' : 'subject'}"]`))
-      writer.hidden = !w; subject.hidden = w
-      tags.hidden = w
-      try { sessionStorage.setItem('nicety-shelf', w ? 'writer' : 'subject') } catch {}
+  // The shelf. Its spines stand by color, by date or by writer, and a spine touched tips out to show its cover:
+  // under a finger the first touch shows it and the second opens the Book; a mouse or the keyboard shows it in passing.
+  const wall = d.querySelector('.spines')
+  if (wall) {
+    const sort = d.querySelector('.sort')
+    const by = (how) => {
+      for (const b of sort.children) b.setAttribute('aria-pressed', String(b.dataset.sort === how))
+      wall.append(...[...wall.children].sort((a, b) => a.dataset[how] - b.dataset[how]))
+      try { sessionStorage.setItem('nicety-shelf', how) } catch {}
     }
-    arrange.hidden = false; tags.hidden = false
-    arrange.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) show(b.dataset.arrange) })
-    tags.addEventListener('click', (e) => {
-      const b = e.target.closest('button'); if (!b) return
-      press(tags, b)
-      let n = 0
-      for (const li of subject.children) { const on = !b.dataset.tag || li.dataset.tags.split(' ').includes(b.dataset.tag); li.hidden = !on; n += on }
-      status.textContent = `${b.textContent}: ${n} ${n === 1 ? 'Book' : 'Books'}`
-    })
-    try { if (sessionStorage.getItem('nicety-shelf') === 'writer') show('writer') } catch {}
+    sort.hidden = false
+    sort.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && b.getAttribute('aria-pressed') !== 'true') { shut(); by(b.dataset.sort) } })
+    try { const kept = sessionStorage.getItem('nicety-shelf'); if (kept === 'date' || kept === 'writer') by(kept) } catch {}
+    let out = null, finger = false
+    const shut = () => { if (!out) return; out.classList.remove('out'); out.querySelector('.face').hidden = true; out = null }
+    const tip = (li) => {
+      if (li === out) return
+      shut()
+      const face = li.querySelector('.face'); if (!face) return
+      out = li; li.classList.add('out'); face.hidden = false
+      // the cover stays on the page, however near the edge its spine stands
+      const at = li.getBoundingClientRect(), half = face.offsetWidth / 2, mid = at.left + at.width / 2, edge = 8
+      face.style.setProperty('--shift', `${Math.max(edge + half - mid, Math.min(0, innerWidth - edge - half - mid))}px`)
+    }
+    wall.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' }, true)
+    wall.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li && finger && e.detail && li !== out && li.querySelector('.face')) { e.preventDefault(); tip(li) } })
+    wall.addEventListener('pointerover', (e) => { const li = e.pointerType === 'mouse' && e.target.closest('li'); if (li) tip(li) })
+    wall.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') shut() })
+    wall.addEventListener('focusin', (e) => { const li = e.target.closest('li'); if (li && e.target.matches(':focus-visible')) tip(li) })
+    wall.addEventListener('focusout', () => { if (!finger) shut() })
+    d.addEventListener('click', (e) => { if (!e.target.closest('.spines')) shut() })
+    d.addEventListener('keydown', (e) => { if (e.key === 'Escape') shut() })
+    addEventListener('pageshow', (e) => { if (e.persisted) shut() })
+    // with a mouse, a shelf too long for the screen is drawn along by its arrows
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) for (const m of d.querySelectorAll('.mood')) {
+      const row = m.querySelector('.row'); if (row.scrollWidth <= row.clientWidth + 4) continue
+      const box = d.createElement('div'); box.className = 'along'; box.setAttribute('aria-hidden', 'true')
+      const [back, on] = [['‹', -1], ['›', 1]].map(([t, way]) => { const b = d.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.textContent = t; b.addEventListener('click', () => row.scrollBy({ left: way * row.clientWidth * 0.8, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })); return b })
+      const ends = () => { back.disabled = row.scrollLeft < 4; on.disabled = row.scrollLeft > row.scrollWidth - row.clientWidth - 4 }
+      row.addEventListener('scroll', ends, { passive: true }); ends()
+      box.append(back, on); m.querySelector('.mood-head').append(box)
+    }
   }
   // A question from a quiz, answered as the app answers it: the choices shuffled, the word that fits set in the
   // blank, the reason given whichever was chosen. Nothing is kept.
@@ -141,13 +161,18 @@
   }
   // Leaving a page: a leaf goes the way it is turned, and a Book taken down is the one cover drawn apart, so that
   // it grows into its own page. The page arriving does its half in its own head.
+  let touched = null
+  d.addEventListener('click', (e) => { touched = e.target.closest?.('a.bk') ?? null }, true)
   addEventListener('pageswap', (e) => {
     const to = e.viewTransition && e.activation?.entry?.url
     if (!to) return
     if (next && next.href === to) return e.viewTransition.types.add('onward')
     if (prev && prev.href === to) return e.viewTransition.types.add('back')
     for (const i of d.querySelectorAll('a.bk img')) i.style.viewTransitionName = ''
-    const cover = [...d.querySelectorAll('a.bk img')].find((i) => i.closest('a').href === to && i.offsetParent)
+    // the cover that grows into its Book's page is the one touched, else one in view
+    const all = [...d.querySelectorAll('a.bk img')].filter((i) => i.closest('a').href === to && i.offsetParent)
+    const seen = (i) => { const r = i.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth }
+    const cover = all.find((i) => i.closest('a') === touched) ?? all.find(seen)
     if (cover) cover.style.viewTransitionName = 'cover'
   })
   addEventListener('pageshow', () => d.querySelectorAll('a.bk img[style]').forEach((i) => { i.style.viewTransitionName = '' }))

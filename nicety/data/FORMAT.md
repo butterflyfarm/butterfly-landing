@@ -10,6 +10,13 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
   `writer_sort` for an A–Z by surname, `year`, `date` to show where present, `translator`, `color`, `passages`, `tags`,
   and `published`: whether its pages are written here); `tags`, the shelves a Book can be found on (`id`, `title`).
   List an unpublished Book on the shelf only if the site wants to show what is coming.
+  Each Book has `line`: its one line for the shelf (`code`, the passage it is quoted from, to link to; `text`, whole
+  sentences or whole verse lines from that passage, verse with its line breaks, at most about 125 characters, `*word*`
+  and `_word_` italic; `band`, 1 to 12 for the strongest, the order to use them in the bands between shelves, else
+  null), or null. The lines are chosen by hand in Nicety's `data/web-book-lines.json`; nothing in them is new text,
+  and a speaker's name opening a verse line is left out. The order of `books` is the app's shelf: approachable first
+  (ease of reading, fame and balance), then rearranged within four places so neighbouring spines differ in colour. It
+  is a fair guide to which Books lead a subject, not a strict ranking by fame.
 - `books/<id>.json`: a Book.
 - `writers/<id>.json`: a writer of a published Book: `name`, `dates`, `translator` (the translator's name, a string,
   where the app credits the writer's Books in translation; else null),
