@@ -40,7 +40,7 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 /** The data's one markup, *italic*, as HTML. `forms`: the taught word's forms to mark. `stage`: bracketed spans are
  *  stage directions (italic, the brackets upright). */
-function rich(text, { forms, stage } = {}) {
+function rich(text, { forms, stage, sheet } = {}) {
   let s = text
   if (stage) s = s.replace(/\[([^\]]+)\]/g, '[\u0003$1\u0004]')
   if (forms?.length) {
@@ -48,7 +48,7 @@ function rich(text, { forms, stage } = {}) {
     s = s.replace(new RegExp(`(?<![\\p{L}\\p{N}])(${any})(?![\\p{L}\\p{N}])`, 'giu'), '\u0001$1\u0002')
   }
   return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>')
-    .replaceAll('\u0001', '<mark>').replaceAll('\u0002', '</mark>').replaceAll('\u0003', '<i class="sd">').replaceAll('\u0004', '</i>')
+    .replaceAll('\u0001', sheet ? '<mark><button type="button" popovertarget="word-sheet">' : '<mark>').replaceAll('\u0002', sheet ? '</button></mark>' : '</mark>').replaceAll('\u0003', '<i class="sd">').replaceAll('\u0004', '</i>')
 }
 const plain = (s) => s.replace(/\*([^*]+)\*/g, '$1')
 const paragraphs = (text, cls = '') => text.split(/\n{2,}/).map((p) => `<p${cls ? ` class="${cls}"` : ''}>${rich(p)}</p>`).join('\n')
@@ -121,11 +121,21 @@ function world(dark, cover, page) {
   }
 }
 const vars = (look) => Object.entries(look).map(([k, v]) => `--${k}:${v}`).join(';')
+/** The cloth a Book's pages lie on: its cover's colour, filling the page behind the paper. By day the cover's colour
+ *  as it is where dark words read well on it; otherwise deepened until light words do. At night, deepened further. */
+const CHALK = '#FFFBF2', WALNUT = '#1F1612', NIGHT = '#0F0C0A'
+function hallLook(dark, cover) {
+  const deepen = (from, reads) => { let c = from; for (let w = 0.04; contrast(CHALK, c) < reads && w <= 1; w += 0.04) c = mix(from, NIGHT, w); return c }
+  if (!dark && contrast(WALNUT, cover) >= 6.5) return { hall: cover, on: WALNUT, onsoft: mix(WALNUT, cover, 0.18) }
+  const hall = dark ? deepen(mix(cover, NIGHT, 0.5), 8.5) : deepen(cover, 6.5)
+  return { hall, on: CHALK, onsoft: mix(CHALK, hall, 0.18) }
+}
 function worldStyle(id) {
   const cover = colors[id] ?? '#84590F'
-  const light = bookLook(false, cover), dark = bookLook(true, cover)
-  for (const [name, l] of [['light', light], ['dark', dark]]) for (const k of ['ink', 'soft', 'faint', 'accent']) {
-    if (contrast(l[k], l.paper) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.paper).toFixed(2)} on its paper`)
+  const light = { ...bookLook(false, cover), ...hallLook(false, cover) }, dark = { ...bookLook(true, cover), ...hallLook(true, cover) }
+  for (const [name, l] of [['light', light], ['dark', dark]]) {
+    for (const k of ['ink', 'soft', 'faint', 'accent']) if (contrast(l[k], l.paper) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.paper).toFixed(2)} on its paper`)
+    for (const k of ['on', 'onsoft']) if (contrast(l[k], l.hall) < 4.5) throw new Error(`Contrast: ${id} ${name} ${k} reads ${contrast(l[k], l.hall).toFixed(2)} on its cloth`)
   }
   return { light, dark, css: `<style>:root{${vars(light)}}@media (prefers-color-scheme:dark){:root{${vars(dark)}}}</style>` }
 }
@@ -137,6 +147,8 @@ const ROOM = { light: { paper: '#F3ECDD' }, dark: { paper: '#19130F' } }
 const assetHash = async (name) => createHash('sha1').update(await readFile(join(OUT, name))).digest('hex').slice(0, 8)
 const CSS = `/nicety/books.css?v=${await assetHash('books.css')}`
 const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
+/** A leaf arriving comes in from the side it was turned from. In the head, since it must be heard before the page is first drawn. */
+const TURN = `\n<script>addEventListener('pagereveal',function(e){var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back')})</script>`
 const FLOWER = '<span class="flower" aria-hidden="true">❦\uFE0E</span>'
 
 const storeHref = (ct) => STORE.url ? `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8` : '/nicety/app/'
@@ -170,16 +182,16 @@ function page({ path, title, description, world, kind, head = '', main, image, n
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
-<meta name="theme-color" content="${paper.light.paper}" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="${paper.dark.paper}" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="${paper.light.hall ?? paper.light.paper}" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="${paper.dark.hall ?? paper.dark.paper}" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="${kind === 'leaf' ? 'article' : 'website'}">
 <meta property="og:site_name" content="Nicety">
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}${image ?? '/nicety/img/link-preview.jpg'}">${image ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
-<meta name="twitter:card" content="${image ? 'summary' : 'summary_large_image'}">
+<meta property="og:image" content="${SITE}${image ?? '/nicety/img/link-preview.jpg'}">${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
 <link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/Newsreader-N16-400.woff2" crossorigin>
@@ -216,7 +228,7 @@ const crumbs = (...items) => ld({
 // ---------------------------------------------------------------- the shelf
 
 /** A Book standing on the shelf: its cover, and its name under the ledge. */
-function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, (min-width: 37em) 22vw, 30vw', name = true } = {}) {
+function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, (min-width: 37em) 22vw, (min-width: 30em) 30vw, 45vw', name = true } = {}) {
   const cover = `<span class="stand">${picture('covers', b.id, { sizes, name: name && b.published ? `cover-${b.id}` : '' })}</span>`
   const cap = `<span class="cap"><span class="t">${esc(b.title)}</span> <span class="w">${esc(b.writer)}</span>${b.published ? '' : ' <span class="sr">(not yet here)</span>'}</span>`
   return b.published ? `<a class="bk" href="/nicety/${b.id}/">${cover}${cap}</a>` : `<div class="bk soon">${cover}${cap}</div>`
@@ -280,17 +292,19 @@ function bookPage(b, notice = '') {
   const entry = (p) => `<li><a href="/nicety/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(opening(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
   const rows = (b.invitation ?? []).map((code) => P.find((p) => p.code === code)).filter(Boolean)
   const w = writers.get(b.writer.id)
+  const date = titleDate(b)
   return `<article class="book">
-<div class="plate">${picture('covers', b.id, { alt: `The cover of ${b.title}`, sizes: '(min-width: 56em) 44em, 100vw', eager: true, name: `cover-${b.id}` })}</div>
-<header class="title-page">
+<header class="hall">
 ${notice ? `<p class="notice" role="status">${notice}</p>` : ''}
+<div class="cover">${picture('covers', b.id, { alt: `The cover of ${b.title}`, sizes: '(min-width: 52em) 24em, 72vw', eager: true, name: `cover-${b.id}` })}</div>
+<div class="title-page">
 <h1>${esc(b.title)}</h1>
 ${byline(b)}
-${FLOWER}
-<p class="date${/^[MDCLXVI]+$/.test(titleDate(b)) ? ' roman' : ''}">${esc(titleDate(b))}</p>
 <p><a class="pill" href="/nicety/${b.id}/${P[0].code}/">Begin reading</a></p>
-<p class="counts">${count(P.length, 'passage')} <span aria-hidden="true">·</span> ${count(words, 'word')}</p>
+<p class="counts">${date ? `<span class="date${/^[MDCLXVI]+$/.test(date) ? ' roman' : ''}">${esc(date)}</span> <span aria-hidden="true">·</span> ` : ''}${count(P.length, 'passage')} <span aria-hidden="true">·</span> ${count(words, 'word')}</p>
+</div>
 </header>
+<div class="sheet">
 <section class="about" aria-labelledby="about-h">
 <h2 id="about-h" class="label">This Book</h2>
 ${paragraphs(b.about)}
@@ -314,14 +328,15 @@ ${w ? `<section class="writer-note" aria-labelledby="writer-h">
 <p><a class="more" href="/nicety/writers/${w.id}/">More on ${esc(w.name)}</a></p>
 </div>
 </section>` : ''}
+</div>
 </article>`
 }
 
 // ---------------------------------------------------------------- a passage
 
-function quotation(p) {
+function quotation(p, sheet = false) {
   const verse = hasVerse(p.text)
-  const opts = { forms: p.marked, stage: !!p.turns?.length }
+  const opts = { forms: p.marked, stage: !!p.turns?.length, sheet }
   if (p.turns?.length) return p.turns.map((t) => `<div class="turn"><p class="speaker">${esc(t.speaker)}</p>\n${body(t.body, verse, opts)}</div>`).join('\n')
   return body(p.text, verse, opts)
 }
@@ -357,21 +372,31 @@ ${f.overlap ? paragraphs(f.overlap) : ''}
 ${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.map((g) => `<div class="o" aria-hidden="true">${body(g.original.replace(/^\n+|\s+$/g, '').replace(/^[\p{Lu}][\p{L} .’'-]{0,30}: /u, ''), true)}</div><div class="p">${paraphrase(g.paraphrase)}</div>`).join('\n')}</div>` : `<div class="p">${paraphrase(p.plain_english)}</div>`}
 </details>`
   const credit = [esc(p.credit.writer), `<cite>${esc(p.credit.work)}</cite>`, p.part && !/^[^a-z]+$/.test(p.part) ? esc(p.part) : null, p.credit.translator ? `tr. ${esc(p.credit.translator)}` : null].filter(Boolean).join(', ')
+  const size = hasVerse(p.text) || p.turns?.length ? '' : p.text.length <= 150 ? ' short' : p.text.length <= 330 ? ' middling' : ''
   return `<article class="leaf">
 <h1 class="running"><a class="in" href="${at}">${esc(b.title)}</a> <span class="where">Passage ${p.number} of ${b.passages.length}</span></h1>
+<div class="sheet page">
 ${p.context ? `<p class="context">${rich(p.context)}</p>` : ''}
-<blockquote class="quotation${hasVerse(p.text) ? ' verse' : ''}">
-${quotation(p)}
+<blockquote class="quotation${hasVerse(p.text) ? ' verse' : ''}${size}">
+${quotation(p, true)}
 </blockquote>
 <p class="credit">${credit}</p>
 ${pe || ''}
-${FLOWER}
+<div id="word-sheet" class="word-sheet" popover role="dialog" aria-label="The word: ${esc(lead.word)}">
+<p class="headword"><dfn>${esc(lead.word)}</dfn>${lead.pronunciation ? ` <span class="pron">/${esc(lead.pronunciation)}/</span>` : ''}</p>
+${lead.part_of_speech || lead.register ? `<p class="pos">${[lead.part_of_speech, lead.register].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
+<p class="gloss">${rich(lead.meaning)}</p>
+<p class="sheet-ways"><a href="#word-h">The note on this word</a><button type="button" popovertarget="word-sheet" popovertargetaction="hide">Close</button></p>
+</div>
+</div>
+<div class="sheet notes">
 <section class="word" aria-labelledby="word-h">
 <h2 id="word-h" class="label">The word</h2>
 ${wordNote(lead, true)}
 ${others.length ? `<h3 class="label also">Also in this passage</h3>\n${others.map((w) => wordNote(w, false)).join('\n')}` : ''}
 </section>
 ${fine}
+</div>
 <nav class="onward" aria-label="This Book">
 ${p.next ? `<a class="pill" rel="next" href="${at}${p.next}/">Next passage</a>` : `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon to iPhone')}</p></div>`}
 <p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a>${p.next ? '' : ` <span aria-hidden="true">·</span> <a href="/nicety/">The shelf</a>`}</p>
@@ -544,17 +569,66 @@ add('/nicety/app/', page({
   }),
 }))
 
+// The picture a shared link shows: a poster, where nicety/posters.mjs has made one (it reads what each should say
+// from nicety/.posters.json, written here); until then, the Book's cover.
+const posters = []
+function poster(file, spec) {
+  posters.push({ file, ...spec })
+  return existsSync(join(OUT, 'img/posters', file)) ? `/nicety/img/posters/${file}` : null
+}
+/** What a passage's poster quotes: its first sentences, or its first lines of verse, as many as read well at that size. */
+function posterLines(p) {
+  const whole = (p.turns?.length ? p.turns[0].body : p.text).trim(), room = 150
+  const ends = /(?:[.!?…]|—(?=["”’]))["”’)]*$/
+  const blocks = whole.split(/\n{2,}/)
+  const verse = blocks[0].includes('\n') && blocks[0].split('\n').every((l) => l.trim().length <= 75)
+  let s = whole
+  if (whole.length > room || (!verse && blocks.length > 3)) {
+    if (verse) {
+      const lines = blocks[0].split('\n').map((l) => l.trim())
+      let n = 1
+      while (n < lines.length && n < 5 && lines.slice(0, n + 1).join('\n').length <= room) n++
+      // end on a line that ends a sentence, where one of the lines kept does
+      let end = n
+      while (end > 1 && !ends.test(lines[end - 1])) end--
+      s = lines.slice(0, ends.test(lines[end - 1]) ? end : n).join('\n')
+    } else {
+      // whole sentences, across at most three paragraphs
+      s = ''
+      let paras = 0
+      out: for (const block of blocks) {
+        if (++paras > 3) break
+        const sentences = block.replace(/\s*\n\s*/g, ' ').match(/.+?(?:(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|Capt|Rev|Hon|vs|etc|i\.e|e\.g))[.!?…]["”’)]*(?=\s|$)|$)/gs) ?? [block]
+        for (const [i, t] of sentences.entries()) {
+          if ((s + t).length + 1 > room) break out
+          s += (i ? '' : s ? '\n' : '') + t
+        }
+      }
+      if (!s) {
+        // one long sentence: as far as its last clause that fits
+        const one = blocks[0].replace(/\s*\n\s*/g, ' '), cut = one.slice(0, room), clause = Math.max(cut.lastIndexOf(', '), cut.lastIndexOf('; '), cut.lastIndexOf(': '), cut.lastIndexOf(' — '))
+        s = clause > 60 ? cut.slice(0, clause) : clip(one, room)
+      }
+    }
+    if (!ends.test(s)) s = s.replace(/[,;:—…\s]+$/, '') + '…'
+  } else if (!verse) s = blocks.map((b) => b.replace(/\s*\n\s*/g, ' ')).join('\n')
+  if ((s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0)) s += '”'
+  return { html: rich(s, { forms: p.marked, stage: !!p.turns?.length }).replace(/\n+/g, '<br>'), verse }
+}
+
 for (const b of books.values()) {
   const world = worldStyle(b.id)
+  const cloth = { hall: world.light.hall, on: world.light.on, onsoft: world.light.onsoft }
+  const bookPoster = poster(`${b.id}.jpg`, { kind: 'book', ...cloth, cover: b.id, title: esc(b.title), writer: esc(b.writer.name), counts: `${count(b.passages.length, 'passage')} · ${count(new Set(b.passages.flatMap((p) => p.words.map((w) => w.word))).size, 'word')}` }) ?? bookImage(b.id)
   const at = `/nicety/${b.id}/`
   const about = clip(firstSentence(b.about) + ` Read it through ${b.passages.length} of its most memorable passages, each with a note on the word it teaches.`, 300)
   const bookLd = ld({
     '@context': 'https://schema.org', '@type': 'Book', name: b.title, author: { '@type': 'Person', name: b.writer.name },
     ...(b.year ? { datePublished: String(b.year) } : {}), url: SITE + at, image: SITE + bookImage(b.id),
   }) + crumbs(['Nicety', '/nicety/'], [b.title, at])
-  add(at, page({ path: at, kind: 'title', world, title: `${b.title}, by ${b.writer.name} | Nicety`, description: about, image: bookImage(b.id), main: bookPage(b), head: bookLd }))
+  add(at, page({ path: at, kind: 'title', world, title: `${b.title}, by ${b.writer.name} | Nicety`, description: about, image: bookPoster, main: bookPage(b), head: bookLd }))
   add(`${at}left/`, page({
-    path: `${at}left/`, canonical: at, noindex: true, kind: 'title', world, title: `${b.title}, by ${b.writer.name} | Nicety`, description: about, image: bookImage(b.id),
+    path: `${at}left/`, canonical: at, noindex: true, kind: 'title', world, title: `${b.title}, by ${b.writer.name} | Nicety`, description: about, image: bookPoster,
     main: bookPage(b, `That passage has left this Book. Here is <cite>${esc(b.title)}</cite> as it stands.`),
   }), false)
   for (const p of b.passages) {
@@ -562,8 +636,9 @@ for (const b of books.values()) {
     const path = `${at}${p.code}/`
     const line = opening(p)
     const links = `${p.previous ? `\n<link rel="prev" href="${at}${p.previous}/">` : ''}${p.next ? `\n<link rel="next" href="${at}${p.next}/">` : ''}`
+      + TURN
     add(path, page({
-      path, kind: 'leaf', world, image: bookImage(b.id),
+      path, kind: 'leaf', world, image: poster(`${b.id}/${p.code}.png`, { kind: 'passage', ...cloth, ...posterLines(p), writer: esc(p.credit.writer), work: esc(p.credit.work) }) ?? bookPoster,
       title: `${/^[“‘]/.test(line) ? line : `“${line.replace(/…$/, '')}”`} ${b.title} | Nicety`,
       description: clip(plain(p.text).replace(/\s*\n+\s*/g, ' / '), 240) + ` (${p.credit.writer}, ${p.credit.work}; the word: ${p.title})`,
       main: passagePage(b, p), head: links + crumbs(['Nicety', '/nicety/'], [b.title, at], [`Passage ${p.number}`, path]),
@@ -588,4 +663,5 @@ await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns=
   ...pages.filter((p) => p.listed).map((p) => p.path), '/nicety/privacy/', '/nicety/support/',
 ].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join('\n')}\n</urlset>\n`)
 await writeFile(manifest, JSON.stringify(written))
+await writeFile(join(HERE, '.posters.json'), JSON.stringify(posters))
 console.log(`Nicety: ${pages.length} pages (${books.size} Books, ${[...books.values()].reduce((n, b) => n + b.passages.length, 0)} passages, ${writers.size} writers).`)

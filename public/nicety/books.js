@@ -55,6 +55,38 @@
     pick.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) choose(words.indexOf(b)) })
   }
   const next = d.querySelector('a[rel=next]'), prev = d.querySelector('a[rel=prev]')
+  // The taught word's sheet: closed by its own link to the note; where a browser has no such sheets, the word goes
+  // straight to the note.
+  const sheet = d.getElementById('word-sheet')
+  if (sheet) {
+    if (!('popover' in sheet)) d.querySelectorAll('mark button').forEach((b) => b.addEventListener('click', () => d.getElementById('word-h').scrollIntoView()))
+    else sheet.querySelector('a').addEventListener('click', () => sheet.hidePopover())
+  }
+  // The leaf leaves the way it is turned; the page arriving does its half in its own head.
+  addEventListener('pageswap', (e) => {
+    const to = e.viewTransition && e.activation?.entry?.url
+    if (!to) return
+    if (next && next.href === to) e.viewTransition.types.add('onward')
+    else if (prev && prev.href === to) e.viewTransition.types.add('back')
+  })
+  // A swipe turns the leaf, as the arrow keys do: sideways, quick, and not while choosing text.
+  if (next || prev) {
+    let from = null
+    d.addEventListener('touchstart', (e) => {
+      // not from the screen's edges, which are the browser's own way back and forward, nor over the word's sheet
+      const t = e.touches[0], edge = t.clientX < 28 || t.clientX > innerWidth - 28
+      const busy = e.target.closest?.('[popover]') || sheet?.matches(':popover-open')
+      from = e.touches.length === 1 && !edge && !busy ? { x: t.clientX, y: t.clientY, at: e.timeStamp } : null
+    }, { passive: true })
+    d.addEventListener('touchend', (e) => {
+      if (!from) return
+      const t = e.changedTouches[0], dx = t.clientX - from.x, dy = t.clientY - from.y, quick = e.timeStamp - from.at < 600
+      from = null
+      if (!quick || Math.abs(dx) < 70 || Math.abs(dy) > 45 || String(getSelection()).length) return
+      const a = dx < 0 ? next : prev
+      if (a) a.click()
+    }, { passive: true })
+  }
   if (next || prev) d.addEventListener('keydown', (e) => {
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
     if (/^(INPUT|TEXTAREA|SELECT|SUMMARY)$/.test(e.target.tagName) || e.target.isContentEditable) return
