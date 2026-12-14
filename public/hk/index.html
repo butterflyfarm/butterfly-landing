@@ -70,7 +70,7 @@
   #more .mr{display:flex;gap:6px;align-items:center}
   #more .mr button{flex:1;white-space:nowrap;padding:7px 10px}
   #more label.mr{justify-content:space-between;gap:12px} #more label.mr input{flex:1;width:auto}
-  #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #more #bNext{flex:0 0 auto}
+  #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #mName.nx::before{content:"Next: ";color:#b9c6cf} #more #bNext{flex:0 0 auto}
   #bQ::before{content:"Detail: "}
   #tourS{position:fixed;z-index:7;left:50%;top:max(12px,env(safe-area-inset-top));transform:translate(-50%,-8px);max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;padding:9px 12px 9px 16px;border-radius:20px;
     border:1px solid rgba(255,196,128,.45);background:rgba(9,20,28,.86);color:#fff4df;font:inherit;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .35s,transform .35s;touch-action:manipulation}
@@ -7013,17 +7013,25 @@ function interBar(M, t) {
   M.t = t + 4 * b;
 }
 /* (begin the in-between music: `pre` bars of strings first, `min` bars of tune at least) */
-function mInter(M, pre, min) { const c = M.ctx; M.it = { stage: pre ? 'pre' : 'body', k: 0, pre, min, n: 0, mel: M.melN = (M.melN || 0) + 1, ready: () => !M.locked && !M.hold && M.mode !== 'song' && M.el.readyState >= 3 && !M.el.error }; M.t = c.currentTime + .12; M.n.dl.delayTime.setValueAtTime(45 / M_INT.bpm, c.currentTime); }
-function mShow(M) { const r = document.getElementById('mNow'), s = M_SONGS[M.si]; r.hidden = !(M.on && M.el && M.mode !== 'old'); if (!s) return; const nm = document.getElementById('mName'); nm.textContent = s.name; nm.lang = s.lang;
+function mInter(M, pre, min) { const c = M.ctx; M.it = { stage: pre ? 'pre' : 'body', k: 0, pre, min, n: 0, mel: M.melN = (M.melN || 0) + 1, ready: () => !M.locked && !M.hold && M.mode !== 'song' && M.cur === M.si && M.el.readyState >= 3 && !M.el.error }; M.t = c.currentTime + .12; M.n.dl.delayTime.setValueAtTime(45 / M_INT.bpm, c.currentTime); }
+function mShow(M) { const r = document.getElementById('mNow'), s = M_SONGS[M.si]; r.hidden = !(M.on && M.el && M.mode !== 'old'); if (!s) return; const nm = document.getElementById('mName'); nm.textContent = s.name; nm.lang = s.lang; nm.classList.toggle('nx', !(M.mode === 'song' && M.el && !M.el.paused));
   try { if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: s.name }); } catch (e) { /* not on this browser */ } }
-function mLoad(M, i) { M.si = i; M.el.src = mSongURL(M_SONGS[i].file); M.el.load(); mShow(M); }
-/* (a phone lets a recording begin only from a touch: so on the touch that puts the music on it is begun, silent, and stopped again; after that the page may start it itself) */
-function mUnlock(M) { const el = M.el; M.locked = false; try { const p = el.play(); if (p && p.then) p.then(() => { if (M.mode !== 'song') el.pause(); }, e => { if (e && e.name === 'NotAllowedError') M.locked = true; }); } catch (e) { /* no sound */ } }
+/* (the whole file is fetched and handed to the player in one piece, kept for the next time round: an iPhone plays a recording straight from a server only
+   if the server can send it in parts, and this site's does not) */
+function mLoad(M, i) { const el = M.el, s = M_SONGS[i], k = M.lk = (M.lk || 0) + 1; M.si = i; mShow(M); const set = () => { if (k !== M.lk) return; el.src = s.url; el.load(); M.cur = i; };   /* (M.cur: the song the player holds) */
+  if (M.cur === i) { try { el.pause(); if (el.currentTime > .05) el.currentTime = 0; } catch (e) { /* not seekable */ } return; }
+  if (M.cur != null) try { el.pause(); } catch (e) { /* nothing playing */ }
+  if (s.url) { set(); return; }
+  fetch(mSongURL(s.file)).then(r => { if (!r.ok) throw new Error('no file'); return r.arrayBuffer(); }).then(b => { s.url = URL.createObjectURL(new Blob([b], { type: 'audio/mp4' })); set(); }).catch(() => { if (k === M.lk) mSongFail(M); }); }
+/* (a moment of silence, as a recording: what the first touch plays, see mUnlock) */
+function mHush() { const n = 2400, b = new Uint8Array(44 + n * 2), d = new DataView(b.buffer), w = (o, t) => { for (let i = 0; i < t.length; i++) b[o + i] = t.charCodeAt(i); }; w(0, 'RIFF'); d.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt '); d.setUint32(16, 16, true); d.setUint16(20, 1, true); d.setUint16(22, 1, true); d.setUint32(24, 24000, true); d.setUint32(28, 48000, true); d.setUint16(32, 2, true); d.setUint16(34, 16, true); w(36, 'data'); d.setUint32(40, n * 2, true); return URL.createObjectURL(new Blob([b], { type: 'audio/wav' })); }
+/* (a phone lets a recording begin only from a touch: so on the touch that puts the music on the player plays a moment of silence, or the song, unheard, if it has come; after that the page may start it itself) */
+function mUnlock(M) { const el = M.el; M.locked = false; if (!el.getAttribute('src')) el.src = mHush(); try { const p = el.play(); if (p && p.then) p.then(() => { if (M.mode !== 'song') el.pause(); }, e => { if (e && e.name === 'NotAllowedError') M.locked = true; }); } catch (e) { /* no sound */ } }
 function mSongs(M) { const c = M.ctx, n = M.n; M.mode = 'old';
   try { const el = new Audio(); el.preload = 'auto'; el.setAttribute('playsinline', ''); n.sg = c.createGain(); n.sg.gain.value = 0; n.sout = c.createGain(); n.sout.gain.value = 0; c.createMediaElementSource(el).connect(n.sg); n.sg.connect(n.sout); n.sout.connect(c.destination); M.el = el;
-    el.addEventListener('ended', () => mEnded(M)); el.addEventListener('error', () => mSongFail(M)); el.addEventListener('playing', () => { if (M.mode === 'song') M.fail = 0; });
+    el.addEventListener('ended', () => mEnded(M)); el.addEventListener('error', () => mSongFail(M)); el.addEventListener('playing', () => { if (M.mode === 'song') M.fail = 0; mShow(M); }); el.addEventListener('pause', () => mShow(M));
     let i = 0; try { i = (+localStorage.getItem('hk-song') || 0) % M_SONGS.length; } catch (e) { /* storage blocked */ }
-    M.mode = 'inter'; mLoad(M, i); mInter(M, 0, 4); mUnlock(M); } catch (e) { M.mode = 'old'; M.el = null; } }
+    M.mode = 'inter'; M.si = i; mUnlock(M); mInter(M, 0, 4); mLoad(M, i); } catch (e) { M.mode = 'old'; M.el = null; } }
 /* (the song begins: timed so that its first full bar falls on the bar line after the bar that led in) */
 function mSongGo(M) { const I = M.it, c = M.ctx, el = M.el; clearTimeout(M.goT); M.goT = 0; if (!I || I.stage !== 'hand') return; M.it = null; M.mode = 'song'; M.fo = false;
   try { if (el.currentTime > .05) el.currentTime = 0; } catch (e) { /* not seekable yet */ }
