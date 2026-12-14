@@ -28,7 +28,7 @@
 body.room {
   --paper: #F3ECDD; --ink: #2B2119; --soft: #5E4E3E; --faint: #6C5B46; --accent: #7B520C;
   --uline: #B49762; --rule: #CDBD9E; --hairline: #DCCFB5; --surface: #F9F4E8; --tint: #EADFC8;
-  --wall: radial-gradient(130% 110% at 6% -12%, #FDF9F0 0%, #F3ECDD 46%, #E9DEC9 100%);
+  --glow: 253 249 240;
   --ledge: linear-gradient(#EBCB98 0, #DDB781 14%, #9C7042 100%);
 }
 @media (prefers-color-scheme: dark) {
@@ -36,7 +36,7 @@ body.room {
   body.room {
     --paper: #19130F; --ink: #F3EAD8; --soft: #CDC1AB; --faint: #B0A38C; --accent: #E9CF8E;
     --uline: #8C7A51; --rule: #4B3D2C; --hairline: #352A1F; --surface: #231B15; --tint: #30251A;
-    --wall: radial-gradient(120% 95% at 6% -12%, #4A3625 0%, #19130F 54%, #0D0A08 100%);
+    --glow: 74 54 37;
     --ledge: linear-gradient(#8A6238 0, #6F4C2A 14%, #3A2715 100%);
   }
 }
@@ -48,7 +48,9 @@ body {
   font: 400 1.125rem/1.6 var(--serif); font-variant-numeric: oldstyle-nums;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
-body.room::before { content: ""; position: fixed; inset: 0; z-index: -1; background: var(--wall); }
+/* The lamp's light falls on the wall below the page's top edge, and the wall is the paper's own color at every edge:
+   a phone's browser colors its bars from the page, and anything else shows there as a box. */
+body.room { background: radial-gradient(34rem 21rem at 22% 22rem, rgb(var(--glow)) 0%, rgb(var(--glow) / 0) 100%) no-repeat var(--paper); }
 a { color: inherit; }
 p a, li p a { text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
@@ -83,26 +85,21 @@ cite { font-style: italic; }
 .foot p a { text-decoration: none; }
 
 /* ---- a Book as a thing: its cover over the edges of its pages */
-.held img, .stand img { display: block; width: 100%; height: auto; }
-.held img, .bk .stand > picture img {
+.stand img { display: block; width: 100%; height: auto; }
+.bk .stand > picture img {
   border-radius: 2px 4px 4px 2px;
   box-shadow: 1.5px 1.5px 0 var(--edge-a), 3px 3px 0 var(--edge-b), 0 1.1rem 1.6rem -0.7rem rgb(var(--shade) / 0.6), 0 0.2rem 0.4rem rgb(var(--shade) / 0.22);
 }
 
 /* ---- the shelf */
-.hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; max-width: 76rem; margin: 0 auto; padding: clamp(1rem, 4vw, 3.5rem) var(--side) clamp(3rem, 7vw, 5.5rem); }
-.hero h1 { margin: 0 0 1.5rem; font: 400 clamp(2.5rem, 5.4vw, 4.5rem)/1.05 var(--poster); letter-spacing: -0.015em; text-wrap: balance; }
+.hero { max-width: 80rem; margin: 0 auto; padding: clamp(0.25rem, 2vw, 1.5rem) var(--side) clamp(0.6rem, 2vw, 1.5rem); }
+.hero h1 { max-width: 24em; margin: 0; font: 400 clamp(1.625rem, 4.4vw, 3rem)/1.1 var(--poster); letter-spacing: -0.012em; text-wrap: balance; }
+.hero p { margin: 0.5rem 0 0; font-size: clamp(1.0625rem, 2vw, 1.25rem); line-height: 1.4; color: var(--soft); text-wrap: pretty; }
 .lede { max-width: 33rem; margin: 0; font-size: 1.25rem; line-height: 1.55; color: var(--soft); }
-.hero-app { margin: 1.75rem 0 0; }
-.hero-app a { font: 600 0.875rem/1.2 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; color: var(--accent); display: inline-flex; align-items: center; min-height: 2.75rem; }
-.hero-app span { display: block; font: 400 0.9375rem/1.5 var(--sans); color: var(--faint); }
-.hand { position: relative; height: clamp(20rem, 37vw, 29rem); }
-.held { position: absolute; display: block; width: 45%; }
-.held.h0 { left: 27.5%; top: 2%; z-index: 3; rotate: -3deg; }
-.held.h1 { left: -4%; top: 14%; z-index: 1; rotate: -11deg; scale: 0.86; }
-.held.h2 { right: -4%; top: 12%; z-index: 2; rotate: 9deg; scale: 0.86; }
-/* the Book in hand has its ribbon: satin, with a swallowtail end */
-.held.h0::after { content: ""; position: absolute; left: 34%; bottom: -2.1rem; z-index: -1; width: 0.5rem; height: 2.6rem; background: linear-gradient(90deg, #8A1822, #C5303B 45%, #9A1D28); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); }
+.app-band { max-width: 80rem; margin: 0 auto; padding: 1rem var(--side) 2rem; }
+.app-band p { max-width: 36rem; margin: 0.4rem 0 0; font-size: 1.25rem; line-height: 1.5; }
+.app-band .small { font: 400 1rem/1.5 var(--sans); color: var(--soft); }
+.app-band a { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--accent); text-decoration: none; }
 
 .shelf { max-width: 80rem; margin: 0 auto; padding: 0 var(--side) 3rem; }
 .shelf-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 2.75rem; }
@@ -112,9 +109,8 @@ cite { font-style: italic; }
 .shelf button:hover { color: var(--ink); }
 .arrange { display: flex; gap: 1.5rem; }
 .arrange button { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; }
-.tags { display: flex; gap: 0 1.6rem; margin: 0 calc(-1 * var(--side)); padding: 0 var(--side); overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
-.tags::-webkit-scrollbar { display: none; }
-.tags button { font: italic 400 1.375rem/1.4 var(--display); }
+.tags { display: flex; flex-wrap: wrap; gap: 0 clamp(0.9rem, 2.4vw, 1.6rem); }
+.tags button { font: italic 400 clamp(1.125rem, 2.6vw, 1.375rem)/1.2 var(--display); min-height: clamp(2.25rem, 6vw, 2.75rem); }
 
 .case { list-style: none; margin: 0.5rem calc(-1 * var(--side)) 0; padding: 0 var(--side); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow-x: clip; }
 .bk { display: block; min-width: 0; padding: 0 clamp(0.45rem, 1.5vw, 1.1rem); text-decoration: none; }
@@ -131,8 +127,8 @@ cite { font-style: italic; }
 a.bk:hover .t, a.portrait:hover .n { color: var(--accent); }
 
 /* by writer: a portrait in its gilt frame on the ledge, the writer's Books beside it */
-.by-writer { display: flex; flex-wrap: wrap; --w: clamp(5.6rem, 25vw, 8.25rem); }
-.wr { display: flex; }
+.by-writer { display: flex; flex-wrap: wrap; --w: clamp(5.2rem, 23vw, 8.25rem); }
+.wr { display: flex; flex-wrap: wrap; max-width: 100%; }
 .wr > * { width: calc(var(--w) + 1.2rem); padding: 0 0.6rem; text-decoration: none; }
 .wr .stand { height: calc(var(--w) * 1.25 + 2rem); }
 .wr .cap .w { display: none; }
@@ -142,13 +138,10 @@ a.bk:hover .t, a.portrait:hover .n { color: var(--accent); }
 .frame img { display: block; width: 100%; height: auto; }
 
 /* ---- a Book's title page */
-.k-title .top { position: absolute; inset: 0 0 auto; z-index: 3; width: 100%; }
-.k-title .top a { padding: 0 1rem; border-radius: 999px; background: var(--paper); }
-.k-title .top nav { gap: 0.5rem; }
-.plate { position: relative; height: clamp(19rem, 58vw, 33rem); overflow: hidden; background: var(--cover); }
+/* The cover's picture comes up out of the paper and goes back into it: no edge, and nothing set over it. */
+.plate { height: clamp(15rem, 56vw, 31rem); overflow: hidden; background: var(--cover); -webkit-mask-image: linear-gradient(transparent, #000 24%, #000 54%, transparent 96%); mask-image: linear-gradient(transparent, #000 24%, #000 54%, transparent 96%); }
 .plate picture { display: block; height: 100%; max-width: 46rem; margin: 0 auto; }
 .plate img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 100%; }
-.plate::after { content: ""; position: absolute; inset: auto 0 0; height: 46%; background: linear-gradient(transparent, var(--paper)); }
 @media (min-width: 46rem) { .plate picture { -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); } }
 .title-page { position: relative; z-index: 1; margin-top: -2.25rem; padding: 0 var(--side); text-align: center; }
 .title-page h1 { margin: 0; font: 400 clamp(2.75rem, 8.5vw, 5rem)/1.04 var(--poster); letter-spacing: -0.012em; text-wrap: balance; }
@@ -280,11 +273,67 @@ details[open] > summary::after { content: "\2212"; }
 .app > .lede { margin-top: 2rem; max-width: none; font-size: 1.375rem; color: var(--ink); }
 .store { margin: 1.25rem 0 0; font: 400 1rem/1.5 var(--sans); color: var(--soft); }
 .store span { display: block; margin-top: 0.75rem; }
-.shots { list-style: none; display: flex; gap: 1.25rem; justify-content: safe center; margin: 2.5rem calc(50% - 50vw) 0; padding: 0.5rem var(--side) 1.5rem; overflow-x: auto; scroll-snap-type: x proximity; }
-.shots li { flex: none; scroll-snap-align: center; }
-.shots figure { margin: 0; }
-.shots img { display: block; width: auto; height: min(68vh, 33rem); border-radius: 1.5rem; border: 1px solid var(--hairline); box-shadow: 0 1.4rem 2rem -1rem rgb(var(--shade) / 0.55); }
-.shots figcaption { margin-top: 0.9rem; text-align: center; font: 400 0.9375rem/1.4 var(--sans); color: var(--soft); }
+/* a distinction, as the app's card shows it: cream card stock and a catalogue card's red (its colors are set on .card
+   by the page, from the app's own) */
+.nuance { margin-top: 3rem; }
+.card { margin: 1.5rem 0 0; padding: 1.1rem 1.5rem 1.5rem; font-size: 1.0625rem; line-height: 1.55; background: var(--paper); color: var(--ink); border-radius: 0.4rem; box-shadow: 0 0 0 1px var(--hairline), 0 1.4rem 2rem -1rem rgb(var(--shade) / 0.5); }
+.plate-q { margin: 0 -0.4rem; padding: 1.2rem 1.25rem 1.1rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 1.25rem; }
+.prose .plate-q .kind { margin: 0.15rem 0 0; font-style: italic; color: var(--soft); }
+.plate-q .test { margin-top: 0.9rem; }
+.plate-q .test dd { font: 400 2.25rem/1.15 var(--display); color: var(--ink); }
+.prose .plate-q .closing { margin: 0; padding-top: 0.8rem; border-top: 1px solid var(--hairline); font-size: 1.0625rem; color: var(--soft); }
+.plate-q .alone { margin: 0.6rem 0 0; font: 400 2.25rem/1.15 var(--display); }
+.prose .card > p { margin: 0.9rem 0 0; }
+.card > h3 { margin-top: 1.75rem; }
+.prose .card > h3 + p { margin-top: 0.3rem; }
+.pick { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 0.2rem; }
+.pick button { appearance: none; min-height: 2.75rem; margin: 0; padding: 0; border: 0; background: none; cursor: pointer; font: italic 400 1.5625rem/1.2 var(--display); color: var(--faint); }
+.pick button[aria-pressed="true"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.prose .for-word { margin: 0.6rem 0 0; font: italic 400 1.5625rem/1.2 var(--display); color: var(--accent); }
+.card figure { margin: 0.7rem 0 0; padding-left: 1rem; border-left: 4px solid var(--rule); }
+.card figcaption .work { display: block; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--soft); }
+.card figcaption i { color: var(--soft); }
+.prose .card .ctx { margin: 0.5rem 0 0; font-size: 1rem; line-height: 1.5; color: var(--soft); }
+.card blockquote { margin: 0.7rem 0 0 0.5rem; font-size: 1.1875rem; line-height: 1.55; }
+.prose .card blockquote p { margin: 0; }
+.prose .card blockquote p + p { margin-top: 0.7em; }
+.card details { margin-top: 0.5rem; }
+.card summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; color: var(--accent); font: 400 1rem/1.5 var(--sans); }
+.prose .card details p { margin: 0 0 0.6rem; font-size: 1rem; line-height: 1.55; }
+.prose .card .open { margin: 0.2rem 0 0; font: 400 1rem/1.5 var(--sans); }
+.card .open a { display: inline-flex; align-items: center; gap: 0.3em; min-height: 2.75rem; color: var(--accent); text-decoration: none; }
+/* the first lessons, and a question from a quiz */
+.sample { margin-top: 3rem; }
+.road { list-style: none; margin: 1.25rem 0 0; padding: 0; }
+.road > li { padding: 1.1rem 0; border-top: 1px solid var(--hairline); }
+.road h3 { margin: 0.1rem 0 0; font: italic 400 1.625rem/1.25 var(--display); }
+.prose .road p { margin: 0.3rem 0 0; color: var(--soft); }
+.items { list-style: none; margin: 0.9rem 0 0; padding: 0.2rem 1.1rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.6rem; }
+.items li { padding: 0.6rem 0; }
+.items li + li { border-top: 1px solid var(--hairline); }
+.items .ws { font: italic 400 1.3125rem/1.3 var(--display); }
+.items .ws i { font-style: normal; color: var(--faint); }
+.items .note { display: block; font: 400 0.9375rem/1.45 var(--sans); color: var(--soft); }
+.items .note a { text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.prose .road .more-items { margin-top: 0.7rem; font: 400 0.9375rem/1.45 var(--sans); }
+body.room { --no: #8E2F25; }
+@media (prefers-color-scheme: dark) { body.room { --no: #E59A8C; } }
+.quiz { margin-top: 1.25rem; padding: 1.4rem 1.5rem 1.5rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.7rem; }
+.quiz .stem { margin: 0.6rem 0 0; font-size: 1.25rem; line-height: 1.6; }
+.blank { display: inline-block; min-width: 5.5em; border-bottom: 2px solid currentColor; text-align: center; line-height: 1.25; vertical-align: baseline; }
+.blank.filled { font-style: italic; color: var(--accent); border-bottom-color: var(--ink); }
+.choices { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.2rem; }
+.choices button { appearance: none; min-height: 2.75rem; margin: 0; padding: 0.4rem 1.3rem; border: 1px solid var(--rule); border-radius: 999px; background: var(--paper); color: var(--ink); font: 400 1.125rem/1.2 var(--serif); cursor: pointer; }
+.choices button:hover { border-color: var(--accent); }
+.choices [aria-disabled] { cursor: default; }
+.choices [aria-disabled]:hover { border-color: var(--rule); }
+.choices .fits, .choices .fits:hover { background: var(--accent); border-color: var(--accent); color: var(--paper); }
+.choices .fits::after { content: " \2605"; }
+.choices .miss, .choices .miss:hover { border: 2px solid var(--no); color: var(--no); }
+.choices .miss::after { content: " \2715"; }
+.quiz .why, .unscripted p { margin: 1rem 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--soft); }
+.unscripted summary { margin-top: 0.5rem; cursor: pointer; color: var(--accent); font: 400 1rem/1.5 var(--sans); min-height: 2.75rem; display: flex; align-items: center; }
+
 .prose h2 { margin: 3rem 0 0.75rem; font: 400 1.875rem/1.2 var(--display); }
 .prose p { margin: 1.5rem 0 0; }
 .prose h2 + p { margin-top: 0; }
@@ -299,12 +348,6 @@ details[open] > summary::after { content: "\2212"; }
 @media (min-width: 56em) { .case { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (min-width: 75em) { .case { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .case.by-writer, .case.small { display: flex; }
-@media (max-width: 55.99em) {
-  .hero { grid-template-columns: minmax(0, 1fr); }
-  .hand { height: 66vw; max-height: 26rem; width: min(100%, 30rem); margin: 0 auto; }
-  .held.h1 { left: 0; }
-  .held.h2 { right: 0; }
-}
 @media (max-width: 30em) {
   .entries a { grid-template-columns: 1.6rem minmax(0, 1fr); }
   .entries .wd { grid-column: 2; text-align: left; }
@@ -325,18 +368,14 @@ details[open] > summary::after { content: "\2212"; }
   .leaf { view-transition-name: leaf; }
   ::view-transition-old(leaf) { animation: 0.18s ease-in both leaf-out; }
   ::view-transition-new(leaf) { animation: 0.36s cubic-bezier(0.2, 0.8, 0.2, 1) 0.1s both leaf-in; }
-  .stand > *, .held, .pill { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), rotate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .stand > *, .pill { transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), translate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1), rotate 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
   a.bk:hover .stand > *, a.bk:focus-visible .stand > *, a.portrait:hover .stand > * { transform: translateY(-0.55rem) rotate(-1.4deg); }
-  .held:hover, .held:focus-visible { translate: 0 -0.6rem; }
   .pill:hover { transform: translateY(-1px); }
-  .held.h0 { animation: breathe 7s ease-in-out infinite; }
 }
-@keyframes breathe { 50% { translate: 0 -0.35rem; } }
 @keyframes leaf-out { to { opacity: 0; } }
 @keyframes leaf-in { from { opacity: 0; transform: translateY(0.6rem); } }
 
 @media print {
   .top, .foot nav, .onward, .app-line, .skip, details > summary::after { display: none; }
   body, body.room { background: #fff; color: #000; }
-  body.room::before { display: none; }
 }

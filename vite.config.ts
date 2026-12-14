@@ -6,13 +6,13 @@ import { cloudflare } from "@cloudflare/vite-plugin";
 
 // The farm is the Vite app. Nicety's pages are written into public/nicety by nicety/build.mjs before anything is
 // built or served, so they are there however the build is started; worker/index.js answers the addresses no file does.
-let written = false
 function nicetyPages(): Plugin {
   return {
     name: 'nicety-pages',
     config() {
-      if (written) return
-      written = true
+      // once for each run, however many times Vite reads this file
+      if (process.env.NICETY_PAGES_WRITTEN) return
+      process.env.NICETY_PAGES_WRITTEN = '1'
       execFileSync(process.execPath, ['nicety/build.mjs'], { stdio: 'inherit' })
     },
   }
