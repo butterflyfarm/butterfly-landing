@@ -20,7 +20,7 @@ const SITE = 'https://butterfly.farm'
  *  the link stands), which count installs from the site and track nobody on it. `play`: the Google Play address. */
 const STORE = { url: null, pt: null, play: null }
 /** Names under /nicety/ that are not Books. */
-const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words']
+const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words', 'books']
 /** The Books shown in hand at the top of the shelf, where they are published. */
 
 const json = async (path) => JSON.parse(await readFile(join(DATA, path), 'utf8'))
@@ -73,18 +73,19 @@ function body(text, verse, opts) {
  *  (its first whole lines of verse, or its first sentences): the first line of verse, or the first sentence. */
 function opening(p) {
   const whole = plain(p.opening).trim()
-  let s = p.opening_is_verse ? whole.split('\n')[0].trim() : (whole.match(/^.{12,}?[.!?…]["”’]?(?=\s|$)/)?.[0] ?? whole)
-  s = s.replace(/[,;:—]$/, '')
-  // close a quotation left open, so the line reads as a line
-  if ((s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0)) s += '”'
-  return s
+  const s = p.opening_is_verse ? whole.split('\n')[0].trim() : (whole.match(new RegExp(`^.{12,}?${NOT_SHORT}[.!?…]["”’]?(?=\\s|$)`))?.[0] ?? whole)
+  return closed(s.replace(/[,;:—]$/, ''))
 }
+/** A full stop after one of these ends no sentence. */
+const NOT_SHORT = String.raw`(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|Capt|Rev|Hon|vs|etc|i\.e|e\.g))`
+/** Close a quotation left open, so the line reads as a line. */
+const closed = (s) => (s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0) ? s + '”' : s
 const ROMAN = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]
 const roman = (n) => ROMAN.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v } return s }, '')
 /** A Book's date as its title page gives it: a plain year in Roman numerals, anything else as written. */
 const titleDate = (b) => /^\d{3,4}$/.test(b.date ?? '') ? roman(+b.date) : (b.date ?? (b.year ? roman(b.year) : ''))
 const clip = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:—]$/, '') + '…'
-const firstSentence = (s) => plain(s).match(/^.+?[.!?]["”’)]?(?=\s|$)/)?.[0] ?? plain(s)
+const firstSentence = (s) => plain(s).match(new RegExp(`^.+?${NOT_SHORT}[.!?]["”’)]?(?=\\s|$)`))?.[0] ?? plain(s)
 const count = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`
 
 // ---------------------------------------------------------------- colour (the app's lib/looks.ts, as written there)
@@ -192,7 +193,7 @@ function portrait(id, name, opts, cls = '') {
   return `<span class="frame${cls}">${inside}</span>`
 }
 
-function page({ path, title, description, world, kind, head = '', main, image, noindex = false, canonical = path, stage }) {
+function page({ path, title, description, world, kind, head = '', main, image, noindex = false, canonical = path, stage, imageAlt }) {
   const url = SITE + canonical
   const paper = stage ? { light: { paper: stage }, dark: { paper: stage } } : world ?? ROOM
   return `<!doctype html>
@@ -211,7 +212,7 @@ function page({ path, title, description, world, kind, head = '', main, image, n
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}${image ?? '/nicety/img/link-preview.jpg'}">${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta property="og:image" content="${SITE}${image ?? '/nicety/img/link-preview.jpg'}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt)}">` : ''}${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
 <meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
@@ -280,7 +281,7 @@ const TODAY = (t) => `<h2 id="today-h" class="label">Today’s Book</h2>
 <blockquote><a href="/nicety/${t[0]}/${t[3]}/">${t[4]}</a></blockquote>
 <div class="today-book">
 <a class="bk" href="/nicety/${t[0]}/"><span class="stand"><picture><source type="image/avif" srcset="/nicety/img/covers/${t[0]}-360.avif 360w, /nicety/img/covers/${t[0]}-720.avif 720w" sizes="9em"><img src="/nicety/img/covers/${t[0]}.jpg" width="720" height="900" alt="" fetchpriority="high"></picture></span><span class="sr">${t[1]}, by ${t[2]}</span></a>
-<p><cite>${t[1]}</cite> <span class="w">${t[2]}</span> <a class="pill" href="/nicety/${t[0]}/">Open the Book</a></p>
+<p><cite>${t[1]}</cite> <span class="w">${t[2]}</span> <a class="pill" href="/nicety/${t[0]}/${t[3]}/">Read this passage</a></p>
 </div>`
 
 /** How the spines stand by color: around the wheel from red, the grays and creams last, light to dark. */
@@ -347,6 +348,7 @@ ${TODAY(day(days[0]))}
 <div class="hero">
 <h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
 <p>Each passage teaches a word worth knowing. Fine points show how close words differ.</p>
+<p class="find"><a href="/nicety/books/">Find a Book</a></p>
 </div>
 ${today}
 </div>
@@ -360,6 +362,7 @@ ${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}
 <section class="wall" aria-labelledby="wall-h">
 <div class="wall-head">
 <h2 id="wall-h">${shelf.books.length === 100 ? 'All hundred' : `All ${shelf.books.length}`}</h2>
+<a class="as-list" href="/nicety/books/">As a list</a>
 <div class="sort" role="group" aria-label="Arrange the spines" hidden><button type="button" data-sort="color" aria-pressed="true">By color</button><button type="button" data-sort="date" aria-pressed="false">By date</button><button type="button" data-sort="writer" aria-pressed="false">By writer</button></div>
 </div>
 <ul class="spines">
@@ -398,7 +401,7 @@ function bookPage(b, notice = '') {
   const parts = []
   for (const p of P) { if (parts.at(-1)?.part !== p.part) parts.push({ part: p.part, items: [] }); parts.at(-1).items.push(p) }
   const eachItsOwn = parts.length === P.length // a Book of sonnets: every passage is its own part
-  const entry = (p) => `<li><a href="/nicety/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(opening(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
+  const entry = (p) => `<li id="p-${p.code}"><a href="/nicety/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(opening(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
   const rows = (b.invitation ?? []).map((code) => P.find((p) => p.code === code)).filter(Boolean)
   const w = writers.get(b.writer.id)
   const date = titleDate(b)
@@ -410,7 +413,7 @@ ${notice ? `<p class="notice" role="status">${notice}</p>` : ''}
 <h1>${esc(b.title)}</h1>
 ${byline(b)}
 <p><a class="pill" href="/nicety/${b.id}/${P[0].code}/">Begin reading</a></p>
-<p class="counts">${date ? `<span class="date${/^[MDCLXVI]+$/.test(date) ? ' roman' : ''}">${esc(date)}</span> <span aria-hidden="true">·</span> ` : ''}${count(P.length, 'passage')} <span aria-hidden="true">·</span> ${count(words, 'word')}</p>
+<p class="counts">${date ? `<span class="date${/^[MDCLXVI]+$/.test(date) ? ' roman' : ''}">${esc(date)}</span> <span aria-hidden="true">·</span> ` : ''}<a href="#thread-h">${count(P.length, 'passage')}</a> <span aria-hidden="true">·</span> ${count(words, 'word')}</p>
 </div>
 </header>
 <div class="sheet">
@@ -514,9 +517,10 @@ ${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.
   // the way on names the next passage's word, as the app's does
   const after = p.next && b.passages.find((q) => q.code === p.next)
   const word = after && (after.words.find((w) => w.lead) ?? after.words[0])
+  const mine = writers.get(b.writer.id), more = !p.next && mine?.published?.length > 1 ? mine : null
   const onward = after && `<a class="next-card" rel="next" href="${at}${p.next}/"><span class="nl">Next passage <span aria-hidden="true">·</span> ${after.number} of ${b.passages.length}</span>${word ? ` <span class="nw">${esc(word.word)}</span> <span class="ng">${rich(word.meaning)}</span>` : ''}<span class="go" aria-hidden="true">›</span></a>`
   return `<article class="leaf">
-<h1 class="running"><a class="in" href="${at}">${esc(b.title)}</a> <span class="where">Passage ${p.number} of ${b.passages.length}</span></h1>
+<h1 class="running"><a class="in" href="${at}">${esc(b.title)}</a> <a class="where" href="${at}#p-${p.code}">Passage ${p.number} of ${b.passages.length}</a></h1>
 <div class="sheet page">
 ${p.context ? `<p class="context">${rich(p.context)}</p>` : ''}
 <blockquote class="quotation${hasVerse(p.text) ? ' verse' : ''}${size}">
@@ -536,10 +540,10 @@ ${others.length ? `<h3 class="label also">Also in this passage</h3>\n${others.ma
 ${fine}
 </div>
 <nav class="onward" aria-label="This Book">
-${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${invite('book-end', 'Quiz yourself on this Book in Nicety', 'Quiz yourself on this Book in Nicety, coming soon for iPhone and Android')}</p></div>`}
-<p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a>${p.next ? '' : ` <span aria-hidden="true">·</span> <a href="/nicety/">The shelf</a>`}</p>
+${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${more ? `<a href="/nicety/writers/${more.id}/">More by ${esc(more.name)}</a> <span aria-hidden="true">·</span> ` : ''}<a href="/nicety/">Choose another Book</a></p></div>`}
+<p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a></p>
 </nav>
-${p.next ? `<p class="app-line">${invite('passage', 'Get the Nicety app', 'The Nicety app')}${LIVE ? ' for lessons, a notebook and quizzes.' : ' adds lessons, a notebook and quizzes. Coming soon for iPhone and Android.'}</p>` : ''}
+<p class="app-line">${invite(p.next ? 'passage' : 'book-end', 'Get the Nicety app', 'Try a lesson in Nicety')}</p>
 ${noteForm({ kind: 'passage', id: p.id, title: `${b.title}: ${p.title}` }, `About the passage from <cite>${esc(b.title)}</cite>.`)}
 </article>`
 }
@@ -808,7 +812,7 @@ function posterLines(p) {
       let paras = 0
       out: for (const block of blocks) {
         if (++paras > 3) break
-        const sentences = block.replace(/\s*\n\s*/g, ' ').match(/.+?(?:(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|Capt|Rev|Hon|vs|etc|i\.e|e\.g))[.!?…]["”’)]*(?=\s|$)|$)/gs) ?? [block]
+        const sentences = block.replace(/\s*\n\s*/g, ' ').match(new RegExp(`.+?(?:${NOT_SHORT}[.!?…]["”’)]*(?=\\s|$)|$)`, 'gs')) ?? [block]
         for (const [i, t] of sentences.entries()) {
           if ((s + t).length + 1 > room) break out
           s += (i ? '' : s ? '\n' : '') + t
@@ -845,12 +849,20 @@ for (const b of books.values()) {
     if (p.code === 'left') throw new Error('A passage code is a reserved address')
     const path = `${at}${p.code}/`
     const line = opening(p)
+    // A title and a description a search result shows whole: the passage's first words, then the word it teaches.
+    const short = clip(line, Math.max(34, Math.min(60, 72 - b.title.length - ' | Nicety'.length)))
+    const said = /^[“‘]/.test(short) ? closed(short) : `“${short}”`
+    const lead = p.words.find((w) => w.lead) ?? p.words[0]
+    const taught = lead ? `${lead.word}: ${clip(plain(lead.meaning), 70)}. ` : ''
+    const words = plain(p.text).trim().replace(/\s*\n+\s*/g, ' / ')
+    const room = Math.max(50, 158 - taught.length - p.credit.writer.length - p.credit.work.length - 4)
     const links = `${p.previous ? `\n<link rel="prev" href="${at}${p.previous}/">` : ''}${p.next ? `\n<link rel="next" href="${at}${p.next}/">` : ''}`
       + (p.next ? `\n<script type="speculationrules">{"prefetch":[{"urls":["${at}${p.next}/"]}]}</script>` : '')
     add(path, page({
       path, kind: 'leaf', world, image: poster(`${b.id}/${p.code}.png`, { kind: 'passage', ...cloth, ...posterLines(p), writer: esc(p.credit.writer), work: esc(p.credit.work) }) ?? bookPoster,
-      title: `${/^[“‘]/.test(line) ? line : `“${line.replace(/…$/, '')}”`} ${b.title} | Nicety`,
-      description: clip(plain(p.text).replace(/\s*\n+\s*/g, ' / '), 240) + ` (${p.credit.writer}, ${p.credit.work}; the word: ${p.title})`,
+      title: `${said} ${b.title} | Nicety`,
+      description: `${taught}${p.credit.writer}, ${p.credit.work}: ${/^[“‘]/.test(words) ? closed(clip(words, room)) : `“${clip(words, room)}”`}`,
+      imageAlt: `${/^[“‘]/.test(line) ? line : `“${line}”`} ${p.credit.writer}, ${p.credit.work}`,
       main: passagePage(b, p), head: links + crumbs(['Nicety', '/nicety/'], [b.title, at], [`Passage ${p.number}`, path]),
     }))
   }
@@ -929,6 +941,26 @@ for (const [name, title, description] of [
     words = words.replace(panel, (m) => `${noteForm(null, '', null)}\n<noscript>\n${m}</noscript>\n`)
   }
   add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${words}</article>` }))
+}
+
+// Every Book by its title, for a reader who came for one: a plain list, and a box that narrows it.
+{
+  const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+  const key = (b) => fold(b.title).replace(/^(the|an|a) /, '')
+  const list = [...shelf.books].sort((a, b) => key(a).localeCompare(key(b)))
+  const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}">${b.published ? `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></li>`
+  add('/nicety/books/', page({
+    path: '/nicety/books/', kind: 'index', title: 'Find a Book | Nicety',
+    description: `All ${shelf.books.length} Books on Nicety by title, from ${list[0].title} to ${list.at(-1).title}, each with its writer.`,
+    main: `<article class="index">
+<h1>Find a Book</h1>
+<p class="find-box" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false"></p>
+<p class="find-none" role="status" hidden>No Book or writer by that name.</p>
+<ul class="titles">
+${list.map(row).join('\n')}
+</ul>
+</article>`,
+  }))
 }
 
 const accountFiles = []
