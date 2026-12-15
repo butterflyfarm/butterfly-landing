@@ -81,6 +81,54 @@ const NOT_SHORT = String.raw`(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|
 /** Close a quotation left open, so the line reads as a line. */
 const closed = (s) => (s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0) ? s + '”' : s
 
+/** A passage's line for a contents list or a title: the sentence, or the line of verse, that holds the word it
+ *  teaches, in the Book's own words, cut to about `n` characters at a pause where it is longer (“…” marks a cut). The
+ *  opening serves where it holds the word already, or where nicety/openings.json keeps it as a line readers know. */
+const KEEP = new Set(JSON.parse(await readFile(join(HERE, 'openings.json'), 'utf8')).keep.map((k) => k.code))
+const holds = (p) => new RegExp(`(?<![\\p{L}])(?:${p.marked.map((m) => plain(m).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?![\\p{L}])`, 'iu')
+const excerpt = (p, n = 120) => excerptOf(p, n).replace(/_/g, '')
+function excerptOf(p, n) {
+  const word = holds(p), first = opening(p)
+  if (KEEP.has(p.code)) return closed(clip(first.split('\n')[0].replace(/[,;:—]$/, ''), n))
+  if (word.test(first) && first.length <= n && !hasVerse(p.text)) return first.replace(/\s*\n\s*/g, ' / ')
+  const raw = p.turns?.length ? p.turns.map((t) => t.body).find((t) => word.test(plain(t))) ?? p.text : p.text
+  const block = plain(raw).split(/\n\s*\n/).find((t) => word.test(t)) ?? plain(raw)
+  let s
+  if (hasVerse(p.text)) {
+    // a line of verse, with the next where it runs on into it, or the one before where it is a scrap of a line
+    const lines = block.split('\n').map((l) => l.trim()).filter(Boolean), k = lines.findIndex((l) => word.test(l))
+    s = lines[k] ?? first
+    const join = (a, b) => a + (/^\p{Ll}/u.test(b) ? ' ' : ' / ') + b // a line too long for its page runs on in small letters
+    const add = (l) => l && s.length + l.length + 3 <= n
+    if (k >= 0 && !/[.!?;:]["”’)]*$/.test(s) && add(lines[k + 1])) s = join(s, lines[k + 1])
+    else if (k > 0 && (lines[k].length < 34 || /^\p{Ll}/u.test(s)) && !/[.!?]["”’)]*$/.test(lines[k - 1]) && add(lines[k - 1])) s = join(lines[k - 1], s)
+  }
+  else {
+    const flat = block.replace(/\s*\n\s*/g, ' ').trim()
+    s = flat.match(new RegExp(`.+?(?:${NOT_SHORT}[.!?…]["”’)]*(?=\\s+["“‘(]?\\p{Lu}|\\s*$)|$)`, 'gu'))?.map((t) => t.trim()).find((t) => word.test(t)) ?? flat
+  }
+  const m = word.exec(s); if (!m) return closed(clip(first, n))
+  let from = 0, to = s.length
+  if (s.length > n) {
+    // as much as fits about the word, from a pause to a pause; failing that, between words
+    const pauses = [0, ...[...s.matchAll(/[,;:—]["”’]?\s*/g)].map((x) => x.index + x[0].length), s.length]
+    // the best stretch is long, begins or ends where the sentence does, and does not open on the word itself
+    const worth = (a, b) => b - a + (a === 0 ? 45 : 0) + (b === s.length ? 35 : 0) - (a > 0 && m.index - a < 14 ? 60 : 0)
+    let best = null
+    for (const a of pauses) for (const b of pauses) if (a <= m.index && b >= m.index + m[0].length && b - a <= n && (!best || worth(a, b) > worth(...best))) best = [a, b]
+    if (!best || best[1] - best[0] < Math.min(28, n / 2)) {
+      const a = Math.max(0, m.index - Math.round(n * 0.55)), x = a ? s.indexOf(' ', a) + 1 : 0, y = x + n >= s.length ? s.length : s.lastIndexOf(' ', x + n)
+      best = [Math.min(x, m.index), Math.max(y, m.index + m[0].length)]
+    }
+    ;[from, to] = best
+  }
+  let t = s.slice(from, to).trim()
+  if (to < s.length) t = t.replace(/[,;:—\s]+$/, '') + '…'; else t = t.replace(/[,;:—]$/, '')
+  if (from > 0 && !t.startsWith('…')) t = '…' + t
+  const opens = (t.match(/“/g)?.length ?? 0), closes = (t.match(/”/g)?.length ?? 0)
+  return closes > opens ? '“' + t : closed(t)
+}
+
 const titleDate = (b) => b.date ?? (b.year ? String(b.year) : '')
 const clip = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:—]$/, '') + '…'
 const firstSentence = (s) => plain(s).match(new RegExp(`^.+?${NOT_SHORT}[.!?]["”’)]?(?=\\s|$)`))?.[0] ?? plain(s)
@@ -161,7 +209,6 @@ const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
 const REVEAL = `<script>addEventListener('pagereveal',function(e){var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back');else{var a=[].find.call(document.querySelectorAll('a.bk[href="'+new URL(f.url).pathname+'"] img'),function(i){var r=i.getBoundingClientRect();return i.offsetParent&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth});if(a){var c=function(){a.style.viewTransitionName=''};a.style.viewTransitionName='cover';e.viewTransition.finished.then(c,c)}}})</script>`
 /** The cuts of the typefaces a page shows first, fetched at once so its words are set in them from the start. */
 const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
-const FLOWER = '<span class="flower" aria-hidden="true">❦\uFE0E</span>'
 
 const LIVE = Boolean(STORE.url || STORE.play)
 const appleHref = (ct) => `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8`
@@ -174,7 +221,7 @@ const stores = (ct, cls = '') => LIVE
 const SOON = 'Coming soon for iPhone and Android'
 /** The words of an invitation: what it offers where the app can be had, and what it says until then. */
 // what the app has that this site does not, said the same way wherever the app is mentioned
-const ADDS = 'a hundred lessons, every word to browse by topic, a notebook for what you save, and quizzes'
+const ADDS = 'a hundred lessons, a notebook for what you save, and quizzes. You can also browse the words by topic'
 const invite = (ct, live, soon = live) => `<a href="${storeHref(ct)}">${LIVE ? live : soon}</a>`
 
 const SHAPES = { covers: { w: 720, h: 900, widths: [360, 720] }, writers: { w: 400, h: 500, widths: [400] } }
@@ -235,7 +282,6 @@ ${main}
 </main>
 <footer class="foot">
 <div class="strip" aria-hidden="true"></div>
-${FLOWER}
 <nav aria-label="More">
 <a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
 </nav>
@@ -366,7 +412,7 @@ function shelfPage(notice = '') {
 <div class="front">
 <div class="hero">
 <h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
-<p>Each passage teaches a word worth knowing. Fine points show how close words differ.</p>
+<p>Each passage teaches a word worth knowing. Fine points show how words like <i>irony</i> and <i>sarcasm</i> differ.</p>
 <p class="find"><a href="/nicety/books/">Find a Book</a></p>
 <div class="fan" aria-hidden="true">${[7, 27, 47, 67, 87].map((k) => byColor[Math.min(k, byColor.length - 1)]).map((b) => `<img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async">`).join('')}</div>
 </div>
@@ -420,7 +466,7 @@ function bookPage(b, notice = '') {
   const parts = []
   for (const p of P) { if (parts.at(-1)?.part !== p.part) parts.push({ part: p.part, items: [] }); parts.at(-1).items.push(p) }
   const eachItsOwn = parts.length === P.length // a Book of sonnets: every passage is its own part
-  const entry = (p) => `<li id="p-${p.code}"><a href="/nicety/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(opening(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
+  const entry = (p) => `<li id="p-${p.code}"><a href="/nicety/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(excerpt(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
   const rows = (b.invitation ?? []).map((code) => P.find((p) => p.code === code)).filter(Boolean)
   const w = writers.get(b.writer.id)
   const date = titleDate(b)
@@ -446,9 +492,9 @@ ${b.reading_note ? `<h2 class="label">Reading it</h2>\n${paragraphs(b.reading_no
 ${eachItsOwn || parts.length === 1 ? `<ol class="entries">${P.map(entry).join('\n')}</ol>` : parts.map((g) => `${g.part ? `<h3>${esc(g.part)}</h3>` : ''}\n<ol class="entries">${g.items.map(entry).join('\n')}</ol>`).join('\n')}
 </section>
 ${rows.length ? `<aside class="keep" aria-labelledby="keep-h">
-<h2 id="keep-h" class="label">The notebook</h2>
+<h2 id="keep-h" class="label">From the app’s notebook</h2>
 <ul>${rows.map((p) => `<li><span class="kw">${esc(p.words[0].word)}</span><span class="km">${rich(p.words[0].meaning)}</span><span class="kq">${rich(p.opening.trim()).replace(/\n/g, '<br>')}</span></li>`).join('')}</ul>
-<p>${invite('book', 'The Nicety app', 'The Nicety app')} lets you save words like these and quiz yourself on them, and adds a hundred lessons and every word to browse by topic.${LIVE ? '' : ' Coming soon for iPhone and Android.'}</p>
+<p>In ${invite('book', 'the Nicety app', 'the Nicety app')} you can save words like these and quiz yourself on them.${LIVE ? '' : ' Coming soon for iPhone and Android.'}</p>
 </aside>` : ''}
 ${w ? `<section class="writer-note" aria-labelledby="writer-h">
 <a class="portrait-link" href="/nicety/writers/${w.id}/" tabindex="-1" aria-hidden="true">${portrait(w.id, w.name, { sizes: '9em' })}</a>
@@ -499,7 +545,7 @@ const buyAt = (b) => {
   if (shop.asin[b.id]) return `https://${shop.amazon.store}/dp/${shop.asin[b.id]}${tag ? `?${tag}` : ''}`
   return `https://${shop.amazon.store}/s?k=${encodeURIComponent(`${b.title} ${b.writer?.name ?? b.writer}`).replace(/%20/g, '+')}&i=stripbooks${tag ? `&${tag}` : ''}`
 }
-const whole = (b) => `<p class="whole-links">${shop.free[b.id] ? `<a href="${esc(shop.free[b.id])}" rel="noopener">Free online</a> <span aria-hidden="true">·</span> ` : ''}<a href="${esc(buyAt(b))}" rel="sponsored noopener">In print</a></p>`
+const whole = (b) => `<p class="whole-links">${shop.free[b.id] ? `<a href="${esc(shop.free[b.id])}" rel="noopener">Free online</a> <span aria-hidden="true">·</span> ` : ''}<a href="${esc(buyAt(b))}" rel="sponsored noopener">In print (paid link)</a></p>`
 
 function noteForm(page, about, open = 'Write to us about this page') {
   if (!NOTES) return ''
@@ -554,6 +600,8 @@ ${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.
   const after = p.next && b.passages.find((q) => q.code === p.next)
   const word = after && (after.words.find((w) => w.lead) ?? after.words[0])
   const mine = writers.get(b.writer.id), more = !p.next && mine?.published?.length > 1 ? mine : null
+  // at a Book's end: the writer's other Books, or the shelf's
+  const others3 = p.next ? [] : more ? more.books.filter((id) => id !== b.id && books.has(id)).slice(0, 3) : ((at) => [1, 2, 3].map((n) => shelf.books[(at + n) % shelf.books.length].id))(shelf.books.findIndex((x) => x.id === b.id))
   const onward = after && `<a class="next-card" rel="next" href="${at}${p.next}/"><img class="nc" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span class="nl">Next passage <span aria-hidden="true">·</span> ${after.number} of ${b.passages.length}</span>${word ? ` <span class="nw">${esc(word.word)}</span> <span class="ng">${rich(word.meaning)}</span>` : ''}<span class="go" aria-hidden="true">›</span></a>`
   return `<article class="leaf">
 <h1 class="running"><a class="in" href="${at}">${esc(b.title)}</a> <a class="where" href="${at}#p-${p.code}">Passage ${p.number} of ${b.passages.length}</a></h1>
@@ -570,16 +618,16 @@ ${wordSheet(lead, '<a href="#word-h">The note on this word</a>')}
 <div class="sheet notes">
 <span class="flower" aria-hidden="true">❦︎</span>
 <section class="word" aria-labelledby="word-h">
-<h2 id="word-h" class="label">The word</h2>
+<h2 id="word-h" class="sr">The word</h2>
 ${wordNote(lead, true)}
 ${others.length ? `<h3 class="label also">Also in this passage</h3>\n${others.map((w) => wordNote(w, false)).join('\n')}` : ''}
 </section>
 ${fine}
 </div>
 <nav class="onward" aria-label="This Book">
-${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">That was the last of ${b.passages.length} passages from <cite>${esc(b.title)}</cite></p>
-<p>${more ? `<a href="/nicety/writers/${more.id}/">More by ${esc(more.name)}</a> <span aria-hidden="true">·</span> ` : ''}<a href="/nicety/">Choose another Book</a></p></div>`}
-<p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a></p>
+${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">That was the last of ${b.passages.length} passages from <cite>${esc(b.title)}</cite></p></div>
+<a class="next-card" href="${more ? `/nicety/writers/${more.id}/` : '/nicety/'}"><span class="ncs">${others3.map((id) => `<img src="/nicety/img/covers/${id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async">`).join('')}</span><span class="nl">Read on</span> <span class="nw">${more ? `More by ${esc(more.name)}` : 'Choose another Book'}</span><span class="go" aria-hidden="true">›</span></a>`}
+<p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous passage</a> ` : ''}<a href="${at}#thread-h">All ${b.passages.length} passages</a>${more && !p.next ? '<br><a href="/nicety/">Another Book</a>' : ''}</p>
 </nav>
 <p class="app-line">${invite(p.next ? 'passage' : 'book-end', 'Get the Nicety app', 'Try a lesson in Nicety')}</p>
 <div class="keep-reading"><p>Read the whole of <cite>${esc(b.title)}</cite></p>
@@ -652,7 +700,7 @@ ${pairs(close)}
 ${mixed.length ? `<p class="label">Easily mixed up</p>\n${pairs(mixed)}` : ''}
 <p class="label">Words</p>
 <p class="wordrun">${words.map((w) => `<span class="${hue()}">${esc(w)}</span>`).join(' ')}</p>
-${more.length ? `<p class="rest">${more.join(' and ')}, with what each means, in the app.</p>` : ''}`
+${more.length ? `<p class="rest">The app explains ${more.join(' and ')} on this topic.</p>` : ''}`
 }
 
 function appPage() {
@@ -760,7 +808,7 @@ ${app.road.map(volume).join('\n')}
 <div class="choices" role="group" aria-label="Which word fits?" hidden>${list.map((x) => `<button type="button">${esc(x)}</button>`).join('')}</div>
 <p class="why" role="status" hidden>${rich(q.why)}</p>
 <p class="after right" hidden><button type="button" class="pill quiet" data-know>I know this now</button></p>
-<p class="after miss" hidden>A miss comes round again until you get it right.</p>
+<p class="after miss" hidden>Questions you miss come back until you get them right.</p>
 <div class="unscripted"><p>${esc(cap(or))}?</p><details><summary>The answer</summary><p>${rich(q.why)}</p></details></div>
 </div>
 </div>
@@ -768,7 +816,7 @@ ${app.road.map(volume).join('\n')}
 
 <section class="act a-books" id="books" aria-labelledby="books-h">
 <h2 id="books-h" class="cue">${num(T.books)} Books</h2>
-<p class="say">Read in their best passages, ${num(T.passages)} of them.</p>
+<p class="say">Read ${num(T.passages)} of their best passages.</p>
 <ul class="few">
 ${few.map((b) => `<li><div class="bk"><span class="stand">${picture('covers', b.id, { alt: `${b.title}, by ${b.writer}`, sizes: '(min-width: 40em) 7em, 18vw' })}</span></div></li>`).join('\n')}
 </ul>
@@ -792,7 +840,7 @@ ${few.map((b) => `<li><div class="bk"><span class="stand">${picture('covers', b.
 
 <section class="act a-topics" id="words" aria-labelledby="words-h">
 <h2 id="words-h" class="cue">Over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions</h2>
-<p class="say">In ${num(T.topics)} topics. Here are two.</p>
+<p class="say">Browse them in ${num(T.topics)} topics. Here are two.</p>
 ${tabs('Topics', someTopics.map((t) => t.name))}
 ${someTopics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${topicSample(t)}\n</div>`).join('\n')}
 </section>
@@ -824,7 +872,7 @@ const DUSK = '#17110D'
 
 const pages = [] // { path, html, listed }
 const add = (path, html, listed = true) => pages.push({ path, html, listed })
-const describe = 'Read a hundred classic Books through their most memorable passages and learn the words in them: what each means, and how close words differ. Free to read, from Nicety, the vocabulary app for iPhone and Android.'
+const describe = 'Read the best passages from a hundred classic Books. Each teaches a word, and shows how words like irony and sarcasm differ. Free to read, from Nicety.'
 
 add('/nicety/', page({
   path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(), early: todayFirst(),
@@ -832,11 +880,11 @@ add('/nicety/', page({
 }))
 add('/nicety/gone/', page({
   path: '/nicety/gone/', canonical: '/nicety/', noindex: true, kind: 'shelf', title: 'Page not found | Nicety', description: describe,
-  main: shelfPage('That page is no longer here. These are the Books on the shelf.'), head: shelfCss(), early: todayFirst(),
+  main: shelfPage('We couldn’t find that page. <a href="/nicety/books/">Find a Book</a> by title or writer, or browse the shelves below.'), head: shelfCss(), early: todayFirst(),
 }), false)
 add('/nicety/app/', page({
   path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone and Android',
-  description: 'Try Nicety here: tell two close words apart, read the passage, then see its lessons, notebook and Books. A free vocabulary app for iPhone and Android.',
+  description: `Is Mr. Bennet being ironic or sarcastic? Try a question from Nicety, a free vocabulary app${LIVE ? '' : ' coming soon'} for iPhone and Android.`,
   main: appPage(),
   stage: DUSK, head: appCss() + ld({
     '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Nicety: Words & Nuance', operatingSystem: 'iOS, Android',
@@ -892,12 +940,15 @@ function posterLines(p) {
   return { html: rich(s, { forms: p.marked, stage: !!p.turns?.length }).replace(/\n+/g, '<br>'), verse }
 }
 
+const askedOf = new Set()
+const sameTitle = new Set(shelf.books.map((b) => b.title).filter((t, i, all) => all.indexOf(t) !== i))
 for (const b of books.values()) {
   const world = worldStyle(b.id)
   const cloth = { hall: world.light.hall, on: world.light.on, onsoft: world.light.onsoft }
   const bookPoster = poster(`${b.id}.jpg`, { kind: 'book', ...cloth, cover: b.id, title: esc(b.title), writer: esc(b.writer.name), counts: `${count(b.passages.length, 'passage')} · ${count(new Set(b.passages.flatMap((p) => p.words.map((w) => w.word))).size, 'word')}` }) ?? bookImage(b.id)
   const at = `/nicety/${b.id}/`
-  const about = clip(firstSentence(b.about) + ` Read it through ${b.passages.length} of its most memorable passages, each with a note on the word it teaches.`, 300)
+  const wordOf = (p) => (p.words.find((w) => w.lead) ?? p.words[0]).word
+  const about = `Read ${b.passages.length} passages from ${b.title} by ${b.writer.name}${b.translator ? `, translated by ${b.translator}` : ''}. Each teaches a word, from “${wordOf(b.passages[0])}” to “${wordOf(b.passages.at(-1))}”.`
   const bookLd = ld({
     '@context': 'https://schema.org', '@type': 'Book', name: b.title, author: { '@type': 'Person', name: b.writer.name },
     ...(b.year ? { datePublished: String(b.year) } : {}), url: SITE + at, image: SITE + bookImage(b.id),
@@ -911,19 +962,26 @@ for (const b of books.values()) {
     if (p.code === 'left') throw new Error('A passage code is a reserved address')
     const path = `${at}${p.code}/`
     const line = opening(p)
-    // A title and a description a search result shows whole: the passage's first words, then the word it teaches.
-    const short = clip(line, Math.max(34, Math.min(60, 72 - b.title.length - ' | Nicety'.length)))
-    const said = /^[“‘]/.test(short) ? closed(short) : `“${short}”`
+    // A title a search result shows whole: the line that holds the word, where a whole line fits; otherwise the question
+    // the page answers, and the line goes in the description. Where two Books share a title, the writer is named.
+    const named = `${b.title}${sameTitle.has(b.title) ? ` by ${b.writer.name}` : ''}`
+    const inMarks = (t) => /^…?[“‘]/.test(t) ? t : `“${t.replace(/“/g, '‘').replace(/”/g, '’')}”`
+    const short = excerpt(p, Math.max(34, Math.min(60, 72 - named.length - ' | Nicety'.length)))
     const lead = p.words.find((w) => w.lead) ?? p.words[0]
-    const taught = lead ? `${lead.word}: ${clip(plain(lead.meaning), 70)}. ` : ''
-    const words = plain(p.text).trim().replace(/\s*\n+\s*/g, ' / ')
-    const room = Math.max(50, 158 - taught.length - p.credit.writer.length - p.credit.work.length - 4)
+    const form = holds(p).exec(plain(p.text))?.[0].toLowerCase() ?? lead.word
+    const asked = `What “${form}” means in ${named} | Nicety`
+    const whole1 = !short.includes('…') || KEEP.has(p.code) || askedOf.has(asked) // a word taught twice in a Book: the second by its line
+    if (!whole1) askedOf.add(asked)
+    const meaning = plain(lead.meaning), gloss = `${lead.word}: ${meaning.length > 80 ? clip(meaning, 80) : `${meaning.replace(/[.]$/, '')}.`}`
+    const told = whole1
+      ? `${gloss} Read the passage from ${b.title} by ${b.writer.name}, with a note on the word${p.plain_english ? ' and a plain English version' : ''}.`
+      : `${inMarks(excerpt(p, 100))} ${b.writer.name}, ${b.title}. ${gloss}`
     const links = `${p.previous ? `\n<link rel="prev" href="${at}${p.previous}/">` : ''}${p.next ? `\n<link rel="next" href="${at}${p.next}/">` : ''}`
       + (p.next ? `\n<script type="speculationrules">{"prefetch":[{"urls":["${at}${p.next}/"]}]}</script>` : '')
     add(path, page({
       path, kind: 'leaf', world, image: poster(`${b.id}/${p.code}.png`, { kind: 'passage', ...cloth, ...posterLines(p), writer: esc(p.credit.writer), work: esc(p.credit.work) }) ?? bookPoster,
-      title: `${said} ${b.title} | Nicety`,
-      description: `${taught}${p.credit.writer}, ${p.credit.work}: ${/^[“‘]/.test(words) ? closed(clip(words, room)) : `“${clip(words, room)}”`}`,
+      title: whole1 ? `${inMarks(short)} ${named} | Nicety` : asked,
+      description: told,
       imageAlt: `${/^[“‘]/.test(line) ? line : `“${line}”`} ${p.credit.writer}, ${p.credit.work}`,
       main: passagePage(b, p), head: links + crumbs(['Nicety', '/nicety/'], [b.title, at], [`Passage ${p.number}`, path]),
     }))
@@ -932,7 +990,7 @@ for (const b of books.values()) {
 for (const w of writers.values()) {
   const path = `/nicety/writers/${w.id}/`
   add(path, page({
-    path, kind: 'writer-page', title: `${w.name}${w.dates ? ` (${w.dates})` : ''} | Nicety`, description: clip(plain(w.intro.split(/\n{2,}/)[0]), 300),
+    path, kind: 'writer-page', title: `${w.name}${w.dates ? ` (${w.dates})` : ''} | Nicety`, description: ((t) => `A short life of ${w.name}, and passages to read from ${t.length > 4 ? `${t.slice(0, 3).join(', ')} and ${t.length - 3} more Books` : t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0]}.`)(w.books.map((id) => shelf.books.find((b) => b.id === id)).filter((b) => b?.published).map((b) => b.title)),
     ...(w.portrait ? { image: `/nicety/img/writers/${w.id}.jpg` } : {}), main: writerPage(w), head: crumbs(['Nicety', '/nicety/'], [w.name, path]),
   }))
 }
