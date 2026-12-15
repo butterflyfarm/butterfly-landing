@@ -419,7 +419,7 @@
   #isleC{display:block;width:100%;border-radius:12px;background:#163a50;cursor:pointer;touch-action:none}
   #dJoy{position:fixed;z-index:5;left:0;top:0;width:0;height:0;pointer-events:none;opacity:0;transition:opacity .15s}
   #dJoy.show{opacity:1}
-  #dJoy::before{content:"";position:absolute;left:-62px;top:-62px;width:124px;height:124px;border-radius:50%;border:2px solid rgba(255,206,140,.55);background:rgba(9,20,28,.2)}
+  #dJoy::before{content:"";position:absolute;left:-80px;top:-80px;width:160px;height:160px;border-radius:50%;border:2px solid rgba(255,206,140,.55);background:rgba(9,20,28,.2)}
   #dJoy i{position:absolute;left:-25px;top:-25px;width:50px;height:50px;border-radius:50%;background:rgba(255,201,138,.85);box-shadow:0 2px 10px rgba(0,0,0,.4)}
   #dJoy.brk i{background:rgba(255,104,84,.9)}
   #dTun{position:fixed;z-index:4;inset:0;opacity:0;pointer-events:none;display:flex;align-items:flex-start;justify-content:center;padding-top:22vh;box-sizing:border-box;
@@ -3156,7 +3156,7 @@ function makeTrams() {
         const sp = Math.abs(car.v), h = car.h ?? car.yaw, cfx = Math.cos(h) * Math.sign(car.v), cfz = Math.sin(h) * Math.sign(car.v), lx = cfz, lz = -cfx, side = Math.sign((px - car.x) * lx + (pz - car.z) * lz) || (Math.random() < .5 ? -1 : 1);
         let dx = cfx * .55 + lx * side, dz = cfz * .55 + lz * side; const dl = Math.hypot(dx, dz) || 1, v0 = 5 + sp * .45; dx /= dl; dz /= dl;
         t.fly = { x: px, y: py, z: pz, y0: py, vx: dx * v0, vy: 4.5 + Math.min(sp, 30) * .16, vz: dz * v0, yaw: Math.atan2(fz, fx), spin: (2 + Math.random() * 3) * side, pit: 0, tum: (Math.random() - .5) * 3, t: 0, land: false };
-        DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + .5); flowAdd(.07); sfxOne('hit', .6);
+        DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); flowAdd(.07); sfxOne('hit', .6);
         if (navigator.vibrate) try { navigator.vibrate(18); } catch (e) { /* not allowed */ } }
     }
     for (const m of movers) m.flush();
@@ -5513,7 +5513,7 @@ function dAlong(car, off, plan) {
   else { const pv = DRIVE.prev; if (pv && pv.to === car.e && pv.d2 === car.d) { const pe = E[pv.e]; return dPos(pe, pv.d > 0 ? Math.max(pe.L - over, 0) : Math.min(over, pe.L)); } }
   const ue = clamp(u, 0, e.L), q = dPos(e, ue), h = dTan(e, ue), sgn = u > e.L ? over : -over; return [q[0] + Math.cos(h) * sgn, q[1], q[2] + Math.sin(h) * sgn];
 }
-const _wm = new THREE.Matrix4(), CALM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const _wm = new THREE.Matrix4();
 /* ---------- free driving ----------
    The driven car is not on rails. It has a place and a heading of its own: the stick steers it, and it may go anywhere that is road, on either side, either
    way, across a junction as it likes, round on the spot and backwards. No rule of the road is kept for it. What holds it is the edge of the road: beyond
@@ -5538,16 +5538,26 @@ const flowAdd = x => { DRIVE.flow = clamp((DRIVE.flow || 0) + x, 0, 1); };
 function freeStep(car, V, steer, dt) {
   const E = DRIVE.E, T = ST.t; let e = E[car.e];
   /* (put down somewhere, or turned round, by something else: the place and the heading are taken from the road) */
-  { const K = car.fk; if (!K || K[0] !== car.e || K[1] !== car.u || K[2] !== car.d || K[3] !== car.lat) { const p = dPos(e, car.u), h = dTan(e, car.u) + (car.d < 0 ? PI : 0); car.x = p[0] + Math.sin(h) * car.lat; car.z = p[2] - Math.cos(h) * car.lat; car.y = p[1]; car.fh = h; car.fw = 0; car.g8 = 0; } }
+  { const K = car.fk; if (!K || K[0] !== car.e || K[1] !== car.u || K[2] !== car.d || K[3] !== car.lat) { const p = dPos(e, car.u), h = dTan(e, car.u) + (car.d < 0 ? PI : 0); car.x = p[0] + Math.sin(h) * car.lat; car.z = p[2] - Math.cos(h) * car.lat; car.y = p[1]; car.fh = h; car.fw = car.wh = 0; car.g8 = 0; } }
   const sp = Math.abs(car.v), sg = car.v < 0 ? -1 : 1, DR = DRIVE.drift || (DRIVE.drift = { t: 0, off: 0, ang: 0, dir: 0 });
-  /* steering: the stick is the wheel. The car turns as tightly as its speed lets it (5 m at a crawl, wider the faster, by what the tyres hold);
-     hard over at speed the tail steps out and it turns tighter: hold that for a push of speed on the way out */
-  const wantD = sp > 13 && Math.abs(steer) > .75 && !car.fly && sg > 0;
-  if (wantD) { DR.t += dt; DR.off = 0; DR.dir = Math.sign(steer); }
-  else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 1.5 + g * 1.5; flowAdd(.06 * g); DRIVE.punch = Math.max(DRIVE.punch || 0, .6); if (g >= 1.5) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
-  DR.ang = lerp(DR.ang, wantD ? DR.dir * Math.min(.6, .22 + DR.t * .5) : 0, 1 - Math.exp(-dt * (wantD ? 5 : 7)));
-  const wmax = Math.min(sp / 5, (V.grip * 1.5 + 3) * (DR.t > 0 ? 1.7 : 1) / Math.max(sp, 2));
-  car.fw = lerp(car.fw || 0, car.fly ? 0 : steer * wmax, 1 - Math.exp(-dt * 10)); car.fh = wrapA(car.fh + car.fw * sg * dt);
+  /* steering: the stick says where the wheel should be, and the wheel goes there at its own pace. Turning it in is unhurried (a third of a second to full lock at a crawl,
+     .7 s from 90 km/h); letting it back to the middle is quick (.2 s); and from one side to the other it comes back through the middle first and is then
+     turned in again, so a flick from left to right is a gentle S and not a snap */
+  const was0 = car.wh || 0, back = steer * was0 < 0 || Math.abs(steer) < Math.abs(was0);
+  if (back) { const to = steer * was0 < 0 ? 0 : steer; car.wh = was0 + clamp(to - was0, -5 * dt, 5 * dt); } else { const r = lerp(3, 1.4, clamp(sp / 25, 0, 1)) * dt; car.wh = was0 + clamp(steer - was0, -r, r); }
+  const wh = car.wh;
+  /* the wheel held hard over for a moment at speed, the tail steps out and it turns tighter: hold that for a push of speed on the way out */
+  car.hard = Math.abs(wh) > .9 && Math.abs(steer) > .9 && sp > 16 ? (car.hard || 0) + dt : 0;
+  const wantD = sg > 0 && !car.fly && (DR.t > 0 ? sp > 11 && steer * DR.dir > .6 : car.hard > .3);
+  if (wantD) { DR.t += dt; DR.off = 0; DR.dir = Math.sign(wh); }
+  else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 1.5 + g * 1.5; flowAdd(.06 * g); if (g >= 1.5) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
+  DR.ang = lerp(DR.ang, wantD ? DR.dir * Math.min(.5, .15 + DR.t * .4) : 0, 1 - Math.exp(-dt * (wantD ? 3 : 4)));
+  /* how fast it turns: no tighter than a circle of 6 m, and no harder than 1 g sideways (57 degrees a second at 36 km/h, 23 at 90). It takes a moment to
+     settle into a turn, as a thing with weight does, and less to come out of one */
+  const wmax = Math.min(sp / 6, V.grip * .87 * (DR.t > 0 ? 1.5 : 1) / Math.max(sp, 2)); let wt = wh * wmax;
+  /* with the wheel in the middle the car quietly lines itself up with the road it is on, if it is within 20 degrees of it (its heading only: not its side) */
+  if (Math.abs(wh) < .05 && !steer && sp > 3 && sg > 0) { const er = wrapA(dTan(e, clamp(car.u + sp * .35 * car.d, 0, e.L)) + (car.d < 0 ? PI : 0) - car.fh); if (Math.abs(er) < .35) wt += clamp(er * 1.8, -.7 * wmax, .7 * wmax); }
+  if (car.fly) wt = 0; car.fw = car.fw || 0; car.fw = lerp(car.fw, wt, 1 - Math.exp(-dt * (Math.abs(wt) > Math.abs(car.fw) && wt * car.fw >= 0 ? 6 : 8))); car.fh = wrapA(car.fh + car.fw * sg * dt);
   /* the move, and the edge of the road */
   let nx = car.x + Math.cos(car.fh) * car.v * dt, nz = car.z + Math.sin(car.fh) * car.v * dt, slide = DR.t > 0 ? 3 : 0;
   const hwid = Math.max(.3, V.wid / 2 - .35); let F = freeFind(nx, nz, car.y, car.e, hwid);
@@ -5556,8 +5566,8 @@ function freeStep(car, V, steer, dt) {
     const d = Math.hypot(nx - F.qx, nz - F.qz) || 1, ux = (nx - F.qx) / d, uz = (nz - F.qz) / d; nx -= ux * F.over; nz -= uz * F.over;
     const hx = Math.cos(car.fh) * sg, hz = Math.sin(car.fh) * sg, into = hx * ux + hz * uz;   /* (how squarely it runs at the edge: 1 is head on) */
     if (into > 0 && sp > .3) { const tx = -uz, tz = ux, s = hx * tx + hz * tz >= 0 ? 1 : -1, ht = Math.atan2(tz * s, tx * s) + (sg < 0 ? PI : 0);
-      car.fh = wrapA(car.fh + wrapA(ht - car.fh) * Math.min(1, dt * (5 + into * 9))); car.v *= Math.exp(-dt * (.6 + into * into * 8)); slide = Math.max(slide, into * sp);
-      if (into > .72 && sp > 9 && (car.wallT || 0) < T) { car.wallT = T + .8; car.v *= .4; DRIVE.flow = 0; DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + .7); sfxOne('hit', clamp(sp / 20, .4, 1)); if (navigator.vibrate) try { navigator.vibrate(22); } catch (err) { /* not allowed */ } }
+      { const ka = wrapA(ht - car.fh) * (2.5 + into * 4.5); car.fh = wrapA(car.fh + clamp(ka, -1.7, 1.7) * Math.min(dt, .1)); }   /* (turned along it, never swung: 100 degrees a second at the most) */ car.v *= Math.exp(-dt * (.6 + into * into * 8)); slide = Math.max(slide, into * sp);
+      if (into > .72 && sp > 9 && (car.wallT || 0) < T) { car.wallT = T + .8; car.v *= .4; DRIVE.flow = 0; sfxOne('hit', clamp(sp / 20, .4, 1)); if (navigator.vibrate) try { navigator.vibrate(22); } catch (err) { /* not allowed */ } }
       else if (sp > 4 && into > .12) sfxOne('kerb', Math.min(1, into * sp / 9)); }
     F = freeFind(nx, nz, car.y, car.e, hwid) || F; }
   car.x = nx; car.z = nz;
@@ -5594,7 +5604,11 @@ function driveStep(dt) {
   const FL = DRIVE.flow || 0; DRIVE.burst = 0; DRIVE.boosting = false; DRIVE.boostK = lerp(DRIVE.boostK || 0, Math.abs(car.v) > vmax0 * .85 ? clamp((FL - .4) / .5, 0, 1) : 0, 1 - Math.exp(-dt * 3));
   const vmax = (RD ? Math.min(vmax0, 26) : vmax0) * (1 + .4 * FL);   /* (a ride's full speed: 94 km/h at the most, not the vehicle's own top speed through the streets) */
   /* the pedal: how far up the thumb is says what speed is asked for (a key is the whole pedal). Under that speed the car pulls, well over it it eases off */
-  const vt = thr * vmax, dem = FREE ? clamp((vt - car.v) / 2.5, 0, 1) : thr, ease = FREE && thr > 0 && car.v > vt + 1.5 ? 2.5 : 0;
+  /* (a thumb just resting asks for a town speed, 60 km/h, whatever the vehicle could do. And the further the wheel is over, the lower the speed that is held:
+     a turn slows the car to what it can be taken at, as a driver would) */
+  const wh2 = FREE ? (car.wh || 0) ** 2 : 0, rest = Math.min(.4 * vmax, 17), vc = lerp(vmax, DRIVE.drift && DRIVE.drift.t > 0 ? 15 : 8.5, wh2);
+  const vt = FREE ? Math.min(vc, thr <= .4 ? thr / .4 * rest : rest + (thr - .4) / .6 * (vmax - rest)) : thr * vmax, dem = FREE ? clamp((vt - car.v) / 2.5, 0, 1) : thr;
+  const ease = !FREE ? 0 : car.v > vc + 1 ? 2 + 6 * wh2 : thr > 0 && car.v > vt + 1.5 ? 2.5 : 0;
   let a = dem * (car.v < vmax ? V.acc * (1 - car.v / (vmax * 1.08)) + .6 : -2) - ease - grade * 9.8 * .55 - V.acc * .45 / (V.top * V.top) * car.v * Math.abs(car.v) - (car.v > 0 ? .35 : car.v < 0 ? -.35 : 0);
   DRIVE.stopT = brk && (Math.abs(car.v) < .5 || (FREE && car.v < 0)) ? (DRIVE.stopT || 0) + dt : 0;   /* (you drive: held on, the brake backs the car up to 25 km/h) */
   if (brk) a = car.v > .4 ? -11 : RD ? -car.v / Math.max(dt, .001) : DRIVE.stopT > .6 && car.v > (FREE ? -7 : -4) ? -3.2 : car.v < -.4 ? 0 : -car.v / Math.max(dt, .001);   /* brake to a stop; keep holding to back up (a ride held at its stop stands still: it backed slowly away from it) */
@@ -5626,7 +5640,7 @@ function driveStep(dt) {
   const DR = DRIVE.drift || (DRIVE.drift = { t: 0, off: 0, ang: 0, dir: 0 });
   const bend = Math.abs(kap) > .011 && sp > 13 && !car.fly && !G0, wantD = bend && !RD && (DRIVE.auto ? Math.abs(kap) > .02 : Math.abs(steer) > .5 && Math.sign(steer) === Math.sign(kap));   /* (not a ride: a bus that steps its tail out 11 degrees in a bend and leaves it with a burst of speed and a kick of the view is a jolt, not a ride) */
   if (wantD) { DR.t += dt; DR.off = 0; DR.dir = Math.sign(kap); }
-  else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 2.5 + g * 2.5; DRIVE.boost = Math.min(1, DRIVE.boost + .1 * g); DRIVE.punch = Math.max(DRIVE.punch || 0, .6); if (g >= 1.5 && !DRIVE.auto) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
+  else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 2.5 + g * 2.5; DRIVE.boost = Math.min(1, DRIVE.boost + .1 * g); if (g >= 1.5 && !DRIVE.auto) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
   DR.ang = lerp(DR.ang, wantD ? DR.dir * Math.min(.6, .22 + DR.t * .5) : 0, 1 - Math.exp(-dt * (wantD ? 5 : 7)));
   /* the stick says where across the road to be: centred = your lane, full left or right = that kerb */
   const want = steer > 0 ? lerp(lane, -lim, steer) : lerp(lane, lim, -steer), rmax = Math.min(sp * .35 + 1.2, 6.5);
@@ -5645,7 +5659,7 @@ function driveStep(dt) {
   if (!car.fly && !G0 && dt > 0 && sp > 15 && vyP > -3 && (vyP - vyR) / dt > 7.5) car.fly = { y: car.y, vy: Math.min(vyP * 1.15 + .6, 8), t: 0 };
   /* gravity pulls harder the higher the car gets above the road, so flights stay a few metres high; landing compresses the suspension */
   if (car.fly) { const F = car.fly; F.vy -= (13 + Math.max(0, F.y - car.y - 4) * 4) * dt; F.y += F.vy * dt; F.t += dt;
-    if (F.y <= car.y && F.t > .05) { sfxOne('land', clamp(-F.vy / 9, .3, 1)); car.sqV = -clamp(-F.vy * .16, .5, 2.4); car.sq = 0; if (F.t > .45) { flowAdd(Math.min(.3, F.t * .15)); DRIVE.punch = Math.max(DRIVE.punch || 0, .8); dMsg('Air ' + F.t.toFixed(1) + ' s'); } car.fly = null; car.yR = car.y; car.vyR = undefined; } }
+    if (F.y <= car.y && F.t > .05) { sfxOne('land', clamp(-F.vy / 9, .3, 1)); car.sqV = -clamp(-F.vy * .16, .5, 2.4); car.sq = 0; if (F.t > .45) { flowAdd(Math.min(.3, F.t * .15)); dMsg('Air ' + F.t.toFixed(1) + ' s'); } car.fly = null; car.yR = car.y; car.vyR = undefined; } }
   car.pitch = lerp(car.pitch ?? 0, car.fly ? Math.atan2(car.fly.vy, Math.max(sp, 8)) * .7 : Math.atan(g8 * .9), 1 - Math.exp(-dt * 8)); const pitch = car.pitch;
   /* weight: the body leans out of a bend and away from a change of lane, dips its nose under the brakes and sits back under power, each on a spring
      of its own that overshoots a little and settles (slower for a bus than for a car). The wheels stay on the road: only a few degrees */
@@ -5666,17 +5680,23 @@ function driveStep(dt) {
   ntStep(dt, G0); if (!G0) { crashStep(); propStep(dt, car, V, sp, h0); }
   /* the combo runs out a couple of seconds after the last knock */
   if (DRIVE.comboT > 0 && (DRIVE.comboT -= dt) <= 0) { if (DRIVE.combo >= 8) dMsg('Combo ×' + DRIVE.combo); DRIVE.combo = 0; }
-  DRIVE.punch = Math.max(0, (DRIVE.punch || 0) - dt * 2.2);
+  
   /* the chase camera */
   /* in the garage the camera walks round the vehicle; on the road it swings behind the car's way like a weight on a spring: no steps, no snaps */
   if (G0) { cam.az += dt * .35; DRIVE.azV = 0; }
-  else { const Bk = DRIVE.bus; if (Bk && !Bk.ptr.size && Bk.laz) Bk.laz *= Math.exp(-dt * 1.6); const w = 4.6 + Math.min(sp, 40) * .03, err = wrapA(h0 + PI + (Bk ? Bk.laz : 0) - cam.az), sdt = Math.min(dt, .05); DRIVE.azV = (DRIVE.azV || 0) + (err * w * w - 2 * w * DRIVE.azV) * sdt; cam.az += DRIVE.azV * sdt; }
+  else if (RD) { const Bk = DRIVE.bus; if (!Bk.ptr.size && Bk.laz) Bk.laz *= Math.exp(-dt * 1.6); const w = 4.6 + Math.min(sp, 40) * .03, err = wrapA(h0 + PI + Bk.laz - cam.az), sdt = Math.min(dt, .05); DRIVE.azV = (DRIVE.azV || 0) + (err * w * w - 2 * w * DRIVE.azV) * sdt; cam.az += DRIVE.azV * sdt; }
+  /* you drive: the view does not copy the car. It looks where the car is going and a little to where the road goes, comes round over about half a second, lets
+     the nose be up to some 15 degrees off it in a turn, and turns at no more than 60 degrees a second (a turn on the spot excepted): a view that swings
+     with every move of the wheel is what makes people ill */
+  else { const ra = wrapA(dTan(e, clamp(car.u + 14 * car.d, 0, e.L)) + (car.d < 0 ? PI : 0) - h0), lk = car.v > 3 && Math.abs(ra) < .6 ? ra * .3 : 0; DRIVE.look = lerp(DRIVE.look || 0, lk, 1 - Math.exp(-dt * 2));
+    const w = 3, err = wrapA(h0 + DRIVE.look + PI - cam.az), sdt = Math.min(dt, .05), cap = 1.05 + clamp((Math.abs(err) - 1) * 1.2, 0, 1.3), ff = clamp(car.fw * (car.v < 0 ? -1 : 1), -1, 1) * .5;
+    DRIVE.azV = clamp((DRIVE.azV || 0) + (err * w * w + 2 * w * (ff - DRIVE.azV)) * sdt, -cap, cap); cam.az += DRIVE.azV * sdt; }
   const fwd = G0 ? 0 : V.len * .6, big = V.h > 2.4, ch = cam.az - PI, chx = Math.cos(ch), chz = Math.sin(ch);
-  car.yC = car.yC === undefined || !dt || Math.abs(yD - car.yC) > 30 ? yD : car.yC + (yD - car.yC) * (1 - Math.exp(-dt * (car.fly ? 5 : 12)));
+  car.yC = car.yC === undefined || !dt || Math.abs(yD - car.yC) > 30 ? yD : car.yC + (yD - car.yC) * (1 - Math.exp(-dt * (car.fly ? 4 : 8)));
   cam.tx = car.x + chx * fwd; cam.tz = car.z + chz * fwd; cam.ty = car.yC + V.h * (G0 ? .45 : .75) - groundY(cam.tx, cam.tz);
   /* while choosing where to start and where to go, the camera rises to show the place round the car */
   const wide = G0 && DRIVE.gStep && DRIVE.gStep !== 'ride', BK = DRIVE.boostK || 0;
-  cam.dist = lerp(cam.dist, wide ? 230 : (G0 ? 1.05 : 1) * (7 + V.len * 1.3 + Math.min(V.h, 3) * 1.2) + Math.min(sp, 34) * .2 + BK * 2 + DRIVE.zoom, 1 - Math.exp(-dt * (wide ? 1.6 : 3))); 
+  cam.dist = lerp(cam.dist, wide ? 230 : (G0 ? 1.05 : 1) * (7 + V.len * 1.3 + Math.min(V.h, 3) * 1.2) + Math.min(sp, 34) * .13 + DRIVE.zoom, 1 - Math.exp(-dt * (wide || !G0 ? 1.6 : 3))); 
   /* over a crest the road itself hides the car from a camera still climbing behind it: the camera lifts until its line to the car
      clears the road the car has just driven */
   let polT = (wide ? 48 : G0 ? 72 : big ? 74 : 76) * RAD + (DRIVE.bus && !G0 ? DRIVE.bus.lpol : 0) + (G0 ? 0 : Math.min(sp, 40) / 40 * 3.2 * RAD);   /* (the faster, the lower the view sits behind the car) */
@@ -5685,12 +5705,9 @@ function driveStep(dt) {
     if (!G0) { const dh = cam.dist * Math.sin(cam.pol), ax = Math.cos(cam.az), az = Math.sin(cam.az); let need = 0;
       for (const p of T) { const rx = p[0] - car.x, rz = p[1] - car.z, s = rx * ax + rz * az; if (s < 2 || s > dh || Math.abs(rz * ax - rx * az) > 5) continue; need = Math.max(need, (p[2] - yD - .15) * dh / s); }
       if (need > 0) polT = Math.min(polT, Math.max(Math.acos(clamp((need + .5 - V.h * .75) / cam.dist, 0, .82)), 35 * RAD)); } }
-  cam.pol = lerp(cam.pol, polT, 1 - Math.exp(-dt * (polT < cam.pol - .01 ? 7 : 3)));
-  cam.fov = lerp(cam.fov, G0 ? 46 : 56 + Math.min(sp, 36) * .36 + BK * 6, 1 - Math.exp(-dt * 2.5)) + (G0 ? 0 : DRIVE.punch * 40 * dt);
+  cam.pol = lerp(cam.pol, polT, 1 - Math.exp(-dt * (polT < cam.pol - .01 ? 5 : 1.5)));
+  cam.fov = lerp(cam.fov, G0 ? 46 : 60 + Math.min(sp, 36) / 36 * 4, 1 - Math.exp(-dt * (G0 ? 2.5 : 1)));   /* (a steady field of view: four degrees wider at speed, slowly, and no jolts. Nor does the view shake, at speed or on a knock) */
   cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0;
-  /* flat out, under boost and after a knock the view trembles a little (not for anyone who has asked their device for less motion) */
-  if (!G0 && !CALM) { const k = (clamp((sp - 27) / 22, 0, 1) * .03 + BK * .035 + DRIVE.punch * .06) * (RD ? .4 : 1), t = ST.t;
-    if (k > .001) { cam.ty += (Math.sin(t * 37.1) + .6 * Math.sin(t * 61.7)) * k; const sx = (Math.sin(t * 29.3) + .6 * Math.sin(t * 53.9)) * k * .7; cam.tx -= chz * sx; cam.tz += chx * sx; } }
   if (!G0) { dTrails(dt, car, V, sp, yD); dFx(dt, sp, BK); }
   dTurnArrow(null, dt);   /* (there is no turn to show: the car goes where it is steered, and a route to a destination has its own ribbon on the road) */
   sfxDrive(dt, G0 ? null : { sp, thr, brk, V, slide, drift: DR.t > 0, air: !!car.fly, boost: BK });
@@ -5763,7 +5780,7 @@ function propStep(dt, car, V, sp, h0) {
   const fx = Math.cos(h0), fz = Math.sin(h0), cy = car.fly ? car.fly.y : car.y, hl = V.len / 2, hw = V.wid / 2;
   for (const S of P.spots.values()) for (const b of S.bodies) {
     if (b.ramp) { if (!car.fly && sp > 9) { const dx = car.x - b.x, dz = car.z - b.z, f = dx * b.fx + dz * b.fz, l = dx * b.fz - dz * b.fx;
-        if (Math.abs(f) < 2.2 && Math.abs(l) < 1.55 + hw * .4 && fx * b.fx + fz * b.fz > .75 && Math.abs(cy - b.y) < 2 && car.v > 0) { car.fly = { y: car.y + .6, vy: clamp(sp * .34, 6, 12.5), t: 0 }; DRIVE.punch = 1; DRIVE.ramps = (DRIVE.ramps || 0) + 1; } } continue; }
+        if (Math.abs(f) < 2.2 && Math.abs(l) < 1.55 + hw * .4 && fx * b.fx + fz * b.fz > .75 && Math.abs(cy - b.y) < 2 && car.v > 0) { car.fly = { y: car.y + .6, vy: clamp(sp * .34, 6, 12.5), t: 0 }; DRIVE.ramps = (DRIVE.ramps || 0) + 1; } } continue; }
     if (!b.moving) { const dx = b.x - car.x, dz = b.z - car.z; if (Math.abs(dx) > 9 || Math.abs(dz) > 9) continue; const f = dx * fx + dz * fz, l = dx * fz - dz * fx;
       if (Math.abs(f) < hl + b.r && Math.abs(l) < hw + b.r && Math.abs(b.y - b.hh - cy) < 1.7 && sp > 1.5) { const sd = Math.sign(l) || 1, k = .85 + Math.random() * .6, sw = 1.5 + Math.random() * sp * .28;
         b.vx = fx * sp * k + fz * sd * sw; b.vz = fz * sp * k - fx * sd * sw; b.vy = 2.6 + Math.random() * 2.4 + sp * .17; b.w.set((Math.random() - .5) * 15, (Math.random() - .5) * 8, (Math.random() - .5) * 15); b.moving = true; b.life = 0;
@@ -6063,15 +6080,17 @@ function ntSpawn(T, fill) {
 }
 /* how far to whatever is ahead of a in its way, and how fast that is going the same way: [gap from bumper to bumper, its speed] */
 const _ntL = [1e9, 0];
+/* (the car you drive is no part of the traffic's manners: nobody gives way to it, waits for it at a junction or stops for it as it crosses or comes the other
+   way. Only one that stands still in their way, or goes ahead of them in their own lane, is braked for. It is marked `free`; a ride is traffic like the rest) */
 function ntLead(a) {
   const E = DRIVE.E, e = E[a.e]; let gap = 1e9, lv = 0, src = 0; a.block = null; const hwid = o => (a.wid + o.wid) / 2 + .25;
-  const L0 = NT.by.get(a.e); if (L0) for (const o of L0) { if (o === a) continue; const s = (o.u - a.u) * a.d; if (s <= 0 || s > 80) continue; const same = o.d === a.d;
+  const L0 = NT.by.get(a.e); if (L0) for (const o of L0) { if (o === a) continue; const s = (o.u - a.u) * a.d; if (s <= 0 || s > 80) continue; const same = o.d === a.d; if (o.free && !same && Math.abs(o.v) > 2) continue;
     if (Math.abs((same ? o.lat : -o.lat) - a.lat) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); if (Math.abs(o.v) < .4) a.block = o; } } }
   const rem = a.d > 0 ? e.L - a.u : a.u;
-  if (rem < 70 && a.next) { const L1 = NT.by.get(a.next.c), e1 = E[a.next.c]; if (L1) for (const o of L1) { if (o === a) continue; const s = rem + (a.next.d > 0 ? o.u : e1.L - o.u); if (s > 80) continue; const same = o.d === a.next.d;
+  if (rem < 70 && a.next) { const L1 = NT.by.get(a.next.c), e1 = E[a.next.c]; if (L1) for (const o of L1) { if (o === a) continue; const s = rem + (a.next.d > 0 ? o.u : e1.L - o.u); if (s > 80) continue; const same = o.d === a.next.d; if (o.free && !same && Math.abs(o.v) > 2) continue;
       if (Math.abs((same ? o.lat : -o.lat) - (a.latN ?? a.lat)) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); if (Math.abs(o.v) < .4) a.block = o; } } } }
   /* whatever else stands in the way, wherever it is on the map: a wreck, a body sliding by, a vehicle crossing */
-  const hx = Math.cos(a.yaw), hz = Math.sin(a.yaw); for (const o of NT.all) { if (o === a || (!o.mode && o.e === a.e)) continue;
+  const hx = Math.cos(a.yaw), hz = Math.sin(a.yaw); for (const o of NT.all) { if (o === a || (!o.mode && o.e === a.e) || (o.free && Math.abs(o.v) > 2)) continue;
     /* (two that stand in each other's way on roads that run together: the elder goes; and one held up a quarter of a minute stops minding the others) */
     if (!o.mode && !o.isP && !a.isP && ((o.block === a && a.id < o.id) || a.stuck > 8)) continue;
     const dx = o.x - a.x, dz = o.z - a.z; if (Math.abs(dx) > 28 || Math.abs(dz) > 28 || Math.abs(o.y - a.y) > 3) continue;
@@ -6082,7 +6101,7 @@ function ntLead(a) {
   if (!a.isP) { const reachV = 5 + Math.abs(a.v) * 1.3; for (let k = 0; k < 3; k++) { const sA = 5 + k * 4; if (sA > reachV + 4) break; let ee = e, uu, la = a.lat, dd = a.d;
       if (sA < rem) uu = a.u + a.d * sA; else if (a.next) { ee = E[a.next.c]; dd = a.next.d; const s2 = Math.min(sA - rem, ee.L); uu = dd > 0 ? s2 : ee.L - s2; la = a.latN ?? a.lat; } else break;
       const p = dPos(ee, uu), h = dTan(ee, uu) + (dd < 0 ? PI : 0), fx = p[0] + Math.sin(h) * la, fz = p[2] - Math.cos(h) * la;
-      for (const o of NT.all) { if (o === a || (!o.mode && !o.isP) || (o.isP && (o.e === a.e || Math.abs(o.v) > 3))) continue;
+      for (const o of NT.all) { if (o === a || (!o.mode && !o.isP) || (o.isP && (o.e === a.e || Math.abs(o.v) > (o.free ? 2 : 3)))) continue;
         const dx = fx - o.x, dz = fz - o.z; if (Math.abs(dx) > 9 || Math.abs(dz) > 9 || Math.abs(o.y - p[1]) > 3) continue; const ox = Math.cos(o.yaw), oz = Math.sin(o.yaw);
         if (Math.abs(dx * ox + dz * oz) < o.len / 2 + .8 && Math.abs(dx * oz - dz * ox) < (o.wid + a.wid) / 2 + .2) { const g = Math.max(0, sA - a.len / 2 - 2); if (g < gap) { gap = g; lv = 0; a.block = o; a.blockL = (o.x - a.x) * hz - (o.z - a.z) * hx; } } } } }
   /* giving way: a vehicle that turns, or comes out of a lesser road, waits at the line while anything else is within about three seconds of the junction */
@@ -6090,22 +6109,22 @@ function ntLead(a) {
   /* (a vehicle already inside a big junction, on one of its short pieces, clears it: it neither gives way nor waits there, or a roundabout locks solid) */
   const inBox = NT.box[a.e] === 1;
   /* a big junction is entered in turns: one approach at a time has it, for five seconds, and the next gets it when those inside have left. (Giving way
-     by eye, as at a plain junction, locked a busy roundabout solid.) While the driven car is moving through or up to it, nobody else sets off into it */
+     by eye, as at a plain junction, locked a busy roundabout solid.) While a ride is moving through or up to it, nobody else sets off into it */
   if (!a.isP && !inBox && a.next && a.next.C >= 0 && a.wait < 20 && rem < 7 + a.next.stop + a.v * a.v / 6) { const C = a.next.C, T = ST.t; let tk = NT.tok.get(C); if (!tk) NT.tok.set(C, tk = { edge: -1, until: 0, inside: 0, last: 0, want: -9 });
     const g = rem - a.next.stop - a.len / 2; let go = (tk.edge === a.e && T < tk.until) || g < -.5 || a.inC === C;   /* (one already over the line clears the junction: it does not stop in its mouth) */
     /* (its turn is over and the junction is empty: the next approach takes it; the same one again only if nobody else has asked) */
     if (!go && T >= tk.until && tk.inside === 0 && !(NT.pC0 === C || NT.pC1 === C) && !(tk.edge === a.e && T - tk.want < 1.5)) { tk.edge = a.e; tk.until = T + 6; go = true; }
     if (!go) { if (tk.edge !== a.e) tk.want = T; if (g < gap) { gap = g; lv = 0; src = 2; } } else if (g < 0) a.inC = C; }
   if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 9 + a.v * a.v / 5 && (a.next.rel > .5 || e.c > a.next.minC) && a.wait < 5) { const nd = a.next.nd; let threat = false;
-    for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if ((o.d > 0 ? e2.b : e2.a) !== nd || o.yield === nd) continue; const dn = o.d > 0 ? e2.L - o.u : o.u; if (dn < 55 && dn / Math.max(Math.abs(o.v), 2) < 3.2) { threat = true; break; } } if (threat) break; }
+    for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if (o.free || (o.d > 0 ? e2.b : e2.a) !== nd || o.yield === nd) continue; const dn = o.d > 0 ? e2.L - o.u : o.u; if (dn < 55 && dn / Math.max(Math.abs(o.v), 2) < 3.2) { threat = true; break; } } if (threat) break; }
     if (threat) { a.yield = nd; const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; } } }
   /* merging: of two vehicles coming by different roads into the same lane of the same road, the one nearer the junction leads the other */
   if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 60) { const nd = a.next.nd; for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c];
-      for (const o of L2) { if (!o.next || o.next.nd !== nd || o.next.c !== a.next.c || Math.abs((o.latN ?? 0) - (a.latN ?? 0)) >= hwid(o)) continue; const ro = o.d > 0 ? e2.L - o.u : o.u; if (ro > rem || (ro === rem && o.u > a.u)) continue;
+      for (const o of L2) { if (o.free || !o.next || o.next.nd !== nd || o.next.c !== a.next.c || Math.abs((o.latN ?? 0) - (a.latN ?? 0)) >= hwid(o)) continue; const ro = o.d > 0 ? e2.L - o.u : o.u; if (ro > rem || (ro === rem && o.u > a.u)) continue;
         const g = rem - ro - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = Math.max(0, o.v); src = 2; } } } }
   /* and nobody drives into a junction while a vehicle that came in by another road is still crossing it */
   if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 7 + a.next.stop + a.v * a.v / 6 && a.wait < 6) { const nd = a.next.nd; let busy = false;
-    for (const c of DRIVE.N[nd].adj) { if (c === a.e || c === a.next.c) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if ((o.d > 0 ? e2.a : e2.b) !== nd) continue; if ((o.d > 0 ? o.u : e2.L - o.u) < a.next.stop + 1 + o.len / 2) { busy = true; break; } } if (busy) break; }
+    for (const c of DRIVE.N[nd].adj) { if (c === a.e || c === a.next.c) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if (o.free || (o.d > 0 ? e2.a : e2.b) !== nd) continue; if ((o.d > 0 ? o.u : e2.L - o.u) < a.next.stop + 1 + o.len / 2) { busy = true; break; } } if (busy) break; }
     if (busy) { const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; } } }
   a.src = src; _ntL[0] = gap; _ntL[1] = lv; return _ntL;
 }
@@ -6125,8 +6144,8 @@ function ntStep(dt, G0) {
   if (NT.px !== undefined && Math.hypot(car.x - NT.px, car.z - NT.pz) > 60) NT.fill = T + .6; NT.px = car.x; NT.pz = car.z;
   DYN.uSim.value.set(car.x, car.z, R);
   const ph = car.h ?? car.yaw, pfx = Math.cos(ph), pfz = Math.sin(ph), cy = car.fly ? car.fly.y : car.y, P = NT.P;
-  P.e = car.e; P.d = car.d; P.u = car.u; P.lat = car.lat; P.v = car.v; P.len = V.len; P.wid = V.wid; P.x = car.x; P.y = cy; P.z = car.z; P.yaw = car.yaw; P.still = Math.abs(car.v) < .5 ? (P.still || 0) + dt : 0;
-  { const pe = E[car.e], mov = !G0 && P.still < 3; NT.pC0 = mov && (pe.L < SHORT || car.u < 14) ? NT.cl[pe.a] : -2; NT.pC1 = mov && (pe.L < SHORT || pe.L - car.u < 14) ? NT.cl[pe.b] : -2; } P.m = V.mass || (V.mass = Math.max(.9, V.len * V.wid * V.h * .11));
+  P.free = !DRIVE.bus; P.e = car.e; P.d = car.d; P.u = car.u; P.lat = car.lat; P.v = car.v; P.len = V.len; P.wid = V.wid; P.x = car.x; P.y = cy; P.z = car.z; P.yaw = car.yaw; P.still = Math.abs(car.v) < .5 ? (P.still || 0) + dt : 0;
+  { const pe = E[car.e], mov = !G0 && !P.free && P.still < 3; NT.pC0 = mov && (pe.L < SHORT || car.u < 14) ? NT.cl[pe.a] : -2; NT.pC1 = mov && (pe.L < SHORT || pe.L - car.u < 14) ? NT.cl[pe.b] : -2; } P.m = V.mass || (V.mass = Math.max(.9, V.len * V.wid * V.h * .11));
   /* who is here: those gone beyond the ring leave; new ones join at its edge */
   const want = Math.round(NT.cap * clamp(DYN.uTraffic.value / .7, 0, 1)), fill = T < NT.fill;
   /* (what has been knocked away is extra to the traffic: the streets do not empty as the wrecks pile up. A wreck goes once it is behind the car or far
@@ -6150,7 +6169,7 @@ function ntStep(dt, G0) {
       else if (a.passT > T) latT = a.passLat;
       /* something that will not move stands in the lane (a wreck, the driven car stopped for two seconds): it is driven round, if the road is wide enough.
          A queue of traffic is not: it is waited behind */
-      else if (a.block && a.yield < 0 && (a.block.mode || (a.block.isP && P.still > 2))) { const o = a.block, l = o.mode || o.e !== a.e ? a.blockL || 0 : (o.d === a.d ? o.lat : -o.lat) - a.lat, need = (a.wid + o.wid) / 2 + .7, sg = Math.sign(l) || -Math.sign(a.lat || 1), tl = clamp(a.lat - sg * (need - Math.abs(l)), -lim, lim);
+      else if (a.block && a.yield < 0 && (a.block.mode || (a.block.isP && (P.still > 2 || (P.free && a.wait > 1.5))))) { const o = a.block, l = o.mode || o.e !== a.e ? a.blockL || 0 : (o.d === a.d ? o.lat : -o.lat) - a.lat, need = (a.wid + o.wid) / 2 + .7, sg = Math.sign(l) || -Math.sign(a.lat || 1), tl = clamp(a.lat - sg * (need - Math.abs(l)), -lim, lim);
         if (Math.abs(tl - a.lat) > .3 && Math.abs(tl - a.lat) + Math.abs(l) > need - .1) { a.passLat = tl; a.passT = T + 6; latT = tl; } }
       /* across the road only as fast as it moves along it (a standing car cannot go sideways), and never into a vehicle alongside */
       { let dl = clamp(clamp(latT, -lim, lim) - a.lat, -1, 1) * Math.min(1.6, .3 * a.v) * dt; const L0 = by.get(a.e);
@@ -6219,7 +6238,7 @@ function ntStep(dt, G0) {
         const along = nx * pfx + nz * pfz, nv = car.v - (J / mp) * along * .5; car.v = Math.sign(nv) === Math.sign(car.v) ? nv : 0; }
       NT.stats.hits++;
       if (vr > 4) { DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo); flowAdd(.07); }
-      DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + clamp(vr / 40, .1, .5) * (heavy ? 1.4 : 1)); sfxOne('hit', clamp(vr / 14, .3, 1));
+      car.sqV = -clamp(vr * .07, .4, 1.6); car.sq = car.sq || 0; sfxOne('hit', clamp(vr / 14, .3, 1));   /* (a knock is felt in the car's own body, which dips and comes back; the view stays still) */
       if (vr > 8 && navigator.vibrate) try { navigator.vibrate(18); } catch (err) { /* not allowed */ } } }
   /* what is ahead of the driven vehicle (a ride's bus keeps its distance by it) */
   if (!G0) { P.next = null; const pl = DRIVE.plan0; if (pl && pl.path && pl.path.steps && pl.path.steps[0]) { const s0 = pl.path.steps[0]; P.next = { c: s0.c, d: s0.d, rel: 0, minC: 0, nd: pl.nd, stop: 2.5 }; P.latN = car.lat; } P.isP = true; const ld = ntLead(P); NT.pGap = ld[0] < 1e8 ? [ld[0], ld[1]] : null; } else NT.pGap = null;
@@ -6242,7 +6261,7 @@ function playerHit(S, k, pos, car, V, T) {
   if (sp < 2) { launchCar(S, k, pos, dx, dz, 5, T, { mult: .7 }); return; }
   DRIVE.combo = (DRIVE.combo || 0) + 1; DRIVE.comboT = 2.6; DRIVE.hits = (DRIVE.hits || 0) + 1; DRIVE.best = Math.max(DRIVE.best || 0, DRIVE.combo);
   launchCar(S, k, pos, dx, dz, sp, T, { mult: (V.knock || 1) * (1 + Math.min(DRIVE.combo, 25) * .035) });
-  DRIVE.punch = Math.min(1, (DRIVE.punch || 0) + (heavy ? .5 : .28)); flowAdd(.07); sfxOne('hit', heavy ? 1 : .6);
+  flowAdd(.07); sfxOne('hit', heavy ? 1 : .6);
   if (heavy && navigator.vibrate) try { navigator.vibrate(18); } catch (e) { /* not allowed */ }
 }
 function crashStep() {
@@ -6400,15 +6419,16 @@ function dPointer(e) {
   if (e.type === 'pointerdown') { if (J) return; try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* synthetic */ }
     DRIVE.joy = { id: e.pointerId, x0: e.clientX, y0: e.clientY, thr: .4, brk: 0, steer: 0 }; dJoyDraw(); ctlHint.done(); return; }
   if (!J || e.pointerId !== J.id) return;
-  if (e.type === 'pointermove') { const R = Math.min(90, innerWidth * .2); if (Math.abs(e.clientX - J.x0) > R) J.x0 = e.clientX - Math.sign(e.clientX - J.x0) * R;   /* (the stick's middle follows a thumb that slides past its edge: the way back to the middle is never more than its radius) */
+  if (e.type === 'pointermove') { const R = Math.min(110, innerWidth * .3); if (Math.abs(e.clientX - J.x0) > R) J.x0 = e.clientX - Math.sign(e.clientX - J.x0) * R;   /* (the stick's middle follows a thumb that slides past its edge: the way back to the middle is never more than its radius) */
     const dx = e.clientX - J.x0, dy = e.clientY - J.y0;
-    J.steer = clamp(dx / R, -1, 1); J.steer = Math.sign(J.steer) * Math.max(0, Math.abs(J.steer) - .08) / .92;
+    /* (the first eighth of the way steers nothing, and from there it comes in slowly: a thumb that wobbles does not make the car wobble) */
+    { const q = clamp(dx / R, -1, 1); J.steer = Math.sign(q) * Math.pow(Math.max(0, Math.abs(q) - .12) / .88, 1.6); }
     /* the pedal: where the thumb came down asks for two fifths of top speed; 90 px above it, all of it; a little below, none (the car coasts); further down, the brake, and held there at a stand, reverse */
     if (dy > 26) { J.thr = 0; J.brk = clamp((dy - 26) / 50, .3, 1); } else { J.brk = 0; J.thr = dy <= 0 ? .4 + .6 * Math.min(1, -dy / 90) : .4 * (1 - dy / 26); }
     J.dx = clamp(dx, -R, R); J.dy = clamp(dy, -R, R); dJoyDraw(); return; }
   DRIVE.joy = null; dJoyDraw();
 }
-function dJoyDraw() { const J = DRIVE.joy, el = DRIVE.hud.joy; if (!J) { el.classList.remove('show'); return; } el.classList.add('show'); el.style.transform = `translate(${J.x0}px,${J.y0}px)`; el.firstChild.style.transform = `translate(${(J.dx || 0).toFixed(0)}px,${(J.dy || 0).toFixed(0)}px)`; el.classList.toggle('brk', J.brk > 0); }
+function dJoyDraw() { const J = DRIVE.joy, el = DRIVE.hud.joy; if (!J) { el.classList.remove('show'); return; } el.classList.add('show'); el.style.transform = `translate(${J.x0}px,${J.y0}px)`; el.firstChild.style.transform = `translate(${((J.dx || 0) * .73).toFixed(0)}px,${((J.dy || 0) * .73).toFixed(0)}px)`; el.classList.toggle('brk', J.brk > 0); }
 async function enterDrive() {
   if (DRIVE.on || DRIVE.entering) return; DRIVE.entering = true; try { await enterDrive0(); } finally { DRIVE.entering = false; }
 }
