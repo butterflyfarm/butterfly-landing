@@ -237,7 +237,7 @@ ${main}
 <div class="strip" aria-hidden="true"></div>
 ${FLOWER}
 <nav aria-label="More">
-<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/why/">Why Nicety is free</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>${NOTES ? '<a href="/nicety/why/#note-form">Suggestions</a>' : ''}
+<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
 </nav>
 <p>© 2026 <a href="/">Butterfly Farm Studio</a> Limited</p>
 </footer>
@@ -396,8 +396,7 @@ ${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), wr
 <p>The app adds ${ADDS}.</p>
 <p class="app-ways"><a class="pill" href="/nicety/app/">Try a lesson</a> ${stores('shelf') ?? `<span>${SOON}</span>`}</p>
 </div>
-</aside>
-<p class="why-line">Nicety is free to read and free to use. <a href="/nicety/why/">Why Nicety is free</a></p>`
+</aside>`
 }
 /** Each Book's cloth, by its place in the shelf's list: for today's Book, the bands and the spines. At night the
  *  cloths laid out large (today's Book, the bands) are deepened, as a Book's own page is; a spine, like a cover,
@@ -460,6 +459,10 @@ ${w ? `<section class="writer-note" aria-labelledby="writer-h">
 <p><a class="more" href="/nicety/writers/${w.id}/">More on ${esc(w.name)}</a></p>
 </div>
 </section>` : ''}
+<section class="whole" aria-labelledby="whole-h">
+<h2 id="whole-h" class="label">The whole Book</h2>
+${whole(b)}
+</section>
 ${noteForm({ kind: 'book', id: b.id, title: b.title }, `About <cite>${esc(b.title)}</cite>.`)}
 </div>
 </article>`
@@ -485,6 +488,19 @@ function paraphrase(text) {
  *  `about` is the line that says so; `open` is the link that unfolds the form, or null for a form that stands open. */
 const notes = JSON.parse(await readFile(join(HERE, 'notes.config.json'), 'utf8'))
 const NOTES = notes.deployed || process.env.NICETY_NOTES === '1'
+/** The whole Book, elsewhere: where to read it free online, and where to buy a printed copy (nicety/bookshop.json).
+ *  `free` is each Book's address on a public library of texts (the first volume, where there are several). The Amazon
+ *  link goes to one chosen edition where `asin` names it, and otherwise to a search of Amazon's books for the title
+ *  and writer; `tag` is the Associates tracking ID. What the studio earns from it is said on Support. These are plain
+ *  links: nothing is fetched from either site. */
+const shop = JSON.parse(await readFile(join(HERE, 'bookshop.json'), 'utf8'))
+const buyAt = (b) => {
+  const tag = shop.amazon.tag ? `tag=${encodeURIComponent(shop.amazon.tag)}` : ''
+  if (shop.asin[b.id]) return `https://${shop.amazon.store}/dp/${shop.asin[b.id]}${tag ? `?${tag}` : ''}`
+  return `https://${shop.amazon.store}/s?k=${encodeURIComponent(`${b.title} ${b.writer?.name ?? b.writer}`).replace(/%20/g, '+')}&i=stripbooks${tag ? `&${tag}` : ''}`
+}
+const whole = (b) => `<p class="whole-links">${shop.free[b.id] ? `<a href="${esc(shop.free[b.id])}" rel="noopener">Free online</a> <span aria-hidden="true">·</span> ` : ''}<a href="${esc(buyAt(b))}" rel="sponsored noopener">In print</a></p>`
+
 function noteForm(page, about, open = 'Write to us about this page') {
   if (!NOTES) return ''
   return `<section class="write" data-endpoint="${esc(notes.endpoint)}"${page ? ` data-page="${esc(JSON.stringify(page))}"` : ''} hidden>
@@ -561,10 +577,13 @@ ${others.length ? `<h3 class="label also">Also in this passage</h3>\n${others.ma
 ${fine}
 </div>
 <nav class="onward" aria-label="This Book">
-${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">The end of <cite>${esc(b.title)}</cite></p><p>${more ? `<a href="/nicety/writers/${more.id}/">More by ${esc(more.name)}</a> <span aria-hidden="true">·</span> ` : ''}<a href="/nicety/">Choose another Book</a></p></div>`}
+${onward || `<div class="end"><span class="star" aria-hidden="true">✦</span><p class="end-t">That was the last of ${b.passages.length} passages from <cite>${esc(b.title)}</cite></p>
+<p>${more ? `<a href="/nicety/writers/${more.id}/">More by ${esc(more.name)}</a> <span aria-hidden="true">·</span> ` : ''}<a href="/nicety/">Choose another Book</a></p></div>`}
 <p class="ways">${p.previous ? `<a rel="prev" href="${at}${p.previous}/">Previous</a> <span aria-hidden="true">·</span> ` : ''}<a href="${at}">This Book</a></p>
 </nav>
 <p class="app-line">${invite(p.next ? 'passage' : 'book-end', 'Get the Nicety app', 'Try a lesson in Nicety')}</p>
+<div class="keep-reading"><p>Read the whole of <cite>${esc(b.title)}</cite></p>
+${whole(b)}</div>
 ${noteForm({ kind: 'passage', id: p.id, title: `${b.title}: ${p.title}` }, `About the passage from <cite>${esc(b.title)}</cite>.`)}
 </article>`
 }
@@ -782,7 +801,7 @@ ${someTopics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${top
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="The Nicety app icon: a small red leather book">
 <p class="name">Nicety</p>
 <p class="store">${stores('app', ' class="pill"') ?? SOON}</p>
-<p class="free"><a href="/nicety/why/">Why Nicety is free</a></p>
+<p class="free">Nicety is free.</p>
 <p class="small">The quotations are in the public domain. The notes, covers and portraits are © 2026 Butterfly Farm Studio Limited.</p>
 </section>
 </article>`
@@ -975,8 +994,7 @@ ${print('delete-account', ' beside', '7em')}
 // The pages of plain text. Their words are kept in nicety/pages/, and are not this file's to change.
 for (const [name, title, description] of [
   ['privacy', 'Nicety Privacy Policy', 'Nicety keeps what you do in the app on your phone. An account is optional, and you can delete it at any time.'],
-  ['support', 'Nicety Support', 'Help with Nicety, the vocabulary app for iPhone and Android. Write to us from this page.'],
-  ['why', 'Why Nicety is free', 'Why Butterfly Farm Studio makes Nicety free, and how to suggest a Book, a word, a distinction or a feature.'],
+  ['support', 'Nicety Support', 'Help with Nicety, the vocabulary app for iPhone and Android. Write to us from this page with a question, a correction or a suggestion.'],
 ]) {
   let words = (await readFile(join(HERE, 'pages', `${name}.html`), 'utf8')).replace(/<!--[\s\S]*?-->\n?/, '')
   // Support, once notes are live: the note form, already open, stands where the address was. (The wording around it
@@ -986,11 +1004,9 @@ for (const [name, title, description] of [
     if (!panel.test(words)) throw new Error('Support: the panel with the address is not where the note form expects it')
     words = words.replace(panel, (m) => `${noteForm(null, '', null)}\n<noscript>\n${m}</noscript>\n`)
   }
-  // Why: the page ends in the note form, open; where notes are not live, in the address
-  if (name === 'why') words = words.replace('<h2>Suggestions', `${print('letter', ' small', '7em', true)}\n<h2>Suggestions`)
-  if (name === 'why') words += NOTES ? `${noteForm(null, '', null)}\n<noscript><p><a href="mailto:hello@butterfly.farm?subject=Nicety">hello@butterfly.farm</a></p></noscript>\n`
-    : `<p><a href="mailto:hello@butterfly.farm?subject=Nicety">hello@butterfly.farm</a></p>\n`
-  const head = existsSync(join(OUT, 'img/prints', `${name}.jpg`)) ? `${print(name, name === 'why' ? ' lead' : ' beside', name === 'why' ? undefined : '7em')}\n` : ''
+  // Support: a letter stands over the place to write
+  if (name === 'support') words = words.replace('<h2 id="write">', `${print('letter', ' small', '7em', true)}\n<h2 id="write">`)
+  const head = existsSync(join(OUT, 'img/prints', `${name}.jpg`)) ? `${print(name, ' beside', '7em')}\n` : ''
   add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${head}${words}</article>` }))
 }
 
