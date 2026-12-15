@@ -40,3 +40,7 @@ if [[ $1 == fonts ]]; then
   cp $NICETY/app/assets/fonts/OFL-SourceSans3.txt public/nicety/fonts/OFL-NicetySans.txt
 fi
 echo "Nicety: data and pictures are in place."
+
+# The prints on the plainer pages: Nicety draws them (design/source/note-prints and web-prints in the app); each is
+# cut to its middle 860 of 1024 and set at 240 and 480 wide in public/nicety/img/prints/ (support = fox.jpg,
+# thanks = wren.jpg, letter = butterfly.jpg, privacy, delete-account, gone; why is cut to its middle 740). They are made by hand with sharp, not by this script.
