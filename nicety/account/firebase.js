@@ -3,8 +3,8 @@
 // presses Continue. Nothing here runs on any other page.
 import { initializeApp } from 'firebase/app'
 import {
-  GoogleAuthProvider, OAuthProvider, browserPopupRedirectResolver, browserSessionPersistence, initializeAuth, revokeAccessToken, signInWithPopup,
-  signOut,
+  GoogleAuthProvider, OAuthProvider, browserPopupRedirectResolver, browserSessionPersistence, deleteUser, getAdditionalUserInfo, initializeAuth,
+  revokeAccessToken, signInWithPopup, signOut,
 } from 'firebase/auth'
 import { getFunctions, httpsCallable } from 'firebase/functions'
 
@@ -21,17 +21,25 @@ export function start(config) {
   let appleToken = null // Apple's token for this sign-in, to hand back when the account is deleted
   const leave = () => { appleToken = null; return signOut(auth).catch(() => {}) }
   return {
-    /** Signs the reader in, in a window of the provider's own. Resolves with the account's email, where there is one. */
+    /** Signs the reader in, in a window of the provider's own. Resolves with the account's email, where there is one.
+     *  Firebase makes an account for a sign-in it has not met. That is never the one the reader came to delete, so it
+     *  is taken away again and they are signed out: rejects with reason 'new', whether or not taking it away worked. */
     async signIn(which) {
+      let made = null
       try {
         const result = await signInWithPopup(auth, providers[which]()), { user } = result
         appleToken = which === 'apple' ? OAuthProvider.credentialFromResult(result)?.accessToken ?? null : null
-        return { email: user.email ?? user.providerData.find((d) => d.email)?.email ?? null }
+        if (getAdditionalUserInfo(result)?.isNewUser) made = user
+        else return { email: user.email ?? user.providerData.find((d) => d.email)?.email ?? null }
       } catch (e) {
         const reason = e.code === 'auth/popup-blocked' ? 'blocked'
           : ['auth/popup-closed-by-user', 'auth/cancelled-popup-request', 'auth/user-cancelled'].includes(e.code) ? 'closed' : 'failed'
         throw Object.assign(new Error(e.code ?? String(e)), { reason, detail: e.message })
       }
+      if (appleToken) await revokeAccessToken(auth, appleToken).catch(() => {})
+      await deleteUser(made).catch((e) => console.error('Nicety account deletion: the empty account was not removed:', e.code ?? e))
+      await leave()
+      throw Object.assign(new Error('no account'), { reason: 'new' })
     },
     /** Deletes the signed-in account: Nicety's callable function `deleteAccount`, which takes nothing from the web
      *  and answers { status: 'deleted' } or { status: 'pending' } (marked, and finished by a job within a day). It is

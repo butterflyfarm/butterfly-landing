@@ -6,12 +6,15 @@
   const steps = [...root.querySelectorAll('[data-step]')]
   const note = root.querySelector('.account-note')
   const names = { apple: 'Apple', google: 'Google' }
-  let backend = null, busy = false
+  // `tried`: Delete was pressed and its answer never came, so the account may be gone; nothing said after that may
+  // claim otherwise.
+  let backend = null, busy = false, tried = false
 
   // What went wrong is said plainly; the service's own word for it follows in small print, for the reader to quote
   // if they write to us, and is put in the console.
   const say = (text, err) => {
     note.textContent = text; note.hidden = !text
+    if (text) requestAnimationFrame(() => note.scrollIntoView({ block: 'nearest' })) // on a short screen too
     if (!err) return
     console.error('Nicety account deletion:', err.message, err.detail ?? '')
     // with the service's own sentence, where it says more than the code does
@@ -50,15 +53,23 @@
       root.querySelector('[data-who]').textContent = `You’re signed in with ${names[b.dataset.with]}${email ? ` as ${email}` : ''}.`
       show('confirm')
     } catch (err) {
-      if (err.reason === 'blocked') say('Your browser stopped the sign-in window from opening. Press the button again.')
+      const name = names[b.dataset.with], other = names[b.dataset.with === 'apple' ? 'google' : 'apple']
+      if (err.reason === 'new') say(tried ? `We found no Nicety account for that ${name} sign-in. If it’s the one you asked us to delete, it’s gone.`
+        : `We found no Nicety account for that ${name} sign-in, and nothing was deleted. If you use ${other} or a different ${name} account in the app, sign in with that.`)
+      else if (err.reason === 'blocked') say('Your browser stopped the sign-in window from opening. Press the button again.')
       else if (err.reason !== 'closed') say('Sign-in didn’t work. Try again.', err)
     } finally { busy = false }
   })
 
   root.querySelector('[data-cancel]').addEventListener('click', async () => {
     if (busy) return
-    await backend.leave()
-    show('start', false); say('Nothing was deleted, and you’ve been signed out.')
+    busy = true
+    const both = root.querySelectorAll('[data-delete], [data-cancel]')
+    for (const b of both) b.setAttribute('aria-disabled', 'true')
+    try { await backend.leave() } finally { busy = false; for (const b of both) b.removeAttribute('aria-disabled') }
+    show('start', false)
+    say(tried ? 'You’ve been signed out. We couldn’t confirm whether your account was deleted. To check, sign in here again: if it’s gone, we’ll find no account.'
+      : 'Nothing was deleted, and you’ve been signed out.')
     root.querySelector('[data-go]').focus()
   })
 
@@ -68,10 +79,11 @@
     show('deleting')
     try {
       const status = await backend.remove()
+      tried = false
       show(status === 'pending' ? 'pending' : 'done')
     } catch (err) {
-      if (err.reason === 'expired') { show('choose'); say('Your sign-in ran out before the account could be deleted. Sign in again.') }
-      else { show('confirm'); say('We couldn’t confirm the deletion. Try again; if it keeps failing, write to hello@butterfly.farm.', err) }
+      if (err.reason === 'expired') { show('choose'); say(tried ? 'We couldn’t confirm whether your account was deleted. Sign in again to check.' : 'Your sign-in ran out before the account could be deleted. Sign in again.') }
+      else { tried = true; show('confirm'); say('We couldn’t confirm the deletion. Try again; if it keeps failing, write to hello@butterfly.farm.', err) }
     } finally { busy = false }
   })
 
