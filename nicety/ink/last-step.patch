@@ -1,0 +1,141 @@
+diff --git a/public/_headers b/public/_headers
+index cf4a4a3..ca455e6 100644
+--- a/public/_headers
++++ b/public/_headers
+@@ -1,19 +1 @@
+-# What a browser may keep without asking again. Pages are always asked for afresh (the default); what they are made
+-# of is kept, so that going from page to page fetches only the page.
+-#
+-# The stylesheet and script are named by pages with their contents' mark (?v=...), so a change is a new address.
+-# A font or a picture changed under the same name reaches readers within the time given here.
+-/nicety/books.css
+-  Cache-Control: public, max-age=31536000, immutable
+-/nicety/books.js
+-  Cache-Control: public, max-age=31536000, immutable
+-/nicety/delete-account.js
+-  Cache-Control: public, max-age=31536000, immutable
+-/nicety/delete-account-firebase.js
+-  Cache-Control: public, max-age=31536000, immutable
+-/nicety/nicety.css
+-  Cache-Control: public, max-age=86400
+-/nicety/fonts/*
+-  Cache-Control: public, max-age=2592000
+-/nicety/img/*
+-  Cache-Control: public, max-age=604800
++# Nothing here needs keeping longer than Cloudflare's own default. Nicety's rules are in nicety/ink/_headers.
+diff --git a/public/_redirects b/public/_redirects
+index 90902ef..2d6106e 100644
+--- a/public/_redirects
++++ b/public/_redirects
+@@ -4,6 +4,7 @@
+ /hong-kong/* /hk/:splat 301
+ /hongkong/* /hk/:splat 301
+ 
+-# Nicety's page on why it is free is gone: what it asked for is on Support.
+-/nicety/why /nicety/support/ 302
+-/nicety/why/ /nicety/support/ 302
++# Nicety has its own address. Its old ones go to the same page there for good: the app, the stores and other people's
++# links name them, so these two lines stay.
++/nicety https://nicety.ink/ 301
++/nicety/* https://nicety.ink/:splat 301
+diff --git a/src/farm/Farm.tsx b/src/farm/Farm.tsx
+index 35554ca..ecb7e0e 100644
+--- a/src/farm/Farm.tsx
++++ b/src/farm/Farm.tsx
+@@ -30,7 +30,7 @@ const PLOTS: readonly Plot[] = [
+   {},
+   {
+     name: 'Nicety',
+-    href: '/nicety/',
++    href: 'https://nicety.ink/',
+     kind: 'First seedling',
+     note: 'Still growing. More when it blooms.',
+     // shown once a visitor has brought it rain and light
+diff --git a/vite.config.ts b/vite.config.ts
+index 5b39ccb..9372c10 100644
+--- a/vite.config.ts
++++ b/vite.config.ts
+@@ -1,23 +1,9 @@
+-import { execFileSync } from 'node:child_process'
+-import { defineConfig, type Plugin } from 'vite'
++import { defineConfig } from 'vite'
+ import react from '@vitejs/plugin-react'
+ 
+ import { cloudflare } from "@cloudflare/vite-plugin";
+ 
+-// The farm is the Vite app. Nicety's pages are written into public/nicety by nicety/build.mjs before anything is
+-// built or served, so they are there however the build is started; worker/index.js answers the addresses no file does.
+-function nicetyPages(): Plugin {
+-  return {
+-    name: 'nicety-pages',
+-    config() {
+-      // once for each run, however many times Vite reads this file
+-      if (process.env.NICETY_PAGES_WRITTEN) return
+-      process.env.NICETY_PAGES_WRITTEN = '1'
+-      execFileSync(process.execPath, ['nicety/build.mjs'], { stdio: 'inherit' })
+-    },
+-  }
+-}
+-
++// The farm is the Vite app. Nicety's site is built apart from it (npm run ink), for nicety.ink.
+ export default defineConfig({
+-  plugins: [nicetyPages(), react(), cloudflare()],
++  plugins: [react(), cloudflare()],
+ })
+diff --git a/worker/index.js b/worker/index.js
+index 8096db5..1100bf0 100644
+--- a/worker/index.js
++++ b/worker/index.js
+@@ -1,30 +1,17 @@
+ // Runs only for an address no file answers (files are served first, without this).
+-//   /.well-known/…  and /nicety/auth/…   plain not-found: kept free, never the farm's page
+-//   /nicety/<book>/<gone passage>/       the Book's page, saying the passage has left it
+-//   /nicety/<anything else gone>         the shelf, saying the page is gone
+-//   everything else                      the farm, as before
++//   /.well-known/…    plain not-found: kept free, never the farm's page
++//   everything else   the farm
++// Nicety's old addresses (/nicety/…) are sent to nicety.ink by public/_redirects, before this.
+ export default {
+   async fetch(request, env) {
+     const url = new URL(request.url)
+-    const path = url.pathname
+     const notFound = () => new Response('Not found\n', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
+-    if (path.startsWith('/.well-known/') || path === '/nicety/auth' || path.startsWith('/nicety/auth/')) return notFound()
++    if (url.pathname.startsWith('/.well-known/')) return notFound()
+     if (request.method !== 'GET' && request.method !== 'HEAD') return notFound()
+-
+-    const page = async (at, status) => {
+-      const found = await env.ASSETS.fetch(new Request(new URL(at, url), { headers: request.headers }))
+-      if (!found.ok) return null
+-      const headers = new Headers(found.headers)
+-      headers.set('cache-control', 'no-store')
+-      return new Response(found.body, { status, headers })
+-    }
+-    if (path === '/nicety' || path.startsWith('/nicety/')) {
+-      const [book, more] = path.split('/').slice(2)
+-      // a file that is simply missing (a picture, a font) is not a page
+-      if (/\.[a-z0-9]{2,5}$/i.test(path)) return notFound()
+-      const left = more && /^[a-z0-9-]+$/.test(book) ? await page(`/nicety/${book}/left/`, 404) : null
+-      return left ?? (await page('/nicety/gone/', 404)) ?? notFound()
+-    }
+-    return (await page('/', 200)) ?? notFound()
++    const farm = await env.ASSETS.fetch(new Request(new URL('/', url), { headers: request.headers }))
++    if (!farm.ok) return notFound()
++    const headers = new Headers(farm.headers)
++    headers.set('cache-control', 'no-store')
++    return new Response(farm.body, { status: 200, headers })
+   },
+ }
+diff --git a/wrangler.jsonc b/wrangler.jsonc
+index bf5e513..8e248a3 100644
+--- a/wrangler.jsonc
++++ b/wrangler.jsonc
+@@ -7,7 +7,7 @@
+     "enabled": true
+   },
+   // Files are served first; worker/index.js answers only what no file does (it serves the farm for an unknown
+-  // address, as "single-page-application" did, but never for /.well-known/ or under /nicety/).
++  // address, as "single-page-application" did, but never for /.well-known/).
+   "assets": {
+     "binding": "ASSETS"
+   },

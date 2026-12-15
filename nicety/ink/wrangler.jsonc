@@ -1,0 +1,12 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  // Nicety's own site, https://nicety.ink, apart from the farm's Worker (../../wrangler.jsonc).
+  //   npm run ink           writes its files into dist-nicety/
+  //   npm run ink:preview   the same, then serves them at http://localhost:8790
+  // The address itself is attached in Cloudflare's dashboard (Workers › nicety-ink › Settings › Domains).
+  "name": "nicety-ink",
+  "main": "worker.js",
+  "compatibility_date": "2026-07-26",
+  "observability": { "enabled": true },
+  "assets": { "directory": "../../dist-nicety", "binding": "ASSETS" }
+}
