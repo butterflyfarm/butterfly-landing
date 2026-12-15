@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "Handsome describes the striking good looks Waller remembers. He might have stopped at “as young, Madam.” By adding “and as handsome” he makes sure she knows exactly what else he thinks she has lost.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/beautiful+pretty+handsome",
+     "gloss": "beauty, delicate charm, and strong or well-proportioned good looks",
+     "parting": "Beautiful, pretty and handsome all praise good looks, but they suggest different qualities and have no fixed ranking. Beautiful is broad praise for an appearance that gives deep pleasure, and it extends to voices, places and works of art. Pretty often suggests looking attractive in a delicate, charming way. Handsome often suggests striking or well-proportioned features, sometimes with strength or dignity. These are tendencies: the same person may be described by more than one of the words. Handsome is not limited to men, and pretty says nothing about a person’s physical size.",
+     "test": "General praise for looks that give great pleasure? *Beautiful*. Delicate, charming looks? *Pretty*. Striking, well-proportioned good looks? *Handsome*. These are tendencies, not ranks.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beautiful",
+       "met": false
+      },
+      {
+       "word": "pretty",
+       "met": false
+      },
+      {
+       "word": "handsome",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "General praise for looks that give great pleasure?",
+        "answer": "Beautiful"
+       },
+       {
+        "question": "Delicate, charming looks?",
+        "answer": "Pretty"
+       },
+       {
+        "question": "Striking, well-proportioned good looks?",
+        "answer": "Handsome"
+       }
+      ],
+      "rest": "These are tendencies, not ranks."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "43c187be",
@@ -85,7 +125,55 @@
     }
    ],
    "explanation": "To bestow something on someone is to give it as a gift. Johnson imagines poetry as a painter with no colors to bestow on the qualities that make a marriage happy. Some of the very qualities a poet loves to praise might be hard to live with. A great fire, too, is a splendid sight from a safe distance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "giving-and-taking/k/give+grant+bestow",
+     "gloss": "giving in the everyday sense, allowing a request or giving a right, giving formally, or furnishing lasting funds or a quality",
+     "parting": "Give, grant, bestow and endow describe ways of providing something, from an ordinary gift to permission, an honor or lasting support. Give is the everyday verb for letting someone have something. Grant often means allowing what is requested or providing something within one’s power, such as leave, an interview or a right. Bestow is more formal and can lend a ceremonial air to an honor or favor, though with a smile or glance it may sound playful. Endow can mean setting up lasting financial support, as with a fund for a college or prize. Endowed with describes possessing a quality or capacity, often presented as a gift or natural aptitude.",
+     "test": "The everyday word for letting someone have something? Give. Emphasizing the giver’s authority to approve a request? Grant. Presenting an honor, gift or favor with a formal tone? Bestow. Providing lasting funds, or furnishing a person or thing with a quality? Endow. The same honor may be given, granted or bestowed; grant often emphasizes allowing a request.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "give",
+       "met": false
+      },
+      {
+       "word": "grant",
+       "met": false
+      },
+      {
+       "word": "bestow",
+       "met": true
+      },
+      {
+       "word": "endow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for letting someone have something?",
+        "answer": "Give"
+       },
+       {
+        "question": "Emphasizing the giver’s authority to approve a request?",
+        "answer": "Grant"
+       },
+       {
+        "question": "Presenting an honor, gift or favor with a formal tone?",
+        "answer": "Bestow"
+       },
+       {
+        "question": "Providing lasting funds, or furnishing a person or thing with a quality?",
+        "answer": "Endow"
+       }
+      ],
+      "rest": "The same honor may be given, granted or bestowed; grant often emphasizes allowing a request."
+     }
+    }
+   ],
    "number": 2,
    "previous": "ae231198",
    "next": "69b3132e",
@@ -159,7 +247,47 @@
     }
    ],
    "explanation": "A “trick” is a habit, the kind you might recognize in an old friend. The king suggests that the church is losing its power, so a clergyman is a poor choice of husband. Waller calmly repeats the king’s word “falling.” He has known the church long enough to see it recover again and again.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/trick+habit+bearing",
+     "gloss": "a characteristic mannerism, something done often, and the way someone carries or conducts themselves",
+     "parting": "Trick, habit and bearing can all describe recognizable ways a person acts or moves. Trick and habit can single out something the person does repeatedly, while bearing takes in their overall manner. A habit is something done regularly, from rising early to biting nails. A trick, in this sense, is a characteristic mannerism or quirk, such as half-opening the mouth or pausing before answering. The word here does not imply deceit. The same recurring gesture can be called a habit or a trick, though trick highlights what makes it distinctive. Bearing is not a single repeated action at all, but someone’s overall physical manner or conduct.",
+     "test": "A characteristic mannerism? Trick or habit. Something done regularly? Habit. How someone carries themselves or behaves overall? Bearing. A recurring mannerism can fit both trick and habit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "trick",
+       "met": true
+      },
+      {
+       "word": "habit",
+       "met": false
+      },
+      {
+       "word": "bearing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A characteristic mannerism?",
+        "answer": "Trick or habit"
+       },
+       {
+        "question": "Something done regularly?",
+        "answer": "Habit"
+       },
+       {
+        "question": "How someone carries themselves or behaves overall?",
+        "answer": "Bearing"
+       }
+      ],
+      "rest": "A recurring mannerism can fit both trick and habit."
+     }
+    }
+   ],
    "number": 4,
    "previous": "69b3132e",
    "next": "93be5ec0",
@@ -196,7 +324,47 @@
     }
    ],
    "explanation": "To forbear is to hold yourself back from doing something. When someone objects that Waller has gone too far in his praise, he explains that he was offering to take the blame for the poem. Johnson asks who ever holds back from flattering an author or a lady. The duchess has both claims on his courtesy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/forbear+refrain+hold-back",
+     "gloss": "a formal word for choosing not to act, keeping from acting, and an everyday phrase for restraining yourself or something else",
+     "parting": "Forbear, refrain and hold back all describe restraint, but they differ in how formal they are and in what you can restrain. Forbear and refrain both mean keeping yourself from an action. Forbear is the more formal word and often suggests patience or courtesy, though cannot forbear can express an irresistible wish to speak or praise. Refrain is familiar in requests and rules, but also describes freely chosen restraint. Hold back is the everyday phrase and is broader: you can hold back anger, information or a crowd as well as hold back from acting.",
+     "test": "Formal wording for choosing not to act? Forbear or refrain. A word for keeping yourself from doing something, common in rules and also used for a personal choice? Refrain. Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing? Hold back. Forbear sounds more formal and often suggests patience or courtesy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forbear",
+       "met": true
+      },
+      {
+       "word": "refrain",
+       "met": false
+      },
+      {
+       "word": "hold back",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formal wording for choosing not to act?",
+        "answer": "Forbear or refrain"
+       },
+       {
+        "question": "A word for keeping yourself from doing something, common in rules and also used for a personal choice?",
+        "answer": "Refrain"
+       },
+       {
+        "question": "Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing?",
+        "answer": "Hold back"
+       }
+      ],
+      "rest": "Forbear sounds more formal and often suggests patience or courtesy."
+     }
+    }
+   ],
    "number": 5,
    "previous": "cb5c9ee4",
    "next": "7068ea1c",
@@ -233,7 +401,39 @@
     }
    ],
    "explanation": "Zeal is the energy Milton brings to a cause he believes in. Johnson weighs it against his failing health and finds it enough to make up the difference. There is a neat echo of “wanting” in “want an audience.” Strength may be in short supply, but Milton will have no shortage of readers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/zeal+fervor+ardor",
+     "gloss": "energetic devotion and passionate intensity",
+     "parting": "Zeal and fervor both express intense passion or devotion, and religious zeal and religious fervor are both common. Zeal stresses energetic devotion to a pursuit: reforming zeal, missionary zeal, the zeal of the newly converted. Fervor stresses the heat of the feeling itself, in one heart or a whole crowd, and it can spread: religious fervor, patriotic fervor. One cause can call up both: the fervor of a rally, then the zeal of the volunteers knocking on doors the next morning.",
+     "test": "Energetic devotion to a cause or pursuit? *Zeal*. The heat of passionate feeling? *Fervor*. A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "zeal",
+       "met": true
+      },
+      {
+       "word": "fervor",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Energetic devotion to a cause or pursuit?",
+        "answer": "Zeal"
+       },
+       {
+        "question": "The heat of passionate feeling?",
+        "answer": "Fervor"
+       }
+      ],
+      "rest": "A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor."
+     }
+    }
+   ],
    "number": 6,
    "previous": "93be5ec0",
    "next": "9515b56b",
@@ -270,7 +470,55 @@
     }
    ],
    "explanation": "To vitiate a judgment is to make it less trustworthy. A writer can take the trouble a book cost him as proof of its worth and the ease of writing another as proof of his gifts. Johnson offers several reasons any writer might favor a book, then leaves Milton quite alone in his choice.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/vitiate+undermine+spoil",
+     "gloss": "impair quality or validity, weaken, damage or ruin, or lower worth or dignity",
+     "parting": "Vitiate, undermine, spoil and debase all describe harm, each with a different focus. Vitiate is formal and means impairing quality, effectiveness or validity. Undermine suggests weakening support, confidence or power, often gradually or indirectly. Spoil is the broad everyday word for damaging or ruining value or enjoyment. Debase emphasizes lowering quality, worth or dignity. The same action may vitiate an argument and undermine confidence in it, and none of these words by itself says whether the harm was intended.",
+     "test": "A formal word for impairing quality, effectiveness or validity? *Vitiate*. Weakening support, confidence or power? *Undermine*. The everyday word for ruining someone’s enjoyment of an occasion? *Spoil*. Is the loss of dignity foremost, as when someone is made to grovel? *Debase*. These effects can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vitiate",
+       "met": true
+      },
+      {
+       "word": "undermine",
+       "met": false
+      },
+      {
+       "word": "spoil",
+       "met": false
+      },
+      {
+       "word": "debase",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for impairing quality, effectiveness or validity?",
+        "answer": "Vitiate"
+       },
+       {
+        "question": "Weakening support, confidence or power?",
+        "answer": "Undermine"
+       },
+       {
+        "question": "The everyday word for ruining someone’s enjoyment of an occasion?",
+        "answer": "Spoil"
+       },
+       {
+        "question": "Is the loss of dignity foremost, as when someone is made to grovel?",
+        "answer": "Debase"
+       }
+      ],
+      "rest": "These effects can overlap."
+     }
+    }
+   ],
    "number": 7,
    "previous": "7068ea1c",
    "next": "0a57fa1c",
@@ -307,7 +555,47 @@
     }
    ],
    "explanation": "Diligence is the steady care a diligent worker gives a task. In the finished poems we might see only ease. The corrections on the page let us see how hard Milton worked to get there.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/diligent+hard-working+industrious",
+     "gloss": "careful, steady work, considerable effort or sustained hard work",
+     "parting": "Diligent, hard-working and industrious can all praise steady effort at work. Diligent often brings out care and attention to the task. Hard-working is the everyday word for putting in considerable effort. Industrious also describes working hard over time, often suggesting energetic, productive activity. The words overlap: industrious work can be careful, and diligent work takes effort.",
+     "test": "Careful attention to the task foremost? Diligent. Considerable effort at work? Hard-working or industrious. Energetic, productive activity? Industrious. All three words can describe the same worker. Industrious also conveys hard work and often suggests that the person keeps busy and gets things done.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "diligent",
+       "met": true
+      },
+      {
+       "word": "hard-working",
+       "met": false
+      },
+      {
+       "word": "industrious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful attention to the task foremost?",
+        "answer": "Diligent"
+       },
+       {
+        "question": "Considerable effort at work?",
+        "answer": "Hard-working or industrious"
+       },
+       {
+        "question": "Energetic, productive activity?",
+        "answer": "Industrious"
+       }
+      ],
+      "rest": "All three words can describe the same worker. Industrious also conveys hard work and often suggests that the person keeps busy and gets things done."
+     }
+    }
+   ],
    "number": 8,
    "previous": "9515b56b",
    "next": "dc2d66ae",
@@ -344,7 +632,55 @@
     }
    ],
    "explanation": "Singular means unusual enough to stand out. Johnson thinks Milton’s admirers sometimes mistake an unusual poem for a good one. He gives us a lion trying to bounce a young goat on its knee. For all his strength, Milton lacks the gentle touch Johnson wants in a short poem.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/singular+idiosyncratic+sui-generis",
+     "gloss": "remarkable or unique, personal and possibly odd, in its own class, or too good or distinctive to copy",
+     "parting": "Singular, idiosyncratic, sui generis and inimitable all describe something that stands apart from the ordinary, though they emphasize different qualities. Singular can mean remarkably unusual, exceptionally good or unique. Idiosyncratic emphasizes features particular to a person or thing, often with a suggestion of oddness. Sui generis means of its own kind, placing something in a class of its own. A speaker can use it that way without expressing admiration. Inimitable means too excellent or distinctive to imitate successfully, and is usually praise. One style can be singular, idiosyncratic and inimitable. Singular highlights how unusual it is, idiosyncratic points to its individual character and inimitable means others cannot successfully copy it.",
+     "test": "Describing someone’s courage as exceptional? *Singular*. Particular to a person or thing? *Idiosyncratic*. Unique, in a class of its own? *Singular* or *sui generis*. Too excellent or distinctive to imitate successfully? *Inimitable*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "singular",
+       "met": true
+      },
+      {
+       "word": "idiosyncratic",
+       "met": false
+      },
+      {
+       "word": "sui generis",
+       "met": false
+      },
+      {
+       "word": "inimitable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Describing someone’s courage as exceptional?",
+        "answer": "Singular"
+       },
+       {
+        "question": "Particular to a person or thing?",
+        "answer": "Idiosyncratic"
+       },
+       {
+        "question": "Unique, in a class of its own?",
+        "answer": "Singular or sui generis"
+       },
+       {
+        "question": "Too excellent or distinctive to imitate successfully?",
+        "answer": "Inimitable"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 9,
    "previous": "0a57fa1c",
    "next": "ecda81dc",
@@ -381,7 +717,39 @@
     }
    ],
    "explanation": "Sublimity is the grandeur that makes us feel awe in the presence of something sublime. Johnson puts Milton so high that he has to come down even to be elegant. Grace is something he can put on like a coat. His natural bearing, his “port,” is that of a giant.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/sublime+numinous+transcendent",
+     "gloss": "awe-inspiring or exceptionally fine, and going beyond ordinary limits",
+     "parting": "Sublime and transcendent can both praise something that seems beyond the ordinary. Sublime emphasizes extraordinary grandeur, beauty or excellence that inspires admiration or awe. Transcendent emphasizes surpassing ordinary limits, whether of experience or achievement; in religion it can describe existence beyond the material world. A sublime or transcendent performance may earn much the same praise. The difference is emphasis, not a fixed ranking of excellence.",
+     "test": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence? Sublime. Mainly about going beyond ordinary limits? Transcendent. Either can express exceptional praise.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sublime",
+       "met": true
+      },
+      {
+       "word": "transcendent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence?",
+        "answer": "Sublime"
+       },
+       {
+        "question": "Mainly about going beyond ordinary limits?",
+        "answer": "Transcendent"
+       }
+      ],
+      "rest": "Either can express exceptional praise."
+     }
+    }
+   ],
    "number": 10,
    "previous": "dc2d66ae",
    "next": "64e76f9b",
@@ -418,7 +786,59 @@
     }
    ],
    "explanation": "To desert someone is to leave a person we owe some loyalty to. At first we simply forget to pick up a book. By the end we have slipped away from our teacher to find our friends, and Johnson has joined us in the escape.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/betray+desert+abandon",
+     "gloss": "breaking someone’s trust, walking away when duty calls for you to stay, leaving someone without support or giving something up, and in literary use renouncing a person, faith or cause",
+     "parting": "To betray, desert, abandon or forsake is to fail or give up someone or something, by working against it or by walking away. To betray is to act against a person who trusted you, often in secret, and you need not leave at all. To desert is to leave a person or a post when duty or loyalty says stay: soldiers desert, and courage can desert someone when they need it most. To abandon is to leave someone without support, or to give something up: a child, a car, a plan; the weight falls on what is left behind. Forsake is the literary word: it means giving up a person, faith or cause, often one you were bound to, and it often suggests that the bond has broken. Two of these words can describe the same act: troops who go over to a rival both betray and desert their commander.",
+     "test": "Acting against someone who trusted you? *Betray*. Walking away from a duty, as when a soldier leaves the army without permission? *Desert*. Leaving a person who depends on you without support? *Desert* or *abandon*. Giving up a plan completely? *Abandon*. Giving up a person, a faith or a cause, in literary language? *Forsake*. Leaving a dependent friend may be described by all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "betray",
+       "met": false
+      },
+      {
+       "word": "desert",
+       "met": true
+      },
+      {
+       "word": "abandon",
+       "met": false
+      },
+      {
+       "word": "forsake",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting against someone who trusted you?",
+        "answer": "Betray"
+       },
+       {
+        "question": "Walking away from a duty, as when a soldier leaves the army without permission?",
+        "answer": "Desert"
+       },
+       {
+        "question": "Leaving a person who depends on you without support?",
+        "answer": "Desert or abandon"
+       },
+       {
+        "question": "Giving up a plan completely?",
+        "answer": "Abandon"
+       },
+       {
+        "question": "Giving up a person, a faith or a cause, in literary language?",
+        "answer": "Forsake"
+       }
+      ],
+      "rest": "Leaving a dependent friend may be described by all four."
+     }
+    }
+   ],
    "number": 11,
    "previous": "ecda81dc",
    "next": "cb93f3e2",
@@ -455,7 +875,47 @@
     }
    ],
    "explanation": "The luminous parts of the poem shine like the sun. Johnson sets them against the dark stretches and calls the regular turn each takes a “vicissitude.” Once we accept day and night as the pattern, asking Milton to keep up the brilliance begins to sound as absurd as asking the sun to stand still at noon.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/luminous+radiant+incandescent",
+     "gloss": "shining or glowing, glowing brightly or seeming to send out light, and glowing from heat",
+     "parting": "Luminous and radiant describe something shining or glowing, while incandescent tells you the light comes from heat. Luminous emphasizes brightness or a glow, whether given off or reflected. Radiant often suggests light spreading outward, and can describe a brilliant or glowing look. Incandescent describes something glowing because it is hot, such as a lamp filament. All three words can describe the same object. They do not mark separate steps on a scale of brightness.",
+     "test": "Shining or glowing? *Luminous* or *radiant*. Emphasizing the way light seems to spread outward? *Radiant*. Glowing because it is hot? *Incandescent*. The same object can fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "luminous",
+       "met": true
+      },
+      {
+       "word": "radiant",
+       "met": false
+      },
+      {
+       "word": "incandescent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Shining or glowing?",
+        "answer": "Luminous or radiant"
+       },
+       {
+        "question": "Emphasizing the way light seems to spread outward?",
+        "answer": "Radiant"
+       },
+       {
+        "question": "Glowing because it is hot?",
+        "answer": "Incandescent"
+       }
+      ],
+      "rest": "The same object can fit more than one description."
+     }
+    }
+   ],
    "number": 12,
    "previous": "64e76f9b",
    "next": "5d14f257",
@@ -492,7 +952,55 @@
     }
    ],
    "explanation": "Exalted gives Milton’s genius a lofty place even as Johnson finds fault with his language. Milton can give us so much pleasure in that strange mixture of tongues that we fall in love with it. By the end we find the very things we complained of charming.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/venerable+august+distinguished+exalted",
+     "gloss": "deep respect, impressive dignity, recognized achievement or dignified appearance, and elevated standing",
+     "parting": "All four words can suggest high standing or respect, and their uses overlap. Venerable often connects respect with age, wisdom or character. August emphasizes impressive dignity or grandeur. Distinguished focuses on recognized achievement or a dignified appearance. Exalted stresses high rank, power or dignity and can separately describe noble ideals or intense joy. One person may be venerable, august and distinguished.",
+     "test": "Is the emphasis on respect for someone’s age, wisdom or character? Venerable. Impressive dignity or grandeur? August. Recognized achievement or dignified appearance? Distinguished. Raised to a high rank or position of power? Exalted. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venerable",
+       "met": false
+      },
+      {
+       "word": "august",
+       "met": false
+      },
+      {
+       "word": "distinguished",
+       "met": false
+      },
+      {
+       "word": "exalted",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on respect for someone’s age, wisdom or character?",
+        "answer": "Venerable"
+       },
+       {
+        "question": "Impressive dignity or grandeur?",
+        "answer": "August"
+       },
+       {
+        "question": "Recognized achievement or dignified appearance?",
+        "answer": "Distinguished"
+       },
+       {
+        "question": "Raised to a high rank or position of power?",
+        "answer": "Exalted"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 13,
    "previous": "cb93f3e2",
    "next": "b6838970",
@@ -529,7 +1037,47 @@
     }
    ],
    "explanation": "Arduous work takes great effort. Milton had to contend with blindness and public disfavor, yet Johnson makes the difficulties vanish at a touch. To be “born for whatever is arduous” makes the hardest work sound like the most natural thing in the world for him to do. Johnson gives Homer the advantage on just one count. He came first and showed later poets how to tell a story in an epic.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/hard+difficult+arduous",
+     "gloss": "not easy: the everyday word, the slightly more formal one or the formal one for strenuous effort",
+     "parting": "Hard, difficult and arduous each say something is not easy, and hard and difficult often overlap in this sense: a hard question is a difficult one. Tone and the kind of effort needed guide the choice. Hard is the everyday word, and especially natural for things that are painful to bear: hard times, a hard thing to watch. Difficult is a little more formal; it suits problems, questions and decisions that need thought, and can describe hardship too. Arduous is the formal word for what takes strenuous, tiring effort, often sustained: a climb, a journey, a negotiation. The effort can be mental as well as physical.",
+     "test": "The everyday way to say something is not easy? Hard. Not easy, a little more formally? Difficult. Emphasizing strenuous, tiring effort, in formal language? Arduous. All three words can fit the same climb, even a short one. Hard and difficult can also describe experiences that are painful to bear. Arduous effort can be mental as well as physical.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hard",
+       "met": false
+      },
+      {
+       "word": "difficult",
+       "met": false
+      },
+      {
+       "word": "arduous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday way to say something is not easy?",
+        "answer": "Hard"
+       },
+       {
+        "question": "Not easy, a little more formally?",
+        "answer": "Difficult"
+       },
+       {
+        "question": "Emphasizing strenuous, tiring effort, in formal language?",
+        "answer": "Arduous"
+       }
+      ],
+      "rest": "All three words can fit the same climb, even a short one. Hard and difficult can also describe experiences that are painful to bear. Arduous effort can be mental as well as physical."
+     }
+    }
+   ],
    "number": 14,
    "previous": "5d14f257",
    "next": "b9a59307",
@@ -566,7 +1114,51 @@
     }
    ],
    "explanation": "A propensity is a leaning toward a particular pursuit. What people call genius may be just such a leaning, and Johnson lets us see how easily it can begin. The boy happens on a book and is a poet for life. The great powers of mind, Johnson thinks, could have gone in any number of directions.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/propensity+proclivity+penchant",
+     "gloss": "a tendency to act, a habitual leaning, a strong liking, and temperament or inclination",
+     "parting": "Propensity, proclivity, penchant and disposition all name tendencies or leanings, and a person might have a propensity, a proclivity or a penchant for hard work, as well as a disposition to work hard. Each word has its own emphasis, however. A propensity is a tendency to act in a particular way, as in a propensity to save or to deceive. A proclivity is a leaning toward an activity or behavior; it often appears with disapproved habits, but the word can be neutral. A penchant is a liking or taste. People usually say “a penchant for” something and often use the phrase lightly, as in a penchant for hats. Disposition can describe someone’s usual temperament, as in a sunny disposition, or a readiness to act, as in a disposition to argue.",
+     "test": "Which words can describe an inclination to wander? Propensity, proclivity, penchant or disposition. An often lighthearted way to describe a liking or taste for something? Penchant. Someone’s usual temperament? Disposition. Proclivity often appears with habits the speaker frowns on.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propensity",
+       "met": true
+      },
+      {
+       "word": "proclivity",
+       "met": false
+      },
+      {
+       "word": "penchant",
+       "met": false
+      },
+      {
+       "word": "disposition",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can describe an inclination to wander?",
+        "answer": "Propensity, proclivity, penchant or disposition"
+       },
+       {
+        "question": "An often lighthearted way to describe a liking or taste for something?",
+        "answer": "Penchant"
+       },
+       {
+        "question": "Someone’s usual temperament?",
+        "answer": "Disposition"
+       }
+      ],
+      "rest": "Proclivity often appears with habits the speaker frowns on."
+     }
+    }
+   ],
    "number": 15,
    "previous": "b6838970",
    "next": "57bb8828",
@@ -640,7 +1232,43 @@
     }
    ],
    "explanation": "Industry is hard work, and its “perverseness” lies in putting all that work into finding connections that go against good sense. Johnson measures the difference by what puzzles the reader. With good wit we wonder how we missed the thought. With these poets we wonder how anyone ever came up with it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/willful+headstrong+perverse",
+     "gloss": "insisting on your own way, resisting guidance or being contrary",
+     "parting": "All three words can describe the same stubborn refusal, but each emphasizes something different. The speaker’s judgment matters to the choice. Willful and headstrong both describe people determined to have their own way, often disregarding advice: willful emphasizes following one’s own wishes, while headstrong highlights resistance to guidance. Perverse emphasizes going against what seems reasonable or expected, sometimes simply to be contrary. Said of an act, willful can instead mean deliberate, especially in willful damage or willful neglect.",
+     "test": "Stubbornly determined to have your own way? Willful or headstrong. Going against what seems reasonable or expected? Perverse. When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "willful",
+       "met": false
+      },
+      {
+       "word": "headstrong",
+       "met": false
+      },
+      {
+       "word": "perverse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stubbornly determined to have your own way?",
+        "answer": "Willful or headstrong"
+       },
+       {
+        "question": "Going against what seems reasonable or expected?",
+        "answer": "Perverse"
+       }
+      ],
+      "rest": "When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate."
+     }
+    }
+   ],
    "number": 17,
    "previous": "57bb8828",
    "next": "3b6e598c",
@@ -686,7 +1314,94 @@
     }
    ],
    "explanation": "Heterogeneous ideas are ideas of different kinds. Wit can find an occult resemblance, a likeness hidden at first sight, and bring unlike things into harmony. Then comes the yoke. Johnson makes us see the poets forcing a pair of unwilling animals to pull together. We can admire the effort and take little pleasure in the result.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/disparate+divergent+heterogeneous",
+     "gloss": "markedly unlike in kind, differing or going in separate directions, and varied in kind or makeup",
+     "parting": "Disparate, divergent and heterogeneous all describe ways things differ, whether in kind, direction or makeup. Disparate means markedly unlike in kind or character: disparate groups or ideas. Divergent means differing or going in separate directions: divergent views or paths. Heterogeneous commonly describes a whole made of different kinds, such as a heterogeneous collection, though it can also describe elements unlike in kind. The same views can be disparate or divergent, with the emphasis either on how unlike they are or on their disagreement. Disparate elements can also form a heterogeneous whole without being poorly matched.",
+     "test": "Elements markedly unlike in kind? Disparate or heterogeneous. Is the emphasis on views pointing in different directions? Divergent. Disparate elements can form a heterogeneous collection.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disparate",
+       "met": false
+      },
+      {
+       "word": "divergent",
+       "met": false
+      },
+      {
+       "word": "heterogeneous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Elements markedly unlike in kind?",
+        "answer": "Disparate or heterogeneous"
+       },
+       {
+        "question": "Is the emphasis on views pointing in different directions?",
+        "answer": "Divergent"
+       }
+      ],
+      "rest": "Disparate elements can form a heterogeneous collection."
+     }
+    },
+    {
+     "id": "subtlety-and-obviousness/k/latent+dormant+hidden",
+     "gloss": "present but not yet showing, inactive, out of sight or beyond ordinary observation",
+     "parting": "Latent, dormant, hidden and occult can all describe an infection, though an infection can escape notice while it is active. A talent, too, can be either latent or dormant. Each word suggests a different picture: something has not yet developed, is inactive for a time, is simply out of sight or lies beyond ordinary observation. Latent describes something present but not yet developed or shown, waiting to be brought out: latent talent, a latent infection. Dormant describes something inactive for a time, as if asleep, with the possibility of becoming active: a dormant volcano. Hidden is the plain word for anything out of sight, whether by chance or on purpose. In the hidden sense, occult describes something real that escapes ordinary observation: occult bleeding is detectable only by testing. Readers generally take occult to mean supernatural unless the context makes the hidden sense clear.",
+     "test": "Not yet developed or brought out? *Latent*. Could a talent be there but inactive, waiting to be brought out? *Latent* or *dormant*. Is a volcano quiet for now but capable of erupting again? *Dormant*. Simply out of sight? *Hidden*. Beyond ordinary observation, like bleeding that only a test can detect? *Occult*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "latent",
+       "met": false
+      },
+      {
+       "word": "dormant",
+       "met": false
+      },
+      {
+       "word": "hidden",
+       "met": false
+      },
+      {
+       "word": "occult",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not yet developed or brought out?",
+        "answer": "Latent"
+       },
+       {
+        "question": "Could a talent be there but inactive, waiting to be brought out?",
+        "answer": "Latent or dormant"
+       },
+       {
+        "question": "Is a volcano quiet for now but capable of erupting again?",
+        "answer": "Dormant"
+       },
+       {
+        "question": "Simply out of sight?",
+        "answer": "Hidden"
+       },
+       {
+        "question": "Beyond ordinary observation, like bleeding that only a test can detect?",
+        "answer": "Occult"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "8037d284",
    "next": "063ab90b",
@@ -723,7 +1438,47 @@
     }
    ],
    "explanation": "Levity is lightness of manner, and Johnson finds strength in Cowley’s playfulness. A mind that can leap like that can take all its learning along with it. Johnson divides the feat between two other poets, giving Suckling the gaiety and Dryden the knowledge. Cowley manages both at once.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/levity+frivolity",
+     "gloss": "humor or lightness of manner, silly fun or lack of serious purpose, and cheerful high spirits",
+     "parting": "Levity, frivolity and gaiety all describe lightness of spirit or manner, though each points to a different quality. Levity emphasizes humor or lightness. It is especially noticeable with a subject people usually take seriously or in a setting where they usually act seriously. Frivolity suggests silly fun or a lack of serious purpose. Gaiety focuses on cheerful high spirits. Any of the three can be welcomed or judged inappropriate in context: a moment of levity may help a tense meeting, while gaiety can jar with someone’s grief. None is always more blameworthy than the others.",
+     "test": "Lightness or humor against a serious background? *Levity*. Silly fun or a lack of serious purpose? *Frivolity*. Cheerful high spirits? *Gaiety*. Any of them can be welcome or out of place, depending on the context.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "levity",
+       "met": true
+      },
+      {
+       "word": "frivolity",
+       "met": false
+      },
+      {
+       "word": "gaiety",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lightness or humor against a serious background?",
+        "answer": "Levity"
+       },
+       {
+        "question": "Silly fun or a lack of serious purpose?",
+        "answer": "Frivolity"
+       },
+       {
+        "question": "Cheerful high spirits?",
+        "answer": "Gaiety"
+       }
+      ],
+      "rest": "Any of them can be welcome or out of place, depending on the context."
+     }
+    }
+   ],
    "number": 19,
    "previous": "3b6e598c",
    "next": "ea396f3d",
@@ -760,7 +1515,55 @@
     }
    ],
    "explanation": "A falsehood is an untrue statement. Johnson almost lets a little lie told for convenience pass as harmless. His one small exception is the damage done to everyone’s faith in everyone else’s word. And what cost so little effort to say can take great determination to defend.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/lie+fib+falsehood+whopper",
+     "gloss": "the plain word for a deliberate untruth, one treated as small, a formal word for a false statement or for the state of being untrue, and one treated as huge or blatant",
+     "parting": "Lie, fib, falsehood and whopper can name the same untrue statement while carrying different tones or judgments. A lie is deliberately told to deceive. Calling a statement a fib presents it as small or unimportant; calling it a whopper stresses how large or blatant it is. Falsehood is more formal than lie and can mean either an untrue statement or the state of being untrue, without deciding whether anyone intended deception. Depending on context, whopper can describe an amusing tall tale or carry a serious accusation; fib expresses a lighter judgment without proving that no harm was done.",
+     "test": "A deliberate untruth, named directly? Lie. A lie presented as small or unimportant? Fib. A formal word for an untrue statement or the fact of being untrue, leaving open whether anyone meant to deceive? Falsehood. A lie presented as large or blatant? Whopper.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lie",
+       "met": false
+      },
+      {
+       "word": "fib",
+       "met": false
+      },
+      {
+       "word": "falsehood",
+       "met": true
+      },
+      {
+       "word": "whopper",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A deliberate untruth, named directly?",
+        "answer": "Lie"
+       },
+       {
+        "question": "A lie presented as small or unimportant?",
+        "answer": "Fib"
+       },
+       {
+        "question": "A formal word for an untrue statement or the fact of being untrue, leaving open whether anyone meant to deceive?",
+        "answer": "Falsehood"
+       },
+       {
+        "question": "A lie presented as large or blatant?",
+        "answer": "Whopper"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "063ab90b",
    "next": "56243000",
@@ -797,7 +1600,39 @@
     }
    ],
    "explanation": "Foppery makes Congreve’s concern with social standing sound silly. Despicable makes it worthy of contempt. Johnson sees ingratitude in the pose, and Voltaire settles the question of what Congreve owes his writing. It brought him the very visitor he is trying to impress.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/despicable+detestable",
+     "gloss": "deserving contempt, and deserving hatred",
+     "parting": "Despicable and detestable both condemn: despicable expresses contempt, while detestable expresses intense dislike or hatred. Despicable is often used for meanness, cowardice or cruelty, but it can describe a person or thing without naming a specific act. Detestable conveys intense dislike or loathing and can apply to people, behavior or unpleasant things. The same person can be both detestable and despicable.",
+     "test": "Deserving contempt, often for meanness or cowardice? *Despicable*. Deserving intense dislike or hatred? *Detestable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "despicable",
+       "met": true
+      },
+      {
+       "word": "detestable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving contempt, often for meanness or cowardice?",
+        "answer": "Despicable"
+       },
+       {
+        "question": "Deserving intense dislike or hatred?",
+        "answer": "Detestable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "ea396f3d",
    "next": "65d4f831",
@@ -871,7 +1706,43 @@
     }
    ],
    "explanation": "Vanity is the high opinion a vain person has of himself. Johnson can believe in Blackmore’s honesty and still doubt his account. The same man plays two parts in the last few words. He tells the flattering story and he falls for it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/proud+vain+arrogant",
+     "gloss": "satisfaction or high self-regard, and excessive self-admiration",
+     "parting": "Proud and vain can both criticize thinking too highly of oneself; proud can also express satisfaction in something, such as an achievement or the trust someone places in you. Vain criticizes excessive admiration of one’s own looks or abilities, often with a wish for others to admire them too. Calling someone proud of an achievement can show approval of their pleasure in it; calling them vain about it judges their self-admiration excessive. Both may describe the same person. Pride is not always justified, and vanity does not require seeking applause.",
+     "test": "Taking satisfaction in something, such as being trusted? Proud. Thinking too highly of yourself? Proud or vain. Emphasizing excessive admiration of your own looks or abilities? Vain.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "proud",
+       "met": false
+      },
+      {
+       "word": "vain",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Taking satisfaction in something, such as being trusted?",
+        "answer": "Proud"
+       },
+       {
+        "question": "Thinking too highly of yourself?",
+        "answer": "Proud or vain"
+       },
+       {
+        "question": "Emphasizing excessive admiration of your own looks or abilities?",
+        "answer": "Vain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "65d4f831",
    "next": "e360f8c6",
@@ -908,7 +1779,47 @@
     }
    ],
    "explanation": "Incessant attacks come with scarcely a pause. Johnson gives us a taste of that steady pounding in the repeated “they neither.” Each time the critics come at Blackmore again, we learn one more way they failed to move him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/interminable+endless+unending",
+     "gloss": "going on without apparent end and often tediously long, having or seeming to have no end, or continuing with little pause",
+     "parting": "Interminable, endless and incessant all describe something that goes on and on. Like endless, interminable can mean having or seeming to have no end. It commonly expresses impatience at how long something drags on. Endless can express pleasure or complaint, or simply describe how long something lasts. Incessant emphasizes continuing or recurring with little pause, often annoyingly. Endless questions and incessant questions can describe the same stream of talk; incessant gives particular weight to the lack of a break.",
+     "test": "Tediously long? Interminable. Having or seeming to have no end? Interminable or endless. Continuing with little pause, often annoyingly? Incessant. Context can make several choices appropriate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "interminable",
+       "met": false
+      },
+      {
+       "word": "endless",
+       "met": false
+      },
+      {
+       "word": "incessant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Tediously long?",
+        "answer": "Interminable"
+       },
+       {
+        "question": "Having or seeming to have no end?",
+        "answer": "Interminable or endless"
+       },
+       {
+        "question": "Continuing with little pause, often annoyingly?",
+        "answer": "Incessant"
+       }
+      ],
+      "rest": "Context can make several choices appropriate."
+     }
+    }
+   ],
    "number": 24,
    "previous": "94a403a1",
    "next": "787468ba",
@@ -945,7 +1856,43 @@
     }
    ],
    "explanation": "Pope was “liberal in his alterations,” making changes freely and in great numbers. It sounds like a generous return for Wycherley’s trust. To Wycherley every improvement was one more fault that Pope had spotted.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/generous+liberal+lavish",
+     "gloss": "willing to give or large in amount, giving freely or given in plenty, and richly abundant",
+     "parting": "Generous, liberal and lavish can all describe giving freely or providing plenty. Generous and liberal overlap in both uses, while lavish especially emphasizes how much is given or how rich it is. Generous is the everyday word and commonly praises willingness to give, whether money, help or time; it can also describe an amount, as in a generous helping. Liberal likewise describes both free giving and large amounts, as in a liberal donor or a liberal allowance, and can be interchangeable with generous in the same description. Lavish emphasizes great abundance, sometimes beyond what seems necessary, and can express admiration or criticism.",
+     "test": "Giving freely or providing plenty? *Generous* or *liberal*. Emphasizing profusion, richness or extravagance? *Lavish*. Abundance need not imply waste.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "generous",
+       "met": false
+      },
+      {
+       "word": "liberal",
+       "met": true
+      },
+      {
+       "word": "lavish",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving freely or providing plenty?",
+        "answer": "Generous or liberal"
+       },
+       {
+        "question": "Emphasizing profusion, richness or extravagance?",
+        "answer": "Lavish"
+       }
+      ],
+      "rest": "Abundance need not imply waste."
+     }
+    }
+   ],
    "number": 25,
    "previous": "e360f8c6",
    "next": "4c403c43",
@@ -982,7 +1929,47 @@
     }
    ],
    "explanation": "An antagonist is an opponent. The person who undertakes a long job has to race against time, and only one runner is “subject to casualties,” or liable to unexpected mishaps. Even a day lost to pleasure counts as a full day for the other side.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/antagonist+rival+opponent",
+     "gloss": "someone actively opposing another, someone competing for the same goal or trying to outperform others, and a person on the other side",
+     "parting": "Antagonist, rival and opponent can describe the same person. Antagonist emphasizes active opposition or conflict, including opposition to a story’s main character. Rival emphasizes competition for an objective or for superiority in a field; it need not involve a single prize or personal hostility. Opponent is the broader, plainer word for someone on the other side of a contest or disagreement.",
+     "test": "Mainly active opposition or conflict? Antagonist. Emphasizing competition for the same objective or for superiority in a field? Rival. A plain word for someone on the other side of a contest or disagreement? Opponent. The same person can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "antagonist",
+       "met": true
+      },
+      {
+       "word": "rival",
+       "met": false
+      },
+      {
+       "word": "opponent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly active opposition or conflict?",
+        "answer": "Antagonist"
+       },
+       {
+        "question": "Emphasizing competition for the same objective or for superiority in a field?",
+        "answer": "Rival"
+       },
+       {
+        "question": "A plain word for someone on the other side of a contest or disagreement?",
+        "answer": "Opponent"
+       }
+      ],
+      "rest": "The same person can be all three."
+     }
+    }
+   ],
    "number": 26,
    "previous": "787468ba",
    "next": "9cb0856b",
@@ -1019,7 +2006,55 @@
     }
    ],
    "explanation": "A stratagem is a cunning plan to get one’s way. The word gives even drinking tea the air of a military operation. When Pope wants a screen, he makes it sound like a convenience for the household. Only when it arrives does everyone learn who needed it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/stratagem+ruse+subterfuge",
+     "gloss": "cunning plans, deceptive tricks, deceit used to achieve an aim and pretended moves",
+     "parting": "Stratagem, ruse, subterfuge and feint can all be used to gain an advantage through cunning or deceit. A stratagem emphasizes the clever plan, a ruse the trick, subterfuge the use of deceit to achieve an aim and a feint the deceptive move. A stratagem is a cunning plan to gain an advantage, often by outwitting someone; the word comes from war and sounds a little grand, whether used in business, politics or a game. A ruse is a trick or pretense meant to deceive, often simple and sometimes harmless: a ruse to get him out of the house. Subterfuge is deceit used to achieve an aim, often by hiding what you are doing or getting around a rule, and it can name either the practice or a single trick: by subterfuge. A feint is a pretended move meant to draw a response, as in boxing, fencing or battle, often while the real blow comes from elsewhere.",
+     "test": "A cunning plan to gain an advantage? Stratagem. A roundabout drive planned to mislead someone about where a house stands? Stratagem, ruse or subterfuge. Deceit used to hide something or get around an obstacle? Subterfuge. A pretended move to draw a response? Feint. A pretended retreat could be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stratagem",
+       "met": true
+      },
+      {
+       "word": "ruse",
+       "met": false
+      },
+      {
+       "word": "subterfuge",
+       "met": false
+      },
+      {
+       "word": "feint",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A cunning plan to gain an advantage?",
+        "answer": "Stratagem"
+       },
+       {
+        "question": "A roundabout drive planned to mislead someone about where a house stands?",
+        "answer": "Stratagem, ruse or subterfuge"
+       },
+       {
+        "question": "Deceit used to hide something or get around an obstacle?",
+        "answer": "Subterfuge"
+       },
+       {
+        "question": "A pretended move to draw a response?",
+        "answer": "Feint"
+       }
+      ],
+      "rest": "A pretended retreat could be all four."
+     }
+    }
+   ],
    "number": 27,
    "previous": "4c403c43",
    "next": "fa4c94e3",
@@ -1065,7 +2100,82 @@
     }
    ],
    "explanation": "Pope was punctilious in examining every detail and indefatigable in making corrections. One word tells us how closely he looked, the other how tirelessly he kept at it. The reader’s “candour” would be a willingness to overlook faults. Pope would rather wear himself out than leave the reader one to forgive.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/r/indefatigable+tireless",
+     "gloss": "a more formal word for seeming never to tire and a plainer word for the same thing",
+     "parting": "Indefatigable and tireless both describe people or efforts that seem not to tire. Indefatigable is more formal; tireless is plainer. Both can praise the same campaigner or the same efforts, in a tribute or in ordinary conversation. Either can also be ironic when the activity is unwelcome.",
+     "test": "A more formal word for seeming never to tire? Indefatigable. A plainer word for seeming never to tire? Tireless. The occasion does not require one or exclude the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "indefatigable",
+       "met": true
+      },
+      {
+       "word": "tireless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for seeming never to tire?",
+        "answer": "Indefatigable"
+       },
+       {
+        "question": "A plainer word for seeming never to tire?",
+        "answer": "Tireless"
+       }
+      ],
+      "rest": "The occasion does not require one or exclude the other."
+     }
+    },
+    {
+     "id": "precision-and-vagueness/k/scrupulous+punctilious+fastidious",
+     "gloss": "conscientious or thorough, exact about rules or courtesy, and demanding about details",
+     "parting": "Scrupulous, punctilious and fastidious can all describe great care with details. Scrupulous can mean conscientious and honest, or simply extremely thorough and exact. Punctilious emphasizes taking care to follow rules, observe procedures or show proper courtesy. Fastidious suggests close attention to detail or high standards, especially in taste or cleanliness, and may suggest that someone is hard to satisfy. All three words can describe the same careful preparation; each highlights a different side of it, and the choice of word does not show why someone took that care.",
+     "test": "Conscientious and honest, or extremely thorough? Scrupulous. Exact about rules, procedure or manners? Punctilious. High standards in taste or cleanliness? Fastidious. Paying close attention to detail? Scrupulous, punctilious or fastidious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "scrupulous",
+       "met": false
+      },
+      {
+       "word": "punctilious",
+       "met": true
+      },
+      {
+       "word": "fastidious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Conscientious and honest, or extremely thorough?",
+        "answer": "Scrupulous"
+       },
+       {
+        "question": "Exact about rules, procedure or manners?",
+        "answer": "Punctilious"
+       },
+       {
+        "question": "High standards in taste or cleanliness?",
+        "answer": "Fastidious"
+       },
+       {
+        "question": "Paying close attention to detail?",
+        "answer": "Scrupulous, punctilious or fastidious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "9cb0856b",
    "next": "7b02a1d9",
@@ -1102,7 +2212,47 @@
     }
    ],
    "explanation": "Perpetual means continuing without a break, and the whole comparison hangs on that word. Dryden dazzles in moments, with a brighter blaze; Pope is steady, with a more regular heat. The last sentence is the famous summary: Dryden is read with frequent astonishment, Pope with perpetual delight.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/perennial+perpetual+recurring",
+     "gloss": "lasting for years or returning repeatedly, never stopping or seeming never to stop, or happening again",
+     "parting": "Perennial, perpetual and recurring can all describe what continues or returns. Perennial emphasizes lasting through many years or coming back again and again; a perennial plant lives for several years. Perpetual emphasizes continuing without end, or repeating so constantly that it seems never to stop. Recurring simply means happening again. All three words can describe the same problem, and each draws attention to a different aspect of how it lasts or returns. Perennial need not mean exactly once each year.",
+     "test": "Which word emphasizes that something lasts or keeps coming back over many years? Perennial. Seeming never to stop? Perpetual. Happening again, however long the pattern lasts? Recurring. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perennial",
+       "met": false
+      },
+      {
+       "word": "perpetual",
+       "met": true
+      },
+      {
+       "word": "recurring",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes that something lasts or keeps coming back over many years?",
+        "answer": "Perennial"
+       },
+       {
+        "question": "Seeming never to stop?",
+        "answer": "Perpetual"
+       },
+       {
+        "question": "Happening again, however long the pattern lasts?",
+        "answer": "Recurring"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 29,
    "previous": "fa4c94e3",
    "next": "80ee08cb",
@@ -1139,7 +2289,39 @@
     }
    ],
    "explanation": "Impudent means bold enough to show disrespect. Bentley grants the poet the very freedom he denies Cobb. By the end of the sentence the offense seems to be having an answer for the teacher every time.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/impertinent+impudent+cheeky",
+     "gloss": "disrespect, often in taking a liberty, or similar disrespect with an emphasis on bold cheek",
+     "parting": "The same rude remark, reply or manner can be called either impertinent or impudent. Impertinent often highlights an unwarranted liberty, such as an intrusive question, while impudent often brings out bold, unembarrassed cheek. Neither quality belongs only to one of them, and neither word is always harsher. Impertinent also means irrelevant in a separate formal sense that impudent does not share.",
+     "test": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question? Impertinent. Do you want to emphasize the bold cheek in a disrespectful reply? Impudent. Either word can often describe the same rudeness, though only impertinent can mean irrelevant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impertinent",
+       "met": false
+      },
+      {
+       "word": "impudent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question?",
+        "answer": "Impertinent"
+       },
+       {
+        "question": "Do you want to emphasize the bold cheek in a disrespectful reply?",
+        "answer": "Impudent"
+       }
+      ],
+      "rest": "Either word can often describe the same rudeness, though only impertinent can mean irrelevant."
+     }
+    }
+   ],
    "number": 30,
    "previous": "7b02a1d9",
    "next": "dc12328f",
@@ -1176,7 +2358,55 @@
     }
    ],
    "explanation": "Penury means extreme poverty. Johnson sets the poem’s “penury of knowledge” against the reader’s feeling of being full. Even the thoughts that seem new are old acquaintances. Dressed up in splendid verse, the familiar sayings of childhood pass for discoveries.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wealth-and-poverty/k/poverty+want+destitution",
+     "gloss": "the general state of having too little money, lack of necessities, extreme deprivation or grinding hardship",
+     "parting": "Poverty, want, destitution and penury name the condition of having too little, from the general state to the extreme. Poverty is the general word for lacking enough money or resources, whether for a person or a country. Want names a lack of food or other things needed to live. That sense is heard today in phrases like freedom from want and to live in want. Destitution is the extreme: lacking basic necessities such as food, fuel or shelter and having no means to get what is missing, often after a fall. Penury is severe financial hardship, pinching every part of life; it is a heavier word than poverty, more often written than said.",
+     "test": "The general term for having too little money or too few resources? *Poverty*. Which word for a lack of necessities also fits the phrase “for … of fuel”? *Want*. Which two words name poverty so extreme that even food or shelter is out of reach? *Destitution* or *penury*. A weighty word for grinding financial hardship? *Penury*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "poverty",
+       "met": false
+      },
+      {
+       "word": "want",
+       "met": false
+      },
+      {
+       "word": "destitution",
+       "met": false
+      },
+      {
+       "word": "penury",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general term for having too little money or too few resources?",
+        "answer": "Poverty"
+       },
+       {
+        "question": "Which word for a lack of necessities also fits the phrase “for … of fuel”?",
+        "answer": "Want"
+       },
+       {
+        "question": "Which two words name poverty so extreme that even food or shelter is out of reach?",
+        "answer": "Destitution or penury"
+       },
+       {
+        "question": "A weighty word for grinding financial hardship?",
+        "answer": "Penury"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "80ee08cb",
    "next": "acedb64d",
@@ -1287,7 +2517,47 @@
     }
    ],
    "explanation": "When Macheath is reprieved, he is spared the punishment he faced. Johnson first doubts that many highwaymen go to the theater. Even if they do go, how could the good luck of a man onstage make a robbery any safer outside?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/clemency+pardon+reprieve",
+     "gloss": "mercy, official forgiveness and relief from impending punishment",
+     "parting": "Clemency, pardon and reprieve can all concern mercy or relief from punishment: clemency names lenient treatment, a pardon forgives an offense and a reprieve can delay or cancel a punishment. Clemency means mercy or leniency, especially toward someone facing punishment, and it can take the form of a pardon or reprieve. A pardon is a grant of forgiveness that can release someone from punishment or other consequences of an offense. A reprieve postpones or cancels an impending punishment without necessarily forgiving the offense. Outside punishment, clemency can describe lenient treatment, and a reprieve can mean a welcome escape from something unpleasant.",
+     "test": "Mercy or leniency in general? Clemency. A grant of forgiveness for an offense? Pardon. An impending punishment is put off while the case is reviewed? Reprieve. A pardon or reprieve can be an act of clemency.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "clemency",
+       "met": false
+      },
+      {
+       "word": "pardon",
+       "met": false
+      },
+      {
+       "word": "reprieve",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mercy or leniency in general?",
+        "answer": "Clemency"
+       },
+       {
+        "question": "A grant of forgiveness for an offense?",
+        "answer": "Pardon"
+       },
+       {
+        "question": "An impending punishment is put off while the case is reviewed?",
+        "answer": "Reprieve"
+       }
+      ],
+      "rest": "A pardon or reprieve can be an act of clemency."
+     }
+    }
+   ],
    "number": 34,
    "previous": "e5fd8d5b",
    "next": "35de0e6b",
@@ -1324,7 +2594,43 @@
     }
    ],
    "explanation": "Thomson thinks “in a peculiar train,” meaning that his thoughts follow a course all his own. He can take in a whole landscape and still pick out the smallest detail worth a long look. His readers wonder how they could have missed so much in a world they already knew.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/singular+peculiar",
+     "gloss": "remarkable individuality versus oddness or a characteristic feature",
+     "parting": "Singular and peculiar can both describe someone or something noticeably unusual. Singular is more formal and often stresses a remarkable or striking individuality; it need not mean literally unique. Peculiar can mean odd, but peculiar to means characteristic of a particular person or thing and need not suggest strangeness. A singular manner may also be peculiar. A peculiar manner may be strange; a manner peculiar to someone is characteristic of them.",
+     "test": "Remarkably unusual, in a more formal description? *Singular*. Describing a manner as odd or unusual? *Singular* or *peculiar*. Used with “to” to mean characteristic of a particular person or thing? *Peculiar*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "singular",
+       "met": false
+      },
+      {
+       "word": "peculiar",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Remarkably unusual, in a more formal description?",
+        "answer": "Singular"
+       },
+       {
+        "question": "Describing a manner as odd or unusual?",
+        "answer": "Singular or peculiar"
+       },
+       {
+        "question": "Used with “to” to mean characteristic of a particular person or thing?",
+        "answer": "Peculiar"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "9c756572",
    "next": "a45d777c",
@@ -1361,7 +2667,47 @@
     }
    ],
    "explanation": "To desist is to stop what one is doing. It takes Johnson just two words, “soon desisted,” to finish his account of reading the poem. He declines to say a word against it, but we already know how long it held him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "beginnings-and-endings/k/desist+cease+stop",
+     "gloss": "leaving off or refraining from an action, an activity or state coming to an end, and halting or preventing someone from acting",
+     "parting": "Desist, cease and stop can all describe ending an activity, though they differ in how formal they are and how much they cover. Desist is formal and focuses on a person or group leaving off or refraining from something; people often use it in commands, though neither pressure nor a command is required. Cease is also formal and can apply to activities or states coming to an end. Stop is the broad everyday word, and it can also mean to prevent someone from acting.",
+     "test": "A formal word for a person or group leaving off or refraining from an activity? Desist. An activity or state ending, expressed formally? Cease. Ending an activity or preventing someone from acting, in everyday use? Stop. Stop is often a plainer way to say that something has ceased.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "desist",
+       "met": true
+      },
+      {
+       "word": "cease",
+       "met": false
+      },
+      {
+       "word": "stop",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for a person or group leaving off or refraining from an activity?",
+        "answer": "Desist"
+       },
+       {
+        "question": "An activity or state ending, expressed formally?",
+        "answer": "Cease"
+       },
+       {
+        "question": "Ending an activity or preventing someone from acting, in everyday use?",
+        "answer": "Stop"
+       }
+      ],
+      "rest": "Stop is often a plainer way to say that something has ceased."
+     }
+    }
+   ],
    "number": 36,
    "previous": "35de0e6b",
    "next": "8a173539",
@@ -1398,7 +2744,47 @@
     }
    ],
    "explanation": "To goad someone on is to drive them to act. The king means that love drives him, but a goad is also a pointed stick for driving cattle. Ing brings the oxen into the scene, and the king’s grand declaration suddenly sounds like farm work. Philips’s silence tells us how well he took the joke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/goad+spur+prod",
+     "gloss": "provoking a response, giving someone an incentive or encouragement and pressing someone to act",
+     "parting": "Goad, spur and prod overlap in moving someone to act. Goad often emphasizes irritating provocation or pressure. Spur emphasizes an incentive or encouragement that starts or increases activity. Prod suggests a push or reminder, especially when someone is reluctant or slow; that push need not be mild. The same pressure may goad, spur or prod.",
+     "test": "Irritating pressure or provocation? Goad. An incentive or encouragement? Spur. A nudge or reminder to someone slow to get started? Prod. Several may describe the same prompting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "goad",
+       "met": true
+      },
+      {
+       "word": "spur",
+       "met": false
+      },
+      {
+       "word": "prod",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Irritating pressure or provocation?",
+        "answer": "Goad"
+       },
+       {
+        "question": "An incentive or encouragement?",
+        "answer": "Spur"
+       },
+       {
+        "question": "A nudge or reminder to someone slow to get started?",
+        "answer": "Prod"
+       }
+      ],
+      "rest": "Several may describe the same prompting."
+     }
+    }
+   ],
    "number": 37,
    "previous": "a45d777c",
    "next": "865b5644",
@@ -1435,7 +2821,55 @@
     }
    ],
    "explanation": "A surly spectator is bad-tempered and unfriendly. Such a visitor might think that arranging all those views and sounds gives the mind something to play at and little real work to do. Even so, Johnson says, Shenstone deserves credit for doing best what so many others try to do well.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/sullen+sulky+morose",
+     "gloss": "resentful withdrawal, withdrawal in annoyance, gloomy ill humor and bad-tempered unfriendliness",
+     "parting": "Sullen, sulky, morose and surly all describe bad temper, and they overlap. Sullen and sulky both suggest resentful withdrawal and can describe the same response, though sulky can sound childish. Morose emphasizes gloomy ill humor and an unsociable manner. Surly emphasizes unfriendliness in how someone deals with others.",
+     "test": "Resentful and withdrawn? Sullen or sulky. Which word for resentful withdrawal can itself sound childish? Sulky. Gloomy and ill-humored? Morose. Bad-tempered and unfriendly in manner? Surly. Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sullen",
+       "met": false
+      },
+      {
+       "word": "sulky",
+       "met": false
+      },
+      {
+       "word": "morose",
+       "met": false
+      },
+      {
+       "word": "surly",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Resentful and withdrawn?",
+        "answer": "Sullen or sulky"
+       },
+       {
+        "question": "Which word for resentful withdrawal can itself sound childish?",
+        "answer": "Sulky"
+       },
+       {
+        "question": "Gloomy and ill-humored?",
+        "answer": "Morose"
+       },
+       {
+        "question": "Bad-tempered and unfriendly in manner?",
+        "answer": "Surly"
+       }
+      ],
+      "rest": "Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response."
+     }
+    }
+   ],
    "number": 38,
    "previous": "8a173539",
    "next": "f93fe7eb",
@@ -1472,7 +2906,39 @@
     }
    ],
    "explanation": "Emulation is the desire to equal or outdo someone. It sounds like a promising beginning. But the word at the end of Johnson’s first clause, “vanity,” starts the next one, so the desire to do well leads straight to the folly of wanting to look better than a neighbor.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/k/emulation+envy",
+     "gloss": "striving to match someone and wishing for another’s advantage",
+     "parting": "Emulation and envy can both begin with another person’s success, but they emphasize different responses. Emulation is the desire or effort to equal or surpass someone, often someone admired. Envy is the wish for another’s advantage, often a painful feeling, sometimes with resentment. The two can coexist: envy may spur someone to emulation.",
+     "test": "Wanting or trying to equal or surpass another’s achievement? Emulation. Feeling a wish, often a painful one, for an advantage someone else enjoys? Envy. Envy may motivate emulation; one response does not exclude the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "emulation",
+       "met": true
+      },
+      {
+       "word": "envy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting or trying to equal or surpass another’s achievement?",
+        "answer": "Emulation"
+       },
+       {
+        "question": "Feeling a wish, often a painful one, for an advantage someone else enjoys?",
+        "answer": "Envy"
+       }
+      ],
+      "rest": "Envy may motivate emulation; one response does not exclude the other."
+     }
+    }
+   ],
    "number": 39,
    "previous": "865b5644",
    "next": "fc60437b",
@@ -1546,7 +3012,47 @@
     }
    ],
    "explanation": "Copious means plentiful. What Johnson prizes in the poem is its “copiousness,” the sheer abundance of different things it offers the reader. Picking out one fine line would be like judging a vast Chinese garden by a single flower.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/copious+abundant+ample",
+     "gloss": "a formal word for plentiful, present in large amounts or enough for a purpose (often with some to spare)",
+     "parting": "Copious, abundant and ample can all describe a plentiful supply. Copious and abundant emphasize how much there is. Copious is more formal than abundant. It often describes things people produce or supply, such as notes, tears and food, but it can also describe things that are simply present. Abundant likewise describes large quantities, whether produced or simply present. Ample emphasizes having enough for a purpose, often with some to spare, though it also means large or spacious. The same evidence can be described as copious, abundant or ample: the first two stress plenty, while ample measures the amount against what is needed.",
+     "test": "A formal word for plentiful, often of things produced? Copious. Evidence described simply as present in large amounts? Copious or abundant. Enough for the purpose, often with some to spare? Ample. The same evidence can merit all three descriptions, though ample emphasizes sufficiency rather than mere plenty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "copious",
+       "met": true
+      },
+      {
+       "word": "abundant",
+       "met": false
+      },
+      {
+       "word": "ample",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for plentiful, often of things produced?",
+        "answer": "Copious"
+       },
+       {
+        "question": "Evidence described simply as present in large amounts?",
+        "answer": "Copious or abundant"
+       },
+       {
+        "question": "Enough for the purpose, often with some to spare?",
+        "answer": "Ample"
+       }
+      ],
+      "rest": "The same evidence can merit all three descriptions, though ample emphasizes sufficiency rather than mere plenty."
+     }
+    }
+   ],
    "number": 41,
    "previous": "fc60437b",
    "next": "c658a9ea",
@@ -1583,7 +3089,43 @@
     }
    ],
    "explanation": "Lavish means abundant, even to the point of excess. Young is so generous with suicides that his characters do the playwright’s work for him. As Dryden points out, once they take their own lives, he has no need to think up other ways to get them off the stage.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/generous+liberal+lavish",
+     "gloss": "willing to give or large in amount, giving freely or given in plenty, and richly abundant",
+     "parting": "Generous, liberal and lavish can all describe giving freely or providing plenty. Generous and liberal overlap in both uses, while lavish especially emphasizes how much is given or how rich it is. Generous is the everyday word and commonly praises willingness to give, whether money, help or time; it can also describe an amount, as in a generous helping. Liberal likewise describes both free giving and large amounts, as in a liberal donor or a liberal allowance, and can be interchangeable with generous in the same description. Lavish emphasizes great abundance, sometimes beyond what seems necessary, and can express admiration or criticism.",
+     "test": "Giving freely or providing plenty? *Generous* or *liberal*. Emphasizing profusion, richness or extravagance? *Lavish*. Abundance need not imply waste.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "generous",
+       "met": false
+      },
+      {
+       "word": "liberal",
+       "met": false
+      },
+      {
+       "word": "lavish",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving freely or providing plenty?",
+        "answer": "Generous or liberal"
+       },
+       {
+        "question": "Emphasizing profusion, richness or extravagance?",
+        "answer": "Lavish"
+       }
+      ],
+      "rest": "Abundance need not imply waste."
+     }
+    }
+   ],
    "number": 42,
    "previous": "d76a0ee1",
    "next": "88f51ce1",
@@ -1620,7 +3162,51 @@
     }
    ],
    "explanation": "Servility is an excessive readiness to please someone more powerful. Johnson suggests that a man proud of his independence may demand every little sign of respect from a social superior while refusing to show him the same respect. Walpole is willing to take the blame, but Johnson leaves open the possibility that Gray’s pride helped cause the quarrel.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/subservient+servile+submissive",
+     "gloss": "putting your judgment or purpose second to someone else’s, too eager to serve or please, and ready to yield",
+     "parting": "Said of a person’s manner, subservient and servile usually criticize excessive obedience or eagerness to please; submissive describes a readiness to yield without necessarily making that criticism. Subservient can emphasize putting one’s judgment or interests below another’s, and can describe an institution serving someone else’s purposes. Servile often makes the obedience sound degrading or fawning. Either word can describe the same fawning manner, however.",
+     "test": "Does the speaker criticize excessive obedience? Subservient or servile. Is someone’s judgment being treated as less important than another person’s? Subservient. Does the speaker emphasize a fawning eagerness to please? Servile. Simply emphasizing a readiness to yield? Submissive. Submissive can describe yielding without criticism, while subservient and servile usually suggest excessive obedience and often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "subservient",
+       "met": false
+      },
+      {
+       "word": "servile",
+       "met": true
+      },
+      {
+       "word": "submissive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the speaker criticize excessive obedience?",
+        "answer": "Subservient or servile"
+       },
+       {
+        "question": "Is someone’s judgment being treated as less important than another person’s?",
+        "answer": "Subservient"
+       },
+       {
+        "question": "Does the speaker emphasize a fawning eagerness to please?",
+        "answer": "Servile"
+       },
+       {
+        "question": "Simply emphasizing a readiness to yield?",
+        "answer": "Submissive"
+       }
+      ],
+      "rest": "Submissive can describe yielding without criticism, while subservient and servile usually suggest excessive obedience and often overlap."
+     }
+    }
+   ],
    "number": 43,
    "previous": "c658a9ea",
    "next": "0d704c9d",
@@ -1657,7 +3243,39 @@
     }
    ],
    "explanation": "An epithet is a word or phrase that describes something. Johnson hears a worn-out expression, or “cant,” in Gray’s “velvet.” For Johnson, nature sets the standard of beauty. Comparing velvet to grass would flatter the cloth. Comparing grass to velvet insults the grass.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/c/epithet+epitaph",
+     "gloss": "a word or phrase describing someone or something, or words serving as a final memorial",
+     "parting": "Epithet and epitaph look and sound alike, yet they serve very different purposes. An epithet is a word or phrase used to characterize a person or thing: “the Great” in Alexander the Great, or “wine-dark” in the wine-dark sea. It can also be a term of abuse, as in hurling epithets. An epitaph commemorates someone who has died, especially in an inscription on a grave. It can also serve as a final remembrance of something that has ended. An epitaph can include an epithet that describes the person commemorated. One term identifies a description and the other a memorial, so whether the person is alive does not settle the choice.",
+     "test": "A word or phrase characterizing someone or something, sometimes insultingly? *Epithet*. A commemorative inscription on a grave, or words serving as a final memorial to someone or something? *Epitaph*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "epithet",
+       "met": true
+      },
+      {
+       "word": "epitaph",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A word or phrase characterizing someone or something, sometimes insultingly?",
+        "answer": "Epithet"
+       },
+       {
+        "question": "A commemorative inscription on a grave, or words serving as a final memorial to someone or something?",
+        "answer": "Epitaph"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 44,
    "previous": "88f51ce1",
    "next": "2cbf2646",
@@ -1694,7 +3312,59 @@
     }
    ],
    "explanation": "To forsake something is to give it up. Johnson makes the poet’s apparent feat of imagination sound easy. Once he gives up the need to be believable, he can invent any marvel he likes. The cost falls on the reader, who must believe enough to be moved and see some example to follow or avoid.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/betray+desert+abandon",
+     "gloss": "breaking someone’s trust, walking away when duty calls for you to stay, leaving someone without support or giving something up, and in literary use renouncing a person, faith or cause",
+     "parting": "To betray, desert, abandon or forsake is to fail or give up someone or something, by working against it or by walking away. To betray is to act against a person who trusted you, often in secret, and you need not leave at all. To desert is to leave a person or a post when duty or loyalty says stay: soldiers desert, and courage can desert someone when they need it most. To abandon is to leave someone without support, or to give something up: a child, a car, a plan; the weight falls on what is left behind. Forsake is the literary word: it means giving up a person, faith or cause, often one you were bound to, and it often suggests that the bond has broken. Two of these words can describe the same act: troops who go over to a rival both betray and desert their commander.",
+     "test": "Acting against someone who trusted you? *Betray*. Walking away from a duty, as when a soldier leaves the army without permission? *Desert*. Leaving a person who depends on you without support? *Desert* or *abandon*. Giving up a plan completely? *Abandon*. Giving up a person, a faith or a cause, in literary language? *Forsake*. Leaving a dependent friend may be described by all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "betray",
+       "met": false
+      },
+      {
+       "word": "desert",
+       "met": false
+      },
+      {
+       "word": "abandon",
+       "met": false
+      },
+      {
+       "word": "forsake",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting against someone who trusted you?",
+        "answer": "Betray"
+       },
+       {
+        "question": "Walking away from a duty, as when a soldier leaves the army without permission?",
+        "answer": "Desert"
+       },
+       {
+        "question": "Leaving a person who depends on you without support?",
+        "answer": "Desert or abandon"
+       },
+       {
+        "question": "Giving up a plan completely?",
+        "answer": "Abandon"
+       },
+       {
+        "question": "Giving up a person, a faith or a cause, in literary language?",
+        "answer": "Forsake"
+       }
+      ],
+      "rest": "Leaving a dependent friend may be described by all four."
+     }
+    }
+   ],
    "number": 45,
    "previous": "0d704c9d",
    "next": "e4a30bd2",
@@ -1731,7 +3401,59 @@
     }
    ],
    "explanation": "To strut is to walk stiffly and proudly, as if expecting admiration. Gray even gains a little height, but we can see him holding himself up on his toes. That visible effort is just what bothers Johnson about the verse.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": true
+      },
+      {
+       "word": "swagger",
+       "met": false
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    }
+   ],
    "number": 46,
    "previous": "2cbf2646",
    "next": "6c0d2a0e",
@@ -1777,7 +3499,102 @@
     }
    ],
    "explanation": "To concur is to agree. Johnson could have said that ordinary readers agree with him. Instead he rejoices to agree with them, giving them the final say over learned dogmatism, the habit of treating opinions as beyond question. Johnson has never seen the thoughts in those four stanzas in print before, yet readers recognize their own lifelong feelings in them. If Gray had often written so well, no critic could have turned readers against him or added to their admiration.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/agree+concur+assent",
+     "gloss": "the broad term for holding the same view or saying yes, sharing a judgment, expressing approval, and accepting a request",
+     "parting": "Agree, concur, assent and accede can all express agreement with a proposal. Agree is the broad, everyday word, while the other three are more formal and highlight different sides of agreeing. Concur often emphasizes sharing a judgment. Assent means expressing agreement or consent to what is put forward. Accede means accepting a request, demand or proposal; it can describe a concession, but need not imply reluctance. These are overlapping choices, not different degrees of willingness.",
+     "test": "The broad everyday choice for holding the same view or saying yes? Agree. Sharing a judgment, more formally? Concur. Expressing approval with a nod, in formal language? Assent. Saying yes to a request, in more formal language? Assent or accede. Accede draws attention to what was asked of the person who agreed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "agree",
+       "met": false
+      },
+      {
+       "word": "concur",
+       "met": true
+      },
+      {
+       "word": "assent",
+       "met": false
+      },
+      {
+       "word": "accede",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad everyday choice for holding the same view or saying yes?",
+        "answer": "Agree"
+       },
+       {
+        "question": "Sharing a judgment, more formally?",
+        "answer": "Concur"
+       },
+       {
+        "question": "Expressing approval with a nod, in formal language?",
+        "answer": "Assent"
+       },
+       {
+        "question": "Saying yes to a request, in more formal language?",
+        "answer": "Assent or accede"
+       }
+      ],
+      "rest": "Accede draws attention to what was asked of the person who agreed."
+     }
+    },
+    {
+     "id": "doubt-and-belief/k/dogmatic+doctrinaire+rigid",
+     "gloss": "stating opinions as if no one could question them, theory-bound, unbending or forcing things to fit",
+     "parting": "Dogmatic, doctrinaire, rigid and procrustean can all describe inflexibility, though each focuses on something different: dogmatic on how someone asserts an opinion, doctrinaire on clinging to a theory, rigid on being unwilling or unable to bend and procrustean on forcing facts to fit a scheme. A dogmatic person lays down opinions as if beyond question and may be impatient with contradiction. In theology the word can be neutral, referring to doctrine itself. A doctrinaire person applies a theory whatever the circumstances. Doctrinaire can also be a noun for that person. Rigid is the plain word for thinking, rules or people that will not bend, and it can be neutral or even approving: a rigid principle. A Procrustean approach forces people or facts to fit a scheme. The word comes from a Greek myth in which guests were cut or stretched to fit a bed.",
+     "test": "Laying down opinions as settled? *Dogmatic*. A theory applied regardless of the facts? *Doctrinaire*. Simply unbending? *Rigid*. Cutting the case to fit the rule? *Procrustean*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogmatic",
+       "met": true
+      },
+      {
+       "word": "doctrinaire",
+       "met": false
+      },
+      {
+       "word": "rigid",
+       "met": false
+      },
+      {
+       "word": "procrustean",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Laying down opinions as settled?",
+        "answer": "Dogmatic"
+       },
+       {
+        "question": "A theory applied regardless of the facts?",
+        "answer": "Doctrinaire"
+       },
+       {
+        "question": "Simply unbending?",
+        "answer": "Rigid"
+       },
+       {
+        "question": "Cutting the case to fit the rule?",
+        "answer": "Procrustean"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 47,
    "previous": "e4a30bd2",
    "next": "775afcdf",
@@ -1814,7 +3631,47 @@
     }
    ],
    "explanation": "To cultivate a talent is to develop it by steady work. Johnson hears real power in a poem written in youth. The small word “might” lets him praise what was there and leave us wondering how good the poet could have become.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/cultivate+foster+nurture",
+     "gloss": "helping something grow: by work, by encouragement, by care",
+     "parting": "To cultivate, foster or nurture something is to help it grow, and the three often apply to the same things: talent can be cultivated, fostered or nurtured. Each tends to picture a different kind of help. Cultivate suggests deliberate, sustained work, often on something of one’s own: a talent, a manner, a reputation, a useful acquaintance. Foster means encouraging something or setting up the conditions for it to grow: foster talent, foster trust; a place or a climate can foster growth just as a person can. Nurture means caring for something while it grows, often something young or tender, with a sense of protection.",
+     "test": "Steady effort to develop a skill, quality or relationship? *Cultivate*. Helping a child develop a love of art? *Cultivate*, *foster* or *nurture*. Care and support during development? *Nurture*. The same talent may be cultivated, fostered or nurtured.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cultivate",
+       "met": true
+      },
+      {
+       "word": "foster",
+       "met": false
+      },
+      {
+       "word": "nurture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Steady effort to develop a skill, quality or relationship?",
+        "answer": "Cultivate"
+       },
+       {
+        "question": "Helping a child develop a love of art?",
+        "answer": "Cultivate, foster or nurture"
+       },
+       {
+        "question": "Care and support during development?",
+        "answer": "Nurture"
+       }
+      ],
+      "rest": "The same talent may be cultivated, fostered or nurtured."
+     }
+    }
+   ],
    "number": 48,
    "previous": "6c0d2a0e",
    "next": null,

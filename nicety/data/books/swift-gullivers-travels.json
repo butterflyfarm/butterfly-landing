@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "Intrepidity, the quality of being intrepid, gives the tiny visitors the fearless daring of explorers. Gulliver measures their courage against the danger of his own body: one free hand could destroy them. The formal praise reverses the apparent balance of power. He is the enormous traveler, but they are the ones willing to venture into danger.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/r/intrepid+fearless",
+     "gloss": "a formal word for courage, and a plainer word for it",
+     "parting": "Intrepid and fearless both praise courage that is not stopped by fear. Fearless is the plainer, wider-ranging word: a fearless child, critic or decision. Intrepid is more formal and emphatic, often suggesting adventurous courage, as in an intrepid explorer or reporter. Adventure is a common association, not a requirement. Neither word requires knowing that the person feels no fear.",
+     "test": "A formal, emphatic word that often suggests adventurous courage? *Intrepid*. Plainer praise for courage? *Fearless*. Often either word can describe the courage shown.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "intrepid",
+       "met": true
+      },
+      {
+       "word": "fearless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal, emphatic word that often suggests adventurous courage?",
+        "answer": "Intrepid"
+       },
+       {
+        "question": "Plainer praise for courage?",
+        "answer": "Fearless"
+       }
+      ],
+      "rest": "Often either word can describe the courage shown."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "08eee62e",
@@ -122,7 +154,55 @@
     }
    ],
    "explanation": "Enured, the older spelling of inured, describes endurance acquired through repeated discomfort, and “so long enured to Hardships as I” makes Gulliver himself the measure of that toughness. He needs it even after receiving six hundred beds. The exact arithmetic makes the accommodation sound lavish, while indifferently means it protects him rather poorly. Swift lets enormous administrative effort produce a very modest improvement in comfort.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/inure+accustom+harden",
+     "gloss": "making someone less sensitive to something unpleasant, getting someone used to something or becoming used to it, growing tougher or more callous, and a formal word for getting used to conditions, often through repetition",
+     "parting": "All four verbs can describe how experience changes a person’s response to something. Accustom and habituate can both mean getting someone used to something. You can become accustomed to a routine or habituate yourself to it. Habituate is more formal and often draws attention to repeated exposure or practice. Both accustom and habituate also suit pleasant or neutral experiences, whereas inure usually emphasizes becoming less affected by something unpleasant. Harden emphasizes becoming tougher or less sensitive, sometimes less sympathetic. Someone may become accustomed, habituated or inured to hardship and be hardened by it, though none guarantees that a difficult experience has become harmless or painless.",
+     "test": "Which word stresses getting so used to hardship that it affects you less? Inure. Getting someone used to a routine or growing used to it yourself? Accustom or habituate. Which word stresses growing tougher or less sympathetic? Harden. A formal word for getting used to something or helping someone get used to it, often through repeated exposure? Habituate. More than one can describe the same change.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inure",
+       "met": true
+      },
+      {
+       "word": "accustom",
+       "met": false
+      },
+      {
+       "word": "harden",
+       "met": false
+      },
+      {
+       "word": "habituate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word stresses getting so used to hardship that it affects you less?",
+        "answer": "Inure"
+       },
+       {
+        "question": "Getting someone used to a routine or growing used to it yourself?",
+        "answer": "Accustom or habituate"
+       },
+       {
+        "question": "Which word stresses growing tougher or less sympathetic?",
+        "answer": "Harden"
+       },
+       {
+        "question": "A formal word for getting used to something or helping someone get used to it, often through repeated exposure?",
+        "answer": "Habituate"
+       }
+      ],
+      "rest": "More than one can describe the same change."
+     }
+    }
+   ],
    "number": 3,
    "previous": "08eee62e",
    "next": "60f8b551",
@@ -159,7 +239,55 @@
     }
    ],
    "explanation": "Conjecture marks a conclusion drawn from incomplete evidence. The officials carefully observe the noise and Gulliver’s reliance on the object, then infer a living creature or a god. Calling it his oracle, an authority consulted for guidance, supports their mistaken reading. The report sounds methodical precisely where its interpretation goes astray, and even the error lands near a truth about the owner, who has told them he seldom does anything without consulting it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/theory+hypothesis+conjecture",
+     "gloss": "explanatory ideas, proposed explanations or starting assumptions, claims based on incomplete evidence or broad statements drawn from particular cases",
+     "parting": "Theory, hypothesis, conjecture and generalization all name claims or ideas, though each points to a different role. A theory is an explanation or system of explanatory ideas; in everyday speech it can also be a hunch. A hypothesis is an explanation put forward for testing, or an assumption taken as a starting point for reasoning. A conjecture is an opinion or claim not backed by enough evidence or proof. A generalization draws a broad statement or principle from particular cases. The same claim about why plants grow may be a theory that offers an explanation, a hypothesis under investigation, a conjecture lacking support and a generalization drawn from particular plants. They mark different roles, not fixed stages of certainty.",
+     "test": "A system of ideas that explains how something works? Theory. A proposed explanation or assumption being considered or tested? Hypothesis. Is the point that the claim still lacks enough evidence or proof? Conjecture. Drawing a broad statement from particular cases? Generalization. More than one label may fit; they are not fixed stages of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "hypothesis",
+       "met": false
+      },
+      {
+       "word": "conjecture",
+       "met": true
+      },
+      {
+       "word": "generalization",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A system of ideas that explains how something works?",
+        "answer": "Theory"
+       },
+       {
+        "question": "A proposed explanation or assumption being considered or tested?",
+        "answer": "Hypothesis"
+       },
+       {
+        "question": "Is the point that the claim still lacks enough evidence or proof?",
+        "answer": "Conjecture"
+       },
+       {
+        "question": "Drawing a broad statement from particular cases?",
+        "answer": "Generalization"
+       }
+      ],
+      "rest": "More than one label may fit; they are not fixed stages of certainty."
+     }
+    }
+   ],
    "number": 4,
    "previous": "c0c11115",
    "next": "2b676ae9",
@@ -196,7 +324,47 @@
     }
    ],
    "explanation": "To cut a caper is to perform a lively leap. Swift places that playful movement inside the solemn competition for high office. Flimnap, the treasurer, “is allowed,” or acknowledged, to leap at least an inch higher than any other lord: his superiority is measured to the inch, though nothing connects that skill with managing the treasury. The court makes athletic display the proof of political fitness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/caper+skip+prance",
+     "gloss": "playful leaps, hops and high springing steps",
+     "parting": "Skip, caper and prance overlap in describing light, springing movement. Skip names a hopping or bouncing step. Caper suggests lively, playful leaping or dancing about. Prance suggests high, springy steps, like a horse’s, and can describe either playful movement or showing off. The choice depends on the movement and the impression it gives, not on a rule that skipping is plain, capering wild and prancing vain.",
+     "test": "Playful leaping or dancing about? Caper. Hopping or bouncing steps? Skip. High, springy steps, perhaps for show? Prance. A child’s playful movement may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "caper",
+       "met": true
+      },
+      {
+       "word": "skip",
+       "met": false
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Playful leaping or dancing about?",
+        "answer": "Caper"
+       },
+       {
+        "question": "Hopping or bouncing steps?",
+        "answer": "Skip"
+       },
+       {
+        "question": "High, springy steps, perhaps for show?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "A child’s playful movement may fit more than one."
+     }
+    }
+   ],
    "number": 5,
    "previous": "60f8b551",
    "next": "f6fd5fff",
@@ -233,7 +401,47 @@
     }
    ],
    "explanation": "Gait names the recognizable way someone walks or runs. The heir’s uneven heels give his political position a visible rhythm: he cannot walk evenly while accommodating both sides. When Reldresal says “We apprehend” the heir leans toward the high heels, he means the court suspects it, and he treats the awkward movement as evidence, making an uncertain political tendency something the court can watch.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/gait+stride+walk",
+     "gloss": "the way someone moves on foot, a long step or way of stepping, and the everyday word for a way of stepping or an outing on foot",
+     "parting": "Gait, stride and walk can all describe how someone moves on foot, though stride and walk have wider uses too. Gait is a characteristic way of walking, including its rhythm and posture. Stride can mean one long step, the length of a step or the manner of taking steps. Walk is the everyday noun for a manner of walking, and it can also mean an outing on foot. An easy gait, an easy stride and an easy walk can therefore describe the same movement: gait points to the overall pattern, stride draws attention to the steps and walk is the broad, familiar word.",
+     "test": "The overall pattern of walking? Gait or walk. A long step, step length or manner of stepping? Stride. A way of walking in everyday words, or an outing on foot? Walk. Several words may fit the same movement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gait",
+       "met": true
+      },
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "walk",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The overall pattern of walking?",
+        "answer": "Gait or walk"
+       },
+       {
+        "question": "A long step, step length or manner of stepping?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A way of walking in everyday words, or an outing on foot?",
+        "answer": "Walk"
+       }
+      ],
+      "rest": "Several words may fit the same movement."
+     }
+    }
+   ],
    "number": 6,
    "previous": "2b676ae9",
    "next": "70fde64e",
@@ -270,7 +478,47 @@
     }
    ],
    "explanation": "Schism gives a quarrel over eggs the weight of a religious rupture. Blefuscu’s ambassadors expostulate, or protest earnestly, citing the prophet Lustrog and the Brundrecal, an invented scripture set beside the Alcoran, an old name for the Koran. Yet the text says only that true believers shall break their eggs “at the convenient End,” so the charge rests on “a meer Strain upon the Text,” a mere strain or forced reading. Reldresal’s humble opinion leaves the choice to every man’s conscience, then with “or at least” gives it to the chief magistrate, and the freedom shrinks within the sentence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/k/schism+rift+split",
+     "gloss": "division into factions, a breach between people or any separation",
+     "parting": "Schism, rift and split can all describe the division caused by one church dispute. Each word emphasizes a different aspect of the break, and the people involved do not by themselves determine which word fits. Schism emphasizes division into opposing factions, especially within a church or other organized group, often over doctrine or principle. Rift treats a disagreement as a breach in a relationship or within a group. Split is the broad, ordinary word for division or separation.",
+     "test": "Emphasizing the division into opposing factions over a matter of belief? *Schism*. Emphasizing a breach in a relationship that may widen or heal? *Rift*. Any division, said plainly? *Split*. The same church dispute may be described by all three words.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "schism",
+       "met": true
+      },
+      {
+       "word": "rift",
+       "met": false
+      },
+      {
+       "word": "split",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the division into opposing factions over a matter of belief?",
+        "answer": "Schism"
+       },
+       {
+        "question": "Emphasizing a breach in a relationship that may widen or heal?",
+        "answer": "Rift"
+       },
+       {
+        "question": "Any division, said plainly?",
+        "answer": "Split"
+       }
+      ],
+      "rest": "The same church dispute may be described by all three words."
+     }
+    }
+   ],
    "number": 7,
    "previous": "f6fd5fff",
    "next": "53fc2609",
@@ -307,7 +555,55 @@
     }
    ],
    "explanation": "Interceding places Gulliver between an offender and the ruler who can punish him. He means to plead for mercy, but his defense makes the offense look worse: extenuation would reduce its seriousness, and aggravation increases it. Calling the theft “only a Breach of Trust” carries Gulliver’s assumption from home that betraying trust is the lesser wrong; in Lilliput, where fraud is punished more severely than theft, it is the worst part of the crime. His fallback, that different nations had different customs, leaves him heartily ashamed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/intercede+mediate+intervene",
+     "gloss": "stepping in on someone’s behalf, helping parties agree, stepping in to affect what happens, and placing something between others, inserting a remark or stepping into a dispute",
+     "parting": "Intercede, mediate, intervene and interpose can all involve stepping into a situation or coming between others. Intercede often emphasizes acting on someone’s behalf, especially to seek help or mercy, though it can also mean helping to settle a dispute. Mediate emphasizes working between parties toward agreement. Intervene is the broader word for stepping in to affect what happens. Interpose often means to put oneself or something between others, or to insert a remark, and it can also mean to step into a dispute to affect what happens. The words emphasize different aspects of stepping in. One person can do several of the things they describe.",
+     "test": "Is the main point that someone steps in on another person’s behalf? Intercede. Helping parties reach agreement by stepping between them? Mediate or intercede. Stepping into a dispute to affect what happens? Intervene or interpose. Putting something between others, or inserting a remark? Interpose.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "intercede",
+       "met": true
+      },
+      {
+       "word": "mediate",
+       "met": false
+      },
+      {
+       "word": "intervene",
+       "met": false
+      },
+      {
+       "word": "interpose",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that someone steps in on another person’s behalf?",
+        "answer": "Intercede"
+       },
+       {
+        "question": "Helping parties reach agreement by stepping between them?",
+        "answer": "Mediate or intercede"
+       },
+       {
+        "question": "Stepping into a dispute to affect what happens?",
+        "answer": "Intervene or interpose"
+       },
+       {
+        "question": "Putting something between others, or inserting a remark?",
+        "answer": "Interpose"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "70fde64e",
    "next": "2f7a91d6",
@@ -344,7 +640,55 @@
     }
    ],
    "explanation": "Circumspection, the quality of being circumspect, is caution that considers risks before acting. Swift makes that watchfulness visible through eyes facing every direction, where the familiar figure of Justice is blindfolded. The open bag of gold and the sheathed sword then show Lilliput’s difference: this Justice is “more disposed to reward than to punish.” Her equipment explains the priorities of the law she represents.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "judicious",
+       "met": false
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 9,
    "previous": "53fc2609",
    "next": "1b8c2262",
@@ -381,7 +725,47 @@
     }
    ],
    "explanation": "Alacrity is cheerful readiness, and Gulliver claims he would have shown it in submitting to blindness. Had he then known how princes treat criminals “less obnoxious” than himself, less exposed to punishment in this older use, he would have accepted “so easy a Punishment” with “great Alacrity and Readiness.” The italic on easy points the irony. Rashness and inexperience get the credit for saving his eyes, and the praise of obedience exposes what obedience would cost.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/alacrity+promptness+eagerness",
+     "gloss": "cheerful readiness to act, immediate or on-time action, or keen desire",
+     "parting": "Alacrity, promptness and eagerness can all describe how someone responds, though each points to something different. Alacrity is cheerful, willing readiness to act, often briskly. Promptness is about acting without delay or at the expected time; it does not say how someone feels. Eagerness is strong interest or desire, whether or not action follows. A response can show all three, and alacrity need not be openly displayed—someone can be cheerfully ready to act while keeping that readiness hidden.",
+     "test": "Cheerful readiness to act? Alacrity. Acting without delay or at the expected time? Promptness. Keen interest or desire? Eagerness. The same response can have all three qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "alacrity",
+       "met": true
+      },
+      {
+       "word": "promptness",
+       "met": false
+      },
+      {
+       "word": "eagerness",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Cheerful readiness to act?",
+        "answer": "Alacrity"
+       },
+       {
+        "question": "Acting without delay or at the expected time?",
+        "answer": "Promptness"
+       },
+       {
+        "question": "Keen interest or desire?",
+        "answer": "Eagerness"
+       }
+      ],
+      "rest": "The same response can have all three qualities."
+     }
+    }
+   ],
    "number": 10,
    "previous": "2f7a91d6",
    "next": "80a07084",
@@ -418,7 +802,47 @@
     }
    ],
    "explanation": "Amity names peaceful, friendly relations between states, a word used in treaties. The envoy invokes it while demanding that Blefuscu send Gulliver back “bound Hand and Foot, to be punished as a Traitor.” The language of friendship wraps a demand for the surrender of a refugee; the physical restraint shows what this supposed harmony would require.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/concord+accord+harmony",
+     "gloss": "agreement, a peaceful relationship and friendship",
+     "parting": "Accord, harmony and amity describe ways people agree or get along, from accepting the same terms to enjoying a friendship. Accord emphasizes agreement, while harmony emphasizes a pleasing or peaceful relationship. Amity is a formal word for friendship or friendly relations. These words overlap: people can live in accord or harmony without spelling out terms. An accord can also name a particular agreement, whereas harmony and amity describe how the parties get along.",
+     "test": "Being in agreement? Accord or harmony. Is the emphasis on how well people get along? Harmony. Friendship, in formal language? Amity. Each often emphasizes a different side of good relations, and an accord can also name a particular agreement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accord",
+       "met": false
+      },
+      {
+       "word": "harmony",
+       "met": false
+      },
+      {
+       "word": "amity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Being in agreement?",
+        "answer": "Accord or harmony"
+       },
+       {
+        "question": "Is the emphasis on how well people get along?",
+        "answer": "Harmony"
+       },
+       {
+        "question": "Friendship, in formal language?",
+        "answer": "Amity"
+       }
+      ],
+      "rest": "Each often emphasizes a different side of good relations, and an accord can also name a particular agreement."
+     }
+    }
+   ],
    "number": 11,
    "previous": "1b8c2262",
    "next": "d09713e6",
@@ -455,7 +879,47 @@
     }
    ],
    "explanation": "Raving makes Gulliver’s account sound like wild, disordered speech to his listener. The pocket-sized cattle change its status at once: what seemed impossible becomes visible evidence. Veracity is truthfulness, the quality the captain can now credit. The sober description of taking animals from a pocket lets the extraordinary event perform its own defense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/delirious+manic+raving",
+     "gloss": "acutely confused or wild with joy, full of frantic energy, or talking wildly",
+     "parting": "Delirious, manic and raving can all describe a person in an extreme state, with the emphasis on confusion or wild joy, frantic energy or wild speech. In medicine, delirious means affected by delirium, a disturbed and confused mental state; in everyday use it also describes wild joy or excitement, as in a delirious crowd. In medicine, manic relates to mania, a state of abnormally elevated or irritable mood with increased energy or activity. In everyday use, it can suggest driven, racing energy and can describe a mood, a person or a schedule. Raving can describe wild or irrational talk, as in fever or fury. In raving mad, it only intensifies the word mad. To rave about something is to praise it enthusiastically. The everyday uses diagnose nothing.",
+     "test": "Confused, as with fever, or wild with joy? *Delirious*. Frantic, racing energy? *Manic*. Talking wildly? *Raving*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "delirious",
+       "met": false
+      },
+      {
+       "word": "manic",
+       "met": false
+      },
+      {
+       "word": "raving",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Confused, as with fever, or wild with joy?",
+        "answer": "Delirious"
+       },
+       {
+        "question": "Frantic, racing energy?",
+        "answer": "Manic"
+       },
+       {
+        "question": "Talking wildly?",
+        "answer": "Raving"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "80a07084",
    "next": "e160783a",
@@ -492,7 +956,55 @@
     }
    ],
    "explanation": "Diminutive means unusually small. Gulliver imagines a people as small beside the Lilliputians as they were beside him. His comparison then reverses direction: even the giants might be dwarfed by someone elsewhere. The repeated changes of scale make great and little depend on the terms of comparison.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/diminutive+petite+dainty",
+     "gloss": "unusually small, small in build or cut for shorter wearers, delicate and pretty, and elflike in delicacy or charm",
+     "parting": "Diminutive, petite, dainty and elfin can all describe small people or things, and the same person or thing might fit more than one of them. Each word brings different associations, and none specifies a size cutoff. Diminutive emphasizes unusually small size. Petite usually describes a woman’s small build, often a slight or delicate one. The word often sounds admiring. In clothing, petite names a size cut for shorter proportions, whatever the waist. Dainty emphasizes delicacy and prettiness in appearance or movement, and can also describe choice food or a fussy appetite. Elfin suggests an elf’s smallness and delicacy, with a touch of magic, strangeness or mischief.",
+     "test": "Unusually small? *Diminutive*. Either a small build, usually a woman’s and often slight or delicate, or clothing cut for shorter wearers? *Petite*. Emphasizing a delicately pretty appearance or a light, graceful movement? *Dainty*. Delicacy with a touch of magic, strangeness or mischief? *Elfin*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "diminutive",
+       "met": true
+      },
+      {
+       "word": "petite",
+       "met": false
+      },
+      {
+       "word": "dainty",
+       "met": false
+      },
+      {
+       "word": "elfin",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unusually small?",
+        "answer": "Diminutive"
+       },
+       {
+        "question": "Either a small build, usually a woman’s and often slight or delicate, or clothing cut for shorter wearers?",
+        "answer": "Petite"
+       },
+       {
+        "question": "Emphasizing a delicately pretty appearance or a light, graceful movement?",
+        "answer": "Dainty"
+       },
+       {
+        "question": "Delicacy with a touch of magic, strangeness or mischief?",
+        "answer": "Elfin"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "d09713e6",
    "next": "7d2aff4e",
@@ -529,7 +1041,39 @@
     }
    ],
    "explanation": "A reproach is blame, or the disgrace that blame brings, and Gulliver separates the two kinds of shame. Being carried about and shown for money as a monster is an ignominy, a public humiliation, but he argues that it could never be charged upon him as a reproach, since it says nothing about his conduct: the king of Great Britain himself, at Gulliver’s size, would have undergone the same distress. The royal comparison lets him keep his dignity while he is exhibited.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/reproach+reprove",
+     "gloss": "expressing disappointment or blame, or expressing disapproval, often to correct a fault",
+     "parting": "Reproach and reprove both express disapproval of someone’s conduct. Reproach often emphasizes the hurt, disappointment or blame felt by the speaker, and people can reproach themselves. Reprove is somewhat more formal and often emphasizes correcting a fault. A look can convey either reproach or reproof.",
+     "test": "Emphasizing hurt, disappointment or blame? *Reproach*. Emphasizing disapproval meant to correct a fault? *Reprove*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reproach",
+       "met": true
+      },
+      {
+       "word": "reprove",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing hurt, disappointment or blame?",
+        "answer": "Reproach"
+       },
+       {
+        "question": "Emphasizing disapproval meant to correct a fault?",
+        "answer": "Reprove"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "e160783a",
    "next": "2983e177",
@@ -566,7 +1110,39 @@
     }
    ],
    "explanation": "Evasion names a way of avoiding the difficulty that requires explanation. The scholars reject hidden, occult causes but settle on lusus naturæ, a freak of nature. That label identifies Gulliver as an exception without explaining him. The extravagant praise of their discovery exposes how a learned name can take the place of understanding.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/circumlocution+evasion+periphrasis",
+     "gloss": "expressing something in a roundabout way, or avoiding a question, commitment or other matter",
+     "parting": "Circumlocution and evasion can both leave a question without a direct answer. Circumlocution is roundabout wording, while evasion means avoiding a question, commitment or other matter. Circumlocution may serve evasion, but it can also be tactful or merely elaborate. Evasion can be brief, and can involve silence or action rather than words. A long answer may be both, though length alone does not amount to evasion.",
+     "test": "A roundabout way of expressing something? Circumlocution. Avoiding what is being asked or faced? Evasion. The same answer may be both; a brief answer can still be evasive.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "circumlocution",
+       "met": false
+      },
+      {
+       "word": "evasion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A roundabout way of expressing something?",
+        "answer": "Circumlocution"
+       },
+       {
+        "question": "Avoiding what is being asked or faced?",
+        "answer": "Evasion"
+       }
+      ],
+      "rest": "The same answer may be both; a brief answer can still be evasive."
+     }
+    }
+   ],
    "number": 15,
    "previous": "7d2aff4e",
    "next": "c3daa5c0",
@@ -603,7 +1179,55 @@
     }
    ],
    "explanation": "Exalted here means noble and lofty. People pursue a seat that brings no salary or pension, at great trouble and expense and often to the ruin of their families, as Gulliver has allowed, or conceded. Such public spirit seems too exalted to take at face value, and “seemed to doubt it might possibly not be always sincere” lets suspicion enter as the smallest qualification of admiration. The king’s next question drops the understatement: perhaps these zealous gentlemen mean to refund themselves, to pay themselves back, by selling the public good to a weak and vicious prince. Gulliver’s account has made disinterested service sound almost incredible.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/venerable+august+distinguished+exalted",
+     "gloss": "deep respect, impressive dignity, recognized achievement or dignified appearance, and elevated standing",
+     "parting": "All four words can suggest high standing or respect, and their uses overlap. Venerable often connects respect with age, wisdom or character. August emphasizes impressive dignity or grandeur. Distinguished focuses on recognized achievement or a dignified appearance. Exalted stresses high rank, power or dignity and can separately describe noble ideals or intense joy. One person may be venerable, august and distinguished.",
+     "test": "Is the emphasis on respect for someone’s age, wisdom or character? Venerable. Impressive dignity or grandeur? August. Recognized achievement or dignified appearance? Distinguished. Raised to a high rank or position of power? Exalted. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venerable",
+       "met": false
+      },
+      {
+       "word": "august",
+       "met": false
+      },
+      {
+       "word": "distinguished",
+       "met": false
+      },
+      {
+       "word": "exalted",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on respect for someone’s age, wisdom or character?",
+        "answer": "Venerable"
+       },
+       {
+        "question": "Impressive dignity or grandeur?",
+        "answer": "August"
+       },
+       {
+        "question": "Recognized achievement or dignified appearance?",
+        "answer": "Distinguished"
+       },
+       {
+        "question": "Raised to a high rank or position of power?",
+        "answer": "Exalted"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 16,
    "previous": "2983e177",
    "next": "af041ef6",
@@ -640,7 +1264,55 @@
     }
    ],
    "explanation": "To vindicate yourself is to clear yourself of blame, and this sentence, offered “in my own Vindication,” is Gulliver’s attempt. His evidence is that he evaded questions and improved the account beyond what truth allowed. The defense therefore admits the very dishonesty a truthful traveler should avoid. Favorable turns become measurable departures from accuracy, with many degrees giving the confession an almost technical precision.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/vindicate+justify+exonerate",
+     "gloss": "prove right, show good grounds, clear someone of blame or a formal way to say someone is free of fault",
+     "parting": "Vindicate, justify, exonerate and exculpate can all answer doubt or blame. They can show that someone or something was right, give good grounds for something or clear someone of fault. Vindicate shows that a person or judgment was right, often after doubt, and so can clear someone of blame; events can vindicate an apprehension or prediction. Justify means to give good grounds for an act or belief, and events can justify a hope by bearing it out. Exonerate clears someone of blame or responsibility through an inquiry, another person’s statement or other evidence. Exculpate also means to clear someone of fault or guilt. It is almost interchangeable with exonerate, though it is more formal and often appears in legal contexts.",
+     "test": "Showing a judgment was right? *Vindicate* or *justify*. Giving good grounds for an act? *Justify*. Proving someone right in the face of doubt? *Vindicate*. Clearing someone of blame or responsibility? *Exonerate* or *exculpate*. Exonerate and exculpate are nearly alike, and vindicate also fits when the clearing proves them right.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vindicate",
+       "met": true
+      },
+      {
+       "word": "justify",
+       "met": false
+      },
+      {
+       "word": "exonerate",
+       "met": false
+      },
+      {
+       "word": "exculpate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing a judgment was right?",
+        "answer": "Vindicate or justify"
+       },
+       {
+        "question": "Giving good grounds for an act?",
+        "answer": "Justify"
+       },
+       {
+        "question": "Proving someone right in the face of doubt?",
+        "answer": "Vindicate"
+       },
+       {
+        "question": "Clearing someone of blame or responsibility?",
+        "answer": "Exonerate or exculpate"
+       }
+      ],
+      "rest": "Exonerate and exculpate are nearly alike, and vindicate also fits when the clearing proves them right."
+     }
+    }
+   ],
    "number": 17,
    "previous": "c3daa5c0",
    "next": "862af4a6",
@@ -751,7 +1423,39 @@
     }
    ],
    "explanation": "Impertinence, the behavior of someone impertinent, here names the disrespectful intrusion of telling strangers to get out of the way. Gulliver believes he is protecting them, but his warning assumes a superiority his body no longer supports. Remembering Lilliput, where everyone was tiny beside him, makes the mistake intelligible. The threatened blows restore the ordinary scale of social relations.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/impertinent+impudent+cheeky",
+     "gloss": "disrespect, often in taking a liberty, or similar disrespect with an emphasis on bold cheek",
+     "parting": "The same rude remark, reply or manner can be called either impertinent or impudent. Impertinent often highlights an unwarranted liberty, such as an intrusive question, while impudent often brings out bold, unembarrassed cheek. Neither quality belongs only to one of them, and neither word is always harsher. Impertinent also means irrelevant in a separate formal sense that impudent does not share.",
+     "test": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question? Impertinent. Do you want to emphasize the bold cheek in a disrespectful reply? Impudent. Either word can often describe the same rudeness, though only impertinent can mean irrelevant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impertinent",
+       "met": true
+      },
+      {
+       "word": "impudent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question?",
+        "answer": "Impertinent"
+       },
+       {
+        "question": "Do you want to emphasize the bold cheek in a disrespectful reply?",
+        "answer": "Impudent"
+       }
+      ],
+      "rest": "Either word can often describe the same rudeness, though only impertinent can mean irrelevant."
+     }
+    }
+   ],
    "number": 20,
    "previous": "757e312e",
    "next": "f12f8ddf",
@@ -788,7 +1492,39 @@
     }
    ],
    "explanation": "Opake, an older spelling of opaque, establishes the object through its physical effect: light cannot pass through it. Gulliver records dimensions, duration and temperature before he can explain what he sees. The comparison with a mountain’s shade makes the impossible object behave like familiar solid matter. That measured language lets wonder enter through observation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/opaque+transparent",
+     "gloss": "preventing you from seeing through something or letting you see clearly through it",
+     "parting": "Opaque and transparent are opposites describing whether we can see through something. In precise descriptions of light, opaque means blocking light from passing through, while a transparent material lets light through so you can see objects clearly on the other side. Translucent materials let light through but blur the view. In everyday use, opaque can also mean simply impossible to see through, as with a steamed-up window. A surface can be opaque and shiny: blocking light from passing through does not prevent reflection.",
+     "test": "Blocking the passage of light? *Opaque*. Letting you see objects clearly through a material? *Transparent*. Translucent materials let light through but blur the view. In everyday use, opaque can also describe glass that you cannot see through.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "opaque",
+       "met": true
+      },
+      {
+       "word": "transparent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Blocking the passage of light?",
+        "answer": "Opaque"
+       },
+       {
+        "question": "Letting you see objects clearly through a material?",
+        "answer": "Transparent"
+       }
+      ],
+      "rest": "Translucent materials let light through but blur the view. In everyday use, opaque can also describe glass that you cannot see through."
+     }
+    }
+   ],
    "number": 21,
    "previous": "4d65164d",
    "next": "5e9ec564",
@@ -825,7 +1561,47 @@
     }
    ],
    "explanation": "Swift’s “intense Speculations” are abstract inquiries that draw these thinkers away from immediate experience. The word can also mean guesses made without firm evidence. Their absorption becomes so complete that conversation requires a servant’s touch: taction means physical contact. The elaborate household arrangement gives distraction a practical support system. Thinking at an elevated level leaves the most ordinary exchanges dependent on outside assistance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/speculation+theory+contemplation",
+     "gloss": "thought beyond the evidence, explanation or reflective attention",
+     "parting": "Speculation, theory and contemplation all concern thought, from exploring possibilities or offering an explanation to giving something sustained attention. Speculation emphasizes exploring possibilities, theory emphasizes explaining something and contemplation emphasizes reflective attention. Speculation explores ideas or possibilities beyond what is established, whether in abstract inquiry or tentative guessing. A theory offers an explanation or a connected set of ideas to account for something. Contemplation is sustained, thoughtful attention; it can involve reasoning, or it can be a quiet focus on a view or experience.",
+     "test": "Exploring ideas or possibilities beyond what is established? Speculation. Offering an explanation? Theory. Giving something sustained, thoughtful attention? Contemplation. One period of thought can involve all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "speculation",
+       "met": true
+      },
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "contemplation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exploring ideas or possibilities beyond what is established?",
+        "answer": "Speculation"
+       },
+       {
+        "question": "Offering an explanation?",
+        "answer": "Theory"
+       },
+       {
+        "question": "Giving something sustained, thoughtful attention?",
+        "answer": "Contemplation"
+       }
+      ],
+      "rest": "One period of thought can involve all three."
+     }
+    }
+   ],
    "number": 22,
    "previous": "f12f8ddf",
    "next": "4cdc777c",
@@ -862,7 +1638,51 @@
     }
    ],
    "explanation": "Apprehensions are fears directed toward what may happen. Swift measures their force through lost sleep and lost pleasure, then gives cosmic danger the form of a morning inquiry about someone’s health. They ask anxiously about the sun as though inquiring after an acquaintance. Vast calculations have entered ordinary conversation without making ordinary life easier to enjoy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/dread+foreboding+misgiving+apprehension",
+     "gloss": "deep fear, a sense of trouble ahead, uneasy doubt and fearful expectation",
+     "parting": "Dread, foreboding, misgiving and apprehension all describe feeling fearful or uneasy about what lies ahead, and their meanings overlap. Dread emphasizes great fear of what may come. Foreboding stresses a feeling that trouble is on the way, sometimes without a clear reason. A misgiving is an uneasy doubt, often about a plan or its consequences. Apprehension is an anxious or fearful expectation of something unpleasant. Dread often sounds stronger, but these words do not form a fixed scale.",
+     "test": "Great fear of what may come? *Dread*. A fearful sense of trouble ahead? *Foreboding* or *apprehension*. Uneasy doubt about a plan or prospect? *Misgiving*. Several may describe the same experience.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dread",
+       "met": false
+      },
+      {
+       "word": "foreboding",
+       "met": false
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      },
+      {
+       "word": "apprehension",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Great fear of what may come?",
+        "answer": "Dread"
+       },
+       {
+        "question": "A fearful sense of trouble ahead?",
+        "answer": "Foreboding or apprehension"
+       },
+       {
+        "question": "Uneasy doubt about a plan or prospect?",
+        "answer": "Misgiving"
+       }
+      ],
+      "rest": "Several may describe the same experience."
+     }
+    }
+   ],
    "number": 23,
    "previous": "5e9ec564",
    "next": "b310f9ce",
@@ -899,7 +1719,55 @@
     }
    ],
    "explanation": "The king’s pretense is a false show of tenderness offered as the reason for his action; “pretence” is the British spelling. The king lowers his island “with great Gentleness,” apparently from tenderness toward his people but really for fear of cracking its adamantine, extremely hard bottom. The same cautious descent serves mercy in the announcement and self-preservation in fact.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/guise+pretense+disguise",
+     "gloss": "an outward form, a false show, a concealing appearance or a thin surface",
+     "parting": "Guise, pretense, disguise and veneer all have to do with outward show or appearance. Guise is the form in which something appears, and it need not suggest anything false. Pretense is a false show or claim. Disguise emphasizes hiding a real identity or nature, usually by changing how someone or something looks, though it can also be used playfully for an unfamiliar look. Veneer suggests an attractive surface covering something different beneath. These words can overlap: apparent friendliness may be a guise, pretense, disguise or veneer, depending on what the speaker emphasizes.",
+     "test": "The form in which something appears? Guise. A false show? Pretense. Hiding identity or nature? Disguise. An attractive surface over something different? Veneer. More than one may describe the same appearance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "guise",
+       "met": false
+      },
+      {
+       "word": "pretense",
+       "met": true
+      },
+      {
+       "word": "disguise",
+       "met": false
+      },
+      {
+       "word": "veneer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The form in which something appears?",
+        "answer": "Guise"
+       },
+       {
+        "question": "A false show?",
+        "answer": "Pretense"
+       },
+       {
+        "question": "Hiding identity or nature?",
+        "answer": "Disguise"
+       },
+       {
+        "question": "An attractive surface over something different?",
+        "answer": "Veneer"
+       }
+      ],
+      "rest": "More than one may describe the same appearance."
+     }
+    }
+   ],
    "number": 24,
    "previous": "4cdc777c",
    "next": "d9414194",
@@ -954,7 +1822,70 @@
     }
    ],
    "explanation": "Hermetically makes the seal completely airtight, lending technical precision to the impossible storage of sunshine. Raw gives the summers a penetrating damp chill, precisely the discomfort that sunshine should relieve. Inclement broadens that discomfort into generally harsh weather, making the project sound useful. The promised remedy remains eight years away, while dear means the cucumbers have already become expensive: the immediate difficulty is funding the materials.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/hermetically+airtight",
+     "gloss": "in a way that shuts out air or outside influence, or letting no air through or leaving no room for doubt",
+     "parting": "Airtight and hermetically sealed can both describe the same closure: no air can pass through. Airtight is an adjective, while hermetically is an adverb commonly used with sealed. Figuratively, an airtight alibi, case or argument leaves no opening for doubt or objection, whereas a hermetically sealed mind, group or world is shut off from outside influence. In those figurative uses, airtight emphasizes completeness and hermetically stresses isolation; whether that isolation is welcome depends on the context.",
+     "test": "In a way that shuts out all outside influence? *Hermetically*. Leaving no opening for doubt or objection? *Airtight*. Both can describe a jar that keeps air out; hermetically usually modifies sealed, and the isolation it describes is not necessarily bad.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hermetically",
+       "met": true
+      },
+      {
+       "word": "airtight",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "In a way that shuts out all outside influence?",
+        "answer": "Hermetically"
+       },
+       {
+        "question": "Leaving no opening for doubt or objection?",
+        "answer": "Airtight"
+       }
+      ],
+      "rest": "Both can describe a jar that keeps air out; hermetically usually modifies sealed, and the isolation it describes is not necessarily bad."
+     }
+    },
+    {
+     "id": "rain-and-snow/r/inclement+bad",
+     "gloss": "a formal word for harsh weather, or an everyday word for unpleasant weather",
+     "parting": "Both inclement and bad can describe unpleasant weather. Inclement is formal and chiefly describes harsh cold, wet or stormy conditions. Bad is the broader, everyday word: weather can be bad because it is inconvenient or unsuitable, even without severe conditions. Bad weather can replace inclement weather in the same report, making the wording plainer and less specific.",
+     "test": "A formal word for harsh weather? *Inclement*. The broad, everyday word for unpleasant or unsuitable weather? *Bad*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inclement",
+       "met": true
+      },
+      {
+       "word": "bad",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for harsh weather?",
+        "answer": "Inclement"
+       },
+       {
+        "question": "The broad, everyday word for unpleasant or unsuitable weather?",
+        "answer": "Bad"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "b310f9ce",
    "next": "ec8d0ecf",
@@ -991,7 +1922,39 @@
     }
    ],
    "explanation": "Ingenious praises inventive cleverness, and “most ingenious” gives a house built from the roof downward the glow of a brilliant discovery. The architect’s justification sounds learned: he follows “those two prudent Insects the Bee and the Spider,” whose combs and webs do hang from above. The praise is ironic, since the cleverness of the idea says nothing about whether a house could stand that way.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/c/ingenuous+ingenious",
+     "gloss": "innocent, or inventive",
+     "parting": "Ingenuous and ingenious look alike but mean different things. Ingenuous describes innocent frankness or simplicity, sometimes with a hint of naivety. Ingenious describes cleverness and invention: an ingenious answer offers a resourceful idea; an ingenuous answer is open and unsuspecting. The same answer can be both.",
+     "test": "Innocent and openly sincere? Ingenuous. Clever and inventive? Ingenious. Neither quality rules out the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ingenuous",
+       "met": false
+      },
+      {
+       "word": "ingenious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Innocent and openly sincere?",
+        "answer": "Ingenuous"
+       },
+       {
+        "question": "Clever and inventive?",
+        "answer": "Ingenious"
+       }
+      ],
+      "rest": "Neither quality rules out the other."
+     }
+    }
+   ],
    "number": 26,
    "previous": "d9414194",
    "next": "999dffb7",
@@ -1028,7 +1991,47 @@
     }
    ],
    "explanation": "Laborious makes learning a prolonged, tiring effort that the invention promises to remove. The machine then substitutes “a little bodily Labour” for that intellectual work. The widening list of subjects makes the promise more extravagant, until both genius and study have become unnecessary. The contrast sells the removal of understanding as an improvement in authorship.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/laborious+painstaking+plodding",
+     "gloss": "requiring or showing a lot of effort, taking great care or making slow progress",
+     "parting": "Laborious, painstaking and plodding can all describe the same work from different angles. A laborious task takes considerable effort, often sustained. Laborious speech or writing can sound awkward because the effort shows. Painstaking emphasizes great care and thoroughness, though the work does not have to be slow. Plodding points to slow, steady progress and often suggests it lacks imagination or excitement. Careful work may also be laborious or plodding, but none of these words guarantees the others.",
+     "test": "Requiring much effort, or showing effort and lacking fluency? *Laborious*. Taking great care over details? *Painstaking*. Making slow, steady and perhaps uninspired progress? *Plodding*. The same work can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laborious",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      },
+      {
+       "word": "plodding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Requiring much effort, or showing effort and lacking fluency?",
+        "answer": "Laborious"
+       },
+       {
+        "question": "Taking great care over details?",
+        "answer": "Painstaking"
+       },
+       {
+        "question": "Making slow, steady and perhaps uninspired progress?",
+        "answer": "Plodding"
+       }
+      ],
+      "rest": "The same work can fit more than one."
+     }
+    }
+   ],
    "number": 27,
    "previous": "ec8d0ecf",
    "next": "e01b3d99",
@@ -1065,7 +2068,47 @@
     }
    ],
    "explanation": "Sages are people respected for wisdom, but Swift shows them struggling beneath the physical weight of what they have to say. The comparison with traveling sellers turns ideas into stock that must be unpacked and carried away. Their polite help with each other’s burdens completes the joke: even a friendly conversation has become heavy labor.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/sagacious+sage+wise",
+     "gloss": "keen perception in formal use, a lofty or literary word for good judgment often shaped by reflection, and sound judgment in everyday use",
+     "parting": "Sagacious, sage and wise all praise good judgment, differing in tone and in the kind of insight they suggest. Wise is the everyday word. Sagacious is more formal and emphasizes keen perception and practical sense. Sage carries a learned or lofty tone, often suggesting reflection or experience; as a noun, a sage is a person respected for wisdom. Sage advice and a wise observation can be entirely sincere; irony comes from the setting, not from the words themselves.",
+     "test": "Keen perception, in a formal word? Sagacious. Good judgment, often suggesting reflection, in a learned or lofty tone? Sage. Good judgment, in an everyday word? Wise. All three can describe the same judgment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sagacious",
+       "met": false
+      },
+      {
+       "word": "sage",
+       "met": true
+      },
+      {
+       "word": "wise",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keen perception, in a formal word?",
+        "answer": "Sagacious"
+       },
+       {
+        "question": "Good judgment, often suggesting reflection, in a learned or lofty tone?",
+        "answer": "Sage"
+       },
+       {
+        "question": "Good judgment, in an everyday word?",
+        "answer": "Wise"
+       }
+      ],
+      "rest": "All three can describe the same judgment."
+     }
+    }
+   ],
    "number": 28,
    "previous": "999dffb7",
    "next": "1680bb3d",
@@ -1102,7 +2145,47 @@
     }
    ],
    "explanation": "Here, chimeras are schemes dismissed as impossible. The list leading to that label consists of reasonable wishes for competent, public-minded government. Calling them wild and impossible reverses the normal judgment: the apparent absurdity lies in expecting rulers to act well. Gulliver’s solemn agreement gives the reversal its unsettling force.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/chimera+pipe-dream+illusion",
+     "gloss": "wild fancies, unrealistic hopes and mistaken beliefs or impressions",
+     "parting": "Chimera, pipe dream and illusion all deal with things disconnected from reality, whether a far-fetched dream, an imagined creation or a mistaken belief. Pipe dream and chimera can dismiss the same hope or plan as unrealistic or fanciful. Pipe dream is informal; chimera is more literary and can also name an imaginary creation, not necessarily a plan. Illusion names a false belief or misleading impression, whether hopeful or not. Calling an ambitious scheme a chimera or a pipe dream can be equally dismissive.",
+     "test": "A literary word for a fanciful creation or a plan that cannot be realized? *Chimera*. An unrealistic hope or plan, put informally? *Pipe dream*. A false belief or misleading impression? *Illusion*. Calling a plan a chimera or a pipe dream can dismiss it as unrealistic. All three words can describe the same hoped-for future.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "chimera",
+       "met": true
+      },
+      {
+       "word": "pipe dream",
+       "met": false
+      },
+      {
+       "word": "illusion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A literary word for a fanciful creation or a plan that cannot be realized?",
+        "answer": "Chimera"
+       },
+       {
+        "question": "An unrealistic hope or plan, put informally?",
+        "answer": "Pipe dream"
+       },
+       {
+        "question": "A false belief or misleading impression?",
+        "answer": "Illusion"
+       }
+      ],
+      "rest": "Calling a plan a chimera or a pipe dream can dismiss it as unrealistic. All three words can describe the same hoped-for future."
+     }
+    }
+   ],
    "number": 29,
    "previous": "e01b3d99",
    "next": "f1f3438e",
@@ -1139,7 +2222,27 @@
     }
    ],
    "explanation": "Quantum means the amount of a quality someone possesses. Allowing people to declare that amount themselves makes the tax depend on their willingness to boast. The exemption then reverses the joke: some virtues are neither credited to neighbors nor prized in oneself. The apparently precise assessment reveals how unstable the supposed measures of merit are.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/c/quantum+quantum-leap",
+     "gloss": "an amount or a discrete unit in physics, and a dramatic change or increase likened to a jump between energy levels",
+     "parting": "Quantum names an amount or a discrete physical unit, while a quantum leap draws on physics to name a dramatic shift. A quantum is an amount or share, as in a quantum of comfort, and in physics it is a discrete unit of a quantity such as energy. In everyday English, a quantum leap is a dramatic change, increase or advance, though the change need not be an improvement. The image comes from an abrupt transition between distinct energy states in physics.",
+     "test": "An amount or share of something? *Quantum*. A dramatic change, increase or advance? *Quantum leap*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "quantum",
+       "met": true
+      },
+      {
+       "word": "quantum leap",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": null
+    }
+   ],
    "number": 30,
    "previous": "1680bb3d",
    "next": "3159adcf",
@@ -1176,7 +2279,51 @@
     }
    ],
    "explanation": "Swift uses anecdotes in its older sense of private historical accounts, which he glosses as “secret History.” Gulliver challenges the writers’ supposed access: how could they report a conversation with no witness, let alone another person’s thoughts? Unlocking cabinets and thoughts puts documentary evidence beside impossible mental access. Calling their record “the perpetual Misfortune to be mistaken” makes repeated error sound like bad luck, exposing the convenience of that excuse.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/anecdote+story+tale",
+     "gloss": "a short account of what is presented as an actual incident, the general word for an account of events, and a story that can have a literary or traditional flavor",
+     "parting": "Anecdote, story and tale all name an account of events, and an account of the same incident can fit all three words. An anecdote is a short account presented as an actual incident, often told to amuse or illustrate a point. Story is the general word for an account of events, true or invented, long or short. Tale also names an account; it can give the telling a more literary or traditional flavor, and some uses suggest invention or exaggeration. Calling something a tale does not itself make it untrue, and calling it an anecdote does not guarantee its accuracy.",
+     "test": "An account of an imaginary journey? Story or tale. Want to stress that the teller is recounting one brief incident as something that happened? Anecdote. Want the general word for an account of events? Story. A telling with a more literary or traditional flavor? Tale. An account of the same incident can fit all three words, and the label alone does not settle whether it is true.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "anecdote",
+       "met": true
+      },
+      {
+       "word": "story",
+       "met": false
+      },
+      {
+       "word": "tale",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An account of an imaginary journey?",
+        "answer": "Story or tale"
+       },
+       {
+        "question": "Want to stress that the teller is recounting one brief incident as something that happened?",
+        "answer": "Anecdote"
+       },
+       {
+        "question": "Want the general word for an account of events?",
+        "answer": "Story"
+       },
+       {
+        "question": "A telling with a more literary or traditional flavor?",
+        "answer": "Tale"
+       }
+      ],
+      "rest": "An account of the same incident can fit all three words, and the label alone does not settle whether it is true."
+     }
+    }
+   ],
    "number": 31,
    "previous": "f1f3438e",
    "next": "d955c848",
@@ -1213,7 +2360,43 @@
     }
    ],
    "explanation": "Rapture is delight intense enough to carry a person away, and “as in a Rapture” lets Gulliver’s joy run on through three rising exclamations: happy nation, happy people, happiest of all. He has already admitted that his expressions were “perhaps a little too extravagant.” The Struldbruggs, he assumes, enjoy every benefit of endless life, their minds free of the fear of death, which he calls the universal calamity of human nature.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/ecstasy+joy+rapture",
+     "gloss": "overwhelming delight, happiness and intense pleasure",
+     "parting": "Joy is happiness or pleasure; ecstasy and rapture heighten it into intense delight. Either can suggest being carried away by love, music, beauty or another experience. Neither consistently describes a more intense or absorbing feeling than the other does. Both also appear in the plural phrases in ecstasies and in raptures, letting a speaker praise something extravagantly or playfully without claiming an overwhelming experience.",
+     "test": "Happiness or pleasure without emphasizing its intensity? *Joy*. Intense, absorbing delight—or an extravagant way to praise something? *Ecstasy* or *rapture*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ecstasy",
+       "met": false
+      },
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "rapture",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or pleasure without emphasizing its intensity?",
+        "answer": "Joy"
+       },
+       {
+        "question": "Intense, absorbing delight—or an extravagant way to praise something?",
+        "answer": "Ecstasy or rapture"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 32,
    "previous": "3159adcf",
    "next": "f5a12164",
@@ -1259,7 +2442,55 @@
     }
    ],
    "explanation": "Confer gives the horses’ movement the purpose of a consultation. Deliberating adds careful thought before a decision, so their pacing suggests judgment rather than aimless motion. Gulliver hedges with “as if” and “as it were,” reluctant to credit horses with human forms of discussion, though these horses are in fact conferring, and watching him as they do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/discuss+deliberate+confer",
+     "gloss": "talking or writing about a subject, considering carefully, consulting and examining thoroughly",
+     "parting": "Discuss, deliberate, confer and canvass are all ways of examining or talking over a subject or question. To discuss something is to talk or write about it, usually considering it in some detail. To deliberate is to weigh a question carefully before deciding, alone or with others. To confer is to consult with someone, often to exchange views or reach a decision. To canvass a question is to examine or debate it thoroughly. These activities often overlap: a committee may discuss a plan, confer with experts and deliberate before deciding.",
+     "test": "Talking or writing about a subject? *Discuss*. Weighing a question carefully before deciding? *Deliberate*. Consulting with someone? *Confer*. Examining a question thoroughly? *Canvass*. Several can describe the same conversation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discuss",
+       "met": false
+      },
+      {
+       "word": "deliberate",
+       "met": false
+      },
+      {
+       "word": "confer",
+       "met": true
+      },
+      {
+       "word": "canvass",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Talking or writing about a subject?",
+        "answer": "Discuss"
+       },
+       {
+        "question": "Weighing a question carefully before deciding?",
+        "answer": "Deliberate"
+       },
+       {
+        "question": "Consulting with someone?",
+        "answer": "Confer"
+       },
+       {
+        "question": "Examining a question thoroughly?",
+        "answer": "Canvass"
+       }
+      ],
+      "rest": "Several can describe the same conversation."
+     }
+    }
+   ],
    "number": 33,
    "previous": "d955c848",
    "next": "6cd1d584",
@@ -1296,7 +2527,55 @@
     }
    ],
    "explanation": "A falsehood is an untrue statement, and the Houyhnhnms have no word for one: the master must say “the thing which was not.” The roundabout phrase shows a society in which lying has never needed a name. His certainty that no land lies beyond the sea, and that no brutes could sail a ship, then makes the true account sound to him like the very thing his language cannot name.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/lie+fib+falsehood+whopper",
+     "gloss": "the plain word for a deliberate untruth, one treated as small, a formal word for a false statement or for the state of being untrue, and one treated as huge or blatant",
+     "parting": "Lie, fib, falsehood and whopper can name the same untrue statement while carrying different tones or judgments. A lie is deliberately told to deceive. Calling a statement a fib presents it as small or unimportant; calling it a whopper stresses how large or blatant it is. Falsehood is more formal than lie and can mean either an untrue statement or the state of being untrue, without deciding whether anyone intended deception. Depending on context, whopper can describe an amusing tall tale or carry a serious accusation; fib expresses a lighter judgment without proving that no harm was done.",
+     "test": "A deliberate untruth, named directly? Lie. A lie presented as small or unimportant? Fib. A formal word for an untrue statement or the fact of being untrue, leaving open whether anyone meant to deceive? Falsehood. A lie presented as large or blatant? Whopper.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lie",
+       "met": false
+      },
+      {
+       "word": "fib",
+       "met": false
+      },
+      {
+       "word": "falsehood",
+       "met": true
+      },
+      {
+       "word": "whopper",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A deliberate untruth, named directly?",
+        "answer": "Lie"
+       },
+       {
+        "question": "A lie presented as small or unimportant?",
+        "answer": "Fib"
+       },
+       {
+        "question": "A formal word for an untrue statement or the fact of being untrue, leaving open whether anyone meant to deceive?",
+        "answer": "Falsehood"
+       },
+       {
+        "question": "A lie presented as large or blatant?",
+        "answer": "Whopper"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "f5a12164",
    "next": "9daf2eda",
@@ -1333,7 +2612,47 @@
     }
    ],
    "explanation": "Tractable describes someone easy to manage. The host applies it to the people who groom and feed horses, reversing Gulliver’s understanding of who serves whom. Every sign of human ownership can be reread as evidence of attentive service. His wish that his own Yahoos were so tractable completes a courteous but thorough misunderstanding.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rebellion-and-conformity/k/amenable+tractable+compliant",
+     "gloss": "receptive, easy to manage and willing to do as asked",
+     "parting": "Amenable, tractable and compliant can all describe someone easy to deal with. Amenable often emphasizes being open to suggestions or persuasion. Tractable emphasizes being easy to manage or influence. Compliant emphasizes doing what is asked or required, sometimes too readily. A cooperative patient could be called any of the three: the difference is what the speaker notices about that cooperation. None requires an official authority, and amenable can also describe someone who is easy to control. A condition can be amenable to treatment. In legal use, someone amenable to a law is subject to it.",
+     "test": "Receptive to a suggestion or to persuasion? *Amenable*. Easy to manage or handle? *Tractable* or *amenable*. Ready to do as asked or required? *Compliant*. One cooperative person can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "amenable",
+       "met": false
+      },
+      {
+       "word": "tractable",
+       "met": true
+      },
+      {
+       "word": "compliant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Receptive to a suggestion or to persuasion?",
+        "answer": "Amenable"
+       },
+       {
+        "question": "Easy to manage or handle?",
+        "answer": "Tractable or amenable"
+       },
+       {
+        "question": "Ready to do as asked or required?",
+        "answer": "Compliant"
+       }
+      ],
+      "rest": "One cooperative person can fit all three."
+     }
+    }
+   ],
    "number": 35,
    "previous": "6cd1d584",
    "next": "e9f5607d",
@@ -1379,7 +2698,86 @@
     }
    ],
    "explanation": "Iniquitous condemns the opinions as grossly unjust, beyond mere error. Precedents are earlier decisions used to guide or justify later ones. Swift makes the practice circular: an injustice becomes usable authority because it has already happened. The careful recording of decisions gives repetition an orderly form while preserving the wrong itself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/heinous+serious+wicked",
+     "gloss": "shockingly evil, grave, morally bad and grossly unjust",
+     "parting": "Serious, wicked, heinous and iniquitous can all describe the same wrong, depending on what a speaker wants to stress. Serious is the plain word for how much an offense matters, and in law a serious offense is one treated as grave. Wicked is an everyday word for someone or something judged morally bad; even a small act can be wicked, and the word can also be playful, as in a wicked sense of humor. Heinous describes something exceptionally evil or abhorrent, and usually applies to an act, especially a crime. Iniquitous describes something grossly unjust, often drawing attention to the unfairness of a law, tax or system.",
+     "test": "Exceptionally evil or abhorrent? *Heinous*. Grave in importance or consequences? *Serious*. Morally bad? *Wicked*. Condemning a rule or decision for its gross unfairness? *Iniquitous*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heinous",
+       "met": false
+      },
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "wicked",
+       "met": false
+      },
+      {
+       "word": "iniquitous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exceptionally evil or abhorrent?",
+        "answer": "Heinous"
+       },
+       {
+        "question": "Grave in importance or consequences?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Morally bad?",
+        "answer": "Wicked"
+       },
+       {
+        "question": "Condemning a rule or decision for its gross unfairness?",
+        "answer": "Iniquitous"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "law-and-crime/c/precedent+precedence",
+     "gloss": "an earlier example to follow, or priority in order, rank or importance",
+     "parting": "Precedent and precedence sound almost alike and both come from going before, but one is an example to follow and the other a place in line. A precedent is an earlier case or event used as a guide or a justification: set a precedent, without precedent. Precedence is priority in order, rank or importance: safety takes precedence over speed.",
+     "test": "An earlier example to follow? *Precedent*. Priority in order, rank or importance? *Precedence*. The plural of precedent is precedents.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precedent",
+       "met": true
+      },
+      {
+       "word": "precedence",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An earlier example to follow?",
+        "answer": "Precedent"
+       },
+       {
+        "question": "Priority in order, rank or importance?",
+        "answer": "Precedence"
+       }
+      ],
+      "rest": "The plural of precedent is precedents."
+     }
+    }
+   ],
    "number": 36,
    "previous": "9daf2eda",
    "next": "03ba65db",
@@ -1416,7 +2814,47 @@
     }
    ],
    "explanation": "A compliment is an expression of praise. Gulliver’s friends bluntly tell him that he trots like a horse, and he takes it “for a great Compliment.” His admiration for the reasoning horses makes him hear praise in their unflattering remark, and he goes on to admit that people ridicule his horselike voice and manner without causing him the least mortification, or embarrassment. The comedy lies in the difference between what they mean and what he welcomes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "praise/k/praise+flattery+compliment",
+     "gloss": "expressed approval, praise meant more to please than to give an honest judgment or a particular remark of admiration",
+     "parting": "Praise, flattery and compliments all speak favorably of someone or something, though they differ in reach and motive. Praise is the broad word for expressing approval or admiration. A compliment is a particular admiring remark, often addressed to someone about their appearance, a quality or an achievement. Flattery is praise shaped to please or win favor rather than simply give an honest judgment, often through exaggeration or insincerity. The same remark can be praise, a compliment and flattery. Wanting to give pleasure does not by itself make a sincere compliment flattery.",
+     "test": "Approval or admiration generally? Praise. Admiring words chosen more to please or win favor than to give an honest opinion, often exaggerated or insincere? Flattery. An admiring remark about how well someone walks? Praise or compliment. One remark may be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "praise",
+       "met": false
+      },
+      {
+       "word": "flattery",
+       "met": false
+      },
+      {
+       "word": "compliment",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Approval or admiration generally?",
+        "answer": "Praise"
+       },
+       {
+        "question": "Admiring words chosen more to please or win favor than to give an honest opinion, often exaggerated or insincere?",
+        "answer": "Flattery"
+       },
+       {
+        "question": "An admiring remark about how well someone walks?",
+        "answer": "Praise or compliment"
+       }
+      ],
+      "rest": "One remark may be all three."
+     }
+    }
+   ],
    "number": 37,
    "previous": "e9f5607d",
    "next": "bb8a16b5",
@@ -1453,7 +2891,47 @@
     }
    ],
    "explanation": "An exhortation is an earnest urging, the noun of exhort. Gulliver gives it as the nearest English for the word the horses’ assembly uses for a decree, and explains why: they cannot conceive of compelling a rational creature, only advising one, since to disobey reason is to give up the claim to be rational. The exhortation in this case is that Gulliver must leave, so a word for advice names a decision he cannot refuse.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/encourage+urge+exhort",
+     "gloss": "offering support or advice, pressing insistently for action, and earnestly calling on someone to act (a more formal word)",
+     "parting": "Encourage, urge and exhort can all be used to move someone toward action, whether through support, insistence or a formal call. Encourage often emphasizes support, confidence or hope, but can also mean advising someone to act. Urge emphasizes an earnest or persistent appeal for a course of action. Exhort is a more formal word for calling on someone earnestly, often associated with speeches, sermons or appeals to duty. One appeal can encourage, urge and exhort.",
+     "test": "Offering someone support or giving them confidence? Encourage. Making an earnest appeal for someone to act? Urge or exhort. An earnest call to action in a more formal word? Exhort. The same appeal may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "encourage",
+       "met": false
+      },
+      {
+       "word": "urge",
+       "met": false
+      },
+      {
+       "word": "exhort",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Offering someone support or giving them confidence?",
+        "answer": "Encourage"
+       },
+       {
+        "question": "Making an earnest appeal for someone to act?",
+        "answer": "Urge or exhort"
+       },
+       {
+        "question": "An earnest call to action in a more formal word?",
+        "answer": "Exhort"
+       }
+      ],
+      "rest": "The same appeal may fit more than one."
+     }
+    }
+   ],
    "number": 38,
    "previous": "03ba65db",
    "next": "65c2c35e",
@@ -1490,7 +2968,55 @@
     }
    ],
    "explanation": "Antipathy names a settled aversion, stronger than passing irritation. Gulliver tries to hide it while the captain quietly lets its outbreaks pass without comment. Suffered means allowed, so the restraint belongs to the host as well as the guest. The sentence reveals patient kindness through an offense that receives no answer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/aversion+antipathy+distaste",
+     "gloss": "dislike that makes you want to avoid something, deep-seated dislike, personal or disapproving dislike, and strong disgust",
+     "parting": "Aversion, antipathy, distaste and repugnance all name dislike, and someone may have an aversion or a distaste for crowds with little to choose between them. Each has its own coloring: a wish to avoid, deep hostility, disapproval or disgust. Aversion suggests turning away or wanting to avoid something. Antipathy often describes a deep-seated or instinctive hostility, particularly between people. Distaste can sound milder and may suggest disapproval, but it also applies to personal preferences without a moral judgment. Repugnance emphasizes strong repulsion or disgust.",
+     "test": "Dislike that makes someone want to avoid something? *Aversion*. A deep-seated dislike? *Aversion* or *antipathy*. A mild dislike, as for a food that does not appeal to you? *Distaste*. Strong repulsion or disgust? *Repugnance*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aversion",
+       "met": false
+      },
+      {
+       "word": "antipathy",
+       "met": true
+      },
+      {
+       "word": "distaste",
+       "met": false
+      },
+      {
+       "word": "repugnance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dislike that makes someone want to avoid something?",
+        "answer": "Aversion"
+       },
+       {
+        "question": "A deep-seated dislike?",
+        "answer": "Aversion or antipathy"
+       },
+       {
+        "question": "A mild dislike, as for a food that does not appeal to you?",
+        "answer": "Distaste"
+       },
+       {
+        "question": "Strong repulsion or disgust?",
+        "answer": "Repugnance"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 39,
    "previous": "bb8a16b5",
    "next": "a808aa35",
@@ -1527,7 +3053,47 @@
     }
    ],
    "explanation": "Oblivion here is the state of being forgotten. Swift imagines later travel books and dictionaries physically burying earlier ones beneath their bulk. The joke gives disappearance from public memory a weight and a direction: yesterday’s authors sink as newer books pile up.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivion+amnesia+blank",
+     "gloss": "being forgotten or unaware, memory loss, and a gap in recall or understanding",
+     "parting": "Oblivion, amnesia and a blank can all have to do with forgetting, though each points to something different. Oblivion can mean being forgotten by others or being unaware of what is happening. Amnesia is partial or total loss of memory, and people also use it figuratively when a whole society seems to forget. A blank is a gap where knowledge or a memory should be; that gap can be brief or extensive, and calling it a blank leaves the cause open.",
+     "test": "Being forgotten or losing awareness? *Oblivion*. Loss of memory itself? *Amnesia*. A gap in what someone can recall or understand? *Blank*. The same missing memories can be described as amnesia or as a blank.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivion",
+       "met": true
+      },
+      {
+       "word": "amnesia",
+       "met": false
+      },
+      {
+       "word": "blank",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Being forgotten or losing awareness?",
+        "answer": "Oblivion"
+       },
+       {
+        "question": "Loss of memory itself?",
+        "answer": "Amnesia"
+       },
+       {
+        "question": "A gap in what someone can recall or understand?",
+        "answer": "Blank"
+       }
+      ],
+      "rest": "The same missing memories can be described as amnesia or as a blank."
+     }
+    }
+   ],
    "number": 40,
    "previous": "65c2c35e",
    "next": null,

@@ -73,7 +73,47 @@
     }
    ],
    "explanation": "Vermilion supplies a brilliant orange-red among the serpent’s shifting colors. The spots, stripes, a pard’s (a leopard’s) freckles, peacock eyes and silver moons make her body almost a living woven picture. Yet its beauty does not cancel its suffering: the woman’s mouth and weeping eyes interrupt the display. “Gordian” suggests an intricate knot, and Proserpine, carried away to the underworld, supplies another image of beauty trapped far from home.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/crimson+scarlet+vermilion",
+     "gloss": "deep red, brilliant red and a brilliant red often tinged with orange",
+     "parting": "Crimson, scarlet and vermilion are all strong reds. Crimson usually suggests a deep red with a bluish or purplish cast. Scarlet is a brilliant red, while vermilion often suggests a vivid orange-red and also names a red pigment. Scarlet and vermilion can describe the same bright red, and there is no single color chart that fixes their boundaries for every use.",
+     "test": "Deep red with a bluish or purplish cast? *Crimson*. Brilliant red? *Scarlet* or *vermilion*. Which word also names a traditional red pigment? *Vermilion*. Scarlet and vermilion may both fit the same color.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "crimson",
+       "met": false
+      },
+      {
+       "word": "scarlet",
+       "met": false
+      },
+      {
+       "word": "vermilion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep red with a bluish or purplish cast?",
+        "answer": "Crimson"
+       },
+       {
+        "question": "Brilliant red?",
+        "answer": "Scarlet or vermilion"
+       },
+       {
+        "question": "Which word also names a traditional red pigment?",
+        "answer": "Vermilion"
+       }
+      ],
+      "rest": "Scarlet and vermilion may both fit the same color."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "a981bc0c",
@@ -131,7 +171,47 @@
     }
    ],
    "explanation": "To writhe is to twist and turn the body, often in pain. Keats makes the transformation violently physical: scarlet pain, volcanic yellow and devouring lava replace the serpent’s jeweled colors. What Lamia desires requires the destruction of the beautiful shape she already has; the movement carries that cost.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/writhe+squirm+twist",
+     "gloss": "contorting the body, wriggling, or turning or bending generally",
+     "parting": "All three verbs can describe someone turning their body. Twist is the general word for turning or bending into a different position or shape. Writhe suggests contorting the body, often in pain or struggle, but also in dancing or snake-like movement. Squirm means to wriggle or fidget, often from discomfort, embarrassment or excitement. Someone can writhe, squirm or twist free of a grip; the words give different impressions of the movement, not a fixed scale of distress.",
+     "test": "Contorting the body, often in pain or struggle? Writhe. Wriggling or fidgeting? Squirm. Turning or bending in general? Twist. Neither writhe nor squirm has to mean pain; the surrounding words can tell you what prompted the movement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "writhe",
+       "met": true
+      },
+      {
+       "word": "squirm",
+       "met": false
+      },
+      {
+       "word": "twist",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Contorting the body, often in pain or struggle?",
+        "answer": "Writhe"
+       },
+       {
+        "question": "Wriggling or fidgeting?",
+        "answer": "Squirm"
+       },
+       {
+        "question": "Turning or bending in general?",
+        "answer": "Twist"
+       }
+      ],
+      "rest": "Neither writhe nor squirm has to mean pain; the surrounding words can tell you what prompted the movement."
+     }
+    }
+   ],
    "number": 2,
    "previous": "65a89728",
    "next": "7532852b",
@@ -168,7 +248,47 @@
     }
    ],
    "explanation": "Abashed means embarrassed or made to feel self-conscious. Lycius imagines other men losing their composure at the sight of his bride. “Withal” means with it: her beauty is to unsettle them. His language of a prize and a triumph reveals a wish to display possession as well as affection. The imagined crowd supplies applause for his own importance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/mortified+abashed+chastened",
+     "gloss": "intensely embarrassed, flustered or ashamed, and humbled or subdued",
+     "parting": "Mortified, abashed and chastened can all describe how someone feels during or after an uncomfortable experience. Mortified and abashed can both describe embarrassment: mortified emphasizes extreme embarrassment or humiliation, and you can feel it over someone else’s behavior as well as your own. Abashed means embarrassed, disconcerted or ashamed, often with a loss of confidence. Chastened emphasizes being humbled or subdued by experience, a rebuke or a setback. A person can be both mortified and abashed after a mistake, while chastened brings out how the experience humbled them and leaves open whether their behavior will change for good.",
+     "test": "Intensely embarrassed or ashamed? Mortified. Embarrassed enough to lose your composure? Abashed or mortified. Humbled or subdued by experience? Chastened.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mortified",
+       "met": false
+      },
+      {
+       "word": "abashed",
+       "met": true
+      },
+      {
+       "word": "chastened",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intensely embarrassed or ashamed?",
+        "answer": "Mortified"
+       },
+       {
+        "question": "Embarrassed enough to lose your composure?",
+        "answer": "Abashed or mortified"
+       },
+       {
+        "question": "Humbled or subdued by experience?",
+        "answer": "Chastened"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 3,
    "previous": "a981bc0c",
    "next": "83bf72f7",
@@ -205,7 +325,51 @@
     }
    ],
    "explanation": "An unbidden guest has not been invited. Apollonius admits the intrusion while announcing that he must commit it, even folding forgiveness into his declaration. “Infest” makes his presence sound deliberately unpleasant. Lycius answers with courtesy, turning the philosopher’s “spleen,” or ill temper, into sweet milk. The gentle welcome gives the threatening arrival its uneasy balance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/unbidden+uninvited+unsolicited",
+     "gloss": "coming of its own accord or unasked, coming without an invitation, or being offered without a request",
+     "parting": "Unbidden, uninvited and unsolicited describe what comes without being asked for, and the choice depends on what comes and how literary the sentence is. Unbidden often sounds more literary than uninvited. It is particularly natural for what rises involuntarily, such as unbidden tears or an unbidden thought, and it can also describe a guest who comes without an invitation. Uninvited is the plain word for a guest, visitor or comment nobody asked for, and it often implies an intrusion. Unsolicited describes things offered or sent when nobody asked for them: unsolicited advice, an unsolicited manuscript.",
+     "test": "A word especially suited to tears that well up of their own accord? *Unbidden*. A guest who came without an invitation? *Uninvited* or *unbidden*. Corrections to someone’s writing that nobody asked for? *Uninvited* or *unsolicited*. Goods sent without a request? *Unsolicited*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unbidden",
+       "met": true
+      },
+      {
+       "word": "uninvited",
+       "met": false
+      },
+      {
+       "word": "unsolicited",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A word especially suited to tears that well up of their own accord?",
+        "answer": "Unbidden"
+       },
+       {
+        "question": "A guest who came without an invitation?",
+        "answer": "Uninvited or unbidden"
+       },
+       {
+        "question": "Corrections to someone’s writing that nobody asked for?",
+        "answer": "Uninvited or unsolicited"
+       },
+       {
+        "question": "Goods sent without a request?",
+        "answer": "Unsolicited"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 4,
    "previous": "7532852b",
    "next": "34a10976",
@@ -321,7 +485,39 @@
     }
    ],
    "explanation": "To relent is to soften a harsh intention or refusal. Apollonius’s eyes “Relented not”: his unwavering gaze carries his refusal to spare Lamia. The image then becomes a spear, turning intellectual exposure into an act that wounds. Her gesture asks for silence, but his level “No” denies it before he speaks the fatal name. The revelation leaves the wedding robe to serve as a burial covering.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/relent+give-in",
+     "gloss": "softening a refusal or harsh stand, or ceasing to resist",
+     "parting": "Someone who relents or gives in yields at least a little. Relent emphasizes softening a refusal, harsh intention or strict position, often out of sympathy. Give in emphasizes ceasing to resist a demand, pressure or temptation. Someone may give in because they are worn down, but the phrase does not require exhaustion or defeat. Both words can describe the same decision. Relent emphasizes that the person softened their position, and give in emphasizes that they stopped resisting.",
+     "test": "Softening a refusal or harsh intention? Relent. No longer resisting a demand, pressure or temptation? Give in. Relent emphasizes the softening, while give in emphasizes yielding; the same decision may be described either way.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "relent",
+       "met": true
+      },
+      {
+       "word": "give in",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Softening a refusal or harsh intention?",
+        "answer": "Relent"
+       },
+       {
+        "question": "No longer resisting a demand, pressure or temptation?",
+        "answer": "Give in"
+       }
+      ],
+      "rest": "Relent emphasizes the softening, while give in emphasizes yielding; the same decision may be described either way."
+     }
+    }
+   ],
    "number": 6,
    "previous": "34a10976",
    "next": "fb130205",
@@ -367,7 +563,47 @@
     }
    ],
    "explanation": "To atone is to make amends for wrongdoing. Calling Lorenzo’s love a “crime” lets the brothers dress their own jealousy as a demand for justice. The poem exposes that reversal when they cut Mercy itself to the bone. The final two lines abandon the figurative language and state their decision plainly. What they call atonement will be murder.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/expiate+make-amends",
+     "gloss": "a formal word for clearing guilt, an everyday phrase for repairing a wrong, and a verb for making up for a fault or weakness",
+     "parting": "Expiate, make amends and atone can all describe trying to set a wrong right. Expiate is formal and often religious, emphasizing righting a wrong or clearing the guilt you feel or bear for it; suffering and penance are possible means, not requirements. Make amends is the plainer expression for repairing a wrong through apology, compensation or changed conduct. Atone for means to make up for a wrong, and extends to compensating for a weakness: a strong ending atones for a slow start. The wording differs too: expiate a wrong, but atone for it or make amends for it.",
+     "test": "A formal verb that takes the wrong itself as its object? *Expiate*. A plain phrase for repairing a wrong? *Make amends*. Making up for a weakness, such as a gap in your knowledge? *Atone*. The same apology or act to set things right can expiate a wrong, make amends for it or atone for it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "expiate",
+       "met": false
+      },
+      {
+       "word": "make amends",
+       "met": false
+      },
+      {
+       "word": "atone",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal verb that takes the wrong itself as its object?",
+        "answer": "Expiate"
+       },
+       {
+        "question": "A plain phrase for repairing a wrong?",
+        "answer": "Make amends"
+       },
+       {
+        "question": "Making up for a weakness, such as a gap in your knowledge?",
+        "answer": "Atone"
+       }
+      ],
+      "rest": "The same apology or act to set things right can expiate a wrong, make amends for it or atone for it."
+     }
+    }
+   ],
    "number": 7,
    "previous": "a5f6a13f",
    "next": "2bb80af0",
@@ -413,7 +649,47 @@
     }
    ],
    "explanation": "Tremulous describes trembling or quivering, here in a voice. Lorenzo’s ghost tries to recover the familiar music of his living speech, but weakness and shaking enter it. The unstrung harp gives the voice a damaged instrument, while the wind among graveyard briars supplies its lower sound. Love is still recognizable through a voice that can no longer sound fully alive.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/tremulous+trembling+shaky",
+     "gloss": "quivering in the more literary description, shaking in the plainer one, or unsteady or unreliable",
+     "parting": "Tremulous, trembling and shaky can all describe the same unsteady voice. Trembling names the shaking directly; tremulous is a more literary word for shaking or quivering and can also suggest timidity. Shaky means shaking or unsteady and extends to things that are insecure or unreliable, such as a ladder or an argument. Tremulous often suggests slight shaking. None of the three tells you for sure whether emotion caused it.",
+     "test": "A more literary word for quivering? Tremulous. A voice shaking as someone reads a letter aloud? Tremulous, trembling or shaky. Unsteady like a loose ladder or unreliable like a weak argument? Shaky.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tremulous",
+       "met": true
+      },
+      {
+       "word": "trembling",
+       "met": false
+      },
+      {
+       "word": "shaky",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more literary word for quivering?",
+        "answer": "Tremulous"
+       },
+       {
+        "question": "A voice shaking as someone reads a letter aloud?",
+        "answer": "Tremulous, trembling or shaky"
+       },
+       {
+        "question": "Unsteady like a loose ladder or unreliable like a weak argument?",
+        "answer": "Shaky"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "fb130205",
    "next": "6ad1df1e",
@@ -450,7 +726,39 @@
     }
    ],
    "explanation": "Avarice names greed for wealth as a moral failing. Joined to pride, it explains why the brothers destroyed a relationship that threatened their plans for Isabella’s profitable marriage. The ghost “unthread[s]” the hidden story as though undoing a woven cloth. His loving eyes keep fear away while he reveals the violence; the tenderness of the messenger contrasts with the motives he names.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/cupidity+greed",
+     "gloss": "an everyday word for wanting too much and a formal word for the vice of craving wealth",
+     "parting": "Greed is the everyday word for wanting more than one needs, and avarice the formal name for that wanting as a vice fixed on wealth. Greed is the plain, everyday word and can apply to anything: greed for food, money, power, attention or anything else. Avarice is more formal than greed. It refers specifically to craving money or possessions, presents that craving as a vice and is a traditional name for one of the seven deadly sins. Even a single act can show avarice.",
+     "test": "Wanting too much of anything, said plainly? *Greed*. A formal word that treats an extreme desire for wealth as a vice? *Avarice*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "greed",
+       "met": false
+      },
+      {
+       "word": "avarice",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting too much of anything, said plainly?",
+        "answer": "Greed"
+       },
+       {
+        "question": "A formal word that treats an extreme desire for wealth as a vice?",
+        "answer": "Avarice"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "2bb80af0",
    "next": "b5a7ad6b",
@@ -487,7 +795,51 @@
     }
    ],
    "explanation": "Chilly describes cold that is uncomfortable to feel. Even that small physical discomfort belongs to a world Isabella no longer notices, along with running water and changing light. The dells, or small valleys, place her forgotten surroundings within a living landscape. Repeated “And she forgot” gradually empties that world from her attention. The basil pot takes its place, concentrating her care and grief in one small object. The poem’s apparent peace is also a terrible narrowing of life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "cold/k/chill+chilly+chilling",
+     "gloss": "cold or a shiver, uncomfortably cold or unfriendly, and something that makes you cold or frightens you",
+     "parting": "Chill, chilly and chilling can name a feeling, describe a quality or bring out an effect, drawing on the idea of cold even when the feeling is fear. A chill is the cold itself, in the air or in the body, or the shiver that comes with fever or fear. Chilly describes something uncomfortably cold or unfriendly, as in a chilly hall or a chilly welcome. A chill wind and a chilly wind can both mean an uncomfortably cold one. Chilling describes what makes someone cold, and often what frightens them, as in a chilling account or a chilling silence.",
+     "test": "The cold itself, or a shiver? *Chill*. An uncomfortably cold morning? *Chill* or *chilly*. The everyday adjective for an unfriendly welcome? *Chilly*. Making someone cold, or causing dread? *Chilling*. Chill can also describe a cold morning, as in a chill dawn.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "chill",
+       "met": false
+      },
+      {
+       "word": "chilly",
+       "met": true
+      },
+      {
+       "word": "chilling",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The cold itself, or a shiver?",
+        "answer": "Chill"
+       },
+       {
+        "question": "An uncomfortably cold morning?",
+        "answer": "Chill or chilly"
+       },
+       {
+        "question": "The everyday adjective for an unfriendly welcome?",
+        "answer": "Chilly"
+       },
+       {
+        "question": "Making someone cold, or causing dread?",
+        "answer": "Chilling"
+       }
+      ],
+      "rest": "Chill can also describe a cold morning, as in a chill dawn."
+     }
+    }
+   ],
    "number": 10,
    "previous": "6ad1df1e",
    "next": "a5b2ca7f",
@@ -533,7 +885,47 @@
     }
    ],
    "explanation": "To wean someone from something is to detach them gradually from a dependence or habit. The brothers cannot understand how a plant could draw Isabella away from youth, pleasure and even thoughts of Lorenzo’s absence. Calling it “A very nothing” reveals how little they understand what it holds for her. The word makes her withdrawal from ordinary life seem like the breaking of an attachment, although another attachment has become stronger.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/wean+break+give-up",
+     "gloss": "reducing dependence, ending a pattern or stopping a practice",
+     "parting": "Wean, break and give up describe ending a habit or dependence. To wean someone from or off something is usually to reduce their attachment or dependence by degrees; people can also wean themselves off a habit. To break a habit is to end an established pattern, whether suddenly or through prolonged effort. To give something up is the plain phrase for stopping it. All three expressions can describe stopping the same habit: weaning yourself off coffee, breaking the coffee habit and giving up coffee.",
+     "test": "Reduce an attachment or dependence, usually by degrees? *Wean*. End an established habit? *Break* or *give up*. Stop doing or using something, said plainly? *Give up*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wean",
+       "met": true
+      },
+      {
+       "word": "break",
+       "met": false
+      },
+      {
+       "word": "give up",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Reduce an attachment or dependence, usually by degrees?",
+        "answer": "Wean"
+       },
+       {
+        "question": "End an established habit?",
+        "answer": "Break or give up"
+       },
+       {
+        "question": "Stop doing or using something, said plainly?",
+        "answer": "Give up"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "b5a7ad6b",
    "next": "2552c5c9",
@@ -579,7 +971,43 @@
     }
    ],
    "explanation": "Pious means devoutly religious. Keats gives the word to the incense that the Beadsman’s frosted breath resembles, smoke rising from a censer, the vessel used to burn it in worship. The breath seems to take flight for heaven “without a death,” as a soul is said to leave the body, while the old man stays on his knees, counting his rosary with numb fingers. The beadsman, whose duty is prayer, keeps praying in a cold that even the owl’s feathers cannot shut out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/pious+devout+sanctimonious",
+     "gloss": "religiously devoted or making a show of goodness, and deeply religious or wholeheartedly committed",
+     "parting": "Pious and devout can both describe deep religious commitment, whether felt inwardly or shown in worship and conduct. A pious believer and a devout believer may be equally sincere. Pious also has a critical use for a show of virtue or religious goodness; devout does not ordinarily carry that suggestion. A pious hope has little prospect of fulfillment, while devout can extend to wholehearted commitment outside religion.",
+     "test": "Deep religious commitment? Pious or devout. A show of goodness, or a hope with little prospect of fulfillment? Pious. Wholehearted commitment to a cause outside religion? Devout.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pious",
+       "met": true
+      },
+      {
+       "word": "devout",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep religious commitment?",
+        "answer": "Pious or devout"
+       },
+       {
+        "question": "A show of goodness, or a hope with little prospect of fulfillment?",
+        "answer": "Pious"
+       },
+       {
+        "question": "Wholehearted commitment to a cause outside religion?",
+        "answer": "Devout"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "a5b2ca7f",
    "next": "5a3ccf13",
@@ -625,7 +1053,55 @@
     }
    ],
    "explanation": "A whim is a sudden or fanciful wish, often without solid grounds. Madeline has brooded on the St. Agnes legend all day, so the narrator’s word gently questions the belief that fills her thoughts. She is so absorbed in the promised dream that she overlooks the real admirers approaching her. Their retreat does not result from rejection: she has barely noticed them. The contrast gives her inward expectation a quiet comic effect amid the crowded celebration.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/whim+caprice+fancy",
+     "gloss": "sudden wishes, unpredictable changes, likings that may pass and marked preferences",
+     "parting": "Whim, caprice, fancy and predilection all describe wishes or likings, running from the sudden to the settled, and a sudden wish can be a whim or a caprice. A whim is a sudden or arbitrary wish, whether or not it is acted on. Caprice can mean such a wish or a pattern of unpredictable changes, often viewed critically by those affected. A fancy is a liking that takes hold, sometimes lightly or temporarily, as in taking a fancy to someone. A predilection is a marked preference or leaning, as in a predilection for long novels. It often seems more settled than a passing fancy.",
+     "test": "A sudden or arbitrary wish? *Whim* or *caprice*. A tendency for wishes, moods or behavior to change without warning? *Caprice*. A liking that takes hold and may soon pass? *Fancy*. A marked preference or leaning? *Predilection*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whim",
+       "met": true
+      },
+      {
+       "word": "caprice",
+       "met": false
+      },
+      {
+       "word": "fancy",
+       "met": false
+      },
+      {
+       "word": "predilection",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden or arbitrary wish?",
+        "answer": "Whim or caprice"
+       },
+       {
+        "question": "A tendency for wishes, moods or behavior to change without warning?",
+        "answer": "Caprice"
+       },
+       {
+        "question": "A liking that takes hold and may soon pass?",
+        "answer": "Fancy"
+       },
+       {
+        "question": "A marked preference or leaning?",
+        "answer": "Predilection"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "2552c5c9",
    "next": "e9fb5526",
@@ -679,7 +1155,47 @@
     }
    ],
    "explanation": "Voluble usually describes someone who talks readily or at length. Madeline says nothing, yet her heart is voluble: feeling becomes an inward flood of speech. The nightingale comparison makes that contradiction painful, giving a singing bird no voice through which its song can escape. The extinguished candle leaves moonlight to accompany an emotion that is intensely active but outwardly silent.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/garrulous+voluble+loquacious",
+     "gloss": "excessive talk, a ready flow of words or a formal way to say someone talks a lot",
+     "parting": "Garrulous, voluble and loquacious describe how much someone talks or how readily the words flow. Garrulous usually criticizes excessive talk, especially about minor matters, though the speaker may be described affectionately. Voluble emphasizes words flowing readily and fluently, often rapidly, though the thoughts need not be coherent. Loquacious is a formal word for talkative. The three can overlap: a ready flow of words may also seem excessive or trivial.",
+     "test": "Excessive talk, especially about minor matters? Garrulous. A ready, fluent flow of words? Voluble. Talkative in more formal wording? Loquacious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "garrulous",
+       "met": false
+      },
+      {
+       "word": "voluble",
+       "met": true
+      },
+      {
+       "word": "loquacious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excessive talk, especially about minor matters?",
+        "answer": "Garrulous"
+       },
+       {
+        "question": "A ready, fluent flow of words?",
+        "answer": "Voluble"
+       },
+       {
+        "question": "Talkative in more formal wording?",
+        "answer": "Loquacious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "5a3ccf13",
    "next": "6f361a32",
@@ -729,7 +1245,47 @@
     }
    ],
    "explanation": "Sumptuous means splendidly rich, elaborate or luxurious, often expensive-looking. Candied fruit, glowing syrups and spiced dainties make the feast a spectacle before it reaches the golden dishes. “Delicates” means choice foods; “argosy” evokes the merchant ships that bring them from distant places. Porphyro turns this abundance into an offering to Madeline, whom he calls his heaven, making himself her “eremite,” a devoted hermit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luxury-and-comfort/k/luxurious+sumptuous+opulent",
+     "gloss": "rich comfort or pleasure, elaborate richness, and wealth or its splendid display",
+     "parting": "Luxurious, sumptuous and opulent all suggest luxury, and any of them may describe the same room or fabric. Luxurious emphasizes rich comfort or pleasure. Sumptuous suggests splendid, elaborate richness, often in food, fabric or decoration. Opulent emphasizes the appearance of great wealth and splendor. When it describes a person or family, it can simply mean wealthy. These are differences of emphasis, not a division between comfort, beauty and expense: a sumptuous room can be comfortable, and a luxurious one can look opulent.",
+     "test": "Rich comfort or pleasure? *Luxurious*. Splendid richness in a gown or its fabric? *Sumptuous* or *opulent*. An appearance of great wealth? *Opulent*. The three words emphasize different qualities; more than one may fit the same thing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "luxurious",
+       "met": false
+      },
+      {
+       "word": "sumptuous",
+       "met": true
+      },
+      {
+       "word": "opulent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Rich comfort or pleasure?",
+        "answer": "Luxurious"
+       },
+       {
+        "question": "Splendid richness in a gown or its fabric?",
+        "answer": "Sumptuous or opulent"
+       },
+       {
+        "question": "An appearance of great wealth?",
+        "answer": "Opulent"
+       }
+      ],
+      "rest": "The three words emphasize different qualities; more than one may fit the same thing."
+     }
+    }
+   ],
    "number": 15,
    "previous": "e9fb5526",
    "next": "759ece84",
@@ -775,7 +1331,47 @@
     }
    ],
    "explanation": "Pallid means pale or lacking color; here it makes Porphyro seem drained of vitality. Beside the glowing dream figure, the man before Madeline seems cold and bleak. Her request for the former voice and eyes makes waking feel like a loss.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/sallow+wan+pallid",
+     "gloss": "an unhealthy yellow or pale brown complexion, weary paleness, or a lack of color",
+     "parting": "All three words can describe a face with little color or an unhealthy cast. Sallow describes a yellowish or pale brown complexion that looks unhealthy. Wan describes a pale, weary look, while pallid emphasizes a lack of color. The same face can be wan and pallid, and a sallow complexion can also look pale. These words do not say how long the look lasts or what caused it. Wan also describes faint light or a weak smile, and pallid can describe something lacking life or force, such as a pallid performance.",
+     "test": "A yellowish, unhealthy complexion? *Sallow*. Pale and tired, as after illness or grief? *Wan* or *pallid*. Which word emphasizes a lack of color in a face and can also describe a lifeless performance? *Pallid*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sallow",
+       "met": false
+      },
+      {
+       "word": "wan",
+       "met": false
+      },
+      {
+       "word": "pallid",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A yellowish, unhealthy complexion?",
+        "answer": "Sallow"
+       },
+       {
+        "question": "Pale and tired, as after illness or grief?",
+        "answer": "Wan or pallid"
+       },
+       {
+        "question": "Which word emphasizes a lack of color in a face and can also describe a lifeless performance?",
+        "answer": "Pallid"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 16,
    "previous": "6f361a32",
    "next": "6882e22d",
@@ -825,7 +1421,47 @@
     }
    ],
    "explanation": "Sagacious means showing keen practical judgment. The bloodhound rises, but its eye “owns,” or recognizes, an “inmate,” someone who lives in the house. Its watchfulness therefore does not turn into an alarm. Keats gives the dog’s eye the judgment that lets the lovers pass. Repeated gliding and slowly released bolts sustain the quiet; the door’s final groan makes even a successful escape sound precarious.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/sagacious+sage+wise",
+     "gloss": "keen perception in formal use, a lofty or literary word for good judgment often shaped by reflection, and sound judgment in everyday use",
+     "parting": "Sagacious, sage and wise all praise good judgment, differing in tone and in the kind of insight they suggest. Wise is the everyday word. Sagacious is more formal and emphasizes keen perception and practical sense. Sage carries a learned or lofty tone, often suggesting reflection or experience; as a noun, a sage is a person respected for wisdom. Sage advice and a wise observation can be entirely sincere; irony comes from the setting, not from the words themselves.",
+     "test": "Keen perception, in a formal word? Sagacious. Good judgment, often suggesting reflection, in a learned or lofty tone? Sage. Good judgment, in an everyday word? Wise. All three can describe the same judgment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sagacious",
+       "met": true
+      },
+      {
+       "word": "sage",
+       "met": false
+      },
+      {
+       "word": "wise",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keen perception, in a formal word?",
+        "answer": "Sagacious"
+       },
+       {
+        "question": "Good judgment, often suggesting reflection, in a learned or lofty tone?",
+        "answer": "Sage"
+       },
+       {
+        "question": "Good judgment, in an everyday word?",
+        "answer": "Wise"
+       }
+      ],
+      "rest": "All three can describe the same judgment."
+     }
+    }
+   ],
    "number": 17,
    "previous": "759ece84",
    "next": "a8d23d20",
@@ -948,7 +1584,47 @@
     }
    ],
    "explanation": "Forlorn combines sadness and loneliness with a sense of being abandoned. At first it describes distant fairy lands; repeated at the start of the last stanza, it suddenly belongs to the speaker himself. The word rings like a bell calling him back to his “sole self.” Wine, poetry and the bird’s song have offered escape, but forlorn ends that imaginative companionship and leaves him listening to music that fades away.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/forlorn+bereft+disconsolate",
+     "gloss": "loneliness, loss or lack, and deep unhappiness",
+     "parting": "Forlorn, bereft and disconsolate can all describe an unhappy person, though they tend to emphasize loneliness, loss and lack of comfort respectively. The same widow at a graveside could be called any of the three. Forlorn suggests sadness and loneliness, as if abandoned; it can also be said of a person or thing that looks neglected or pitiful. Bereft can describe sadness after a death or departure; bereft of something can mean deprived of it or simply lacking it, as in bereft of hope or ideas. Disconsolate captures deep unhappiness with little comfort, often seen in a face or a walk, and it suits a disappointment as well as a grief.",
+     "test": "Sad and lonely after someone dear has gone away? *Forlorn* or *bereft*. Feeling a loss, or lacking something? *Bereft*. Deeply unhappy and without comfort? *Disconsolate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forlorn",
+       "met": true
+      },
+      {
+       "word": "bereft",
+       "met": false
+      },
+      {
+       "word": "disconsolate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sad and lonely after someone dear has gone away?",
+        "answer": "Forlorn or bereft"
+       },
+       {
+        "question": "Feeling a loss, or lacking something?",
+        "answer": "Bereft"
+       },
+       {
+        "question": "Deeply unhappy and without comfort?",
+        "answer": "Disconsolate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "6882e22d",
    "next": "0202e795",
@@ -1034,7 +1710,43 @@
     }
    ],
    "explanation": "Ecstasy is overwhelming delight, rapture that carries a person beyond themselves, and the urn pictures it at its height: a mad pursuit, pipes and timbrels (small hand drums), a lover about to kiss. Because nothing on the urn can move, the ecstasy never ends, and never arrives either: his beloved will never fade, and the lover will never kiss her. Living passion, by contrast, “leaves a heart high-sorrowful and cloy’d,” sickened by too much. The poem weighs the two, real pleasure that wears itself out against the urn’s pleasure that lasts because it is never reached.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/ecstasy+joy+rapture",
+     "gloss": "overwhelming delight, happiness and intense pleasure",
+     "parting": "Joy is happiness or pleasure; ecstasy and rapture heighten it into intense delight. Either can suggest being carried away by love, music, beauty or another experience. Neither consistently describes a more intense or absorbing feeling than the other does. Both also appear in the plural phrases in ecstasies and in raptures, letting a speaker praise something extravagantly or playfully without claiming an overwhelming experience.",
+     "test": "Happiness or pleasure without emphasizing its intensity? *Joy*. Intense, absorbing delight—or an extravagant way to praise something? *Ecstasy* or *rapture*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ecstasy",
+       "met": true
+      },
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "rapture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or pleasure without emphasizing its intensity?",
+        "answer": "Joy"
+       },
+       {
+        "question": "Intense, absorbing delight—or an extravagant way to praise something?",
+        "answer": "Ecstasy or rapture"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "a8d23d20",
    "next": "c55b4647",
@@ -1120,7 +1832,55 @@
     }
    ],
    "explanation": "Amorous means filled with or expressive of romantic desire. Vesper, the evening star, is the planet Venus, named for the goddess of love, and calling it an “amorous glow-worm” brings that distant light into the intimate world of lovers. Psyche’s beauty surpasses that light, yet she has none of the temples or rituals of older gods. The speaker answers by making his own imagination a place of worship. Its growing thoughts become trees and flowers, and the final open window makes room for love to enter.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/romantic+amorous+lustful",
+     "gloss": "love and its expression, attraction, sexual appetite, and indecent desire",
+     "parting": "All four words deal with love or sexual desire, but each points to a different feeling or carries a different tone. Romantic has to do with love, its expression or its atmosphere. Amorous suggests romantic or sexual attraction, and often describes looks or advances. Lustful emphasizes strong sexual appetite. Lascivious presents that desire as indecent, with a strongly disapproving and more formal tone. The same look or encounter may fit more than one description.",
+     "test": "Which word describes the atmosphere of a candlelit dinner for two? Romantic. Which word often describes a courting look or advance, with the attraction itself foremost? Amorous. Strong sexual appetite? Lustful. Sexual desire presented as indecent? Lascivious. More than one word may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "romantic",
+       "met": false
+      },
+      {
+       "word": "amorous",
+       "met": true
+      },
+      {
+       "word": "lustful",
+       "met": false
+      },
+      {
+       "word": "lascivious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word describes the atmosphere of a candlelit dinner for two?",
+        "answer": "Romantic"
+       },
+       {
+        "question": "Which word often describes a courting look or advance, with the attraction itself foremost?",
+        "answer": "Amorous"
+       },
+       {
+        "question": "Strong sexual appetite?",
+        "answer": "Lustful"
+       },
+       {
+        "question": "Sexual desire presented as indecent?",
+        "answer": "Lascivious"
+       }
+      ],
+      "rest": "More than one word may fit."
+     }
+    }
+   ],
    "number": 20,
    "previous": "0202e795",
    "next": "c3817cb8",
@@ -1174,7 +1934,47 @@
     }
    ],
    "explanation": "To roam is to travel freely without a fixed route. Fancy, meaning imagination in this poem, is treated as a bird released from the mind’s cage. Pleasure disappears when someone tries to hold it still, like a bubble struck by rain. The imperative “let” asks the reader to loosen control: imagination can move beyond the immediate surroundings instead of waiting for delight to remain at home.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ships-and-journeys/k/travel+journey+roam",
+     "gloss": "going between places in everyday wording, doing the same in a more formal or literary tone, or moving about without a fixed route",
+     "parting": "Travel, journey and roam can all describe movement between places. Travel is the ordinary general word. Journey as a verb is more formal or literary and often presents the trip as an experience worth following; it does not require a minimum distance. Roam emphasizes moving about an area without a fixed route.",
+     "test": "Going between places in ordinary wording? Travel. Going between places in more formal or literary wording? Journey. Ranging about without a fixed route? Roam. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "travel",
+       "met": false
+      },
+      {
+       "word": "journey",
+       "met": false
+      },
+      {
+       "word": "roam",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Going between places in ordinary wording?",
+        "answer": "Travel"
+       },
+       {
+        "question": "Going between places in more formal or literary wording?",
+        "answer": "Journey"
+       },
+       {
+        "question": "Ranging about without a fixed route?",
+        "answer": "Roam"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 21,
    "previous": "c55b4647",
    "next": "b7953dbf",
@@ -1236,7 +2036,51 @@
     }
    ],
    "explanation": "Mirth is amusement or high spirits, often shown in laughter. Paired with passion, it gives these poets a range that includes delight as well as intense feeling. Their double life joins an imagined heaven to the continuing presence of their work on earth. The poem’s “numbers” are verses, and its brief human “week” makes the poets’ continuing conversation with readers feel larger than a single lifetime.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/joy+delight+glee",
+     "gloss": "great happiness, keen enjoyment, excited pleasure and amusement",
+     "parting": "Joy, delight, glee and mirth name pleasurable feelings. Joy and delight are close: either word can express great happiness or pleasure, whether quiet or exuberant. Joy often suggests deeper happiness, while delight often suggests keen pleasure at something welcome. Glee puts the focus on excited pleasure, often with a mischievous or triumphant edge. Mirth is a more literary word for amusement, especially as it shows in laughter or a smile. A mischievous smile can show both glee and mirth; a happy reunion can bring both joy and delight.",
+     "test": "Happiness or great pleasure? *Joy* or *delight*. Excited pleasure, perhaps mischievous or triumphant? *Glee*. Amusement, especially with laughter or a smile, in literary wording? *Mirth*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "delight",
+       "met": false
+      },
+      {
+       "word": "glee",
+       "met": false
+      },
+      {
+       "word": "mirth",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or great pleasure?",
+        "answer": "Joy or delight"
+       },
+       {
+        "question": "Excited pleasure, perhaps mischievous or triumphant?",
+        "answer": "Glee"
+       },
+       {
+        "question": "Amusement, especially with laughter or a smile, in literary wording?",
+        "answer": "Mirth"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "c3817cb8",
    "next": "b3f103b8",
@@ -1294,7 +2138,55 @@
     }
    ],
    "explanation": "Dainty here means especially good to eat: the venison pies are choice food worthy of comparison with the fruits of paradise. The speaker tests heavenly delight against a tavern table, asking whether paradise offers anything better. Canary wine comes from the Canary Islands, while venison brings Robin Hood’s forest into the feast. The signboard’s flight into the Zodiac then gives the dead poets a celestial version of their familiar meeting place.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/diminutive+petite+dainty",
+     "gloss": "unusually small, small in build or cut for shorter wearers, delicate and pretty, and elflike in delicacy or charm",
+     "parting": "Diminutive, petite, dainty and elfin can all describe small people or things, and the same person or thing might fit more than one of them. Each word brings different associations, and none specifies a size cutoff. Diminutive emphasizes unusually small size. Petite usually describes a woman’s small build, often a slight or delicate one. The word often sounds admiring. In clothing, petite names a size cut for shorter proportions, whatever the waist. Dainty emphasizes delicacy and prettiness in appearance or movement, and can also describe choice food or a fussy appetite. Elfin suggests an elf’s smallness and delicacy, with a touch of magic, strangeness or mischief.",
+     "test": "Unusually small? *Diminutive*. Either a small build, usually a woman’s and often slight or delicate, or clothing cut for shorter wearers? *Petite*. Emphasizing a delicately pretty appearance or a light, graceful movement? *Dainty*. Delicacy with a touch of magic, strangeness or mischief? *Elfin*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "diminutive",
+       "met": false
+      },
+      {
+       "word": "petite",
+       "met": false
+      },
+      {
+       "word": "dainty",
+       "met": true
+      },
+      {
+       "word": "elfin",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unusually small?",
+        "answer": "Diminutive"
+       },
+       {
+        "question": "Either a small build, usually a woman’s and often slight or delicate, or clothing cut for shorter wearers?",
+        "answer": "Petite"
+       },
+       {
+        "question": "Emphasizing a delicately pretty appearance or a light, graceful movement?",
+        "answer": "Dainty"
+       },
+       {
+        "question": "Delicacy with a touch of magic, strangeness or mischief?",
+        "answer": "Elfin"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "b7953dbf",
    "next": "1487c45a",
@@ -1384,7 +2276,47 @@
     }
    ],
    "explanation": "To beguile the time is to make it pass pleasantly. No one of Robin’s band now sings an old hunting song to beguile his way through the green woods toward ale and company, turning the journey into enjoyment. That remembered freedom meets a sharper present: trees have become ships, and even honey costs money. The final invitation to sing a burden, or refrain, restores a little of the lost companionship.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/deceive+mislead+beguile",
+     "gloss": "making someone believe what is false, giving someone a mistaken impression or steering them astray, and charming someone or tricking them, often through an attractive appearance",
+     "parting": "Deceive, mislead and beguile can all describe giving someone a false impression, though they differ in emphasis. Deceive often suggests deliberate dishonesty, though appearances can deceive without anyone planning it. Mislead leaves intention open and can also mean steering someone in the wrong direction. Beguile can mean to charm or to trick someone, especially through an attractive appearance; the charm need not involve any trickery.",
+     "test": "What can appearances do when they give someone the wrong idea? Deceive or mislead. Sending someone down the wrong road with a badly placed sign? Mislead. Charming, or tricking with an attractive appearance? Beguile. Both deceive and mislead can describe giving a false impression. Deceive more readily suggests deliberate dishonesty, though appearances can deceive without anyone intending it. Beguile can suggest charm or artful trickery, and the charm can be innocent.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deceive",
+       "met": false
+      },
+      {
+       "word": "mislead",
+       "met": false
+      },
+      {
+       "word": "beguile",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What can appearances do when they give someone the wrong idea?",
+        "answer": "Deceive or mislead"
+       },
+       {
+        "question": "Sending someone down the wrong road with a badly placed sign?",
+        "answer": "Mislead"
+       },
+       {
+        "question": "Charming, or tricking with an attractive appearance?",
+        "answer": "Beguile"
+       }
+      ],
+      "rest": "Both deceive and mislead can describe giving a false impression. Deceive more readily suggests deliberate dishonesty, though appearances can deceive without anyone intending it. Beguile can suggest charm or artful trickery, and the charm can be innocent."
+     }
+    }
+   ],
    "number": 24,
    "previous": "b3f103b8",
    "next": "47c50041",
@@ -1462,7 +2394,47 @@
     }
    ],
    "explanation": "To conspire is to plan secretly together, usually toward a harmful end. Autumn and the sun instead plan abundance, bending trees with fruit and keeping flowers coming for bees. Calling the season a “Close bosom-friend” gives their collaboration an intimacy usually associated with human confidants. The unexpected generosity of the plot makes conspire playful, while the piling up of fruit and flowers lets us see what the partners accomplish.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/collude+conspire+connive",
+     "gloss": "cooperating behind others’ backs to deceive them or gain an unfair advantage, plotting together, or scheming in secret or knowingly allowing wrongdoing",
+     "parting": "Collude, conspire and connive can all describe people joining in a secret plan to deceive someone. Collude means to cooperate secretly to deceive others or gain an unfair advantage. Conspire emphasizes planning or acting together, typically for a wrongful purpose; it can also be playful, as in conspiring to arrange a surprise, or figurative, as when circumstances conspire against someone. Connive can also mean to scheme or work together in secret, whereas connive at wrongdoing has a different emphasis: knowingly allowing it or looking away, without necessarily helping to plan it.",
+     "test": "Joining in a secret plan to deceive someone? Collude, conspire or connive. Which verb emphasizes making a secret plan together? Conspire. Knowingly allowing wrongdoing without necessarily planning it? Connive. In the same secret scheme, collude, conspire and connive can all fit: collude emphasizes cooperation, conspire emphasizes the shared plan and connive can also mean to scheme.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "collude",
+       "met": false
+      },
+      {
+       "word": "conspire",
+       "met": true
+      },
+      {
+       "word": "connive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Joining in a secret plan to deceive someone?",
+        "answer": "Collude, conspire or connive"
+       },
+       {
+        "question": "Which verb emphasizes making a secret plan together?",
+        "answer": "Conspire"
+       },
+       {
+        "question": "Knowingly allowing wrongdoing without necessarily planning it?",
+        "answer": "Connive"
+       }
+      ],
+      "rest": "In the same secret scheme, collude, conspire and connive can all fit: collude emphasizes cooperation, conspire emphasizes the shared plan and connive can also mean to scheme."
+     }
+    }
+   ],
    "number": 25,
    "previous": "1487c45a",
    "next": "38183f26",
@@ -1537,7 +2509,94 @@
     }
    ],
    "explanation": "The palate is the roof of the mouth, associated with tasting; a “palate fine” suggests delicate sensitivity to flavor. Keats makes tasting joy a way of discovering sadness within it. Strenuous gives the tongue vigorous effort: it must burst the grape to reach that experience. The physical exertion opposes the numbing escape rejected at the opening. Feeling pleasure fully also means feeling how quickly it passes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "body/c/palate+palette+pallet",
+     "gloss": "the roof of the mouth or the sense of taste, a painter’s board or range of colors, or a platform for goods or a rough bed",
+     "parting": "Palate, palette and pallet sound alike, which is how they get mixed up in writing, but their meanings are far apart: the roof of the mouth, a painter’s mixing board and a bed or platform. The palate is the roof of the mouth, and its meaning extends to a person’s sense of taste, as in a refined palate. A palette is the board a painter mixes colors on, and by extension it means a range of colors, as in a muted palette. A pallet is a low wooden platform that goods are stacked on for moving, and also a thin straw mattress or a rough bed.",
+     "test": "The roof of the mouth or the sense of taste? *Palate*. A painter’s mixing board or a range of colors? *Palette*. A platform for stacked goods or a rough bed? *Pallet*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "palate",
+       "met": true
+      },
+      {
+       "word": "palette",
+       "met": false
+      },
+      {
+       "word": "pallet",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The roof of the mouth or the sense of taste?",
+        "answer": "Palate"
+       },
+       {
+        "question": "A painter’s mixing board or a range of colors?",
+        "answer": "Palette"
+       },
+       {
+        "question": "A platform for stacked goods or a rough bed?",
+        "answer": "Pallet"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "difficulty-and-ease/k/demanding+taxing+grueling",
+     "gloss": "requiring a great deal, straining resources, exhausting or calling for vigorous exertion",
+     "parting": "Demanding, taxing, grueling and strenuous can all describe the same difficult work. Demanding emphasizes how much skill, attention or effort the work requires. Taxing brings out the strain it puts on physical or mental resources. Grueling highlights extreme difficulty and exhaustion, while strenuous stresses vigorous exertion, physical or mental. A difficult climb can be all four. Demanding can also describe a person who expects a great deal of others.",
+     "test": "Emphasizing how much a task requires or how much a person expects of others? Demanding. Straining physical or mental resources? Taxing. Extremely hard and exhausting? Grueling. Calling for vigorous exertion? Strenuous. More than one can fit the same task, depending on what you want to emphasize.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "demanding",
+       "met": false
+      },
+      {
+       "word": "taxing",
+       "met": false
+      },
+      {
+       "word": "grueling",
+       "met": false
+      },
+      {
+       "word": "strenuous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how much a task requires or how much a person expects of others?",
+        "answer": "Demanding"
+       },
+       {
+        "question": "Straining physical or mental resources?",
+        "answer": "Taxing"
+       },
+       {
+        "question": "Extremely hard and exhausting?",
+        "answer": "Grueling"
+       },
+       {
+        "question": "Calling for vigorous exertion?",
+        "answer": "Strenuous"
+       }
+      ],
+      "rest": "More than one can fit the same task, depending on what you want to emphasize."
+     }
+    }
+   ],
    "number": 26,
    "previous": "47c50041",
    "next": "f2cff3db",
@@ -1591,7 +2650,47 @@
     }
    ],
    "explanation": "Listless means lacking energy or the will to act. Saturn’s hand once held a scepter; now it lies on wet ground, “nerveless, listless, dead.” The whole valley has gone still around him: the fallen leaf rests, the stream runs voicelessly, and the Naiad, a water spirit, presses a finger to her lips. The halted footprints make his defeat visible: they reach this spot and go no farther.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/languid+listless+lethargic",
+     "gloss": "slow and relaxed or weak, low in energy or enthusiasm, or markedly sluggish",
+     "parting": "Languid, listless and lethargic can all describe low energy, and the same person may be all three. Languid often suggests slow, relaxed ease, though it can also mean weakness from tiredness or illness. Listless emphasizes how little energy or enthusiasm someone has. Lethargic suggests being sluggish and slow to respond, physically or mentally. Only languid readily describes graceful ease in an admiring way.",
+     "test": "Slow, relaxed ease, or weakness from tiredness or illness? *Languid*. Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy? *Listless*. Sluggish and slow to respond? *Lethargic*. More than one may describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "languid",
+       "met": false
+      },
+      {
+       "word": "listless",
+       "met": true
+      },
+      {
+       "word": "lethargic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow, relaxed ease, or weakness from tiredness or illness?",
+        "answer": "Languid"
+       },
+       {
+        "question": "Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy?",
+        "answer": "Listless"
+       },
+       {
+        "question": "Sluggish and slow to respond?",
+        "answer": "Lethargic"
+       }
+      ],
+      "rest": "More than one may describe the same person."
+     }
+    }
+   ],
    "number": 27,
    "previous": "38183f26",
    "next": "56a64f2a",
@@ -1641,7 +2740,43 @@
     }
    ],
    "explanation": "Wrath is great anger, named in solemn or elevated language. Oceanus describes it consuming the Titans while they nurse their suffering. His voice will not act as bellows, feeding air to a fire and making that anger burn harder. He offers an explanation they may find painful: comfort depends on accepting truth rather than hearing their desire for revenge confirmed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/rage+fury+wrath",
+     "gloss": "intense and often violent anger, equally intense anger, and great anger in solemn or literary language",
+     "parting": "Rage, fury and wrath all name great anger, differing mainly in tone rather than in intensity or self-control. Rage and fury are close synonyms for intense, often violent anger; either can describe an outburst or anger that lasts, and both also extend to violent natural forces. Wrath is a solemn or literary word for great anger. It is familiar in religious and heroic writing, and using it for everyday anger can sound deliberately grand or humorous.",
+     "test": "Intense anger in ordinary language? Rage or fury. Great anger in solemn, literary or deliberately grand language? Wrath. Rage and fury are close synonyms and do not require different kinds of angry behavior.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rage",
+       "met": false
+      },
+      {
+       "word": "fury",
+       "met": false
+      },
+      {
+       "word": "wrath",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intense anger in ordinary language?",
+        "answer": "Rage or fury"
+       },
+       {
+        "question": "Great anger in solemn, literary or deliberately grand language?",
+        "answer": "Wrath"
+       }
+      ],
+      "rest": "Rage and fury are close synonyms and do not require different kinds of angry behavior."
+     }
+    }
+   ],
    "number": 28,
    "previous": "f2cff3db",
    "next": "ebc34224",
@@ -1695,7 +2830,47 @@
     }
    ],
    "explanation": "Ferment is agitation in which change is developing. The word draws on the transformation of matter: the “intestine broil,” an internal turmoil, works in darkness until it produces light and life. “Intestine” has its older sense of within, while “sullen” gives the hidden process a dark, heavy force. Oceanus’s account challenges the Titans’ assumption that their reign was permanent: the same world that produced them has not stopped producing new forms.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/ferment+turmoil+unrest",
+     "gloss": "intense activity that may bring change, confused disturbance and unease or discontent",
+     "parting": "Ferment, turmoil and unrest all describe stirred-up, unsettled states, though each highlights a different side of them. Ferment is agitation or intense activity, often involving developing ideas or change; its image of fermentation suggests something actively working, without promising a good result. Turmoil emphasizes confused disturbance, in public events or someone’s mind. Unrest means unease or disturbance and often describes public discontent, including protests already taking place. A country can experience ferment, turmoil and unrest at the same time; these are different emphases, not stages leading from quiet dissatisfaction to disorder.",
+     "test": "Emphasizing the intense activity as new ideas develop? *Ferment*. Confused disturbance? *Turmoil*. Emphasizing the discontent behind a public protest? *Unrest*. The same upheaval may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ferment",
+       "met": true
+      },
+      {
+       "word": "turmoil",
+       "met": false
+      },
+      {
+       "word": "unrest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the intense activity as new ideas develop?",
+        "answer": "Ferment"
+       },
+       {
+        "question": "Confused disturbance?",
+        "answer": "Turmoil"
+       },
+       {
+        "question": "Emphasizing the discontent behind a public protest?",
+        "answer": "Unrest"
+       }
+      ],
+      "rest": "The same upheaval may fit all three."
+     }
+    }
+   ],
    "number": 29,
    "previous": "56a64f2a",
    "next": "d572208b",
@@ -1741,7 +2916,55 @@
     }
    ],
    "explanation": "Rapturous means filled with overwhelming delight. The hurried notes fall like pearls, separate yet heard together; the music then seems to become winged creatures hovering around her. Her response is also grief, because this beauty reveals the arrival of a power beyond her own world. “A living death” compresses that double experience: the music gives pleasure while making her former place feel lost.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/gung-ho+rapturous+gushing+rhapsodic",
+     "gloss": "eagerness to act, ecstatic delight, an outpouring of feeling or praise, and ecstatic, often lyrical expression",
+     "parting": "Gung-ho, rapturous, gushing and rhapsodic all describe strong enthusiasm from different angles. Gung-ho emphasizes eagerness to act, sometimes with too little caution. Rapturous expresses intense delight or approval: rapturous applause, a rapturous welcome. Gushing suggests feeling or praise poured out so freely that it seems excessive. Rhapsodic suggests ecstatic, often lyrical praise or expression. A review can be rapturous, gushing or rhapsodic; which word you choose reflects how you judge its enthusiasm. The subject alone does not settle the choice.",
+     "test": "Eager enthusiasm for action? Gung-ho. Intense delight or approval? Rapturous. Feeling or praise expressed so freely that it seems excessive? Gushing. A review that pours out ecstatic praise? Rapturous, gushing or rhapsodic. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gung-ho",
+       "met": false
+      },
+      {
+       "word": "rapturous",
+       "met": true
+      },
+      {
+       "word": "gushing",
+       "met": false
+      },
+      {
+       "word": "rhapsodic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Eager enthusiasm for action?",
+        "answer": "Gung-ho"
+       },
+       {
+        "question": "Intense delight or approval?",
+        "answer": "Rapturous"
+       },
+       {
+        "question": "Feeling or praise expressed so freely that it seems excessive?",
+        "answer": "Gushing"
+       },
+       {
+        "question": "A review that pours out ecstatic praise?",
+        "answer": "Rapturous, gushing or rhapsodic"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 30,
    "previous": "ebc34224",
    "next": "6a137131",
@@ -1787,7 +3010,55 @@
     }
    ],
    "explanation": "Blithe has its older sense of joyful and carefree in this comparison with wine. Apollo imagines knowledge entering him like a radiant drink that changes his nature. Yet what he receives includes suffering, destruction and rebellion as well as majesty. The joy comes from an enlarged power to comprehend them together. Mnemosyne’s silence makes understanding seem to arrive through attention rather than instruction.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/blithe+airy+breezy",
+     "gloss": "carefree, light and offhand with a sometimes dismissive air, cheerfully brisk, and lively with self-confidence",
+     "parting": "A light manner can be blithe, airy, breezy or jaunty. Blithe emphasizes carefree cheerfulness or heedless unconcern. Airy suggests light, offhand ease and can make a reply or promise sound dismissive. Breezy emphasizes cheerful briskness and informality. Jaunty suggests lively self-confidence, in a reply or tune as well as a walk or tilted hat. The same reply can fit several: each word brings out a different quality in the reply, whatever the speaker actually feels.",
+     "test": "Is someone cheerfully ignoring something that deserves concern? *Blithe*. Which word makes a dismissive wave seem light and effortless? *Airy*. Cheerfully brisk and casual? *Breezy*. Lively and self-confident? *Jaunty*. A reply or manner may fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "blithe",
+       "met": true
+      },
+      {
+       "word": "airy",
+       "met": false
+      },
+      {
+       "word": "breezy",
+       "met": false
+      },
+      {
+       "word": "jaunty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is someone cheerfully ignoring something that deserves concern?",
+        "answer": "Blithe"
+       },
+       {
+        "question": "Which word makes a dismissive wave seem light and effortless?",
+        "answer": "Airy"
+       },
+       {
+        "question": "Cheerfully brisk and casual?",
+        "answer": "Breezy"
+       },
+       {
+        "question": "Lively and self-confident?",
+        "answer": "Jaunty"
+       }
+      ],
+      "rest": "A reply or manner may fit several."
+     }
+    }
+   ],
    "number": 31,
    "previous": "d572208b",
    "next": null,

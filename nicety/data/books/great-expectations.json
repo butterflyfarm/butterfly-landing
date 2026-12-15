@@ -85,7 +85,47 @@
     }
    ],
    "explanation": "Vicariously means through another person’s experience or action rather than one’s own. Dickens applies the word to churchgoing as though Joe and Pip could attend on the sister’s behalf. The helpful clarification that follows sounds precise while exposing the convenient arrangement. A word often used for enjoying another person’s adventures becomes a joke about satisfying an obligation at a distance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/vicarious+sympathetic+secondhand",
+     "gloss": "feeling or knowing through others: imagined through someone else’s experience, felt out of concern or fellow feeling, or learned by report",
+     "parting": "Sympathetic, vicarious and secondhand can describe different ways of responding to or learning about another person’s experience. A sympathetic response shows concern for someone or fellow feeling with them, and need not copy their emotion: sympathetic concern for a grieving friend. Vicarious experience is lived in the imagination through someone else’s actions or feelings: you can get a vicarious thrill from a friend’s adventure, or feel shame on their behalf even if they feel none. In an older sense, vicarious means done on another person’s behalf. Secondhand experience or knowledge comes by report rather than directly, and the word can belittle it, though what you learn that way may be entirely reliable.",
+     "test": "Concern for someone, or fellow feeling? *Sympathetic*. Feeling something as you imagine another person’s experience, even if that person feels differently? *Vicarious*. Knowing by report rather than at first hand? *Secondhand*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vicarious",
+       "met": true
+      },
+      {
+       "word": "sympathetic",
+       "met": false
+      },
+      {
+       "word": "secondhand",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Concern for someone, or fellow feeling?",
+        "answer": "Sympathetic"
+       },
+       {
+        "question": "Feeling something as you imagine another person’s experience, even if that person feels differently?",
+        "answer": "Vicarious"
+       },
+       {
+        "question": "Knowing by report rather than at first hand?",
+        "answer": "Secondhand"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "e60ff633",
    "next": "e4e7f821",
@@ -122,7 +162,55 @@
     }
    ],
    "explanation": "Blithe means joyful and free of care. The bells have that mood, but Joe plainly does not. Calling his uncomfortable Sunday clothes penitentials makes dressing up resemble a religious punishment. The sentence sets public festivity against one person’s private misery. Today blithe often suggests carelessness, as in blithe disregard; these bells are blithe in the older sense, simply happy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/blithe+airy+breezy",
+     "gloss": "carefree, light and offhand with a sometimes dismissive air, cheerfully brisk, and lively with self-confidence",
+     "parting": "A light manner can be blithe, airy, breezy or jaunty. Blithe emphasizes carefree cheerfulness or heedless unconcern. Airy suggests light, offhand ease and can make a reply or promise sound dismissive. Breezy emphasizes cheerful briskness and informality. Jaunty suggests lively self-confidence, in a reply or tune as well as a walk or tilted hat. The same reply can fit several: each word brings out a different quality in the reply, whatever the speaker actually feels.",
+     "test": "Is someone cheerfully ignoring something that deserves concern? *Blithe*. Which word makes a dismissive wave seem light and effortless? *Airy*. Cheerfully brisk and casual? *Breezy*. Lively and self-confident? *Jaunty*. A reply or manner may fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "blithe",
+       "met": true
+      },
+      {
+       "word": "airy",
+       "met": false
+      },
+      {
+       "word": "breezy",
+       "met": false
+      },
+      {
+       "word": "jaunty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is someone cheerfully ignoring something that deserves concern?",
+        "answer": "Blithe"
+       },
+       {
+        "question": "Which word makes a dismissive wave seem light and effortless?",
+        "answer": "Airy"
+       },
+       {
+        "question": "Cheerfully brisk and casual?",
+        "answer": "Breezy"
+       },
+       {
+        "question": "Lively and self-confident?",
+        "answer": "Jaunty"
+       }
+      ],
+      "rest": "A reply or manner may fit several."
+     }
+    }
+   ],
    "number": 3,
    "previous": "31fcbad8",
    "next": "4bcbd984",
@@ -159,7 +247,39 @@
     }
    ],
    "explanation": "Circular reasoning returns to the assumption it was supposed to explain or establish. Joe calls his wife a master-mind, then defines a master-mind by pointing back to her. Pip receives the original claim in place of an explanation. Circularly makes a small domestic exchange resemble a formal argument, while the fixed look gives Joe’s answer a confidence its logic has not earned.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faulty-argument/k/circular+question-begging",
+     "gloss": "assuming what an argument claims to prove, or treating a disputed point as settled",
+     "parting": "Circular and question-begging often describe the same fault: treating what needs to be proved as if it were already settled. Circular emphasizes that the supposed proof depends on its own conclusion and offers no independent support. Question-begging also describes an assumption built into a question, definition or loaded term, even when no complete argument is stated. Both can criticize the same argument, while question-begging can also point to the disputed assumption in the wording.",
+     "test": "Reasoning that depends on what it claims to prove? Circular or question-begging. Is the disputed point taken for granted in a question, definition or term? Question-begging. Both labels can fit the same argument, and question-begging draws attention to that assumption.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "circular",
+       "met": true
+      },
+      {
+       "word": "question-begging",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Reasoning that depends on what it claims to prove?",
+        "answer": "Circular or question-begging"
+       },
+       {
+        "question": "Is the disputed point taken for granted in a question, definition or term?",
+        "answer": "Question-begging"
+       }
+      ],
+      "rest": "Both labels can fit the same argument, and question-begging draws attention to that assumption."
+     }
+    }
+   ],
    "number": 4,
    "previous": "e4e7f821",
    "next": "58b6c42e",
@@ -196,7 +316,47 @@
     }
    ],
    "explanation": "Self-possessed describes someone who seems calmly in command of their feelings and behavior. To Pip, who is painfully unsure of himself, Estella’s composure makes her seem older and more powerful; “of course, being a girl” keeps the boy’s logic while the older narrator smiles at it. The comparison with a queen then turns confidence into social distance. Self-possessed is not itself a criticism: it is Estella’s scorn that makes her assurance intimidating.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "composure/k/composed+collected+self-possessed",
+     "gloss": "calm, clear-headed and confidently in control",
+     "parting": "Composed, collected and self-possessed all describe calm self-control. Composed emphasizes keeping your feelings or expression under control, while collected often stresses staying calm enough to think clearly. Self-possessed adds confidence and assurance, often noticeable in company. These emphases overlap: composed does not mean merely looking calm, collected does not require a recent shock and self-possessed does not require an audience.",
+     "test": "Which word emphasizes keeping your feelings or expression under control? Composed. Emphasizing calm, clear thinking? Collected. Which word brings out confidence as well as calm? Self-possessed. More than one may describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "composed",
+       "met": false
+      },
+      {
+       "word": "collected",
+       "met": false
+      },
+      {
+       "word": "self-possessed",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes keeping your feelings or expression under control?",
+        "answer": "Composed"
+       },
+       {
+        "question": "Emphasizing calm, clear thinking?",
+        "answer": "Collected"
+       },
+       {
+        "question": "Which word brings out confidence as well as calm?",
+        "answer": "Self-possessed"
+       }
+      ],
+      "rest": "More than one may describe the same response."
+     }
+    }
+   ],
    "number": 5,
    "previous": "4bcbd984",
    "next": "b892258a",
@@ -233,7 +393,47 @@
     }
    ],
    "explanation": "Ghastly means horrifying in a way that suggests death. Faced with Miss Havisham, Pip reaches for the two most deathlike sights he can remember: a waxwork at the Fair of some great personage lying in state, the ceremonial display of an important person’s body before burial, and a skeleton in the rags of a rich dress, dug out of a church vault. Both were dead things safely on display. Now they seem to have dark eyes that move and look at him, and the safe distance is gone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dead-and-deadly/k/ghastly+macabre",
+     "gloss": "horrifying or deathly-looking (informally very unpleasant), disturbing because of a connection with death or injury, and gruesome, often involving injury or death",
+     "parting": "Ghastly, macabre and grisly all describe things that horrify or shock, though each highlights a different side: terror or a deathly look, a disturbing tie to death or injury or a sense of raw gruesomeness. Ghastly describes something horrifying or deathly-looking; informally it can simply mean very unpleasant, as in ghastly weather. Macabre emphasizes a disturbing link with death or injury, in a story, joke, image or real event. Grisly means gruesome and horrifying. Injuries, violent deaths and remains are common subjects, and an imagined horror can also be grisly. The same discovery can be all three at once, each word picking out its horror, its deathly side or its gruesomeness.",
+     "test": "Emphasizing the fright something gives you, its deathly look or simply how unpleasant it is? *Ghastly*. Emphasizing what a disturbing sight brings to mind about death or injury? *Macabre*. Emphasizing the gruesomeness of what you see or imagine? *Grisly*. The same discovery may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ghastly",
+       "met": true
+      },
+      {
+       "word": "macabre",
+       "met": false
+      },
+      {
+       "word": "grisly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the fright something gives you, its deathly look or simply how unpleasant it is?",
+        "answer": "Ghastly"
+       },
+       {
+        "question": "Emphasizing what a disturbing sight brings to mind about death or injury?",
+        "answer": "Macabre"
+       },
+       {
+        "question": "Emphasizing the gruesomeness of what you see or imagine?",
+        "answer": "Grisly"
+       }
+      ],
+      "rest": "The same discovery may fit all three."
+     }
+    }
+   ],
    "number": 6,
    "previous": "58b6c42e",
    "next": "2ca2201e",
@@ -270,7 +470,51 @@
     }
    ],
    "explanation": "Infectious describes something that spreads from one person to another, as an illness can. Estella sneers at Pip for calling the knaves Jacks, the homelier name for those cards, and for his coarse hands and thick boots. Her contempt is so strong that he catches it and turns it on himself, and his hands now seem a very indifferent pair, meaning a poor one. Catch keeps the disease image alive: the shame arrives like a transmission rather than a discovery. His hands have not changed, but the way he sees them has.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-as-metaphor/k/viral+contagious+infectious",
+     "gloss": "shared fast and widely online, easy for others to catch, readily spreading to others; the spreading itself",
+     "parting": "Viral, contagious and infectious, along with the noun contagion, borrow from disease to describe things passing from person to person; how something spreads usually guides the choice. Viral is the newest, describing something shared quickly and widely, mostly online; said of an illness, viral names its cause, a virus, not how it spreads. Contagious and infectious describe a feeling or influence that people catch from someone else, and laughter or enthusiasm can be called either. Contagious is common for panic as well as laughter, while infectious more often describes a welcome feeling such as good humor. Contagion is the noun for the spreading itself, and keeps more of the medical alarm: the contagion of panic.",
+     "test": "Passed around fast and far, mostly online? *Viral*. A mood that others catch, welcome or not? *Contagious* or *infectious*. The spread of a feeling from person to person? *Contagion*. Infectious is especially common for feelings people are glad to catch.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "viral",
+       "met": false
+      },
+      {
+       "word": "contagious",
+       "met": false
+      },
+      {
+       "word": "infectious",
+       "met": true
+      },
+      {
+       "word": "contagion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Passed around fast and far, mostly online?",
+        "answer": "Viral"
+       },
+       {
+        "question": "A mood that others catch, welcome or not?",
+        "answer": "Contagious or infectious"
+       },
+       {
+        "question": "The spread of a feeling from person to person?",
+        "answer": "Contagion"
+       }
+      ],
+      "rest": "Infectious is especially common for feelings people are glad to catch."
+     }
+    }
+   ],
    "number": 7,
    "previous": "b892258a",
    "next": "235e66f5",
@@ -308,7 +552,55 @@
     }
    ],
    "explanation": "A toady tries to win favor with someone powerful by flattering them or being too eager to please. The relatives are also “humbugs,” presenting a false display of sincerity. Each recognizes the others’ behavior but cannot openly condemn it without admitting the same motive in themselves. The sentence keeps circling through what everyone knows and pretends not to know, turning shared dependence into a little system of mutual silence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/lackey+flunky+stooge+toady",
+     "gloss": "servile follower, menial subordinate or servile follower, someone used as a tool, and someone who flatters",
+     "parting": "Lackey, flunky, stooge and toady can all be insults for someone who serves another, especially the powerful, with the focus on obedience, menial work, being used or flattery. A lackey does the bidding of the powerful, and the word is at home in political attack: a lackey of the developers. Both lackey and flunky began as words for a footman who wore a household uniform; a flunky now does menial work for someone else or acts as a servile follower, and lackey and flunky are often interchangeable. A stooge is used as a tool or a front, sometimes without realizing it. In comedy, a stooge is a performer who plays the butt of the jokes. A toady flatters to win favor, and the verb is “toady,” as in “toady to someone.”",
+     "test": "Doing whatever the powerful want? *Lackey* or *flunky*. Is the emphasis on an underling’s menial work? *Flunky*. Used as a tool or a front? *Stooge*. Flattering for favor? *Toady*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lackey",
+       "met": false
+      },
+      {
+       "word": "flunky",
+       "met": false
+      },
+      {
+       "word": "stooge",
+       "met": false
+      },
+      {
+       "word": "toady",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Doing whatever the powerful want?",
+        "answer": "Lackey or flunky"
+       },
+       {
+        "question": "Is the emphasis on an underling’s menial work?",
+        "answer": "Flunky"
+       },
+       {
+        "question": "Used as a tool or a front?",
+        "answer": "Stooge"
+       },
+       {
+        "question": "Flattering for favor?",
+        "answer": "Toady"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "2ca2201e",
    "next": "11cd3ff3",
@@ -345,7 +637,43 @@
     }
    ],
    "explanation": "Lavish describes something given freely and abundantly. Miss Havisham pours fondness into Estella while urging her to break other people’s hearts. The affection is generous in amount and cruel in its purpose. “Miserly relish” sharpens that contradiction: she hoards pleasure in other people’s hurt while spending affection on the girl who will cause it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/generous+liberal+lavish",
+     "gloss": "willing to give or large in amount, giving freely or given in plenty, and richly abundant",
+     "parting": "Generous, liberal and lavish can all describe giving freely or providing plenty. Generous and liberal overlap in both uses, while lavish especially emphasizes how much is given or how rich it is. Generous is the everyday word and commonly praises willingness to give, whether money, help or time; it can also describe an amount, as in a generous helping. Liberal likewise describes both free giving and large amounts, as in a liberal donor or a liberal allowance, and can be interchangeable with generous in the same description. Lavish emphasizes great abundance, sometimes beyond what seems necessary, and can express admiration or criticism.",
+     "test": "Giving freely or providing plenty? *Generous* or *liberal*. Emphasizing profusion, richness or extravagance? *Lavish*. Abundance need not imply waste.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "generous",
+       "met": false
+      },
+      {
+       "word": "liberal",
+       "met": false
+      },
+      {
+       "word": "lavish",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving freely or providing plenty?",
+        "answer": "Generous or liberal"
+       },
+       {
+        "question": "Emphasizing profusion, richness or extravagance?",
+        "answer": "Lavish"
+       }
+      ],
+      "rest": "Abundance need not imply waste."
+     }
+    }
+   ],
    "number": 9,
    "previous": "235e66f5",
    "next": "d52b27ed",
@@ -382,7 +710,47 @@
     }
    ],
    "explanation": "A tract is a short publication arguing for a belief or urging a course of conduct, often religious or moral. The stranger has supplied Pip with a ready-made lesson about imprisonment without understanding his situation. The woodcut’s malevolent young man, hung with a sausage-shop of fetters, is the figure the crowd has taken Pip to be, and his grotesque chains overwhelm the giver’s benevolent intent.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "forms-and-genres/k/polemic+pamphlet+tract",
+     "gloss": "a forceful attack or controversial argument, a small booklet or a short work promoting a cause",
+     "parting": "Polemic, pamphlet and tract can describe the argument, the format and the purpose of the same piece of writing. A polemic makes a forceful, contentious case for or against a position, at any length, in print or in speech. A pamphlet is a short publication, commonly a small booklet, on any subject. A tract is a short work promoting a cause, often a religious one, written to win the reader over. Thus the same work can be a pamphlet in form, a tract in purpose and a polemic in argument.",
+     "test": "A forceful attack or an argument taking a controversial stand? Polemic. Which word describes the format of a small booklet or leaflet on one subject? Pamphlet. A short work promoting a cause? Tract. The same work can fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "polemic",
+       "met": false
+      },
+      {
+       "word": "pamphlet",
+       "met": false
+      },
+      {
+       "word": "tract",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A forceful attack or an argument taking a controversial stand?",
+        "answer": "Polemic"
+       },
+       {
+        "question": "Which word describes the format of a small booklet or leaflet on one subject?",
+        "answer": "Pamphlet"
+       },
+       {
+        "question": "A short work promoting a cause?",
+        "answer": "Tract"
+       }
+      ],
+      "rest": "The same work can fit more than one description."
+     }
+    }
+   ],
    "number": 10,
    "previous": "11cd3ff3",
    "next": "4c1b57ff",
@@ -419,7 +787,55 @@
     }
    ],
    "explanation": "To impart knowledge is to pass it on to someone else. Pip’s opening sounds generous until the older narrator interrupts it and names the motive behind the lessons. He wants Joe to become fit for his company and less exposed to Estella’s scorn. The formal, benevolent sound of impart helps the first sentence present the flattering version of an act that the next sentences correct.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "education/k/inculcate+teach+drill",
+     "gloss": "persistently impressing an idea, value or habit on someone, helping someone learn, training by repetition, or passing on knowledge or a skill",
+     "parting": "Inculcate, teach, drill and impart are all ways of giving someone knowledge, skills or values and they can describe the same effort from different angles. Teach is the general word for helping someone learn. Impart emphasizes passing on knowledge, information or a skill without saying what method is used; it can also mean to give a quality, as in impart a flavor. Drill emphasizes repeated instruction or practice. Inculcate emphasizes impressing an idea, value or habit on someone through persistent guidance or example. An instructor can impart knowledge by drilling pupils or inculcate a habit through repeated practice.",
+     "test": "Looking for the general word for helping someone learn? *Teach*. Passing on knowledge or a skill to a learner? *Teach* or *impart*. Which verb stresses training someone through repeated exercises? *Drill*. Persistently impressing an idea, value or habit on someone? *Inculcate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inculcate",
+       "met": false
+      },
+      {
+       "word": "teach",
+       "met": false
+      },
+      {
+       "word": "drill",
+       "met": false
+      },
+      {
+       "word": "impart",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking for the general word for helping someone learn?",
+        "answer": "Teach"
+       },
+       {
+        "question": "Passing on knowledge or a skill to a learner?",
+        "answer": "Teach or impart"
+       },
+       {
+        "question": "Which verb stresses training someone through repeated exercises?",
+        "answer": "Drill"
+       },
+       {
+        "question": "Persistently impressing an idea, value or habit on someone?",
+        "answer": "Inculcate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "d52b27ed",
    "next": "c36b4195",
@@ -456,7 +872,59 @@
     }
    ],
    "explanation": "Capricious means changing according to sudden wishes or moods that others cannot reliably predict. Being Biddy today and somebody else tomorrow turns that instability into the image of a changing identity. Biddy’s steadiness includes a reluctance to hurt him: she would sooner wound herself. Pip does not name Estella, but every fault he says Biddy lacks is one he has met in Estella, so the sentence praises one girl and describes the other.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/capricious+fickle+mercurial",
+     "gloss": "unpredictable impulses, changing attachments, shifting moods or lively energy, and unpredictable choices or playful fancy",
+     "parting": "All four words can describe changeability, whether in someone’s choices, loyalties or moods. Capricious emphasizes sudden, unpredictable changes or choices that seem governed by whim. Fickle emphasizes not staying constant, especially in affection, loyalty or interest. Mercurial often describes rapidly changing moods, though it can also mean lively and spirited. Whimsical can describe unpredictable choices too, and it also describes playful, fanciful oddness. You might call the same person capricious for erratic choices, fickle for wavering attachments or mercurial for rapid shifts in mood. Calling a choice whimsical may make it sound playfully eccentric, but the word can also criticize its unpredictability.",
+     "test": "Choices governed by whim? *Capricious* or *whimsical*. Inconstant affection, loyalty or interest? *Fickle*. A temperament marked by sudden, unpredictable changes of mood? *Capricious* or *mercurial*. Lively and spirited? *Mercurial*. Playfully fanciful oddness? *Whimsical*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "capricious",
+       "met": true
+      },
+      {
+       "word": "fickle",
+       "met": false
+      },
+      {
+       "word": "mercurial",
+       "met": false
+      },
+      {
+       "word": "whimsical",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Choices governed by whim?",
+        "answer": "Capricious or whimsical"
+       },
+       {
+        "question": "Inconstant affection, loyalty or interest?",
+        "answer": "Fickle"
+       },
+       {
+        "question": "A temperament marked by sudden, unpredictable changes of mood?",
+        "answer": "Capricious or mercurial"
+       },
+       {
+        "question": "Lively and spirited?",
+        "answer": "Mercurial"
+       },
+       {
+        "question": "Playfully fanciful oddness?",
+        "answer": "Whimsical"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "4c1b57ff",
    "next": "52e91e5a",
@@ -493,7 +961,47 @@
     }
    ],
    "explanation": "Handsome can mean substantial or generous in amount, especially of money, gifts or property. Jaggers uses it for the fortune Pip is promised, not for the appearance of a house. The legal-sounding announcement immediately links wealth with becoming a gentleman. Great expectations means the prospect of receiving money or property as well as the hopes that prospect creates. Pip hears a whole new identity in a statement about resources.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/handsome+tidy+princely",
+     "gloss": "a sum praised as substantial or generous, called substantial in everyday speech, or described as lavish",
+     "parting": "A sum of money can be handsome, tidy or princely, depending on tone and emphasis. Handsome praises an amount as generous or substantial: a handsome fee, a handsome reward. Tidy informally means substantial, whether the money is earned or spent: a tidy profit, repairs costing a tidy sum. Princely means lavish or grand, as if fit for a prince; said of an obviously small payment, it becomes ironic. None sets an exact threshold, and the same payment may fit more than one description.",
+     "test": "Praising a substantial fee with a word that can also describe a large election majority? Handsome. A substantial sum, said informally, whether gained or spent? Tidy. Lavish, or ironically grand when the amount is small? Princely. The same payment can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "handsome",
+       "met": true
+      },
+      {
+       "word": "tidy",
+       "met": false
+      },
+      {
+       "word": "princely",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Praising a substantial fee with a word that can also describe a large election majority?",
+        "answer": "Handsome"
+       },
+       {
+        "question": "A substantial sum, said informally, whether gained or spent?",
+        "answer": "Tidy"
+       },
+       {
+        "question": "Lavish, or ironically grand when the amount is small?",
+        "answer": "Princely"
+       }
+      ],
+      "rest": "The same payment can fit more than one."
+     }
+    }
+   ],
    "number": 13,
    "previous": "c36b4195",
    "next": "786b2022",
@@ -530,7 +1038,55 @@
     }
    ],
    "explanation": "To encumber is to burden something in a way that restricts or complicates it. Jaggers makes keeping the name Pip sound like an obligation attached to property. Calling the condition easy lets him imply that refusal would be absurd before Pip can answer. Encumber brings the language of legal burdens into an apparently generous offer, reminding us that the freedom being promised comes with instructions.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/hinder+hamper+impede",
+     "gloss": "a general word for getting in the way, restricting freedom or effectiveness, a more formal word for obstructing movement or progress, or weighing down with a burden",
+     "parting": "Hinder, hamper, impede and encumber all describe making movement, action or progress harder, though they differ in tone and emphasis. The first three can all mean to obstruct: hinder is a broad word. Hamper often emphasizes restricted freedom or effectiveness, and impede is more formal. The same roadworks can hinder, hamper or impede traffic. Encumber suggests burdening someone or something so that action becomes harder, as with luggage, duties or restrictive rules. These are differences of emphasis, not separate kinds of obstacle: the same rules may hinder, hamper, impede or encumber a project.",
+     "test": "Making progress or action harder? *Hinder*, *hamper* or *impede*. Is it the restriction on someone’s freedom or effectiveness that you want to emphasize? *Hamper*. A more formal word for obstructing movement or progress? *Impede*. Presenting the obstacle as a burden? *Encumber*. All four can describe the same obstacle, though hamper often stresses the loss of freedom.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hinder",
+       "met": false
+      },
+      {
+       "word": "hamper",
+       "met": false
+      },
+      {
+       "word": "impede",
+       "met": false
+      },
+      {
+       "word": "encumber",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making progress or action harder?",
+        "answer": "Hinder, hamper or impede"
+       },
+       {
+        "question": "Is it the restriction on someone’s freedom or effectiveness that you want to emphasize?",
+        "answer": "Hamper"
+       },
+       {
+        "question": "A more formal word for obstructing movement or progress?",
+        "answer": "Impede"
+       },
+       {
+        "question": "Presenting the obstacle as a burden?",
+        "answer": "Encumber"
+       }
+      ],
+      "rest": "All four can describe the same obstacle, though hamper often stresses the loss of freedom."
+     }
+    }
+   ],
    "number": 14,
    "previous": "52e91e5a",
    "next": "2dd7ac9d",
@@ -567,7 +1123,39 @@
     }
    ],
    "explanation": "Practicable means able to be done. Crying has made Pip gentler and more aware of his ingratitude, but too late: had he cried before, Joe would be with him. At each change of horses he reflects, for his comfort, that it would be quite practicable to get down and walk back. The word says only that the return could be made, not that he means to make it, and that bare possibility is all he needs to keep putting it off until it is too late and too far to go back. The men on the road whom he keeps mistaking for Joe show what he really wishes for. Then the mists rise, and the world lies spread before him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/c/practicable+practical",
+     "gloss": "feasible or usable, and feasible, useful or sensible in practice",
+     "parting": "Practicable and practical can both describe a workable plan. Practicable emphasizes whether something can be carried out or used under the circumstances. Practical is broader: it can mean useful, sensible or concerned with actual action rather than theory, and it can describe a person’s approach. A plan can be practicable yet impractical if it can be done but is too inconvenient to be a sensible choice. In other contexts, calling a solution practical also implies that it can be put into effect.",
+     "test": "Can a plan be carried out under the circumstances? Practicable or practical. Sensible or concerned with action rather than theory? Practical. Both can describe a workable solution; use practical for a sensible, down-to-earth person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "practicable",
+       "met": true
+      },
+      {
+       "word": "practical",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Can a plan be carried out under the circumstances?",
+        "answer": "Practicable or practical"
+       },
+       {
+        "question": "Sensible or concerned with action rather than theory?",
+        "answer": "Practical"
+       }
+      ],
+      "rest": "Both can describe a workable solution; use practical for a sensible, down-to-earth person."
+     }
+    }
+   ],
    "number": 15,
    "previous": "786b2022",
    "next": "a7d1748f",
@@ -604,7 +1192,47 @@
     }
    ],
    "explanation": "Plebeian means associated with ordinary people rather than an elevated social class. Mrs. Pocket’s upbringing treats practical household knowledge as something that could contaminate her prospects of marrying a titled man. Guarded from acquisition reverses the usual purpose of education, protecting a child from learning. The mock-heroic storming of English grammar reduces her father’s distinction to a pompous, ungrammatical address and a ceremonial errand.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/plebeian+proletarian+working-class",
+     "gloss": "common origins or supposedly unrefined tastes, wage earners in political terms, and the everyday word for a wage-earning class or background",
+     "parting": "These words can describe overlapping groups, though social origins and economic standing are not the same thing. Plebeian contrasts ordinary people with an upper class; it need not be insulting, though when applied to tastes it can dismiss them as unrefined. Proletarian describes people who depend on wages rather than income from capital, or things associated with their class, especially in political analysis. Working-class is the more usual term for that social background or position.",
+     "test": "Ordinary rather than aristocratic origins, or tastes seen as unrefined? Plebeian. A formal or political term for the class that depends on wages for a living? Proletarian. The usual term for a wage-earning social class or background? Working-class. The three can overlap.",
+     "overlap": "Their reference can overlap, but wealth, occupation and social origin are different measures: a plebeian can be rich.",
+     "words": [
+      {
+       "word": "plebeian",
+       "met": true
+      },
+      {
+       "word": "proletarian",
+       "met": false
+      },
+      {
+       "word": "working-class",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ordinary rather than aristocratic origins, or tastes seen as unrefined?",
+        "answer": "Plebeian"
+       },
+       {
+        "question": "A formal or political term for the class that depends on wages for a living?",
+        "answer": "Proletarian"
+       },
+       {
+        "question": "The usual term for a wage-earning social class or background?",
+        "answer": "Working-class"
+       }
+      ],
+      "rest": "The three can overlap."
+     }
+    }
+   ],
    "number": 16,
    "previous": "2dd7ac9d",
    "next": "39e9fe11",
@@ -641,7 +1269,43 @@
     }
    ],
    "explanation": "To inveigle someone into doing something is to draw them into it by persuasion or deception. Wemmick imagines a thief having to be tricked into touching Jaggers’s easily recognized watch-chain. The object is valuable, but the danger attached to its owner makes it feel red hot. The joke reverses the expected temptation, because the thief would need coaxing toward what he normally wants to steal.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/inveigle+wheedle",
+     "gloss": "drawing someone in by flattery or deception, and coaxing through sweet talk or pleading",
+     "parting": "Inveigle and wheedle overlap when someone uses flattery or coaxing to persuade. Inveigle often focuses on how someone is drawn into an action or situation. It often suggests calculated persuasion, sometimes through deception. Wheedle often highlights the sweet talk or pleading used to get something. The same appeal can count as both.",
+     "test": "Drawing someone in by a deceptive pretext? Inveigle. Coaxing someone through flattery? Inveigle or wheedle. Sweet talk or coaxing appeals foremost? Wheedle.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inveigle",
+       "met": true
+      },
+      {
+       "word": "wheedle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Drawing someone in by a deceptive pretext?",
+        "answer": "Inveigle"
+       },
+       {
+        "question": "Coaxing someone through flattery?",
+        "answer": "Inveigle or wheedle"
+       },
+       {
+        "question": "Sweet talk or coaxing appeals foremost?",
+        "answer": "Wheedle"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "a7d1748f",
    "next": "0023df5b",
@@ -678,7 +1342,47 @@
     }
    ],
    "explanation": "Sham means imitation or false rather than genuine. Most of Wemmick’s gothic windows are sham, while his flagstaff and flag are proudly real. His fortress has painted guns and a drawbridge over a ditch four feet wide. Dickens lets the scale do the joke: cutting off communication means lifting a plank. The defenses are make-believe, but Wemmick’s pleasure in his own domain is real.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/charade+pretense+sham",
+     "gloss": "a deceptive performance, a fake or an outward appearance",
+     "parting": "Charade, sham and semblance all have to do with how something looks from the outside, though in very different ways. Charade and sham can both describe something falsely presented as genuine: a public consultation could be called either. Charade emphasizes an empty or deceptive performance, while sham bluntly calls something fake or merely for show. Semblance names an outward appearance without necessarily accusing anyone of deceit: a semblance of agreement may be only apparent, while some semblance of order can mean a limited degree of real order.",
+     "test": "Emphasizing a deceptive performance? Charade. Calling something fake or merely for show? Sham. An outward appearance, without necessarily implying deceit? Semblance. Charade and sham can describe the same event.",
+     "overlap": "Charade and sham do not establish who is fooled: either may deceive its audience or be obvious to everyone.",
+     "words": [
+      {
+       "word": "charade",
+       "met": false
+      },
+      {
+       "word": "sham",
+       "met": true
+      },
+      {
+       "word": "semblance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a deceptive performance?",
+        "answer": "Charade"
+       },
+       {
+        "question": "Calling something fake or merely for show?",
+        "answer": "Sham"
+       },
+       {
+        "question": "An outward appearance, without necessarily implying deceit?",
+        "answer": "Semblance"
+       }
+      ],
+      "rest": "Charade and sham can describe the same event."
+     }
+    }
+   ],
    "number": 18,
    "previous": "39e9fe11",
    "next": "ce8b27b2",
@@ -752,7 +1456,47 @@
     }
    ],
    "explanation": "Spurious means false or not genuine despite passing for the real thing. Pip compares accepting his own invented excuses to knowingly counting a counterfeit coin he made himself as good money. The image distinguishes being taken in by someone else from giving credit to one’s own fabrication.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/specious+spurious+tendentious",
+     "gloss": "misleadingly plausible, false or not genuine, and slanted toward a particular view",
+     "parting": "Specious, spurious and tendentious can all be used to criticize an argument, and more than one word can describe the same argument. Specious means plausible on the surface but wrong or misleading. Spurious means false, not genuine or without a sound basis; a spurious argument may also be specious if it looks convincing. Tendentious means pushing a particular view, especially a disputed one; it criticizes the slant without necessarily claiming any facts are false. Applied to objects such as signatures or coins, spurious means not genuine.",
+     "test": "Reasoning that looks valid but is unsound? Specious or spurious. False, fake or unsound? Spurious. Slanted toward a particular view? Tendentious. The same argument may deserve more than one of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "specious",
+       "met": false
+      },
+      {
+       "word": "spurious",
+       "met": true
+      },
+      {
+       "word": "tendentious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Reasoning that looks valid but is unsound?",
+        "answer": "Specious or spurious"
+       },
+       {
+        "question": "False, fake or unsound?",
+        "answer": "Spurious"
+       },
+       {
+        "question": "Slanted toward a particular view?",
+        "answer": "Tendentious"
+       }
+      ],
+      "rest": "The same argument may deserve more than one of these descriptions."
+     }
+    }
+   ],
    "number": 20,
    "previous": "ce8b27b2",
    "next": "4b4bea07",
@@ -789,7 +1533,43 @@
     }
    ],
    "explanation": "Willful means determined to follow one’s own wishes, even against advice or opposition. Pip still sees Estella’s pride and stubborn independence, yet he now treats them as inseparable from her beauty. The brief correction, or I thought so, opens a gap between his feeling then and his judgment as narrator. Willful has not become a compliment by itself; attraction has changed the weight he gives it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/willful+headstrong+perverse",
+     "gloss": "insisting on your own way, resisting guidance or being contrary",
+     "parting": "All three words can describe the same stubborn refusal, but each emphasizes something different. The speaker’s judgment matters to the choice. Willful and headstrong both describe people determined to have their own way, often disregarding advice: willful emphasizes following one’s own wishes, while headstrong highlights resistance to guidance. Perverse emphasizes going against what seems reasonable or expected, sometimes simply to be contrary. Said of an act, willful can instead mean deliberate, especially in willful damage or willful neglect.",
+     "test": "Stubbornly determined to have your own way? Willful or headstrong. Going against what seems reasonable or expected? Perverse. When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "willful",
+       "met": true
+      },
+      {
+       "word": "headstrong",
+       "met": false
+      },
+      {
+       "word": "perverse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stubbornly determined to have your own way?",
+        "answer": "Willful or headstrong"
+       },
+       {
+        "question": "Going against what seems reasonable or expected?",
+        "answer": "Perverse"
+       }
+      ],
+      "rest": "When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate."
+     }
+    }
+   ],
    "number": 21,
    "previous": "0740f680",
    "next": "83486583",
@@ -835,7 +1615,78 @@
     }
    ],
    "explanation": "To drawl is to speak slowly with lengthened vowel sounds, and the stretched, affected “Don’t know yah” gives the imitation its recognizable voice. To smirk is to smile in a smug, self-satisfied way. Trabb’s boy does it extravagantly, with his collar pulled up, his side-hair twined and an arm akimbo, hand on hip and elbow out, so that Pip’s new dignity becomes a public performance. The huge account of the injury is the older Pip laughing at how accurately the mimicry found his vanity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/drawl+lilt+twang",
+     "gloss": "drawn-out vowels, rhythmic rise and fall, or a distinctive, often nasal tone or accent",
+     "parting": "Drawl, lilt and twang describe different features of speech or voice that can occur together, and a single accent can have all three. A drawl is slow speech with drawn-out vowels. A lilt is a light rise and fall or swinging rhythm in speech or song, often heard as pleasant. A twang is a distinctive accent or vocal sound, often sharp and nasal. All three may suggest a region, but they can also describe an individual voice without identifying where the speaker comes from.",
+     "test": "Slow speech with stretched vowels? Drawl. A light, musical rise and fall? Lilt. A sharp, nasal edge to someone’s accent? Twang. One voice may have several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "drawl",
+       "met": true
+      },
+      {
+       "word": "lilt",
+       "met": false
+      },
+      {
+       "word": "twang",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow speech with stretched vowels?",
+        "answer": "Drawl"
+       },
+       {
+        "question": "A light, musical rise and fall?",
+        "answer": "Lilt"
+       },
+       {
+        "question": "A sharp, nasal edge to someone’s accent?",
+        "answer": "Twang"
+       }
+      ],
+      "rest": "One voice may have several of these qualities."
+     }
+    },
+    {
+     "id": "faces-and-looks/k/smirk+simper+leer",
+     "gloss": "a smug smile, and an unpleasant or lewd look",
+     "parting": "Smirk and leer describe facial expressions disapprovingly, and the same expression can fit both. A smirk is a smile that seems smug, self-satisfied or knowingly amused. A leer is an unpleasant look or smile, often suggesting sexual interest or malicious amusement. Smirk focuses on the self-satisfaction; leer brings out the unpleasant suggestion in the look. Someone can smirk privately or share a knowing leer with a companion.",
+     "test": "A smile that seems smug or self-satisfied? Smirk. An unpleasant look or smile suggesting lust or malice? Leer. A knowing smile may be described by either, depending on what the observer reads into it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "smirk",
+       "met": true
+      },
+      {
+       "word": "leer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that seems smug or self-satisfied?",
+        "answer": "Smirk"
+       },
+       {
+        "question": "An unpleasant look or smile suggesting lust or malice?",
+        "answer": "Leer"
+       }
+      ],
+      "rest": "A knowing smile may be described by either, depending on what the observer reads into it."
+     }
+    }
+   ],
    "number": 22,
    "previous": "4b4bea07",
    "next": "bf1e4fb5",
@@ -872,7 +1723,55 @@
     }
    ],
    "explanation": "Brazen can mean made of brass or boldly shameless. The description moves between those senses, treating the queen’s shameless conduct in the play, where she marries her dead husband’s brother in haste, as a cue for the conspicuous metal in her costume. Her diadem is her crown; the broad brass band linking it to her chin looks like a bandage for a “gorgeous toothache.” The audience’s kettle-drum comparison finishes the collapse from royal grandeur into noisy household absurdity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/brazen+shameless+barefaced",
+     "gloss": "bold where some shame might be expected, showing no shame, unembarrassed or making no attempt to hide something improper",
+     "parting": "Brazen, shameless, unabashed and barefaced all describe feeling or showing no shame or embarrassment. Brazen stresses obvious, shameless boldness. Shameless points to showing no shame where it might be expected, though it can also be teasing or affectionate, as in a shameless flirt. Barefaced highlights how openly and shamelessly something is done: a barefaced lie makes little attempt to disguise its falsehood. The same lie can be brazen, shameless and barefaced, shifting the focus from boldness to the lack of expected shame to undisguised conduct. Unabashed means unembarrassed or unapologetic and need not condemn: you can speak warmly of unabashed delight.",
+     "test": "Obviously bold and shameless? Brazen. Is the lack of expected shame itself the point? Shameless. Simply unembarrassed or unapologetic? Unabashed. Making no attempt to hide something shameful? Barefaced. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brazen",
+       "met": true
+      },
+      {
+       "word": "shameless",
+       "met": false
+      },
+      {
+       "word": "unabashed",
+       "met": false
+      },
+      {
+       "word": "barefaced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Obviously bold and shameless?",
+        "answer": "Brazen"
+       },
+       {
+        "question": "Is the lack of expected shame itself the point?",
+        "answer": "Shameless"
+       },
+       {
+        "question": "Simply unembarrassed or unapologetic?",
+        "answer": "Unabashed"
+       },
+       {
+        "question": "Making no attempt to hide something shameful?",
+        "answer": "Barefaced"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    }
+   ],
    "number": 23,
    "previous": "83486583",
    "next": "c8edbc28",
@@ -909,7 +1808,39 @@
     }
    ],
    "explanation": "Droll means amusing in an odd, distinctive way. Pip laughs at the performance but also partly admires its elocution, the practiced delivery of speech on stage. The rises and falls in Wopsle’s voice seem impressive precisely because nobody ordinarily speaks that way. Droll names the odd comedy of the whole performance, and the reasons Pip gives for admiring the elocution are exactly its faults, which shows how uncertain his taste still was.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/droll+witty",
+     "gloss": "oddly funny and cleverly funny",
+     "parting": "Droll and witty both describe something amusing, though each picks out a different quality and neither implies loud laughter. Droll can describe a person, an appearance, a remark or a situation. The amusement comes from something odd, quaint or unexpectedly out of place. Witty emphasizes inventive cleverness in words or ideas. A droll remark may be witty too, while a droll appearance need not involve skill with words.",
+     "test": "Funny because it is odd or quaint? Droll. Funny because it is clever? Witty. The same remark may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "droll",
+       "met": true
+      },
+      {
+       "word": "witty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Funny because it is odd or quaint?",
+        "answer": "Droll"
+       },
+       {
+        "question": "Funny because it is clever?",
+        "answer": "Witty"
+       }
+      ],
+      "rest": "The same remark may be both."
+     }
+    }
+   ],
    "number": 24,
    "previous": "bf1e4fb5",
    "next": "5a2c40b3",
@@ -946,7 +1877,47 @@
     }
    ],
    "explanation": "An insinuation is a suggestion made indirectly, especially one intended to damage someone’s reputation. Estella’s look is “grave and rallying,” serious and teasing at once. She places insinuations beside reports, separating the hint that encourages suspicion from the more definite claim. They beset Miss Havisham, or trouble her persistently, so the hints arrive as part of a continuing campaign. The accumulating actions make hatred sound like a consuming occupation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/innuendo+insinuation+intimation",
+     "gloss": "suggestive hinting, an unpleasant suggestion or an indication",
+     "parting": "Innuendo, insinuation and intimation can all involve hinting at something. The first two are close, and a remark hinting that a colleague pads his expenses can be called either an innuendo or an insinuation. Innuendo is indirect hinting, often sexual or damaging to someone’s reputation, whether in one remark or across a whole conversation, and it can be playful as well as cruel. An insinuation is an indirect suggestion, usually an unpleasant one about a person, often phrased to leave room for denial. Intimation is a formal word for a hint or indication, with nothing damaging or sexual built into it; it can also be a faint inward sense that something is so or is coming.",
+     "test": "Hinting that a colleague has claimed expenses dishonestly? Innuendo or insinuation. Which word emphasizes the sexual double meaning of a joke? Innuendo. A faint inward sense that trouble is coming? Intimation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "innuendo",
+       "met": false
+      },
+      {
+       "word": "insinuation",
+       "met": true
+      },
+      {
+       "word": "intimation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hinting that a colleague has claimed expenses dishonestly?",
+        "answer": "Innuendo or insinuation"
+       },
+       {
+        "question": "Which word emphasizes the sexual double meaning of a joke?",
+        "answer": "Innuendo"
+       },
+       {
+        "question": "A faint inward sense that trouble is coming?",
+        "answer": "Intimation"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "c8edbc28",
    "next": "b7e44242",
@@ -983,7 +1954,39 @@
     }
    ],
    "explanation": "Stationery, with an e, is writing equipment such as paper, pens and envelopes; stationary, with an a, means not moving. The plentiful supplies make Pip feel ready for business before he has dealt with any debt. Ordering a special dinner to prepare for the task adds to the comic mismatch between the appearance of financial discipline and continued extravagance. The equipment is useful, but Pip is enjoying what it represents.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "letters-and-documents/c/stationery+stationary",
+     "gloss": "writing materials and office supplies, or standing still",
+     "parting": "Stationery and stationary sound alike, and their spellings differ by just one letter. Their meanings are quite different: stationery names a thing and stationary describes a state. Stationery, with an e, is a noun: writing paper, envelopes and other office supplies. Stationary, with an a, is an adjective meaning not moving: a stationary car, a stationary bike.",
+     "test": "Paper and envelopes? *Stationery*. Standing still? *Stationary*. Stationery has the e of envelope and stationary has the a of standing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stationery",
+       "met": true
+      },
+      {
+       "word": "stationary",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Paper and envelopes?",
+        "answer": "Stationery"
+       },
+       {
+        "question": "Standing still?",
+        "answer": "Stationary"
+       }
+      ],
+      "rest": "Stationery has the e of envelope and stationary has the a of standing."
+     }
+    }
+   ],
    "number": 26,
    "previous": "5a2c40b3",
    "next": "738cbfb8",
@@ -1020,7 +2023,51 @@
     }
    ],
    "explanation": "Servile describes a manner that submits too eagerly to someone regarded as powerful or important. Pumblechook alternates between eating and making little gestures of deference, so his solemn mourning clothes do not produce solemn behavior. Obsequious also describes excessive eagerness to please, reinforcing the visible performance of subordination. The interruption between appetite and flattery makes his respect seem opportunistic rather than heartfelt.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/subservient+servile+submissive",
+     "gloss": "putting your judgment or purpose second to someone else’s, too eager to serve or please, and ready to yield",
+     "parting": "Said of a person’s manner, subservient and servile usually criticize excessive obedience or eagerness to please; submissive describes a readiness to yield without necessarily making that criticism. Subservient can emphasize putting one’s judgment or interests below another’s, and can describe an institution serving someone else’s purposes. Servile often makes the obedience sound degrading or fawning. Either word can describe the same fawning manner, however.",
+     "test": "Does the speaker criticize excessive obedience? Subservient or servile. Is someone’s judgment being treated as less important than another person’s? Subservient. Does the speaker emphasize a fawning eagerness to please? Servile. Simply emphasizing a readiness to yield? Submissive. Submissive can describe yielding without criticism, while subservient and servile usually suggest excessive obedience and often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "subservient",
+       "met": false
+      },
+      {
+       "word": "servile",
+       "met": true
+      },
+      {
+       "word": "submissive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the speaker criticize excessive obedience?",
+        "answer": "Subservient or servile"
+       },
+       {
+        "question": "Is someone’s judgment being treated as less important than another person’s?",
+        "answer": "Subservient"
+       },
+       {
+        "question": "Does the speaker emphasize a fawning eagerness to please?",
+        "answer": "Servile"
+       },
+       {
+        "question": "Simply emphasizing a readiness to yield?",
+        "answer": "Submissive"
+       }
+      ],
+      "rest": "Submissive can describe yielding without criticism, while subservient and servile usually suggest excessive obedience and often overlap."
+     }
+    }
+   ],
    "number": 27,
    "previous": "b7e44242",
    "next": "2aca410e",
@@ -1057,7 +2104,47 @@
     }
    ],
    "explanation": "In good earnest means really and sincerely. It reinforces did really, as though Pip wants to leave no doubt about his tears. His expectations, the promised fortune, have often fed hopes about his own importance. The modest phrase some good to somebody gives him a different measure of what the money is worth. Earnest marks the reality of his private emotion after an evening spent listening to his friend’s delight.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/earnest+wholehearted+heartfelt",
+     "gloss": "serious, unreserved and deeply felt",
+     "parting": "Earnest, wholehearted and heartfelt can all describe sincere feeling or commitment, though each highlights something different. Earnest emphasizes seriousness and conviction. Wholehearted points to having no reluctance and holding nothing back. Heartfelt stresses how deep the emotion runs. An apology can be all three: serious, unreserved and deeply felt. Describing a feeling this way does not mean approving of it; even dislike can be wholehearted.",
+     "test": "Serious and full of conviction? Earnest. Felt or done without reservation? Wholehearted. Deeply felt? Heartfelt. More than one may apply. Choose the word that brings out the quality you want to stress.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "earnest",
+       "met": true
+      },
+      {
+       "word": "wholehearted",
+       "met": false
+      },
+      {
+       "word": "heartfelt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and full of conviction?",
+        "answer": "Earnest"
+       },
+       {
+        "question": "Felt or done without reservation?",
+        "answer": "Wholehearted"
+       },
+       {
+        "question": "Deeply felt?",
+        "answer": "Heartfelt"
+       }
+      ],
+      "rest": "More than one may apply. Choose the word that brings out the quality you want to stress."
+     }
+    }
+   ],
    "number": 28,
    "previous": "738cbfb8",
    "next": "0fd094bd",
@@ -1094,7 +2181,55 @@
     }
    ],
    "explanation": "Advisedly means deliberately, after careful thought. Dreadfully fond could pass for an everyday exaggeration meaning very fond, so Pip repeats the word to show he chose it with care: there was something truly dreadful in Miss Havisham’s attachment. What follows justifies it. She hangs on Estella’s beauty, words and gestures, and mumbles her own trembling fingers, chewing at them softly, so that her love looks like hunger for the girl she has raised.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/advisedly+deliberately",
+     "gloss": "on purpose: after careful thought, not by accident, with care or effort, or in a way meant to be noticed",
+     "parting": "Deliberately is the plain word for acting on purpose, while advisedly, studiously and pointedly each say more about that purpose. Deliberately can also describe a slow, measured action. When the point is intention, advisedly adds prior thought, studiously adds careful effort and pointedly suggests that someone was meant to notice. Advisedly means after careful thought and can describe making a decision or choosing a word. People often say “I use the word advisedly” to stress that they chose a strong word with care. Studiously describes doing something with care or effort, as in avoiding someone or staying polite, and the effort often shows; a single remark can be studiously neutral. Pointedly describes an act or remark meant to be seen: it carries a message, often a rebuke, and may be aimed at someone it does not address.",
+     "test": "Acting after careful thought, as when someone takes care in choosing a strong word? *Advisedly*. The plain word for doing something on purpose? *Deliberately*. With careful attention or effort? *Studiously*. Meant to be noticed or make a point? *Pointedly*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "advisedly",
+       "met": true
+      },
+      {
+       "word": "deliberately",
+       "met": false
+      },
+      {
+       "word": "studiously",
+       "met": false
+      },
+      {
+       "word": "pointedly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting after careful thought, as when someone takes care in choosing a strong word?",
+        "answer": "Advisedly"
+       },
+       {
+        "question": "The plain word for doing something on purpose?",
+        "answer": "Deliberately"
+       },
+       {
+        "question": "With careful attention or effort?",
+        "answer": "Studiously"
+       },
+       {
+        "question": "Meant to be noticed or make a point?",
+        "answer": "Pointedly"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 29,
    "previous": "2aca410e",
    "next": "932f25de",
@@ -1131,7 +2266,39 @@
     }
    ],
    "explanation": "Retorted marks a sharp answer that pushes back against an accusation. Estella’s reply has that force even though she never raises her voice or abandons her graceful posture. She offers back everything she has received, then distinguishes those possessions from the capacity for love. Cannot do impossibilities makes the limit sound logical and absolute. The contrast shows how a retort can wound through controlled reasoning as well as through an angry tone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/c/retort+rejoinder",
+     "gloss": "a sharp or witty answer, or a reply to an earlier remark",
+     "parting": "Retort and rejoinder can both name the same comeback, though retort emphasizes the pushback while rejoinder stresses the reply’s place in an exchange. A retort answers back, typically sharply, wittily or angrily, though a witty one need not be an insult. A rejoinder is a reply to an earlier statement, often pointed but not necessarily hostile.",
+     "test": "Emphasizing a sharp or witty answer back? Retort. Naming a reply in more formal language, whether mild or pointed? Rejoinder. Both may describe the same comeback.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "retort",
+       "met": true
+      },
+      {
+       "word": "rejoinder",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a sharp or witty answer back?",
+        "answer": "Retort"
+       },
+       {
+        "question": "Naming a reply in more formal language, whether mild or pointed?",
+        "answer": "Rejoinder"
+       }
+      ],
+      "rest": "Both may describe the same comeback."
+     }
+    }
+   ],
    "number": 30,
    "previous": "0fd094bd",
    "next": "05e5fb51",
@@ -1168,7 +2335,55 @@
     }
    ],
    "explanation": "Repugnance is a strong dislike that makes someone recoil. Pip’s physical shrinking gives the feeling a visible form, while the comparison with a beast exposes how unwilling he is to recognize the man’s humanity. Abhorrence, a disgusted loathing, joins the dread. The intensity of these words tells us how violently the revelation has offended Pip’s idea of himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/aversion+antipathy+distaste",
+     "gloss": "dislike that makes you want to avoid something, deep-seated dislike, personal or disapproving dislike, and strong disgust",
+     "parting": "Aversion, antipathy, distaste and repugnance all name dislike, and someone may have an aversion or a distaste for crowds with little to choose between them. Each has its own coloring: a wish to avoid, deep hostility, disapproval or disgust. Aversion suggests turning away or wanting to avoid something. Antipathy often describes a deep-seated or instinctive hostility, particularly between people. Distaste can sound milder and may suggest disapproval, but it also applies to personal preferences without a moral judgment. Repugnance emphasizes strong repulsion or disgust.",
+     "test": "Dislike that makes someone want to avoid something? *Aversion*. A deep-seated dislike? *Aversion* or *antipathy*. A mild dislike, as for a food that does not appeal to you? *Distaste*. Strong repulsion or disgust? *Repugnance*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aversion",
+       "met": false
+      },
+      {
+       "word": "antipathy",
+       "met": false
+      },
+      {
+       "word": "distaste",
+       "met": false
+      },
+      {
+       "word": "repugnance",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dislike that makes someone want to avoid something?",
+        "answer": "Aversion"
+       },
+       {
+        "question": "A deep-seated dislike?",
+        "answer": "Aversion or antipathy"
+       },
+       {
+        "question": "A mild dislike, as for a food that does not appeal to you?",
+        "answer": "Distaste"
+       },
+       {
+        "question": "Strong repulsion or disgust?",
+        "answer": "Repugnance"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "932f25de",
    "next": "b9608fdc",
@@ -1205,7 +2420,47 @@
     }
    ],
    "explanation": "Larceny is the legal term for theft. Pip’s description promises to name a reliable quality, then supplies stealing as though it belonged on a list of professional skills. The earlier joke about damaged eyesight turns snooping into a long-practiced occupation. Larceny’s formal sound sharpens the dry ending by treating a serious fault as an established feature of the service.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/larceny+theft+robbery",
+     "gloss": "stealing goods (the traditional legal term), stealing (the everyday word), and taking property by force or the threat of force",
+     "parting": "Taking someone else’s property without permission and intending to keep it is theft in plain speech; larceny and robbery are narrower names, one a traditional legal term for stealing goods, the other for taking by force or threat. Theft is the plain word for stealing, and the general one. Larceny is the traditional legal name for theft of goods, still used in American criminal charges such as grand larceny and petty larceny, graded by the value taken, though many states now say theft. Robbery is theft by force or the threat of it, usually face to face: a mugging in the street, a bank raid at gunpoint.",
+     "test": "The traditional legal word for stealing goods? *Larceny*. Stealing, in everyday talk and many modern criminal codes? *Theft*. Stealing from someone by force or the threat of force, usually face to face? *Robbery* or *theft*. Grand larceny is still the name of a criminal charge in parts of the United States.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "larceny",
+       "met": true
+      },
+      {
+       "word": "theft",
+       "met": false
+      },
+      {
+       "word": "robbery",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The traditional legal word for stealing goods?",
+        "answer": "Larceny"
+       },
+       {
+        "question": "Stealing, in everyday talk and many modern criminal codes?",
+        "answer": "Theft"
+       },
+       {
+        "question": "Stealing from someone by force or the threat of force, usually face to face?",
+        "answer": "Robbery or theft"
+       }
+      ],
+      "rest": "Grand larceny is still the name of a criminal charge in parts of the United States."
+     }
+    }
+   ],
    "number": 32,
    "previous": "05e5fb51",
    "next": "00f4a605",
@@ -1242,7 +2497,51 @@
     }
    ],
    "explanation": "To give credence to a statement is to accept it as believable. Pip insists that he must defend Matthew and Herbert whether Miss Havisham believes him or not. “Designing” here means scheming for personal advantage, something he insists neither man does. The repeated “whether” clauses acknowledge resistance without surrendering the claim. Credence names the belief granted by a listener, which even sincere testimony cannot compel.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/c/credence+credulity+credibility",
+     "gloss": "belief in a claim or its apparent truth, excessive readiness to believe, and believability",
+     "parting": "Credence, credulity and credibility all have to do with belief. Giving credence to a claim means believing it or accepting it as true. Something that lends credence to the claim makes it easier to believe. Credulity is a tendency to believe too readily, so it criticizes the believer’s judgment. Credibility is the believability or trustworthiness of a claim, witness or institution. Credence and credibility overlap in phrases such as lend credence or credibility to an account, while credulity means being too quick to accept it.",
+     "test": "Believing a claim or accepting it as true? Credence. Believing too readily? Credulity. What can evidence lend to an account by making it more believable? Credence or credibility. The trustworthiness of a witness? Credibility. Lending credence and lending credibility can both mean making an account more believable.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "credence",
+       "met": true
+      },
+      {
+       "word": "credulity",
+       "met": false
+      },
+      {
+       "word": "credibility",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Believing a claim or accepting it as true?",
+        "answer": "Credence"
+       },
+       {
+        "question": "Believing too readily?",
+        "answer": "Credulity"
+       },
+       {
+        "question": "What can evidence lend to an account by making it more believable?",
+        "answer": "Credence or credibility"
+       },
+       {
+        "question": "The trustworthiness of a witness?",
+        "answer": "Credibility"
+       }
+      ],
+      "rest": "Lending credence and lending credibility can both mean making an account more believable."
+     }
+    }
+   ],
    "number": 33,
    "previous": "b9608fdc",
    "next": "04b49096",
@@ -1279,7 +2578,47 @@
     }
    ],
    "explanation": "Incredulous means unable to believe something. Estella meets Pip’s outpouring with incredulous wonder, as though love of this kind were a thing she has never encountered. The rhapsody, an outpouring of feeling, wells up like blood from an inward wound: Pip seems to suffer the speech more than compose it. Miss Havisham’s ghostlike figure answers him differently. Her pity and remorse recognize the hurt that leaves Estella bewildered.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/incredulous+disbelieving+unconvinced",
+     "gloss": "unwilling or unable to believe, not accepting as true or not persuaded",
+     "parting": "Incredulous, disbelieving and unconvinced can all describe someone who does not accept a claim, though someone who is unconvinced may still be making up their mind. Incredulous and disbelieving both mean not accepting something as true, and either can describe a person or an expression. Incredulous often suggests surprise or difficulty believing, while disbelieving need not carry that feeling. Unconvinced means not persuaded that something is true, right or satisfactory; it can leave the matter uncertain rather than reject it outright. The same response may fit all three, though unconvinced says less about how strong the doubt or disbelief is, or how it is shown.",
+     "test": "Which word emphasizes surprise at something you can hardly believe? Incredulous. Feeling or showing disbelief? Incredulous or disbelieving. Not persuaded that something is true or satisfactory? Unconvinced. Someone who is unconvinced may still be unsure or may disbelieve the claim. The same response may fit more than one word.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incredulous",
+       "met": true
+      },
+      {
+       "word": "disbelieving",
+       "met": false
+      },
+      {
+       "word": "unconvinced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes surprise at something you can hardly believe?",
+        "answer": "Incredulous"
+       },
+       {
+        "question": "Feeling or showing disbelief?",
+        "answer": "Incredulous or disbelieving"
+       },
+       {
+        "question": "Not persuaded that something is true or satisfactory?",
+        "answer": "Unconvinced"
+       }
+      ],
+      "rest": "Someone who is unconvinced may still be unsure or may disbelieve the claim. The same response may fit more than one word."
+     }
+    }
+   ],
    "number": 34,
    "previous": "00f4a605",
    "next": "f60e34e9",
@@ -1316,7 +2655,47 @@
     }
    ],
    "explanation": "Despotic describes power exercised without regard for other people’s wishes or needs. The bed behaves like such a ruler, claiming the fireplace and doorway while squeezing the smaller furniture. “Divinely Righteous” echoes the divine right of kings, the claim that royal authority comes from God. The bed seems to need no one else’s permission to occupy the room: an uncomfortable piece of furniture becomes a petty monarch.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "leadership-and-tyranny/k/despotic+tyrannical+autocratic",
+     "gloss": "arbitrary domination, oppressive rule and concentrated control",
+     "parting": "Despotic, tyrannical and autocratic all describe ways of using power over others, though each points to something different. Despotic stresses absolute, arbitrary control governed by the holder’s will. Tyrannical condemns cruel or unjust oppression, and a majority as well as a single person can act tyrannically. Autocratic focuses on keeping decisions in one person’s hands, with little room for others to share control. The words overlap. People may see an autocratic leader as efficient, benevolent or harsh, whereas calling the use of power tyrannical directly condemns it.",
+     "test": "Is absolute, arbitrary control what stands out? Despotic. Is the cruelty or injustice of the way power is used what stands out? Tyrannical. Decisions kept in one person’s hands? Autocratic. These descriptions can overlap; autocratic does not itself imply cruelty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "despotic",
+       "met": true
+      },
+      {
+       "word": "tyrannical",
+       "met": false
+      },
+      {
+       "word": "autocratic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is absolute, arbitrary control what stands out?",
+        "answer": "Despotic"
+       },
+       {
+        "question": "Is the cruelty or injustice of the way power is used what stands out?",
+        "answer": "Tyrannical"
+       },
+       {
+        "question": "Decisions kept in one person’s hands?",
+        "answer": "Autocratic"
+       }
+      ],
+      "rest": "These descriptions can overlap; autocratic does not itself imply cruelty."
+     }
+    }
+   ],
    "number": 35,
    "previous": "04b49096",
    "next": "fb884705",
@@ -1390,7 +2769,39 @@
     }
    ],
    "explanation": "To bemoan is to express sorrow or complaint about something unfortunate. Pip measures the value of a possible repair against a hundred years of lamenting what happened. Even a scrap of undoing outweighs an enormous duration of regret.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "complaint/k/lament+bemoan+bewail",
+     "gloss": "expressing grief or regret, or voicing sorrow or discontent, often with a note of complaint",
+     "parting": "Lament and bemoan can both express grief, regret or dissatisfaction: people can lament or bemoan a death, a lost opportunity or the decline of manners. Lament readily suggests mourning. Bemoan can sound mournful too, with a more noticeable note of complaint. That is a difference of emphasis, not a division between deep grief and shallow complaint. Neither word shows how sincere the feeling is.",
+     "test": "Expressing grief or regret over a loss? Lament or bemoan. Which verb tends to give regret a more mournfully complaining tone? Bemoan. Both words can fit the same loss, and bemoan need not mean shallower or less sincere feeling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lament",
+       "met": false
+      },
+      {
+       "word": "bemoan",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Expressing grief or regret over a loss?",
+        "answer": "Lament or bemoan"
+       },
+       {
+        "question": "Which verb tends to give regret a more mournfully complaining tone?",
+        "answer": "Bemoan"
+       }
+      ],
+      "rest": "Both words can fit the same loss, and bemoan need not mean shallower or less sincere feeling."
+     }
+    }
+   ],
    "number": 37,
    "previous": "fb884705",
    "next": "c076ffb5",
@@ -1427,7 +2838,55 @@
     }
    ],
    "explanation": "Repugnance is revulsion strong enough to make someone recoil, but Pip now describes it melting away. The qualities he finally sees are enduring affection and generosity, despite the visible marks of imprisonment. His comparison with his own treatment of Joe reverses the standard by which he had judged Magwitch. The change lies in Pip’s perception: the hunted, shackled man is still before him, but Pip now recognizes his goodness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/aversion+antipathy+distaste",
+     "gloss": "dislike that makes you want to avoid something, deep-seated dislike, personal or disapproving dislike, and strong disgust",
+     "parting": "Aversion, antipathy, distaste and repugnance all name dislike, and someone may have an aversion or a distaste for crowds with little to choose between them. Each has its own coloring: a wish to avoid, deep hostility, disapproval or disgust. Aversion suggests turning away or wanting to avoid something. Antipathy often describes a deep-seated or instinctive hostility, particularly between people. Distaste can sound milder and may suggest disapproval, but it also applies to personal preferences without a moral judgment. Repugnance emphasizes strong repulsion or disgust.",
+     "test": "Dislike that makes someone want to avoid something? *Aversion*. A deep-seated dislike? *Aversion* or *antipathy*. A mild dislike, as for a food that does not appeal to you? *Distaste*. Strong repulsion or disgust? *Repugnance*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aversion",
+       "met": false
+      },
+      {
+       "word": "antipathy",
+       "met": false
+      },
+      {
+       "word": "distaste",
+       "met": false
+      },
+      {
+       "word": "repugnance",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dislike that makes someone want to avoid something?",
+        "answer": "Aversion"
+       },
+       {
+        "question": "A deep-seated dislike?",
+        "answer": "Aversion or antipathy"
+       },
+       {
+        "question": "A mild dislike, as for a food that does not appeal to you?",
+        "answer": "Distaste"
+       },
+       {
+        "question": "Strong repulsion or disgust?",
+        "answer": "Repugnance"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 38,
    "previous": "db998908",
    "next": "8bd2bc75",
@@ -1464,7 +2923,55 @@
     }
    ],
    "explanation": "A feint is a pretended move meant to mislead, like a boxer’s false punch. Wemmick wants his wedding to look unplanned, so he takes the ring out of his own waistcoat pocket and greets it with surprise. The little pew-opener, a church attendant who showed people to their seats, makes a feint of being the bride’s bosom friend, her closest companion. Dickens borrows a word for deceptive maneuvers for this harmless make-believe, and it suits a ceremony staged as a series of happy accidents.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/stratagem+ruse+subterfuge",
+     "gloss": "cunning plans, deceptive tricks, deceit used to achieve an aim and pretended moves",
+     "parting": "Stratagem, ruse, subterfuge and feint can all be used to gain an advantage through cunning or deceit. A stratagem emphasizes the clever plan, a ruse the trick, subterfuge the use of deceit to achieve an aim and a feint the deceptive move. A stratagem is a cunning plan to gain an advantage, often by outwitting someone; the word comes from war and sounds a little grand, whether used in business, politics or a game. A ruse is a trick or pretense meant to deceive, often simple and sometimes harmless: a ruse to get him out of the house. Subterfuge is deceit used to achieve an aim, often by hiding what you are doing or getting around a rule, and it can name either the practice or a single trick: by subterfuge. A feint is a pretended move meant to draw a response, as in boxing, fencing or battle, often while the real blow comes from elsewhere.",
+     "test": "A cunning plan to gain an advantage? Stratagem. A roundabout drive planned to mislead someone about where a house stands? Stratagem, ruse or subterfuge. Deceit used to hide something or get around an obstacle? Subterfuge. A pretended move to draw a response? Feint. A pretended retreat could be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stratagem",
+       "met": false
+      },
+      {
+       "word": "ruse",
+       "met": false
+      },
+      {
+       "word": "subterfuge",
+       "met": false
+      },
+      {
+       "word": "feint",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A cunning plan to gain an advantage?",
+        "answer": "Stratagem"
+       },
+       {
+        "question": "A roundabout drive planned to mislead someone about where a house stands?",
+        "answer": "Stratagem, ruse or subterfuge"
+       },
+       {
+        "question": "Deceit used to hide something or get around an obstacle?",
+        "answer": "Subterfuge"
+       },
+       {
+        "question": "A pretended move to draw a response?",
+        "answer": "Feint"
+       }
+      ],
+      "rest": "A pretended retreat could be all four."
+     }
+    }
+   ],
    "number": 39,
    "previous": "c076ffb5",
    "next": "76abc494",
@@ -1501,7 +3008,47 @@
     }
    ],
    "explanation": "Relish is keen enjoyment. Joe savors his news: he repeats the legal turn of “the said Matthew” with obvious pleasure, and insists that the four thousand pounds are cool. His coddleshell is his version of codicil, an addition to a will. A cool four thousand simply stresses that the sum is a full and impressive one, and Pip, telling the story years later, pretends to wonder where Joe got the money’s temperature. Joe’s manifest relish, plain for anyone to see, is as much for the grand phrases as for the money.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/unction+gusto+relish",
+     "gloss": "hearty enjoyment or vigor, keen pleasure, and lively enthusiasm",
+     "parting": "You can eat the same meal with gusto, with relish or with zest, depending on whether you want to bring out hearty energy, keen pleasure or lively enthusiasm. Gusto is hearty energy in doing something: eating, singing, telling a story. Relish is keen pleasure, often savored. People can take that pleasure in something others find grim, as when bad news is told with relish. Zest is an eager, lively appetite, whether for one task or for life itself: a zest for life.",
+     "test": "Singing with hearty enthusiasm and energy? *Gusto* or *zest*. Keen pleasure, savored? *Relish*. An eager appetite for something, extending to life itself? *Zest*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gusto",
+       "met": false
+      },
+      {
+       "word": "relish",
+       "met": true
+      },
+      {
+       "word": "zest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Singing with hearty enthusiasm and energy?",
+        "answer": "Gusto or zest"
+       },
+       {
+        "question": "Keen pleasure, savored?",
+        "answer": "Relish"
+       },
+       {
+        "question": "An eager appetite for something, extending to life itself?",
+        "answer": "Zest"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 40,
    "previous": "8bd2bc75",
    "next": "d79b6c1f",
@@ -1538,7 +3085,39 @@
     }
    ],
    "explanation": "Assiduity, the noun from assiduous, is sustained, attentive effort. The inn’s staff devoted that effort to winning Pip’s approval while he appeared wealthy, then became cool when his prospects changed. Warm and cool make hospitality feel almost measurable as temperature. The inn’s name stands for the people running it, so the Boar seems to possess one calculating attitude. Assiduity usually praises steady attention; this attention was aimed at Pip’s prospects, and it lasted only as long as they did.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/assiduous+sedulous+painstaking",
+     "gloss": "persistent effort or great care with details",
+     "parting": "Assiduous and painstaking both describe careful effort. Assiduous often highlights how someone keeps attending to the work; painstaking highlights how much care and trouble someone takes over details. Assiduous research and painstaking research can describe the same work. Both words can describe people as well as tasks.",
+     "test": "Keeping at the task foremost? Assiduous. Taking great care and going to some trouble to get the details right? Painstaking. Either can praise the same worker or research.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "assiduous",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keeping at the task foremost?",
+        "answer": "Assiduous"
+       },
+       {
+        "question": "Taking great care and going to some trouble to get the details right?",
+        "answer": "Painstaking"
+       }
+      ],
+      "rest": "Either can praise the same worker or research."
+     }
+    }
+   ],
    "number": 41,
    "previous": "76abc494",
    "next": "bcc600b5",
@@ -1575,7 +3154,47 @@
     }
    ],
    "explanation": "Frugally means using money and resources carefully, without unnecessary expense. Pip places it beside living happily, making restraint compatible with the contentment his earlier spending failed to bring. The repeated and gives work, repayment and friendship a steady rhythm rather than a dramatic flourish. Frugality is part of this quieter measure of success.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/frugal+stingy+parsimonious",
+     "gloss": "careful economy, an everyday word for giving or spending too little and a formal word for much the same thing",
+     "parting": "Frugal, stingy and parsimonious can all describe a person or an organization, and all three are about how sparingly someone spends or gives money or other resources. Frugal describes using money or other resources carefully and sparingly, often conveying approval of living simply. Stingy criticizes giving or spending too little; it can concern money, time or affection. Parsimonious makes a similar criticism in more formal language. The same small allowance might seem frugal to the person paying and stingy or parsimonious to the recipient; the choice conveys a judgment about that restraint.",
+     "test": "Careful use of resources, often viewed approvingly? Frugal. Everyday criticism of someone for giving or spending too little? Stingy. Formal criticism of spending or giving too little? Parsimonious. The same restraint can seem frugal to one person and stingy or parsimonious to another, whether they are describing a person or an organization.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "frugal",
+       "met": true
+      },
+      {
+       "word": "stingy",
+       "met": false
+      },
+      {
+       "word": "parsimonious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful use of resources, often viewed approvingly?",
+        "answer": "Frugal"
+       },
+       {
+        "question": "Everyday criticism of someone for giving or spending too little?",
+        "answer": "Stingy"
+       },
+       {
+        "question": "Formal criticism of spending or giving too little?",
+        "answer": "Parsimonious"
+       }
+      ],
+      "rest": "The same restraint can seem frugal to one person and stingy or parsimonious to another, whether they are describing a person or an organization."
+     }
+    }
+   ],
    "number": 42,
    "previous": "d79b6c1f",
    "next": "568fd3c0",
@@ -1612,7 +3231,47 @@
     }
    ],
    "explanation": "Eloquence is the power to express something movingly or persuasively. It can belong to a gesture as well as to speech. Biddy brings her child’s hand to her lips and then takes Pip’s hand, letting the touch of her wedding ring suggest the companionship she wishes for him. The gesture has meaning because of its particular details. Calling it eloquence recognizes how much can be said without another argument.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/rhetoric+oratory+eloquence",
+     "gloss": "persuasive language, public speaking and expressive power",
+     "parting": "Rhetoric, oratory and eloquence overlap when it comes to effective expression. Rhetoric is persuasive language or the art of it, though the word can also criticize impressive language as empty or insincere. Oratory is public speaking and the skill involved, especially in formal speeches. Eloquence praises how fluently, movingly or persuasively someone communicates. Writing, a gesture or even a silence can show eloquence as well as speech. One address can display all three.",
+     "test": "Persuasive language or its techniques, perhaps criticized as empty? Rhetoric. Public speaking or skill in it? Oratory. The power to move or persuade someone through expression? Eloquence. A speech may display all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rhetoric",
+       "met": false
+      },
+      {
+       "word": "oratory",
+       "met": false
+      },
+      {
+       "word": "eloquence",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Persuasive language or its techniques, perhaps criticized as empty?",
+        "answer": "Rhetoric"
+       },
+       {
+        "question": "Public speaking or skill in it?",
+        "answer": "Oratory"
+       },
+       {
+        "question": "The power to move or persuade someone through expression?",
+        "answer": "Eloquence"
+       }
+      ],
+      "rest": "A speech may display all three."
+     }
+    }
+   ],
    "number": 43,
    "previous": "bcc600b5",
    "next": "99e99537",
@@ -1649,7 +3308,47 @@
     }
    ],
    "explanation": "Tranquil means calm and undisturbed. Pip’s last sentence looks back to the morning long ago when he first left the forge for London and the mists rose to show him the world. Now the evening mists are rising in the same way, and the light they leave is broad and tranquil. Morning and evening set a boy’s eager hopes beside the quieter hope of a man who knows what a parting costs. He gives that hope as what the light showed him, not as a promise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/tranquil+peaceful+still",
+     "gloss": "calm and restful, undisturbed or free from conflict, and motionless or quiet",
+     "parting": "Tranquil, peaceful and still can all suggest quiet. Tranquil and peaceful can both suggest undisturbed calm, while peaceful can also suggest freedom from conflict and still points to the absence of movement or sound. Tranquil and peaceful often describe the same scene: a tranquil or peaceful garden. Tranquil describes calm that nothing disturbs, and it suits places and moods alike: a tranquil lake, a tranquil evening. Peaceful means free from conflict, noise or worry. A peaceful death suggests a quiet end. Of these three words, only peaceful can specifically mean nonviolent, as in a peaceful protest. Still primarily describes a physical lack of movement or sound, as when someone stands still or a house is still. Its use for a mood grows out of that physical meaning.",
+     "test": "A quiet place or mood that nothing disturbs? *Tranquil* or *peaceful*. A protest held without violence? *Peaceful*. Without movement or sound? *Still*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tranquil",
+       "met": true
+      },
+      {
+       "word": "peaceful",
+       "met": false
+      },
+      {
+       "word": "still",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A quiet place or mood that nothing disturbs?",
+        "answer": "Tranquil or peaceful"
+       },
+       {
+        "question": "A protest held without violence?",
+        "answer": "Peaceful"
+       },
+       {
+        "question": "Without movement or sound?",
+        "answer": "Still"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 44,
    "previous": "568fd3c0",
    "next": null,

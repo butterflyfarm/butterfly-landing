@@ -48,7 +48,43 @@
     }
    ],
    "explanation": "Spiteful describes a wish to hurt or annoy that shows itself in petty ways, and the narrator presents it as a trait to be proud of, the way another man might give his name and trade. The joke is in the reasoning: he will not see a doctor “from spite,” though he knows he can injure only himself, and “let it get worse!” sounds like a child folding his arms. The little aside about being superstitious, in a man too educated to be, shows the same habit of arguing against himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/vindictive+vengeful+spiteful",
+     "gloss": "retaliating or hurting deliberately, wanting revenge, and wishing to harm or annoy",
+     "parting": "Vindictive, vengeful and spiteful all describe wanting to hurt someone or get back at them, though they differ in how strongly they suggest revenge. Vindictive can mean seeking revenge, with a critical emphasis on retaliation or a grudge, and it can also describe deliberate hurtfulness; the retaliation need not go further than the original wrong. Vengeful describes wanting to pay someone back for a real or imagined wrong. Spiteful describes a wish to hurt or annoy, often from petty ill will, though the harm need not be small. A retaliatory remark may be vindictive, vengeful and spiteful.",
+     "test": "Seeking revenge? Vengeful or vindictive. Deliberately trying to hurt someone out of ill will? Vindictive or spiteful. A retaliatory remark can be all three; vindictive is critical and can mean either seeking revenge or being deliberately hurtful.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vindictive",
+       "met": false
+      },
+      {
+       "word": "vengeful",
+       "met": false
+      },
+      {
+       "word": "spiteful",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeking revenge?",
+        "answer": "Vengeful or vindictive"
+       },
+       {
+        "question": "Deliberately trying to hurt someone out of ill will?",
+        "answer": "Vindictive or spiteful"
+       }
+      ],
+      "rest": "A retaliatory remark can be all three; vindictive is critical and can mean either seeking revenge or being deliberately hurtful."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "eec6c673",
@@ -131,7 +167,94 @@
     }
    ],
    "explanation": "An embittered man has had experiences that left him full of resentment. Even at the height of his “spleen,” or anger, the clerk knows with shame that he cannot claim even that much excuse. He is amusing himself. A doll and a cup of sweet tea might appease him, or calm him down. What might keep him awake for months afterward is the shame of having been genuinely touched.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/jaundiced+cynical+embittered",
+     "gloss": "resentful judgment, distrust of motives and bitterness from experience",
+     "parting": "Jaundiced, cynical and embittered can all describe a soured outlook, and a jaundiced or a cynical view of politics may come to much the same thing. Where the sourness comes from is what sets them apart: resentment coloring the view, distrust of motives or bitterness left by experience. Jaundiced suggests a view colored by resentment, envy or disappointment, as in a jaundiced view of reform. Cynical suggests distrust of people’s professed motives and a belief that self-interest lies behind them; it need not arise from personal hurt. Embittered draws attention to bitterness produced by experience, such as rejection, defeat or unfair treatment.",
+     "test": "A view colored by resentment or envy? *Jaundiced*. Distrust of sincerity or motives? *Cynical*. Bitterness left by experience? *Embittered*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jaundiced",
+       "met": false
+      },
+      {
+       "word": "cynical",
+       "met": false
+      },
+      {
+       "word": "embittered",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A view colored by resentment or envy?",
+        "answer": "Jaundiced"
+       },
+       {
+        "question": "Distrust of sincerity or motives?",
+        "answer": "Cynical"
+       },
+       {
+        "question": "Bitterness left by experience?",
+        "answer": "Embittered"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "scolding-and-reassurance/k/mollify+placate+appease",
+     "gloss": "softening anger or hurt, quieting hostility, pacifying someone or satisfying a need, and easing a feeling or appetite",
+     "parting": "Mollify, placate and appease can all describe calming an angry person, while assuage usually describes easing the anger itself. An apology could mollify, placate or appease someone who is angry. With assuage, people usually name the feeling the apology eases. Mollify is about softening: it suits hurt feelings as well as anger, and the relief can be partial or complete. To placate someone is to calm their anger. Words, gestures and concessions can all do that. Appease leans toward giving people what they demand, which is why it can sound like giving in; it can also satisfy a need, as in appease hunger. People usually speak of assuaging a feeling or an appetite rather than a person: assuage grief, fears or thirst.",
+     "test": "Which word pictures someone’s anger or hurt feelings softening? *Mollify*. Making someone less angry or hostile? *Mollify*, *placate* or *appease*. Calming someone, with the emphasis on meeting a demand? *Appease*. Satisfying hunger or thirst? *Appease* or *assuage*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mollify",
+       "met": false
+      },
+      {
+       "word": "placate",
+       "met": false
+      },
+      {
+       "word": "appease",
+       "met": true
+      },
+      {
+       "word": "assuage",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word pictures someone’s anger or hurt feelings softening?",
+        "answer": "Mollify"
+       },
+       {
+        "question": "Making someone less angry or hostile?",
+        "answer": "Mollify, placate or appease"
+       },
+       {
+        "question": "Calming someone, with the emphasis on meeting a demand?",
+        "answer": "Appease"
+       },
+       {
+        "question": "Satisfying hunger or thirst?",
+        "answer": "Appease or assuage"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 3,
    "previous": "eec6c673",
    "next": "e9526d8a",
@@ -168,7 +291,47 @@
     }
    ],
    "explanation": "Venerable suggests the deep respect that old age can command. Having just called everyone over forty a fool or worse, the narrator piles “silver-haired” and “reverend” on top of “venerable.” His claim to the right to insult these men is that he intends to join them. He adds twenty years to his own life in two shouts and has to stop for breath.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/venerable+elderly+aged",
+     "gloss": "deeply respected, old in ordinary use or old in formal use",
+     "parting": "Venerable, elderly and aged can describe the same older person. Venerable emphasizes respect, often associated with age, wisdom or long history. Elderly describes someone old or aging; aged, pronounced with two syllables, means old and is more formal. Elderly can sound gentler than old, but politeness depends on context and neither elderly nor aged necessarily means someone is frail. With one syllable, aged can simply state an age, as in aged forty.",
+     "test": "Emphasizing respect, often associated with age? Venerable. Describing advanced age in ordinary use? Elderly. Describing advanced age more formally? Aged. The same person can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venerable",
+       "met": true
+      },
+      {
+       "word": "elderly",
+       "met": false
+      },
+      {
+       "word": "aged",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing respect, often associated with age?",
+        "answer": "Venerable"
+       },
+       {
+        "question": "Describing advanced age in ordinary use?",
+        "answer": "Elderly"
+       },
+       {
+        "question": "Describing advanced age more formally?",
+        "answer": "Aged"
+       }
+      ],
+      "rest": "The same person can fit all three."
+     }
+    }
+   ],
    "number": 4,
    "previous": "c9f39770",
    "next": "8fbb0bcb",
@@ -206,7 +369,55 @@
     }
    ],
    "explanation": "To be too conscious is to be too keenly aware of what goes on in and around you. Having called this an illness, the narrator almost gives a prescription. Half the usual amount of awareness in an educated man would do, or perhaps a quarter. By the time he has divided even towns into two kinds, we have some idea how busy his own mind must be.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/cognizant+aware+conscious",
+     "gloss": "the formal word for knowing about something, the plain word for knowing or noticing it, awareness or wakefulness or deliberate intent, or the capacity to perceive and feel",
+     "parting": "Cognizant, aware, conscious and sentient all have to do with perceiving or knowing, though sentient usually names a broader capacity. Cognizant, aware and conscious can all mean knowing or noticing something: cognizant of the risk, aware of the risk, conscious of the risk. Aware is the plain, general choice, whereas cognizant is more formal. Conscious can draw attention to what someone registers in the mind; it can also describe being awake, or a deliberate act, as in a conscious choice. Sentient chiefly describes the capacity to perceive and feel, as in sentient creatures; it can also mean knowing or noticing something.",
+     "test": "Knowing or noticing something, in a formal tone? Cognizant. Knowing about a risk? Aware, conscious or cognizant. A person awake or an act done on purpose? Conscious. Chiefly describing the capacity to perceive and feel? Sentient. Someone can be aware of the risk, conscious of the risk or, more formally, cognizant of the risk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cognizant",
+       "met": false
+      },
+      {
+       "word": "aware",
+       "met": false
+      },
+      {
+       "word": "conscious",
+       "met": true
+      },
+      {
+       "word": "sentient",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Knowing or noticing something, in a formal tone?",
+        "answer": "Cognizant"
+       },
+       {
+        "question": "Knowing about a risk?",
+        "answer": "Aware, conscious or cognizant"
+       },
+       {
+        "question": "A person awake or an act done on purpose?",
+        "answer": "Conscious"
+       },
+       {
+        "question": "Chiefly describing the capacity to perceive and feel?",
+        "answer": "Sentient"
+       }
+      ],
+      "rest": "Someone can be aware of the risk, conscious of the risk or, more formally, cognizant of the risk."
+     }
+    }
+   ],
    "number": 5,
    "previous": "e9526d8a",
    "next": "ec727bd0",
@@ -243,7 +454,51 @@
     }
    ],
    "explanation": "Ignominious means deeply humiliating. The mouse remembers the worst details of the insult and then improves on them, adding details “still more ignominious” each time. Safe in its hole, with nobody there to laugh at it, the mouse can make itself feel smaller than ever.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/k/shameful+disgraceful+ignominious",
+     "gloss": "causing or deserving shame, deserving strong disapproval, humiliating, and dishonorable",
+     "parting": "Shameful, disgraceful, ignominious and ignoble all describe something that harms honor or dignity, though they focus on different things. Shameful and disgraceful often condemn the same behavior. Shameful stresses the shame it causes or deserves, while disgraceful expresses strong disapproval even where there has been no public scandal. Ignominious emphasizes disgrace or humiliation, often suffered before others. Ignoble describes a motive or action as dishonorable or base. An act may fit all four descriptions, though an ignominious defeat can also humiliate someone who has done nothing wrong.",
+     "test": "Deserving shame or strong disapproval? Shameful or disgraceful. Emphasizing humiliation or disgrace? Ignominious. Dishonorable in motive or conduct? Ignoble. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shameful",
+       "met": false
+      },
+      {
+       "word": "disgraceful",
+       "met": false
+      },
+      {
+       "word": "ignominious",
+       "met": true
+      },
+      {
+       "word": "ignoble",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving shame or strong disapproval?",
+        "answer": "Shameful or disgraceful"
+       },
+       {
+        "question": "Emphasizing humiliation or disgrace?",
+        "answer": "Ignominious"
+       },
+       {
+        "question": "Dishonorable in motive or conduct?",
+        "answer": "Ignoble"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    }
+   ],
    "number": 6,
    "previous": "8fbb0bcb",
    "next": "e414a898",
@@ -280,7 +535,63 @@
     }
    ],
    "explanation": "To be reconciled to something is to have made peace with an unwelcome fact. The narrator admits twice that he lacks the strength to knock the wall down. That settles what he can do about the wall. He refuses to let it settle how he feels about it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/accept+acquiesce+submit",
+     "gloss": "receiving, acknowledging or agreeing to something, going along without protest, yielding, allowing, or bringing someone to make peace with something unwelcome",
+     "parting": "Accept, acquiesce, submit, countenance and be reconciled to can all concern a response to something proposed or imposed. Accept is the broad word: it can mean receiving something, acknowledging it or coming to terms with it. Acquiesce emphasizes going along without protest, while submit emphasizes yielding to authority, a demand or discipline. Countenance means regarding something as permissible or tolerable, and as a noun it can mean support. To reconcile someone to something is to help them make peace with it. Someone who is reconciled to a change has come to accept it. A ruling can be accepted, acquiesced in and submitted to without anyone approving of it.",
+     "test": "The broad choice for receiving, acknowledging or coming to terms with something? Accept. Going along without protest, more formally? Acquiesce. Is the emphasis on yielding to authority, a demand or discipline? Submit. Treating something as permissible or tolerable, more formally? Countenance. Bringing yourself or someone else to accept something unwelcome, in formal language? Reconcile.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accept",
+       "met": false
+      },
+      {
+       "word": "acquiesce",
+       "met": false
+      },
+      {
+       "word": "submit",
+       "met": false
+      },
+      {
+       "word": "countenance",
+       "met": false
+      },
+      {
+       "word": "reconcile",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad choice for receiving, acknowledging or coming to terms with something?",
+        "answer": "Accept"
+       },
+       {
+        "question": "Going along without protest, more formally?",
+        "answer": "Acquiesce"
+       },
+       {
+        "question": "Is the emphasis on yielding to authority, a demand or discipline?",
+        "answer": "Submit"
+       },
+       {
+        "question": "Treating something as permissible or tolerable, more formally?",
+        "answer": "Countenance"
+       },
+       {
+        "question": "Bringing yourself or someone else to accept something unwelcome, in formal language?",
+        "answer": "Reconcile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "ec727bd0",
    "next": "e222ac4b",
@@ -317,7 +628,39 @@
     }
    ],
    "explanation": "A flourish is a showy extra touch, like the loops added to a signature, and the narrator applies it to a groan: the sufferer adds trills, as a singer might, so that the household cannot fail to notice. That detail makes the passage funny and true. The moan has stopped being a report of pain and become a performance, and the performer knows the audience sees through it. The “voluptuous pleasure” of the last sentence, a rich and almost physical enjoyment, is the pleasure of being seen to be a nuisance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/flourish+wave",
+     "gloss": "a showy gesture or display, and movement to and fro",
+     "parting": "Both flourish and wave can describe moving something in the air, though flourish makes a show of it. To wave something is to move it to and fro, often as a signal. To flourish it is to move or display it with a noticeable, showy gesture. Waving a document describes the movement; flourishing the same document brings out the display, perhaps in triumph or defiance. A flourish can be a wave, and a wave can be showy: flourish puts that showiness into the description.",
+     "test": "A noticeable, showy gesture or display? Flourish. Movement to and fro, perhaps as a signal? Wave. Both may describe the same movement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flourish",
+       "met": true
+      },
+      {
+       "word": "wave",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A noticeable, showy gesture or display?",
+        "answer": "Flourish"
+       },
+       {
+        "question": "Movement to and fro, perhaps as a signal?",
+        "answer": "Wave"
+       }
+      ],
+      "rest": "Both may describe the same movement."
+     }
+    }
+   ],
    "number": 8,
    "previous": "e414a898",
    "next": "7e7705e8",
@@ -354,7 +697,55 @@
     }
    ],
    "explanation": "Babble is foolish or confused talk. The narrator calls himself a “harmless vexatious babbler,” someone who does no harm but annoys people by going on and on. Then he promotes babble to a vocation, a life’s work for intelligent people. The best part of the picture of pouring water through a sieve is “intentional.” He knows before he starts that he will catch nothing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/prattle+babble+gab+blather",
+     "gloss": "trivial chatter, foolish, excited or confused talk, informal talk, and empty rambling",
+     "parting": "Prattle, babble, gab and blather all describe talk, often critically, though with different emphases. Prattle treats what someone says as silly or trivial, sometimes with a childlike quality. Babble emphasizes a rapid flow that can be excited, foolish or confused. Gab is informal chatter; the gift of gab can praise fluency. Blather more firmly dismisses words as long-winded and lacking substance. Several can fit the same stream of speech, and context can make prattle or babble sound affectionate.",
+     "test": "Foolish chatter? Prattle or babble. A rapid, excited or confused flow of talk? Babble. An informal word for talk or chatter? Gab. Long-winded talk dismissed as empty? Blather.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prattle",
+       "met": false
+      },
+      {
+       "word": "babble",
+       "met": true
+      },
+      {
+       "word": "gab",
+       "met": false
+      },
+      {
+       "word": "blather",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Foolish chatter?",
+        "answer": "Prattle or babble"
+       },
+       {
+        "question": "A rapid, excited or confused flow of talk?",
+        "answer": "Babble"
+       },
+       {
+        "question": "An informal word for talk or chatter?",
+        "answer": "Gab"
+       },
+       {
+        "question": "Long-winded talk dismissed as empty?",
+        "answer": "Blather"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "e222ac4b",
    "next": "14ac4ea4",
@@ -391,7 +782,39 @@
     }
    ],
    "explanation": "To jest is to joke. A sluggard is a thoroughly lazy person, and the narrator can hear how funny it sounds to call laziness a career. He begs his readers to take him seriously. With a name for what he does, he could belong to a club and spend his working hours admiring himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/r/jest+joke",
+     "gloss": "a literary or old-fashioned word for a playful act or remark, or an everyday word for something said or done for fun",
+     "parting": "Jest and joke both name something said or done for fun, with jest as the older, literary word and joke as the everyday one. A jest does not have to be witty. Joke covers a funny story with a payoff, a prank and a running gag, and in everyday language it also means something too poor to take seriously: the inquiry was a joke.",
+     "test": "An older, literary word for something said or done in fun? *Jest*. The everyday word for a funny story, prank or remark? *Joke*. The familiar phrase “in jest” means “jokingly.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jest",
+       "met": true
+      },
+      {
+       "word": "joke",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An older, literary word for something said or done in fun?",
+        "answer": "Jest"
+       },
+       {
+        "question": "The everyday word for a funny story, prank or remark?",
+        "answer": "Joke"
+       }
+      ],
+      "rest": "The familiar phrase “in jest” means “jokingly.”"
+     }
+    }
+   ],
    "number": 10,
    "previous": "7e7705e8",
    "next": "673df53d",
@@ -428,7 +851,51 @@
     }
    ],
    "explanation": "Ignoble suggests something low or dishonorable in a person’s character. The narrator thinks he can see it in an imaginary man’s countenance, his face, then tries again. Now the man looks ready to turn back the clock and make fun of the whole enterprise. He plants his hands on his hips and proposes to throw out the calculations in the middle of all this prosperity. One such man might be a curiosity. The narrator is sure he could start a movement.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/k/shameful+disgraceful+ignominious",
+     "gloss": "causing or deserving shame, deserving strong disapproval, humiliating, and dishonorable",
+     "parting": "Shameful, disgraceful, ignominious and ignoble all describe something that harms honor or dignity, though they focus on different things. Shameful and disgraceful often condemn the same behavior. Shameful stresses the shame it causes or deserves, while disgraceful expresses strong disapproval even where there has been no public scandal. Ignominious emphasizes disgrace or humiliation, often suffered before others. Ignoble describes a motive or action as dishonorable or base. An act may fit all four descriptions, though an ignominious defeat can also humiliate someone who has done nothing wrong.",
+     "test": "Deserving shame or strong disapproval? Shameful or disgraceful. Emphasizing humiliation or disgrace? Ignominious. Dishonorable in motive or conduct? Ignoble. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shameful",
+       "met": false
+      },
+      {
+       "word": "disgraceful",
+       "met": false
+      },
+      {
+       "word": "ignominious",
+       "met": false
+      },
+      {
+       "word": "ignoble",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving shame or strong disapproval?",
+        "answer": "Shameful or disgraceful"
+       },
+       {
+        "question": "Emphasizing humiliation or disgrace?",
+        "answer": "Ignominious"
+       },
+       {
+        "question": "Dishonorable in motive or conduct?",
+        "answer": "Ignoble"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    }
+   ],
    "number": 11,
    "previous": "14ac4ea4",
    "next": "2b47df79",
@@ -465,7 +932,55 @@
     }
    ],
    "explanation": "A caprice is a passing whim for which there may be no apparent reason. It seems an unlikely candidate for the greatest human advantage. But the narrator says “one’s own” three times, giving a wild caprice exactly the same standing as a free choice. What matters to him is who gets to choose, whatever the choice costs.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/whim+caprice+fancy",
+     "gloss": "sudden wishes, unpredictable changes, likings that may pass and marked preferences",
+     "parting": "Whim, caprice, fancy and predilection all describe wishes or likings, running from the sudden to the settled, and a sudden wish can be a whim or a caprice. A whim is a sudden or arbitrary wish, whether or not it is acted on. Caprice can mean such a wish or a pattern of unpredictable changes, often viewed critically by those affected. A fancy is a liking that takes hold, sometimes lightly or temporarily, as in taking a fancy to someone. A predilection is a marked preference or leaning, as in a predilection for long novels. It often seems more settled than a passing fancy.",
+     "test": "A sudden or arbitrary wish? *Whim* or *caprice*. A tendency for wishes, moods or behavior to change without warning? *Caprice*. A liking that takes hold and may soon pass? *Fancy*. A marked preference or leaning? *Predilection*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whim",
+       "met": false
+      },
+      {
+       "word": "caprice",
+       "met": true
+      },
+      {
+       "word": "fancy",
+       "met": false
+      },
+      {
+       "word": "predilection",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden or arbitrary wish?",
+        "answer": "Whim or caprice"
+       },
+       {
+        "question": "A tendency for wishes, moods or behavior to change without warning?",
+        "answer": "Caprice"
+       },
+       {
+        "question": "A liking that takes hold and may soon pass?",
+        "answer": "Fancy"
+       },
+       {
+        "question": "A marked preference or leaning?",
+        "answer": "Predilection"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "673df53d",
    "next": "5c108ef6",
@@ -511,7 +1026,74 @@
     }
    ],
    "explanation": "To do something perverse is to go stubbornly against what seems reasonable. This man would do it on purpose even if science proved that he could only respond like a key someone else strikes. He would contrive chaos, working out a way to cause it if none came to hand. For all the trouble he takes, the only person he needs to convince is himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/willful+headstrong+perverse",
+     "gloss": "insisting on your own way, resisting guidance or being contrary",
+     "parting": "All three words can describe the same stubborn refusal, but each emphasizes something different. The speaker’s judgment matters to the choice. Willful and headstrong both describe people determined to have their own way, often disregarding advice: willful emphasizes following one’s own wishes, while headstrong highlights resistance to guidance. Perverse emphasizes going against what seems reasonable or expected, sometimes simply to be contrary. Said of an act, willful can instead mean deliberate, especially in willful damage or willful neglect.",
+     "test": "Stubbornly determined to have your own way? Willful or headstrong. Going against what seems reasonable or expected? Perverse. When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "willful",
+       "met": false
+      },
+      {
+       "word": "headstrong",
+       "met": false
+      },
+      {
+       "word": "perverse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stubbornly determined to have your own way?",
+        "answer": "Willful or headstrong"
+       },
+       {
+        "question": "Going against what seems reasonable or expected?",
+        "answer": "Perverse"
+       }
+      ],
+      "rest": "When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate."
+     }
+    },
+    {
+     "id": "originality/k/contrive+invent",
+     "gloss": "working out a clever way, and creating something new",
+     "parting": "Contrive and invent can both describe coming up with something, though they put the focus in different places. Contrive emphasizes the planning or ingenuity used to bring about a result, often despite a difficulty. Invent emphasizes creating something new, such as a device or method; it also means making up a story or excuse. A device may be both contrived and invented. Contrive does not require creating something original, while invent does not necessarily suggest a difficult problem.",
+     "test": "Drawing attention to the cleverness or planning someone uses to bring about a result? *Contrive*. Emphasizing a new creation, or a made-up story or excuse? *Invent*. Both can apply to the same device or plan.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contrive",
+       "met": true
+      },
+      {
+       "word": "invent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Drawing attention to the cleverness or planning someone uses to bring about a result?",
+        "answer": "Contrive"
+       },
+       {
+        "question": "Emphasizing a new creation, or a made-up story or excuse?",
+        "answer": "Invent"
+       }
+      ],
+      "rest": "Both can apply to the same device or plan."
+     }
+    }
+   ],
    "number": 13,
    "previous": "2b47df79",
    "next": "7771895e",
@@ -548,7 +1130,39 @@
     }
    ],
    "explanation": "Frivolous means lacking serious purpose. All the praise for good sense goes to the ants, who seem likely to stick to the same design forever. Yet the chess player makes being frivolous sound rather attractive. If the pleasure is in working out the next move, the end of the game is the end of the fun.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/flighty+frivolous",
+     "gloss": "shifting from one interest or plan to another, or lacking seriousness",
+     "parting": "Flighty and frivolous can both criticize a lack of seriousness, though they point to different faults. Flighty stresses changeability or unreliability: a flighty person may embrace a new plan or enthusiasm and soon drop it, or make a friend and soon lose interest. Frivolous emphasizes triviality or a lack of substance in a remark, pastime, complaint or way of spending money. The same person or idea can be both. Still, a frivolous life can be steady, and a flighty person may be earnest about each enthusiasm while it lasts.",
+     "test": "Quick to change interests or plans? *Flighty*. Lacking the seriousness or substance the situation calls for? *Frivolous*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flighty",
+       "met": false
+      },
+      {
+       "word": "frivolous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quick to change interests or plans?",
+        "answer": "Flighty"
+       },
+       {
+        "question": "Lacking the seriousness or substance the situation calls for?",
+        "answer": "Frivolous"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "5c108ef6",
    "next": "b4cc1c77",
@@ -585,7 +1199,47 @@
     }
    ],
    "explanation": "Insolence is the rude disrespect someone shows by acting as though you hardly count. The narrator gives a piece of arithmetic the manners of an insolent young man. A “pert coxcomb,” a cheeky show-off, stands with his hands on his hips blocking the way and spitting. The narrator himself becomes wonderfully polite as he asks us to give twice two makes five its due.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/rude+impolite+insolent",
+     "gloss": "a direct way to criticize bad manners, a milder or more formal way to criticize them, or arrogant disrespect",
+     "parting": "Rude, impolite and insolent all criticize bad manners, and a single reply can be all three. Rude is the more direct everyday criticism; impolite can put the same judgment more mildly or formally, without being limited to small lapses. Insolent adds arrogant disrespect, whereas bad manners alone do not show arrogance or an intention to insult.",
+     "test": "Direct, everyday criticism of bad manners? Rude. Milder or more formal disapproval of manners? Impolite. Arrogant disrespect? Insolent. Rude and impolite can both fit, with impolite often sounding more restrained.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rude",
+       "met": false
+      },
+      {
+       "word": "impolite",
+       "met": false
+      },
+      {
+       "word": "insolent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Direct, everyday criticism of bad manners?",
+        "answer": "Rude"
+       },
+       {
+        "question": "Milder or more formal disapproval of manners?",
+        "answer": "Impolite"
+       },
+       {
+        "question": "Arrogant disrespect?",
+        "answer": "Insolent"
+       }
+      ],
+      "rest": "Rude and impolite can both fit, with impolite often sounding more restrained."
+     }
+    }
+   ],
    "number": 15,
    "previous": "7771895e",
    "next": "46286cb3",
@@ -622,7 +1276,47 @@
     }
    ],
    "explanation": "An idle dream is one that may have no real grounds. The narrator is willing to grant that the laws of nature might rule out his palace altogether. Then he finds one place where he can be quite sure it exists, in his own wishes. Even that guarantee lasts only as long as he goes on wishing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/otiose+idle+superfluous",
+     "gloss": "lacking substance, unnecessary or uncalled for",
+     "parting": "Idle, superfluous and gratuitous can all criticize something as empty, unnecessary or unjustified. Idle talk, threats or fears lack useful purpose, serious intent or real grounds. Superfluous means more than is needed or wanted: superfluous words, a superfluous visit. Gratuitous means uncalled for or lacking justification: a gratuitous insult or gratuitous worry. Something gratuitous can still have a motive; the word questions whether it is warranted.",
+     "test": "Lacking serious intent, useful purpose or real grounds? *Idle*. More than is needed or wanted? *Superfluous*. Uncalled for or lacking justification? *Gratuitous*. A threat or remark may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "idle",
+       "met": true
+      },
+      {
+       "word": "superfluous",
+       "met": false
+      },
+      {
+       "word": "gratuitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking serious intent, useful purpose or real grounds?",
+        "answer": "Idle"
+       },
+       {
+        "question": "More than is needed or wanted?",
+        "answer": "Superfluous"
+       },
+       {
+        "question": "Uncalled for or lacking justification?",
+        "answer": "Gratuitous"
+       }
+      ],
+      "rest": "A threat or remark may fit more than one description."
+     }
+    }
+   ],
    "number": 16,
    "previous": "b4cc1c77",
    "next": "d0f397e8",
@@ -660,7 +1354,39 @@
     }
    ],
    "explanation": "To envy someone is to want an advantage that person enjoys. The “last drop of my bile” gives the feeling a bitter taste. The narrator would hate to trade places with the man he envies, and in the same breath he insists he will go on envying him. When he tries to name one thing he can do underground that makes his own life better, the sentence breaks off.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 17,
    "previous": "46286cb3",
    "next": "e259c410",
@@ -697,7 +1423,51 @@
     }
    ],
    "explanation": "Uneasiness is a feeling of worry or discomfort. “A certain uneasiness” sounds mild enough until the narrator tells us what he is about to try. He will be both the writer and the reader of this account, and even with an audience of one he fears the whole truth may frighten him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/disquiet+unease+anxiety+angst",
+     "gloss": "formal concern, troubled discomfort, focused or general worry, and deep dread or nagging worry",
+     "parting": "Disquiet, unease, anxiety and angst all describe an unsettled mind, though they differ in how formal they are and what they focus on. Disquiet is a formal word for troubled concern, whether personal or shared: public disquiet over a plan. Unease is a less formal word for a similar feeling of discomfort or concern that something is not right, often before its cause is clear. Anxiety is worry or apprehension, focused on an outcome or felt more generally. Angst often suggests deep dread or insecurity about life and meaning, though it can also concern a particular problem and be used lightly.",
+     "test": "A more formal word for worry that one person or a whole group feels? *Disquiet*. Worried discomfort about a change that seems wrong? *Disquiet*, *unease* or *anxiety*. Which word brings out deep insecurity about life and its meaning? *Angst*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disquiet",
+       "met": false
+      },
+      {
+       "word": "unease",
+       "met": true
+      },
+      {
+       "word": "anxiety",
+       "met": false
+      },
+      {
+       "word": "angst",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for worry that one person or a whole group feels?",
+        "answer": "Disquiet"
+       },
+       {
+        "question": "Worried discomfort about a change that seems wrong?",
+        "answer": "Disquiet, unease or anxiety"
+       },
+       {
+        "question": "Which word brings out deep insecurity about life and its meaning?",
+        "answer": "Angst"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "d0f397e8",
    "next": "af10d174",
@@ -734,7 +1504,39 @@
     }
    ],
    "explanation": "Dingy means dull and dirty-looking. Even as it falls, this snow is already yellow. The narrator calls his story one told “à propos of” the snow, as though the weather just happened to give him a subject. But the snow keeps coming back, like the memory he cannot shake off.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/murky+dingy+dusky",
+     "gloss": "dark or hard to see through, and dull or shabby-looking",
+     "parting": "Murky and dingy can both describe a dim room, depending on whether you notice poor visibility or a drab appearance. Murky describes darkness, gloom or cloudiness that makes seeing difficult. Dingy describes a dull, drab or shabby appearance, often associated with dirt, wear or poor light. In such a room, murky emphasizes how little can be seen, while dingy suggests an unattractive, neglected-looking setting. A room need not be dirty to be dingy.",
+     "test": "Is the main point that something is dark, cloudy or hard to see through? *Murky*. Dull, drab or shabby-looking? *Dingy*. A gloomy room may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "murky",
+       "met": false
+      },
+      {
+       "word": "dingy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that something is dark, cloudy or hard to see through?",
+        "answer": "Murky"
+       },
+       {
+        "question": "Dull, drab or shabby-looking?",
+        "answer": "Dingy"
+       }
+      ],
+      "rest": "A gloomy room may be both."
+     }
+    }
+   ],
    "number": 19,
    "previous": "e259c410",
    "next": "4faf5cd4",
@@ -771,7 +1573,47 @@
     }
    ],
    "explanation": "A lofty expression is a proud one, the look of someone who feels above other people. The clerk tries to put it on each morning because he is afraid of looking abject, as though he would bow to anyone. Then his standards begin to slip. He would settle for looking intelligent. He would even put up with looking base, or mean and dishonorable, if only he could look strikingly intelligent at the same time.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/olympian+lofty+aloof",
+     "gloss": "majestic detachment, superior manner and distance",
+     "parting": "All three set a person apart from others, and the right word depends on the kind of distance. Someone with an Olympian air looks down on human affairs from a serene height, like the gods of Greek myth on Mount Olympus, and may be admired or resented for it. Calling someone’s manner lofty usually criticizes the air of superiority in their voice or the look on their face: lofty amusement, a lofty reply; lofty ideals or language can be genuinely high-minded. Someone who is aloof keeps their distance, whether from shyness, reserve or pride. They need not look down on anyone, though others may think they do.",
+     "test": "Serene and above it all, like a god? *Olympian*. Talking down to others, in tone or manner? *Lofty*. Simply keeping apart, whatever the reason? *Aloof*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "olympian",
+       "met": false
+      },
+      {
+       "word": "lofty",
+       "met": true
+      },
+      {
+       "word": "aloof",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serene and above it all, like a god?",
+        "answer": "Olympian"
+       },
+       {
+        "question": "Talking down to others, in tone or manner?",
+        "answer": "Lofty"
+       },
+       {
+        "question": "Simply keeping apart, whatever the reason?",
+        "answer": "Aloof"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "af10d174",
    "next": "1c4c075a",
@@ -808,7 +1650,47 @@
     }
    ],
    "explanation": "Valiant means brave or determined in the face of difficulty. The narrator allows that a man can be valiant about one thing, then insists he will “show the white feather,” or lose his nerve, over something else. By the time the narrator grants lasting courage to donkeys and mules, it sounds suspiciously like stubbornness. Even that lasts only until they run out of room.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/valiant+gallant+heroic",
+     "gloss": "courage or determination, spirited bravery, and exceptional courage or effort",
+     "parting": "Valiant, gallant and heroic can all praise the courage shown in an act or the effort someone makes. Valiant often brings out brave determination; gallant can suggest spirited or honorable courage. Neither valiant nor gallant requires failure or a showy manner. Heroic describes courage or effort that the speaker sees as exceptional, though it need not imply greater bravery than valiant or gallant. In a separate sense, gallant means courteous and attentive, especially toward women.",
+     "test": "Brave determination? *Valiant* or *gallant*. Emphasizing spirited courage? *Gallant*. Courage or effort seen as exceptional? *Heroic*. Valiant and gallant can both praise the same brave effort. None of the three tells you whether it succeeded or where it ranks on a scale of bravery.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "valiant",
+       "met": true
+      },
+      {
+       "word": "gallant",
+       "met": false
+      },
+      {
+       "word": "heroic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Brave determination?",
+        "answer": "Valiant or gallant"
+       },
+       {
+        "question": "Emphasizing spirited courage?",
+        "answer": "Gallant"
+       },
+       {
+        "question": "Courage or effort seen as exceptional?",
+        "answer": "Heroic"
+       }
+      ],
+      "rest": "Valiant and gallant can both praise the same brave effort. None of the three tells you whether it succeeded or where it ranks on a scale of bravery."
+     }
+    }
+   ],
    "number": 21,
    "previous": "4faf5cd4",
    "next": "f1dd1137",
@@ -854,7 +1736,78 @@
     }
    ],
    "explanation": "A rascal can be a dishonest man or someone whose mischief you rather like. The narrator wants both senses. He has just called the rogue incorrigible, beyond reform, and now he pauses to make sure we hear the affection in “rascals.” Even “accomplished” sounds like praise. The dreamers turn out to be so practical that their superiors can only ejaculate, or exclaim, in amazement.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/rascal+scamp",
+     "gloss": "an often affectionate name for a mischievous child or adult, or a likable troublemaker, often a child",
+     "parting": "Rascal and scamp can both affectionately name a mischievous person, though they tend to lean toward different ages. Rascal is often used of adults as well as children: a charming old rascal. Scamp often suggests a likable child or young troublemaker and can sound old-fashioned. Those are tendencies, not age limits. Either word can also be a harsher name for a rogue or disreputable person, especially in older writing. Affection comes from the context; neither word guarantees it.",
+     "test": "Fondly naming a mischief-maker? *Rascal* or *scamp*. Often suggesting a younger, likable troublemaker? *Scamp*. Either can fit when naming someone fondly; check whether the context is affectionate or condemning.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rascal",
+       "met": true
+      },
+      {
+       "word": "scamp",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Fondly naming a mischief-maker?",
+        "answer": "Rascal or scamp"
+       },
+       {
+        "question": "Often suggesting a younger, likable troublemaker?",
+        "answer": "Scamp"
+       }
+      ],
+      "rest": "Either can fit when naming someone fondly; check whether the context is affectionate or condemning."
+     }
+    },
+    {
+     "id": "will-and-stubbornness/k/inveterate+incorrigible+habitual",
+     "gloss": "a deeply established habit, being beyond correction, and a persistent trouble or fault",
+     "parting": "Inveterate, incorrigible and besetting all describe habits, tendencies or problems that persist. Inveterate refers to a deeply established habit or interest, or someone strongly given to it, as in an inveterate traveler. Incorrigible presents a person or habit as impossible to correct, either seriously or humorously. A liar can be both inveterate and incorrigible, because something deeply rooted is often hard to break. Besetting describes a persistent trouble or characteristic failing, as in a besetting weakness; it does not describe the person directly.",
+     "test": "An entrenched habit, or someone given to it? *Inveterate*. Beyond correction? *Incorrigible*. A persistently troubling problem or characteristic weakness? *Besetting*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inveterate",
+       "met": false
+      },
+      {
+       "word": "incorrigible",
+       "met": true
+      },
+      {
+       "word": "besetting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An entrenched habit, or someone given to it?",
+        "answer": "Inveterate"
+       },
+       {
+        "question": "Beyond correction?",
+        "answer": "Incorrigible"
+       },
+       {
+        "question": "A persistently troubling problem or characteristic weakness?",
+        "answer": "Besetting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "1c4c075a",
    "next": "3459ce76",
@@ -891,7 +1844,39 @@
     }
    ],
    "explanation": "To envy someone is to wish you had what he has. What the narrator envies is the experience of being thrown out of a window. By the end he has made even that sound like an achievement beyond his powers. He went in hoping for a fight and came away with a fresh reason to feel inferior.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 23,
    "previous": "f1dd1137",
    "next": "e07c25eb",
@@ -928,7 +1913,47 @@
     }
    ],
    "explanation": "An anachronism is something out of its proper time. Only after we have heard what a fine friendship the challenge might have begun do we learn that the insult is two years old. The narrator gives the delay its grand name twice, once to point it out and once to admire the ingenuity with which he tried to hide it. He still gives thanks in tears that the letter never went.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "eras/k/anachronism+throwback+relic",
+     "gloss": "something out of its time, someone or something that resembles an earlier type, or a survival from the past",
+     "parting": "Anachronism, throwback and relic all link something to another period, though each makes a different claim about it. An anachronism appears in a time where it does not belong, such as a modern costume in an ancient setting or a surviving custom judged out of place today. A throwback revives or resembles something from an earlier era. A relic is something that survives from the past. One object can be both a relic and an anachronism.",
+     "test": "Out of its proper time? *Anachronism*. Resembling or reviving an earlier type? *Throwback*. Surviving from the past? *Relic*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "anachronism",
+       "met": true
+      },
+      {
+       "word": "throwback",
+       "met": false
+      },
+      {
+       "word": "relic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Out of its proper time?",
+        "answer": "Anachronism"
+       },
+       {
+        "question": "Resembling or reviving an earlier type?",
+        "answer": "Throwback"
+       },
+       {
+        "question": "Surviving from the past?",
+        "answer": "Relic"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 24,
    "previous": "3459ce76",
    "next": "5dba77a1",
@@ -1002,7 +2027,39 @@
     }
    ],
    "explanation": "To retire is to withdraw. The Pope agrees to retire from Rome to Brazil as casually as a guest might retire to another room. A whole lake is moved for the convenience of the dancers, and the narrator explains the change of address as though it settled the only difficulty in the plan.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/retire+withdraw",
+     "gloss": "going to another room or to bed, and leaving a group or place",
+     "parting": "Retire and withdraw both mean leaving a room or company—guests can either retire or withdraw to the drawing room. Retire is the traditional word for going to a quieter room or to bed. Withdraw emphasizes the act of leaving a group or place. The reason can vary, as when someone leaves so the others can talk.",
+     "test": "The traditional word for going to another room or to bed? *Retire*. Leaving a group or place foremost? *Withdraw*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "retire",
+       "met": true
+      },
+      {
+       "word": "withdraw",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The traditional word for going to another room or to bed?",
+        "answer": "Retire"
+       },
+       {
+        "question": "Leaving a group or place foremost?",
+        "answer": "Withdraw"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "5dba77a1",
    "next": "2f26bfec",
@@ -1040,7 +2097,59 @@
     }
    ],
    "explanation": "To swagger is to show off how sure of yourself you are. Zverkov can do it with his voice alone. He takes on a “swaggering tone” as soon as he inherits an estate, and the boys who pride themselves on their honor bow down to him. The more he makes of himself, the less they make of themselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": false
+      },
+      {
+       "word": "swagger",
+       "met": true
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    }
+   ],
    "number": 27,
    "previous": "a1fcae0e",
    "next": "3df99ac3",
@@ -1086,7 +2195,98 @@
     }
    ],
    "explanation": "A foreboding is a fearful sense that something bad is coming. The narrator starts with what he can see, clothes so worn they look threadbare, thin enough for the threads to show. By the time he reaches the yellow stain he can see into the future. The comedy is in the arithmetic. He knows to a fraction how much dignity he is going to lose.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/dread+foreboding+misgiving+apprehension",
+     "gloss": "deep fear, a sense of trouble ahead, uneasy doubt and fearful expectation",
+     "parting": "Dread, foreboding, misgiving and apprehension all describe feeling fearful or uneasy about what lies ahead, and their meanings overlap. Dread emphasizes great fear of what may come. Foreboding stresses a feeling that trouble is on the way, sometimes without a clear reason. A misgiving is an uneasy doubt, often about a plan or its consequences. Apprehension is an anxious or fearful expectation of something unpleasant. Dread often sounds stronger, but these words do not form a fixed scale.",
+     "test": "Great fear of what may come? *Dread*. A fearful sense of trouble ahead? *Foreboding* or *apprehension*. Uneasy doubt about a plan or prospect? *Misgiving*. Several may describe the same experience.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dread",
+       "met": false
+      },
+      {
+       "word": "foreboding",
+       "met": true
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      },
+      {
+       "word": "apprehension",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Great fear of what may come?",
+        "answer": "Dread"
+       },
+       {
+        "question": "A fearful sense of trouble ahead?",
+        "answer": "Foreboding or apprehension"
+       },
+       {
+        "question": "Uneasy doubt about a plan or prospect?",
+        "answer": "Misgiving"
+       }
+      ],
+      "rest": "Several may describe the same experience."
+     }
+    },
+    {
+     "id": "wear-and-neglect/k/shabby+threadbare+worn",
+     "gloss": "past its best, so thin the weave shows, showing use, unraveling",
+     "parting": "Worn, shabby, threadbare and frayed can all describe the same coat. The difference is what you notice about its condition. Worn is the plain word for something marked by use, whether it is a coat, a step or a stone trough. Shabby suggests that something looks past its best through wear or too little care. It can describe a cuff, a whole coat, a room or a piece of furniture, and also a person dressed in worn clothes. Threadbare describes cloth worn so thin that the threads of the weave show through. Frayed describes cloth, rope or cord coming apart at the edges. The same shabby cuff can be threadbare in patches and frayed along the edge.",
+     "test": "Does wear or poor care make all or part of something look past its best? *Shabby*. Cloth worn thin enough to show the weave? *Threadbare*. Simply showing signs of use? *Worn*. Threads coming loose at an edge? *Frayed*. One coat can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shabby",
+       "met": false
+      },
+      {
+       "word": "threadbare",
+       "met": true
+      },
+      {
+       "word": "worn",
+       "met": false
+      },
+      {
+       "word": "frayed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does wear or poor care make all or part of something look past its best?",
+        "answer": "Shabby"
+       },
+       {
+        "question": "Cloth worn thin enough to show the weave?",
+        "answer": "Threadbare"
+       },
+       {
+        "question": "Simply showing signs of use?",
+        "answer": "Worn"
+       },
+       {
+        "question": "Threads coming loose at an edge?",
+        "answer": "Frayed"
+       }
+      ],
+      "rest": "One coat can be all four."
+     }
+    }
+   ],
    "number": 28,
    "previous": "2f26bfec",
    "next": "94c219c8",
@@ -1123,7 +2323,39 @@
     }
    ],
    "explanation": "Condescension, in its present sense, is a manner that shows you think yourself above someone, even while being polite, and the narrator finds that politeness can hurt more than a joke. He had armed himself for Zverkov’s shrill laugh and his silly witticisms, and what he meets is a smooth, official courtesy that makes him feel small. His real fear is the last one: that Zverkov is not trying to insult him but is simply, innocently sure of being superior.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/pity+condescension",
+     "gloss": "sympathetic sorrow and a superior manner",
+     "parting": "Pity and condescension can go together, yet one is a response to another person’s trouble and the other is a way of looking down on someone. Pity is sorrow or concern for someone’s suffering or misfortune. Condescension is a manner that shows a sense of superiority, often beneath courtesy or kindness. Pity does not necessarily mean seeing the other person as an equal, and it can be shown in a patronizing way.",
+     "test": "Sorrow or concern for someone’s misfortune? *Pity*. A manner that shows that someone feels superior, even beneath courtesy or kindness? *Condescension*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pity",
+       "met": false
+      },
+      {
+       "word": "condescension",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sorrow or concern for someone’s misfortune?",
+        "answer": "Pity"
+       },
+       {
+        "question": "A manner that shows that someone feels superior, even beneath courtesy or kindness?",
+        "answer": "Condescension"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 29,
    "previous": "3df99ac3",
    "next": "9a16cb7a",
@@ -1169,7 +2401,86 @@
     }
    ],
    "explanation": "To drawl is to stretch out the vowel sounds as you speak. The narrator throws Zverkov’s “ma-a-de” back at him, drawing it out even longer. Ferfitchkin laughs and Zverkov winces. But Zverkov gets the last drawl. Asked what he means by remuneration, or pay for work, he takes his time over “sa-a-lary” and gets his answer at once.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/drawl+lilt+twang",
+     "gloss": "drawn-out vowels, rhythmic rise and fall, or a distinctive, often nasal tone or accent",
+     "parting": "Drawl, lilt and twang describe different features of speech or voice that can occur together, and a single accent can have all three. A drawl is slow speech with drawn-out vowels. A lilt is a light rise and fall or swinging rhythm in speech or song, often heard as pleasant. A twang is a distinctive accent or vocal sound, often sharp and nasal. All three may suggest a region, but they can also describe an individual voice without identifying where the speaker comes from.",
+     "test": "Slow speech with stretched vowels? Drawl. A light, musical rise and fall? Lilt. A sharp, nasal edge to someone’s accent? Twang. One voice may have several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "drawl",
+       "met": true
+      },
+      {
+       "word": "lilt",
+       "met": false
+      },
+      {
+       "word": "twang",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow speech with stretched vowels?",
+        "answer": "Drawl"
+       },
+       {
+        "question": "A light, musical rise and fall?",
+        "answer": "Lilt"
+       },
+       {
+        "question": "A sharp, nasal edge to someone’s accent?",
+        "answer": "Twang"
+       }
+      ],
+      "rest": "One voice may have several of these qualities."
+     }
+    },
+    {
+     "id": "money/k/remuneration+emolument+stipend",
+     "gloss": "formal words for payment for work, a fixed regular salary or allowance, and extra job benefits",
+     "parting": "Remuneration, stipend and perquisite are all formal words for pay and benefits, though each names something different. Remuneration is payment for work or services, and it can include salary, bonuses and benefits. A stipend is a fixed, regular salary or allowance, often paid to a student, trainee or member of the clergy. A perquisite is an extra benefit attached to a job or position, such as a car; perk is its everyday short form. A stipend can be remuneration, and a perquisite can form part of someone’s total remuneration.",
+     "test": "The general formal word for payment for work or services? *Remuneration*. A fixed, regular salary or allowance, often for study, training or service? *Stipend*. An extra benefit attached to a job or position? *Perquisite*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remuneration",
+       "met": true
+      },
+      {
+       "word": "stipend",
+       "met": false
+      },
+      {
+       "word": "perquisite",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general formal word for payment for work or services?",
+        "answer": "Remuneration"
+       },
+       {
+        "question": "A fixed, regular salary or allowance, often for study, training or service?",
+        "answer": "Stipend"
+       },
+       {
+        "question": "An extra benefit attached to a job or position?",
+        "answer": "Perquisite"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "94c219c8",
    "next": "1ca4cee9",
@@ -1206,7 +2517,43 @@
     }
    ],
    "explanation": "Ribald talk makes a coarse joke of something, especially sex. The narrator is so anxious to make clear how much he hates it that he gives the talkers a second mention and an exclamation point. By the time he gets round to drinking Zverkov’s health, he has a suggestion of his own about seducing the Circassian girls.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/ribald+bawdy+risque",
+     "gloss": "coarse or irreverent sexual humor, humorously indecent sexual talk or behavior that can have an earthy quality, or mild indecency that may shock",
+     "parting": "Ribald, bawdy and risqué all describe things that push past polite bounds, especially around sex. Ribald and bawdy can both describe coarse sexual humor: ribald often brings out the irreverence, while bawdy emphasizes sexual indecency and can suggest earthy enjoyment. Neither requires a particular mood or degree of explicitness, so the same suggestive song can be both. Risqué describes something mildly indecent and liable to shock, often through sexual suggestion. A joke can be risqué as well as ribald or bawdy, depending on how it strikes its audience.",
+     "test": "Coarse sexual humor? *Ribald* or *bawdy*. Liable to shock because it is mildly indecent, whether explicit or suggestive? *Risqué*. A coarse joke may be both ribald and bawdy, and risqué too: ribald can emphasize irreverence, bawdy the sexual humor.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ribald",
+       "met": true
+      },
+      {
+       "word": "bawdy",
+       "met": false
+      },
+      {
+       "word": "risqué",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Coarse sexual humor?",
+        "answer": "Ribald or bawdy"
+       },
+       {
+        "question": "Liable to shock because it is mildly indecent, whether explicit or suggestive?",
+        "answer": "Risqué"
+       }
+      ],
+      "rest": "A coarse joke may be both ribald and bawdy, and risqué too: ribald can emphasize irreverence, bawdy the sexual humor."
+     }
+    }
+   ],
    "number": 31,
    "previous": "9a16cb7a",
    "next": "92829251",
@@ -1243,7 +2590,39 @@
     }
    ],
    "explanation": "Ludicrous means so foolish as to be laughable. The narrator can already see how ridiculous he will look to himself in forty years. He can even see the whole stretch of time in stages, ten years, twenty, forty. For all that foresight he cannot stop himself from taking the next step.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/absurd+ludicrous",
+     "gloss": "utterly unreasonable or silly, and laughably ridiculous",
+     "parting": "Absurd and ludicrous can both describe the same completely ridiculous thing: absurd tends to stress how little sense it makes, while ludicrous tends to stress how laughable it seems. Absurd means ridiculously unreasonable, out of place or silly. Ludicrous means so ridiculous as to invite laughter or scorn. Calling a price absurd or ludicrous can express much the same objection: absurd can emphasize how little sense it makes, while ludicrous more pointedly treats it as laughable. Both can also describe a funny appearance or situation. The difference is often emphasis, and neither word means that anyone actually laughs.",
+     "test": "Emphasizing how little sense something makes? *Absurd*. Emphasizing that something invites laughter or scorn? *Ludicrous*. Either may fit the same ridiculous thing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "absurd",
+       "met": false
+      },
+      {
+       "word": "ludicrous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how little sense something makes?",
+        "answer": "Absurd"
+       },
+       {
+        "question": "Emphasizing that something invites laughter or scorn?",
+        "answer": "Ludicrous"
+       }
+      ],
+      "rest": "Either may fit the same ridiculous thing."
+     }
+    }
+   ],
    "number": 32,
    "previous": "1ca4cee9",
    "next": "79452ee4",
@@ -1280,7 +2659,55 @@
     }
    ],
    "explanation": "To trudge is to walk with heavy, weary steps. The narrator gets through a trial and fifteen years in prison in a few breaths. Then he slows down to picture himself trudging off in rags to find Zverkov. He has given himself such a moving part to play that even knowing where he borrowed it scarcely keeps him from crying.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/trudge+plod+lumber+tramp",
+     "gloss": "heavy walking with effort, slow and steady steps, slow, heavy, awkward movement, and heavy footsteps or a long walk",
+     "parting": "Trudge, plod, lumber and tramp can all describe heavy walking, though lumber applies beyond walking. Trudge often emphasizes effort or weariness; plod emphasizes slow, heavy, steady steps and can suggest effort too. Lumber emphasizes slow, awkward movement, often suggesting bulk, though it does not require a large body. Tramp can mean to walk with heavy or noisy steps, or to walk a long distance, often over rough ground. The same walk may fit several of these words; they point to different qualities of the movement rather than different causes.",
+     "test": "Effortful, heavy walking foremost? Trudge or plod. Slow, heavy, steady steps? Plod. Slow, heavy, awkward movement? Lumber. Heavy footsteps or a long walk? Tramp. None alone tells us exactly how the walker feels.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "trudge",
+       "met": true
+      },
+      {
+       "word": "plod",
+       "met": false
+      },
+      {
+       "word": "lumber",
+       "met": false
+      },
+      {
+       "word": "tramp",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Effortful, heavy walking foremost?",
+        "answer": "Trudge or plod"
+       },
+       {
+        "question": "Slow, heavy, steady steps?",
+        "answer": "Plod"
+       },
+       {
+        "question": "Slow, heavy, awkward movement?",
+        "answer": "Lumber"
+       },
+       {
+        "question": "Heavy footsteps or a long walk?",
+        "answer": "Tramp"
+       }
+      ],
+      "rest": "None alone tells us exactly how the walker feels."
+     }
+    }
+   ],
    "number": 33,
    "previous": "92829251",
    "next": "b0a3ea97",
@@ -1317,7 +2744,39 @@
     }
    ],
    "explanation": "The irony lies in the difference between Liza’s words and the little edge of mockery the narrator hears in her voice. To speak like a book might sound like a compliment. It hurts him, and only in looking back does he see how much his own speech may have hurt her. He thinks the mockery was her way of keeping her feelings private.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/irony+sarcasm",
+     "gloss": "a gap in meaning or expectation, and mocking expression",
+     "parting": "Irony and sarcasm can overlap in speech, because both can present words whose surface meaning is undercut by the attitude or judgment behind them. Irony has a wider reach than sarcasm. In verbal irony, the intended meaning is often the opposite of the apparent meaning, though it does not have to be. It can be gentle or amused and have no target. A telling mismatch in events can also be ironic without anyone speaking. Sarcasm typically uses verbal irony to mock, though the word can also be used more broadly for a cutting taunt. Sarcasm emphasizes the mocking edge, but neither word measures a fixed degree of cruelty.",
+     "test": "Mainly a contrast between what someone seems to say and what they mean, or a telling mismatch between what is expected and what happens? Irony. Is pointed mockery the main thing, as when apparent praise delivers a rebuke? Sarcasm. One remark may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irony",
+       "met": true
+      },
+      {
+       "word": "sarcasm",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly a contrast between what someone seems to say and what they mean, or a telling mismatch between what is expected and what happens?",
+        "answer": "Irony"
+       },
+       {
+        "question": "Is pointed mockery the main thing, as when apparent praise delivers a rebuke?",
+        "answer": "Sarcasm"
+       }
+      ],
+      "rest": "One remark may be both."
+     }
+    }
+   ],
    "number": 34,
    "previous": "79452ee4",
    "next": "00c23d31",
@@ -1363,7 +2822,86 @@
     }
    ],
    "explanation": "Serene means calm and untroubled, and “serenely respecting himself” is the pose the narrator wants his letter to strike after a night of disgrace. The comedy is in the care he takes over that “almost carelessness.” Even the little rhyme comes to his defense. If a young hero escapes censure, or strong disapproval, all he has to do is cast himself as the hero.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/calm+serene+placid",
+     "gloss": "free from agitation, peaceful and untroubled, and undisturbed or not easily stirred",
+     "parting": "Calm, serene and placid can all describe a peaceful person or scene. Calm is the broad word for being free from agitation. Serene often suggests a particularly peaceful, untroubled quality. Placid emphasizes being undisturbed or not easily stirred. A calm expression can also be serene or placid: these words do not say whether that appearance comes naturally or takes effort, and they do not guarantee what the person feels underneath.",
+     "test": "Freedom from agitation, broadly described? *Calm*. Emphasizing a peaceful, untroubled quality? *Serene*. Emphasizing being undisturbed or not easily stirred? *Placid*. Several may fit the same expression or scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calm",
+       "met": false
+      },
+      {
+       "word": "serene",
+       "met": true
+      },
+      {
+       "word": "placid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Freedom from agitation, broadly described?",
+        "answer": "Calm"
+       },
+       {
+        "question": "Emphasizing a peaceful, untroubled quality?",
+        "answer": "Serene"
+       },
+       {
+        "question": "Emphasizing being undisturbed or not easily stirred?",
+        "answer": "Placid"
+       }
+      ],
+      "rest": "Several may fit the same expression or scene."
+     }
+    },
+    {
+     "id": "blame/k/criticize+censure+condemn",
+     "gloss": "find fault or evaluate, strongly disapprove, or reject as wrong",
+     "parting": "Criticize, censure and condemn can all express fault-finding or disapproval, from a mild objection to a formal vote or a flat rejection. Criticize is the broad word for finding fault, mildly or harshly, though it can also mean evaluating a work and weighing its merits as well as its faults. To censure is to express strong disapproval, often in a formal setting such as a vote of censure, though it can also be personal or informal. Condemn expresses strong disapproval; it can mean declaring conduct wrong or a work unacceptable. They overlap in practice: a council can censure or condemn the same act.",
+     "test": "Finding fault or evaluating merits and faults? *Criticize*. Expressing strong disapproval? *Censure* or *condemn*. A strong judgment that someone or something is wrong or unacceptable? *Condemn*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "criticize",
+       "met": false
+      },
+      {
+       "word": "censure",
+       "met": true
+      },
+      {
+       "word": "condemn",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Finding fault or evaluating merits and faults?",
+        "answer": "Criticize"
+       },
+       {
+        "question": "Expressing strong disapproval?",
+        "answer": "Censure or condemn"
+       },
+       {
+        "question": "A strong judgment that someone or something is wrong or unacceptable?",
+        "answer": "Condemn"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "b0a3ea97",
    "next": "889c73db",
@@ -1400,7 +2938,39 @@
     }
    ],
    "explanation": "To befit someone is to suit that person’s position. In the narrator’s eyes only Alexander the Great could properly have so high an opinion of himself. Apollon is a pedant, a stickler for every little detail, and the narrator takes us straight from the great conqueror to the buttons on a coat and the nails on a hand.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/r/befit+suit",
+     "gloss": "a formal word for being right for someone or something, and an everyday word for being right, convenient or flattering",
+     "parting": "Befit and suit can both mean to be appropriate for someone or something. Befit is more formal and often concerns what is fitting for a person, role or occasion. In everyday use, suit can also mean to be convenient for, please or flatter someone: Thursday suits me; blue suits you. The same ceremony can befit or suit an occasion, with befit giving the remark a more formal tone.",
+     "test": "Using a formal word for what fits a person, role or occasion? Befit. Using an everyday word for what is convenient, flattering or appropriate? Suit. “Thursday suits me” means it is convenient, and “blue suits you” means it looks good on you.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "befit",
+       "met": true
+      },
+      {
+       "word": "suit",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Using a formal word for what fits a person, role or occasion?",
+        "answer": "Befit"
+       },
+       {
+        "question": "Using an everyday word for what is convenient, flattering or appropriate?",
+        "answer": "Suit"
+       }
+      ],
+      "rest": "“Thursday suits me” means it is convenient, and “blue suits you” means it looks good on you."
+     }
+    }
+   ],
    "number": 36,
    "previous": "00c23d31",
    "next": "13af1e88",
@@ -1446,7 +3016,86 @@
     }
    ],
    "explanation": "Apollon glances askance at the money, giving it a doubtful look. Then we have to wait with his master while he threads a needle he is about to put down. Five times in one sentence “deliberately” makes us feel how slow and measured his movements are. His master has folded his arms “à la Napoléon,” in the style of Napoleon, and can do nothing but sweat.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "speed/k/deliberate+unhurried+leisurely",
+     "gloss": "careful and measured, not rushed, or relaxed in pace",
+     "parting": "All three can describe action taken without haste. Deliberate emphasizes a careful, measured manner. Unhurried says that the person or action is not rushed, without necessarily suggesting pleasure. Leisurely brings out a relaxed, easy pace. The same walk or task can be all three. In another common sense, deliberate means intentional rather than accidental, without saying anything about speed.",
+     "test": "Acting with careful control? Deliberate. Is the point simply that there is no hurry? Unhurried. Is the emphasis on the ease of a relaxed pace? Leisurely. More than one may fit the same action.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deliberate",
+       "met": true
+      },
+      {
+       "word": "unhurried",
+       "met": false
+      },
+      {
+       "word": "leisurely",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting with careful control?",
+        "answer": "Deliberate"
+       },
+       {
+        "question": "Is the point simply that there is no hurry?",
+        "answer": "Unhurried"
+       },
+       {
+        "question": "Is the emphasis on the ease of a relaxed pace?",
+        "answer": "Leisurely"
+       }
+      ],
+      "rest": "More than one may fit the same action."
+     }
+    },
+    {
+     "id": "faces-and-looks/k/glance+sideways+askance",
+     "gloss": "a quick look, to one side, and with suspicion or disapproval",
+     "parting": "Glance, sideways and askance can all describe a look, highlighting its brevity, its direction or the attitude behind it. A glance is a brief look, saying nothing on its own about direction or attitude. Sideways describes direction, meaning to one side, and applies to movement or position as well as looking. Askance commonly expresses suspicion or disapproval: people can look askance at a proposal as well as a person. Less commonly, it describes a glance out of the corner of the eye. One look can fit all three words at once, depending on whether you want to point to how brief it was, which way it went or what attitude it showed.",
+     "test": "A brief look? Glance. A head turned to one side? Sideways. Looking at or regarding something with suspicion or disapproval? Askance. People can look askance at a proposal as well as at a person. Less commonly, askance describes a sidelong glance. Context shows whether the look conveys suspicion or disapproval.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "glance",
+       "met": false
+      },
+      {
+       "word": "sideways",
+       "met": false
+      },
+      {
+       "word": "askance",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A brief look?",
+        "answer": "Glance"
+       },
+       {
+        "question": "A head turned to one side?",
+        "answer": "Sideways"
+       },
+       {
+        "question": "Looking at or regarding something with suspicion or disapproval?",
+        "answer": "Askance"
+       }
+      ],
+      "rest": "People can look askance at a proposal as well as at a person. Less commonly, askance describes a sidelong glance. Context shows whether the look conveys suspicion or disapproval."
+     }
+    }
+   ],
    "number": 37,
    "previous": "889c73db",
    "next": "19fc57be",
@@ -1483,7 +3132,47 @@
     }
    ],
    "explanation": "Spleen is anger or bad temper. To vent it on someone is to let that person feel the force of it. The narrator gives Liza’s part in the affair just three words, “you turned up.” The men who angered him were out of reach. In the space of a few words he goes from the man who “had been humiliated” to the man who “wanted to humiliate.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/umbrage+vexation+spleen",
+     "gloss": "offense taken, annoyance or its cause, and bad temper",
+     "parting": "Umbrage, vexation and spleen can all concern annoyance or ill temper. Umbrage emphasizes offense taken, usually in the phrase take umbrage at something, such as a perceived slight. Vexation is annoyance, frustration or worry, and can also name what causes them. Spleen can mean anger or ill temper, as in the familiar expression vent one’s spleen. These are not fixed degrees of anger.",
+     "test": "Offense taken? *Umbrage*. Which word can name both a feeling of annoyance and the thing that causes it? *Vexation*. Ill temper, especially when expressed bitterly? *Spleen*. The feelings can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "umbrage",
+       "met": false
+      },
+      {
+       "word": "vexation",
+       "met": false
+      },
+      {
+       "word": "spleen",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Offense taken?",
+        "answer": "Umbrage"
+       },
+       {
+        "question": "Which word can name both a feeling of annoyance and the thing that causes it?",
+        "answer": "Vexation"
+       },
+       {
+        "question": "Ill temper, especially when expressed bitterly?",
+        "answer": "Spleen"
+       }
+      ],
+      "rest": "The feelings can overlap."
+     }
+    }
+   ],
    "number": 38,
    "previous": "13af1e88",
    "next": "ca57aa3e",
@@ -1520,7 +3209,39 @@
     }
    ],
    "explanation": "Yearning is an aching desire to be close to someone or to have something out of reach. Liza is in the same room with him. She has already leapt up, yet for a moment only her hands reach out. He puts a stirring in his own heart into that pause, and then she crosses the distance in a rush.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/yearning+longing",
+     "gloss": "aching desire, and a broader word for a strong wish, often for someone or something out of reach",
+     "parting": "Both words name a strong desire, often for someone or something absent or out of reach. Yearning often emphasizes both the ache of desire and its emotional pull. Longing is broader and can be quieter or equally intense. Neither word says that the desire will be fulfilled.",
+     "test": "Which word often brings out the ache of a strong desire? *Yearning*. A strong wish, quiet or intense, often for someone or something out of reach? *Longing* or *yearning*. Both can name the same feeling, and yearning does not guarantee greater intensity.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "yearning",
+       "met": true
+      },
+      {
+       "word": "longing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word often brings out the ache of a strong desire?",
+        "answer": "Yearning"
+       },
+       {
+        "question": "A strong wish, quiet or intense, often for someone or something out of reach?",
+        "answer": "Longing or yearning"
+       }
+      ],
+      "rest": "Both can name the same feeling, and yearning does not guarantee greater intensity."
+     }
+    }
+   ],
    "number": 39,
    "previous": "19fc57be",
    "next": "4c306630",
@@ -1566,7 +3287,78 @@
     }
    ],
    "explanation": "What oppresses the narrator, or weighs heavily on him, is having a body of his own. He says “we,” as though his readers felt the burden too. Twice he uses “contrive,” to manage something by ingenuity. First we try to think away everything that makes us individuals. Soon we shall have worked out how to be born from an idea. The editor saves one last contradiction for this “paradoxalist,” a man fond of contradictions. Even his announcement that he is through writing turns out to be premature.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/oppress+depress+burden",
+     "gloss": "pressing on the mind, lowering the spirits or adding a load to carry",
+     "parting": "Oppress, depress and burden all weigh on a person, each with its own picture: a weight pressing down, spirits pushed lower, a load to carry. Depress is the plain word for lowering someone’s spirits, making them sad or hopeless: the rain depressed me. To oppress is to lie like a weight on the mind or the heart, felt as pressure more than as sadness; silence, heat or the mood in a room can oppress someone. To burden is to lay a load on someone to carry, such as a task, a worry or a duty; it says more about the effort than about the mood.",
+     "test": "Spirits lowered, sad or hopeless? *Depress*. A worry weighing heavily on someone’s mind? *Oppress* or *burden*. Given a load to bear, such as a task or a worry? *Burden*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oppress",
+       "met": true
+      },
+      {
+       "word": "depress",
+       "met": false
+      },
+      {
+       "word": "burden",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirits lowered, sad or hopeless?",
+        "answer": "Depress"
+       },
+       {
+        "question": "A worry weighing heavily on someone’s mind?",
+        "answer": "Oppress or burden"
+       },
+       {
+        "question": "Given a load to bear, such as a task or a worry?",
+        "answer": "Burden"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "originality/k/contrive+invent",
+     "gloss": "working out a clever way, and creating something new",
+     "parting": "Contrive and invent can both describe coming up with something, though they put the focus in different places. Contrive emphasizes the planning or ingenuity used to bring about a result, often despite a difficulty. Invent emphasizes creating something new, such as a device or method; it also means making up a story or excuse. A device may be both contrived and invented. Contrive does not require creating something original, while invent does not necessarily suggest a difficult problem.",
+     "test": "Drawing attention to the cleverness or planning someone uses to bring about a result? *Contrive*. Emphasizing a new creation, or a made-up story or excuse? *Invent*. Both can apply to the same device or plan.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contrive",
+       "met": true
+      },
+      {
+       "word": "invent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Drawing attention to the cleverness or planning someone uses to bring about a result?",
+        "answer": "Contrive"
+       },
+       {
+        "question": "Emphasizing a new creation, or a made-up story or excuse?",
+        "answer": "Invent"
+       }
+      ],
+      "rest": "Both can apply to the same device or plan."
+     }
+    }
+   ],
    "number": 40,
    "previous": "ca57aa3e",
    "next": null,

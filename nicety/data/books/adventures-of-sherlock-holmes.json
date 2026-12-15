@@ -73,6 +73,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -132,7 +133,47 @@
     }
    ],
    "explanation": "A distinction is a difference someone notices or draws, and to say “the distinction is clear” is to insist that two things usually run together are separate. Holmes’s are seeing and observing: the eye takes in the stairs, but only attention counts them. The seventeen steps make the distinction concrete, and Watson’s “some hundreds of times” makes it hurt.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/nuance+nicety+distinction",
+     "gloss": "a slight shade of meaning, tone or feeling, a fine detail, and a recognized difference",
+     "parting": "Nuance, nicety and distinction can all name a fine point, though they need not refer to the same kind of thing. A distinction is any difference recognized or drawn, broad or fine: the distinction between weather and climate. A nuance is a slight shade of meaning, tone or feeling; it often takes close attention to appreciate and is often about how something is said or played. A nicety is a fine point of detail or procedure that takes care to get right. People often use the plural for details of proper behavior or procedure: the niceties of protocol. The phrase to a nicety means exactly.",
+     "test": "A shade of tone or meaning? *Nuance*. A fine point of detail or form? *Nicety*. Any difference drawn between two things? *Distinction*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nuance",
+       "met": false
+      },
+      {
+       "word": "nicety",
+       "met": false
+      },
+      {
+       "word": "distinction",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shade of tone or meaning?",
+        "answer": "Nuance"
+       },
+       {
+        "question": "A fine point of detail or form?",
+        "answer": "Nicety"
+       },
+       {
+        "question": "Any difference drawn between two things?",
+        "answer": "Distinction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "725edb06",
    "next": "1ef2b7e6",
@@ -195,6 +236,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -259,7 +301,86 @@
     }
    ],
    "explanation": "Incisive comes from a Latin root meaning to cut, and an incisive mind cuts straight to the heart of a matter, as an incisive question or an incisive review does. Languid means slow and without energy, sometimes from weakness and sometimes from relaxed ease, as on a languid summer afternoon. The comedy lies in the distance between the two words. The visitor expects the most incisive reasoner in Europe and finds a languid, lounging figure with his eyes shut, and Holmes does nothing to close the gap.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "criticism/k/incisive+searching+penetrating",
+     "gloss": "sharp and direct, thorough and probing, or able to see beneath the surface",
+     "parting": "An analysis can be incisive, searching and penetrating at once. Incisive praises sharp, clear directness: it goes to the heart of a matter, whether in a short remark or a long study. Searching emphasizes thorough probing, as in searching questions or a searching inquiry. Penetrating emphasizes insight beneath appearances. Calling the same analysis searching brings out how deeply it examines its subject; penetrating brings out what it sees; incisive brings out how sharply it grasps and expresses the point.",
+     "test": "Sharp and to the point, perhaps in a few words? *Incisive*. Thorough, probing every corner? *Searching*. Seeing through to what is hidden? *Penetrating*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incisive",
+       "met": true
+      },
+      {
+       "word": "searching",
+       "met": false
+      },
+      {
+       "word": "penetrating",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sharp and to the point, perhaps in a few words?",
+        "answer": "Incisive"
+       },
+       {
+        "question": "Thorough, probing every corner?",
+        "answer": "Searching"
+       },
+       {
+        "question": "Seeing through to what is hidden?",
+        "answer": "Penetrating"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "sleep-and-weariness/k/languid+listless+lethargic",
+     "gloss": "slow and relaxed or weak, low in energy or enthusiasm, or markedly sluggish",
+     "parting": "Languid, listless and lethargic can all describe low energy, and the same person may be all three. Languid often suggests slow, relaxed ease, though it can also mean weakness from tiredness or illness. Listless emphasizes how little energy or enthusiasm someone has. Lethargic suggests being sluggish and slow to respond, physically or mentally. Only languid readily describes graceful ease in an admiring way.",
+     "test": "Slow, relaxed ease, or weakness from tiredness or illness? *Languid*. Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy? *Listless*. Sluggish and slow to respond? *Lethargic*. More than one may describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "languid",
+       "met": true
+      },
+      {
+       "word": "listless",
+       "met": false
+      },
+      {
+       "word": "lethargic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow, relaxed ease, or weakness from tiredness or illness?",
+        "answer": "Languid"
+       },
+       {
+        "question": "Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy?",
+        "answer": "Listless"
+       },
+       {
+        "question": "Sluggish and slow to respond?",
+        "answer": "Lethargic"
+       }
+      ],
+      "rest": "More than one may describe the same person."
+     }
+    }
+   ],
    "number": 4,
    "previous": "1ef2b7e6",
    "next": "b2d254be",
@@ -305,7 +426,94 @@
     }
    ],
    "explanation": "An indiscretion is a lapse of judgment, especially letting out what should have stayed private, and it is also a polite name for conduct that might cause a scandal, such as an affair. Both senses are at work in Holmes’s line. He knocks down each of the King’s points in a single word until the photograph of the two of them together, which nothing can explain away. “Your Majesty has indeed committed an indiscretion” is a courtier’s understatement, the gentlest word available for a reckless affair, and its mildness is part of the comedy. Compromise, in its sense of exposing someone to discredit or suspicion, follows in Holmes’s last line. To have “compromised yourself” is to have put your own good name at risk, so the second word spells out what the indiscretion has cost.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/indiscretion+impropriety",
+     "gloss": "a failure of judgment, a breach of standards or a trivial fault",
+     "parting": "An indiscretion, an impropriety and a peccadillo are all lapses in conduct, and the word you choose says what kind of lapse it was and how lightly or seriously it is judged. An indiscretion is a failure of judgment, especially something said or done that should have stayed private, and it is also a polite name for a scandal or an affair. An impropriety breaks a recognized standard of what is proper, in manners, decency or public ethics: a hint of impropriety, financial impropriety. A peccadillo is a minor, forgivable fault and the word itself makes light of it, sometimes to make a larger wrong sound smaller.",
+     "test": "A lapse of judgment, or a polite name for a scandal? *Indiscretion*. A breach of a known standard, in manners or ethics? *Impropriety*. A small fault, made light of? *Peccadillo*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "indiscretion",
+       "met": true
+      },
+      {
+       "word": "impropriety",
+       "met": false
+      },
+      {
+       "word": "peccadillo",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A lapse of judgment, or a polite name for a scandal?",
+        "answer": "Indiscretion"
+       },
+       {
+        "question": "A breach of a known standard, in manners or ethics?",
+        "answer": "Impropriety"
+       },
+       {
+        "question": "A small fault, made light of?",
+        "answer": "Peccadillo"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "reputation/k/sully+tarnish+besmirch",
+     "gloss": "staining a good name, dulling it, smearing it or putting it at risk",
+     "parting": "Sully, tarnish, besmirch and compromise can all describe harm to a good name, but compromise can also describe the risk of harm. A scandal can sully, tarnish or besmirch a good name, though their images differ: sully suggests a stain on purity or integrity; tarnish suggests a loss of shine or respect; besmirch suggests smearing with dirt, often through accusations. Compromise emphasizes exposing someone or something to suspicion, danger or discredit, and can describe actual weakening as well as risk.",
+     "test": "Staining purity or integrity? *Sully*. Dulling a reputation’s shine? *Tarnish*. Smearing a good name? *Besmirch*. Exposing someone or something to discredit or danger? *Compromise*. Several can describe the same scandal.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sully",
+       "met": false
+      },
+      {
+       "word": "tarnish",
+       "met": false
+      },
+      {
+       "word": "besmirch",
+       "met": false
+      },
+      {
+       "word": "compromise",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Staining purity or integrity?",
+        "answer": "Sully"
+       },
+       {
+        "question": "Dulling a reputation’s shine?",
+        "answer": "Tarnish"
+       },
+       {
+        "question": "Smearing a good name?",
+        "answer": "Besmirch"
+       },
+       {
+        "question": "Exposing someone or something to discredit or danger?",
+        "answer": "Compromise"
+       }
+      ],
+      "rest": "Several can describe the same scandal."
+     }
+    }
+   ],
    "number": 5,
    "previous": "0e229554",
    "next": "f4cf1ce2",
@@ -342,7 +550,55 @@
     }
    ],
    "explanation": "Disreputable is the opposite of respectable, and the two words frame Holmes’s disguise. He appears as a groom, a man who looks after horses, ill-kempt, or unkempt, with disreputable clothes; minutes later he returns tweed-suited and respectable. Said of a person or establishment, disreputable means having a bad reputation. His shabby clothes give that impression before he says a word. Watson’s difficulty recognizing him shows how thoroughly the outward change works.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/k/discredited+tarnished+suspect+disreputable",
+     "gloss": "lost credibility, damaged standing, doubt, and a bad name or shabby appearance",
+     "parting": "Discredited, tarnished, suspect and disreputable can all concern trust or reputation, and more than one can apply at once. A discredited person or thing has lost credibility, trust or respect. Evidence or conduct often explains why others have lost confidence in that person or thing. Tarnished pictures a reputation that has lost its shine. Suspect means regarded with suspicion, which is not yet a verdict. Disreputable can describe someone or something with a bad name or with a shabby, unrespectable appearance.",
+     "test": "Lost credibility or trust? *Discredited*. A damaged reputation, as if the shine were dulled? *Tarnished*. Regarded with suspicion? *Suspect*. Having a bad reputation or a shabby appearance? *Disreputable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discredited",
+       "met": false
+      },
+      {
+       "word": "tarnished",
+       "met": false
+      },
+      {
+       "word": "suspect",
+       "met": false
+      },
+      {
+       "word": "disreputable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lost credibility or trust?",
+        "answer": "Discredited"
+       },
+       {
+        "question": "A damaged reputation, as if the shine were dulled?",
+        "answer": "Tarnished"
+       },
+       {
+        "question": "Regarded with suspicion?",
+        "answer": "Suspect"
+       },
+       {
+        "question": "Having a bad reputation or a shabby appearance?",
+        "answer": "Disreputable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "b2d254be",
    "next": "03ee7522",
@@ -379,7 +635,47 @@
     }
    ],
    "explanation": "Compunction is a pang of conscience, the uneasy feeling that what you are doing is wrong. The word goes back to a Latin verb meaning to prick sharply, the sting of conscience. Watson cannot say whether Holmes felt any compunction while playing the injured man, but he is sure of his own shame as he watches the woman they are deceiving take care of him. The word is commonly used in the negative, as in no compunction about lying, which makes Watson’s uncertain, positive use stand out. His fear of “the blackest treachery” shows the bind he is in. To spare her he would have to betray his friend.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/remorse+regret+compunction",
+     "gloss": "pain over wrongdoing, broader sorrow and a qualm of conscience",
+     "parting": "Remorse, regret and compunction all name sorrow or unease over actions or events, though regret is far broader and does not require any wrong. Remorse is painful sorrow over a wrong you believe you have done; it commonly suggests deep moral distress, though duration alone does not distinguish it from regret or compunction. Regret is sorrow or a wish that things had gone differently, and it can apply to a loss or missed opportunity with no fault at all. Compunction is a pang or qualm of conscience about something wrong, felt before or after an act, and often appears in the phrase “without compunction.”",
+     "test": "Looking back on a wrong with a guilty wish to undo it? *Remorse*, *regret* or *compunction*. Sorrow over a loss or missed opportunity with no fault involved? *Regret*. A qualm of conscience that can arise even before acting? *Compunction*. Remorse brings out the depth of the regret.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remorse",
+       "met": false
+      },
+      {
+       "word": "regret",
+       "met": false
+      },
+      {
+       "word": "compunction",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking back on a wrong with a guilty wish to undo it?",
+        "answer": "Remorse, regret or compunction"
+       },
+       {
+        "question": "Sorrow over a loss or missed opportunity with no fault involved?",
+        "answer": "Regret"
+       },
+       {
+        "question": "A qualm of conscience that can arise even before acting?",
+        "answer": "Compunction"
+       }
+      ],
+      "rest": "Remorse brings out the depth of the regret."
+     }
+    }
+   ],
    "number": 7,
    "previous": "f4cf1ce2",
    "next": "58b7a1b9",
@@ -437,6 +733,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -492,7 +789,39 @@
     }
    ],
    "explanation": "Obliging means willing to help, especially by doing a small favor when asked. It is a friendly word, and Holmes says it lightly, but the exchange gives it an edge. An assistant who could “earn twice” his wage elsewhere and stays for half is unusual, and Holmes’s dry “Why, indeed?” lets the oddness hang in the air. Holmes calls this employé, an older spelling of employee, a bargain at less than the going rate.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/obliging+accommodating",
+     "gloss": "ready to help and willing to meet others’ wishes",
+     "parting": "Obliging and accommodating both praise willingness to help, and a host can be either or both. Obliging often emphasizes readiness to do a favor or comply with a request. Accommodating often emphasizes fitting in with another person’s needs or wishes, including changing plans or making room for them. The distinction is one of emphasis: an obliging person may adjust arrangements, and an accommodating person may simply do what is asked.",
+     "test": "Readily doing a favor? *Obliging* or *accommodating*. Want to emphasize how willingly someone fits in with another person’s needs or wishes? *Accommodating*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "obliging",
+       "met": true
+      },
+      {
+       "word": "accommodating",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Readily doing a favor?",
+        "answer": "Obliging or accommodating"
+       },
+       {
+        "question": "Want to emphasize how willingly someone fits in with another person’s needs or wishes?",
+        "answer": "Accommodating"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "58b7a1b9",
    "next": "1d1ccb34",
@@ -529,7 +858,47 @@
     }
    ],
    "explanation": "Grave describes a matter serious enough to threaten real harm, as in a grave error or grave news. Holmes’s “graver issues” means that something more serious than a lost job may lie behind the case and hang from it, as a weight hangs from a hook. Wilson takes the word at its plainest. To him the gravest thing is the four pounds, so the two men use the same word on different scales.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/k/serious+grave+weighty",
+     "gloss": "deserving attention (the everyday word), solemn and often pointing to harm, and full of substance that calls for careful thought",
+     "parting": "Serious, grave and weighty all mark a matter that should not be taken lightly, and one decision can be all three: serious is the everyday word, grave brings solemnity to what is at stake and weighty points to what needs careful consideration. Serious can describe a matter that deserves careful attention, with or without harm in view. Grave adds solemn emphasis and often, though not always, points to harm: a grave error, grave danger, a grave responsibility. Weighty can describe matters, arguments and opinions that deserve careful thought because they have substance or authority, as in a weighty objection.",
+     "test": "The everyday word for a matter that deserves careful attention? *Serious*. Very important with solemn emphasis, often where harm is at stake? *Grave*. Deserving careful thought because of its substance or authority? *Weighty*. One decision can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": true
+      },
+      {
+       "word": "weighty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a matter that deserves careful attention?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Very important with solemn emphasis, often where harm is at stake?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Deserving careful thought because of its substance or authority?",
+        "answer": "Weighty"
+       }
+      ],
+      "rest": "One decision can be all three."
+     }
+    }
+   ],
    "number": 10,
    "previous": "8aea68f9",
    "next": "c05a5827",
@@ -587,6 +956,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -642,7 +1012,47 @@
     }
    ],
    "explanation": "Tenacious means holding firmly and not readily letting go. Holmes gives the quality a physical image through the lobster’s gripping claws. The word can describe a grip, a purpose or a person who keeps pursuing an aim. His praise is backhanded: after granting Jones “one positive virtue,” he compares him to a bulldog and a lobster. The animals make courage and persistence vivid while offering no compliment to the detective’s intelligence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/dogged+tenacious+persistent",
+     "gloss": "stubbornly pressing on, keeping a firm hold, or continuing steadily or repeatedly",
+     "parting": "Dogged, tenacious and persistent can all describe someone who keeps trying despite difficulty. Dogged emphasizes stubborn resolve. Tenacious emphasizes holding firmly to a purpose or position, and also describes a physical grip. Persistent is the broader word for continuing firmly or repeatedly. The same pursuit can be dogged, tenacious or persistent; dogged does not require slow progress. Both tenacious and persistent can also describe things that remain hard to remove or dispel.",
+     "test": "Stubborn resolve despite difficulty? Dogged, tenacious or persistent. Is the emphasis on holding fast, whether to a purpose or with a physical grip? Tenacious. Continued or repeated effort? Persistent. The three often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogged",
+       "met": false
+      },
+      {
+       "word": "tenacious",
+       "met": true
+      },
+      {
+       "word": "persistent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stubborn resolve despite difficulty?",
+        "answer": "Dogged, tenacious or persistent"
+       },
+       {
+        "question": "Is the emphasis on holding fast, whether to a purpose or with a physical grip?",
+        "answer": "Tenacious"
+       },
+       {
+        "question": "Continued or repeated effort?",
+        "answer": "Persistent"
+       }
+      ],
+      "rest": "The three often overlap."
+     }
+    }
+   ],
    "number": 12,
    "previous": "c05a5827",
    "next": "c7ec0c7a",
@@ -679,7 +1089,47 @@
     }
    ],
    "explanation": "Ennui is listless boredom or dissatisfaction when there is too little to occupy or excite the mind. Holmes speaks of it as if it were pursuing him, “closing in upon me,” and of escaping the “commonplaces of existence,” the ordinary, predictable run of things. His yawn shows how quickly it returns once the case is over. The French-derived word gives the complaint a literary elegance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/tedium+boredom+ennui",
+     "gloss": "wearying dullness, everyday lack of interest and listless dissatisfaction",
+     "parting": "Tedium, boredom and ennui can all describe feeling uninterested or unengaged, and none of them says how long that feeling lasts. Tedium emphasizes wearying dullness, often in something lengthy or repetitive, and can name either that quality or the feeling it causes. Boredom is the everyday word for not feeling interested or engaged. Ennui is a more literary word for listless boredom or dissatisfaction, often when life offers too little interest or excitement.",
+     "test": "Wearying dullness, often from length or repetition? Tedium. The everyday word for feeling uninterested? Boredom. A more literary word for listless dissatisfaction? Ennui. Context, not a fixed time limit, guides the choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tedium",
+       "met": false
+      },
+      {
+       "word": "boredom",
+       "met": false
+      },
+      {
+       "word": "ennui",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wearying dullness, often from length or repetition?",
+        "answer": "Tedium"
+       },
+       {
+        "question": "The everyday word for feeling uninterested?",
+        "answer": "Boredom"
+       },
+       {
+        "question": "A more literary word for listless dissatisfaction?",
+        "answer": "Ennui"
+       }
+      ],
+      "rest": "Context, not a fixed time limit, guides the choice."
+     }
+    }
+   ],
    "number": 13,
    "previous": "8defa018",
    "next": "a98fdbee",
@@ -716,7 +1166,55 @@
     }
    ],
    "explanation": "A platitude is a familiar, dull remark, often offered as though it were an insight. Holmes objects to reports that give the magistrate’s predictable comments more space than the revealing details of a case. His final paradox makes the point sharply: an account can become less true to life by concentrating on what sounds most commonplace.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/cliche+platitude+truism",
+     "gloss": "worn-out phrases or ideas, stale remarks offered as wisdom, obvious truths, and set forms of words",
+     "parting": "The same familiar saying can be a cliché, a platitude, a truism or a formula, depending on whether you notice its worn phrasing, hollow wisdom, obvious truth or fixed wording. A cliché is any phrase or idea worn out by use, such as “at the end of the day,” and it need not be true. A platitude is a remark worn dull by repetition and offered as if it were wise or comforting, often with a moral in it: everything happens for a reason. A truism is so plainly true that it hardly needs saying, and need not be a worn phrase at all: children grow up. A formula is a set form of words kept ready for a particular purpose, such as greeting someone, refusing a request or apologizing; it can be exactly right, though it is often used whether or not it fits.",
+     "test": "Worn-out wording or a worn-out idea? *Cliché*. A worn-out saying offered as wisdom or comfort? *Platitude* or *cliché*. Too obviously true to need saying? *Truism*. The set words kept for an occasion? *Formula*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cliché",
+       "met": false
+      },
+      {
+       "word": "platitude",
+       "met": true
+      },
+      {
+       "word": "truism",
+       "met": false
+      },
+      {
+       "word": "formula",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Worn-out wording or a worn-out idea?",
+        "answer": "Cliché"
+       },
+       {
+        "question": "A worn-out saying offered as wisdom or comfort?",
+        "answer": "Platitude or cliché"
+       },
+       {
+        "question": "Too obviously true to need saying?",
+        "answer": "Truism"
+       },
+       {
+        "question": "The set words kept for an occasion?",
+        "answer": "Formula"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "c7ec0c7a",
    "next": "9ac0a7e0",
@@ -790,7 +1288,47 @@
     }
    ],
    "explanation": "Pungent describes a smell or taste so strong and sharp that it seems to prick the nose or tongue, and hydrochloric acid has exactly that stinging smell. Doyle pairs pungent with “cleanly,” an older adjective meaning clean, so the smell is sharp without being foul: the smell of a laboratory, not of decay. Pungent is not only a word for unpleasant smells: garlic, spices and strong cheese are pungent too. The smell tells Watson how Holmes has spent the day, and so it prepares the misunderstanding that follows.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "smell-and-taste/k/acrid+pungent+sharp",
+     "gloss": "unpleasant harshness, penetrating strength and a biting edge",
+     "parting": "Acrid, pungent and sharp can all describe a smell with a noticeable bite, though each word emphasizes a different quality. Acrid describes a smell that is harsh, irritating and unpleasant. Pungent emphasizes a strong, penetrating smell that may be welcome or unwelcome. Sharp emphasizes a biting edge, and a sharp scent can still be faint. The same smoke may be acrid, pungent and sharp, while a sharp or pungent cheese need not be unpleasant.",
+     "test": "Harsh, irritating and unpleasant? *Acrid*. Strong and penetrating? *Pungent*. A biting edge, even at low intensity? *Sharp*. More than one can describe the same smell.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "acrid",
+       "met": false
+      },
+      {
+       "word": "pungent",
+       "met": true
+      },
+      {
+       "word": "sharp",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Harsh, irritating and unpleasant?",
+        "answer": "Acrid"
+       },
+       {
+        "question": "Strong and penetrating?",
+        "answer": "Pungent"
+       },
+       {
+        "question": "A biting edge, even at low intensity?",
+        "answer": "Sharp"
+       }
+      ],
+      "rest": "More than one can describe the same smell."
+     }
+    }
+   ],
    "number": 16,
    "previous": "9ac0a7e0",
    "next": "54b8eb7e",
@@ -852,6 +1390,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -911,7 +1450,55 @@
     }
    ],
    "explanation": "Brazen means bold and shameless, like a face of brass that cannot blush. To brazen it out is to face trouble with a bold front, refusing to show shame or fear. When the hot fits, the bursts of wild bravado, pass, the uncle can no longer keep up that front against his terror. Tumultuously means in a wild, noisy rush, like a crowd in uproar. Brazen usually describes open wrongdoing, as in a brazen lie or a brazen theft, but brazen it out puts the weight on nerve under pressure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/brazen+shameless+barefaced",
+     "gloss": "bold where some shame might be expected, showing no shame, unembarrassed or making no attempt to hide something improper",
+     "parting": "Brazen, shameless, unabashed and barefaced all describe feeling or showing no shame or embarrassment. Brazen stresses obvious, shameless boldness. Shameless points to showing no shame where it might be expected, though it can also be teasing or affectionate, as in a shameless flirt. Barefaced highlights how openly and shamelessly something is done: a barefaced lie makes little attempt to disguise its falsehood. The same lie can be brazen, shameless and barefaced, shifting the focus from boldness to the lack of expected shame to undisguised conduct. Unabashed means unembarrassed or unapologetic and need not condemn: you can speak warmly of unabashed delight.",
+     "test": "Obviously bold and shameless? Brazen. Is the lack of expected shame itself the point? Shameless. Simply unembarrassed or unapologetic? Unabashed. Making no attempt to hide something shameful? Barefaced. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brazen",
+       "met": true
+      },
+      {
+       "word": "shameless",
+       "met": false
+      },
+      {
+       "word": "unabashed",
+       "met": false
+      },
+      {
+       "word": "barefaced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Obviously bold and shameless?",
+        "answer": "Brazen"
+       },
+       {
+        "question": "Is the lack of expected shame itself the point?",
+        "answer": "Shameless"
+       },
+       {
+        "question": "Simply unembarrassed or unapologetic?",
+        "answer": "Unabashed"
+       },
+       {
+        "question": "Making no attempt to hide something shameful?",
+        "answer": "Barefaced"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    }
+   ],
    "number": 18,
    "previous": "54b8eb7e",
    "next": "537c663b",
@@ -948,7 +1535,43 @@
     }
    ],
    "explanation": "To muster is to gather resources for use. Holmes must “muster all our resources,” drawing on everything useful for the case. His “little brain-attic” holds the information its owner is likely to need, while the “lumber-room,” a storeroom, represents the library he can consult for the rest. The furniture image makes remembering and looking things up complementary ways of supplying his mind.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/muster+summon",
+     "gloss": "gathering what is at hand, or calling something forth",
+     "parting": "Muster and summon can both describe bringing courage, strength or another inner resource into use. Muster suggests gathering what is available; summon suggests calling it forth. Muster also applies to gathering people, votes or support, while summon can mean calling someone to appear or calling an image to mind.",
+     "test": "Gathering up what courage or support is at hand? *Muster*. Drawing on courage or strength? *Muster* or *summon*. Bringing a memory to mind or calling someone to appear? *Summon*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "muster",
+       "met": true
+      },
+      {
+       "word": "summon",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Gathering up what courage or support is at hand?",
+        "answer": "Muster"
+       },
+       {
+        "question": "Drawing on courage or strength?",
+        "answer": "Muster or summon"
+       },
+       {
+        "question": "Bringing a memory to mind or calling someone to appear?",
+        "answer": "Summon"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "eb5061c2",
    "next": "bec2195e",
@@ -985,7 +1608,47 @@
     }
    ],
    "explanation": "To fathom something puzzling is to get to the bottom of it and understand it. The verb comes from the fathom, a sailor’s measure of water depth, so Holmes turning and rearranging his facts is like a sailor letting down a weighted line until it touches bottom. He also allows that the facts may be insufficient for an answer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/grasp+comprehend+fathom",
+     "gloss": "understanding: taking hold, taking in or getting to the bottom of something",
+     "parting": "To grasp, comprehend or fathom something is to understand it, though each carries a different tone or image. Grasp pictures getting hold of a meaning, as in grasp the point. Comprehend is a more formal word for the same idea, and it does not guarantee a fuller understanding than grasp does. Fathom suggests getting to the bottom of something puzzling or difficult, as if measuring a depth. The words overlap, and all three can describe either succeeding or failing to understand.",
+     "test": "Understanding pictured as getting hold of a meaning? Grasp. A more formal word for understanding? Comprehend. Getting to the bottom of something puzzling? Fathom. The choice does not rank how complete the understanding is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "grasp",
+       "met": false
+      },
+      {
+       "word": "comprehend",
+       "met": false
+      },
+      {
+       "word": "fathom",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Understanding pictured as getting hold of a meaning?",
+        "answer": "Grasp"
+       },
+       {
+        "question": "A more formal word for understanding?",
+        "answer": "Comprehend"
+       },
+       {
+        "question": "Getting to the bottom of something puzzling?",
+        "answer": "Fathom"
+       }
+      ],
+      "rest": "The choice does not rank how complete the understanding is."
+     }
+    }
+   ],
    "number": 20,
    "previous": "537c663b",
    "next": "3b5dbdd0",
@@ -1047,6 +1710,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1131,6 +1795,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1220,6 +1885,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1275,7 +1941,47 @@
     }
    ],
    "explanation": "Chagrined means annoyed or upset at being disappointed or caught out, often with a touch of wounded pride. Holmes only looks it. He has lost a sovereign, but the bet has made the seller open his books and show where the geese came from, which is what Holmes was after, so the disgust “too deep for words” is part of the act. A few yards off it gives way to the hearty, noiseless laugh that Watson calls peculiar to him, meaning his own.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "gratitude-and-resentment/k/piqued+chagrined+slighted",
+     "gloss": "irritation, disappointment or embarrassment, and disregard",
+     "parting": "Piqued and chagrined describe reactions; slighted describes disrespectful or dismissive treatment, or the way someone perceives it. Piqued emphasizes irritation, especially when someone’s pride has been hurt. Chagrined suggests distress or annoyance at disappointment, failure or embarrassment. Someone slighted by an omission may feel piqued, chagrined or both, but being slighted does not require a particular emotional response.",
+     "test": "Irritated because your pride has been hurt? Piqued. Annoyed or distressed by disappointment or embarrassment? Chagrined. Treated with disregard or insufficient respect? Slighted. Feeling slighted reports how the person sees the treatment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "piqued",
+       "met": false
+      },
+      {
+       "word": "chagrined",
+       "met": true
+      },
+      {
+       "word": "slighted",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Irritated because your pride has been hurt?",
+        "answer": "Piqued"
+       },
+       {
+        "question": "Annoyed or distressed by disappointment or embarrassment?",
+        "answer": "Chagrined"
+       },
+       {
+        "question": "Treated with disregard or insufficient respect?",
+        "answer": "Slighted"
+       }
+      ],
+      "rest": "Feeling slighted reports how the person sees the treatment."
+     }
+    }
+   ],
    "number": 24,
    "previous": "2414d5cd",
    "next": "d7f4b9b4",
@@ -1366,6 +2072,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1443,6 +2150,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1494,7 +2202,47 @@
     }
    ],
    "explanation": "A vigil is a time of staying awake to watch or wait, especially at night, as at a sickbed or beside the dead. A dreadful vigil keeps the watchfulness and adds the fear, so the waiting itself becomes the ordeal. Watson cannot hear even a breath, yet knows Holmes sits open-eyed a few feet away, so the two keep the vigil together in silence and total darkness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "death-and-mourning/k/wake+vigil+lying-in-state",
+     "gloss": "a gathering to remember the dead, a long watch and the ceremonial display of a body",
+     "parting": "Wake, vigil and lying in state can all accompany a death, though they name different observances: a gathering, a sustained watch or a ceremonial display. A wake gathers people to remember the dead or pay respects, often with the body present, and sometimes with food, drink and stories; it can also follow the funeral. A vigil is a sustained watch, often quiet or overnight, and can be kept beside someone still alive. Lying in state, now especially associated with public figures, is a ceremonial display of a body before burial or cremation so that people can pay their respects.",
+     "test": "Family and friends gathering to remember someone after the funeral? *Wake*. A watch kept through the night beside someone who is ill? *Vigil*. A public figure’s body ceremonially displayed for public tribute? *Lying in state*. A watch beside the dead can be both a wake and a vigil.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wake",
+       "met": false
+      },
+      {
+       "word": "vigil",
+       "met": true
+      },
+      {
+       "word": "lying in state",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Family and friends gathering to remember someone after the funeral?",
+        "answer": "Wake"
+       },
+       {
+        "question": "A watch kept through the night beside someone who is ill?",
+        "answer": "Vigil"
+       },
+       {
+        "question": "A public figure’s body ceremonially displayed for public tribute?",
+        "answer": "Lying in state"
+       }
+      ],
+      "rest": "A watch beside the dead can be both a wake and a vigil."
+     }
+    }
+   ],
    "number": 28,
    "previous": "b4ff838f",
    "next": "8e75940a",
@@ -1531,7 +2279,39 @@
     }
    ],
    "explanation": "Ruefully is the adverb of rueful, and it describes regret spoken with a wry smile at oneself. Hatherley is not lamenting. He counts up his losses, a thumb and a fee, almost like a bill, and “a pretty business” means the opposite of what it says, as pretty does in a pretty mess. That mix of real loss and self-mocking humor is what rueful names, and it separates the word from plain sad or regretful. Holmes’s answer, “Experience,” takes the joke a step further, and his dry consolation is that a good story will make Hatherley excellent company for life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/rueful+regretful+plaintive",
+     "gloss": "sorrow sometimes tinged with self-mockery and feeling sorry about something done, lost or unavoidable",
+     "parting": "Rueful and regretful both describe feeling sorry about something, usually something in the past, and an apology can be either. Someone who looks rueful often acknowledges regret with a wry smile, and the joke is usually on the speaker: a rueful grin at a mistake. Regretful is plain sorrow over something done, lost or unavoidable, usually with no joke in it.",
+     "test": "Emphasizing the wry humor in a look of regret? *Rueful*. Showing sorrow over something done or lost? *Rueful* or *regretful*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rueful",
+       "met": true
+      },
+      {
+       "word": "regretful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the wry humor in a look of regret?",
+        "answer": "Rueful"
+       },
+       {
+        "question": "Showing sorrow over something done or lost?",
+        "answer": "Rueful or regretful"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 29,
    "previous": "64c41c44",
    "next": "480e846b",
@@ -1568,7 +2348,47 @@
     }
    ],
    "explanation": "Suavely is the adverb of suave, and it describes Holmes’s manner as smoothly polite, with every edge hidden. The joke lies in what the smoothness carries. Lord St. Simon has hinted that Holmes’s earlier clients came from a lower class than his own, and Holmes answers that he is “descending,” since his last such client was a king. When the lord forgets his dignity and asks for gossip, Holmes refuses with perfect courtesy, and the refusal is also a reproof. Suave sometimes hints that the charm is a performance or a cover. In this exchange the smooth surface works as a weapon, letting Holmes put a nobleman in his place without a word he could object to.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/urbane+suave+debonair",
+     "gloss": "cultivated courtesy, smooth charm and a mild, untroubled manner",
+     "parting": "Urbane, suave and bland can all describe someone’s manner in company, with the emphasis on courtesy, charm or mildness. Urbane describes polished, courteous ease in company. Suave emphasizes smooth, confident charm and can suggest that it is calculated. Bland describes a mild, untroubled manner showing little strong emotion; in context it may seem complacent or evasive. The same host can be urbane and suave, while a bland reply draws attention to its mild surface rather than to social charm. These words describe manners, not a scale of honesty.",
+     "test": "Polished courtesy and social ease? *Urbane*. Smooth, confident charm? *Suave*. A mild, untroubled manner? *Bland*. Context determines whether the manner is admired or distrusted.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "urbane",
+       "met": false
+      },
+      {
+       "word": "suave",
+       "met": true
+      },
+      {
+       "word": "bland",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Polished courtesy and social ease?",
+        "answer": "Urbane"
+       },
+       {
+        "question": "Smooth, confident charm?",
+        "answer": "Suave"
+       },
+       {
+        "question": "A mild, untroubled manner?",
+        "answer": "Bland"
+       }
+      ],
+      "rest": "Context determines whether the manner is admired or distrusted."
+     }
+    }
+   ],
    "number": 30,
    "previous": "8e75940a",
    "next": "2b09e829",
@@ -1622,6 +2442,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1673,7 +2494,47 @@
     }
    ],
    "explanation": "To drawl is to speak slowly, stretching out the vowels, and in fiction it often suggests a lazy, unhurried or faintly bored manner. Drawled tells the reader how Holmes delivers his hint: casually, as if it hardly mattered, which makes it all the more provoking to a rival who is leaving in a hurry and a temper. The slow delivery and the startling words pull against each other, and Lestrade answers without speaking at all. Tapping his forehead and shaking his head is a silent way of saying that Holmes has lost his mind.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/drawl+lilt+twang",
+     "gloss": "drawn-out vowels, rhythmic rise and fall, or a distinctive, often nasal tone or accent",
+     "parting": "Drawl, lilt and twang describe different features of speech or voice that can occur together, and a single accent can have all three. A drawl is slow speech with drawn-out vowels. A lilt is a light rise and fall or swinging rhythm in speech or song, often heard as pleasant. A twang is a distinctive accent or vocal sound, often sharp and nasal. All three may suggest a region, but they can also describe an individual voice without identifying where the speaker comes from.",
+     "test": "Slow speech with stretched vowels? Drawl. A light, musical rise and fall? Lilt. A sharp, nasal edge to someone’s accent? Twang. One voice may have several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "drawl",
+       "met": true
+      },
+      {
+       "word": "lilt",
+       "met": false
+      },
+      {
+       "word": "twang",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow speech with stretched vowels?",
+        "answer": "Drawl"
+       },
+       {
+        "question": "A light, musical rise and fall?",
+        "answer": "Lilt"
+       },
+       {
+        "question": "A sharp, nasal edge to someone’s accent?",
+        "answer": "Twang"
+       }
+      ],
+      "rest": "One voice may have several of these qualities."
+     }
+    }
+   ],
    "number": 32,
    "previous": "2b09e829",
    "next": "11844ee4",
@@ -1710,7 +2571,63 @@
     }
    ],
    "explanation": "To acquiesce is to accept something without protest, and often without liking it. Lord St. Simon’s phrase “forced to acquiesce” shows the usual shade: he will not fight what has happened, but he does not agree with it either. His next words draw the line plainly, since accepting the “recent developments” is one thing and being expected to “make merry over them,” to celebrate, is quite another. Acquiesce is a formal word, well suited to a proud man keeping his dignity. The sweeping bow and the exit finish the picture: to stalk out is to walk off stiffly and proudly, the walk of offended dignity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/accept+acquiesce+submit",
+     "gloss": "receiving, acknowledging or agreeing to something, going along without protest, yielding, allowing, or bringing someone to make peace with something unwelcome",
+     "parting": "Accept, acquiesce, submit, countenance and be reconciled to can all concern a response to something proposed or imposed. Accept is the broad word: it can mean receiving something, acknowledging it or coming to terms with it. Acquiesce emphasizes going along without protest, while submit emphasizes yielding to authority, a demand or discipline. Countenance means regarding something as permissible or tolerable, and as a noun it can mean support. To reconcile someone to something is to help them make peace with it. Someone who is reconciled to a change has come to accept it. A ruling can be accepted, acquiesced in and submitted to without anyone approving of it.",
+     "test": "The broad choice for receiving, acknowledging or coming to terms with something? Accept. Going along without protest, more formally? Acquiesce. Is the emphasis on yielding to authority, a demand or discipline? Submit. Treating something as permissible or tolerable, more formally? Countenance. Bringing yourself or someone else to accept something unwelcome, in formal language? Reconcile.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accept",
+       "met": false
+      },
+      {
+       "word": "acquiesce",
+       "met": true
+      },
+      {
+       "word": "submit",
+       "met": false
+      },
+      {
+       "word": "countenance",
+       "met": false
+      },
+      {
+       "word": "reconcile",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad choice for receiving, acknowledging or coming to terms with something?",
+        "answer": "Accept"
+       },
+       {
+        "question": "Going along without protest, more formally?",
+        "answer": "Acquiesce"
+       },
+       {
+        "question": "Is the emphasis on yielding to authority, a demand or discipline?",
+        "answer": "Submit"
+       },
+       {
+        "question": "Treating something as permissible or tolerable, more formally?",
+        "answer": "Countenance"
+       },
+       {
+        "question": "Bringing yourself or someone else to accept something unwelcome, in formal language?",
+        "answer": "Reconcile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "ffbf20c9",
    "next": "676e4564",
@@ -1747,7 +2664,47 @@
     }
    ],
    "explanation": "A maxim is a short, memorable statement of a general truth or rule. Many maxims are about conduct, how to behave or live, like waste not, want not. Holmes’s maxim is a rule of method instead, a principle for reasoning, and calling it “an old maxim of mine” presents it as a rule he has tested and lived by, not a passing thought. The balance of this sentence helps make the maxim memorable. It sets the impossible against the improbable. The impossible cannot happen at all, while the improbable only seems unlikely, so once the impossible has been excluded, or ruled out, what is left must be accepted however strange it looks.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/aphorism+epigram+maxim+adage",
+     "gloss": "a compact observation, a general truth or guiding rule, or a traditional saying",
+     "parting": "Aphorism, maxim and adage are all concise ways of stating a general truth, observation or rule, though each emphasizes something different: memorable phrasing, practical guidance or long use. An aphorism compresses a general observation into a memorable statement. A maxim states a general truth or rule, often offered as a guide to conduct or judgment. An adage is a saying established by long use. The same saying may fit more than one label. People have said “look before you leap” for a long time, which makes it an adage, and its practical advice also makes it a maxim.",
+     "test": "Emphasizing a compact general observation? *Aphorism*. Presenting a general truth as a rule or guide? *Maxim*. Emphasizing long-established use? *Adage*. A saying may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aphorism",
+       "met": false
+      },
+      {
+       "word": "maxim",
+       "met": true
+      },
+      {
+       "word": "adage",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a compact general observation?",
+        "answer": "Aphorism"
+       },
+       {
+        "question": "Presenting a general truth as a rule or guide?",
+        "answer": "Maxim"
+       },
+       {
+        "question": "Emphasizing long-established use?",
+        "answer": "Adage"
+       }
+      ],
+      "rest": "A saying may fit more than one description."
+     }
+    }
+   ],
    "number": 34,
    "previous": "11844ee4",
    "next": "2ced9489",
@@ -1784,7 +2741,47 @@
     }
    ],
    "explanation": "To bluster is to talk in a loud, aggressive or boastful way. Such talk may hide weakness. Faced with the facts, the man reaches for a life-preserver, a short weighted club, but his show of force collapses when Holmes produces a pistol. “A little more reasonable” understates that sudden change.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/bravado+bluster+swagger",
+     "gloss": "showy boldness, aggressive talk and conspicuous confidence",
+     "parting": "Bravado, bluster and swagger can describe the same display of confidence. Bravado emphasizes a show of boldness meant to impress or intimidate; it may cover fear, though it does not have to. Bluster stresses loud, aggressive or boastful talk, often suggesting more noise than substance. Swagger emphasizes conspicuous, often arrogant confidence in a walk or a person’s general manner. A swaggering speech can contain both bravado and bluster: the words draw attention to different features of the performance.",
+     "test": "Is the point of the bold display to impress or intimidate? Bravado. Loud, aggressive or boastful talk? Bluster. Is it the conspicuously confident walk or manner that stands out? Swagger. Each emphasizes a different feature, and more than one can describe the same speech or performance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bravado",
+       "met": false
+      },
+      {
+       "word": "bluster",
+       "met": true
+      },
+      {
+       "word": "swagger",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the point of the bold display to impress or intimidate?",
+        "answer": "Bravado"
+       },
+       {
+        "question": "Loud, aggressive or boastful talk?",
+        "answer": "Bluster"
+       },
+       {
+        "question": "Is it the conspicuously confident walk or manner that stands out?",
+        "answer": "Swagger"
+       }
+      ],
+      "rest": "Each emphasizes a different feature, and more than one can describe the same speech or performance."
+     }
+    }
+   ],
    "number": 35,
    "previous": "676e4564",
    "next": "5b0fb01d",
@@ -1838,6 +2835,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1889,7 +2887,55 @@
     }
    ],
    "explanation": "To degenerate is to sink into a lower or worse state. Holmes’s joke lies in the gap between the grand word and its small ending: his practice, which once handled great cases, is degenerating into “an agency for recovering lost lead pencils.” He blames the criminals, who have lost all “enterprise,” meaning boldness and the will to try new schemes, as if crime were a business that had stopped inventing. “Touched bottom” and “zero-point” carry the same mock-tragic decline down to its lowest mark.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/worsen+degenerate+go-downhill",
+     "gloss": "getting or making worse, falling to a lower state, sliding into decline, and rotting or growing more harmful",
+     "parting": "Things that worsen, degenerate, go downhill or fester are all getting worse, but worsen says nothing about how. The other three suggest a fall to a lower state, a downward slide or harm that often grows when left alone. To worsen is simply to become worse or make something worse: the weather worsened; the drought worsened the water shortage. To degenerate is to sink into a lower or cruder state. The verb often takes the word “into” and can express disapproval: a debate degenerates into insults. Go downhill is the everyday phrase for a slide in health, fortunes or quality: the business went downhill after he left. A festering wound becomes infected and may produce pus, often when left untreated. Food or garbage can also fester as it rots, and the word is also used for a grievance or a problem nobody deals with.",
+     "test": "Getting worse, said plainly? *Worsen*. Sinking into something lower? *Degenerate*. A downward slide, in everyday speech? *Go downhill*. A sore turning septic, food rotting or a grievance growing more bitter as it goes unaddressed? *Fester*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "worsen",
+       "met": false
+      },
+      {
+       "word": "degenerate",
+       "met": true
+      },
+      {
+       "word": "go downhill",
+       "met": false
+      },
+      {
+       "word": "fester",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Getting worse, said plainly?",
+        "answer": "Worsen"
+       },
+       {
+        "question": "Sinking into something lower?",
+        "answer": "Degenerate"
+       },
+       {
+        "question": "A downward slide, in everyday speech?",
+        "answer": "Go downhill"
+       },
+       {
+        "question": "A sore turning septic, food rotting or a grievance growing more bitter as it goes unaddressed?",
+        "answer": "Fester"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 37,
    "previous": "5b0fb01d",
    "next": "1d4fee0c",
@@ -1926,7 +2972,55 @@
     }
    ],
    "explanation": "Impunity is freedom from punishment, and it is most often used in the phrase with impunity: to act with impunity is to act without being punished for it. Holmes’s sentence explains why the countryside offers that freedom. Scattered houses make it less likely that a neighbor will see or hear a crime. The “isolation” Watson finds charming therefore suggests to Holmes a chance of escaping detection and punishment. The rest of the passage turns the usual picture of town and country upside down, setting the “smiling and beautiful countryside” against London’s “lowest and vilest alleys,” the worst places a reader of the time could imagine.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/amnesty+immunity+absolution",
+     "gloss": "a pardon or offer to forgo punishment for specified offenses, protection or exemption, release from guilt, and escape from consequences",
+     "parting": "To choose among these words, ask what someone is free from and whether anyone granted that freedom. An amnesty is an official pardon or a promise of freedom from prosecution or punishment. It applies to a group of people or a class of offenses, may cover political offenses and may set a deadline for coming forward. Immunity is protection from something such as prosecution, a penalty or interference, and it can also exempt someone from a duty. Authorities can grant it, sometimes after the act, or people such as diplomats can hold it by right. Even someone who has done nothing wrong can have immunity. Absolution is release from guilt or blame; in religious use it often means the forgiveness a priest pronounces after confession. Impunity means escaping punishment or, more broadly, the harmful consequences of an action. Immunity is one way to escape punishment. Impunity often suggests disapproval because someone got away with something.",
+     "test": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses? *Amnesty*. Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing? *Immunity*. Release from guilt or blame? *Absolution*. Emphasizing that someone gets away with a harmful act, however they escaped the consequences? *Impunity*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "amnesty",
+       "met": false
+      },
+      {
+       "word": "immunity",
+       "met": false
+      },
+      {
+       "word": "absolution",
+       "met": false
+      },
+      {
+       "word": "impunity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses?",
+        "answer": "Amnesty"
+       },
+       {
+        "question": "Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing?",
+        "answer": "Immunity"
+       },
+       {
+        "question": "Release from guilt or blame?",
+        "answer": "Absolution"
+       },
+       {
+        "question": "Emphasizing that someone gets away with a harmful act, however they escaped the consequences?",
+        "answer": "Impunity"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 38,
    "previous": "8a055d0f",
    "next": "fce63d3b",
@@ -1980,6 +3074,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2052,6 +3147,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2128,6 +3224,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2187,7 +3284,39 @@
     }
    ],
    "explanation": "Manifested is the verb, and it means showed plainly. The related adjective manifest means clearly apparent or plain to see. To say Holmes “manifested no further interest” in Miss Hunter is a formal, slightly stiff way of saying he showed no more interest, and the stiffness is the joke. Watson reports his friend’s indifference in the measured language of a medical report, with only “rather to my disappointment” to show his own feelings. The rest of the sentence suggests that Holmes’s attention depended on her being “the centre of one of his problems,” a puzzle to be solved.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/r/manifest+obvious",
+     "gloss": "a more formal word for plain to see, and easy to recognize",
+     "parting": "As adjectives, manifest and obvious can both mean plain to see or understand: a manifest or obvious error. Manifest is more formal and can emphasize that something shows clearly; obvious is the everyday word and also works in formal writing. Either can sound impatient in context. Manifest is also a verb meaning to show or become apparent; obvious is not.",
+     "test": "The more formal adjective, or a verb meaning to show or become apparent? Manifest. Everyday word that also fits formal writing? Obvious. A manifest error and an obvious error both work.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "manifest",
+       "met": true
+      },
+      {
+       "word": "obvious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more formal adjective, or a verb meaning to show or become apparent?",
+        "answer": "Manifest"
+       },
+       {
+        "question": "Everyday word that also fits formal writing?",
+        "answer": "Obvious"
+       }
+      ],
+      "rest": "A manifest error and an obvious error both work."
+     }
+    }
+   ],
    "number": 42,
    "previous": "04946660",
    "next": null,

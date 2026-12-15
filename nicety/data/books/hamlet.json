@@ -53,7 +53,47 @@
     }
    ],
    "explanation": "Horatio cannot say exactly what the ghost means, only that, taken broadly, “in the gross and scope” of his opinion, it bodes trouble. Bode points from a present sign to a future event, so the word warns without claiming to know the details, which is why it suits an omen. Eruption adds to the threat. The trouble sounds like something about to break out from below, as lava does from a volcano.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/bode+presage+betoken",
+     "gloss": "suggesting a good or bad outlook, signaling a coming event, or pointing to how things will turn out (the more formal word)",
+     "parting": "Bode, presage and augur all describe what signs suggest about how things will turn out. Bode and augur commonly pair with well or ill to judge an outlook, and the same signs can bode well or augur well, though augur sounds more formal. The words naming the predicted event commonly follow presage directly: presage a return of winter. You can name the event directly after bode or augur too. In older or literary writing, augur may also describe a person making a prediction. These uses overlap, and none of the three requires a supernatural sign.",
+     "test": "The less formal verb for being a good or bad sign? Bode. Naming the event suggested by a sign? Bode, presage or augur. Which verb sounds more formal than bode in the phrase “does not bode well”? Augur. Bode and augur commonly pair with well or ill, and the words naming the event can also come right after either verb.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bode",
+       "met": true
+      },
+      {
+       "word": "presage",
+       "met": false
+      },
+      {
+       "word": "augur",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The less formal verb for being a good or bad sign?",
+        "answer": "Bode"
+       },
+       {
+        "question": "Naming the event suggested by a sign?",
+        "answer": "Bode, presage or augur"
+       },
+       {
+        "question": "Which verb sounds more formal than bode in the phrase “does not bode well”?",
+        "answer": "Augur"
+       }
+      ],
+      "rest": "Bode and augur commonly pair with well or ill, and the words naming the event can also come right after either verb."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "6c843a77",
@@ -113,7 +153,94 @@
     }
    ],
    "explanation": "Hallowed means made holy, and it sums up Marcellus’s account of Christmas as a holy season. In the belief he reports, the usual dangers of the night lose their power. No spirit walks, no planet “strikes”—an old belief that the stars could bring sudden illness or bad luck—no fairy “takes,” or casts a harmful spell, and no witch can charm. Even the nights become wholesome, healthy instead of harmful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/sacred+holy+hallowed",
+     "gloss": "regarded with religious reverence or held too important to violate, of religious significance, and consecrated or deeply honored",
+     "parting": "Sacred, holy and hallowed can all describe religious places or things worthy of reverence. Sacred also extends beyond religion to what people regard as too important to violate or treat casually. Holy directly emphasizes religious or divine significance. Hallowed means consecrated or deeply honored, often through history, memory or affection. Hallowed ground may be sacred and holy too; the words do not divide religious places into separate kinds.",
+     "test": "Revered as beyond ordinary interference, religious or not? Sacred. A place set apart for religious worship? Holy, sacred or hallowed. Emphasizing that a place has been made holy or honored through association? Hallowed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sacred",
+       "met": false
+      },
+      {
+       "word": "holy",
+       "met": false
+      },
+      {
+       "word": "hallowed",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Revered as beyond ordinary interference, religious or not?",
+        "answer": "Sacred"
+       },
+       {
+        "question": "A place set apart for religious worship?",
+        "answer": "Holy, sacred or hallowed"
+       },
+       {
+        "question": "Emphasizing that a place has been made holy or honored through association?",
+        "answer": "Hallowed"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "help-and-harm/k/beneficial+salutary+wholesome",
+     "gloss": "bringing any good effect, often doing good through something unwelcome, good for body or character, or healthful surroundings or a pleasant neighborhood",
+     "parting": "Beneficial, salutary, wholesome and salubrious can all describe something that does good, whether the benefit lies in the result, the influence or the surroundings. The choice depends on what does the good and how it helps. Beneficial is the general word for a good effect of any kind: beneficial rain, a beneficial change. Something salutary does good, often through something unwelcome: a salutary warning, a salutary defeat. Wholesome can mean good for physical health, as plain food is, or good for character, as a good teacher may be. When applied to entertainment, the word can sound faintly mocking. Salubrious means healthful and is said chiefly of air, climate or surroundings, or of a pleasant neighborhood; it is easily mistaken for salutary.",
+     "test": "The general word for a good effect of any kind? *Beneficial*. A defeat that does someone good by teaching a lesson? *Beneficial* or *salutary*. Which word praises food for nourishing the body and an influence for nourishing character? *Wholesome*. Which word for a healthful climate can also describe a pleasant part of town? *Salubrious*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beneficial",
+       "met": false
+      },
+      {
+       "word": "salutary",
+       "met": false
+      },
+      {
+       "word": "wholesome",
+       "met": true
+      },
+      {
+       "word": "salubrious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for a good effect of any kind?",
+        "answer": "Beneficial"
+       },
+       {
+        "question": "A defeat that does someone good by teaching a lesson?",
+        "answer": "Beneficial or salutary"
+       },
+       {
+        "question": "Which word praises food for nourishing the body and an influence for nourishing character?",
+        "answer": "Wholesome"
+       },
+       {
+        "question": "Which word for a healthful climate can also describe a pleasant part of town?",
+        "answer": "Salubrious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "6e230be1",
    "next": "d0b1df17",
@@ -155,7 +282,47 @@
     }
    ],
    "explanation": "Auspicious means promising, giving a good sign for what is beginning. Claudius announces his marriage to his brother’s widow with one auspicious eye, bright with hope for the new marriage, and one dropping eye, dripping tears for the dead king. The whole speech balances opposites in the same smooth way: a “defeated joy,” a joy held back, mirth at a funeral and a dirge, a song of mourning, at a wedding, “delight and dole,” or grief, weighed in equal scales. The balance lets a hasty marriage sound careful and decent.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/auspicious+promising+opportune",
+     "gloss": "favorable: a good sign, good prospects or the right moment",
+     "parting": "Auspicious, promising and opportune all describe something favorable, and their meanings overlap. Auspicious can mean favorable to success or giving a good sign of what is to come; it is formal and common with beginnings and occasions. Promising is a more ordinary word for showing potential for success. Opportune emphasizes a moment well suited to a purpose, whether chosen deliberately or reached by chance. A favorable opportunity may be all three; none guarantees success.",
+     "test": "Favorable to success or a good sign, in formal wording? Auspicious. Showing potential for success? Promising or auspicious. Especially well timed for a purpose? Opportune. A good start can also come at just the right moment.",
+     "overlap": "An auspicious moment and an opportune moment can both be favorable for action. Auspicious can additionally present it as a hopeful sign; opportune brings the suitability of the timing forward.",
+     "words": [
+      {
+       "word": "auspicious",
+       "met": true
+      },
+      {
+       "word": "promising",
+       "met": false
+      },
+      {
+       "word": "opportune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Favorable to success or a good sign, in formal wording?",
+        "answer": "Auspicious"
+       },
+       {
+        "question": "Showing potential for success?",
+        "answer": "Promising or auspicious"
+       },
+       {
+        "question": "Especially well timed for a purpose?",
+        "answer": "Opportune"
+       }
+      ],
+      "rest": "A good start can also come at just the right moment."
+     }
+    }
+   ],
    "number": 3,
    "previous": "6c843a77",
    "next": "7da8f7d9",
@@ -236,6 +403,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -352,6 +520,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -398,6 +567,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -467,7 +637,47 @@
     }
    ],
    "explanation": "The Everlasting is God, and self-slaughter is suicide, so Hamlet wishes God had not set down a law against killing oneself. Canon is a formal word, used above all for the laws of the church, and it gives the ban religious authority. Fix’d makes the rule sound permanent, set in place like a decree, and that permanence is what makes it a weight on him. His weary list makes all the “uses of this world,” its ordinary customs and activities, seem unbearable. Cannon, with a double n in the middle, is the gun, and the two spellings are easily confused.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/canon+precept+principle",
+     "gloss": "an authoritative standard to judge by, a rule for conduct, or a basic truth or guiding rule",
+     "parting": "Canon, precept and principle can all name rules or standards, and their meanings overlap. Canon emphasizes an authoritative rule or a standard of judgment. Precept emphasizes a rule meant to guide behavior or thought, often a moral teaching. Principle can name a fundamental truth, a basis for reasoning or a rule guiding conduct. A moral precept may also be a principle.",
+     "test": "An authoritative rule or standard for judging, foremost? Canon. A rule meant to guide conduct or thought? Precept or principle. A fundamental truth on which an argument rests? Principle. A rule for conduct may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "canon",
+       "met": true
+      },
+      {
+       "word": "precept",
+       "met": false
+      },
+      {
+       "word": "principle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An authoritative rule or standard for judging, foremost?",
+        "answer": "Canon"
+       },
+       {
+        "question": "A rule meant to guide conduct or thought?",
+        "answer": "Precept or principle"
+       },
+       {
+        "question": "A fundamental truth on which an argument rests?",
+        "answer": "Principle"
+       }
+      ],
+      "rest": "A rule for conduct may fit more than one."
+     }
+    }
+   ],
    "number": 6,
    "previous": "75354ae8",
    "next": "9f905504",
@@ -518,7 +728,55 @@
     }
    ],
    "explanation": "Frailty here is weakness of character, a readiness to give way. Hamlet remembers how his mother clung to his father, as if being with him only made her want him more. She has married again while the shoes she wore to his funeral are still nearly new. Yet when Hamlet speaks to Frailty as if it were a person, the name he gives it is “woman.” His anger at his mother has spread to all women.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/weakness+frailty+vulnerability",
+     "gloss": "a lack of strength or a particular fault or fondness, bodily delicacy or weakness of character, exposure to harm, and a small failing",
+     "parting": "Weakness, frailty, vulnerability and foible can all describe ways someone might be at a disadvantage. Weakness is a lack of strength, a fault or a fondness: a weakness for sweets. Frailty is physical feebleness and delicacy, or a failing of character, especially susceptibility to temptation. Vulnerability is openness to harm or attack. A foible is a minor personal flaw or quirk, often treated with amusement or indulgence. A tendency to give in can count as a weakness or frailty, and someone who sees it as minor might call it a foible. That same tendency may also make a person easier to manipulate.",
+     "test": "A fondness you find hard to resist? *Weakness*. A failing of character, such as giving in to temptation? *Weakness* or *frailty*. Openness to harm or attack? *Vulnerability*. A minor personal flaw or quirk? *Foible*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weakness",
+       "met": false
+      },
+      {
+       "word": "frailty",
+       "met": true
+      },
+      {
+       "word": "vulnerability",
+       "met": false
+      },
+      {
+       "word": "foible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A fondness you find hard to resist?",
+        "answer": "Weakness"
+       },
+       {
+        "question": "A failing of character, such as giving in to temptation?",
+        "answer": "Weakness or frailty"
+       },
+       {
+        "question": "Openness to harm or attack?",
+        "answer": "Vulnerability"
+       },
+       {
+        "question": "A minor personal flaw or quirk?",
+        "answer": "Foible"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "97397f74",
    "next": "cb7d1673",
@@ -619,6 +877,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -705,6 +964,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -765,7 +1025,55 @@
     }
    ],
    "explanation": "Prodigal means spending lavishly and wastefully. Polonius says that when the blood burns with desire, the soul lends the tongue vows as freely as a spendthrift spends money, so a young man’s promises come cheap because they come so easily. Lends keeps up the language of money. The fires of passion, he goes on, give more light than heat and are “extinct in both,” put out like a fire, even while the promise is being made. Extinct keeps that old sense of a flame gone out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/extravagant+profligate+prodigal",
+     "gloss": "going beyond sensible limits, a more literary word for squandering resources or giving lavishly, a wasteful spender or the habits of one, and reckless waste or unrestrained living",
+     "parting": "Extravagant, prodigal, spendthrift and profligate all describe spending or giving without ordinary restraint, from exceeding a budget to reckless excess. Extravagant describes going beyond sensible or affordable limits. Prodigal is more literary and can mean either recklessly wasteful or lavishly generous; the returning prodigal recalls someone coming home after going astray. Spendthrift names a wasteful spender or describes their habits; despite its ending, it does not mean thrifty. Profligate strongly condemns reckless waste and can also describe morally unrestrained living. Spending one’s savings on luxuries could be called extravagant, prodigal or profligate, and spendthrift could describe the person or their habits. These words are not fixed degrees of severity.",
+     "test": "A price or claim that goes beyond sensible limits? Extravagant. A literary word for wastefulness or lavish generosity? Prodigal. A noun for someone who squanders money? Prodigal or spendthrift. Morally unrestrained living? Profligate. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extravagant",
+       "met": false
+      },
+      {
+       "word": "prodigal",
+       "met": true
+      },
+      {
+       "word": "spendthrift",
+       "met": false
+      },
+      {
+       "word": "profligate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A price or claim that goes beyond sensible limits?",
+        "answer": "Extravagant"
+       },
+       {
+        "question": "A literary word for wastefulness or lavish generosity?",
+        "answer": "Prodigal"
+       },
+       {
+        "question": "A noun for someone who squanders money?",
+        "answer": "Prodigal or spendthrift"
+       },
+       {
+        "question": "Morally unrestrained living?",
+        "answer": "Profligate"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 11,
    "previous": "88c79418",
    "next": "6625539b",
@@ -816,7 +1124,51 @@
     }
    ],
    "explanation": "To traduce someone is to damage their reputation by speaking ill of them. Hamlet has been brought up with the custom, “to the manner born,” but calls it more honorable to break than to keep. He does not deny the drinking. His complaint is that other nations make that one fault stand for the whole people and call the Danes drunkards, with “swinish phrase,” words fit for pigs. The Danes are tax’d, blamed, for the revelry, but the resulting name of drunkards erases the credit due to their finest achievements.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/traduce+vilify+smear",
+     "gloss": "harming a reputation with a false or distorted account, portraying a target as contemptible in abusive terms, trying to discredit someone through an unfair attack, or branding someone or something as disgraceful",
+     "parting": "These words can describe the same attack on a reputation. Traduce emphasizes a false or distorted account that harms someone’s name. Vilify stresses abusive criticism that presents someone or something as wicked, worthless or contemptible. Smear emphasizes an attempt to discredit, especially through false or misleading claims. Stigmatize means to mark someone or something as disgraceful. Falsely calling a rival corrupt can traduce, vilify and smear them, and it can leave that person publicly branded as corrupt.",
+     "test": "Attacking someone’s reputation with a false account? Traduce or smear. Abusive criticism presenting someone or something as wicked or worthless? Vilify. Branding someone or something as disgraceful? Stigmatize. One attack can do several of these.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "traduce",
+       "met": true
+      },
+      {
+       "word": "vilify",
+       "met": false
+      },
+      {
+       "word": "smear",
+       "met": false
+      },
+      {
+       "word": "stigmatize",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Attacking someone’s reputation with a false account?",
+        "answer": "Traduce or smear"
+       },
+       {
+        "question": "Abusive criticism presenting someone or something as wicked or worthless?",
+        "answer": "Vilify"
+       },
+       {
+        "question": "Branding someone or something as disgraceful?",
+        "answer": "Stigmatize"
+       }
+      ],
+      "rest": "One attack can do several of these."
+     }
+    }
+   ],
    "number": 12,
    "previous": "c0e3c476",
    "next": "52acadfc",
@@ -858,7 +1210,47 @@
     }
    ],
    "explanation": "To sate an appetite is to feed it until it wants no more, and the Ghost uses the verb with disgust. Lust, he says, can be joined to “a radiant angel” and still sate itself in a heavenly bed, then go looking for garbage. The images of food turn the queen’s choice into a fall from a feast to scraps, and sate makes her first marriage sound like a meal she has tired of. Lewdness, which tries to court virtue in the first lines, means crude sexual desire. Satisfied is the plainer word.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hunger-and-drink/k/sated+full+replete",
+     "gloss": "satisfied, having eaten enough or well filled",
+     "parting": "Sated, full and replete can all describe someone who has had enough to eat. Sated emphasizes that someone’s appetite has been satisfied, sometimes to the point where another bite would give no pleasure. Full is the ordinary word for having eaten enough or feeling filled. Replete is a more formal word for being well filled or satisfied after eating. All three words can describe the same person after a meal, and none tells you exactly how much they ate or whether they feel comfortable.",
+     "test": "Which words can describe a diner who has eaten their fill? *Sated*, *full* or *replete*. The everyday word for having eaten enough or feeling no room for more? *Full*. Well filled after eating, more formally? *Replete*. These choices change the emphasis or tone, not necessarily the degree of fullness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sated",
+       "met": true
+      },
+      {
+       "word": "full",
+       "met": false
+      },
+      {
+       "word": "replete",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can describe a diner who has eaten their fill?",
+        "answer": "Sated, full or replete"
+       },
+       {
+        "question": "The everyday word for having eaten enough or feeling no room for more?",
+        "answer": "Full"
+       },
+       {
+        "question": "Well filled after eating, more formally?",
+        "answer": "Replete"
+       }
+      ],
+      "rest": "These choices change the emphasis or tone, not necessarily the degree of fullness."
+     }
+    }
+   ],
    "number": 13,
    "previous": "6625539b",
    "next": "7fc16905",
@@ -900,7 +1292,47 @@
     }
    ],
    "explanation": "Sinews are the tough cords that tie muscle to bone, and in older English they also stand for bodily strength, which is why Hamlet can order them to hold him up. He tells his heart to hold, and asks his sinews not to grow “instant old,” old in an instant, but to bear him “stiffly up” and keep him on his feet. The plea makes the shock physical, a young man feeling his strength drain away at once.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "body/k/sinew+tendon+ligament",
+     "gloss": "a tough cord in the body or lean, muscular strength, a cord joining muscle to bone, or a cord joining bone to bone",
+     "parting": "Sinew, tendon and ligament are the tough cords that hold the body together; tendon and ligament name two specific connections, and sinew is the older, looser word for either. A tendon joins a muscle to a bone: the Achilles tendon at the heel. A ligament joins one bone to another at a joint, as in the knee. Sinew covers both kinds, and also the hard, stringy strength they stand for: all muscle and sinew. A doctor treats a torn tendon or ligament; sinew turns up more in stories and in figures of speech, such as the sinews of war.",
+     "test": "An older, less exact word for a tough cord in the body, or for lean, muscular strength in everyday speech and literature? *Sinew*. What is the anatomical term for the cord joining a muscle to a bone? *Tendon*. What is the anatomical term for the band joining two bones at a joint? *Ligament*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sinew",
+       "met": true
+      },
+      {
+       "word": "tendon",
+       "met": false
+      },
+      {
+       "word": "ligament",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An older, less exact word for a tough cord in the body, or for lean, muscular strength in everyday speech and literature?",
+        "answer": "Sinew"
+       },
+       {
+        "question": "What is the anatomical term for the cord joining a muscle to a bone?",
+        "answer": "Tendon"
+       },
+       {
+        "question": "What is the anatomical term for the band joining two bones at a joint?",
+        "answer": "Ligament"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "52acadfc",
    "next": "781a7747",
@@ -951,7 +1383,55 @@
     }
    ],
    "explanation": "Pernicious means seriously harmful, often in a way that works slowly or out of sight. Today it is used mostly of things, as in a pernicious influence or a pernicious myth, but Hamlet aims it at a person, his mother, as if she were a poison at work in the family. The word opens his outburst, before the plainer abuse of “villain, villain, smiling damned villain,” which is meant for his uncle. His tables are a pocket notebook of writing tablets, and “meet it is I set it down” means it is fitting that I write it down. What he writes is the lesson that a man can smile and smile and still be a villain, and “at least I am sure it may be so in Denmark” adds a dry, bitter joke at his own country’s expense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/pernicious+deleterious+harmful",
+     "gloss": "seriously damaging, a formal word for causing damage, the broad everyday word for causing damage and damaging or offensive",
+     "parting": "Pernicious, deleterious, harmful and noxious can all describe things that cause harm, though they differ in tone and emphasis. Harmful is the broad everyday word. Deleterious is a more formal word for damaging, often used when discussing harm to health. Pernicious emphasizes serious harm, often subtle or gradual; it can condemn an idea or habit, but is not restricted to moral harm. Noxious means damaging, especially to living things, or very unpleasant or offensive. It suits fumes, substances and bad influences without requiring that they act as poisons. The same influence can be harmful, deleterious, pernicious or noxious, with a change of emphasis or tone rather than a different way of doing harm.",
+     "test": "Do you want to stress how destructive an influence is, as when it works against someone little by little? *Pernicious*. A more formal word for causing damage? *Deleterious*. The general word for causing damage? *Harmful*. Which word for harmful fumes can also describe a smell that is simply very unpleasant? *Noxious*. Pernicious emphasizes serious harm, and noxious need not mean poisonous.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pernicious",
+       "met": true
+      },
+      {
+       "word": "deleterious",
+       "met": false
+      },
+      {
+       "word": "harmful",
+       "met": false
+      },
+      {
+       "word": "noxious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Do you want to stress how destructive an influence is, as when it works against someone little by little?",
+        "answer": "Pernicious"
+       },
+       {
+        "question": "A more formal word for causing damage?",
+        "answer": "Deleterious"
+       },
+       {
+        "question": "The general word for causing damage?",
+        "answer": "Harmful"
+       },
+       {
+        "question": "Which word for harmful fumes can also describe a smell that is simply very unpleasant?",
+        "answer": "Noxious"
+       }
+      ],
+      "rest": "Pernicious emphasizes serious harm, and noxious need not mean poisonous."
+     }
+    }
+   ],
    "number": 15,
    "previous": "7fc16905",
    "next": "e4b8a7d3",
@@ -993,7 +1473,39 @@
     }
    ],
    "explanation": "Ambiguous means open to more than one meaning, so that it is unclear which is intended. Hamlet warns his friends that he may choose to put on an antic disposition, a mad, clownish manner, and makes them swear, as they hope for God’s mercy, never to hint that they know his secret by any ambiguous giving out, any remark that could be taken two ways. He acts out exactly what he forbids: arms folded knowingly, a shake of the head, and the half-sentences of someone who could say more, like “Well, we know” or “We could and if we would,” meaning we could if we wished. They are ambiguous because they suggest a secret while naming nothing. Ambivalent is easily confused with it, but it describes mixed feelings about something, not a meaning that can be read two ways.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/c/ambiguous+ambivalent",
+     "gloss": "open to different interpretations, or having or showing mixed feelings",
+     "parting": "Ambiguous and ambivalent can both describe a response. Ambiguous means open to more than one interpretation. Ambivalent describes mixed or conflicting feelings, such as wanting something while also dreading it. An ambiguous response leaves its meaning uncertain; an ambivalent response expresses feelings pulling in different directions. A response can be both, but mixed feelings need not be expressed unclearly, and unclear wording need not reveal mixed feelings.",
+     "test": "Open to more than one interpretation? Ambiguous. Having or showing mixed or conflicting feelings? Ambivalent. The same response can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ambiguous",
+       "met": true
+      },
+      {
+       "word": "ambivalent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Open to more than one interpretation?",
+        "answer": "Ambiguous"
+       },
+       {
+        "question": "Having or showing mixed or conflicting feelings?",
+        "answer": "Ambivalent"
+       }
+      ],
+      "rest": "The same response can be both."
+     }
+    }
+   ],
    "number": 16,
    "previous": "781a7747",
    "next": "29490405",
@@ -1052,6 +1564,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1142,6 +1655,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1245,6 +1759,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1334,6 +1849,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1419,6 +1935,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1504,7 +2021,47 @@
     }
    ],
    "explanation": "An epitaph is a short text in memory of someone who has died, often carved on a gravestone. Hamlet warns that actors can damage a living reputation more than a bad epitaph can hurt a dead one. Polonius promises to treat them according to their desert—what they deserve—but Hamlet turns that tidy principle into a joke: applied to everyone, it would leave no one unpunished. His final appeal is generous: let the host’s own honor determine the welcome.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "death-and-mourning/k/elegy+eulogy+epitaph",
+     "gloss": "a reflective poem or a lament in verse or music, praise given in a speech or in writing, and a memorial text or brief final judgment",
+     "parting": "Elegy, eulogy and epitaph can all be tributes: an elegy often mourns, a eulogy praises and an epitaph offers a few words of remembrance. An elegy is often a poem or musical work lamenting someone or something lost, though a poem of serious reflection can also be an elegy. A eulogy is a speech or piece of writing in praise, often delivered at a funeral but not restricted to the dead. An epitaph is a short text in memory of the dead, often inscribed on a grave or memorial. By extension it can be a brief final judgment on something that has ended.",
+     "test": "A poem or musical work of mourning? *Elegy*. Praise in a speech or in writing, often at a funeral? *Eulogy*. A few words on a gravestone, or a last word on something finished? *Epitaph*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elegy",
+       "met": false
+      },
+      {
+       "word": "eulogy",
+       "met": false
+      },
+      {
+       "word": "epitaph",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A poem or musical work of mourning?",
+        "answer": "Elegy"
+       },
+       {
+        "question": "Praise in a speech or in writing, often at a funeral?",
+        "answer": "Eulogy"
+       },
+       {
+        "question": "A few words on a gravestone, or a last word on something finished?",
+        "answer": "Epitaph"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "90cc422a",
    "next": "5c4c984b",
@@ -1631,6 +2188,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1691,7 +2249,43 @@
     }
    ],
    "explanation": "Pious describes religious devotion, in feeling or in practice. The prayer book makes Polonius reflect that people often use “devotion’s visage,” a devout face, and “pious action” to sugar over the devil himself. The word pious need not imply pretense. The image of sweetening something evil creates the suspicion. “’Tis too much prov’d” means it has been shown too often.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/pious+devout+sanctimonious",
+     "gloss": "religiously devoted or making a show of goodness, and deeply religious or wholeheartedly committed",
+     "parting": "Pious and devout can both describe deep religious commitment, whether felt inwardly or shown in worship and conduct. A pious believer and a devout believer may be equally sincere. Pious also has a critical use for a show of virtue or religious goodness; devout does not ordinarily carry that suggestion. A pious hope has little prospect of fulfillment, while devout can extend to wholehearted commitment outside religion.",
+     "test": "Deep religious commitment? Pious or devout. A show of goodness, or a hope with little prospect of fulfillment? Pious. Wholehearted commitment to a cause outside religion? Devout.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pious",
+       "met": true
+      },
+      {
+       "word": "devout",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep religious commitment?",
+        "answer": "Pious or devout"
+       },
+       {
+        "question": "A show of goodness, or a hope with little prospect of fulfillment?",
+        "answer": "Pious"
+       },
+       {
+        "question": "Wholehearted commitment to a cause outside religion?",
+        "answer": "Devout"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "1cc080ce",
    "next": "40a94bdd",
@@ -1746,7 +2340,55 @@
     }
    ],
    "explanation": "A calamity is a disaster that brings great suffering. Hamlet gives calamity a long life of its own. At first he imagines death as a sleep that ends every pain. Then he remembers that sleepers dream. That is “the rub,” the difficulty that stops him. “The respect” is what gives him pause. The thought of what might come after death makes him hesitate, and so the suffering he knows can go on for years.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/calamity+mishap+setback",
+     "gloss": "a disaster, an unfortunate accident, a check on progress and bad luck",
+     "parting": "Calamity, mishap, setback and misfortune can describe overlapping kinds of trouble. Calamity emphasizes serious damage or distress. Mishap names an unfortunate accident, often a minor one but not necessarily. Setback emphasizes a check or reversal in progress, without guaranteeing recovery. Misfortune is the broad term for bad luck or an unhappy event. A single accident may be a mishap, a setback and a misfortune; calling it a calamity gives its consequences greater weight.",
+     "test": "Mainly serious damage or distress? Calamity. An unfortunate accident? Mishap or misfortune. Progress interrupted or reversed? Setback. Bad luck, or an unhappy event in the broad sense? Misfortune. More than one may describe the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calamity",
+       "met": true
+      },
+      {
+       "word": "mishap",
+       "met": false
+      },
+      {
+       "word": "setback",
+       "met": false
+      },
+      {
+       "word": "misfortune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly serious damage or distress?",
+        "answer": "Calamity"
+       },
+       {
+        "question": "An unfortunate accident?",
+        "answer": "Mishap or misfortune"
+       },
+       {
+        "question": "Progress interrupted or reversed?",
+        "answer": "Setback"
+       },
+       {
+        "question": "Bad luck, or an unhappy event in the broad sense?",
+        "answer": "Misfortune"
+       }
+      ],
+      "rest": "More than one may describe the same event."
+     }
+    }
+   ],
    "number": 26,
    "previous": "4acc5f79",
    "next": "6a566141",
@@ -1827,6 +2469,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1865,6 +2508,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1934,7 +2578,39 @@
     }
    ],
    "explanation": "An enterprise is an undertaking, and “enterprises of great pith and moment” are plans of real weight and importance, the kind that should end in action. Instead they turn aside like currents of water and “lose the name of action.” The image before it explains why. The native hue, the natural healthy color, of resolution is “sicklied o’er with the pale cast of thought,” like a ruddy face turning pale and sick, so a firm decision weakens as it is thought over. Conscience in Shakespeare’s English could also mean inward reflection, so the line warns against too much thought as well as a troubled sense of right and wrong.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ambition/k/initiative+enterprise",
+     "gloss": "starting without prompting and taking things on resourcefully",
+     "parting": "As personal qualities, initiative and enterprise both suggest a readiness to act rather than wait. Initiative emphasizes starting or acting without instructions. Enterprise emphasizes readiness and resourcefulness in attempting something, often something new or demanding. Taking initiative can be a small first move; showing enterprise may also involve finding an opportunity and making something of it. The same action can show both.",
+     "test": "Acting without waiting to be told? *Initiative*. Showing resourcefulness in taking on a venture? *Enterprise*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "initiative",
+       "met": false
+      },
+      {
+       "word": "enterprise",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting without waiting to be told?",
+        "answer": "Initiative"
+       },
+       {
+        "question": "Showing resourcefulness in taking on a venture?",
+        "answer": "Enterprise"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "6a566141",
    "next": "a265c78f",
@@ -2010,6 +2686,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2099,6 +2776,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2181,7 +2859,145 @@
     }
    ],
    "explanation": "A journeyman was a craftsman who had finished his apprenticeship and worked for a day’s wages under a master. Hamlet makes Nature the master and imagines some actors so unnatural that her journeymen, not Nature herself, must have made them, and made them badly. To strut is to walk stiffly and proudly, as if expecting to be admired, and to bellow is to shout in a deep, loud voice, as a bull does. Together they are the classic faults of an overacting player, and they are the evidence for Hamlet’s joke, men who move and speak so unlike men that they seem badly made.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/dilettante+amateur+journeyman",
+     "gloss": "someone with a shallow interest or little commitment, a nonprofessional or someone dismissed as inept, and a trained or merely competent worker",
+     "parting": "Dilettante, amateur and journeyman describe different kinds of involvement with a skill or subject. Dilettante usually criticizes shallow interest or limited commitment. An amateur is primarily someone who takes up an activity outside a paid profession, regardless of skill; the word can also be a put-down for an inept person. A journeyman is a trained worker who has finished an apprenticeship, and in a broader use the word describes a competent but undistinguished worker or performance. The trade sense does not imply mediocrity, and an amateur need not be a dilettante.",
+     "test": "Criticizing shallow interest or commitment? *Dilettante*. Describing someone who participates outside a paid profession, or sometimes belittling someone as inept? *Amateur*. A qualified tradesperson, or more broadly a competent worker who does not stand out? *Journeyman*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dilettante",
+       "met": false
+      },
+      {
+       "word": "amateur",
+       "met": false
+      },
+      {
+       "word": "journeyman",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Criticizing shallow interest or commitment?",
+        "answer": "Dilettante"
+       },
+       {
+        "question": "Describing someone who participates outside a paid profession, or sometimes belittling someone as inept?",
+        "answer": "Amateur"
+       },
+       {
+        "question": "A qualified tradesperson, or more broadly a competent worker who does not stand out?",
+        "answer": "Journeyman"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "voice/k/bellow+roar+bawl",
+     "gloss": "a deep, loud cry, a full, deep sound, rough shouting or noisy crying, or a harsh cry",
+     "parting": "All four name a loud cry, and a coach can bellow, roar, bawl or squall the same complaint. Bellow and roar can mean nearly the same, and the sound itself usually sets the words apart. Bellow is deep and loud, like a bull’s, and often carries anger, pain or command, though it can be joyous too. Roar is full and deep, like a lion’s. It can express rage or pain or be a burst of laughter, and a crowd, an engine or the sea can also roar. Bawl is rough, loud shouting or noisy crying, especially by a small child. Squall is a harsh, often shrill cry, like a baby’s or a bird’s.",
+     "test": "A deep, powerful shout? Bellow or roar. A full, deep sound like one made by a lion, a crowd or the sea? Roar. A child crying noisily? Bawl or squall. Which word brings out the harsh, shrill sound of a cry? Squall. Someone calling out a name can bawl it or roar it out.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bellow",
+       "met": true
+      },
+      {
+       "word": "roar",
+       "met": false
+      },
+      {
+       "word": "bawl",
+       "met": false
+      },
+      {
+       "word": "squall",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A deep, powerful shout?",
+        "answer": "Bellow or roar"
+       },
+       {
+        "question": "A full, deep sound like one made by a lion, a crowd or the sea?",
+        "answer": "Roar"
+       },
+       {
+        "question": "A child crying noisily?",
+        "answer": "Bawl or squall"
+       },
+       {
+        "question": "Which word brings out the harsh, shrill sound of a cry?",
+        "answer": "Squall"
+       }
+      ],
+      "rest": "Someone calling out a name can bawl it or roar it out."
+     }
+    },
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": true
+      },
+      {
+       "word": "swagger",
+       "met": false
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    }
+   ],
    "number": 31,
    "previous": "0f41317e",
    "next": "81d140d5",
@@ -2244,6 +3060,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2313,7 +3130,47 @@
     }
    ],
    "explanation": "To wince is to grimace or shrink back a little without meaning to when something hurts or you expect it to hurt. Hamlet uses it of a horse. A galled jade is a worn-out horse rubbed sore by its saddle, and it winces, flinching, when the sore is touched. The withers are the ridge between a horse’s shoulders, and unwrung means not chafed. So only the guilty need flinch at this knavish, or wicked, play, while those with free souls, the innocent, feel nothing, and Hamlet says so straight to a king he suspects of murder. The galled horse that winces was already a proverb for a guilty person giving himself away by reacting, and Hamlet turns it against the king.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/wince+grimace+flinch",
+     "gloss": "a slight involuntary reaction to pain or distress, a twisted expression and a quick recoil",
+     "parting": "Wince, grimace and flinch all describe expressions of the face or quick movements of the body; wince and flinch are involuntary reactions, while a grimace is a twisted expression that can also be made deliberately. A wince is a slight involuntary tightening of the face or shrinking movement in response to pain or distress, including embarrassment. A grimace can show pain, disgust or wry amusement, or be put on for effect. A flinch is a quick instinctive movement in reaction to fear, pain or surprise. Wince and flinch can describe the same response to a painful remark: wince often draws attention to visible discomfort, while flinch emphasizes the sudden reaction. The twisted expression of a wince can itself be a grimace. To flinch from a task means to shrink from taking it on.",
+     "test": "A slight involuntary reaction to pain or distress? Wince or flinch. A twisted facial expression, spontaneous or deliberate? Grimace. A sudden, instinctive recoil from fear, pain or surprise? Flinch. One reaction may fit more than one description, and both wince and flinch can describe a response to pain or distress.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wince",
+       "met": true
+      },
+      {
+       "word": "grimace",
+       "met": false
+      },
+      {
+       "word": "flinch",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A slight involuntary reaction to pain or distress?",
+        "answer": "Wince or flinch"
+       },
+       {
+        "question": "A twisted facial expression, spontaneous or deliberate?",
+        "answer": "Grimace"
+       },
+       {
+        "question": "A sudden, instinctive recoil from fear, pain or surprise?",
+        "answer": "Flinch"
+       }
+      ],
+      "rest": "One reaction may fit more than one description, and both wince and flinch can describe a response to pain or distress."
+     }
+    }
+   ],
    "number": 33,
    "previous": "81d140d5",
    "next": "30451496",
@@ -2376,6 +3233,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2436,7 +3294,51 @@
     }
    ],
    "explanation": "Contagion can mean the spread of disease by contact or, in older English, the disease itself. A feeling or an idea can also spread like a disease. In Shakespeare’s time sickness was widely thought to travel through foul air, especially at night, so hell breathing out contagion is both a plague on the night air and evil seeping into the world. The witching time of night is midnight, the hour when witches and spirits were thought to be about, and churchyards yawn, or gape open, as if the graves were giving up their dead. Hamlet feels the infection in himself: he could drink hot blood and do deeds the day would shake to see.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-as-metaphor/k/viral+contagious+infectious",
+     "gloss": "shared fast and widely online, easy for others to catch, readily spreading to others; the spreading itself",
+     "parting": "Viral, contagious and infectious, along with the noun contagion, borrow from disease to describe things passing from person to person; how something spreads usually guides the choice. Viral is the newest, describing something shared quickly and widely, mostly online; said of an illness, viral names its cause, a virus, not how it spreads. Contagious and infectious describe a feeling or influence that people catch from someone else, and laughter or enthusiasm can be called either. Contagious is common for panic as well as laughter, while infectious more often describes a welcome feeling such as good humor. Contagion is the noun for the spreading itself, and keeps more of the medical alarm: the contagion of panic.",
+     "test": "Passed around fast and far, mostly online? *Viral*. A mood that others catch, welcome or not? *Contagious* or *infectious*. The spread of a feeling from person to person? *Contagion*. Infectious is especially common for feelings people are glad to catch.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "viral",
+       "met": false
+      },
+      {
+       "word": "contagious",
+       "met": false
+      },
+      {
+       "word": "infectious",
+       "met": false
+      },
+      {
+       "word": "contagion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Passed around fast and far, mostly online?",
+        "answer": "Viral"
+       },
+       {
+        "question": "A mood that others catch, welcome or not?",
+        "answer": "Contagious or infectious"
+       },
+       {
+        "question": "The spread of a feeling from person to person?",
+        "answer": "Contagion"
+       }
+      ],
+      "rest": "Infectious is especially common for feelings people are glad to catch."
+     }
+    }
+   ],
    "number": 35,
    "previous": "30451496",
    "next": "a9f944b8",
@@ -2478,7 +3380,39 @@
     }
    ],
    "explanation": "Fetters are chains locked around a prisoner’s ankles, and Claudius means to put them on “this fear,” the danger he sees in the prince, which now goes “too free-footed,” walking loose. The chains are a figure for sending Hamlet away under watch, yet the word keeps the feel of iron. “Arm you” means prepare yourselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/r/fetter+chain",
+     "gloss": "a shackle or a literary word for a restraint, and a line of metal links or an everyday word for a restraint",
+     "parting": "Fetter and chain both name physical restraints and can stand for things that limit freedom. Fetter is the more literary word. Fetters are shackles, especially those secured around the ankles, and figurative fetters may be imposed by others or created by one’s own actions. A chain is a line of linked metal rings that can hold a person, an animal or a ship. Its figurative uses are familiar in everyday speech, as in chained to a desk.",
+     "test": "A more literary word for restraints on freedom? *Fetter*. The plain word for linked metal or a binding restraint? *Chain*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fetter",
+       "met": true
+      },
+      {
+       "word": "chain",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more literary word for restraints on freedom?",
+        "answer": "Fetter"
+       },
+       {
+        "question": "The plain word for linked metal or a binding restraint?",
+        "answer": "Chain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "e8312c29",
    "next": "93430b13",
@@ -2550,6 +3484,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2610,7 +3545,39 @@
     }
    ],
    "explanation": "Gilded means covered with a thin layer of gold or gold-colored paint. “Offence’s gilded hand” is the hand of a guilty man loaded with gold, money held out as a bribe, and it can shove justice aside. The idea of a thin gold surface fits as well, since the hand looks rich and fine while what it covers is crime. Often, Claudius goes on, “the wicked prize itself,” the very profit of the crime, buys off the law. In heaven there is no shuffling, no trickery. Action is also a word for a lawsuit, so the courtroom language continues: the case lies there in its true nature, and the guilty are forced to give evidence against themselves, face to face with their faults.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/gilt+gilded",
+     "gloss": "a thin gold layer or coated with one, and gold-coated or wealthy and privileged",
+     "parting": "Gilt and gilded both describe something covered with a thin layer of gold or a gold-colored finish: a gilt frame, a gilded frame. Gilt can also name the layer itself, as in worn gilt; gilded is the usual past tense and participle of gild. Both can suggest wealth or splendor figuratively. Gilded is especially familiar in gilded cage and the Gilded Age, where an impressive surface can conceal something less desirable.",
+     "test": "The gold layer itself? *Gilt*. Usual past form of gild? *Gilded*. Either word can describe a gold-covered object, though gilded is the usual choice in a gilded cage and the Gilded Age.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gilt",
+       "met": false
+      },
+      {
+       "word": "gilded",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The gold layer itself?",
+        "answer": "Gilt"
+       },
+       {
+        "question": "Usual past form of gild?",
+        "answer": "Gilded"
+       }
+      ],
+      "rest": "Either word can describe a gold-covered object, though gilded is the usual choice in a gilded cage and the Gilded Age."
+     }
+    }
+   ],
    "number": 38,
    "previous": "93430b13",
    "next": "b58d76c1",
@@ -2712,7 +3679,47 @@
     }
    ],
    "explanation": "To chide someone is to scold or reproach them. Hamlet expects his father’s ghost to rebuke him for delaying the revenge he was commanded to carry out. Tardy means late or slow when action was expected sooner. Calling himself a “tardy son” makes the failure personal as well as practical: he has let his father down. “Laps’d in time and passion” means that he has let time and strong feeling slip by, and the “dread command” is the awe-inspiring order he has not yet carried out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/belated+tardy+overdue",
+     "gloss": "later than expected, late or slow to act, and past the expected time or long needed",
+     "parting": "Belated, tardy and overdue can all describe something that comes later than it should, though each stresses something different. Belated describes something coming or happening later than expected or appropriate, such as belated thanks. Tardy describes arriving late or acting slowly, often as a fault. Overdue means the expected time has passed or something has been needed for some time. An overdue train may still be awaited or a library book may still need to be returned, while a long-overdue apology can be one that has finally come. The same recognition can be all three.",
+     "test": "An apology that finally comes long after it was needed? *Belated*, *tardy* or *overdue*. Slow to act or respond? *Tardy*. Past the expected time, or needed for a long time? *Overdue*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "belated",
+       "met": false
+      },
+      {
+       "word": "tardy",
+       "met": true
+      },
+      {
+       "word": "overdue",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An apology that finally comes long after it was needed?",
+        "answer": "Belated, tardy or overdue"
+       },
+       {
+        "question": "Slow to act or respond?",
+        "answer": "Tardy"
+       },
+       {
+        "question": "Past the expected time, or needed for a long time?",
+        "answer": "Overdue"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 40,
    "previous": "b58d76c1",
    "next": "5c08ea25",
@@ -2767,7 +3774,55 @@
     }
    ],
    "explanation": "A convocation is a formal assembly called together by authority, especially of clergy or of a university. The grand word dresses the worms up as a solemn council, and politic, shrewd in matters of state, makes them a gathering of statesmen. Many readers hear a pun on the Diet of Worms, the assembly the emperor held in 1521 in the German city of Worms, since a diet is both what one eats and a formal assembly. “Your worm is your only emperor for diet” then makes the worm the one true ruler of eating. “Variable service” makes king and beggar two different dishes served at the same table: the worms finally erase their rank.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ceremonies-and-occasions/k/convocation+assembly+gathering",
+     "gloss": "a formally summoned meeting, people meeting for a common purpose or a deliberative body, a coming together of people, or a council often held privately",
+     "parting": "Convocation, assembly, gathering and conclave all name groups of people coming together, though they differ in how formal, organized or private the meeting is. A convocation is a formally summoned meeting, especially of a university or church; it can also name the body that meets. An assembly is a group meeting for a common purpose, or an established deliberative body. Gathering is the broad word for people coming together, formally or informally. A conclave is a meeting or council, often private, and specifically the cardinals’ meeting to elect a pope. A convocation or conclave can also be called an assembly or gathering, though those broader words leave particular details unstated.",
+     "test": "Which word emphasizes that a large assembly has been formally called together? *Convocation*. An established body that meets to debate and make decisions, such as a legislature? *Assembly*. The broad word for people coming together, formally or informally? *Gathering*. Which word suggests a private council and specifically names the cardinals’ meeting to elect a pope? *Conclave*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "convocation",
+       "met": true
+      },
+      {
+       "word": "assembly",
+       "met": false
+      },
+      {
+       "word": "gathering",
+       "met": false
+      },
+      {
+       "word": "conclave",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes that a large assembly has been formally called together?",
+        "answer": "Convocation"
+       },
+       {
+        "question": "An established body that meets to debate and make decisions, such as a legislature?",
+        "answer": "Assembly"
+       },
+       {
+        "question": "The broad word for people coming together, formally or informally?",
+        "answer": "Gathering"
+       },
+       {
+        "question": "Which word suggests a private council and specifically names the cardinals’ meeting to elect a pope?",
+        "answer": "Conclave"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 41,
    "previous": "f1ebe414",
    "next": "517b08e6",
@@ -2827,7 +3882,82 @@
     }
    ],
    "explanation": "Craven condemns a lack of courage with contempt, and Hamlet aims it at himself. A scruple is a doubt about what is right that holds someone back. His “craven scruple” of thinking too precisely about the outcome turns such doubt into a suspected cover for fear. His arithmetic makes the accusation vivid: one part wisdom to three parts cowardice. He sets an animal’s unthinking life against the human power to reason, then suspects his own reasoning of becoming an excuse for inaction. The judgment belongs to Hamlet’s self-reproach; it does not settle whether his hesitation is cowardly.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/cowardly+craven+spineless",
+     "gloss": "lacking courage, shamefully cowardly and weak-willed",
+     "parting": "Cowardly, craven and spineless all condemn a failure of courage or resolve, but each aims the criticism differently. Cowardly and craven both criticize a lack of courage. Craven sounds more formal and expresses stronger scorn. Either can apply regardless of the kind of danger or whether anyone neglected a duty. Spineless points to a lack of firmness or resolve, often shown in giving way to pressure. The same retreat or decision can be called cowardly, craven or spineless, depending on whether the speaker stresses fear, contempt or weak resolve.",
+     "test": "Lacking courage? Cowardly or craven. Expressing stronger scorn for a lack of courage? Craven. Weak resolve? Spineless. The three judgments can overlap in the same conduct.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cowardly",
+       "met": false
+      },
+      {
+       "word": "craven",
+       "met": true
+      },
+      {
+       "word": "spineless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking courage?",
+        "answer": "Cowardly or craven"
+       },
+       {
+        "question": "Expressing stronger scorn for a lack of courage?",
+        "answer": "Craven"
+       },
+       {
+        "question": "Weak resolve?",
+        "answer": "Spineless"
+       }
+      ],
+      "rest": "The three judgments can overlap in the same conduct."
+     }
+    },
+    {
+     "id": "shame-and-guilt/k/qualm+scruple+misgiving",
+     "gloss": "uneasy doubt, moral hesitation, and worry about a decision or outcome",
+     "parting": "A qualm, a scruple and a misgiving can all be an uneasy doubt about the same action. Qualm highlights the troubled feeling, often about whether something is right or wise. Scruple more specifically concerns what is morally right or proper. Misgiving stresses worry or apprehension about a decision or its consequences, and that worry can also be about right and wrong. These are differences of emphasis, not separate feelings that rule one another out.",
+     "test": "Hesitating over whether it is right to read someone’s private letter? Qualm or scruple. Worried about how a plan will turn out? Qualm or misgiving. Scruple puts the moral question first, while misgiving draws attention to the outcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "qualm",
+       "met": false
+      },
+      {
+       "word": "scruple",
+       "met": true
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hesitating over whether it is right to read someone’s private letter?",
+        "answer": "Qualm or scruple"
+       },
+       {
+        "question": "Worried about how a plan will turn out?",
+        "answer": "Qualm or misgiving"
+       }
+      ],
+      "rest": "Scruple puts the moral question first, while misgiving draws attention to the outcome."
+     }
+    }
+   ],
    "number": 42,
    "previous": "5c08ea25",
    "next": "3fc5ca3b",
@@ -2878,7 +4008,47 @@
     }
    ],
    "explanation": "Superfluous means more than is needed. Claudius says sorrows come not as “single spies,” lone scouts, but in battalions, whole companies of soldiers. Then he compares his troubles to “a murdering piece,” a cannon loaded with small shot that scattered as it flew. Each sorrow strikes him like one of its pellets, in many places at once, so he dies many times over, and every death after the first is superfluous, since one would be enough. The military images build from scouts to an army to a cannon.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/otiose+idle+superfluous",
+     "gloss": "lacking substance, unnecessary or uncalled for",
+     "parting": "Idle, superfluous and gratuitous can all criticize something as empty, unnecessary or unjustified. Idle talk, threats or fears lack useful purpose, serious intent or real grounds. Superfluous means more than is needed or wanted: superfluous words, a superfluous visit. Gratuitous means uncalled for or lacking justification: a gratuitous insult or gratuitous worry. Something gratuitous can still have a motive; the word questions whether it is warranted.",
+     "test": "Lacking serious intent, useful purpose or real grounds? *Idle*. More than is needed or wanted? *Superfluous*. Uncalled for or lacking justification? *Gratuitous*. A threat or remark may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "superfluous",
+       "met": true
+      },
+      {
+       "word": "gratuitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking serious intent, useful purpose or real grounds?",
+        "answer": "Idle"
+       },
+       {
+        "question": "More than is needed or wanted?",
+        "answer": "Superfluous"
+       },
+       {
+        "question": "Uncalled for or lacking justification?",
+        "answer": "Gratuitous"
+       }
+      ],
+      "rest": "A threat or remark may fit more than one description."
+     }
+    }
+   ],
    "number": 43,
    "previous": "517b08e6",
    "next": "b2e719e6",
@@ -2920,7 +4090,47 @@
     }
    ],
    "explanation": "Impetuous describes hasty action or forceful, headlong movement. The gentleman compares Laertes to an ocean overflowing its list, or boundary, and swallowing the flats, the low land along the shore. Even the flood, he says, is no more forceful than Laertes at the head of a riotous group overwhelming the king’s officers. The comparison gives the uprising a physical momentum.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/impulsive+impetuous+rash",
+     "gloss": "acting on a sudden urge, acting hastily and often forcefully, and taking too little care",
+     "parting": "An action taken without stopping to think can be called impulsive, impetuous or rash, though each highlights a different side of it. Impulsive emphasizes acting on a sudden urge without planning. Impetuous suggests hasty action, often with force or strong feeling, and can also describe forceful movement, such as a torrent. Rash criticizes a lack of caution or proper thought. An impulsive gesture can also be generous or welcome; whether it is rash depends on how its risks are judged.",
+     "test": "Acting on a sudden urge without planning? *Impulsive*. Is the emphasis on rushing ahead without thinking things through? *Impetuous*. Criticizing someone for acting without enough thought or caution? *Rash*. All three may fit one action, though a welcome impulsive gesture need not be judged rash.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impulsive",
+       "met": false
+      },
+      {
+       "word": "impetuous",
+       "met": true
+      },
+      {
+       "word": "rash",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting on a sudden urge without planning?",
+        "answer": "Impulsive"
+       },
+       {
+        "question": "Is the emphasis on rushing ahead without thinking things through?",
+        "answer": "Impetuous"
+       },
+       {
+        "question": "Criticizing someone for acting without enough thought or caution?",
+        "answer": "Rash"
+       }
+      ],
+      "rest": "All three may fit one action, though a welcome impulsive gesture need not be judged rash."
+     }
+    }
+   ],
    "number": 44,
    "previous": "3fc5ca3b",
    "next": "12219fe8",
@@ -2987,6 +4197,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3060,7 +4271,59 @@
     }
    ],
    "explanation": "To abate something is to make it less forceful or intense. Claudius pictures love as a candle flame with a wick or snuff inside it, the charred end of the wick, that will in time abate it, burning it low. Nothing stays at the same pitch of goodness, he says, since even goodness grown to a “pleurisy,” used in the old sense of an excess, dies of its own too much. A resolve, he goes on, has as many abatements, weakenings, and delays as there are tongues, hands and chances to interfere, so what we mean to do we should do while we still want to.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/wane+dwindle+ebb",
+     "gloss": "fading strength, a gradual decrease, a tide or feeling receding, and a force easing",
+     "parting": "Wane, dwindle, ebb and abate overlap in describing something growing smaller or weaker. Wane commonly suggests fading power, intensity or extent. Dwindle emphasizes a gradual decrease in amount, size or strength. Ebb borrows the image of an outgoing tide for something draining away. Abate commonly describes a force or feeling becoming less intense, especially something unwelcome. Enthusiasm can wane, dwindle, ebb or abate.",
+     "test": "Less of the moon’s bright face visible night after night? Wane. The number of evenings left falling one by one? Dwindle. Draining away, like a tide? Ebb. A storm easing in force? Abate. Enthusiasm gradually growing weaker? Wane, dwindle, ebb or abate. Several may fit the same change.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wane",
+       "met": false
+      },
+      {
+       "word": "dwindle",
+       "met": false
+      },
+      {
+       "word": "ebb",
+       "met": false
+      },
+      {
+       "word": "abate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Less of the moon’s bright face visible night after night?",
+        "answer": "Wane"
+       },
+       {
+        "question": "The number of evenings left falling one by one?",
+        "answer": "Dwindle"
+       },
+       {
+        "question": "Draining away, like a tide?",
+        "answer": "Ebb"
+       },
+       {
+        "question": "A storm easing in force?",
+        "answer": "Abate"
+       },
+       {
+        "question": "Enthusiasm gradually growing weaker?",
+        "answer": "Wane, dwindle, ebb or abate"
+       }
+      ],
+      "rest": "Several may fit the same change."
+     }
+    }
+   ],
    "number": 46,
    "previous": "12219fe8",
    "next": "30421e52",
@@ -3102,7 +4365,43 @@
     }
    ],
    "explanation": "Remiss means careless about something one ought to attend to. Claudius describes Hamlet as remiss, “most generous, and free from all contriving,” so trusting and so free of scheming himself that he will not peruse the foils, look them over carefully before the match. Claudius counts on that trust to let an unbated sword, with its point still sharp, pass among the blunted practice foils. Hamlet’s generous nature becomes the weakness the plot will exploit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/remiss+negligent+careless",
+     "gloss": "falling short on a duty, failing to take proper care and not being careful enough",
+     "parting": "You can use remiss, negligent or careless to criticize a lack of care, though they differ in formality and how broadly they apply. Remiss especially concerns duties you ought to have carried out and often sounds formal. Negligent also stresses failing to take proper care; it can describe a serious failure or an ordinary lapse. Careless is the everyday word and covers wider ground, such as an unintentional mistake or a casual manner. Remiss and negligent can both describe someone who has left a duty undone, and the three words do not set a fixed scale of seriousness.",
+     "test": "Insufficient attention to a duty? Remiss or negligent. Lack of care more generally, in everyday wording? Careless. Any of the three can concern a serious failure.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remiss",
+       "met": true
+      },
+      {
+       "word": "negligent",
+       "met": false
+      },
+      {
+       "word": "careless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Insufficient attention to a duty?",
+        "answer": "Remiss or negligent"
+       },
+       {
+        "question": "Lack of care more generally, in everyday wording?",
+        "answer": "Careless"
+       }
+      ],
+      "rest": "Any of the three can concern a serious failure."
+     }
+    }
+   ],
    "number": 47,
    "previous": "9bebd444",
    "next": "e9bd8604",
@@ -3144,7 +4443,47 @@
     }
    ],
    "explanation": "Circumvent here has the older sense of outwitting someone. Hamlet imagines a politician so scheming that he would try to outwit God himself. “Pate” means head, and “o’er-offices” suggests exercising authority over someone: the gravedigger now lords it over the skull, reversing the power the dead man once enjoyed. Politician carries blame in this line, a crafty schemer rather than simply someone in government. The absurd ambition to outwit God ends in a skull in the dirt. In present-day use, circumvent more often takes a rule or obstacle as its object: finding a way around what blocks one’s purpose.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/circumvent+evade+bypass",
+     "gloss": "getting past an obstacle: by finding a way around it (often a clever one), by dodging it or by simply going around",
+     "parting": "Circumvent, evade and bypass can all describe getting around an obstacle or restriction. Circumvent often emphasizes finding a clever way around it. Evade emphasizes escaping or avoiding something, including a pursuer, responsibility or direct answer. Bypass emphasizes going around something or leaving out an intermediate step. The same rule can be circumvented, evaded or bypassed; none of these words alone establishes whether the action is lawful or honest.",
+     "test": "Finding a way around a restriction? Circumvent, evade or bypass. Dodging a pursuer or a direct question? Evade. Which verb emphasizes skipping a step, as when you go straight to the director? Bypass. The same maneuver may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "circumvent",
+       "met": true
+      },
+      {
+       "word": "evade",
+       "met": false
+      },
+      {
+       "word": "bypass",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Finding a way around a restriction?",
+        "answer": "Circumvent, evade or bypass"
+       },
+       {
+        "question": "Dodging a pursuer or a direct question?",
+        "answer": "Evade"
+       },
+       {
+        "question": "Which verb emphasizes skipping a step, as when you go straight to the director?",
+        "answer": "Bypass"
+       }
+      ],
+      "rest": "The same maneuver may fit more than one."
+     }
+    }
+   ],
    "number": 48,
    "previous": "30421e52",
    "next": "563e7174",
@@ -3244,6 +4583,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3313,7 +4653,70 @@
     }
    ],
    "explanation": "To abhor something is to feel intense disgust at it. Hamlet remembers riding on Yorick’s back as a child. Now, with the skull in his hands, the thought of being so close to Yorick makes him feel sick. Yet he can still picture the lips he kissed. A gibe, also spelled jibe, is a mocking remark. Hamlet turns from talking about Yorick to asking him for one last joke at the expense of his own grin.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/r/abhor+hate",
+     "gloss": "a formal word for strong dislike that often suggests disgust, and an everyday word for strong dislike",
+     "parting": "When you want to express strong dislike, hate is the broader, everyday choice, whereas abhor is more formal. Abhor often suggests disgust or revulsion. People often use it to condemn something like cruelty in strong terms, though they can also abhor a person or other things. Hate covers everything from deep moral hostility to casual dislike of food or weather.",
+     "test": "Strong dislike or revulsion, in a formal word? *Abhor*. Strong or casual dislike, in the everyday word? *Hate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "abhor",
+       "met": true
+      },
+      {
+       "word": "hate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Strong dislike or revulsion, in a formal word?",
+        "answer": "Abhor"
+       },
+       {
+        "question": "Strong or casual dislike, in the everyday word?",
+        "answer": "Hate"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "blame/k/jibe+barb",
+     "gloss": "a mocking dig, and a pointed remark meant to hurt",
+     "parting": "A jibe and a barb can both be hurtful remarks. A jibe mocks or insults, often to score a point at someone’s expense. A barb emphasizes a remark’s pointed, hurtful edge, which can be concealed beneath polite wording. The same remark can be both: jibe draws attention to the mockery, barb to the sting. Jibe is also spelled gibe.",
+     "test": "A mocking dig? *Jibe*. A pointed remark that stings? *Barb*. The labels can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jibe",
+       "met": true
+      },
+      {
+       "word": "barb",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A mocking dig?",
+        "answer": "Jibe"
+       },
+       {
+        "question": "A pointed remark that stings?",
+        "answer": "Barb"
+       }
+      ],
+      "rest": "The labels can overlap."
+     }
+    }
+   ],
    "number": 50,
    "previous": "563e7174",
    "next": "47d6c4e1",
@@ -3389,6 +4792,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3466,7 +4870,39 @@
     }
    ],
    "explanation": "Churlish criticizes a surly, mean-spirited lack of kindness. Laertes applies it to the priest’s refusal to give Ophelia the full burial service. Requiem means a service or chant for the dead; “peace-parted souls” are those believed to have died at peace with God. Laertes answers the refusal by imagining his sister as a ministering angel while the priest howls in hell.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/churlish+boorish+rude",
+     "gloss": "surly or grudging rudeness, and a lack of warmth or courtesy",
+     "parting": "Churlish and ungracious both fault a lack of ordinary warmth, and a grudging refusal can be either. Churlish suggests surly or mean-spirited behavior: a churlish refusal, it would be churlish not to thank them. Ungracious criticizes a response that lacks the warmth, generosity or good manners expected, as when a gift, a defeat or an apology is met without grace.",
+     "test": "Surly or mean-spirited behavior? *Churlish*. A response lacking the warmth, generosity or good manners expected? *Ungracious*. A grudging refusal can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "churlish",
+       "met": true
+      },
+      {
+       "word": "ungracious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Surly or mean-spirited behavior?",
+        "answer": "Churlish"
+       },
+       {
+        "question": "A response lacking the warmth, generosity or good manners expected?",
+        "answer": "Ungracious"
+       }
+      ],
+      "rest": "A grudging refusal can be both."
+     }
+    }
+   ],
    "number": 52,
    "previous": "47d6c4e1",
    "next": "bedce25f",
@@ -3517,7 +4953,47 @@
     }
    ],
    "explanation": "To strew is to scatter things loosely over a surface, so that they lie here and there across it. “Sweets to the sweet” gives sweet-smelling flowers to a sweet girl, and the queen had hoped to deck Ophelia’s bride-bed with them, not to strew her grave. Flowers were strewn for weddings as well as funerals, so the same loving gesture has become a burial instead of a marriage.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/strew+scatter+litter",
+     "gloss": "spread things loosely over a surface, distribute them in separate places or leave them lying about untidily",
+     "parting": "Strew, scatter and litter all describe things lying across an area rather than neatly gathered. Strew means to spread things loosely over a surface: petals strewn along a path. Scatter means to spread things about, and scattered can describe things lying at separate points without saying how they got there. Litter emphasizes things left about untidily, often trash. Papers can be strewn, scattered or littered across the same floor, with each word emphasizing something different about the papers: how loosely they are spread, how they lie in separate places or what a mess they make. Strewn petals can be attractive, while a littered space usually suggests a mess.",
+     "test": "Spread petals loosely along a path? Strew or scatter. Send things flying in different directions? Scatter. Which verb stresses the mess made by things left lying about? Litter. Papers on a floor can be described by all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "strew",
+       "met": true
+      },
+      {
+       "word": "scatter",
+       "met": false
+      },
+      {
+       "word": "litter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spread petals loosely along a path?",
+        "answer": "Strew or scatter"
+       },
+       {
+        "question": "Send things flying in different directions?",
+        "answer": "Scatter"
+       },
+       {
+        "question": "Which verb stresses the mess made by things left lying about?",
+        "answer": "Litter"
+       }
+      ],
+      "rest": "Papers on a floor can be described by all three."
+     }
+    }
+   ],
    "number": 53,
    "previous": "1cb6601f",
    "next": "63731622",
@@ -3559,7 +5035,47 @@
     }
    ],
    "explanation": "“Our indiscretion” means our tendency to act without the caution good judgment would advise. Hamlet praises it. Acting rashly, without stopping to think, has sometimes served him well when deep, careful plots “do pall,” lose their force and come to nothing. From that he draws a larger lesson, that there is a divinity, a god or providence, that shapes the ends of our lives, however roughly we hew them, like a woodcutter roughing out a shape that a finer hand will finish. Indiscretion is usually a fault, and Hamlet turns it into praise, the wisdom of not always being careful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/indiscretion+impropriety",
+     "gloss": "a failure of judgment, a breach of standards or a trivial fault",
+     "parting": "An indiscretion, an impropriety and a peccadillo are all lapses in conduct, and the word you choose says what kind of lapse it was and how lightly or seriously it is judged. An indiscretion is a failure of judgment, especially something said or done that should have stayed private, and it is also a polite name for a scandal or an affair. An impropriety breaks a recognized standard of what is proper, in manners, decency or public ethics: a hint of impropriety, financial impropriety. A peccadillo is a minor, forgivable fault and the word itself makes light of it, sometimes to make a larger wrong sound smaller.",
+     "test": "A lapse of judgment, or a polite name for a scandal? *Indiscretion*. A breach of a known standard, in manners or ethics? *Impropriety*. A small fault, made light of? *Peccadillo*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "indiscretion",
+       "met": true
+      },
+      {
+       "word": "impropriety",
+       "met": false
+      },
+      {
+       "word": "peccadillo",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A lapse of judgment, or a polite name for a scandal?",
+        "answer": "Indiscretion"
+       },
+       {
+        "question": "A breach of a known standard, in manners or ethics?",
+        "answer": "Impropriety"
+       },
+       {
+        "question": "A small fault, made light of?",
+        "answer": "Peccadillo"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 54,
    "previous": "bedce25f",
    "next": "37af3fad",
@@ -3621,7 +5137,47 @@
     }
    ],
    "explanation": "Sultry means oppressively hot, commonly with humid air. Hamlet tells Osric to put his bonnet, his hat, back on his head, then calls the weather cold, then sultry, and Osric agrees with each in turn, the cold as “indifferent cold,” fairly cold. The shifting weather is a test of the courtier’s readiness to please, and each polite answer leaves him less sure of what he is saying.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "heat/k/hot+sultry+baking",
+     "gloss": "high temperature, oppressive and often humid heat, and intense oven-like heat",
+     "parting": "Hot, sultry and baking can all describe hot conditions. Hot is the broad word for a high temperature. Sultry commonly suggests humid, oppressive heat, though it can also mean intensely hot without implying moisture. Baking is an emphatic way to say something is extremely hot, calling up the heat of an oven. The same day can be hot, sultry and baking.",
+     "test": "Simply a high temperature? *Hot*. Is it the heavy, humid feel of the heat that stands out? *Sultry*. Heat like an oven’s, to emphasize just how hot something is? *Baking*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hot",
+       "met": false
+      },
+      {
+       "word": "sultry",
+       "met": true
+      },
+      {
+       "word": "baking",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply a high temperature?",
+        "answer": "Hot"
+       },
+       {
+        "question": "Is it the heavy, humid feel of the heat that stands out?",
+        "answer": "Sultry"
+       },
+       {
+        "question": "Heat like an oven’s, to emphasize just how hot something is?",
+        "answer": "Baking"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 55,
    "previous": "63731622",
    "next": "64d91c56",
@@ -3676,7 +5232,55 @@
     }
    ],
    "explanation": "To forestall something is to prevent or hinder it by acting first. Horatio offers to forestall “their repair hither,” the court’s coming to them, by going ahead and telling them that Hamlet is not fit to fence. By speaking first, Horatio hopes to stop the court from coming. Hamlet refuses. “We defy augury” means he will not be ruled by omens. Echoing the gospel saying that not even a sparrow falls without God’s knowledge, he says that a special providence, God’s care, lies behind every event, so whatever is coming will come, now or later, and what matters is to be ready for it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/forestall+prevent",
+     "gloss": "heading off an expected event, keeping something from happening, removing a need or difficulty, or ruling out a possibility",
+     "parting": "Forestall, prevent, obviate and preclude can all describe keeping something from happening. Prevent is the general word for this. Forestall emphasizes getting ahead of an expected event or move: an early explanation can forestall questions, and that effect need not be deliberate. Obviate means to avoid or clear away a difficulty or make something unnecessary: obviate objections, obviate the need for another visit. Preclude means to rule out a possibility, often because a condition makes it impossible: illness may preclude travel. Several can fit the same event, with one stressing acting in advance, another removing a difficulty or need and another closing off an option.",
+     "test": "Is the point that something gets in ahead of an expected event and heads it off? *Forestall*. The general word for keeping something from happening? *Prevent*. Removing a difficulty or making something unnecessary? *Obviate*. What can a prior engagement do if it makes attendance impossible? *Prevent* or *preclude*. Forestall emphasizes acting in advance; an early explanation may forestall, prevent or obviate objections, and a condition may prevent or preclude attendance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forestall",
+       "met": true
+      },
+      {
+       "word": "prevent",
+       "met": false
+      },
+      {
+       "word": "obviate",
+       "met": false
+      },
+      {
+       "word": "preclude",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the point that something gets in ahead of an expected event and heads it off?",
+        "answer": "Forestall"
+       },
+       {
+        "question": "The general word for keeping something from happening?",
+        "answer": "Prevent"
+       },
+       {
+        "question": "Removing a difficulty or making something unnecessary?",
+        "answer": "Obviate"
+       },
+       {
+        "question": "What can a prior engagement do if it makes attendance impossible?",
+        "answer": "Prevent or preclude"
+       }
+      ],
+      "rest": "Forestall emphasizes acting in advance; an early explanation may forestall, prevent or obviate objections, and a condition may prevent or preclude attendance."
+     }
+    }
+   ],
    "number": 56,
    "previous": "37af3fad",
    "next": "b96a5fbc",
@@ -3739,6 +5343,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3799,7 +5404,47 @@
     }
    ],
    "explanation": "Palpable can mean able to be touched or felt, or plainly evident. Osric’s ruling joins the two neatly: a hit in fencing is a touch on the opponent, and he judges this one clearly to have landed. Laertes’s denial makes the firmness of “very palpable” useful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/palpable+tangible+evident",
+     "gloss": "readily felt or plainly obvious, touchable or concrete, and plain to see",
+     "parting": "Palpable, tangible and evident can all say that something is plainly there, though each brings a different image. Palpable and tangible can both mean able to be felt by touch. Figuratively, palpable often makes a feeling seem almost physically present: palpable tension. Tangible often emphasizes concrete, identifiable results or evidence: tangible progress. Evident means plain to see or understand, often from signs. Tension can be palpable, tangible or evident; the choice shifts the image or emphasis rather than marking a fixed degree of certainty.",
+     "test": "Does the tension in a room seem almost physical? *Palpable* or *tangible*. Concrete or definite enough to identify? *Tangible*. Is an error plain to see or understand? *Palpable* or *evident*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "palpable",
+       "met": true
+      },
+      {
+       "word": "tangible",
+       "met": false
+      },
+      {
+       "word": "evident",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the tension in a room seem almost physical?",
+        "answer": "Palpable or tangible"
+       },
+       {
+        "question": "Concrete or definite enough to identify?",
+        "answer": "Tangible"
+       },
+       {
+        "question": "Is an error plain to see or understand?",
+        "answer": "Palpable or evident"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 58,
    "previous": "b96a5fbc",
    "next": null,

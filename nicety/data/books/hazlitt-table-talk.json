@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "Sophistry uses reasoning that sounds clever and convincing but is unsound, often to win a point. A writer eager to defeat an opponent may even try to make black seem white. Each “no” names another worry Hazlitt can forget when he paints. His struggle with nature is friendly because he wants to get the colors right and has no one to defeat.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faulty-argument/k/sophistry+casuistry+spin",
+     "gloss": "clever but misleading reasoning and presentation slanted to favor a particular view",
+     "parting": "Sophistry and spin can both make a case seem persuasive, one through reasoning and the other through presentation. Sophistry emphasizes clever but misleading or unsound reasoning. Someone may use it deliberately to deceive others or to justify something to themselves. Spin emphasizes presentation shaped to favor an interest or interpretation, as in political publicity. It can use selective facts, omissions or misleading and false claims. The terms overlap: a misleading argument can be both sophistry and spin.",
+     "test": "Clever but unsound or misleading reasoning? *Sophistry*. Presentation shaped to favor a particular interpretation? *Spin*. The same case can involve both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sophistry",
+       "met": true
+      },
+      {
+       "word": "spin",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Clever but unsound or misleading reasoning?",
+        "answer": "Sophistry"
+       },
+       {
+        "question": "Presentation shaped to favor a particular interpretation?",
+        "answer": "Spin"
+       }
+      ],
+      "rest": "The same case can involve both."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "73eab354",
@@ -85,7 +117,47 @@
     }
    ],
    "explanation": "Unremitting describes effort that never slackens. Hazlitt imagines color slowly inlaid through years of labor, yet calls the progress delightful. He contrasts that patient making with colors that seem breathed onto the canvas in a moment. Both can be wonderful: sustained exertion can be absorbing and pleasurable as well as difficult.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/unremitting+continual+constant",
+     "gloss": "going on without easing, happening repeatedly or without a break, or remaining present or unchanged",
+     "parting": "Unremitting, continual and constant all describe something that keeps going. Unremitting emphasizes effort, pressure or attention kept up without slackening, as in unremitting care. Continual commonly describes things happening again and again, often with breaks, as in continual disagreements, though it can also mean uninterrupted. Constant can mean present all the time or unchanging, depending on the noun: constant noise, a constant temperature, a constant friend. These words overlap, and unremitting especially draws attention to having no break or relief.",
+     "test": "Is the point that there is no easing or respite? Unremitting. Happening again and again or present all the time? Continual or constant. Unchanging in value or faithful to someone? Constant. Unremitting emphasizes the lack of relief; continual and constant can both describe repeated events or something that goes on without a break, though continual often suggests repeated instances.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unremitting",
+       "met": true
+      },
+      {
+       "word": "continual",
+       "met": false
+      },
+      {
+       "word": "constant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the point that there is no easing or respite?",
+        "answer": "Unremitting"
+       },
+       {
+        "question": "Happening again and again or present all the time?",
+        "answer": "Continual or constant"
+       },
+       {
+        "question": "Unchanging in value or faithful to someone?",
+        "answer": "Constant"
+       }
+      ],
+      "rest": "Unremitting emphasizes the lack of relief; continual and constant can both describe repeated events or something that goes on without a break, though continual often suggests repeated instances."
+     }
+    }
+   ],
    "number": 2,
    "previous": "984b0d87",
    "next": "eeb6a62d",
@@ -122,7 +194,47 @@
     }
    ],
    "explanation": "Sedentary describes an occupation involving much sitting and little movement. Hazlitt challenges the assumption that quiet, precise work therefore leaves the body inactive. The rope dancer supplies an exaggerated but revealing comparison: holding a position can require sustained effort. The activity is measured by control and persistence rather than by the size of the movement.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/sedentary+idle+inactive",
+     "gloss": "involving a lot of sitting, not working or being out of use, and moving little, rarely taking part or not operating",
+     "parting": "Sedentary, idle and inactive can all describe situations with little physical activity. The difference is whether you are talking about sitting, about someone not working or something not in use, or about activity more generally. Sedentary describes someone who sits a great deal, or a job or way of life that involves much sitting. Idle means not working or not being used, and it can also suggest laziness. Inactive has a broader range. It can describe someone who moves little or rarely takes part in social activity, or something that is not operating. A sedentary job can be demanding; an idle machine is also inactive.",
+     "test": "A lot of sitting? Sedentary. Not working or not in use? Idle or inactive. A broad word for little physical activity or little participation in a group? Inactive. Idle and inactive may both fit the same machine or person, though idle emphasizes not working or not being used.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sedentary",
+       "met": true
+      },
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "inactive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A lot of sitting?",
+        "answer": "Sedentary"
+       },
+       {
+        "question": "Not working or not in use?",
+        "answer": "Idle or inactive"
+       },
+       {
+        "question": "A broad word for little physical activity or little participation in a group?",
+        "answer": "Inactive"
+       }
+      ],
+      "rest": "Idle and inactive may both fit the same machine or person, though idle emphasizes not working or not being used."
+     }
+    }
+   ],
    "number": 3,
    "previous": "73eab354",
    "next": "ee2ecb08",
@@ -159,7 +271,47 @@
     }
    ],
    "explanation": "A sanguine person expects things to go well. Hazlitt can enjoy what he has and look back fondly on the past without feeling much hope for the future. To build “castles in the air” is to dream up wonderful plans with as little to support them as a castle floating in the sky.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/hopeful+optimistic+sanguine",
+     "gloss": "wanting something to happen and thinking it may, expecting things to turn out well, and a more formal word for a positive or confident outlook",
+     "parting": "Hopeful, optimistic and sanguine all express a favorable view of what may happen. Hopeful suggests that someone wants an outcome and thinks it is possible; optimistic emphasizes expecting things to turn out well. Either can coexist with uncertainty or worry. Sanguine is a more formal way to describe someone who feels optimistic or confident, often used when difficulties give others reason for concern. The words overlap without ranking people by how sure they are, and all three can describe one person’s outlook on the same plan.",
+     "test": "Emphasizing hope for a desired result? Hopeful. Emphasizing a favorable expectation? Optimistic. A more formal expression of optimism, perhaps despite difficulties? Sanguine. More than one may fit; none guarantees the outcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hopeful",
+       "met": false
+      },
+      {
+       "word": "optimistic",
+       "met": false
+      },
+      {
+       "word": "sanguine",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing hope for a desired result?",
+        "answer": "Hopeful"
+       },
+       {
+        "question": "Emphasizing a favorable expectation?",
+        "answer": "Optimistic"
+       },
+       {
+        "question": "A more formal expression of optimism, perhaps despite difficulties?",
+        "answer": "Sanguine"
+       }
+      ],
+      "rest": "More than one may fit; none guarantees the outcome."
+     }
+    }
+   ],
    "number": 4,
    "previous": "eeb6a62d",
    "next": "6e95ca8e",
@@ -196,7 +348,47 @@
     }
    ],
    "explanation": "Subtle describes what is slight enough to escape immediate notice. Hazlitt separates that difficulty of perception from lack of importance: a small sign may belong to a large pattern. The movement from slight to mighty gives the distinction its force. What scarcely meets the senses can have consequences far beyond its first appearance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/subtle+nuanced+understated",
+     "gloss": "delicate effects, fine distinctions and quiet expression",
+     "parting": "Subtle, nuanced and understated can all describe how a performer handles fine details, whether the overall effect is quiet or dramatic. Subtle draws attention to details that are easy to miss, nuanced to the fine distinctions the performance brings out and understated to the performer’s restraint. A subtle hint or change takes attention to catch, and the word can warn as well as praise. A nuanced account, argument or performance brings out fine differences instead of treating its topic as simple, and calling it nuanced is usually praise. Understated style, dress or manner makes a quiet impression, without heavy emphasis.",
+     "test": "Does it take attention to notice? *Subtle*. Does it catch fine shades instead of simplifying? *Nuanced*. Does it have a quiet effect, without heavy emphasis? *Subtle* or *understated*. Understated draws attention to restraint.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "subtle",
+       "met": true
+      },
+      {
+       "word": "nuanced",
+       "met": false
+      },
+      {
+       "word": "understated",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does it take attention to notice?",
+        "answer": "Subtle"
+       },
+       {
+        "question": "Does it catch fine shades instead of simplifying?",
+        "answer": "Nuanced"
+       },
+       {
+        "question": "Does it have a quiet effect, without heavy emphasis?",
+        "answer": "Subtle or understated"
+       }
+      ],
+      "rest": "Understated draws attention to restraint."
+     }
+    }
+   ],
    "number": 5,
    "previous": "ee2ecb08",
    "next": "4fb65cd4",
@@ -233,7 +425,47 @@
     }
    ],
    "explanation": "Wean from means gradually detach someone from a habit or attachment. The proposed cure gives Cobbett more of the opinion he holds, until constant repetition makes him hate it. Dinning suggests a noise forced insistently into his ears. An argument against his belief may fail where an excessively devoted supporter succeeds.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/wean+break+give-up",
+     "gloss": "reducing dependence, ending a pattern or stopping a practice",
+     "parting": "Wean, break and give up describe ending a habit or dependence. To wean someone from or off something is usually to reduce their attachment or dependence by degrees; people can also wean themselves off a habit. To break a habit is to end an established pattern, whether suddenly or through prolonged effort. To give something up is the plain phrase for stopping it. All three expressions can describe stopping the same habit: weaning yourself off coffee, breaking the coffee habit and giving up coffee.",
+     "test": "Reduce an attachment or dependence, usually by degrees? *Wean*. End an established habit? *Break* or *give up*. Stop doing or using something, said plainly? *Give up*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wean",
+       "met": true
+      },
+      {
+       "word": "break",
+       "met": false
+      },
+      {
+       "word": "give up",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Reduce an attachment or dependence, usually by degrees?",
+        "answer": "Wean"
+       },
+       {
+        "question": "End an established habit?",
+        "answer": "Break or give up"
+       },
+       {
+        "question": "Stop doing or using something, said plainly?",
+        "answer": "Give up"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "6e95ca8e",
    "next": "52d1df56",
@@ -270,7 +502,47 @@
     }
    ],
    "explanation": "Stagnate transfers the stillness of water to a thought that loses freshness while remaining in the mind. Cobbett’s argument moves straight onto the page. The hot pancakes give that speed a domestic, appetizing image: the reader receives something newly made, before it has cooled. Hazlitt makes immediacy a source of the writing’s energy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/stagnate+falter+founder",
+     "gloss": "a halt in progress, a loss of steadiness or momentum, and sinking, failing or running into serious trouble",
+     "parting": "Stagnate, falter and founder all describe something failing to keep going well: a project that stagnates makes no progress, one that falters loses momentum and one that founders is in serious trouble or has failed. These descriptions need not rule out recovery. To stagnate is to fail to develop or make progress, with a suggestion of water going stale. To falter is to lose steadiness, confidence or momentum, and it can include a pause or hesitation. When a vessel founders, it sinks; when a plan or undertaking does, it runs into serious trouble or fails.",
+     "test": "Failing to develop or make progress? *Stagnate*. Losing steadiness, confidence or momentum? *Falter*. Failing or running into serious trouble, or literally sinking? *Founder*. A faltering or foundering effort may still recover.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stagnate",
+       "met": true
+      },
+      {
+       "word": "falter",
+       "met": false
+      },
+      {
+       "word": "founder",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Failing to develop or make progress?",
+        "answer": "Stagnate"
+       },
+       {
+        "question": "Losing steadiness, confidence or momentum?",
+        "answer": "Falter"
+       },
+       {
+        "question": "Failing or running into serious trouble, or literally sinking?",
+        "answer": "Founder"
+       }
+      ],
+      "rest": "A faltering or foundering effort may still recover."
+     }
+    }
+   ],
    "number": 7,
    "previous": "4fb65cd4",
    "next": "16958a78",
@@ -307,7 +579,39 @@
     }
    ],
    "explanation": "Hermetically means with an airtight seal. The image carries on from the confined atmosphere Hazlitt wants to escape: sealed up in our own qualities, we would think only of our own discoveries and hear only our own voice. He writes we, not they, and admits that however hard we try to get free, some pedantry, egotism and self-conceit stay lurking behind. Precious is ironic, since these are hardly treasures worth sealing in.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/hermetically+airtight",
+     "gloss": "in a way that shuts out air or outside influence, or letting no air through or leaving no room for doubt",
+     "parting": "Airtight and hermetically sealed can both describe the same closure: no air can pass through. Airtight is an adjective, while hermetically is an adverb commonly used with sealed. Figuratively, an airtight alibi, case or argument leaves no opening for doubt or objection, whereas a hermetically sealed mind, group or world is shut off from outside influence. In those figurative uses, airtight emphasizes completeness and hermetically stresses isolation; whether that isolation is welcome depends on the context.",
+     "test": "In a way that shuts out all outside influence? *Hermetically*. Leaving no opening for doubt or objection? *Airtight*. Both can describe a jar that keeps air out; hermetically usually modifies sealed, and the isolation it describes is not necessarily bad.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hermetically",
+       "met": true
+      },
+      {
+       "word": "airtight",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "In a way that shuts out all outside influence?",
+        "answer": "Hermetically"
+       },
+       {
+        "question": "Leaving no opening for doubt or objection?",
+        "answer": "Airtight"
+       }
+      ],
+      "rest": "Both can describe a jar that keeps air out; hermetically usually modifies sealed, and the isolation it describes is not necessarily bad."
+     }
+    }
+   ],
    "number": 8,
    "previous": "52d1df56",
    "next": "f00ff436",
@@ -382,7 +686,47 @@
     }
    ],
    "explanation": "The juggler’s dexterity is his skill with his hands. Hazlitt contrasts the two balls any spectator could toss with the four kept aloft by a lifetime of training. His admiration rises until the skill seems next to miraculous, but his mock-biblical address to Man carries a doubt: we can do strange things, yet turn them “to little account,” to little use. The last sentences turn on the performer’s ease: what leaves the watcher breathless seems to cost the juggler nothing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/facility+dexterity+knack",
+     "gloss": "ease in doing something, nimble skill and a particular ability",
+     "parting": "Facility, dexterity and knack all name an ability to do something well, though they point to different things: ease, quick, exact handling or one particular skill. Facility suggests ease and readiness that make the work look effortless. The word can also carry a warning that work someone produces too easily may be shallow, as in a writer’s fatal facility. Dexterity is quick, precise skill, especially with the hands, as in manual dexterity. It can also be mental skill, as a good debater shows. Knack is the everyday word for a particular, often unexplained ability to do one thing well: a knack for parallel parking.",
+     "test": "Ease that makes work look effortless? *Facility*. Quick, exact handling? *Dexterity*. A particular ability to do one thing well, often hard to explain? *Knack*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "facility",
+       "met": false
+      },
+      {
+       "word": "dexterity",
+       "met": true
+      },
+      {
+       "word": "knack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ease that makes work look effortless?",
+        "answer": "Facility"
+       },
+       {
+        "question": "Quick, exact handling?",
+        "answer": "Dexterity"
+       },
+       {
+        "question": "A particular ability to do one thing well, often hard to explain?",
+        "answer": "Knack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "f00ff436",
    "next": "9259f0e0",
@@ -419,7 +763,39 @@
     }
    ],
    "explanation": "An antithesis sets opposing ideas against each other in pointed language, and Hazlitt builds one here: the juggler would cut his fingers, the writer would not. The joke is at his own expense. A juggler’s mistake draws blood at once, while a writer can turn out a very bad antithesis and suffer nothing. Tact here means a fine sense of touch, and with style, Hazlitt says, it is harder to tell whether that touch has succeeded than it is with double-edged knives.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/chiasmus+antithesis+balance",
+     "gloss": "ideas set against each other, or wording whose parts are in proportion or match in structure",
+     "parting": "Antithesis and balance both deal with how parts of an expression are put together, though one is about contrasting ideas and the other is about even proportion. Antithesis places opposed ideas together so their contrast stands out, often in parallel wording. Balance arranges an expression’s parts in proportion, often through corresponding phrases or clauses. “Easy to promise, hard to keep” has both: its phrases match in structure and set ease against difficulty. “Easy to promise, easy to remember” keeps the balance without that opposition.",
+     "test": "Opposed ideas placed together to make the contrast stand out? *Antithesis*. Corresponding or well-proportioned parts in an expression? *Balance*. “Easy to promise, hard to keep” has both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "antithesis",
+       "met": true
+      },
+      {
+       "word": "balance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Opposed ideas placed together to make the contrast stand out?",
+        "answer": "Antithesis"
+       },
+       {
+        "question": "Corresponding or well-proportioned parts in an expression?",
+        "answer": "Balance"
+       }
+      ],
+      "rest": "“Easy to promise, hard to keep” has both."
+     }
+    }
+   ],
    "number": 11,
    "previous": "73089608",
    "next": "55e4e05c",
@@ -456,7 +832,55 @@
     }
    ],
    "explanation": "A fray is a noisy fight. Hazlitt pictures a man watching the bustle of public life through narrow openings in a wall, safely out of the fight. The surprise is how much a man who lives “to himself” cares about what goes on around him. He wants to see the world and feels no need for the world to see him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "war-and-peace/k/fray+fight+brawl",
+     "gloss": "a clash or contest to join, a struggle or quarrel, a rough fight, and a noisy disturbance",
+     "parting": "Fight, brawl, fracas and fray can describe the same clash, with fight the broad word, brawl stressing rough fighting, fracas the disturbance and fray the struggle people join. Fight is the broad word for a physical struggle or a serious quarrel. A brawl is a rough or noisy fight, often involving several people. A fracas is a noisy disturbance or quarrel and may include violence. Fray can name a fight, but it also appears in phrases such as enter the fray and stay above the fray, where the conflict may be a public argument or competition.",
+     "test": "The broad word for a physical struggle or serious quarrel? *Fight*. Which word emphasizes the roughness of a fight? *Brawl*. A noisy disturbance or quarrel, with or without violence? *Fracas*. A fight or contest that people enter or stay above? *Fray*. The same clash may fit several of these words.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fray",
+       "met": true
+      },
+      {
+       "word": "fight",
+       "met": false
+      },
+      {
+       "word": "brawl",
+       "met": false
+      },
+      {
+       "word": "fracas",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad word for a physical struggle or serious quarrel?",
+        "answer": "Fight"
+       },
+       {
+        "question": "Which word emphasizes the roughness of a fight?",
+        "answer": "Brawl"
+       },
+       {
+        "question": "A noisy disturbance or quarrel, with or without violence?",
+        "answer": "Fracas"
+       },
+       {
+        "question": "A fight or contest that people enter or stay above?",
+        "answer": "Fray"
+       }
+      ],
+      "rest": "The same clash may fit several of these words."
+     }
+    }
+   ],
    "number": 12,
    "previous": "9259f0e0",
    "next": "0cefbf07",
@@ -493,7 +917,47 @@
     }
    ],
    "explanation": "Besotted describes someone so infatuated that judgment turns foolish. Hazlitt turns the complaint around: the soberer people who pique themselves upon, or pride themselves on, their judgment have, in his view, simply never felt strongly enough to lose it. Offer them a bait for a favorite foible, a pet weakness, and no one is more besotted. The last sentence bids their prudence a mocking farewell.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/infatuated+besotted+smitten",
+     "gloss": "intense passion, extreme fondness and strong attraction",
+     "parting": "Infatuated, besotted and smitten can all describe strong feelings for someone. Their meanings overlap rather than marking fixed stages of love, and the speaker’s attitude often affects which word fits. Infatuated describes intense, often short-lived attraction or admiration, commonly suggesting uncritical enthusiasm. Besotted means extremely fond; it can suggest foolish or dazed devotion, but it can also be an affectionate exaggeration. Smitten means strongly taken with someone, and is often said warmly.",
+     "test": "Intense attraction that can cloud judgment? *Infatuated* or *besotted*. Extreme fondness, called foolish or exaggerated affectionately? *Besotted*. Which word pictures someone as struck by attraction? *Smitten*. Which word fits often depends on whether the speaker is celebrating the attachment or questioning it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "infatuated",
+       "met": false
+      },
+      {
+       "word": "besotted",
+       "met": true
+      },
+      {
+       "word": "smitten",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intense attraction that can cloud judgment?",
+        "answer": "Infatuated or besotted"
+       },
+       {
+        "question": "Extreme fondness, called foolish or exaggerated affectionately?",
+        "answer": "Besotted"
+       },
+       {
+        "question": "Which word pictures someone as struck by attraction?",
+        "answer": "Smitten"
+       }
+      ],
+      "rest": "Which word fits often depends on whether the speaker is celebrating the attachment or questioning it."
+     }
+    }
+   ],
    "number": 13,
    "previous": "55e4e05c",
    "next": "02f85cd9",
@@ -530,7 +994,55 @@
     }
    ],
    "explanation": "Self-love is the regard we have for ourselves. Hazlitt shows how easily it can turn into wounded pride. We may overlook a real crime yet feel that a relative who laughs at us deserves “condign” punishment, one that fits the offense. We expected to be taken seriously. What we cannot forgive ourselves for is getting that wrong, so we punish the relative instead.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/self-love+vanity+self-esteem",
+     "gloss": "satisfaction in an achievement or a sense of dignity or superiority, excessive self-admiration, a sense of your own worth, and self-regard",
+     "parting": "Pride, vanity, self-esteem and self-love can all concern how you view and value yourself, though they point to different feelings and judgments. Pride can be satisfaction in an achievement, a sense of dignity or too high an opinion of yourself. Vanity emphasizes being overly impressed with your own looks, abilities or importance, often with a wish for others’ admiration. Self-esteem is a sense of your own worth and need not involve showing off. Self-love means regard for yourself. Depending on the context, someone using the word may approve of caring for your own well-being or criticize excessive concern with yourself. The words overlap.",
+     "test": "Satisfaction in an achievement? *Pride*. Excessive admiration of yourself? *Pride*, *vanity* or *self-love*. A sense of your own worth? *Self-esteem*. Care or affection for yourself, whether healthy or excessive? *Self-love*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pride",
+       "met": false
+      },
+      {
+       "word": "vanity",
+       "met": false
+      },
+      {
+       "word": "self-esteem",
+       "met": false
+      },
+      {
+       "word": "self-love",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Satisfaction in an achievement?",
+        "answer": "Pride"
+       },
+       {
+        "question": "Excessive admiration of yourself?",
+        "answer": "Pride, vanity or self-love"
+       },
+       {
+        "question": "A sense of your own worth?",
+        "answer": "Self-esteem"
+       },
+       {
+        "question": "Care or affection for yourself, whether healthy or excessive?",
+        "answer": "Self-love"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "0cefbf07",
    "next": "c525d036",
@@ -567,7 +1079,39 @@
     }
    ],
    "explanation": "Dingy gives the imagined average color a drab, disappointing appearance. Mixing away the rainbow’s differences produces something less beautiful than its separate hues. Hazlitt uses that visible loss to question a theory of ideal human forms.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/murky+dingy+dusky",
+     "gloss": "dark or hard to see through, and dull or shabby-looking",
+     "parting": "Murky and dingy can both describe a dim room, depending on whether you notice poor visibility or a drab appearance. Murky describes darkness, gloom or cloudiness that makes seeing difficult. Dingy describes a dull, drab or shabby appearance, often associated with dirt, wear or poor light. In such a room, murky emphasizes how little can be seen, while dingy suggests an unattractive, neglected-looking setting. A room need not be dirty to be dingy.",
+     "test": "Is the main point that something is dark, cloudy or hard to see through? *Murky*. Dull, drab or shabby-looking? *Dingy*. A gloomy room may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "murky",
+       "met": false
+      },
+      {
+       "word": "dingy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that something is dark, cloudy or hard to see through?",
+        "answer": "Murky"
+       },
+       {
+        "question": "Dull, drab or shabby-looking?",
+        "answer": "Dingy"
+       }
+      ],
+      "rest": "A gloomy room may be both."
+     }
+    }
+   ],
    "number": 15,
    "previous": "02f85cd9",
    "next": "1b6d134e",
@@ -604,7 +1148,47 @@
     }
    ],
    "explanation": "Personification gives something nonhuman the qualities of a person. In this painting the morning itself is a woman getting out of bed. Tithonus is Aurora’s aged husband in the myth. The golden light of dawn colors her robes and even gives her white horses a yellow glow.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/personification+anthropomorphism+pathetic-fallacy",
+     "gloss": "giving human qualities to something nonhuman, attributing human traits or behavior to it, and giving human feelings to animals or inanimate things",
+     "parting": "Personification, anthropomorphism and pathetic fallacy all give human traits to what is not human, though each focuses on something different. Personification gives an idea or nonhuman thing human form, speech or qualities. Anthropomorphism attributes human motives, behavior or ways of thinking to nonhuman beings or things, in fiction or everyday thought. Pathetic fallacy focuses especially on human feelings attributed to nature. A moon that sulks and complains can illustrate all three: a humanlike speaker, a being with motives and nature given emotion. The labels overlap; they emphasize different features rather than dividing examples by how briefly or fully a character is developed.",
+     "test": "A clock in a story clears its throat and announces the hour? *Personification* or *anthropomorphism*. Which term names human feelings given to nature or a thing, as when a storm seems to rage in sympathy with a character’s grief? *Pathetic fallacy*. Which term also covers everyday thinking, as when someone credits a pet with human motives? *Anthropomorphism*. One example may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "personification",
+       "met": true
+      },
+      {
+       "word": "anthropomorphism",
+       "met": false
+      },
+      {
+       "word": "pathetic fallacy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A clock in a story clears its throat and announces the hour?",
+        "answer": "Personification or anthropomorphism"
+       },
+       {
+        "question": "Which term names human feelings given to nature or a thing, as when a storm seems to rage in sympathy with a character’s grief?",
+        "answer": "Pathetic fallacy"
+       },
+       {
+        "question": "Which term also covers everyday thinking, as when someone credits a pet with human motives?",
+        "answer": "Anthropomorphism"
+       }
+      ],
+      "rest": "One example may fit all three."
+     }
+    }
+   ],
    "number": 16,
    "previous": "c525d036",
    "next": "5414d45d",
@@ -641,7 +1225,39 @@
     }
    ],
    "explanation": "To vegetate is to spend time doing little that challenges you. The word often suggests disapproval. Hazlitt wants this quietness. The line of verse he borrows makes the fields a study and nature a book, so the country supplies all the company and reading he needs. “Like the country” brings back the image of plants growing without conversation or argument. The apparently lazy verb becomes a claim to restful solitude: he need not entertain a companion or turn every sight into something to discuss.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/vegetate+idle",
+     "gloss": "spending time in a dull, inactive way, or doing little or nothing",
+     "parting": "To vegetate and to idle both mean passing time without doing much, though vegetate adds a judgment. It means spending time in a dull, inactive way, leaving the mind and abilities unused. To idle is simply to do little or nothing. Either can describe a short spell or a whole life, and people use either word to joke about their own downtime.",
+     "test": "Simply doing little? *Idle*. Passing time in a dull way that hardly engages your mind? *Vegetate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vegetate",
+       "met": true
+      },
+      {
+       "word": "idle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply doing little?",
+        "answer": "Idle"
+       },
+       {
+        "question": "Passing time in a dull way that hardly engages your mind?",
+        "answer": "Vegetate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "1b6d134e",
    "next": "e4920eab",
@@ -715,7 +1331,39 @@
     }
    ],
    "explanation": "Incognito names the state of passing without one’s identity being known. Hazlitt enjoys it without an elaborate disguise: strangers simply have no claims on his past. The rising language of freedom comes down to a very small obligation, the bill for supper. Being the gentleman in the parlor is enough of an identity for the evening.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/k/incognito+anonymous",
+     "gloss": "identity concealed, or a name not supplied or known",
+     "parting": "Incognito and anonymous are both about identity, and someone can be both. Incognito emphasizes concealing who you are, often while traveling or taking part in an activity. Anonymous means not identified by name: an anonymous visitor, donor or letter. An anonymous person can be physically present, and someone incognito does not have to wear a disguise or be famous. People traveling incognito may be anonymous to those they meet; incognito emphasizes the concealed identity, while anonymous emphasizes the lack of identification.",
+     "test": "Trying to conceal who you are? Incognito. Name not given or known? Anonymous. Both can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incognito",
+       "met": true
+      },
+      {
+       "word": "anonymous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Trying to conceal who you are?",
+        "answer": "Incognito"
+       },
+       {
+        "question": "Name not given or known?",
+        "answer": "Anonymous"
+       }
+      ],
+      "rest": "Both can describe the same person."
+     }
+    }
+   ],
    "number": 19,
    "previous": "e4920eab",
    "next": "dfa6a24c",
@@ -752,7 +1400,39 @@
     }
    ],
    "explanation": "Requisite means necessary for a particular purpose. Hazlitt’s rule sounds like a recipe for balance, but Coleridge meets it by doing all the talking while everyone else listens, and Hazlitt counts that as good company. He even calls it a division of labor. The “Circean herd” is teasing: the enchantress Circe turned the companions of Odysseus into swine, and Coleridge’s listeners fall under his spell as completely.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/r/requisite+necessary",
+     "gloss": "required for a purpose (formal), or needed (the everyday word)",
+     "parting": "Requisite means needed, as necessary does; requisite is the formal word, and necessary the plain one. Requisite usually ties the need to a purpose or a standard: the requisite permits, requisite to success. Necessary is the general word for whatever is needed, and also for what cannot be avoided: a necessary evil.",
+     "test": "Needed for a set purpose, in formal language? *Requisite*. Needed or unavoidable, said plainly? *Necessary*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "requisite",
+       "met": true
+      },
+      {
+       "word": "necessary",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Needed for a set purpose, in formal language?",
+        "answer": "Requisite"
+       },
+       {
+        "question": "Needed or unavoidable, said plainly?",
+        "answer": "Necessary"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "8fc47de8",
    "next": "f369a017",
@@ -789,7 +1469,47 @@
     }
    ],
    "explanation": "Impeccable means beyond fault or criticism. An unwritten translation achieves that condition by providing nothing anyone can inspect. The delay even enlarges its supposed importance. The final maxim exposes the trade: a reputation protected from every possible error may depend on avoiding the work that could earn it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/perfect+flawless+impeccable+infallible",
+     "gloss": "without fault or exactly right, without defects, or beyond fault",
+     "parting": "Perfect, flawless and impeccable can all praise the same performance, though they differ in focus and tone. Perfect can mean having nothing wrong with it or being exactly suited to a purpose, as in a perfect day for a picnic. Flawless stresses that there are no defects or mistakes. Impeccable is a more formal way to praise faultless quality or conduct.",
+     "test": "Exactly right for the purpose? *Perfect*. A performance with no defect or mistake? *Perfect*, *flawless* or *impeccable*. Faultless quality or conduct, more formally? *Impeccable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perfect",
+       "met": false
+      },
+      {
+       "word": "flawless",
+       "met": false
+      },
+      {
+       "word": "impeccable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exactly right for the purpose?",
+        "answer": "Perfect"
+       },
+       {
+        "question": "A performance with no defect or mistake?",
+        "answer": "Perfect, flawless or impeccable"
+       },
+       {
+        "question": "Faultless quality or conduct, more formally?",
+        "answer": "Impeccable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "dfa6a24c",
    "next": "b5a17213",
@@ -826,7 +1546,47 @@
     }
    ],
    "explanation": "Cloying describes sweetness or richness that sickens through excess, and to cloy is to have that effect: these critics cloy you with sweets, flowing on in luscious panegyrics, or lavish speeches of praise. The opposite critics poison the same pleasure, putting you out of conceit with, or souring you on, nearly every author they meet. Hazlitt faults both: too much sweetness and too much poison each spoil a reader’s appetite.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "smell-and-taste/k/cloying+sickly+saccharine",
+     "gloss": "unpleasant excess in sweetness, richness or sentiment, nauseating sweetness, and excessive sweetness or sentiment",
+     "parting": "Cloying, sickly and saccharine can all describe an unpleasant excess, most often in sweetness. Cloying emphasizes how overwhelming something is, especially in sweetness, richness or sentiment. Something can be cloying from the first encounter. Sickly sweetness can make someone feel nauseated or disgusted. Saccharine emphasizes excessive sweetness, literal or figurative, and often criticizes sentiment that seems artificial or exaggerated. The same perfume can be cloying or sickly, and the same sentimental ending can be cloying or saccharine.",
+     "test": "Which word emphasizes how overwhelming rich food or lavish praise can become? *Cloying*. Which word emphasizes the queasy feeling a sweet smell gives you? *Sickly*. Which word likens exaggerated sentiment to too much sugar? *Saccharine*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cloying",
+       "met": true
+      },
+      {
+       "word": "sickly",
+       "met": false
+      },
+      {
+       "word": "saccharine",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes how overwhelming rich food or lavish praise can become?",
+        "answer": "Cloying"
+       },
+       {
+        "question": "Which word emphasizes the queasy feeling a sweet smell gives you?",
+        "answer": "Sickly"
+       },
+       {
+        "question": "Which word likens exaggerated sentiment to too much sugar?",
+        "answer": "Saccharine"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 22,
    "previous": "f369a017",
    "next": "a63b36c0",
@@ -863,7 +1623,47 @@
     }
    ],
    "explanation": "Carp means find fault in a petty, grudging way. The critics complain that each poet fails to possess the other poets’ gifts, so the standard shifts with the target. The closing clause shows the futility of that method: criticism cannot combine separate writers into one who possesses everything. Comparison has replaced appreciation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "complaint/k/cavil+carp+quibble",
+     "gloss": "petty objection, fault-finding or dispute over details",
+     "parting": "Cavil, carp and quibble can all describe objecting to small things, and a buyer can cavil at the price or quibble over it. Each tends to point to a different kind of objection: a petty one, grudging fault-finding or an argument over a fine point. To cavil is to raise a petty or unnecessary objection, and calling an objection a cavil dismisses it; a reviewer’s minor cavil is one mild use of the word today. To carp is to find fault grudgingly, often again and again, and people more often use the word for someone else’s complaints than for their own. To quibble is to argue over a small point or the meaning of a word, sometimes to dodge the main question.",
+     "test": "A petty objection to a small detail? Cavil or quibble. Grudging fault-finding, often persistent? Carp. Arguing a fine point, perhaps to avoid the real one? Quibble.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cavil",
+       "met": false
+      },
+      {
+       "word": "carp",
+       "met": true
+      },
+      {
+       "word": "quibble",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A petty objection to a small detail?",
+        "answer": "Cavil or quibble"
+       },
+       {
+        "question": "Grudging fault-finding, often persistent?",
+        "answer": "Carp"
+       },
+       {
+        "question": "Arguing a fine point, perhaps to avoid the real one?",
+        "answer": "Quibble"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "b5a17213",
    "next": "d0207c0b",
@@ -900,7 +1700,47 @@
     }
    ],
    "explanation": "Disinterested means free from a motive of personal advantage. It does not mean uninterested here: Hazlitt wants to enjoy excellence wherever he finds it, including other people’s, and liberal feeling is generous, open-minded feeling. He sets that against a greater genius whose pride lets him admire nothing but his own work. The pittance, a very small allowance, measures one person’s achievement against the whole field of excellence; for Hazlitt, the generous reader has the larger share.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/c/disinterested+uninterested",
+     "gloss": "impartial or sometimes lacking interest, not curious or engaged, or having a personal stake",
+     "parting": "Disinterested, uninterested and interested draw on two meanings of interest: one concerns a personal stake or advantage, and the other concerns curiosity. Disinterested commonly means impartial or free from concern for personal advantage, so someone can take a keen, disinterested interest in a question. Uninterested means not curious or engaged. Disinterested also has an established use for someone who feels no interest. Some readers object to that use, so uninterested expresses it more clearly. Interested, in interested party or interested motives, points to a party’s personal stake or a motive of personal gain rather than to curiosity.",
+     "test": "Impartial or free from self-serving motives? Disinterested. Showing no curiosity or engagement? Uninterested or disinterested. Having a personal stake or acting for personal advantage? Interested. Disinterested can also describe someone who shows no curiosity or engagement, though uninterested is unambiguous.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disinterested",
+       "met": true
+      },
+      {
+       "word": "uninterested",
+       "met": false
+      },
+      {
+       "word": "interested",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Impartial or free from self-serving motives?",
+        "answer": "Disinterested"
+       },
+       {
+        "question": "Showing no curiosity or engagement?",
+        "answer": "Uninterested or disinterested"
+       },
+       {
+        "question": "Having a personal stake or acting for personal advantage?",
+        "answer": "Interested"
+       }
+      ],
+      "rest": "Disinterested can also describe someone who shows no curiosity or engagement, though uninterested is unambiguous."
+     }
+    }
+   ],
    "number": 24,
    "previous": "a63b36c0",
    "next": "bde63246",
@@ -937,7 +1777,55 @@
     }
    ],
    "explanation": "Hindered means slowed down or held back. A small obstacle can be especially annoying because it seems too weak to hold us back. If even a straw or a cobweb can stop us, we almost believe someone has put a spell on us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/hinder+hamper+impede",
+     "gloss": "a general word for getting in the way, restricting freedom or effectiveness, a more formal word for obstructing movement or progress, or weighing down with a burden",
+     "parting": "Hinder, hamper, impede and encumber all describe making movement, action or progress harder, though they differ in tone and emphasis. The first three can all mean to obstruct: hinder is a broad word. Hamper often emphasizes restricted freedom or effectiveness, and impede is more formal. The same roadworks can hinder, hamper or impede traffic. Encumber suggests burdening someone or something so that action becomes harder, as with luggage, duties or restrictive rules. These are differences of emphasis, not separate kinds of obstacle: the same rules may hinder, hamper, impede or encumber a project.",
+     "test": "Making progress or action harder? *Hinder*, *hamper* or *impede*. Is it the restriction on someone’s freedom or effectiveness that you want to emphasize? *Hamper*. A more formal word for obstructing movement or progress? *Impede*. Presenting the obstacle as a burden? *Encumber*. All four can describe the same obstacle, though hamper often stresses the loss of freedom.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hinder",
+       "met": true
+      },
+      {
+       "word": "hamper",
+       "met": false
+      },
+      {
+       "word": "impede",
+       "met": false
+      },
+      {
+       "word": "encumber",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making progress or action harder?",
+        "answer": "Hinder, hamper or impede"
+       },
+       {
+        "question": "Is it the restriction on someone’s freedom or effectiveness that you want to emphasize?",
+        "answer": "Hamper"
+       },
+       {
+        "question": "A more formal word for obstructing movement or progress?",
+        "answer": "Impede"
+       },
+       {
+        "question": "Presenting the obstacle as a burden?",
+        "answer": "Encumber"
+       }
+      ],
+      "rest": "All four can describe the same obstacle, though hamper often stresses the loss of freedom."
+     }
+    }
+   ],
    "number": 25,
    "previous": "d0207c0b",
    "next": "a68be9be",
@@ -974,7 +1862,39 @@
     }
    ],
    "explanation": "Perspicuity is the quality of being perspicuous, or easy to understand. A perspicacious person sees things clearly. A perspicuous speaker makes things clear to others. Hazlitt wants writing to sound like conversation, but he has a particular speaker in mind—someone who can choose just the right words and speak with force and ease without showing off.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/c/perspicacious+perspicuous",
+     "gloss": "sharp insight or clarity of expression",
+     "parting": "Perspicacious and perspicuous share a Latin root about seeing clearly and split the clearness between them: one is insight, the other clarity of expression. Perspicacious describes a mind quick to see into things, especially people and motives, and the remarks, judgments or analysis that show such insight. Perspicuous, a formal word, describes writing or speech that is clearly expressed and easy to follow; lucid or clear does the same job in most sentences.",
+     "test": "An analysis that shows sharp insight? *Perspicacious*. An analysis that is clearly expressed and easy to follow? *Perspicuous*. One analysis can be both, or either without the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perspicacious",
+       "met": false
+      },
+      {
+       "word": "perspicuous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An analysis that shows sharp insight?",
+        "answer": "Perspicacious"
+       },
+       {
+        "question": "An analysis that is clearly expressed and easy to follow?",
+        "answer": "Perspicuous"
+       }
+      ],
+      "rest": "One analysis can be both, or either without the other."
+     }
+    }
+   ],
    "number": 26,
    "previous": "bde63246",
    "next": "6bcd8294",
@@ -1020,7 +1940,86 @@
     }
    ],
    "explanation": "Florid describes prose crowded with ornament, and unvarnished describes plain expression with nothing added to dress it up. Hazlitt’s “last” is the familiar style and his “first” the florid one. Plain wording works as a medium, carrying ideas straight to the reader. The spangled veil does worse than get in the way: it hides the want, or lack, of ideas, and its spangles draw the eye to the covering so that no one notices there is nothing beneath.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/florid+ornate+purple",
+     "gloss": "abundant flourishes, elaborate decoration or extravagant writing straining for effect",
+     "parting": "Florid, ornate and purple can all describe heavily decorated writing, and the same passage may earn all three. Florid suggests abundant flourishes and elaborate language, often judged excessive. Ornate means elaborately decorated and can praise or criticize a building or a sentence. Purple, in purple prose or a purple passage, criticizes writing that is extravagantly elaborate or emotional in its effort to impress.",
+     "test": "Does the writing abound in verbal flourishes? *Florid* or *ornate*. Is a ceiling elaborately decorated, whether you admire it or dislike it? *Ornate*. Extravagantly elaborate or emotional writing straining for effect? *Purple*. A passage full of flourishes may also sound purple if they seem to strain for effect.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "florid",
+       "met": true
+      },
+      {
+       "word": "ornate",
+       "met": false
+      },
+      {
+       "word": "purple",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the writing abound in verbal flourishes?",
+        "answer": "Florid or ornate"
+       },
+       {
+        "question": "Is a ceiling elaborately decorated, whether you admire it or dislike it?",
+        "answer": "Ornate"
+       },
+       {
+        "question": "Extravagantly elaborate or emotional writing straining for effect?",
+        "answer": "Purple"
+       }
+      ],
+      "rest": "A passage full of flourishes may also sound purple if they seem to strain for effect."
+     }
+    },
+    {
+     "id": "style/k/bald+unadorned+plain",
+     "gloss": "words without dressing: bare, undecorated and frank",
+     "parting": "Bald, unadorned and unvarnished can all describe plain expression, with nothing to dress it up. Bald emphasizes a bare statement with no added detail, explanation or softening, so it may sound abrupt or insufficient. Unadorned stresses the absence of decoration. Unvarnished highlights an account given without embellishment or glossing over. The same truth can be told in all three ways.",
+     "test": "Is the point that a statement stands bare, with no explanation to back it up? *Bald*. Is the emphasis on the absence of ornament in the prose? *Unadorned*. Is it a frank account that glosses over nothing? *Unvarnished*. All three can describe the same plain statement of fact.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bald",
+       "met": false
+      },
+      {
+       "word": "unadorned",
+       "met": false
+      },
+      {
+       "word": "unvarnished",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the point that a statement stands bare, with no explanation to back it up?",
+        "answer": "Bald"
+       },
+       {
+        "question": "Is the emphasis on the absence of ornament in the prose?",
+        "answer": "Unadorned"
+       },
+       {
+        "question": "Is it a frank account that glosses over nothing?",
+        "answer": "Unvarnished"
+       }
+      ],
+      "rest": "All three can describe the same plain statement of fact."
+     }
+    }
+   ],
    "number": 27,
    "previous": "a68be9be",
    "next": "05292103",
@@ -1057,7 +2056,47 @@
     }
    ],
    "explanation": "A twinge is a brief, sharp pain. The remembered pull of the kite string returns at the elbow, joining bodily sensation to the emotional pull at his heart. The cargo of hopes and fears rises with the kite. Memory restores a child’s investment in its movements, making a small object carry a whole earlier way of feeling.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/ache+throb+twinge",
+     "gloss": "a persistent dull pain, a pulsing pain or a brief sharp pain",
+     "parting": "Ache, throb and twinge can describe pain by how it feels over time, whether it lingers, beats like a pulse or passes in a moment. An ache is a dull, steady pain that lingers in a tooth, the back or even the heart. A throb comes in beats, rising and falling like a pulse. A twinge is brief and sharp, felt for a moment and gone. They combine freely: a throbbing ache, a twinge in an aching knee.",
+     "test": "Dull, and still there? *Ache*. Beating like a pulse? *Throb*. A quick, sharp stab that passes? *Twinge*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ache",
+       "met": false
+      },
+      {
+       "word": "throb",
+       "met": false
+      },
+      {
+       "word": "twinge",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dull, and still there?",
+        "answer": "Ache"
+       },
+       {
+        "question": "Beating like a pulse?",
+        "answer": "Throb"
+       },
+       {
+        "question": "A quick, sharp stab that passes?",
+        "answer": "Twinge"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "6bcd8294",
    "next": "92f1afaf",
@@ -1094,7 +2133,47 @@
     }
    ],
    "explanation": "Tenacious means holding firmly and refusing to let go. Hazlitt applies it to institutions clinging to inherited privileges and their own importance. Their growing weakness does not loosen the hold; firmness here is a refusal to reconsider, rather than an admirable capacity to endure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/dogged+tenacious+persistent",
+     "gloss": "stubbornly pressing on, keeping a firm hold, or continuing steadily or repeatedly",
+     "parting": "Dogged, tenacious and persistent can all describe someone who keeps trying despite difficulty. Dogged emphasizes stubborn resolve. Tenacious emphasizes holding firmly to a purpose or position, and also describes a physical grip. Persistent is the broader word for continuing firmly or repeatedly. The same pursuit can be dogged, tenacious or persistent; dogged does not require slow progress. Both tenacious and persistent can also describe things that remain hard to remove or dispel.",
+     "test": "Stubborn resolve despite difficulty? Dogged, tenacious or persistent. Is the emphasis on holding fast, whether to a purpose or with a physical grip? Tenacious. Continued or repeated effort? Persistent. The three often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogged",
+       "met": false
+      },
+      {
+       "word": "tenacious",
+       "met": true
+      },
+      {
+       "word": "persistent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stubborn resolve despite difficulty?",
+        "answer": "Dogged, tenacious or persistent"
+       },
+       {
+        "question": "Is the emphasis on holding fast, whether to a purpose or with a physical grip?",
+        "answer": "Tenacious"
+       },
+       {
+        "question": "Continued or repeated effort?",
+        "answer": "Persistent"
+       }
+      ],
+      "rest": "The three often overlap."
+     }
+    }
+   ],
    "number": 29,
    "previous": "05292103",
    "next": "cacb575d",
@@ -1131,7 +2210,39 @@
     }
    ],
    "explanation": "Vehemence is the force with which someone expresses a strong feeling. From a distance, Kean’s sudden, vehement gestures can seem to come out of nowhere. Up close, even when he pauses, you can see the feeling building in his face like a snake coiling up to strike. You see his eyes flash before you hear his voice thunder.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/passionate+ardent+fervent",
+     "gloss": "intensely earnest feeling, or force and intensity",
+     "parting": "Fervent and vehement both describe intense feeling, though they point to different qualities. Fervent emphasizes earnestness, especially in wishes, hopes, beliefs or thanks. Vehement emphasizes force, whether in a feeling or in its expression: a vehement desire, a vehement denial. A fervent appeal brings out passionate earnestness; a vehement appeal brings out force. The same appeal can be both, and vehemence need not be anger.",
+     "test": "Intensely earnest feeling, as in a deeply felt hope or wish? Fervent. Forceful feeling or expression, as in a denial? Vehement. Both can describe a deeply felt conviction as well as how it is expressed; a fervent appeal emphasizes earnestness, while a vehement one emphasizes force.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fervent",
+       "met": false
+      },
+      {
+       "word": "vehement",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intensely earnest feeling, as in a deeply felt hope or wish?",
+        "answer": "Fervent"
+       },
+       {
+        "question": "Forceful feeling or expression, as in a denial?",
+        "answer": "Vehement"
+       }
+      ],
+      "rest": "Both can describe a deeply felt conviction as well as how it is expressed; a fervent appeal emphasizes earnestness, while a vehement one emphasizes force."
+     }
+    }
+   ],
    "number": 30,
    "previous": "92f1afaf",
    "next": "f91a4ddd",
@@ -1168,7 +2279,47 @@
     }
    ],
    "explanation": "Indolent means lazy or unwilling to make an effort. That is just what Hazlitt likes about this kind of talk. He works hard enough as a critic, and trying to sound wise among friends would feel like taking his work along. All he asks is that they be as friendly to him as he is to them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/lazy+idle+indolent",
+     "gloss": "unwilling to make an effort, not working or not busy, or fond of ease",
+     "parting": "Lazy, idle and indolent can all describe someone doing little. Lazy and indolent can both describe being unwilling to make an effort; indolent is the more formal or literary word. Neither is restricted to a permanent trait, and both can describe relaxed inactivity without strong criticism. Idle means not working or not busy, though it can also mean unwilling to work. An idle worker may have no work available; calling the worker lazy or indolent instead suggests reluctance to make an effort.",
+     "test": "Unwilling to work or make an effort? Lazy, idle or indolent. Simply not working or not busy? Idle. Reluctant to make an effort, in a more formal or literary word? Indolent. Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lazy",
+       "met": false
+      },
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "indolent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unwilling to work or make an effort?",
+        "answer": "Lazy, idle or indolent"
+       },
+       {
+        "question": "Simply not working or not busy?",
+        "answer": "Idle"
+       },
+       {
+        "question": "Reluctant to make an effort, in a more formal or literary word?",
+        "answer": "Indolent"
+       }
+      ],
+      "rest": "Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort."
+     }
+    }
+   ],
    "number": 31,
    "previous": "cacb575d",
    "next": "e9a8839d",
@@ -1205,7 +2356,55 @@
     }
    ],
    "explanation": "Petulance is the childish irritation Hazlitt hears in his own reply. The other man asks whether Hazlitt has read a “character” of Burke, a written portrait in a recent magazine. Hazlitt cannot resist answering “read” with “wrote.” That sharp contrast is the antithesis he means. He is ashamed of snapping at the man, though he adds in his own defense that nobody ever goes easy on him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/querulous+peevish+petulant",
+     "gloss": "aggrieved complaining, childish sulking or bad temper, sharp replies, and irritability",
+     "parting": "Querulous, petulant, snappish and peevish all describe irritable or bad-tempered behavior. Querulous emphasizes aggrieved complaining. Calling behavior petulant shows disapproval because the impatience or bad temper seems childish. Snappish emphasizes sharp, irritable replies. Peevish means irritable or bad-tempered, often over small things, and need not involve a complaint. One peevish reply can also sound querulous because it complains, petulant because it is childishly impatient and snappish because of its sharp delivery. All four words can describe a single occasion or a recurring way of behaving.",
+     "test": "Aggrieved complaining? Querulous. Childishly sulky, impatient or bad-tempered? Petulant. Sharp, irritable replies? Snappish. Which word stresses how easily little things annoy someone? Peevish. Several may fit the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "querulous",
+       "met": false
+      },
+      {
+       "word": "petulant",
+       "met": true
+      },
+      {
+       "word": "snappish",
+       "met": false
+      },
+      {
+       "word": "peevish",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Aggrieved complaining?",
+        "answer": "Querulous"
+       },
+       {
+        "question": "Childishly sulky, impatient or bad-tempered?",
+        "answer": "Petulant"
+       },
+       {
+        "question": "Sharp, irritable replies?",
+        "answer": "Snappish"
+       },
+       {
+        "question": "Which word stresses how easily little things annoy someone?",
+        "answer": "Peevish"
+       }
+      ],
+      "rest": "Several may fit the same response."
+     }
+    }
+   ],
    "number": 32,
    "previous": "f91a4ddd",
    "next": "08c9e48f",
@@ -1242,7 +2441,51 @@
     }
    ],
    "explanation": "Shrewd credits sharp practical judgment. This man treats an honest education as a disadvantage in earning a living. Hazlitt’s exclamation turns the worldly calculation into a disturbing joke: the supposedly sensible objection to his father’s teaching is that it would make a child truthful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/wise+shrewd+canny",
+     "gloss": "sound judgment, sharp practical perception, often cautious good sense and cunning",
+     "parting": "Wise, shrewd, canny and wily all describe clear thinking or mental sharpness, though each picks out a different quality. Wise broadly praises sound judgment and understanding. Shrewd and canny both stress sharp practical judgment, with canny often highlighting caution and avoiding disadvantage; the same negotiator can be both. Wily emphasizes cunning in getting an advantage, and calling someone wily may show admiration for skill or warn of manipulation. Cunning by itself does not add up to the broader wisdom praised by wise.",
+     "test": "Sound judgment across a range of situations? Wise. Sharp practical understanding? Shrewd or canny. Cunning in getting an advantage? Wily. Canny often emphasizes caution.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wise",
+       "met": false
+      },
+      {
+       "word": "shrewd",
+       "met": true
+      },
+      {
+       "word": "canny",
+       "met": false
+      },
+      {
+       "word": "wily",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sound judgment across a range of situations?",
+        "answer": "Wise"
+       },
+       {
+        "question": "Sharp practical understanding?",
+        "answer": "Shrewd or canny"
+       },
+       {
+        "question": "Cunning in getting an advantage?",
+        "answer": "Wily"
+       }
+      ],
+      "rest": "Canny often emphasizes caution."
+     }
+    }
+   ],
    "number": 33,
    "previous": "e9a8839d",
    "next": "21b86eda",
@@ -1279,7 +2522,39 @@
     }
    ],
    "explanation": "Nostrums are supposed cures sold with little or no evidence that they work. The woman wonders who could be fooled by the ads, yet she bought a bottle herself. One bottle sounds like very little until you imagine how much the doctor would earn if every doubter bought one. When Hazlitt says “we affect to laugh,” he includes himself among those who pretend to find the idea silly but still want to see if the cure works.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/nostrum+panacea",
+     "gloss": "a questionable remedy or pet scheme, or a real or supposed cure-all",
+     "parting": "Nostrum and panacea both name remedies or solutions, though they focus on different things. A nostrum can be a favorite remedy or scheme, often regarded as questionable or unproven; historically it also names a medicine made and sold by the owner of a secret formula. A panacea is a cure-all, or something presented as one. Calling a policy a panacea emphasizes its promised reach; calling it a nostrum often questions its value. The same policy can be both, but a nostrum need not claim to solve every problem.",
+     "test": "A questionable or unproven remedy or scheme? *Nostrum*. A cure-all, or something presented as one? *Panacea*. The same proposed solution can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nostrum",
+       "met": true
+      },
+      {
+       "word": "panacea",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A questionable or unproven remedy or scheme?",
+        "answer": "Nostrum"
+       },
+       {
+        "question": "A cure-all, or something presented as one?",
+        "answer": "Panacea"
+       }
+      ],
+      "rest": "The same proposed solution can be both."
+     }
+    }
+   ],
    "number": 34,
    "previous": "08c9e48f",
    "next": "dd2c8af3",
@@ -1316,7 +2591,47 @@
     }
    ],
    "explanation": "A coterie is a small, select group with shared interests or loyalties, often exclusive. Hazlitt’s example gathers around an admired writer. Its proneurs, enthusiastic promoters, repeat his remarks and judgments as though each were an oracle’s pronouncement. “Shadows and echoes” makes their devotion seem to add publicity without independent thought. That criticism belongs to this coterie; the word does not always mean a band of flatterers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/set+circle",
+     "gloss": "a social group, a network of associates and a small select group",
+     "parting": "A set, circle and coterie can be the same group of people. Set often emphasizes a shared social world, standing or interests. Circle is a broad word for people linked by acquaintance, profession or an interest; it need not be open to everyone. Coterie emphasizes a small, select group with shared tastes or loyalties, often suggesting exclusiveness.",
+     "test": "Is the emphasis on the social world, standing or interests that give the group its identity? Set. People linked by acquaintance, work or an interest? Set or circle. A small, select group, often exclusive? Coterie.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "set",
+       "met": false
+      },
+      {
+       "word": "circle",
+       "met": false
+      },
+      {
+       "word": "coterie",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on the social world, standing or interests that give the group its identity?",
+        "answer": "Set"
+       },
+       {
+        "question": "People linked by acquaintance, work or an interest?",
+        "answer": "Set or circle"
+       },
+       {
+        "question": "A small, select group, often exclusive?",
+        "answer": "Coterie"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "21b86eda",
    "next": "4ae135a5",
@@ -1353,7 +2668,55 @@
     }
    ],
    "explanation": "Presumption means taking a liberty judged to exceed one’s proper place. To the patrons, reaching safety is presumptuous, because it would end the artist’s dependence on his helpers. Terra firma is solid ground, the independence the patrons withhold. The rescue equipment multiplies while rescue itself remains incomplete, exposing help that protects the helper’s authority.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/gall+nerve+cheek",
+     "gloss": "shameless audacity, daring that can draw resentment or admiration, disrespectful boldness that can be amusing, and taking a liberty you have no right to take",
+     "parting": "Gall, nerve, cheek and presumption can all describe taking a liberty. Gall commonly expresses indignation at the audacity. Nerve can convey the same resentment or reluctant admiration; elsewhere it means courage. Cheek often makes the liberty sound less serious or even amusing, though it can still be a strong complaint. Presumption is more formal: an unwarranted liberty or claim, often judged against someone’s standing or right to act. These are overlapping judgments, not fixed grades of rudeness.",
+     "test": "Indignation at someone’s audacity? *Gall*, *nerve* or *cheek*. Which word for audacity can also praise the courage it took to act? *Nerve*. Which word can make impertinent talk sound like a bit of mischief? *Cheek*. A more formal word for an unwarranted liberty or claim? *Presumption*. More than one can describe the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gall",
+       "met": false
+      },
+      {
+       "word": "nerve",
+       "met": false
+      },
+      {
+       "word": "cheek",
+       "met": false
+      },
+      {
+       "word": "presumption",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Indignation at someone’s audacity?",
+        "answer": "Gall, nerve or cheek"
+       },
+       {
+        "question": "Which word for audacity can also praise the courage it took to act?",
+        "answer": "Nerve"
+       },
+       {
+        "question": "Which word can make impertinent talk sound like a bit of mischief?",
+        "answer": "Cheek"
+       },
+       {
+        "question": "A more formal word for an unwarranted liberty or claim?",
+        "answer": "Presumption"
+       }
+      ],
+      "rest": "More than one can describe the same act."
+     }
+    }
+   ],
    "number": 36,
    "previous": "dd2c8af3",
    "next": "b0db1315",
@@ -1390,7 +2753,55 @@
     }
    ],
    "explanation": "An uncharitable judgment is harsh and often denies someone the benefit of the doubt. Hazlitt’s irony is in what he recommends: the “dull stupor” that leaves us unable to sum up the people we see most closely, because we know too much about them for any single verdict. Strangers, seen in passing, give us too few facts to trouble a harsh one. His last sentence turns that into advice: if we knew them better, we would say less.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/censorious+judgmental+critical",
+     "gloss": "harsh in finding fault, too quick to condemn, inclined to point out flaws or ungenerous in judging others",
+     "parting": "Censorious, judgmental, critical and uncharitable all describe an unfavorable view of someone or something. Censorious is a formal word for severe fault-finding, often as a habit and often about conduct. Judgmental suggests being too ready to condemn others, especially for how they live, without sufficient understanding. Critical in this sense means being inclined to find fault, whether with a person, a speech or a meal. Uncharitable emphasizes being ungenerous when interpreting others’ conduct or motives. It can describe a single remark or someone’s lasting tendency to view people that way.",
+     "test": "The formal word for harshly finding fault with others? *Censorious*. Too quick to condemn others? *Judgmental*. Inclined to find fault? *Critical*. Ungenerous in interpreting conduct or motives? *Uncharitable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "censorious",
+       "met": false
+      },
+      {
+       "word": "judgmental",
+       "met": false
+      },
+      {
+       "word": "critical",
+       "met": false
+      },
+      {
+       "word": "uncharitable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The formal word for harshly finding fault with others?",
+        "answer": "Censorious"
+       },
+       {
+        "question": "Too quick to condemn others?",
+        "answer": "Judgmental"
+       },
+       {
+        "question": "Inclined to find fault?",
+        "answer": "Critical"
+       },
+       {
+        "question": "Ungenerous in interpreting conduct or motives?",
+        "answer": "Uncharitable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 37,
    "previous": "4ae135a5",
    "next": "cddd597b",
@@ -1464,7 +2875,55 @@
     }
    ],
    "explanation": "Inordinate means far greater than is reasonable. Hazlitt’s cure for an inordinate fear of death is a sense of proportion: set a just value on life, prizing it for the good it actually brings. A life of action and danger teaches at every step how precarious our hold on life is, and so moderates the dread. Hazlitt contrasts this with sedentary, studious people, whom he describes as especially apprehensive about death. Dr. Johnson, his example, used to pose, or puzzle, himself with vast thoughts of time and infinity, and in the still-life of a man of letters, days as unchanging as a painted scene, nothing seemed to call for an end. Hazlitt’s wish that he might have poured out cups of tea to all eternity is affectionate. The last sentence turns the cure into advice: love life for its good, not as a stage for our moods and passions, and “the pang we feel at parting with it will not be very severe!”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/too-much+excessive+inordinate",
+     "gloss": "more than wanted, more than is reasonable, markedly out of proportion, and unreasonably excessive or shockingly unfair",
+     "parting": "Too much, excessive, inordinate and unconscionable can all describe an amount beyond what is wanted or reasonable. Too much is the plainest way to say it. Excessive and inordinate express the same basic judgment more formally; inordinate often emphasizes how unreasonable the amount seems. Unconscionable can mean unreasonably excessive or shockingly unfair. A fee can be too much, excessive, inordinate or unconscionable without changing the amount. Unconscionable can add moral condemnation, though it does not always carry that sense.",
+     "test": "Beyond what is wanted or reasonable, in plain words? Too much. A fee criticized for its size? Too much, excessive, inordinate or unconscionable. Which word especially stresses how far out of proportion an amount seems? Inordinate. Which word can condemn a fee as shockingly unfair? Unconscionable.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "too much",
+       "met": false
+      },
+      {
+       "word": "excessive",
+       "met": false
+      },
+      {
+       "word": "inordinate",
+       "met": true
+      },
+      {
+       "word": "unconscionable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Beyond what is wanted or reasonable, in plain words?",
+        "answer": "Too much"
+       },
+       {
+        "question": "A fee criticized for its size?",
+        "answer": "Too much, excessive, inordinate or unconscionable"
+       },
+       {
+        "question": "Which word especially stresses how far out of proportion an amount seems?",
+        "answer": "Inordinate"
+       },
+       {
+        "question": "Which word can condemn a fee as shockingly unfair?",
+        "answer": "Unconscionable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 39,
    "previous": "cddd597b",
    "next": null,

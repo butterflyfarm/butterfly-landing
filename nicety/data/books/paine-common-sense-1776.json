@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "The tumult is the loud uproar Paine expects when he challenges a familiar belief. It takes him a long sentence to explain how the outcry builds up and just five words to quiet it. Then comes a surprising admission from a man about to argue his case. Time may persuade more people than he can.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sound/k/tumult+uproar+commotion",
+     "gloss": "confused turmoil or disorder, loud clamor or a public outcry, and noisy activity or disturbance",
+     "parting": "Tumult, uproar and commotion can all describe the same noisy disturbance. Tumult emphasizes confused noise, disorder or agitation, and can also describe intense feeling, as in a tumult of emotions. Uproar emphasizes a loud disturbance or public outcry. Commotion emphasizes noisy or agitated activity. A crowd’s reaction can be all three: none of these words tells you how big the disturbance is or how many people are involved, and none requires anger.",
+     "test": "Which word emphasizes confused noise, disorder or intense emotional agitation? Tumult. Which word emphasizes the loudness of a disturbance or the force of a public outcry? Uproar. Is the emphasis on the noisy or agitated activity itself? Commotion. The same disturbance may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tumult",
+       "met": true
+      },
+      {
+       "word": "uproar",
+       "met": false
+      },
+      {
+       "word": "commotion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes confused noise, disorder or intense emotional agitation?",
+        "answer": "Tumult"
+       },
+       {
+        "question": "Which word emphasizes the loudness of a disturbance or the force of a public outcry?",
+        "answer": "Uproar"
+       },
+       {
+        "question": "Is the emphasis on the noisy or agitated activity itself?",
+        "answer": "Commotion"
+       }
+      ],
+      "rest": "The same disturbance may fit all three."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "b3ec1ac7",
@@ -94,7 +134,55 @@
     }
    ],
    "explanation": "At its best, Paine says, government is an evil we have to bear. At its worst it is intolerable, too much to bear. What makes the calamity, or disaster, worse is knowing that we give the government the means to hurt us. In the Garden of Eden, Adam and Eve needed clothes only after they disobeyed God. Paine thinks we need government for much the same reason. We need someone to stop us from doing wrong.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/calamity+mishap+setback",
+     "gloss": "a disaster, an unfortunate accident, a check on progress and bad luck",
+     "parting": "Calamity, mishap, setback and misfortune can describe overlapping kinds of trouble. Calamity emphasizes serious damage or distress. Mishap names an unfortunate accident, often a minor one but not necessarily. Setback emphasizes a check or reversal in progress, without guaranteeing recovery. Misfortune is the broad term for bad luck or an unhappy event. A single accident may be a mishap, a setback and a misfortune; calling it a calamity gives its consequences greater weight.",
+     "test": "Mainly serious damage or distress? Calamity. An unfortunate accident? Mishap or misfortune. Progress interrupted or reversed? Setback. Bad luck, or an unhappy event in the broad sense? Misfortune. More than one may describe the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calamity",
+       "met": true
+      },
+      {
+       "word": "mishap",
+       "met": false
+      },
+      {
+       "word": "setback",
+       "met": false
+      },
+      {
+       "word": "misfortune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly serious damage or distress?",
+        "answer": "Calamity"
+       },
+       {
+        "question": "An unfortunate accident?",
+        "answer": "Mishap or misfortune"
+       },
+       {
+        "question": "Progress interrupted or reversed?",
+        "answer": "Setback"
+       },
+       {
+        "question": "Bad luck, or an unhappy event in the broad sense?",
+        "answer": "Misfortune"
+       }
+      ],
+      "rest": "More than one may describe the same event."
+     }
+    }
+   ],
    "number": 2,
    "previous": "93ef97d9",
    "next": "ee7c77b7",
@@ -131,7 +219,47 @@
     }
    ],
    "explanation": "Formidable means powerful enough to inspire fear or respect. The word that stings is “more.” In Paine’s account the king gets his way in either country, but an order that comes dressed as an act of Parliament is harder to challenge. Paine thinks the execution of Charles I taught later kings how to disguise their power.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/daunting+formidable+forbidding",
+     "gloss": "discouraging to face, impressive enough to inspire fear or respect, or unwelcoming or threatening in appearance",
+     "parting": "Daunting, formidable and forbidding can all describe something difficult to face. Daunting emphasizes how it discourages or intimidates you. Formidable highlights impressive difficulty, power or ability, which may inspire respect as well as fear. Forbidding stresses an unwelcoming or intimidating appearance. One demanding task can be daunting, formidable and forbidding. The words describe different impressions of the same difficulty.",
+     "test": "Emphasizing how a prospect shakes someone’s confidence? Daunting. Impressively difficult, powerful or capable? Formidable. Looking unwelcoming or threatening? Forbidding. More than one may fit the same task or person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "daunting",
+       "met": false
+      },
+      {
+       "word": "formidable",
+       "met": true
+      },
+      {
+       "word": "forbidding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how a prospect shakes someone’s confidence?",
+        "answer": "Daunting"
+       },
+       {
+        "question": "Impressively difficult, powerful or capable?",
+        "answer": "Formidable"
+       },
+       {
+        "question": "Looking unwelcoming or threatening?",
+        "answer": "Forbidding"
+       }
+      ],
+      "rest": "More than one may fit the same task or person."
+     }
+    }
+   ],
    "number": 3,
    "previous": "b3ec1ac7",
    "next": "9c935e54",
@@ -177,7 +305,55 @@
     }
    ],
    "explanation": "Impious means showing too little respect for God. The very words meant to show respect for a king offend Paine because they give a man a holy title. Splendor is the magnificent display of wealth and power around the king. Even in the middle of it, the king himself is a “worm” who will die like anyone else.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/irreverent+impious+profane",
+     "gloss": "disrespectful toward serious or sacred things, lacking religious reverence, offensive (through religious disrespect or obscenity) or simply secular, and violating what is held sacred",
+     "parting": "Irreverent, impious, profane and sacrilegious can overlap in describing disrespect for the sacred. Irreverent also applies to secular authority or solemnity and can praise playful disrespect. Impious is a formal word people use to criticize someone for showing too little respect for God or religion. Profane can describe irreligious disrespect or offensive language; in another sense it simply means secular. Sacrilegious emphasizes violating or grossly disrespecting something held sacred. The words do not form a fixed scale: an irreverent act may offend deeply, and sacrilegious may be used in a lighthearted complaint.",
+     "test": "The broad word for disrespect toward people or things generally taken seriously? *Irreverent*. Criticizing a person or an act for showing too little reverence for God or religion? *Irreverent*, *impious* or *profane*. Blasphemous or obscene language, or simply secular matters? *Profane*. A violation of something held sacred? *Sacrilegious*. Context determines seriousness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irreverent",
+       "met": false
+      },
+      {
+       "word": "impious",
+       "met": true
+      },
+      {
+       "word": "profane",
+       "met": false
+      },
+      {
+       "word": "sacrilegious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad word for disrespect toward people or things generally taken seriously?",
+        "answer": "Irreverent"
+       },
+       {
+        "question": "Criticizing a person or an act for showing too little reverence for God or religion?",
+        "answer": "Irreverent, impious or profane"
+       },
+       {
+        "question": "Blasphemous or obscene language, or simply secular matters?",
+        "answer": "Profane"
+       },
+       {
+        "question": "A violation of something held sacred?",
+        "answer": "Sacrilegious"
+       }
+      ],
+      "rest": "Context determines seriousness."
+     }
+    }
+   ],
    "number": 4,
    "previous": "ee7c77b7",
    "next": "29a086d1",
@@ -251,7 +427,47 @@
     }
    ],
    "explanation": "Insolent means rudely disrespectful. Paine traces that disrespect to the young heir’s belief that everyone else was born to obey him. The very importance of his position poisons his mind. The same upbringing that teaches him to look down on other people gives him little chance to find out what they need.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/rude+impolite+insolent",
+     "gloss": "a direct way to criticize bad manners, a milder or more formal way to criticize them, or arrogant disrespect",
+     "parting": "Rude, impolite and insolent all criticize bad manners, and a single reply can be all three. Rude is the more direct everyday criticism; impolite can put the same judgment more mildly or formally, without being limited to small lapses. Insolent adds arrogant disrespect, whereas bad manners alone do not show arrogance or an intention to insult.",
+     "test": "Direct, everyday criticism of bad manners? Rude. Milder or more formal disapproval of manners? Impolite. Arrogant disrespect? Insolent. Rude and impolite can both fit, with impolite often sounding more restrained.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rude",
+       "met": false
+      },
+      {
+       "word": "impolite",
+       "met": false
+      },
+      {
+       "word": "insolent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Direct, everyday criticism of bad manners?",
+        "answer": "Rude"
+       },
+       {
+        "question": "Milder or more formal disapproval of manners?",
+        "answer": "Impolite"
+       },
+       {
+        "question": "Arrogant disrespect?",
+        "answer": "Insolent"
+       }
+      ],
+      "rest": "Rude and impolite can both fit, with impolite often sounding more restrained."
+     }
+    }
+   ],
    "number": 6,
    "previous": "29a086d1",
    "next": "da79d117",
@@ -288,7 +504,55 @@
     }
    ],
    "explanation": "Posterity means all the generations to come, and Paine brings them in twice. First they are caught up in the quarrel “even to the end of time.” Then he gives those distant people something to read: a name scratched with a pin in the bark of a young oak grows into large letters as the tree grows, and a small split among the colonies could grow just as surely. “Posterity are,” with a plural verb, thinks of the generations as many people rather than one body.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/progeny+offspring+issue",
+     "gloss": "a formal word for descendants, an everyday word for children or young animals, a legal word for descendants, and a word for future generations",
+     "parting": "All four words can refer to later generations. Progeny, offspring and issue can all name children or descendants, while posterity usually means future generations more broadly. Progeny is formal and applies to people, animals and plants, often collectively but sometimes to a single descendant. Offspring is an everyday biological term and can mean one child or several, of any age. Issue is formal and is especially common in inheritance law and genealogy. Posterity normally refers to people yet to come, though in older usage it can also mean a particular person’s descendants.",
+     "test": "A formal word for the descendants of people, animals or plants? *Progeny*. An animal’s young or, figuratively, an idea’s children? *Progeny* or *offspring*. Which legal term for descendants completes “died without …”? *Issue*. Future generations generally? *Posterity*. The first three often overlap.",
+     "overlap": "Progeny, offspring and issue can describe the same family relationship.",
+     "words": [
+      {
+       "word": "progeny",
+       "met": false
+      },
+      {
+       "word": "offspring",
+       "met": false
+      },
+      {
+       "word": "issue",
+       "met": false
+      },
+      {
+       "word": "posterity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for the descendants of people, animals or plants?",
+        "answer": "Progeny"
+       },
+       {
+        "question": "An animal’s young or, figuratively, an idea’s children?",
+        "answer": "Progeny or offspring"
+       },
+       {
+        "question": "Which legal term for descendants completes “died without …”?",
+        "answer": "Issue"
+       },
+       {
+        "question": "Future generations generally?",
+        "answer": "Posterity"
+       }
+      ],
+      "rest": "The first three often overlap."
+     }
+    }
+   ],
    "number": 7,
    "previous": "14d4a7a4",
    "next": "3b2b60ee",
@@ -325,7 +589,47 @@
     }
    ],
    "explanation": "A fallacy is a flaw in reasoning. Paine calls the argument fallacious because of the jump from what has worked in the past to what must work forever. He can grant every benefit the colonies have had from Britain, just as he can grant that milk has been good for the child. It is the word “never” that makes the conclusion look silly.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faulty-argument/k/fallacy+error+mistake",
+     "gloss": "faulty reasoning or belief, getting something wrong (often in formal or technical use) and the usual everyday word for it",
+     "parting": "Fallacy, error and mistake can all name something wrong in an argument, but error and mistake cover other kinds of misstep too. Fallacy refers to faulty reasoning or a mistaken belief. Error and mistake are broader words that overlap closely: either can involve a fact, calculation, decision or step in an argument. Error is common in formal and technical wording, while mistake is more everyday. A fallacy may also be called an error or a mistake, but fallacy draws attention to the reasoning or belief rather than to something simply being wrong.",
+     "test": "Faulty reasoning or a mistaken belief, often a popular one? *Fallacy*. A wrong figure in a calculation? *Error* or *mistake*. Which is the more everyday word for something wrong? *Mistake*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fallacy",
+       "met": true
+      },
+      {
+       "word": "error",
+       "met": false
+      },
+      {
+       "word": "mistake",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Faulty reasoning or a mistaken belief, often a popular one?",
+        "answer": "Fallacy"
+       },
+       {
+        "question": "A wrong figure in a calculation?",
+        "answer": "Error or mistake"
+       },
+       {
+        "question": "Which is the more everyday word for something wrong?",
+        "answer": "Mistake"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "da79d117",
    "next": "7a6b9b73",
@@ -362,7 +666,47 @@
     }
    ],
    "explanation": "A sycophant is someone who tries to win favor by showing too much respect for the powerful. Paine sees something sycophantic even in the offer of a handshake. He saves that charge for the end. First he calls it cowardice to make peace with those who killed a member of your family, then he accuses you of courting their favor.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/fawning+sycophantic+toadying",
+     "gloss": "exaggerated admiration, excessive deference to someone influential, or an informal and scornful word for seeking someone powerful’s favor through flattery or service",
+     "parting": "Fawning, sycophantic and toadying all criticize overdone praise or deference, though fawning centers on gushing display while the other two stress yielding to someone powerful for gain. Fawning describes exaggerated admiration, affection or deference, often meant to win favor. Sycophantic and toadying are close synonyms for flattering or submitting to someone influential for advantage. Toadying is the more informal and openly scornful of the two words. Both sycophantic and toadying can describe what someone says, including eager agreement, or what someone does for a powerful person, including running errands. The same flattering reply can be fawning in its show of admiration and sycophantic or toadying because it shows deference to someone powerful.",
+     "test": "Emphasizing the show of exaggerated admiration or deference? Fawning. Flattering submission to someone influential for advantage? Sycophantic or toadying. An informal, scornful word for showing excessive deference to someone influential for gain? Toadying. All three words may fit an extravagant compliment paid to a patron.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fawning",
+       "met": false
+      },
+      {
+       "word": "sycophantic",
+       "met": true
+      },
+      {
+       "word": "toadying",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the show of exaggerated admiration or deference?",
+        "answer": "Fawning"
+       },
+       {
+        "question": "Flattering submission to someone influential for advantage?",
+        "answer": "Sycophantic or toadying"
+       },
+       {
+        "question": "An informal, scornful word for showing excessive deference to someone influential for gain?",
+        "answer": "Toadying"
+       }
+      ],
+      "rest": "All three words may fit an extravagant compliment paid to a patron."
+     }
+    }
+   ],
    "number": 9,
    "previous": "3b2b60ee",
    "next": "7fdf66ff",
@@ -399,7 +743,47 @@
     }
    ],
    "explanation": "Perpetually means forever. Paine allows that a small island might need a kingdom to look after it. What he finds absurd is the prospect of a whole continent staying under an island’s rule for all time. He makes the arrangement look stranger still by asking us to picture a moon bigger than the planet it circles.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/perennial+perpetual+recurring",
+     "gloss": "lasting for years or returning repeatedly, never stopping or seeming never to stop, or happening again",
+     "parting": "Perennial, perpetual and recurring can all describe what continues or returns. Perennial emphasizes lasting through many years or coming back again and again; a perennial plant lives for several years. Perpetual emphasizes continuing without end, or repeating so constantly that it seems never to stop. Recurring simply means happening again. All three words can describe the same problem, and each draws attention to a different aspect of how it lasts or returns. Perennial need not mean exactly once each year.",
+     "test": "Which word emphasizes that something lasts or keeps coming back over many years? Perennial. Seeming never to stop? Perpetual. Happening again, however long the pattern lasts? Recurring. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perennial",
+       "met": false
+      },
+      {
+       "word": "perpetual",
+       "met": true
+      },
+      {
+       "word": "recurring",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes that something lasts or keeps coming back over many years?",
+        "answer": "Perennial"
+       },
+       {
+        "question": "Seeming never to stop?",
+        "answer": "Perpetual"
+       },
+       {
+        "question": "Happening again, however long the pattern lasts?",
+        "answer": "Recurring"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 10,
    "previous": "7a6b9b73",
    "next": "88c9604a",
@@ -436,7 +820,39 @@
     }
    ],
    "explanation": "To espouse a cause is to take it up and support it. Paine gives three reasons his readers might suspect for his support of independence, including “party,” or loyalty to a political side. He answers “pride, party, or resentment” with three words of his own, “clearly, positively, and conscientiously.” What convinces him is the danger of settling for less. A temporary peace would leave the next generation to fight the same war.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/r/espouse+adopt",
+     "gloss": "taking up or supporting a belief or cause (more formal), or taking up an idea or method or legally taking a child into one’s family",
+     "parting": "Espouse and adopt overlap when someone takes up a cause or belief. Espouse is more formal and emphasizes taking up or supporting a belief, cause or way of life. Adopt has a wider range: it can also cover a policy, method, habit, name or child. When either word is used for a cause or belief, the word alone does not say how openly someone supports it, how sincere that support is or how long it will last.",
+     "test": "A formal word for taking up or supporting a cause or belief? Espouse. Taking up a method or habit, or taking a child into a family? Adopt. For a cause or belief, either works, with espouse the more formal choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "espouse",
+       "met": true
+      },
+      {
+       "word": "adopt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for taking up or supporting a cause or belief?",
+        "answer": "Espouse"
+       },
+       {
+        "question": "Taking up a method or habit, or taking a child into a family?",
+        "answer": "Adopt"
+       }
+      ],
+      "rest": "For a cause or belief, either works, with espouse the more formal choice."
+     }
+    }
+   ],
    "number": 11,
    "previous": "7fdf66ff",
    "next": "14246c02",
@@ -473,7 +889,47 @@
     }
    ],
    "explanation": "To set the day apart solemnly is to mark it with the dignity of a great public occasion. Paine gives the charter all the honors of a coronation, right down to the crown. In an absolute monarchy, whatever the king says becomes law. In a free country, even the rulers must obey the law. That is why Paine crowns the law and then has the crown broken up and shared among the people, to whom the power belongs.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/serious+grave+solemn",
+     "gloss": "in earnest or important, weighty and often concerned, and dignified or deeply sincere",
+     "parting": "A face or voice without lightness or joking can be serious, grave or solemn. Serious is the broad word and also describes important matters: a serious talk, a serious illness. Grave suggests weight and often concern, though a grave expression can also convey dignity without worry. Solemn emphasizes earnest dignity and often suggests ceremony or a deeply meant commitment: a solemn vow, a solemn procession, a child’s solemn handshake. These qualities can overlap; none of the three rules out the others.",
+     "test": "Not joking, or treating something as important? *Serious*. Deeply serious, often with concern? *Grave*. Dignified and earnest, often with ceremony? *Solemn*. A face or voice may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": false
+      },
+      {
+       "word": "solemn",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not joking, or treating something as important?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Deeply serious, often with concern?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Dignified and earnest, often with ceremony?",
+        "answer": "Solemn"
+       }
+      ],
+      "rest": "A face or voice may fit all three."
+     }
+    }
+   ],
    "number": 12,
    "previous": "88c9604a",
    "next": "44035734",
@@ -510,7 +966,47 @@
     }
    ],
    "explanation": "To depart is to leave. England gives Freedom “warning to depart” as if she were an unwelcome guest being told to leave. Paine calls her “the fugitive” because she has been driven from place to place. He asks Americans to welcome her by making their country an “asylum,” a safe place for anyone fleeing oppression.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ships-and-journeys/k/depart+leave+set-off",
+     "gloss": "a formal word for going away, the everyday word and a phrase for starting a journey",
+     "parting": "Depart, leave and set off can all describe the start of a journey. Depart is more formal than leave and occurs in narrative as well as announcements. Leave is the ordinary word for going away; it need not imply a trip. Set off specifically marks the beginning of a trip. All three can describe the same moment of setting out, with a difference in wording or emphasis.",
+     "test": "Going away in more formal wording? Depart. Going away in ordinary wording? Leave. Emphasizing the start of a trip? Set off. Leave and depart can also name that start.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "depart",
+       "met": true
+      },
+      {
+       "word": "leave",
+       "met": false
+      },
+      {
+       "word": "set off",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Going away in more formal wording?",
+        "answer": "Depart"
+       },
+       {
+        "question": "Going away in ordinary wording?",
+        "answer": "Leave"
+       },
+       {
+        "question": "Emphasizing the start of a trip?",
+        "answer": "Set off"
+       }
+      ],
+      "rest": "Leave and depart can also name that start."
+     }
+    }
+   ],
    "number": 13,
    "previous": "14246c02",
    "next": "2bed51d6",
@@ -547,7 +1043,55 @@
     }
    ],
    "explanation": "A pretense, spelled “pretence” in the passage, is a false show. Paine calls on the common sense of his title to ask how Britain can be trusted to defend the people it tried to conquer. The danger in a show of friendship comes out in “cheated.” People who held out bravely against force might still be tricked into surrendering their freedom.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/guise+pretense+disguise",
+     "gloss": "an outward form, a false show, a concealing appearance or a thin surface",
+     "parting": "Guise, pretense, disguise and veneer all have to do with outward show or appearance. Guise is the form in which something appears, and it need not suggest anything false. Pretense is a false show or claim. Disguise emphasizes hiding a real identity or nature, usually by changing how someone or something looks, though it can also be used playfully for an unfamiliar look. Veneer suggests an attractive surface covering something different beneath. These words can overlap: apparent friendliness may be a guise, pretense, disguise or veneer, depending on what the speaker emphasizes.",
+     "test": "The form in which something appears? Guise. A false show? Pretense. Hiding identity or nature? Disguise. An attractive surface over something different? Veneer. More than one may describe the same appearance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "guise",
+       "met": false
+      },
+      {
+       "word": "pretense",
+       "met": true
+      },
+      {
+       "word": "disguise",
+       "met": false
+      },
+      {
+       "word": "veneer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The form in which something appears?",
+        "answer": "Guise"
+       },
+       {
+        "question": "A false show?",
+        "answer": "Pretense"
+       },
+       {
+        "question": "Hiding identity or nature?",
+        "answer": "Disguise"
+       },
+       {
+        "question": "An attractive surface over something different?",
+        "answer": "Veneer"
+       }
+      ],
+      "rest": "More than one may describe the same appearance."
+     }
+    }
+   ],
    "number": 14,
    "previous": "44035734",
    "next": "e9e1fbdc",
@@ -584,7 +1128,55 @@
     }
    ],
    "explanation": "A bane is a cause of great harm or trouble. Paine makes suspicion the bane of society because he sees a chance for kindness in the very differences that make people suspicious. If everyone agreed, their kindness would “want matter for probation,” or have nothing to test it. The joke about “Christian names” makes the churches children of one family. Their differences amount to no more than a difference in first names.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/detriment+disadvantage+drawback",
+     "gloss": "the bad side: harm, an unfavorable position or condition, a feature that counts against something, and a source of trouble",
+     "parting": "Detriment, disadvantage, drawback and bane all name something negative: detriment points to harm, disadvantage to an unfavorable position, drawback to something that counts against an option and bane to a source of trouble. Detriment names harm or loss, often in the formal phrase to the detriment of. Disadvantage names an unfavorable condition or feature, or a position worse than another. Drawback is a limitation or objection that makes something less attractive or useful. Bane names a source of serious trouble or annoyance, often a recurring one. An awkward location can be both a disadvantage and a drawback, and any harm it causes may be described as a detriment.",
+     "test": "Harm or loss? *Detriment*. Being in a worse position than a rival? *Disadvantage*. A feature that counts against an option? *Disadvantage* or *drawback*. A source of serious trouble or annoyance? *Bane*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "detriment",
+       "met": false
+      },
+      {
+       "word": "disadvantage",
+       "met": false
+      },
+      {
+       "word": "drawback",
+       "met": false
+      },
+      {
+       "word": "bane",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Harm or loss?",
+        "answer": "Detriment"
+       },
+       {
+        "question": "Being in a worse position than a rival?",
+        "answer": "Disadvantage"
+       },
+       {
+        "question": "A feature that counts against an option?",
+        "answer": "Disadvantage or drawback"
+       },
+       {
+        "question": "A source of serious trouble or annoyance?",
+        "answer": "Bane"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 15,
    "previous": "2bed51d6",
    "next": "8d9bba78",
@@ -621,7 +1213,47 @@
     }
    ],
    "explanation": "A maxim is a short saying that states a general truth, and Paine claims that enemies supply some of the best ones, because their mistakes surprise us into reason. He then gives an example at once. A British minister brushed aside a petition from the New York assembly because it had only twenty-six members, which was exactly Paine’s complaint about small assemblies. “Involuntary honesty” is his dry thanks.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/aphorism+epigram+maxim+adage",
+     "gloss": "a compact observation, a general truth or guiding rule, or a traditional saying",
+     "parting": "Aphorism, maxim and adage are all concise ways of stating a general truth, observation or rule, though each emphasizes something different: memorable phrasing, practical guidance or long use. An aphorism compresses a general observation into a memorable statement. A maxim states a general truth or rule, often offered as a guide to conduct or judgment. An adage is a saying established by long use. The same saying may fit more than one label. People have said “look before you leap” for a long time, which makes it an adage, and its practical advice also makes it a maxim.",
+     "test": "Emphasizing a compact general observation? *Aphorism*. Presenting a general truth as a rule or guide? *Maxim*. Emphasizing long-established use? *Adage*. A saying may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aphorism",
+       "met": false
+      },
+      {
+       "word": "maxim",
+       "met": true
+      },
+      {
+       "word": "adage",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a compact general observation?",
+        "answer": "Aphorism"
+       },
+       {
+        "question": "Presenting a general truth as a rule or guide?",
+        "answer": "Maxim"
+       },
+       {
+        "question": "Emphasizing long-established use?",
+        "answer": "Adage"
+       }
+      ],
+      "rest": "A saying may fit more than one description."
+     }
+    }
+   ],
    "number": 16,
    "previous": "e9e1fbdc",
    "next": "77df9115",
@@ -695,7 +1327,47 @@
     }
    ],
    "explanation": "To contend for something is to struggle to get it. Three times Paine says what the colonies have and then what they lack. They have wisdom, for instance, but no plan. The surprise comes when “without” gives way to “for.” The colonies already govern themselves, yet the very thing they are fighting to get back is their dependence on Britain.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/contend+maintain+argue",
+     "gloss": "taking a side in a dispute: stating a position, holding to it, giving reasons for it",
+     "parting": "A person taking a side in a dispute may argue, contend or maintain, and a report may use any of the three for the same claim; each verb catches a different part of the work. Argue is the plain word for making a case: to argue that a plan will fail usually suggests giving reasons why. Contend presents a claim as one side’s position in a dispute and need not imply that reasons are given. It is common in legal argument, criticism and reporting: the defense contends that the letter was forged. Maintain affirms a position as one’s own, especially when it is questioned: he maintained his innocence for twenty years.",
+     "test": "Which verb presents a claim as one side’s position in a dispute? *Contend*. Which verb emphasizes how firmly a speaker holds a position? *Maintain*. Which verb draws attention to the reasons for a view? *Argue*. All three verbs can report the same claim.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contend",
+       "met": true
+      },
+      {
+       "word": "maintain",
+       "met": false
+      },
+      {
+       "word": "argue",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verb presents a claim as one side’s position in a dispute?",
+        "answer": "Contend"
+       },
+       {
+        "question": "Which verb emphasizes how firmly a speaker holds a position?",
+        "answer": "Maintain"
+       },
+       {
+        "question": "Which verb draws attention to the reasons for a view?",
+        "answer": "Argue"
+       }
+      ],
+      "rest": "All three verbs can report the same claim."
+     }
+    }
+   ],
    "number": 18,
    "previous": "77df9115",
    "next": "a645c275",
@@ -732,7 +1404,55 @@
     }
    ],
    "explanation": "Redress is the setting right of a wrong, or the remedy for one, and Paine asks where the colonists would find theirs if Parliament repealed its promise. His answer is that no court stands above nations. Barristers are lawyers, so “cannon are the barristers of Crowns” makes war the only form of legal argument between states, and the sword, “not of justice, but of war,” hands down the verdict.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/ameliorate+alleviate+mitigate",
+     "gloss": "improving bad conditions, easing suffering or difficulty, making something less severe, or setting right a wrong",
+     "parting": "Ameliorate, alleviate, mitigate and redress all deal with something bad, though redress specifically means to put something right. Ameliorate means to make a bad situation better. Alleviate emphasizes easing pain, suffering or difficulty. Mitigate means to reduce the severity of something bad, such as damage, risk or punishment. These are differences of emphasis, not separate kinds of problems: the same aid can ameliorate, alleviate or mitigate hardship, and none of those three verbs by itself promises a complete solution. Redress means to remedy a wrong, injustice or imbalance through correction or compensation.",
+     "test": "Is the emphasis on improving a bad state of affairs? *Ameliorate*. Making hardship less severe? *Ameliorate*, *alleviate* or *mitigate*. What might a court do to a penalty if there are grounds for leniency? *Mitigate*. Remedying a wrong, injustice or imbalance? *Redress*. The same aid may ameliorate, alleviate or mitigate hardship.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ameliorate",
+       "met": false
+      },
+      {
+       "word": "alleviate",
+       "met": false
+      },
+      {
+       "word": "mitigate",
+       "met": false
+      },
+      {
+       "word": "redress",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on improving a bad state of affairs?",
+        "answer": "Ameliorate"
+       },
+       {
+        "question": "Making hardship less severe?",
+        "answer": "Ameliorate, alleviate or mitigate"
+       },
+       {
+        "question": "What might a court do to a penalty if there are grounds for leniency?",
+        "answer": "Mitigate"
+       },
+       {
+        "question": "Remedying a wrong, injustice or imbalance?",
+        "answer": "Redress"
+       }
+      ],
+      "rest": "The same aid may ameliorate, alleviate or mitigate hardship."
+     }
+    }
+   ],
    "number": 19,
    "previous": "9779e78f",
    "next": "e49eecba",
@@ -778,7 +1498,86 @@
     }
    ],
    "explanation": "Paltry means small enough to deserve scorn. Paine first gives us a measure of greatness. In the Bible, Noah and his family survived a flood and began the world again. Paine thinks Americans now have a similar chance to start afresh. The thought is “awful,” enough to fill him with awe. Only then does he put the “cavellings,” or petty objections, on the other side of the scales. He calls some of the objectors “interested,” suggesting they have something to gain for themselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/paltry+meager+piddling",
+     "gloss": "scorned as pitifully small, disappointingly small or poor, and dismissed as trivial",
+     "parting": "Paltry, meager and piddling all judge something to be too small or poor. Paltry adds scorn for how small or worthless something is: a paltry sum, a paltry excuse. Meager emphasizes a disappointing lack in amount or quality: meager rations, meager evidence. Piddling is an informal, dismissive word for something treated as trivial: a piddling sum, piddling complaints. The same payment could be paltry, meager or piddling; the choice is a matter of emphasis and tone, not a fixed size threshold.",
+     "test": "Scorning something as small or worthless? *Paltry* or *piddling*. Emphasizing a disappointing lack? *Meager*. An informal word for dismissing something as trivial? *Piddling*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "paltry",
+       "met": true
+      },
+      {
+       "word": "meager",
+       "met": false
+      },
+      {
+       "word": "piddling",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Scorning something as small or worthless?",
+        "answer": "Paltry or piddling"
+       },
+       {
+        "question": "Emphasizing a disappointing lack?",
+        "answer": "Meager"
+       },
+       {
+        "question": "An informal word for dismissing something as trivial?",
+        "answer": "Piddling"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "honesty-and-deceit/c/disinterested+uninterested",
+     "gloss": "impartial or sometimes lacking interest, not curious or engaged, or having a personal stake",
+     "parting": "Disinterested, uninterested and interested draw on two meanings of interest: one concerns a personal stake or advantage, and the other concerns curiosity. Disinterested commonly means impartial or free from concern for personal advantage, so someone can take a keen, disinterested interest in a question. Uninterested means not curious or engaged. Disinterested also has an established use for someone who feels no interest. Some readers object to that use, so uninterested expresses it more clearly. Interested, in interested party or interested motives, points to a party’s personal stake or a motive of personal gain rather than to curiosity.",
+     "test": "Impartial or free from self-serving motives? Disinterested. Showing no curiosity or engagement? Uninterested or disinterested. Having a personal stake or acting for personal advantage? Interested. Disinterested can also describe someone who shows no curiosity or engagement, though uninterested is unambiguous.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disinterested",
+       "met": false
+      },
+      {
+       "word": "uninterested",
+       "met": false
+      },
+      {
+       "word": "interested",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Impartial or free from self-serving motives?",
+        "answer": "Disinterested"
+       },
+       {
+        "question": "Showing no curiosity or engagement?",
+        "answer": "Uninterested or disinterested"
+       },
+       {
+        "question": "Having a personal stake or acting for personal advantage?",
+        "answer": "Interested"
+       }
+      ],
+      "rest": "Disinterested can also describe someone who shows no curiosity or engagement, though uninterested is unambiguous."
+     }
+    }
+   ],
    "number": 20,
    "previous": "a645c275",
    "next": "cc0e27e6",
@@ -815,7 +1614,55 @@
     }
    ],
    "explanation": "A prudent person thinks ahead about risks. Paine gives the Tories a very practical reason for prudence. Committees have protected them from angry crowds, and a settled government could keep them safe. The insult is in the choice of motives. Even if the Tories care too little about the good of the country to join the Whigs, Paine suggests, they should support independence for their own safety.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": true
+      },
+      {
+       "word": "judicious",
+       "met": false
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 21,
    "previous": "e49eecba",
    "next": "c5f2b8a9",
@@ -861,7 +1708,86 @@
     }
    ],
    "explanation": "Hearty describes warmth shown freely and openly. Paine asks each neighbor to make the first move and hold out a hand in friendship. He would have them treat every former dissension, or quarrel that divided them, as the law treats old offenses under a general pardon. Instead of asking which side a neighbor took, he wants people to be able to call one another good citizens, loyal friends, and defenders of everyone’s rights.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cordial+hearty+effusive",
+     "gloss": "friendly, wholehearted or vigorous, and freely expressive",
+     "parting": "A warm welcome can be cordial, hearty or effusive and the same one can be all three. Cordial means warmly friendly and often sounds formal. Hearty emphasizes wholehearted or vigorous warmth, which need not be loud. Effusive emphasizes how freely and fully someone shows feeling, in words or through other behavior.",
+     "test": "Warmly friendly? *Cordial*. Wholehearted or vigorous warmth? *Hearty*. Showing feeling freely and fully? *Effusive*. More than one can fit the same welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cordial",
+       "met": false
+      },
+      {
+       "word": "hearty",
+       "met": true
+      },
+      {
+       "word": "effusive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Warmly friendly?",
+        "answer": "Cordial"
+       },
+       {
+        "question": "Wholehearted or vigorous warmth?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Showing feeling freely and fully?",
+        "answer": "Effusive"
+       }
+      ],
+      "rest": "More than one can fit the same welcome."
+     }
+    },
+    {
+     "id": "negotiation-and-agreement/k/dissension+dissent+discord",
+     "gloss": "divisive disagreement, differing opinion and lack of harmony",
+     "parting": "The same dispute can bring dissension, dissent and discord. Dissension emphasizes disagreement that causes division or conflict, often within a group. Dissent means holding or expressing an opinion at odds with an official or prevailing view, and it need not be quarrelsome. Discord is a broader lack of harmony, including quarreling or strained relations. Dissension and discord overlap closely, while dissent can remain a reasoned difference without disrupting a group.",
+     "test": "Is the main point that the disagreement causes division or conflict? Dissension. An opinion differing from an official or prevailing view? Dissent. A general lack of harmony, such as strained relations, even beyond a particular disagreement? Discord. Divisive disagreement can be both dissension and discord.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dissension",
+       "met": true
+      },
+      {
+       "word": "dissent",
+       "met": false
+      },
+      {
+       "word": "discord",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that the disagreement causes division or conflict?",
+        "answer": "Dissension"
+       },
+       {
+        "question": "An opinion differing from an official or prevailing view?",
+        "answer": "Dissent"
+       },
+       {
+        "question": "A general lack of harmony, such as strained relations, even beyond a particular disagreement?",
+        "answer": "Discord"
+       }
+      ],
+      "rest": "Divisive disagreement can be both dissension and discord."
+     }
+    }
+   ],
    "number": 22,
    "previous": "cc0e27e6",
    "next": null,

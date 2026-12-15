@@ -94,7 +94,86 @@
     }
    ],
    "explanation": "A heresy is a belief that goes against a church’s accepted teaching. Chesterton thought he had founded one, and even remembers putting the “last touches” to it, as if the belief were his own handiwork. Only then does he recognize it as orthodoxy, the teaching the church already accepts.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/k/heresy+heterodoxy+dissent",
+     "gloss": "belief contrary to established doctrine, departure from accepted views or disagreement with an official or prevailing view",
+     "parting": "Heresy, heterodoxy and dissent all describe going against an accepted view or authority, though they differ in tone and scope. Heresy is belief contrary to an established religious doctrine, or, more widely, an opinion that challenges what a group treats as orthodoxy. Calling something heresy often presents it as doctrinal error, though the speaker may sympathize with the challenge or use the word playfully. Heterodoxy marks a departure from accepted beliefs and can sound more detached, yet it does not rule out disapproval. Dissent is disagreement, often with an authority or a majority, and it can concern a belief or a particular decision. The same position may be called heresy, heterodoxy or dissent, depending on the emphasis.",
+     "test": "Calling a belief a doctrinal error or a challenge to an accepted orthodoxy? *Heresy*. Emphasizing how a belief departs from accepted views, in a word that can sound more detached than heresy? *Heterodoxy*. Emphasizing disagreement with an authority or a majority, whether over a belief or a particular decision? *Dissent*. The same position can attract all three descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heresy",
+       "met": true
+      },
+      {
+       "word": "heterodoxy",
+       "met": false
+      },
+      {
+       "word": "dissent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Calling a belief a doctrinal error or a challenge to an accepted orthodoxy?",
+        "answer": "Heresy"
+       },
+       {
+        "question": "Emphasizing how a belief departs from accepted views, in a word that can sound more detached than heresy?",
+        "answer": "Heterodoxy"
+       },
+       {
+        "question": "Emphasizing disagreement with an authority or a majority, whether over a belief or a particular decision?",
+        "answer": "Dissent"
+       }
+      ],
+      "rest": "The same position can attract all three descriptions."
+     }
+    },
+    {
+     "id": "certainty-and-opinion/k/dogma+orthodoxy+doctrine",
+     "gloss": "belief treated as beyond question, accepted belief or conformity to it, and belief taught by a group",
+     "parting": "Dogma, orthodoxy and doctrine can concern the same body of belief. Dogma emphasizes principles laid down as authoritative and not open to dispute; it can be a neutral theological term or a critical word for unquestioning belief. Orthodoxy emphasizes what is accepted as correct, or conformity to it. Doctrine names a belief or set of beliefs held and taught by a church, group or school of thought.",
+     "test": "Belief treated as authoritative and beyond dispute? Dogma. Accepted belief, or conformity to it? Orthodoxy. Is the emphasis on what a group teaches its members to believe? Doctrine. The same teaching may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogma",
+       "met": false
+      },
+      {
+       "word": "orthodoxy",
+       "met": true
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Belief treated as authoritative and beyond dispute?",
+        "answer": "Dogma"
+       },
+       {
+        "question": "Accepted belief, or conformity to it?",
+        "answer": "Orthodoxy"
+       },
+       {
+        "question": "Is the emphasis on what a group teaches its members to believe?",
+        "answer": "Doctrine"
+       }
+      ],
+      "rest": "The same teaching may fit all three."
+     }
+    }
+   ],
    "number": 2,
    "previous": "f98080ec",
    "next": "0a30794f",
@@ -131,7 +210,55 @@
     }
    ],
    "explanation": "Monotonous describes the book a reader gets when even the fiercest adventure can no longer surprise the hero. A human boy among dragons gives us someone to share the shock. Put a dragon in his place and one more dragon is much like the rest.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/boring+tedious+tiresome",
+     "gloss": "uninteresting, wearyingly dull, wearying or annoying, and unvaried",
+     "parting": "Boring, tedious, tiresome and monotonous can all criticize the same story or task; they differ in what they stress. Boring is the plain word for something uninteresting, and it is said of films and people as much as of tasks. Tedious stresses wearying dullness, often from length, slowness or repetition: a tedious drive, tedious paperwork. Tiresome means wearing or annoying, and it is often said of a person or a habit that tries your patience: a tiresome habit, a tiresome guest. Monotonous stresses a lack of variety: one note, sound or action repeats without change, so even a short task can be monotonous.",
+     "test": "Simply uninteresting? *Boring*. Is the emphasis on how wearying a dull speech is? *Tedious* or *tiresome*. Is the complaint chiefly that someone or something is annoying? *Tiresome*. Without variety? *Monotonous*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "boring",
+       "met": false
+      },
+      {
+       "word": "tedious",
+       "met": false
+      },
+      {
+       "word": "tiresome",
+       "met": false
+      },
+      {
+       "word": "monotonous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply uninteresting?",
+        "answer": "Boring"
+       },
+       {
+        "question": "Is the emphasis on how wearying a dull speech is?",
+        "answer": "Tedious or tiresome"
+       },
+       {
+        "question": "Is the complaint chiefly that someone or something is annoying?",
+        "answer": "Tiresome"
+       },
+       {
+        "question": "Without variety?",
+        "answer": "Monotonous"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 3,
    "previous": "062dc6d9",
    "next": "8d62a566",
@@ -168,7 +295,51 @@
     }
    ],
    "explanation": "Chesterton calls the questioner flippant for making light of a serious subject. His own answer is more flippant still. He has just warned of the danger of trying to take the measure of a mind, and now he imagines a hatter running the same risk with a tape measure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/flippant+glib+facetious",
+     "gloss": "treating something too lightly to show proper respect, speaking smoothly but with little thought or sincerity, and speaking in jest",
+     "parting": "Flippant, glib and facetious can all describe how a person speaks or responds, and each can express a different criticism. Being flippant means treating something without the seriousness or respect it deserves, with or without a joke—a shrug can be flippant. Glib describes speech that comes smoothly and easily yet seems shallow, unconsidered or insincere. Facetious means joking or not meant seriously, often when seriousness is expected; the word can criticize the timing, but does not always imply that a joke is inappropriate. One remark can be both flippant and facetious.",
+     "test": "An offhand shrug when respect is called for? *Flippant*. Making light of a serious matter by joking about it? *Flippant* or *facetious*. Smooth but shallow or insincere? *Glib*. Joking rather than serious, sometimes at the wrong moment? *Facetious*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flippant",
+       "met": true
+      },
+      {
+       "word": "glib",
+       "met": false
+      },
+      {
+       "word": "facetious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An offhand shrug when respect is called for?",
+        "answer": "Flippant"
+       },
+       {
+        "question": "Making light of a serious matter by joking about it?",
+        "answer": "Flippant or facetious"
+       },
+       {
+        "question": "Smooth but shallow or insincere?",
+        "answer": "Glib"
+       },
+       {
+        "question": "Joking rather than serious, sometimes at the wrong moment?",
+        "answer": "Facetious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 4,
    "previous": "0a30794f",
    "next": "1908b1d4",
@@ -205,7 +376,47 @@
     }
    ],
    "explanation": "The man whistling and slashing at the grass is idle in spite of all that movement. He has no work to get done with the stick. For Chesterton, what gives these little acts their charm is that a person in good spirits has energy to spare on them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/lazy+idle+indolent",
+     "gloss": "unwilling to make an effort, not working or not busy, or fond of ease",
+     "parting": "Lazy, idle and indolent can all describe someone doing little. Lazy and indolent can both describe being unwilling to make an effort; indolent is the more formal or literary word. Neither is restricted to a permanent trait, and both can describe relaxed inactivity without strong criticism. Idle means not working or not busy, though it can also mean unwilling to work. An idle worker may have no work available; calling the worker lazy or indolent instead suggests reluctance to make an effort.",
+     "test": "Unwilling to work or make an effort? Lazy, idle or indolent. Simply not working or not busy? Idle. Reluctant to make an effort, in a more formal or literary word? Indolent. Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lazy",
+       "met": false
+      },
+      {
+       "word": "idle",
+       "met": true
+      },
+      {
+       "word": "indolent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unwilling to work or make an effort?",
+        "answer": "Lazy, idle or indolent"
+       },
+       {
+        "question": "Simply not working or not busy?",
+        "answer": "Idle"
+       },
+       {
+        "question": "Reluctant to make an effort, in a more formal or literary word?",
+        "answer": "Indolent"
+       }
+      ],
+      "rest": "Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort."
+     }
+    }
+   ],
    "number": 5,
    "previous": "8d62a566",
    "next": "5c5f208a",
@@ -251,7 +462,98 @@
     }
    ],
    "explanation": "To make something lucid is to make it clear to the mind. Chesterton takes “if you please” literally. It gives the housemaid a choice, yet the determinist believes that earlier causes have already settled what she will do. The Christian accepts free will as dogma, a teaching the Church holds to be true beyond question. How that freedom works remains a mystery. That is why Chesterton pictures a seed in the dark. The Christian can ask for a favor without first having to explain how anyone is free to say yes or no.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/inane+muddled+confused",
+     "gloss": "silly and pointless, mixed up, unclear or disordered, disconnected or unintelligible, and clear in thought or expression",
+     "parting": "Inane, muddled, confused, incoherent and lucid all concern clarity and good sense, with the first four naming faults and the last praising clarity. Inane criticizes something as silly and pointless. Muddled and confused both describe unclear or disordered thought; muddled often suggests ideas mixed up together. Incoherent emphasizes disconnected or unintelligible expression, and it can describe an internally inconsistent plan. These faults can overlap: confused speech may also be incoherent and inane. Lucid praises clear thought or expression.",
+     "test": "Silly and pointless? Inane. Ideas or facts mixed up together? Confused or muddled. Lacking clear connection or intelligible expression? Incoherent. Clear in thought or expression? Lucid. Several criticisms may fit the same speech; confused and muddled overlap, with muddled often suggesting things jumbled together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inane",
+       "met": false
+      },
+      {
+       "word": "muddled",
+       "met": false
+      },
+      {
+       "word": "confused",
+       "met": false
+      },
+      {
+       "word": "incoherent",
+       "met": false
+      },
+      {
+       "word": "lucid",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Silly and pointless?",
+        "answer": "Inane"
+       },
+       {
+        "question": "Ideas or facts mixed up together?",
+        "answer": "Confused or muddled"
+       },
+       {
+        "question": "Lacking clear connection or intelligible expression?",
+        "answer": "Incoherent"
+       },
+       {
+        "question": "Clear in thought or expression?",
+        "answer": "Lucid"
+       }
+      ],
+      "rest": "Several criticisms may fit the same speech; confused and muddled overlap, with muddled often suggesting things jumbled together."
+     }
+    },
+    {
+     "id": "certainty-and-opinion/k/dogma+orthodoxy+doctrine",
+     "gloss": "belief treated as beyond question, accepted belief or conformity to it, and belief taught by a group",
+     "parting": "Dogma, orthodoxy and doctrine can concern the same body of belief. Dogma emphasizes principles laid down as authoritative and not open to dispute; it can be a neutral theological term or a critical word for unquestioning belief. Orthodoxy emphasizes what is accepted as correct, or conformity to it. Doctrine names a belief or set of beliefs held and taught by a church, group or school of thought.",
+     "test": "Belief treated as authoritative and beyond dispute? Dogma. Accepted belief, or conformity to it? Orthodoxy. Is the emphasis on what a group teaches its members to believe? Doctrine. The same teaching may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogma",
+       "met": true
+      },
+      {
+       "word": "orthodoxy",
+       "met": false
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Belief treated as authoritative and beyond dispute?",
+        "answer": "Dogma"
+       },
+       {
+        "question": "Accepted belief, or conformity to it?",
+        "answer": "Orthodoxy"
+       },
+       {
+        "question": "Is the emphasis on what a group teaches its members to believe?",
+        "answer": "Doctrine"
+       }
+      ],
+      "rest": "The same teaching may fit all three."
+     }
+    }
+   ],
    "number": 6,
    "previous": "1908b1d4",
    "next": "daad415f",
@@ -288,7 +590,47 @@
     }
    ],
    "explanation": "A paradox is an apparent contradiction, like growing without changing. The arms can grow longer forever while the crossing that makes the figure a cross stays the same. Follow a circle as far as you like and you keep coming back to the same place. Chesterton thinks reason can go round and round like that when it insists on explaining everything. The Christian cross shows what he thinks we gain by allowing a mystery at the center of our beliefs—the freedom to explore in any direction.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/paradox+oxymoron+contradiction",
+     "gloss": "an apparent conflict that may make a point, a pairing of seemingly incompatible terms and an actual inconsistency",
+     "parting": "Paradox, oxymoron and contradiction all deal with ideas, words or claims that seem to collide, though a paradox can turn on an unexpected idea, an oxymoron on the terms put together and a contradiction on an actual conflict. A rhetorical paradox seems at odds with itself or contrary to expectation, yet invites an interpretation that makes a point. An oxymoron brings apparently incompatible terms together, as in a deafening silence, and can produce a paradoxical effect. A contradiction is a real conflict between claims, meanings or actions, such as saying one thing and doing its opposite, and it need not make a revealing or witty point.",
+     "test": "A statement that seems to contradict itself or go against common sense, yet may make a point? Paradox. Apparently incompatible terms brought together? Oxymoron. Conflicting claims, meanings or actions? Contradiction.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "paradox",
+       "met": true
+      },
+      {
+       "word": "oxymoron",
+       "met": false
+      },
+      {
+       "word": "contradiction",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement that seems to contradict itself or go against common sense, yet may make a point?",
+        "answer": "Paradox"
+       },
+       {
+        "question": "Apparently incompatible terms brought together?",
+        "answer": "Oxymoron"
+       },
+       {
+        "question": "Conflicting claims, meanings or actions?",
+        "answer": "Contradiction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "5c5f208a",
    "next": "db37bd7a",
@@ -325,7 +667,55 @@
     }
    ],
    "explanation": "Pitiless means showing no pity at all. Chesterton attaches it to a surprising word, “truth.” He pictures someone so devoted to getting a fact right that the person it might hurt has dropped out of view. The next sentence gives pity a turn on its own, with equally unhappy results.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/callous+heartless+pitiless",
+     "gloss": "hardened disregard for others’ pain, a lack of compassion, no mercy and too little sympathy",
+     "parting": "Callous, heartless, pitiless and unfeeling can all criticize a lack of concern for someone, though they differ in emphasis. Callous suggests someone has grown hard to others’ suffering: a callous person may notice another’s pain and still disregard it. Heartless is a plain word that criticizes a lack of pity. It applies both to people and to what they do or say, as in a heartless thing to say. Pitiless means showing no pity or mercy; it can also describe conditions that seem to offer no relief, as in a pitiless sun. Unfeeling points to a lack of the sympathy a moment called for, and can fit one thoughtless laugh as readily as a hard nature.",
+     "test": "Not caring about another’s pain, as if feelings had hardened? Callous. Which words emphasize the lack of pity in turning away someone who begs for mercy? Heartless or pitiless. Describing a sun that seems to offer no relief? Pitiless. Emphasizing the insensitivity of a laugh at another person’s suffering? Callous or unfeeling. A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "callous",
+       "met": false
+      },
+      {
+       "word": "heartless",
+       "met": false
+      },
+      {
+       "word": "pitiless",
+       "met": true
+      },
+      {
+       "word": "unfeeling",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not caring about another’s pain, as if feelings had hardened?",
+        "answer": "Callous"
+       },
+       {
+        "question": "Which words emphasize the lack of pity in turning away someone who begs for mercy?",
+        "answer": "Heartless or pitiless"
+       },
+       {
+        "question": "Describing a sun that seems to offer no relief?",
+        "answer": "Pitiless"
+       },
+       {
+        "question": "Emphasizing the insensitivity of a laugh at another person’s suffering?",
+        "answer": "Callous or unfeeling"
+       }
+      ],
+      "rest": "A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy."
+     }
+    }
+   ],
    "number": 8,
    "previous": "daad415f",
    "next": "997c7bcc",
@@ -362,7 +752,39 @@
     }
    ],
    "explanation": "Jesus promises that the meek, people who make little claim for themselves, will inherit the earth. Chesterton imagines offering his doubters exactly that inheritance. They would be too meek to step forward for it. Their willingness to give way extends even to a question on which they could check their own arithmetic.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/self-effacing+meek+submissive",
+     "gloss": "avoiding prominence or responding gently without resistance",
+     "parting": "A quiet, unassertive manner can be self-effacing or meek, depending on what stands out. Self-effacing emphasizes avoiding attention or playing down one’s own part, while meek points to accepting things gently without much resistance. Someone who steps aside may be both, but avoiding prominence does not necessarily mean being willing to give way.",
+     "test": "Avoiding attention or playing down one’s part? Self-effacing. Gentle and inclined to yield? Meek. Both may describe the same manner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "self-effacing",
+       "met": false
+      },
+      {
+       "word": "meek",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Avoiding attention or playing down one’s part?",
+        "answer": "Self-effacing"
+       },
+       {
+        "question": "Gentle and inclined to yield?",
+        "answer": "Meek"
+       }
+      ],
+      "rest": "Both may describe the same manner."
+     }
+    }
+   ],
    "number": 9,
    "previous": "db37bd7a",
    "next": "5b78d2ee",
@@ -482,7 +904,90 @@
     }
    ],
    "explanation": "To be “weary of” something is to feel you have had enough of it. Chesterton imagines free thought growing tired of its own success. A freethinker judges religious questions by reason instead of accepting what a church teaches. In Chesterton’s view, the habit of questioning everything has led people to doubt even their own ability to think. That is why his eager freethinker is as late as the man in the blankets. He expects a whole day ahead of him just as it ends.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/tired+weary+exhausted",
+     "gloss": "needing rest or fed up, worn down or fed up, and extremely drained",
+     "parting": "Tired, weary and exhausted can all describe physical or mental fatigue. Tired is the broad, everyday word for needing rest. Weary often suggests being worn down by effort or trouble and can also mean having had enough of something. Exhausted stresses how little physical or mental energy someone has left.",
+     "test": "Needing rest in general? *Tired*. Which word often suggests that effort or trouble has worn someone down? *Weary*. Having had enough of the same old arguments? *Tired* or *weary*. Severely drained of energy? *Exhausted*. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tired",
+       "met": false
+      },
+      {
+       "word": "weary",
+       "met": true
+      },
+      {
+       "word": "exhausted",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Needing rest in general?",
+        "answer": "Tired"
+       },
+       {
+        "question": "Which word often suggests that effort or trouble has worn someone down?",
+        "answer": "Weary"
+       },
+       {
+        "question": "Having had enough of the same old arguments?",
+        "answer": "Tired or weary"
+       },
+       {
+        "question": "Severely drained of energy?",
+        "answer": "Exhausted"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    },
+    {
+     "id": "church-and-belief/k/agnostic+atheist+freethinker",
+     "gloss": "treating God’s existence as unknown or unknowable, having no belief in any god, or thinking independently about religion",
+     "parting": "Agnostic, atheist and freethinker address different questions: what is known about God, what someone believes and how they form religious views. An agnostic holds that whether God exists is unknown or cannot be known. An atheist believes there are no gods, or simply lacks belief in any god. A freethinker forms views through independent reason rather than accepting religious authority. These descriptions can combine: a person may be an agnostic atheist and a freethinker, while a freethinker need not reject belief in God.",
+     "test": "Is God’s existence treated as unknown or unknowable? *Agnostic*. Believing there are no gods, or simply lacking belief in any god? *Atheist*. Forming religious views by one’s own reason rather than religious authority, whether or not one believes in God? *Freethinker*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "agnostic",
+       "met": false
+      },
+      {
+       "word": "atheist",
+       "met": false
+      },
+      {
+       "word": "freethinker",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is God’s existence treated as unknown or unknowable?",
+        "answer": "Agnostic"
+       },
+       {
+        "question": "Believing there are no gods, or simply lacking belief in any god?",
+        "answer": "Atheist"
+       },
+       {
+        "question": "Forming religious views by one’s own reason rather than religious authority, whether or not one believes in God?",
+        "answer": "Freethinker"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "4ad4c43c",
    "next": "54dbc09f",
@@ -519,7 +1024,47 @@
     }
    ],
    "explanation": "A demagogue seeks support by stirring up people’s feelings. Chesterton gives this one an audience of triangles and a word calculated to rouse them, “prison.” The tiger’s bars really can come off. A triangle persuaded to do the same with its sides would cheer its way out of existence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politics-and-governance/k/populist+demagogue+technocrat",
+     "gloss": "claiming to speak for ordinary people against an elite, exploiting emotions and governing through expertise",
+     "parting": "Populist, demagogue and technocrat can describe people in politics. The words draw attention to different things about them: whom they claim to represent, how they appeal for support or what expertise they bring to government. A populist claims to speak for ordinary people against a corrupt or distant elite; the word is applied to both the left and the right, by opponents and sometimes by populists themselves. A demagogue wins support by stirring emotions and prejudices rather than by argument, and the word is nearly always an accusation. A technocrat’s authority or approach to governing rests on technical expertise; that does not rule out popular support.",
+     "test": "Claims to represent ordinary people against an elite? *Populist*. Wins support by exploiting emotions and prejudices rather than reasoned argument? *Demagogue*. Exercises authority through technical expertise? *Technocrat*.",
+     "overlap": "The labels can combine: a leader may appeal to ordinary people, manipulate emotions and employ technical expertise.",
+     "words": [
+      {
+       "word": "populist",
+       "met": false
+      },
+      {
+       "word": "demagogue",
+       "met": true
+      },
+      {
+       "word": "technocrat",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Claims to represent ordinary people against an elite?",
+        "answer": "Populist"
+       },
+       {
+        "question": "Wins support by exploiting emotions and prejudices rather than reasoned argument?",
+        "answer": "Demagogue"
+       },
+       {
+        "question": "Exercises authority through technical expertise?",
+        "answer": "Technocrat"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "febdb285",
    "next": "11c375a8",
@@ -565,7 +1110,39 @@
     }
    ],
    "explanation": "Satire uses humor to expose foolishness or wrongdoing. It can be anarchic, breaking all the usual rules about what people may say. Yet Chesterton thinks that to make fun of anything you need some idea of what would be better. In his joke, the boys laughing at the journalist’s weight have an idea of what a man should look like. Without even knowing it, they are measuring him against the Greek god Apollo carved in marble.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/satire+parody",
+     "gloss": "comic criticism and humorous, recognizable imitation",
+     "parting": "Satire and parody both use humor, but satire uses it to criticize and parody imitates for comic effect. Satire exposes faults, folly or abuses through ridicule, irony or comic exaggeration. Parody imitates a recognizable work, style or genre for comic effect. Parody can be a means of satire, but it may also be affectionate play without a larger critical purpose. Satire need not imitate another work at all.",
+     "test": "Comic exposure of faults? *Satire*. Recognizable comic imitation? *Parody*. One work may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "satire",
+       "met": true
+      },
+      {
+       "word": "parody",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Comic exposure of faults?",
+        "answer": "Satire"
+       },
+       {
+        "question": "Recognizable comic imitation?",
+        "answer": "Parody"
+       }
+      ],
+      "rest": "One work may be both."
+     }
+    }
+   ],
    "number": 14,
    "previous": "54dbc09f",
    "next": "f38f0e7b",
@@ -602,7 +1179,39 @@
     }
    ],
    "explanation": "Rosy gives his younger days the glow they had when he could still put his faith in politicians. The small change from “Liberalism” to “Liberals” tells us just where that glow has faded. He has kept his faith in the party’s ideals and can smile at the boy who trusted the people carrying them out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/rosy+panglossian",
+     "gloss": "favorable and hopeful, or absurdly optimistic",
+     "parting": "Rosy and Panglossian both describe a hopeful view, and they differ in how far past the facts it may go. Rosy describes a picture or prospect that promises good things, as in a rosy forecast, and it often hints that things have been painted too kindly. If you call someone Panglossian, you are judging their optimism absurd in the face of the facts. They may even insist that everything is for the best whatever happens. Their view can still be called rosy.",
+     "test": "A favorable forecast or picture, perhaps too kind? *Rosy*. A forecast so cheerful that it ignores every setback? *Rosy* or *Panglossian*. Panglossian calls that optimism absurd.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rosy",
+       "met": true
+      },
+      {
+       "word": "Panglossian",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A favorable forecast or picture, perhaps too kind?",
+        "answer": "Rosy"
+       },
+       {
+        "question": "A forecast so cheerful that it ignores every setback?",
+        "answer": "Rosy or Panglossian"
+       }
+      ],
+      "rest": "Panglossian calls that optimism absurd."
+     }
+    }
+   ],
    "number": 15,
    "previous": "11c375a8",
    "next": "65c5e25a",
@@ -722,7 +1331,86 @@
     }
    ],
    "explanation": "Chesterton draws a distinction by asking what he can imagine changing. If the apple hit Newton’s nose, the nose and the apple must have touched each other. Where the apple went in the first place is another question. He can even fancy it flying “ardently,” with all the feeling of someone eager to settle a grudge, toward a nose it likes less.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/nuance+nicety+distinction",
+     "gloss": "a slight shade of meaning, tone or feeling, a fine detail, and a recognized difference",
+     "parting": "Nuance, nicety and distinction can all name a fine point, though they need not refer to the same kind of thing. A distinction is any difference recognized or drawn, broad or fine: the distinction between weather and climate. A nuance is a slight shade of meaning, tone or feeling; it often takes close attention to appreciate and is often about how something is said or played. A nicety is a fine point of detail or procedure that takes care to get right. People often use the plural for details of proper behavior or procedure: the niceties of protocol. The phrase to a nicety means exactly.",
+     "test": "A shade of tone or meaning? *Nuance*. A fine point of detail or form? *Nicety*. Any difference drawn between two things? *Distinction*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nuance",
+       "met": false
+      },
+      {
+       "word": "nicety",
+       "met": false
+      },
+      {
+       "word": "distinction",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shade of tone or meaning?",
+        "answer": "Nuance"
+       },
+       {
+        "question": "A fine point of detail or form?",
+        "answer": "Nicety"
+       },
+       {
+        "question": "Any difference drawn between two things?",
+        "answer": "Distinction"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "energy-and-zeal/k/avid+keen+ardent",
+     "gloss": "eager interest, enthusiasm and passionate devotion",
+     "parting": "An avid, keen or ardent fan is a devoted one, and one fan can be all three. What sets them apart is the kind of feeling. Avid can suggest hunger, as in a reader who devours books, and its noun avidity can tip into greed. Keen expresses strong interest or liking: a keen gardener, keen on tennis. That interest may be brief or lasting. Ardent suggests burning devotion or desire for a person, a cause or a pursuit: an ardent admirer, an ardent friend.",
+     "test": "An eager appetite, as when a reader devours books? *Avid*. A reader with a strong interest in books? *Avid* or *keen*. Burning devotion or desire? *Ardent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "avid",
+       "met": false
+      },
+      {
+       "word": "keen",
+       "met": false
+      },
+      {
+       "word": "ardent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An eager appetite, as when a reader devours books?",
+        "answer": "Avid"
+       },
+       {
+        "question": "A reader with a strong interest in books?",
+        "answer": "Avid or keen"
+       },
+       {
+        "question": "Burning devotion or desire?",
+        "answer": "Ardent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "e4d9b5fb",
    "next": "432d9126",
@@ -759,7 +1447,55 @@
     }
    ],
    "explanation": "A conjecture is a conclusion drawn from incomplete evidence. Grimm’s Law, named for Jacob Grimm, describes a pattern of changes in speech sounds. By calling it a conjecture, Chesterton questions the grand title “Law.” Even if we knew exactly how people spoke, he argues, we would still have to explain why the sounds had to change that way. The title of the tales Grimm collected with his brother makes a smaller promise, and one it plainly keeps.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/theory+hypothesis+conjecture",
+     "gloss": "explanatory ideas, proposed explanations or starting assumptions, claims based on incomplete evidence or broad statements drawn from particular cases",
+     "parting": "Theory, hypothesis, conjecture and generalization all name claims or ideas, though each points to a different role. A theory is an explanation or system of explanatory ideas; in everyday speech it can also be a hunch. A hypothesis is an explanation put forward for testing, or an assumption taken as a starting point for reasoning. A conjecture is an opinion or claim not backed by enough evidence or proof. A generalization draws a broad statement or principle from particular cases. The same claim about why plants grow may be a theory that offers an explanation, a hypothesis under investigation, a conjecture lacking support and a generalization drawn from particular plants. They mark different roles, not fixed stages of certainty.",
+     "test": "A system of ideas that explains how something works? Theory. A proposed explanation or assumption being considered or tested? Hypothesis. Is the point that the claim still lacks enough evidence or proof? Conjecture. Drawing a broad statement from particular cases? Generalization. More than one label may fit; they are not fixed stages of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "hypothesis",
+       "met": false
+      },
+      {
+       "word": "conjecture",
+       "met": true
+      },
+      {
+       "word": "generalization",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A system of ideas that explains how something works?",
+        "answer": "Theory"
+       },
+       {
+        "question": "A proposed explanation or assumption being considered or tested?",
+        "answer": "Hypothesis"
+       },
+       {
+        "question": "Is the point that the claim still lacks enough evidence or proof?",
+        "answer": "Conjecture"
+       },
+       {
+        "question": "Drawing a broad statement from particular cases?",
+        "answer": "Generalization"
+       }
+      ],
+      "rest": "More than one label may fit; they are not fixed stages of certainty."
+     }
+    }
+   ],
    "number": 19,
    "previous": "9dd7180c",
    "next": "009dba05",
@@ -796,7 +1532,43 @@
     }
    ],
    "explanation": "Ecstasy is a delight so great it carries a person away. Chesterton lets each of his reasons for feeling it lead to the next, from ecstasy to adventure to opportunity. Even the dragons belong in the picture. For someone this glad to be in the story, danger is part of the adventure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/ecstasy+joy+rapture",
+     "gloss": "overwhelming delight, happiness and intense pleasure",
+     "parting": "Joy is happiness or pleasure; ecstasy and rapture heighten it into intense delight. Either can suggest being carried away by love, music, beauty or another experience. Neither consistently describes a more intense or absorbing feeling than the other does. Both also appear in the plural phrases in ecstasies and in raptures, letting a speaker praise something extravagantly or playfully without claiming an overwhelming experience.",
+     "test": "Happiness or pleasure without emphasizing its intensity? *Joy*. Intense, absorbing delight—or an extravagant way to praise something? *Ecstasy* or *rapture*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ecstasy",
+       "met": true
+      },
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "rapture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or pleasure without emphasizing its intensity?",
+        "answer": "Joy"
+       },
+       {
+        "question": "Intense, absorbing delight—or an extravagant way to praise something?",
+        "answer": "Ecstasy or rapture"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "432d9126",
    "next": "972fbb78",
@@ -833,7 +1605,43 @@
     }
    ],
    "explanation": "Chesterton feels grateful before he knows whom to thank. A child feels that way about a present, and the stockings let him try the comparison twice. First they hold the toys Santa brought. Then the astonishing gift is the pair of legs already inside them. By the time he gets to birthdays, birth itself can look like a present.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "gratitude-and-resentment/k/grateful+thankful+indebted",
+     "gloss": "thanks for kindness or relief at good fortune, and relief or thanks for a benefit",
+     "parting": "Grateful and thankful are close synonyms for feeling or showing thanks. Both can express thanks to a person for help, appreciation of good fortune or relief that something bad did not happen. Thankful often brings relief to the foreground; grateful is especially familiar in thanking someone for a kindness. These are common associations, not separate meanings that force a choice: grateful for an outcome and thankful to a person work too.",
+     "test": "Thanks for help or good fortune? *Grateful* or *thankful*. Is thanks to someone for a kindness foremost? *Grateful*. Is relief that things are not worse foremost? *Thankful*. Either word can also express relief.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "grateful",
+       "met": true
+      },
+      {
+       "word": "thankful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Thanks for help or good fortune?",
+        "answer": "Grateful or thankful"
+       },
+       {
+        "question": "Is thanks to someone for a kindness foremost?",
+        "answer": "Grateful"
+       },
+       {
+        "question": "Is relief that things are not worse foremost?",
+        "answer": "Thankful"
+       }
+      ],
+      "rest": "Either word can also express relief."
+     }
+    }
+   ],
    "number": 21,
    "previous": "009dba05",
    "next": "78a9e4ef",
@@ -870,7 +1678,47 @@
     }
    ],
    "explanation": "To say something succinctly is to put it into a few clear words. The frog’s “you made me jump” does it twice over. We hear what anyone might say after a fright, and then we picture a creature made for jumping, delighted with what its legs can do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/terse+pithy+succinct",
+     "gloss": "very few words, concentrated force and a point made briefly and clearly",
+     "parting": "Terse, pithy and succinct all describe saying something in few words, though each points to a different quality. Terse means using very few words. A terse reply can sound curt, but calling a style terse can also express admiration for its spareness. A pithy remark packs concentrated meaning or force, and sometimes wit, into a few words. Something succinct is expressed briefly and clearly. The same remark can be terse, pithy and succinct: terse draws attention to its spareness, pithy to its force and succinct to its clear brevity. None requires a particular kind of speaker or subject.",
+     "test": "Very few words, perhaps curt or admirably spare? Terse. Packing a lot of meaning or force into a few words? Pithy. Brief and clear expression? Succinct. Several can describe the same remark.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "terse",
+       "met": false
+      },
+      {
+       "word": "pithy",
+       "met": false
+      },
+      {
+       "word": "succinct",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Very few words, perhaps curt or admirably spare?",
+        "answer": "Terse"
+       },
+       {
+        "question": "Packing a lot of meaning or force into a few words?",
+        "answer": "Pithy"
+       },
+       {
+        "question": "Brief and clear expression?",
+        "answer": "Succinct"
+       }
+      ],
+      "rest": "Several can describe the same remark."
+     }
+    }
+   ],
    "number": 22,
    "previous": "972fbb78",
    "next": "41ea3307",
@@ -907,7 +1755,47 @@
     }
    ],
    "explanation": "To forfeit something is to lose it as the price of breaking a rule. Picking a flower takes almost no effort, yet under the rule of this tale it costs human lives. Chesterton puts the small act and its enormous penalty in the same short sentence. The last example takes us to the Garden of Eden, where Adam and Eve eat the forbidden fruit and lose paradise. As in the fairy tales, keeping a great happiness depends on obeying a rule whose reason may be a mystery.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "giving-and-taking/k/lose+misplace+forfeit",
+     "gloss": "no longer having something, being unable to find something after putting it somewhere, or losing something as a penalty, through an unmet condition or as the cost of a choice",
+     "parting": "Lose, misplace and forfeit can all describe being without something. They differ in what they tell you about how that happened. Lose is the broad word, covering carelessness, accident, defeat or death. Misplace means putting something somewhere and then not being able to find it, often with the hope that it will turn up. Forfeit means giving something up, or having it taken away, as a penalty, for failing to meet a condition such as making the required payments, or as the cost of a choice.",
+     "test": "No longer having something, whatever the cause? *Lose*. Putting something somewhere and forgetting where? *Lose* or *misplace*. Given up or taken away through a penalty or an unmet condition? *Forfeit*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lose",
+       "met": false
+      },
+      {
+       "word": "misplace",
+       "met": false
+      },
+      {
+       "word": "forfeit",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "No longer having something, whatever the cause?",
+        "answer": "Lose"
+       },
+       {
+        "question": "Putting something somewhere and forgetting where?",
+        "answer": "Lose or misplace"
+       },
+       {
+        "question": "Given up or taken away through a penalty or an unmet condition?",
+        "answer": "Forfeit"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "78a9e4ef",
    "next": "384afbdf",
@@ -944,7 +1832,47 @@
     }
    ],
    "explanation": "A brittle thing can shatter at a blow. The diamond gives Chesterton the brightness he sees in life, but for the way it might break he chooses the glass in an ordinary window. That makes the last fear something one can almost hear. God might drop the whole world as easily as a person drops a glass.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hard-soft-and-sharp/k/brittle+fragile+crumbly",
+     "gloss": "liable to snap, easily damaged, easily breaking into small pieces",
+     "parting": "Brittle, fragile and crumbly all describe things that can break or suffer damage, and the three words can overlap. Brittle and crumbly describe how something breaks, while fragile emphasizes how easily it is damaged. A brittle material tends to snap or shatter with little bending. Fragile means easily broken or damaged, without saying how: thin glass can be both brittle and fragile. Crumbly describes material that readily falls into small pieces, such as soil or cake.",
+     "test": "Tending to snap or shatter with little bending? *Brittle*. Is the main point simply how easily it breaks or suffers damage? *Fragile*. Falling readily into small pieces? *Crumbly*. Fragile emphasizes how easily something is damaged, so glass can be both brittle and fragile.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brittle",
+       "met": true
+      },
+      {
+       "word": "fragile",
+       "met": false
+      },
+      {
+       "word": "crumbly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Tending to snap or shatter with little bending?",
+        "answer": "Brittle"
+       },
+       {
+        "question": "Is the main point simply how easily it breaks or suffers damage?",
+        "answer": "Fragile"
+       },
+       {
+        "question": "Falling readily into small pieces?",
+        "answer": "Crumbly"
+       }
+      ],
+      "rest": "Fragile emphasizes how easily something is damaged, so glass can be both brittle and fragile."
+     }
+    }
+   ],
    "number": 24,
    "previous": "41ea3307",
    "next": "300a0b68",
@@ -1055,7 +1983,47 @@
     }
    ],
    "explanation": "The ghastly lights give the prison corridors a deathly look. “Gaol” is another spelling of “jail,” and a bigger jail gives the prisoner no more freedom. When Chesterton calls the suns “ghastly” too, each new sun lights up another stretch of the same prison. However far he looks in a purely material universe, he finds no room for anything divine.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dead-and-deadly/k/ghastly+macabre",
+     "gloss": "horrifying or deathly-looking (informally very unpleasant), disturbing because of a connection with death or injury, and gruesome, often involving injury or death",
+     "parting": "Ghastly, macabre and grisly all describe things that horrify or shock, though each highlights a different side: terror or a deathly look, a disturbing tie to death or injury or a sense of raw gruesomeness. Ghastly describes something horrifying or deathly-looking; informally it can simply mean very unpleasant, as in ghastly weather. Macabre emphasizes a disturbing link with death or injury, in a story, joke, image or real event. Grisly means gruesome and horrifying. Injuries, violent deaths and remains are common subjects, and an imagined horror can also be grisly. The same discovery can be all three at once, each word picking out its horror, its deathly side or its gruesomeness.",
+     "test": "Emphasizing the fright something gives you, its deathly look or simply how unpleasant it is? *Ghastly*. Emphasizing what a disturbing sight brings to mind about death or injury? *Macabre*. Emphasizing the gruesomeness of what you see or imagine? *Grisly*. The same discovery may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ghastly",
+       "met": true
+      },
+      {
+       "word": "macabre",
+       "met": false
+      },
+      {
+       "word": "grisly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the fright something gives you, its deathly look or simply how unpleasant it is?",
+        "answer": "Ghastly"
+       },
+       {
+        "question": "Emphasizing what a disturbing sight brings to mind about death or injury?",
+        "answer": "Macabre"
+       },
+       {
+        "question": "Emphasizing the gruesomeness of what you see or imagine?",
+        "answer": "Grisly"
+       }
+      ],
+      "rest": "The same discovery may fit all three."
+     }
+    }
+   ],
    "number": 27,
    "previous": "5fc0f77d",
    "next": "7d981837",
@@ -1092,7 +2060,47 @@
     }
    ],
    "explanation": "To attire herself is to dress herself. Pimlico puts on towers and golden spires as a woman might put on a necklace. By the time Chesterton gets to the child’s blue bow, we can see what the finery is for. Someone already loves the child enough to tie it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dress/k/attire+garb+apparel",
+     "gloss": "clothes someone wears, clothing often distinctive in style, and clothing especially as merchandise",
+     "parting": "Attire, garb and apparel can all name the same outfit in formal language, though each is common in a different setting. Attire means what someone wears. The word is common in invitations and dress codes, in phrases such as evening attire and business attire. Garb often highlights a recognizable style or role: clerical garb, prison garb. Apparel is familiar from retail and manufacturing, as in women’s apparel, and it can also mean whatever a person has on, as it often does in older writing.",
+     "test": "What someone is wearing, in formal language? *Attire*, *garb* or *apparel*. Which word often brings out a distinctive style or role? *Garb*. Which word is common for clothing sold as merchandise? *Apparel*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attire",
+       "met": true
+      },
+      {
+       "word": "garb",
+       "met": false
+      },
+      {
+       "word": "apparel",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What someone is wearing, in formal language?",
+        "answer": "Attire, garb or apparel"
+       },
+       {
+        "question": "Which word often brings out a distinctive style or role?",
+        "answer": "Garb"
+       },
+       {
+        "question": "Which word is common for clothing sold as merchandise?",
+        "answer": "Apparel"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "920bd7a0",
    "next": "99247d82",
@@ -1138,7 +2146,94 @@
     }
    ],
    "explanation": "To whitewash is to hide faults, as a coat of white paint might hide the dirt on a wall. Washing would actually remove the dirt. Chesterton’s optimist will even defend the indefensible, something impossible to justify. A “jingo” is an extreme patriot who might say “My country, right or wrong.” The optimist extends that loyalty to the whole universe. He is so busy defending the world that he does little to improve it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "exaggeration-and-minimizing/k/soft-pedal+gloss-over+palliate",
+     "gloss": "play down, treat superficially or cover up faults",
+     "parting": "Soft-pedal, gloss over and whitewash can all describe ways of keeping people from examining a problem closely. To soft-pedal something is to reduce the emphasis on it, perhaps by mentioning it quietly or saying little about it. To gloss over something is to deal with it briefly or smoothly instead of examining it. To whitewash is to cover up faults or wrongdoing, often to protect a reputation, or to present a person so admiringly that the faults disappear from the account. These approaches overlap, and an account can use more than one.",
+     "test": "Given little emphasis? *Soft-pedal*. Passed over briefly instead of examined? *Gloss over*. Faults concealed to protect or polish a reputation? *Whitewash*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "soft-pedal",
+       "met": false
+      },
+      {
+       "word": "gloss over",
+       "met": false
+      },
+      {
+       "word": "whitewash",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Given little emphasis?",
+        "answer": "Soft-pedal"
+       },
+       {
+        "question": "Passed over briefly instead of examined?",
+        "answer": "Gloss over"
+       },
+       {
+        "question": "Faults concealed to protect or polish a reputation?",
+        "answer": "Whitewash"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "doubt-and-belief/k/tenable+defensible+untenable+indefensible",
+     "gloss": "able to hold up against objections, able to be justified, unable to hold up or continue, or impossible to justify or excuse",
+     "parting": "Tenable and defensible overlap in describing a view that can be supported against objections; untenable and indefensible describe one that cannot. Tenable often applies to a theory or position, while defensible also readily describes conduct or a decision that can be justified. Untenable can describe an arrangement that cannot continue in practice. Indefensible often condemns conduct, but can also criticize an argument without making a moral judgment. The words overlap rather than dividing reasoning from morality.",
+     "test": "A view that can be supported? Tenable or defensible. A view that cannot be supported? Untenable or indefensible. A practical position that cannot continue? Untenable. Conduct that cannot be justified? Indefensible. For a view or argument, tenable and defensible overlap, as do untenable and indefensible; for conduct that cannot be justified, indefensible is often the natural choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tenable",
+       "met": false
+      },
+      {
+       "word": "defensible",
+       "met": false
+      },
+      {
+       "word": "untenable",
+       "met": false
+      },
+      {
+       "word": "indefensible",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A view that can be supported?",
+        "answer": "Tenable or defensible"
+       },
+       {
+        "question": "A view that cannot be supported?",
+        "answer": "Untenable or indefensible"
+       },
+       {
+        "question": "A practical position that cannot continue?",
+        "answer": "Untenable"
+       },
+       {
+        "question": "Conduct that cannot be justified?",
+        "answer": "Indefensible"
+       }
+      ],
+      "rest": "For a view or argument, tenable and defensible overlap, as do untenable and indefensible; for conduct that cannot be justified, indefensible is often the natural choice."
+     }
+    }
+   ],
    "number": 29,
    "previous": "7d981837",
    "next": "8cedaf95",
@@ -1175,7 +2270,39 @@
     }
    ],
    "explanation": "Credible means able to be believed. Chesterton ridicules the claim that a doctrine was credible in the twelfth century but not in the twentieth by pushing it to days of the week and hours of the afternoon. His rule follows: what a man can believe depends on his philosophy, not on the clock or the century.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/c/credible+creditable",
+     "gloss": "believable, or deserving praise",
+     "parting": "Credible and creditable look alike and both go back to a Latin word meaning “to believe,” but they judge different things: credible asks whether something can be believed, while creditable asks whether it deserves praise. Credible means believable, or worth taking seriously: a credible witness, a credible threat. A creditable effort or result is respectable and earns praise for the person responsible, even if it is not outstanding: a creditable second place. A credible account may do its teller no credit at all.",
+     "test": "Able to be believed? Credible. Deserving praise or credit? Creditable. Creditable does not require an outstanding result, but does not rule one out.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "credible",
+       "met": true
+      },
+      {
+       "word": "creditable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Able to be believed?",
+        "answer": "Credible"
+       },
+       {
+        "question": "Deserving praise or credit?",
+        "answer": "Creditable"
+       }
+      ],
+      "rest": "Creditable does not require an outstanding result, but does not rule one out."
+     }
+    }
+   ],
    "number": 30,
    "previous": "99247d82",
    "next": "104b1279",
@@ -1212,7 +2339,55 @@
     }
    ],
    "explanation": "A creed is a set of beliefs a person can say he holds. For Chesterton, each detail of his creed gives him one more place to test its fit with the world. A hollow need only be roughly the shape of a stone. Every tooth on a key has to fit before the lock will turn.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/creed+tenet+doctrine",
+     "gloss": "a set or statement of beliefs or a principle to live by, a belief someone holds, a teaching or set of teachings, and a rule for conduct",
+     "parting": "Creed, tenet, doctrine and precept all name beliefs or rules that guide thought, teaching or conduct. A creed is a statement or set of beliefs, or a guiding principle someone lives by. A tenet is a belief or principle held to be true, often within a larger system. A doctrine is a principle or body of teaching. A precept is a rule meant to guide conduct. The same principle can fit more than one description: honesty may be someone’s personal creed, a tenet of their philosophy, a doctrine they teach and a precept they follow.",
+     "test": "A set or statement of the beliefs someone lives by? Creed. Is the emphasis on one particular belief someone holds within a larger system? Tenet. A belief or set of beliefs that a group teaches? Doctrine. Is the emphasis on what the rule tells someone to do? Precept. One principle can fit several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "creed",
+       "met": true
+      },
+      {
+       "word": "tenet",
+       "met": false
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      },
+      {
+       "word": "precept",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A set or statement of the beliefs someone lives by?",
+        "answer": "Creed"
+       },
+       {
+        "question": "Is the emphasis on one particular belief someone holds within a larger system?",
+        "answer": "Tenet"
+       },
+       {
+        "question": "A belief or set of beliefs that a group teaches?",
+        "answer": "Doctrine"
+       },
+       {
+        "question": "Is the emphasis on what the rule tells someone to do?",
+        "answer": "Precept"
+       }
+      ],
+      "rest": "One principle can fit several of these descriptions."
+     }
+    }
+   ],
    "number": 31,
    "previous": "8cedaf95",
    "next": "218dae9c",
@@ -1258,7 +2433,39 @@
     }
    ],
    "explanation": "Preposterous means utterly absurd, and dingy means dull and drab. Chesterton calls the critic’s trousers preposterous to show how strange the critic’s own tastes might look to someone else. The man objects to the splendid robes priests wear in church, yet he sees nothing odd about dressing in dingy clothes to eat a splendid dinner. Why should the luxury go into the meal instead of the clothes?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/murky+dingy+dusky",
+     "gloss": "dark or hard to see through, and dull or shabby-looking",
+     "parting": "Murky and dingy can both describe a dim room, depending on whether you notice poor visibility or a drab appearance. Murky describes darkness, gloom or cloudiness that makes seeing difficult. Dingy describes a dull, drab or shabby appearance, often associated with dirt, wear or poor light. In such a room, murky emphasizes how little can be seen, while dingy suggests an unattractive, neglected-looking setting. A room need not be dirty to be dingy.",
+     "test": "Is the main point that something is dark, cloudy or hard to see through? *Murky*. Dull, drab or shabby-looking? *Dingy*. A gloomy room may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "murky",
+       "met": false
+      },
+      {
+       "word": "dingy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that something is dark, cloudy or hard to see through?",
+        "answer": "Murky"
+       },
+       {
+        "question": "Dull, drab or shabby-looking?",
+        "answer": "Dingy"
+       }
+      ],
+      "rest": "A gloomy room may be both."
+     }
+    }
+   ],
    "number": 32,
    "previous": "104b1279",
    "next": "da5189f6",
@@ -1295,7 +2502,43 @@
     }
    ],
    "explanation": "Courage has addled the sages’ brains, leaving even these wise men unable to think straight. The puzzle lies in “taking the form of.” Sometimes the only chance of staying alive is to risk death. The more fiercely a person wants to live, the more willing that person may be to take the risk.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/befuddled+addled+disoriented+discombobulated",
+     "gloss": "a clouded mind, scrambled thinking or a sense of having lost one’s bearings",
+     "parting": "Befuddled, addled and disoriented can all describe a confused state of mind, though disoriented often suggests that someone has lost their bearings. Befuddled and addled both describe confused thinking: befuddled may suggest a mind fogged by tiredness, drink or complexity, while addled can make the mind sound scrambled. Fog and scrambling are simply two images for confusion, not separate kinds. Either word can describe the same tired person. Depending on context, addled can sound scornful, sympathetic or ruefully humorous. Disoriented emphasizes losing one’s bearings, literally in place or time, or more broadly in unfamiliar circumstances.",
+     "test": "Thinking clouded or scrambled after a tiring day? Befuddled, addled or disoriented. Losing your bearings in your surroundings or a situation? Disoriented. Befuddled often pictures a mind fogged, as if by drink or tiredness, and addled one scrambled; neither fixes a cause or a degree of seriousness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "befuddled",
+       "met": false
+      },
+      {
+       "word": "addled",
+       "met": true
+      },
+      {
+       "word": "disoriented",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Thinking clouded or scrambled after a tiring day?",
+        "answer": "Befuddled, addled or disoriented"
+       },
+       {
+        "question": "Losing your bearings in your surroundings or a situation?",
+        "answer": "Disoriented"
+       }
+      ],
+      "rest": "Befuddled often pictures a mind fogged, as if by drink or tiredness, and addled one scrambled; neither fixes a cause or a degree of seriousness."
+     }
+    }
+   ],
    "number": 33,
    "previous": "218dae9c",
    "next": "3ceeba15",
@@ -1341,7 +2584,70 @@
     }
    ],
    "explanation": "Self-satisfied means too pleased with oneself, and deserts means what someone deserves. Chesterton’s imagined pagan is content but not insolently self-satisfied, knows there are better and worse than he, and sees to it that he gets what he deserves. The closing image gives the measure: he walks with his head in the air, which is dignity, but not necessarily with his nose in the air, which is snobbery.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/smug+complacent+self-satisfied",
+     "gloss": "uncritical satisfaction with oneself or a situation, and excessive pleasure in oneself",
+     "parting": "Complacent and self-satisfied can both criticize being too pleased with oneself, though complacent also covers uncritical satisfaction with a situation. Self-satisfied centers on excessive pleasure in oneself or one’s achievements. Complacent often suggests that you have overlooked a fault or risk. A self-satisfied winner and a complacent winner may be equally pleased with themselves; complacent can draw attention to a failure to consider what still needs work. Complacency about security concerns how you judge the situation; it need not involve admiring yourself.",
+     "test": "Uncritically satisfied with a situation, often overlooking faults or risks? Complacent. Excessively pleased with oneself? Self-satisfied or complacent.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "complacent",
+       "met": false
+      },
+      {
+       "word": "self-satisfied",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Uncritically satisfied with a situation, often overlooking faults or risks?",
+        "answer": "Complacent"
+       },
+       {
+        "question": "Excessively pleased with oneself?",
+        "answer": "Self-satisfied or complacent"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "punishment-and-mercy/c/deserts+desserts",
+     "gloss": "what you deserve or sweet food after a meal",
+     "parting": "Deserts and desserts sound alike, with stress on the second syllable, but have different meanings. Deserts, with a single s after de, can mean what someone deserves as reward or punishment, especially in just deserts. In older or literary use it can also mean the merits or qualities behind what someone deserves: considering someone’s deserts means looking at the qualities or actions that make them worthy of reward or punishment. Desserts, with a double s after de, are the sweet courses at the end of a meal. Just desserts is usually a spelling mistake unless it is a deliberate food pun.",
+     "test": "Someone’s merits or what they deserve? *Deserts*. Sweet food after a meal? *Desserts*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deserts",
+       "met": true
+      },
+      {
+       "word": "desserts",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Someone’s merits or what they deserve?",
+        "answer": "Deserts"
+       },
+       {
+        "question": "Sweet food after a meal?",
+        "answer": "Desserts"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "da5189f6",
    "next": "ad5c0595",
@@ -1424,7 +2730,86 @@
     }
    ],
    "explanation": "Humdrum means dull and routine. Perilous means full of danger. What could be humdrum about driving a team of racing horses? For Chesterton, holding to the Church’s accepted beliefs, or orthodoxy, took just as much skill. The danger was that a single idea might take over at the expense of all the others. The driver has to keep changing direction to stay in control.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/humdrum+monotonous+routine",
+     "gloss": "dull in its ordinariness, dull in its sameness or simply regular",
+     "parting": "Humdrum, monotonous and routine can all describe an ordinary, repeating pattern of work or life, though routine need not be dull. Humdrum suggests dull ordinariness, with little variety or excitement. Monotonous emphasizes dull sameness or lack of variation, in a sound as well as an activity. Routine describes what is regularly done or expected, without necessarily criticizing it. All three words can describe the same job. Someone can also welcome a routine and find it neither humdrum nor monotonous. While monotonous tends to stress sameness and humdrum tends to stress ordinary life with little excitement, the two overlap. Either can describe a dull stretch in which little changes or happens.",
+     "test": "Dull ordinariness or lack of excitement? Humdrum. A dull stretch of work with little variety? Humdrum or monotonous. Regular or expected, whether welcome or dull? Routine. Humdrum and monotonous often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "humdrum",
+       "met": true
+      },
+      {
+       "word": "monotonous",
+       "met": false
+      },
+      {
+       "word": "routine",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dull ordinariness or lack of excitement?",
+        "answer": "Humdrum"
+       },
+       {
+        "question": "A dull stretch of work with little variety?",
+        "answer": "Humdrum or monotonous"
+       },
+       {
+        "question": "Regular or expected, whether welcome or dull?",
+        "answer": "Routine"
+       }
+      ],
+      "rest": "Humdrum and monotonous often overlap."
+     }
+    },
+    {
+     "id": "risk/k/dangerous+risky+perilous",
+     "gloss": "able or likely to cause harm, involving a chance of harm or failure, and posing a serious threat",
+     "parting": "Dangerous, risky and perilous overlap in describing the possibility of harm, with differences in how much weight they give to the chance of harm or its seriousness. Dangerous is the broad everyday word for something able or likely to cause harm. Risky stresses the chance of an unwanted outcome, including loss or failure, and it can describe circumstances as well as a choice someone makes. Perilous is more formal and often emphasizes how serious the threat is. The same crossing may be dangerous, risky and perilous; they do not form a fixed scale of severity.",
+     "test": "Possible or likely harm, in everyday wording? Dangerous. Mainly the chance of harm, loss or failure? Risky. Serious hazard, in more formal wording? Perilous. More than one can describe the same situation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dangerous",
+       "met": false
+      },
+      {
+       "word": "risky",
+       "met": false
+      },
+      {
+       "word": "perilous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Possible or likely harm, in everyday wording?",
+        "answer": "Dangerous"
+       },
+       {
+        "question": "Mainly the chance of harm, loss or failure?",
+        "answer": "Risky"
+       },
+       {
+        "question": "Serious hazard, in more formal wording?",
+        "answer": "Perilous"
+       }
+      ],
+      "rest": "More than one can describe the same situation."
+     }
+    }
+   ],
    "number": 36,
    "previous": "ad5c0595",
    "next": "cc945343",
@@ -1498,7 +2883,47 @@
     }
    ],
    "explanation": "Frivolity is the kind of lighthearted fun that can seem silly. Chesterton edges up to it with “almost.” A man who sees Nature as his younger sister can laugh to see her dance and love her all the more for it. That laughter would be harder to imagine in the presence of a solemn mother.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/levity+frivolity",
+     "gloss": "humor or lightness of manner, silly fun or lack of serious purpose, and cheerful high spirits",
+     "parting": "Levity, frivolity and gaiety all describe lightness of spirit or manner, though each points to a different quality. Levity emphasizes humor or lightness. It is especially noticeable with a subject people usually take seriously or in a setting where they usually act seriously. Frivolity suggests silly fun or a lack of serious purpose. Gaiety focuses on cheerful high spirits. Any of the three can be welcomed or judged inappropriate in context: a moment of levity may help a tense meeting, while gaiety can jar with someone’s grief. None is always more blameworthy than the others.",
+     "test": "Lightness or humor against a serious background? *Levity*. Silly fun or a lack of serious purpose? *Frivolity*. Cheerful high spirits? *Gaiety*. Any of them can be welcome or out of place, depending on the context.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "levity",
+       "met": false
+      },
+      {
+       "word": "frivolity",
+       "met": true
+      },
+      {
+       "word": "gaiety",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lightness or humor against a serious background?",
+        "answer": "Levity"
+       },
+       {
+        "question": "Silly fun or a lack of serious purpose?",
+        "answer": "Frivolity"
+       },
+       {
+        "question": "Cheerful high spirits?",
+        "answer": "Gaiety"
+       }
+      ],
+      "rest": "Any of them can be welcome or out of place, depending on the context."
+     }
+    }
+   ],
    "number": 38,
    "previous": "cc945343",
    "next": "bd07d788",
@@ -1544,7 +2969,90 @@
     }
    ],
    "explanation": "Chesterton asks us to feel such deep respect for the world that we step carefully even on grass. That is reverence. He also wants us to be capable of disdain, the contempt we feel for something we consider beneath us. For the grandest example of what we might have to look down on, he makes us look up at the stars.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/awe+wonder+reverence+veneration",
+     "gloss": "respect mixed with amazement or fear, amazement, deep respect, and a more formal word for deep respect",
+     "parting": "Awe, wonder, reverence and veneration describe responses involving amazement or deep respect. Awe combines deep respect with wonder or fear. Wonder emphasizes amazement and marveling at what seems remarkable, whether unfamiliar or newly appreciated. Reverence and veneration both mean deep respect and can often replace each other; both can describe a feeling or the acts that express it. Veneration has a more formal tone, as in the veneration of saints or ancestors, but neither word requires religious worship.",
+     "test": "Respect mixed with wonder or fear foremost? Awe. Amazement or marveling foremost? Wonder. Deep respect foremost? Reverence or veneration. Veneration is the more formal choice, not a different level of respect.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "awe",
+       "met": false
+      },
+      {
+       "word": "wonder",
+       "met": false
+      },
+      {
+       "word": "reverence",
+       "met": true
+      },
+      {
+       "word": "veneration",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Respect mixed with wonder or fear foremost?",
+        "answer": "Awe"
+       },
+       {
+        "question": "Amazement or marveling foremost?",
+        "answer": "Wonder"
+       },
+       {
+        "question": "Deep respect foremost?",
+        "answer": "Reverence or veneration"
+       }
+      ],
+      "rest": "Veneration is the more formal choice, not a different level of respect."
+     }
+    },
+    {
+     "id": "deference-and-defiance/k/disdain+scorn+contempt",
+     "gloss": "the feeling that something is beneath notice, a low opinion often shown through mockery or flat rejection, and disrespect for what seems unworthy",
+     "parting": "Disdain, scorn and contempt are ways of looking down on someone or something, and an offer can meet any of the three. The choice depends on what the speaker wants to emphasize about that judgment. Contempt is the broad word for regarding something as worthless or despicable, and it can stay a private feeling. Disdain looks down from a height, treating someone or something as beneath notice: a disdainful glance, disdain for small talk. Scorn often brings that low opinion out into the open, in mockery or flat rejection: pour scorn on a plan, scorn an offer.",
+     "test": "Looking down on something as beneath you? *Disdain*. Does mockery or indignant rejection bring a low opinion into the open? *Scorn*. The broad word for feeling that something is unworthy of respect? *Contempt*. An offer can meet any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disdain",
+       "met": true
+      },
+      {
+       "word": "scorn",
+       "met": false
+      },
+      {
+       "word": "contempt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking down on something as beneath you?",
+        "answer": "Disdain"
+       },
+       {
+        "question": "Does mockery or indignant rejection bring a low opinion into the open?",
+        "answer": "Scorn"
+       },
+       {
+        "question": "The broad word for feeling that something is unworthy of respect?",
+        "answer": "Contempt"
+       }
+      ],
+      "rest": "An offer can meet any of the three."
+     }
+    }
+   ],
    "number": 39,
    "previous": "232e2781",
    "next": "1cffa389",
@@ -1581,7 +3089,47 @@
     }
    ],
    "explanation": "Levity is lightness of manner, especially about something serious. It can sound like criticism, but Chesterton claims it for the saints. The people who study miracles are quite serious about levitation, the power some saints were said to have of rising into the air. With the change from “levitation” to “levity,” we get a new reason why angels can fly. They feel no need to take themselves seriously, so their own importance never weighs them down.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/levity+frivolity",
+     "gloss": "humor or lightness of manner, silly fun or lack of serious purpose, and cheerful high spirits",
+     "parting": "Levity, frivolity and gaiety all describe lightness of spirit or manner, though each points to a different quality. Levity emphasizes humor or lightness. It is especially noticeable with a subject people usually take seriously or in a setting where they usually act seriously. Frivolity suggests silly fun or a lack of serious purpose. Gaiety focuses on cheerful high spirits. Any of the three can be welcomed or judged inappropriate in context: a moment of levity may help a tense meeting, while gaiety can jar with someone’s grief. None is always more blameworthy than the others.",
+     "test": "Lightness or humor against a serious background? *Levity*. Silly fun or a lack of serious purpose? *Frivolity*. Cheerful high spirits? *Gaiety*. Any of them can be welcome or out of place, depending on the context.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "levity",
+       "met": true
+      },
+      {
+       "word": "frivolity",
+       "met": false
+      },
+      {
+       "word": "gaiety",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lightness or humor against a serious background?",
+        "answer": "Levity"
+       },
+       {
+        "question": "Silly fun or a lack of serious purpose?",
+        "answer": "Frivolity"
+       },
+       {
+        "question": "Cheerful high spirits?",
+        "answer": "Gaiety"
+       }
+      ],
+      "rest": "Any of them can be welcome or out of place, depending on the context."
+     }
+    }
+   ],
    "number": 40,
    "previous": "bd07d788",
    "next": "354cfc5b",
@@ -1618,7 +3166,47 @@
     }
    ],
    "explanation": "Gravity can mean the solemn air of someone who takes himself very seriously. Chesterton thinks that comes easily, which is why he thinks it takes more effort to write a good joke for the comic magazine Punch than a good editorial for the Times. The joke about Satan depends on the old belief that pride caused his fall from heaven. He took himself so seriously that gravity, the force that pulls things down, did the rest.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/k/gravity+weight+seriousness",
+     "gloss": "importance: solemn, carrying influence or stated plainly",
+     "parting": "Gravity, weight and seriousness can all describe how much something matters, though one sounds formal and solemn, another stresses influence and the third is the ordinary word. Gravity is a formal word for great seriousness or importance, and also for a dignified, earnest manner. Weight emphasizes importance or influence in a judgment: her opinion carries weight. Seriousness is the broader, everyday word: the gravity and seriousness of a charge may mean much the same.",
+     "test": "A formal word for how serious a matter is or how solemn someone’s manner is? *Gravity*. Importance or influence in a judgment? *Weight*. The everyday word for how much something matters or how earnestly someone takes it? *Seriousness*. Gravity and seriousness can describe the same quality.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gravity",
+       "met": true
+      },
+      {
+       "word": "weight",
+       "met": false
+      },
+      {
+       "word": "seriousness",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for how serious a matter is or how solemn someone’s manner is?",
+        "answer": "Gravity"
+       },
+       {
+        "question": "Importance or influence in a judgment?",
+        "answer": "Weight"
+       },
+       {
+        "question": "The everyday word for how much something matters or how earnestly someone takes it?",
+        "answer": "Seriousness"
+       }
+      ],
+      "rest": "Gravity and seriousness can describe the same quality."
+     }
+    }
+   ],
    "number": 41,
    "previous": "1cffa389",
    "next": "619ba7f8",
@@ -1655,7 +3243,47 @@
     }
    ],
    "explanation": "What Chesterton finds inconceivable is why “liberal” should work in only one direction. He can imagine both clergymen perfectly well. One doubts the story of Christ rising from the grave, and the other adds a family resurrection of his own. Only the first gets credit for having an open mind.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/inconceivable+unthinkable+unbelievable",
+     "gloss": "impossible to imagine or believe, too unlikely or disturbing to consider, or beyond belief",
+     "parting": "Inconceivable, unthinkable and unbelievable can all say that something is beyond belief or imagining, though they tend to differ in whether someone can imagine it, accept it or believe it. If something is inconceivable, you cannot imagine it or believe it could happen. Something unthinkable may be too unlikely to consider, or too shocking, wrong or frightening to contemplate: defeat was unthinkable. Unbelievable means too unlikely to be believed, and in everyday speech it is often an exclamation of surprise or praise. Inconceivable and unthinkable can overlap: it can be inconceivable or unthinkable that a friend would lie.",
+     "test": "An event so unlikely you cannot imagine it happening? *Inconceivable*, *unthinkable* or *unbelievable*. An action you consider too wrong even to contemplate? *Unthinkable*. An everyday exclamation of surprise or praise? *Unbelievable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inconceivable",
+       "met": true
+      },
+      {
+       "word": "unthinkable",
+       "met": false
+      },
+      {
+       "word": "unbelievable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An event so unlikely you cannot imagine it happening?",
+        "answer": "Inconceivable, unthinkable or unbelievable"
+       },
+       {
+        "question": "An action you consider too wrong even to contemplate?",
+        "answer": "Unthinkable"
+       },
+       {
+        "question": "An everyday exclamation of surprise or praise?",
+        "answer": "Unbelievable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "354cfc5b",
    "next": "179c8827",
@@ -1693,7 +3321,47 @@
     }
    ],
    "explanation": "Forging means making a fake that will pass for the real thing, as someone might do with a signature. Chesterton gives the forger an unusual job in his own cure. A patient can lie still while someone treats his influenza. The forger has to become what Chesterton calls an “impatient,” someone who wants to put a stop to his own forgery.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/fabricate+falsify+forge",
+     "gloss": "inventing material, deliberately making information or records false, or making or altering something to pass it off as genuine",
+     "parting": "Fabricate, falsify and forge can all describe deception, whether the emphasis is on inventing material, making information false or making something pass for genuine. Fabricate emphasizes invention: a story or evidence may be made up. Falsify emphasizes making information or a record false, by altering it or supplying invented material. Forge emphasizes making or altering something to pass it off as genuine, especially a signature or document. A fabricated letter may also be forged, and forging it may falsify the record. In science, falsify can instead mean to show that a claim is false.",
+     "test": "Is the emphasis on inventing a story or evidence to deceive? Fabricate. Deliberately making information or a record false to mislead someone? Falsify. Making or altering something to pass it off as genuine? Forge. These acts can overlap; to falsify a scientific claim can also mean to show that it is false.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fabricate",
+       "met": false
+      },
+      {
+       "word": "falsify",
+       "met": false
+      },
+      {
+       "word": "forge",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on inventing a story or evidence to deceive?",
+        "answer": "Fabricate"
+       },
+       {
+        "question": "Deliberately making information or a record false to mislead someone?",
+        "answer": "Falsify"
+       },
+       {
+        "question": "Making or altering something to pass it off as genuine?",
+        "answer": "Forge"
+       }
+      ],
+      "rest": "These acts can overlap; to falsify a scientific claim can also mean to show that it is false."
+     }
+    }
+   ],
    "number": 43,
    "previous": "619ba7f8",
    "next": "2ebf5b04",
@@ -1730,7 +3398,39 @@
     }
    ],
    "explanation": "The man invokes Buddhism when he calls on its authority for his claim that souls lose their separate identities. Chesterton follows the argument as far as Hartlepool, a town in England. If there is no individual person left to go to heaven, who is going to make the journey to Hartlepool?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/invoke+cite",
+     "gloss": "calling on an authority or naming a source for support",
+     "parting": "Invoke and cite can both bring support into a discussion. Invoke calls on the authority of a rule, principle, right or person. Cite names or quotes a source, fact or example in support of what is said. The verbs can describe the same act from different angles: quoting a commandment cites its words, while relying on it to justify a demand invokes its authority.",
+     "test": "Pointing to a source or an example as evidence? *Cite*. Calling on an authority, a rule or a right for its weight? *Invoke*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "invoke",
+       "met": true
+      },
+      {
+       "word": "cite",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Pointing to a source or an example as evidence?",
+        "answer": "Cite"
+       },
+       {
+        "question": "Calling on an authority, a rule or a right for its weight?",
+        "answer": "Invoke"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 44,
    "previous": "179c8827",
    "next": "e11f06ea",
@@ -1767,7 +3467,47 @@
     }
    ],
    "explanation": "A colossal temple would be enormous, just the size to imagine an elephant building. Chesterton even supplies the ivory from its tusks and pictures the curves and flourishes of a temple in the style he calls “roccoco.” The camel has the makings of a paintbrush in its own coat. What puzzles Chesterton is how much we share with animals and how differently we use it. Even the worst human painter has done something no camel has managed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/colossal+prodigious+titanic",
+     "gloss": "enormous scale, an extent or degree that can inspire wonder, and immense size or power",
+     "parting": "Colossal, prodigious and titanic all emphasize exceptional size or degree. Colossal centers on enormous scale, whether in a statue, an achievement or a mistake. Prodigious often adds a sense of wonder: a prodigious memory, prodigious quantities of food. Titanic suggests immense size or power and is especially expressive with effort or struggle. A colossal, prodigious or titanic effort can be the same effort, described with a different emphasis; there is no fixed ranking among them.",
+     "test": "Mainly enormous scale? Colossal. A size, amount or degree so great that it inspires wonder? Prodigious. Emphasizing the immense power of an effort or struggle? Titanic. The words overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "colossal",
+       "met": true
+      },
+      {
+       "word": "prodigious",
+       "met": false
+      },
+      {
+       "word": "titanic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly enormous scale?",
+        "answer": "Colossal"
+       },
+       {
+        "question": "A size, amount or degree so great that it inspires wonder?",
+        "answer": "Prodigious"
+       },
+       {
+        "question": "Emphasizing the immense power of an effort or struggle?",
+        "answer": "Titanic"
+       }
+      ],
+      "rest": "The words overlap."
+     }
+    }
+   ],
    "number": 45,
    "previous": "2ebf5b04",
    "next": "cf9ff81a",
@@ -1850,7 +3590,86 @@
     }
    ],
    "explanation": "The documents attest the miracles in the sense that they give evidence for them, as they do for battles. Chesterton’s imagined opponent calls peasants credulous, too quick to believe on poor evidence. Yet the only evidence offered against the peasant is the very ghost sighting under discussion. The same test, applied to sailors, makes a whole island disappear.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/credulous+gullible+naive",
+     "gloss": "too ready to believe, easily fooled, inexperienced or innocent, or easily swayed by others",
+     "parting": "Credulous, gullible, naive and suggestible often describe someone who is easy to convince or mislead, though each points to something different. Credulous and gullible both describe someone too ready to believe: credulous emphasizes easy belief, while gullible often emphasizes being easy to deceive. Naive is broader: it can describe being inexperienced or unsophisticated, or showing unaffected innocence, even without any false belief. Another person’s suggestions can easily influence what a suggestible person thinks, does or perceives. These qualities can appear together, and none of the words tells you what caused the trait.",
+     "test": "Too ready to believe? Credulous or gullible. Easily deceived? Gullible. Inexperienced or unsophisticated? Naive. Easily swayed by cues from others? Suggestible. Credulous and gullible can both describe someone too ready to believe, though gullible often emphasizes being easy to trick. Other qualities can overlap too.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "credulous",
+       "met": true
+      },
+      {
+       "word": "gullible",
+       "met": false
+      },
+      {
+       "word": "naive",
+       "met": false
+      },
+      {
+       "word": "suggestible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too ready to believe?",
+        "answer": "Credulous or gullible"
+       },
+       {
+        "question": "Easily deceived?",
+        "answer": "Gullible"
+       },
+       {
+        "question": "Inexperienced or unsophisticated?",
+        "answer": "Naive"
+       },
+       {
+        "question": "Easily swayed by cues from others?",
+        "answer": "Suggestible"
+       }
+      ],
+      "rest": "Credulous and gullible can both describe someone too ready to believe, though gullible often emphasizes being easy to trick. Other qualities can overlap too."
+     }
+    },
+    {
+     "id": "lying-and-truth/k/avow+attest+affirm",
+     "gloss": "bearing witness or supplying evidence, and firmly stating or confirming",
+     "parting": "Attest and affirm both have to do with truth, but attest stresses testimony or evidence and affirm stresses a firm statement or confirmation. Attest emphasizes bearing witness or supplying evidence: a person can attest to a fact, and an involuntary sign can attest to a feeling. Affirm means to state firmly or confirm, and a person may affirm the same fact on exactly the same evidence. The difference is not whether the speaker has grounds for the claim: attest stresses bearing witness or providing evidence, while affirm stresses stating something firmly or confirming it.",
+     "test": "Bearing witness or serving as evidence? Attest. Firmly stating or confirming? Affirm. A witness can do both; affirm does not imply a lack of evidence.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attest",
+       "met": true
+      },
+      {
+       "word": "affirm",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Bearing witness or serving as evidence?",
+        "answer": "Attest"
+       },
+       {
+        "question": "Firmly stating or confirming?",
+        "answer": "Affirm"
+       }
+      ],
+      "rest": "A witness can do both; affirm does not imply a lack of evidence."
+     }
+    }
+   ],
    "number": 47,
    "previous": "cf9ff81a",
    "next": "3d958895",
@@ -1924,7 +3743,47 @@
     }
    ],
    "explanation": "To be startled is to feel a sudden jolt of surprise. A single image in Shakespeare can do that to you. Imagine sitting down to breakfast with the poet tomorrow and hearing a brand-new song. That is how readily Chesterton thinks a living Church can still surprise a believer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "surprise/k/startled+alarmed+shaken",
+     "gloss": "a sudden jolt, fear of trouble and a loss of calm",
+     "parting": "Startled, alarmed and shaken describe different reactions to something sudden or troubling, and they can happen together. Startled describes the jolt caused by something sudden. Alarmed describes fear or concern that something is wrong or may go wrong. Shaken means something has upset your calm or confidence, and you may tremble or feel weak. These are not fixed stages: someone can be alarmed without being startled, or shaken while the danger is still unfolding.",
+     "test": "A jolt from something sudden? *Startled*. Fear or concern that something is wrong or may go wrong? *Alarmed*. Composure disturbed, perhaps visibly? *Shaken*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "startled",
+       "met": true
+      },
+      {
+       "word": "alarmed",
+       "met": false
+      },
+      {
+       "word": "shaken",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A jolt from something sudden?",
+        "answer": "Startled"
+       },
+       {
+        "question": "Fear or concern that something is wrong or may go wrong?",
+        "answer": "Alarmed"
+       },
+       {
+        "question": "Composure disturbed, perhaps visibly?",
+        "answer": "Shaken"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 49,
    "previous": "3d958895",
    "next": "07474aa5",
@@ -1998,7 +3857,39 @@
     }
    ],
    "explanation": "Topsy-turvy means upside down. Chesterton gives the skeptic dancing feet for his small pleasures and puts his troubled head far below them. From there even the heavens look as though they are below the earth. For a man trying to understand the universe, his own head makes a shaky place to stand. In Chesterton’s view, a Christian can grieve over particular troubles and still feel joy about life as a whole.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/higgledy-piggledy+jumbled+topsy-turvy",
+     "gloss": "mixed together in confusion, or upside down or in great disorder",
+     "parting": "Jumbled and topsy-turvy can both describe the same disorder. Jumbled means mixed together in confusion: jumbled papers, jumbled memories. The individual things may still be recognizable; it is how they are arranged or connected that is confused. Topsy-turvy means upside down or in great disorder. It can suggest a reversal of the usual order, as when servants give their masters orders, but a topsy-turvy room need only be a muddle.",
+     "test": "Mixed together in confusion? Jumbled. Upside down, or in great disorder? Topsy-turvy. A room may be both; a topsy-turvy social order can specifically reverse the usual roles.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jumbled",
+       "met": false
+      },
+      {
+       "word": "topsy-turvy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mixed together in confusion?",
+        "answer": "Jumbled"
+       },
+       {
+        "question": "Upside down, or in great disorder?",
+        "answer": "Topsy-turvy"
+       }
+      ],
+      "rest": "A room may be both; a topsy-turvy social order can specifically reverse the usual roles."
+     }
+    }
+   ],
    "number": 51,
    "previous": "07474aa5",
    "next": "ef650304",
@@ -2035,7 +3926,39 @@
     }
    ],
    "explanation": "A drunken farce suggests a comedy so rowdy that someone might get knocked over. Chesterton imagines heavenly joy having that effect on us. That gives the quiet of the sickroom a tenderness of its own. In the starry room he pictures at the end, we are the ones who need the quiet.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/farce+slapstick+buffoonery",
+     "gloss": "comedy of absurd situations or a ridiculous proceeding, and exaggerated physical mishaps",
+     "parting": "Farce and slapstick are forms of broad comedy that often work together, though one relies on absurd situations and the other on physical comedy. Farce frequently involves mistaken identities, escalating complications and exaggerated physical action. Slapstick emphasizes physical mishaps such as falls, blows and collisions. A farce can rely heavily on slapstick, while a brief slapstick routine need not have a complicated plot. Farce also describes a real event judged ridiculous or inept, or dismissed as a hollow pretense.",
+     "test": "An absurd comic situation or tangle of events? Farce. Exaggerated physical mishaps as the source of comedy? Slapstick. The same scene can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "farce",
+       "met": true
+      },
+      {
+       "word": "slapstick",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An absurd comic situation or tangle of events?",
+        "answer": "Farce"
+       },
+       {
+        "question": "Exaggerated physical mishaps as the source of comedy?",
+        "answer": "Slapstick"
+       }
+      ],
+      "rest": "The same scene can be both."
+     }
+    }
+   ],
    "number": 52,
    "previous": "88662a44",
    "next": "859489f8",
@@ -2072,7 +3995,51 @@
     }
    ],
    "explanation": "Mirth is the delight that comes out in laughter. Three times Chesterton tells us that Jesus kept something to himself. The silence gives us time to wonder what it could be. He saves “mirth” for the last word of the book, and even then offers it as a guess.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/joy+delight+glee",
+     "gloss": "great happiness, keen enjoyment, excited pleasure and amusement",
+     "parting": "Joy, delight, glee and mirth name pleasurable feelings. Joy and delight are close: either word can express great happiness or pleasure, whether quiet or exuberant. Joy often suggests deeper happiness, while delight often suggests keen pleasure at something welcome. Glee puts the focus on excited pleasure, often with a mischievous or triumphant edge. Mirth is a more literary word for amusement, especially as it shows in laughter or a smile. A mischievous smile can show both glee and mirth; a happy reunion can bring both joy and delight.",
+     "test": "Happiness or great pleasure? *Joy* or *delight*. Excited pleasure, perhaps mischievous or triumphant? *Glee*. Amusement, especially with laughter or a smile, in literary wording? *Mirth*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "delight",
+       "met": false
+      },
+      {
+       "word": "glee",
+       "met": false
+      },
+      {
+       "word": "mirth",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or great pleasure?",
+        "answer": "Joy or delight"
+       },
+       {
+        "question": "Excited pleasure, perhaps mischievous or triumphant?",
+        "answer": "Glee"
+       },
+       {
+        "question": "Amusement, especially with laughter or a smile, in literary wording?",
+        "answer": "Mirth"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 53,
    "previous": "ef650304",
    "next": null,

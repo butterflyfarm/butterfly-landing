@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "When Hobbes says he is “well satisfied,” he means he has weighed the evidence and is convinced. He can often see how absurd his dreams were, yet he never dreams about the absurdity of his waking thoughts. The joke comes just when he seems to have settled the question. In a dream he is sure he is awake too.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/satisfy+ascertain+make-sure",
+     "gloss": "convincing someone or oneself, establishing a fact, and checking or ensuring",
+     "parting": "Ascertain, satisfy oneself and make sure can all describe the same check, though they differ in formality and in focus. Ascertain is the formal choice and emphasizes establishing a fact. Satisfy oneself stresses becoming convinced by the evidence, while satisfying someone else means giving them enough reason to be sure. Make sure is the everyday phrase for checking that something is so, and it can also mean ensuring that something happens rather than discovering whether it has.",
+     "test": "Using evidence to convince someone, or to become convinced yourself? Satisfy. Establishing a fact? Ascertain or make sure. Taking action to ensure an outcome? Make sure.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "satisfy",
+       "met": true
+      },
+      {
+       "word": "ascertain",
+       "met": false
+      },
+      {
+       "word": "make sure",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Using evidence to convince someone, or to become convinced yourself?",
+        "answer": "Satisfy"
+       },
+       {
+        "question": "Establishing a fact?",
+        "answer": "Ascertain or make sure"
+       },
+       {
+        "question": "Taking action to ensure an outcome?",
+        "answer": "Make sure"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "0b80b0ac",
@@ -85,7 +125,39 @@
     }
    ],
    "explanation": "Hobbes calls the question “impertinent” because it seems to have nothing to do with the subject. What could a Roman penny have to do with the civil war? Hobbes hears in the question a comparison between handing over the king and betraying Christ for thirty pieces of silver. That explains why he calls it “malicious.” It takes him most of a paragraph to trace a thought that took only a moment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/impertinent+impudent+cheeky",
+     "gloss": "disrespect, often in taking a liberty, or similar disrespect with an emphasis on bold cheek",
+     "parting": "The same rude remark, reply or manner can be called either impertinent or impudent. Impertinent often highlights an unwarranted liberty, such as an intrusive question, while impudent often brings out bold, unembarrassed cheek. Neither quality belongs only to one of them, and neither word is always harsher. Impertinent also means irrelevant in a separate formal sense that impudent does not share.",
+     "test": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question? Impertinent. Do you want to emphasize the bold cheek in a disrespectful reply? Impudent. Either word can often describe the same rudeness, though only impertinent can mean irrelevant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impertinent",
+       "met": true
+      },
+      {
+       "word": "impudent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question?",
+        "answer": "Impertinent"
+       },
+       {
+        "question": "Do you want to emphasize the bold cheek in a disrespectful reply?",
+        "answer": "Impudent"
+       }
+      ],
+      "rest": "Either word can often describe the same rudeness, though only impertinent can mean irrelevant."
+     }
+    }
+   ],
    "number": 2,
    "previous": "6c05b0f9",
    "next": "d96c0e46",
@@ -122,7 +194,55 @@
     }
    ],
    "explanation": "A presumption is something we take to be true without knowing it for certain. The person with the most experience has the best chance of guessing what comes next. Only once the guess comes true do we give it the flattering name of prudence. Hobbes calls it a presumption to remind us how little we knew when we made it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/premise+assumption+presupposition",
+     "gloss": "a statement people reason from, something accepted without proof, something taken for granted beforehand, or an idea taken as true because it is likely",
+     "parting": "Premise, assumption, presupposition and presumption can all describe a starting point for reasoning. A premise is a statement someone reasons from; it may be spelled out or left implicit. An assumption is something accepted as true without proof for the purpose at hand. A presupposition is something taken for granted beforehand, often in the background of a claim or question. A presumption is a kind of assumption, especially a judgment people start with and accept unless they have reason to think otherwise. A single belief can fit several of these words; they mark its role in the argument, not four separate kinds of belief.",
+     "test": "A statement used to reach a conclusion? Premise. Something accepted as true without proof? Assumption or presumption. Which word emphasizes what a question already takes for granted? Presupposition. An initial judgment for or against something, accepted until there is reason to think otherwise? Presumption. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premise",
+       "met": false
+      },
+      {
+       "word": "assumption",
+       "met": false
+      },
+      {
+       "word": "presupposition",
+       "met": false
+      },
+      {
+       "word": "presumption",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement used to reach a conclusion?",
+        "answer": "Premise"
+       },
+       {
+        "question": "Something accepted as true without proof?",
+        "answer": "Assumption or presumption"
+       },
+       {
+        "question": "Which word emphasizes what a question already takes for granted?",
+        "answer": "Presupposition"
+       },
+       {
+        "question": "An initial judgment for or against something, accepted until there is reason to think otherwise?",
+        "answer": "Presumption"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 3,
    "previous": "0b80b0ac",
    "next": "071211e0",
@@ -159,7 +279,39 @@
     }
    ],
    "explanation": "For Hobbes, precise truth depends on knowing exactly what each word stands for and putting it in the right place. His “lime-twiggs” are twigs coated with a sticky substance to catch birds. Once caught, a bird only gets more stuck as it struggles. That is the danger of trying to argue your way out of confusion with the very words that got you into it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/c/precise+concise",
+     "gloss": "exact in detail or wording, and brief without wasted words",
+     "parting": "Precise and concise can both praise careful wording or instructions, though they point to different qualities: exactness versus brevity. Precise means sharply defined in detail, measurement or wording: precise instructions spell out particular steps or give exact figures. A precise person takes care to get details exactly right. Concise means giving what is needed in few words, without waste. The same instructions can be both. A detailed account may be precise without being concise, while a concise account may give the main points without specifying every detail.",
+     "test": "Exact in wording or detail? Precise. Expressed briefly without wasted words? Concise. The same account can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precise",
+       "met": true
+      },
+      {
+       "word": "concise",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exact in wording or detail?",
+        "answer": "Precise"
+       },
+       {
+        "question": "Expressed briefly without wasted words?",
+        "answer": "Concise"
+       }
+      ],
+      "rest": "The same account can be both."
+     }
+    }
+   ],
    "number": 4,
    "previous": "d96c0e46",
    "next": "5eb976aa",
@@ -196,7 +348,47 @@
     }
    ],
    "explanation": "To reckon is to calculate. Counters were tokens people moved about to do sums. When the wise use words to think, they can check the reckoning for themselves. Fools take words as money, ready to pass for whatever a famous teacher says they are worth. Even Aristotle gets reduced to one of a whole string of names.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/reckon+guess+estimate",
+     "gloss": "supposing or calculating, offering an uncertain answer, or making an approximate judgment",
+     "parting": "Reckon, guess and estimate can all express a judgment when the answer is uncertain, and a crowd can be guessed, estimated or reckoned at a thousand. Reckon is the casual word for think or suppose, as in I reckon so, and it keeps an older sense, still current, of counting or calculating: reckon up the cost. Guess offers an answer without any assurance that it is right, whether it is a shot in the dark or an educated guess. Estimate presents an answer as an approximate judgment, usually of a size, cost or number, and an estimate may be careful or rough: the builder’s estimate, a rough estimate.",
+     "test": "Counting up the items in a bill to find the exact total? *Reckon*. Offering an answer when all you can do is take a shot in the dark? *Guess*. Is the point to give an approximate size, cost or number? *Estimate*. The same figure can be guessed, estimated or reckoned.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reckon",
+       "met": true
+      },
+      {
+       "word": "guess",
+       "met": false
+      },
+      {
+       "word": "estimate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Counting up the items in a bill to find the exact total?",
+        "answer": "Reckon"
+       },
+       {
+        "question": "Offering an answer when all you can do is take a shot in the dark?",
+        "answer": "Guess"
+       },
+       {
+        "question": "Is the point to give an approximate size, cost or number?",
+        "answer": "Estimate"
+       }
+      ],
+      "rest": "The same figure can be guessed, estimated or reckoned."
+     }
+    }
+   ],
    "number": 5,
    "previous": "071211e0",
    "next": "22388d8b",
@@ -242,7 +434,94 @@
     }
    ],
    "explanation": "One person sees someone giving freely and calls it prodigality, a wasteful way of spending money. Another calls it magnanimity, generosity of spirit. The two names tell us a good deal about the speakers. That is why Hobbes distrusts them as starting points for reasoning, or “ratiocination.” Choose a name and you have already taken a side.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/extravagant+profligate+prodigal",
+     "gloss": "going beyond sensible limits, a more literary word for squandering resources or giving lavishly, a wasteful spender or the habits of one, and reckless waste or unrestrained living",
+     "parting": "Extravagant, prodigal, spendthrift and profligate all describe spending or giving without ordinary restraint, from exceeding a budget to reckless excess. Extravagant describes going beyond sensible or affordable limits. Prodigal is more literary and can mean either recklessly wasteful or lavishly generous; the returning prodigal recalls someone coming home after going astray. Spendthrift names a wasteful spender or describes their habits; despite its ending, it does not mean thrifty. Profligate strongly condemns reckless waste and can also describe morally unrestrained living. Spending one’s savings on luxuries could be called extravagant, prodigal or profligate, and spendthrift could describe the person or their habits. These words are not fixed degrees of severity.",
+     "test": "A price or claim that goes beyond sensible limits? Extravagant. A literary word for wastefulness or lavish generosity? Prodigal. A noun for someone who squanders money? Prodigal or spendthrift. Morally unrestrained living? Profligate. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extravagant",
+       "met": false
+      },
+      {
+       "word": "prodigal",
+       "met": true
+      },
+      {
+       "word": "spendthrift",
+       "met": false
+      },
+      {
+       "word": "profligate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A price or claim that goes beyond sensible limits?",
+        "answer": "Extravagant"
+       },
+       {
+        "question": "A literary word for wastefulness or lavish generosity?",
+        "answer": "Prodigal"
+       },
+       {
+        "question": "A noun for someone who squanders money?",
+        "answer": "Prodigal or spendthrift"
+       },
+       {
+        "question": "Morally unrestrained living?",
+        "answer": "Profligate"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    },
+    {
+     "id": "kindness-and-cruelty/k/magnanimous+forgiving+big-hearted",
+     "gloss": "a generous spirit, readiness to pardon and warm generosity",
+     "parting": "Magnanimous, forgiving and big-hearted can all praise a generous spirit. Magnanimous is formal and often praises generosity toward a rival or someone less powerful, but it does not require superiority or a contest. Forgiving emphasizes readiness to let a wrong go. Big-hearted is an informal word for a kind, generous nature, whether or not forgiveness is involved. The same response to an injury can be magnanimous, forgiving and big-hearted.",
+     "test": "Praising generosity toward a defeated opponent in a formal word? *Magnanimous*. Generously pardoning someone you could punish? *Magnanimous* or *forgiving*. A warm, generous nature in everyday language? *Big-hearted*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "magnanimous",
+       "met": true
+      },
+      {
+       "word": "forgiving",
+       "met": false
+      },
+      {
+       "word": "big-hearted",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Praising generosity toward a defeated opponent in a formal word?",
+        "answer": "Magnanimous"
+       },
+       {
+        "question": "Generously pardoning someone you could punish?",
+        "answer": "Magnanimous or forgiving"
+       },
+       {
+        "question": "A warm, generous nature in everyday language?",
+        "answer": "Big-hearted"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 6,
    "previous": "5eb976aa",
    "next": "502800dc",
@@ -316,7 +595,39 @@
     }
    ],
    "explanation": "Perspicuous words are easy to understand. Hobbes pictures them as a light, with exact definitions trimming the wick so the flame burns clearly. Reason sets the pace and growing knowledge is the road. The goal is to improve people’s lives. Then, after leading us all this way by a metaphor, he warns us against metaphors. They are like the wandering lights called “ignes fatui,” or will-o’-the-wisps, that lead travelers astray. The danger comes when people base an argument on words they understand in different ways. They can end up quarreling even as they use the same words.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/c/perspicacious+perspicuous",
+     "gloss": "sharp insight or clarity of expression",
+     "parting": "Perspicacious and perspicuous share a Latin root about seeing clearly and split the clearness between them: one is insight, the other clarity of expression. Perspicacious describes a mind quick to see into things, especially people and motives, and the remarks, judgments or analysis that show such insight. Perspicuous, a formal word, describes writing or speech that is clearly expressed and easy to follow; lucid or clear does the same job in most sentences.",
+     "test": "An analysis that shows sharp insight? *Perspicacious*. An analysis that is clearly expressed and easy to follow? *Perspicuous*. One analysis can be both, or either without the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perspicacious",
+       "met": false
+      },
+      {
+       "word": "perspicuous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An analysis that shows sharp insight?",
+        "answer": "Perspicacious"
+       },
+       {
+        "question": "An analysis that is clearly expressed and easy to follow?",
+        "answer": "Perspicuous"
+       }
+      ],
+      "rest": "One analysis can be both, or either without the other."
+     }
+    }
+   ],
    "number": 8,
    "previous": "502800dc",
    "next": "a4cfab84",
@@ -390,7 +701,47 @@
     }
    ],
    "explanation": "Pedantry is the habit of making a show of learning at the expense of good judgment. Hobbes catches the same men behaving quite sensibly at home. When their own affairs are at stake, they know how many exceptions a rule in a book can have. In public they care more about sounding clever than about how someone else’s business turns out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/k/pedantic+nitpicking+exacting",
+     "gloss": "fussing over rules or showing off learning, finding petty faults, and demanding high standards",
+     "parting": "Pedantic, nitpicking and exacting can all describe a critic. Pedantic and nitpicking both criticize excessive concern with small points. Pedantic often focuses on minor rules or showing off learning; nitpicking emphasizes finding trivial faults. The same correction can be both. Exacting means demanding great care, skill or effort, without saying those demands are petty or misplaced. An exacting critic may also be pedantic or nitpicking, but high standards alone do not amount to either fault.",
+     "test": "Too concerned with minor rules or showing off learning? Pedantic. Finding trivial faults? Nitpicking. Demanding high standards, whether praised or criticized? Exacting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pedantic",
+       "met": true
+      },
+      {
+       "word": "nitpicking",
+       "met": false
+      },
+      {
+       "word": "exacting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too concerned with minor rules or showing off learning?",
+        "answer": "Pedantic"
+       },
+       {
+        "question": "Finding trivial faults?",
+        "answer": "Nitpicking"
+       },
+       {
+        "question": "Demanding high standards, whether praised or criticized?",
+        "answer": "Exacting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "a4cfab84",
    "next": "45656919",
@@ -427,7 +778,39 @@
     }
    ],
    "explanation": "Indefatigable means tireless. What never tires in this sentence is the mind at work producing knowledge. Hobbes calls curiosity a “Lust of the mind,” giving it all the force of a bodily appetite. Then he gives it an advantage. The pleasure of finding out why and how things happen can go on long after a burst of physical pleasure has passed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/r/indefatigable+tireless",
+     "gloss": "a more formal word for seeming never to tire and a plainer word for the same thing",
+     "parting": "Indefatigable and tireless both describe people or efforts that seem not to tire. Indefatigable is more formal; tireless is plainer. Both can praise the same campaigner or the same efforts, in a tribute or in ordinary conversation. Either can also be ironic when the activity is unwelcome.",
+     "test": "A more formal word for seeming never to tire? Indefatigable. A plainer word for seeming never to tire? Tireless. The occasion does not require one or exclude the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "indefatigable",
+       "met": true
+      },
+      {
+       "word": "tireless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for seeming never to tire?",
+        "answer": "Indefatigable"
+       },
+       {
+        "question": "A plainer word for seeming never to tire?",
+        "answer": "Tireless"
+       }
+      ],
+      "rest": "The occasion does not require one or exclude the other."
+     }
+    }
+   ],
    "number": 11,
    "previous": "29b7a9fe",
    "next": "0ec64b64",
@@ -464,7 +847,55 @@
     }
    ],
    "explanation": "A grimace is a twisted face, and Hobbes’s unflattering name for laughter is “those Grimaces.” His theory is that laughter is a flash of self-congratulation (“Sudden Glory”): we either do something well or see another person’s flaw and feel better by comparison. So those who laugh most at the defects of others are the ones least sure of themselves. The last sentence turns the theory into a standard of character, since the large-minded, he says, help others out from under scorn instead of laughing at them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/grimace+scowling+glowering",
+     "gloss": "a twisted expression, an angry frown, a hostile look, or a fixed grin or grimace",
+     "parting": "These words describe facial expressions and draw attention to different things, such as a frown or the way a grin stays fixed. A grimace twists the face. It often shows pain, disgust or wry amusement, and someone can also make one deliberately for effect. Scowling means frowning with anger or displeasure. Glowering means looking angry or sullen, often with an intense stare. Scowling and glowering can describe the same hostile expression, with glowering emphasizing the angry look rather than just a frown. A rictus is a fixed grin or twisted expression, often unsettling. A grimace can become a rictus when the distorted expression seems held in place.",
+     "test": "Which noun emphasizes the way a face twists in pain? Grimace. Wearing an angry frown? Scowling or glowering. Which word emphasizes the intensity of a hostile gaze? Glowering. A grin or other twisted expression that stays fixed? Rictus. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "grimace",
+       "met": true
+      },
+      {
+       "word": "scowling",
+       "met": false
+      },
+      {
+       "word": "glowering",
+       "met": false
+      },
+      {
+       "word": "rictus",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which noun emphasizes the way a face twists in pain?",
+        "answer": "Grimace"
+       },
+       {
+        "question": "Wearing an angry frown?",
+        "answer": "Scowling or glowering"
+       },
+       {
+        "question": "Which word emphasizes the intensity of a hostile gaze?",
+        "answer": "Glowering"
+       },
+       {
+        "question": "A grin or other twisted expression that stays fixed?",
+        "answer": "Rictus"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 12,
    "previous": "45656919",
    "next": "82a5a7a4",
@@ -502,7 +933,55 @@
     }
    ],
    "explanation": "A calamity is a disaster that brings great suffering. The first time Hobbes uses the word, the disaster has happened to somebody else. By the second time, we are imagining it happening to us. People who think themselves “least obnoxious” to the same calamity feel safest from it and so, in his account, feel the least pity. That is why he thinks good people feel so little pity when someone suffers as a result of doing great wrong. They can hardly imagine doing the same thing themselves. For Hobbes, even cruelty can come from feeling so safe that another person’s suffering means little to us. He doubts that anyone enjoys that suffering for its own sake.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/calamity+mishap+setback",
+     "gloss": "a disaster, an unfortunate accident, a check on progress and bad luck",
+     "parting": "Calamity, mishap, setback and misfortune can describe overlapping kinds of trouble. Calamity emphasizes serious damage or distress. Mishap names an unfortunate accident, often a minor one but not necessarily. Setback emphasizes a check or reversal in progress, without guaranteeing recovery. Misfortune is the broad term for bad luck or an unhappy event. A single accident may be a mishap, a setback and a misfortune; calling it a calamity gives its consequences greater weight.",
+     "test": "Mainly serious damage or distress? Calamity. An unfortunate accident? Mishap or misfortune. Progress interrupted or reversed? Setback. Bad luck, or an unhappy event in the broad sense? Misfortune. More than one may describe the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calamity",
+       "met": true
+      },
+      {
+       "word": "mishap",
+       "met": false
+      },
+      {
+       "word": "setback",
+       "met": false
+      },
+      {
+       "word": "misfortune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly serious damage or distress?",
+        "answer": "Calamity"
+       },
+       {
+        "question": "An unfortunate accident?",
+        "answer": "Mishap or misfortune"
+       },
+       {
+        "question": "Progress interrupted or reversed?",
+        "answer": "Setback"
+       },
+       {
+        "question": "Bad luck, or an unhappy event in the broad sense?",
+        "answer": "Misfortune"
+       }
+      ],
+      "rest": "More than one may describe the same event."
+     }
+    }
+   ],
    "number": 13,
    "previous": "0ec64b64",
    "next": "7eae0f12",
@@ -548,7 +1027,78 @@
     }
    ],
    "explanation": "Emulation is the effort to equal or beat a rival by improving your own abilities. For Hobbes, emulation and envy begin with the same pain at a rival’s success. What matters is what you try to do next. If you try to hinder your rival or to supplant him, pushing him out and taking his place, Hobbes calls that envy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/k/emulation+envy",
+     "gloss": "striving to match someone and wishing for another’s advantage",
+     "parting": "Emulation and envy can both begin with another person’s success, but they emphasize different responses. Emulation is the desire or effort to equal or surpass someone, often someone admired. Envy is the wish for another’s advantage, often a painful feeling, sometimes with resentment. The two can coexist: envy may spur someone to emulation.",
+     "test": "Wanting or trying to equal or surpass another’s achievement? Emulation. Feeling a wish, often a painful one, for an advantage someone else enjoys? Envy. Envy may motivate emulation; one response does not exclude the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "emulation",
+       "met": true
+      },
+      {
+       "word": "envy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting or trying to equal or surpass another’s achievement?",
+        "answer": "Emulation"
+       },
+       {
+        "question": "Feeling a wish, often a painful one, for an advantage someone else enjoys?",
+        "answer": "Envy"
+       }
+      ],
+      "rest": "Envy may motivate emulation; one response does not exclude the other."
+     }
+    },
+    {
+     "id": "change/k/supersede+replace",
+     "gloss": "taking over an earlier role, filling another’s place or ousting another",
+     "parting": "Supersede, replace and supplant all describe taking another’s place. Replace is the broad, everyday word. Supersede often describes a new rule, method or product taking over an earlier one’s role or use; it does not guarantee improvement. Supplant emphasizes displacement and can suggest rivalry, especially between people, but need not imply deliberate or unfair action. A new method can replace, supersede or supplant an older one; supersede and supplant draw more attention to the older method losing its place.",
+     "test": "The everyday word for taking another’s place? Replace. A new method taking over an older one’s role? Supersede, replace or supplant. Emphasizing displacement, sometimes by a rival? Supplant. More than one can describe the same replacement; none guarantees that it is an improvement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "supersede",
+       "met": false
+      },
+      {
+       "word": "replace",
+       "met": false
+      },
+      {
+       "word": "supplant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for taking another’s place?",
+        "answer": "Replace"
+       },
+       {
+        "question": "A new method taking over an older one’s role?",
+        "answer": "Supersede, replace or supplant"
+       },
+       {
+        "question": "Emphasizing displacement, sometimes by a rival?",
+        "answer": "Supplant"
+       }
+      ],
+      "rest": "More than one can describe the same replacement; none guarantees that it is an improvement."
+     }
+    }
+   ],
    "number": 14,
    "previous": "82a5a7a4",
    "next": "5fef5055",
@@ -623,7 +1173,51 @@
     }
    ],
    "explanation": "People “obstinately bent” on defending an opinion have made up their minds to stick to it however absurd it may be. Hobbes shows how much they gain by calling it a matter of conscience. A word with the force of a thousand witnesses behind it can make disagreement seem wrong. Yet the only thing these people can swear to is that they hold the opinion.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 16,
    "previous": "5fef5055",
    "next": "d73b6509",
@@ -660,7 +1254,55 @@
     }
    ],
    "explanation": "Discretion means tact: the good sense to judge what suits the time, place and company. Hobbes proves it with puns. Playing with the sounds and double meanings of words is welcome in a relaxed company of friends (“profest remissnesse of mind” means openly at ease), but in a sermon or before strangers the same game is folly. The difference lies in tact, not in imagination, and his closing rule is neat: judgment without fancy still counts as wit, but fancy without judgment does not.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/license+latitude+leeway",
+     "gloss": "permission or excessive liberty, scope, flexibility, and freedom to decide",
+     "parting": "License, latitude, leeway and discretion all deal with freedom to act or decide. License can mean permission to act, freedom to depart from convention or freedom carried beyond proper limits. Latitude is scope for action or thought. Leeway emphasizes room to adjust, including flexibility over time, money or rules. Discretion is freedom to decide by one’s own judgment. An editor given latitude, leeway or discretion may have the same freedom: the words bring out its scope, flexibility or reliance on judgment. Who grants the freedom is not what sets them apart.",
+     "test": "Permission to act? License. Freedom to change an editor’s plan as you see fit? License, latitude, leeway or discretion. Which word especially suggests a margin for error? Leeway. Freedom to decide by your own judgment? Discretion. All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "license",
+       "met": false
+      },
+      {
+       "word": "latitude",
+       "met": false
+      },
+      {
+       "word": "leeway",
+       "met": false
+      },
+      {
+       "word": "discretion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Permission to act?",
+        "answer": "License"
+       },
+       {
+        "question": "Freedom to change an editor’s plan as you see fit?",
+        "answer": "License, latitude, leeway or discretion"
+       },
+       {
+        "question": "Which word especially suggests a margin for error?",
+        "answer": "Leeway"
+       },
+       {
+        "question": "Freedom to decide by your own judgment?",
+        "answer": "Discretion"
+       }
+      ],
+      "rest": "All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits."
+     }
+    }
+   ],
    "number": 17,
    "previous": "b4ead320",
    "next": "85d46cfd",
@@ -697,7 +1339,47 @@
     }
    ],
    "explanation": "An indifferent person has no strong feeling either way. Hobbes grants that such a person may give no offense. But what would set his thoughts to work? Desires send thoughts out like scouts to find a way to get what we want. The same desire that makes us quick to spot a way forward also keeps us looking.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/apathetic+indifferent+incurious",
+     "gloss": "little enthusiasm, no concern or preference, and no wish to find out",
+     "parting": "Apathetic, indifferent and incurious all describe a lack of interest or engagement. Apathetic often emphasizes having little enthusiasm or emotional response. Indifferent often emphasizes not caring about something or having no preference between alternatives. Apathetic and indifferent overlap. Either can describe how little someone cares about one issue while leaving open how much they care about others. Incurious focuses on having no wish to know or investigate.",
+     "test": "Is the main point how little enthusiasm or emotion someone shows? Apathetic. Is the main point that someone does not care or has no preference? Indifferent. No wish to find out? Incurious. Apathetic and indifferent may describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "apathetic",
+       "met": false
+      },
+      {
+       "word": "indifferent",
+       "met": true
+      },
+      {
+       "word": "incurious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point how little enthusiasm or emotion someone shows?",
+        "answer": "Apathetic"
+       },
+       {
+        "question": "Is the main point that someone does not care or has no preference?",
+        "answer": "Indifferent"
+       },
+       {
+        "question": "No wish to find out?",
+        "answer": "Incurious"
+       }
+      ],
+      "rest": "Apathetic and indifferent may describe the same response."
+     }
+    }
+   ],
    "number": 18,
    "previous": "d73b6509",
    "next": "d8c9a806",
@@ -734,7 +1416,47 @@
     }
    ],
    "explanation": "An imminent war is one about to begin. Hobbes could have made his comparison with war and peace alone. The two words “or imminent” tell us how early the price can change. The commander becomes valuable as soon as people expect to need him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/c/eminent+imminent+immanent",
+     "gloss": "distinguished, about to happen or present within",
+     "parting": "Eminent, imminent and immanent sound nearly alike and are easily confused in writing, though one describes distinction, one tells how soon something will happen and one means existing within something. Eminent means famous and respected within a field: an eminent surgeon, an eminent historian. Imminent means about to happen, and it is often used for threats or decisive events: imminent danger, an imminent decision. Often used in religion and philosophy, immanent means present or at work within something: a God immanent in nature rather than above it.",
+     "test": "Distinguished or highly respected? Eminent. About to happen or expected very soon? Imminent. Present or operating within something? Immanent.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "eminent",
+       "met": false
+      },
+      {
+       "word": "imminent",
+       "met": true
+      },
+      {
+       "word": "immanent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Distinguished or highly respected?",
+        "answer": "Eminent"
+       },
+       {
+        "question": "About to happen or expected very soon?",
+        "answer": "Imminent"
+       },
+       {
+        "question": "Present or operating within something?",
+        "answer": "Immanent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "85d46cfd",
    "next": "ff75eab2",
@@ -772,7 +1494,47 @@
     }
    ],
    "explanation": "Gravity, in the sense of a solemn and dignified manner, earns respect only when it looks like a side effect of a busy mind. Both ships sail steadily. One carries goods for sale, the other sand and rubbish for ballast, the weight put in a hull to keep it upright. The man who sets out to look grave has gone to all that trouble just to produce the appearance of having something on his mind.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/k/gravity+weight+seriousness",
+     "gloss": "importance: solemn, carrying influence or stated plainly",
+     "parting": "Gravity, weight and seriousness can all describe how much something matters, though one sounds formal and solemn, another stresses influence and the third is the ordinary word. Gravity is a formal word for great seriousness or importance, and also for a dignified, earnest manner. Weight emphasizes importance or influence in a judgment: her opinion carries weight. Seriousness is the broader, everyday word: the gravity and seriousness of a charge may mean much the same.",
+     "test": "A formal word for how serious a matter is or how solemn someone’s manner is? *Gravity*. Importance or influence in a judgment? *Weight*. The everyday word for how much something matters or how earnestly someone takes it? *Seriousness*. Gravity and seriousness can describe the same quality.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gravity",
+       "met": true
+      },
+      {
+       "word": "weight",
+       "met": false
+      },
+      {
+       "word": "seriousness",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for how serious a matter is or how solemn someone’s manner is?",
+        "answer": "Gravity"
+       },
+       {
+        "question": "Importance or influence in a judgment?",
+        "answer": "Weight"
+       },
+       {
+        "question": "The everyday word for how much something matters or how earnestly someone takes it?",
+        "answer": "Seriousness"
+       }
+      ],
+      "rest": "Gravity and seriousness can describe the same quality."
+     }
+    }
+   ],
    "number": 20,
    "previous": "d8c9a806",
    "next": "446cbcb7",
@@ -846,7 +1608,47 @@
     }
    ],
    "explanation": "“Counterfeit love” is affection that looks genuine but is only a show. What the receiver of the favor really feels, Hobbes says, is secret hatred. The trouble begins when someone we consider an equal does more for us than we can ever requite, or repay. If owing someone a favor is “thraldome,” or slavery, that generous friend has become our master for life. No wonder we dread the sight of him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/bogus+counterfeit+sham",
+     "gloss": "false or not genuine, made or put on to pass for genuine, and lacking the reality it suggests",
+     "parting": "Bogus, counterfeit and sham can all describe something that is not genuine. Bogus is informal and means false or not genuine; it can dismiss a false claim without suggesting that it copies a real original. Counterfeit emphasizes an imitation made to pass for something genuine, whether money, goods or a display of feeling. Sham describes an imitation or pretense lacking the reality it suggests, and it can also describe openly make-believe features, such as sham battlements. All three words could describe the same false document, with counterfeit particularly bringing out the imitation.",
+     "test": "False or not genuine, in informal language? Bogus. Is the emphasis on how something imitates the genuine article in order to deceive? Counterfeit. Something made to look like the real thing even though it is only for show? Sham. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bogus",
+       "met": false
+      },
+      {
+       "word": "counterfeit",
+       "met": true
+      },
+      {
+       "word": "sham",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "False or not genuine, in informal language?",
+        "answer": "Bogus"
+       },
+       {
+        "question": "Is the emphasis on how something imitates the genuine article in order to deceive?",
+        "answer": "Counterfeit"
+       },
+       {
+        "question": "Something made to look like the real thing even though it is only for show?",
+        "answer": "Sham"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 22,
    "previous": "446cbcb7",
    "next": "8f6f754b",
@@ -883,7 +1685,47 @@
     }
    ],
    "explanation": "Contented means satisfied with what one has. We see our own wit close up and other people’s at a distance, so few of us think that many others are as wise as we are. Hobbes treats wisdom like anything else divided up among a crowd. If everyone is pleased with his share, the division must have been remarkably fair. Vanity becomes an argument for equality.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/contented+satisfied+gratified",
+     "gloss": "being happy with what you have or accepting it, having a wish or need met, and feeling pleasure at something welcome",
+     "parting": "Contented, satisfied and gratified describe related feelings of pleasure or ease. Contented often suggests being happy and at ease with what you have, though being contented with something can also mean accepting less than you wanted. Satisfied brings out that a desire, need or expectation has been met. Gratified is more formal and often expresses pleasure at a welcome result or recognition. Someone pleased with a result may be both satisfied and gratified: satisfied emphasizes fulfillment, while gratified emphasizes the pleasure it gives.",
+     "test": "Happy with what you have, or accepting it? *Contented* or *satisfied*. A wish fulfilled, as in “her desire for praise was …”? *Satisfied* or *gratified*. A more formal word for pleasure at a welcome result or at receiving recognition? *Gratified*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contented",
+       "met": true
+      },
+      {
+       "word": "satisfied",
+       "met": false
+      },
+      {
+       "word": "gratified",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happy with what you have, or accepting it?",
+        "answer": "Contented or satisfied"
+       },
+       {
+        "question": "A wish fulfilled, as in “her desire for praise was …”?",
+        "answer": "Satisfied or gratified"
+       },
+       {
+        "question": "A more formal word for pleasure at a welcome result or at receiving recognition?",
+        "answer": "Gratified"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "f605acb4",
    "next": "9b100c95",
@@ -920,7 +1762,47 @@
     }
    ],
    "explanation": "Kindred means family and relations. A slight can reach us “by reflexion,” as when someone insults a relative and we take it personally. Hobbes gives competition and diffidence, or distrust of others, a few words each to explain what people fight for. Once he gets to reputation, the list goes on and on. Even a smile can start a quarrel.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/kin+kindred+relations",
+     "gloss": "an old word for family members, a literary one and a plain one",
+     "parting": "Kin, kindred and relations can all name the people you are connected to by blood or marriage, and they differ mainly in tone. Relations is the plain word for the people themselves, the ones at the wedding and on the phone, though Americans more often say relatives. Kin is short and old, and keeps a sense of family ties: next of kin, distant kin. Kindred is the literary word; as a noun it sounds biblical or tribal, and today it is more often used as an adjective, as in a kindred spirit.",
+     "test": "Your family as a group, in a short old word, also used on forms to name your closest relative? *Kin*. A literary noun for your relatives, or the adjective for someone who thinks and feels much as you do? *Kindred*. The plain plural for people connected by blood or marriage? *Relations*. Americans more often say relatives.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "kin",
+       "met": false
+      },
+      {
+       "word": "kindred",
+       "met": true
+      },
+      {
+       "word": "relations",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Your family as a group, in a short old word, also used on forms to name your closest relative?",
+        "answer": "Kin"
+       },
+       {
+        "question": "A literary noun for your relatives, or the adjective for someone who thinks and feels much as you do?",
+        "answer": "Kindred"
+       },
+       {
+        "question": "The plain plural for people connected by blood or marriage?",
+        "answer": "Relations"
+       }
+      ],
+      "rest": "Americans more often say relatives."
+     }
+    }
+   ],
    "number": 24,
    "previous": "8f6f754b",
    "next": "446d1cf3",
@@ -957,7 +1839,51 @@
     }
    ],
    "explanation": "A disposition to fight is a readiness to do it. A break in the rain need not mean the weather has cleared. In much the same way, a day without fighting can still be a day of war if each side knows the other is ready to fight. After explaining at length what counts as war, Hobbes defines peace in five words.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/propensity+proclivity+penchant",
+     "gloss": "a tendency to act, a habitual leaning, a strong liking, and temperament or inclination",
+     "parting": "Propensity, proclivity, penchant and disposition all name tendencies or leanings, and a person might have a propensity, a proclivity or a penchant for hard work, as well as a disposition to work hard. Each word has its own emphasis, however. A propensity is a tendency to act in a particular way, as in a propensity to save or to deceive. A proclivity is a leaning toward an activity or behavior; it often appears with disapproved habits, but the word can be neutral. A penchant is a liking or taste. People usually say “a penchant for” something and often use the phrase lightly, as in a penchant for hats. Disposition can describe someone’s usual temperament, as in a sunny disposition, or a readiness to act, as in a disposition to argue.",
+     "test": "Which words can describe an inclination to wander? Propensity, proclivity, penchant or disposition. An often lighthearted way to describe a liking or taste for something? Penchant. Someone’s usual temperament? Disposition. Proclivity often appears with habits the speaker frowns on.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propensity",
+       "met": false
+      },
+      {
+       "word": "proclivity",
+       "met": false
+      },
+      {
+       "word": "penchant",
+       "met": false
+      },
+      {
+       "word": "disposition",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can describe an inclination to wander?",
+        "answer": "Propensity, proclivity, penchant or disposition"
+       },
+       {
+        "question": "An often lighthearted way to describe a liking or taste for something?",
+        "answer": "Penchant"
+       },
+       {
+        "question": "Someone’s usual temperament?",
+        "answer": "Disposition"
+       }
+      ],
+      "rest": "Proclivity often appears with habits the speaker frowns on."
+     }
+    }
+   ],
    "number": 25,
    "previous": "9b100c95",
    "next": "158c9050",
@@ -994,7 +1920,47 @@
     }
    ],
    "explanation": "Brutish means like a beast. Hobbes applies it to the life people lead. If nobody can be sure of keeping what they produce, why go to the trouble of planting a crop? By the time he reaches the word, he has taken away farming, trade, the keeping of time, writing and society itself. The long list of things people cannot count on gives way to five words for what is left. The last, “short,” ends the sentence as abruptly as the life it describes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wild-and-tame/k/bestial+brutish+animal",
+     "gloss": "animal-like or degraded, beastlike in coarseness, dullness or cruelty, or physical and instinctive",
+     "parting": "Bestial, brutish and animal can all liken human behavior to that of other animals, though the speaker’s attitude toward the behavior differs with the choice of word. Bestial is usually a strong condemnation of cruelty, depravity or conduct thought beneath human dignity. Brutish suggests coarseness, dullness or insensitivity, and can also condemn violent or cruel behavior. Animal is broader, describing bodily instincts, appetites or physical vitality. It may be neutral or approving, as in animal grace, though it can be disparaging when instinct is contrasted with thought or humane feeling.",
+     "test": "What might someone call an act of beastlike cruelty? *Bestial* or *brutish*. Coarse and unthinking, without finer feeling? *Brutish*. About bodily instinct or vitality, with praise or blame left to context? *Animal*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bestial",
+       "met": false
+      },
+      {
+       "word": "brutish",
+       "met": true
+      },
+      {
+       "word": "animal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What might someone call an act of beastlike cruelty?",
+        "answer": "Bestial or brutish"
+       },
+       {
+        "question": "Coarse and unthinking, without finer feeling?",
+        "answer": "Brutish"
+       },
+       {
+        "question": "About bodily instinct or vitality, with praise or blame left to context?",
+        "answer": "Animal"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "446d1cf3",
    "next": "a44f3f4d",
@@ -1068,7 +2034,47 @@
     }
    ],
    "explanation": "Superfluous means more than is needed. The same things can be superfluous to the man who holds on to them and necessary to his neighbors. Hobbes uses “asperity,” or roughness, first of a stone and then of a man. The stone leaves gaps where other stones cannot fit. If the builders cannot smooth it down, they throw it away. Hobbes thinks society should do the same with someone who refuses to change and keeps others from getting what they need.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/otiose+idle+superfluous",
+     "gloss": "lacking substance, unnecessary or uncalled for",
+     "parting": "Idle, superfluous and gratuitous can all criticize something as empty, unnecessary or unjustified. Idle talk, threats or fears lack useful purpose, serious intent or real grounds. Superfluous means more than is needed or wanted: superfluous words, a superfluous visit. Gratuitous means uncalled for or lacking justification: a gratuitous insult or gratuitous worry. Something gratuitous can still have a motive; the word questions whether it is warranted.",
+     "test": "Lacking serious intent, useful purpose or real grounds? *Idle*. More than is needed or wanted? *Superfluous*. Uncalled for or lacking justification? *Gratuitous*. A threat or remark may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "superfluous",
+       "met": true
+      },
+      {
+       "word": "gratuitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking serious intent, useful purpose or real grounds?",
+        "answer": "Idle"
+       },
+       {
+        "question": "More than is needed or wanted?",
+        "answer": "Superfluous"
+       },
+       {
+        "question": "Uncalled for or lacking justification?",
+        "answer": "Gratuitous"
+       }
+      ],
+      "rest": "A threat or remark may fit more than one description."
+     }
+    }
+   ],
    "number": 28,
    "previous": "a44f3f4d",
    "next": "1e4ca676",
@@ -1142,7 +2148,47 @@
     }
    ],
    "explanation": "Eloquence is the power to persuade by speaking well. It takes very little to turn “accuse” into “excuse” on the page. In an assembly, Hobbes says, it takes much more skill to speak in someone’s defense. An accuser has a head start because condemning someone looks more like justice than clearing him of guilt does.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/rhetoric+oratory+eloquence",
+     "gloss": "persuasive language, public speaking and expressive power",
+     "parting": "Rhetoric, oratory and eloquence overlap when it comes to effective expression. Rhetoric is persuasive language or the art of it, though the word can also criticize impressive language as empty or insincere. Oratory is public speaking and the skill involved, especially in formal speeches. Eloquence praises how fluently, movingly or persuasively someone communicates. Writing, a gesture or even a silence can show eloquence as well as speech. One address can display all three.",
+     "test": "Persuasive language or its techniques, perhaps criticized as empty? Rhetoric. Public speaking or skill in it? Oratory. The power to move or persuade someone through expression? Eloquence. A speech may display all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rhetoric",
+       "met": false
+      },
+      {
+       "word": "oratory",
+       "met": false
+      },
+      {
+       "word": "eloquence",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Persuasive language or its techniques, perhaps criticized as empty?",
+        "answer": "Rhetoric"
+       },
+       {
+        "question": "Public speaking or skill in it?",
+        "answer": "Oratory"
+       },
+       {
+        "question": "The power to move or persuade someone through expression?",
+        "answer": "Eloquence"
+       }
+      ],
+      "rest": "A speech may display all three."
+     }
+    }
+   ],
    "number": 30,
    "previous": "1e4ca676",
    "next": "b754d023",
@@ -1179,7 +2225,47 @@
     }
    ],
    "explanation": "Specious means convincing at first sight but misleading. The great letters on the towers of Lucca spell out “LIBERTAS,” or liberty. They leave out one important detail. Whose liberty? The city can be free to govern itself without any individual citizen being freer from public duties than a man in Constantinople.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/specious+spurious+tendentious",
+     "gloss": "misleadingly plausible, false or not genuine, and slanted toward a particular view",
+     "parting": "Specious, spurious and tendentious can all be used to criticize an argument, and more than one word can describe the same argument. Specious means plausible on the surface but wrong or misleading. Spurious means false, not genuine or without a sound basis; a spurious argument may also be specious if it looks convincing. Tendentious means pushing a particular view, especially a disputed one; it criticizes the slant without necessarily claiming any facts are false. Applied to objects such as signatures or coins, spurious means not genuine.",
+     "test": "Reasoning that looks valid but is unsound? Specious or spurious. False, fake or unsound? Spurious. Slanted toward a particular view? Tendentious. The same argument may deserve more than one of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "specious",
+       "met": true
+      },
+      {
+       "word": "spurious",
+       "met": false
+      },
+      {
+       "word": "tendentious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Reasoning that looks valid but is unsound?",
+        "answer": "Specious or spurious"
+       },
+       {
+        "question": "False, fake or unsound?",
+        "answer": "Spurious"
+       },
+       {
+        "question": "Slanted toward a particular view?",
+        "answer": "Tendentious"
+       }
+      ],
+      "rest": "The same argument may deserve more than one of these descriptions."
+     }
+    }
+   ],
    "number": 31,
    "previous": "b7226219",
    "next": "24a0e0ba",
@@ -1216,7 +2302,55 @@
     }
    ],
    "explanation": "“Their posterity” means their descendants. Hobbes makes the same people both the building material and the builders of a state. They want to stop fighting, but they lack the skill to make good laws and the patience to give up some of their own power. A skilled builder has to smooth the rough edges of each stone so the others can fit beside it. Without that work, the building is “crasie,” or unsound. It may stand through the builders’ lifetimes only to collapse on their children.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/progeny+offspring+issue",
+     "gloss": "a formal word for descendants, an everyday word for children or young animals, a legal word for descendants, and a word for future generations",
+     "parting": "All four words can refer to later generations. Progeny, offspring and issue can all name children or descendants, while posterity usually means future generations more broadly. Progeny is formal and applies to people, animals and plants, often collectively but sometimes to a single descendant. Offspring is an everyday biological term and can mean one child or several, of any age. Issue is formal and is especially common in inheritance law and genealogy. Posterity normally refers to people yet to come, though in older usage it can also mean a particular person’s descendants.",
+     "test": "A formal word for the descendants of people, animals or plants? *Progeny*. An animal’s young or, figuratively, an idea’s children? *Progeny* or *offspring*. Which legal term for descendants completes “died without …”? *Issue*. Future generations generally? *Posterity*. The first three often overlap.",
+     "overlap": "Progeny, offspring and issue can describe the same family relationship.",
+     "words": [
+      {
+       "word": "progeny",
+       "met": false
+      },
+      {
+       "word": "offspring",
+       "met": false
+      },
+      {
+       "word": "issue",
+       "met": false
+      },
+      {
+       "word": "posterity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for the descendants of people, animals or plants?",
+        "answer": "Progeny"
+       },
+       {
+        "question": "An animal’s young or, figuratively, an idea’s children?",
+        "answer": "Progeny or offspring"
+       },
+       {
+        "question": "Which legal term for descendants completes “died without …”?",
+        "answer": "Issue"
+       },
+       {
+        "question": "Future generations generally?",
+        "answer": "Posterity"
+       }
+      ],
+      "rest": "The first three often overlap."
+     }
+    }
+   ],
    "number": 32,
    "previous": "b754d023",
    "next": "697328c7",
@@ -1253,7 +2387,39 @@
     }
    ],
    "explanation": "Decrepit means weak and worn down with age. The daughters want to give their father his youth back. Hobbes calls him Peleus, though in the Greek story he is usually Pelias. After describing how the daughters cut him up and boil him on Medea’s advice, Hobbes reports the failure as mildly as if a recipe had gone wrong. They “made not of him a new man.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/doddering+decrepit+frail",
+     "gloss": "severely deteriorated, or weak and vulnerable",
+     "parting": "Decrepit and frail can both describe a physically weak older person. Decrepit describes a person worn down by age or a building or machine worn out through age, neglect or use. Frail emphasizes delicate weakness or vulnerability and can apply at any age. A person may be both; someone frail need not be old or severely deteriorated. Decrepit can sound harsher than frail. Speakers can use either word with different attitudes.",
+     "test": "Emphasizing how age has worn a person down or how badly a building or machine has deteriorated? Decrepit. Physically delicate and easily hurt, at any age? Frail. Both can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "decrepit",
+       "met": true
+      },
+      {
+       "word": "frail",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how age has worn a person down or how badly a building or machine has deteriorated?",
+        "answer": "Decrepit"
+       },
+       {
+        "question": "Physically delicate and easily hurt, at any age?",
+        "answer": "Frail"
+       }
+      ],
+      "rest": "Both can describe the same person."
+     }
+    }
+   ],
    "number": 33,
    "previous": "24a0e0ba",
    "next": "0049eda3",
@@ -1290,7 +2456,51 @@
     }
    ],
    "explanation": "A crafty man uses his cleverness to get an advantage by tricking someone. All he has to do is find out what a man has told a friend and tell it back to him. The secret that makes him seem to have magical powers is how he came by the story.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/sly+cunning+crafty+shifty",
+     "gloss": "having a hidden purpose or a knowing look, clever at getting what you want, skillful with indirect or tricky methods, or evasive in a way that seems untrustworthy",
+     "parting": "Sly, cunning, crafty and shifty can all suggest that someone is hiding something, though a word may emphasize a hidden purpose, clever means or simply an evasive look. Sly emphasizes a purpose kept quietly out of sight, though a sly joke may be merely knowing. Cunning and crafty overlap in describing cleverness used to get an advantage; people can use either word to admire the skill or criticize the deceit. Shifty suggests evasiveness and untrustworthiness in a person’s behavior or manner.",
+     "test": "A quiet, hidden purpose or knowing joke? *Sly*. Clever means of gaining an advantage? *Cunning* or *crafty*. An evasive, untrustworthy-seeming manner? *Shifty*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sly",
+       "met": false
+      },
+      {
+       "word": "cunning",
+       "met": false
+      },
+      {
+       "word": "crafty",
+       "met": true
+      },
+      {
+       "word": "shifty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A quiet, hidden purpose or knowing joke?",
+        "answer": "Sly"
+       },
+       {
+        "question": "Clever means of gaining an advantage?",
+        "answer": "Cunning or crafty"
+       },
+       {
+        "question": "An evasive, untrustworthy-seeming manner?",
+        "answer": "Shifty"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "697328c7",
    "next": "de0027bf",
@@ -1336,7 +2546,82 @@
     }
    ],
    "explanation": "To reverence someone is to feel deep respect for that person. Hobbes can respect an ancient writer and still laugh at readers who bring up whole sentences of Greek and Latin like food they swallowed without chewing. If age deserves respect, the present has the most years behind it. As for the writers themselves, Hobbes doubts that they were generally any older when they wrote than he is as he writes. He suspects that praise for the dead owes much to envy among the living. How easy it is to praise an ancient author when it is a living rival whose reputation you wish you had.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/awe+wonder+reverence+veneration",
+     "gloss": "respect mixed with amazement or fear, amazement, deep respect, and a more formal word for deep respect",
+     "parting": "Awe, wonder, reverence and veneration describe responses involving amazement or deep respect. Awe combines deep respect with wonder or fear. Wonder emphasizes amazement and marveling at what seems remarkable, whether unfamiliar or newly appreciated. Reverence and veneration both mean deep respect and can often replace each other; both can describe a feeling or the acts that express it. Veneration has a more formal tone, as in the veneration of saints or ancestors, but neither word requires religious worship.",
+     "test": "Respect mixed with wonder or fear foremost? Awe. Amazement or marveling foremost? Wonder. Deep respect foremost? Reverence or veneration. Veneration is the more formal choice, not a different level of respect.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "awe",
+       "met": false
+      },
+      {
+       "word": "wonder",
+       "met": false
+      },
+      {
+       "word": "reverence",
+       "met": true
+      },
+      {
+       "word": "veneration",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Respect mixed with wonder or fear foremost?",
+        "answer": "Awe"
+       },
+       {
+        "question": "Amazement or marveling foremost?",
+        "answer": "Wonder"
+       },
+       {
+        "question": "Deep respect foremost?",
+        "answer": "Reverence or veneration"
+       }
+      ],
+      "rest": "Veneration is the more formal choice, not a different level of respect."
+     }
+    },
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 35,
    "previous": "0049eda3",
    "next": "2179c04b",
@@ -1373,7 +2658,47 @@
     }
    ],
    "explanation": "Speculation means thinking about questions that go beyond what we can observe directly. Hobbes is going back to the study of natural bodies after writing about one “Artificiall Body,” the state. He hopes a new idea in physics will give as much pleasure as a new idea in politics usually gives offense. He suggests that people may reject even a true idea about government if accepting it would threaten their income or interfere with something they enjoy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/speculation+theory+contemplation",
+     "gloss": "thought beyond the evidence, explanation or reflective attention",
+     "parting": "Speculation, theory and contemplation all concern thought, from exploring possibilities or offering an explanation to giving something sustained attention. Speculation emphasizes exploring possibilities, theory emphasizes explaining something and contemplation emphasizes reflective attention. Speculation explores ideas or possibilities beyond what is established, whether in abstract inquiry or tentative guessing. A theory offers an explanation or a connected set of ideas to account for something. Contemplation is sustained, thoughtful attention; it can involve reasoning, or it can be a quiet focus on a view or experience.",
+     "test": "Exploring ideas or possibilities beyond what is established? Speculation. Offering an explanation? Theory. Giving something sustained, thoughtful attention? Contemplation. One period of thought can involve all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "speculation",
+       "met": true
+      },
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "contemplation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exploring ideas or possibilities beyond what is established?",
+        "answer": "Speculation"
+       },
+       {
+        "question": "Offering an explanation?",
+        "answer": "Theory"
+       },
+       {
+        "question": "Giving something sustained, thoughtful attention?",
+        "answer": "Contemplation"
+       }
+      ],
+      "rest": "One period of thought can involve all three."
+     }
+    }
+   ],
    "number": 36,
    "previous": "de0027bf",
    "next": null,

@@ -57,7 +57,78 @@
     }
    ],
    "explanation": "Sublime and trivial seem an unlikely pair. James makes you look first into a tiny crack and then out across a great stretch of country. You can find the arguments petty and still feel awe at the view they open up. Even the homely objection that philosophy “bakes no bread” gets an answer. It can give someone courage.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/sublime+numinous+transcendent",
+     "gloss": "awe-inspiring or exceptionally fine, and going beyond ordinary limits",
+     "parting": "Sublime and transcendent can both praise something that seems beyond the ordinary. Sublime emphasizes extraordinary grandeur, beauty or excellence that inspires admiration or awe. Transcendent emphasizes surpassing ordinary limits, whether of experience or achievement; in religion it can describe existence beyond the material world. A sublime or transcendent performance may earn much the same praise. The difference is emphasis, not a fixed ranking of excellence.",
+     "test": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence? Sublime. Mainly about going beyond ordinary limits? Transcendent. Either can express exceptional praise.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sublime",
+       "met": true
+      },
+      {
+       "word": "transcendent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence?",
+        "answer": "Sublime"
+       },
+       {
+        "question": "Mainly about going beyond ordinary limits?",
+        "answer": "Transcendent"
+       }
+      ],
+      "rest": "Either can express exceptional praise."
+     }
+    },
+    {
+     "id": "importance/k/trivial+minor+marginal",
+     "gloss": "little importance, lesser scale or rank, and slight extent or an edge position",
+     "parting": "Trivial, minor and marginal can all describe something small or secondary. Trivial describes something of little importance and often dismisses its significance. Minor means smaller or less important, serious or prominent than others of its kind. Marginal can mean slight, outside the main concern or near a boundary. The same small difference may be called trivial, minor or marginal. Trivial judges its importance, minor compares its size with others and marginal emphasizes how slight the difference or its effect is. Calling something minor does not guarantee that it deserves attention, and calling it trivial does not make it unreal. A marginal case lies near a boundary; a minor role is subordinate.",
+     "test": "Dismissing something as having little importance? Trivial. Emphasizing lesser scale or rank beside others of the same kind? Minor. At the edge of a category? Marginal. All three can fit the same small difference, with trivial more readily dismissing its significance. A marginal case lies near a boundary. A minor role is a subordinate one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "trivial",
+       "met": true
+      },
+      {
+       "word": "minor",
+       "met": false
+      },
+      {
+       "word": "marginal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dismissing something as having little importance?",
+        "answer": "Trivial"
+       },
+       {
+        "question": "Emphasizing lesser scale or rank beside others of the same kind?",
+        "answer": "Minor"
+       },
+       {
+        "question": "At the edge of a category?",
+        "answer": "Marginal"
+       }
+      ],
+      "rest": "All three can fit the same small difference, with trivial more readily dismissing its significance. A marginal case lies near a boundary. A minor role is a subordinate one."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "f5223c33",
@@ -94,7 +165,55 @@
     }
    ],
    "explanation": "A premise is something you take for granted when you build an argument. James gives the philosopher a private one. He takes his own sense of how the world ought to feel as a guide to how it is. The assumption doing the most work is the one his listeners never get to examine.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/premise+assumption+presupposition",
+     "gloss": "a statement people reason from, something accepted without proof, something taken for granted beforehand, or an idea taken as true because it is likely",
+     "parting": "Premise, assumption, presupposition and presumption can all describe a starting point for reasoning. A premise is a statement someone reasons from; it may be spelled out or left implicit. An assumption is something accepted as true without proof for the purpose at hand. A presupposition is something taken for granted beforehand, often in the background of a claim or question. A presumption is a kind of assumption, especially a judgment people start with and accept unless they have reason to think otherwise. A single belief can fit several of these words; they mark its role in the argument, not four separate kinds of belief.",
+     "test": "A statement used to reach a conclusion? Premise. Something accepted as true without proof? Assumption or presumption. Which word emphasizes what a question already takes for granted? Presupposition. An initial judgment for or against something, accepted until there is reason to think otherwise? Presumption. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premise",
+       "met": true
+      },
+      {
+       "word": "assumption",
+       "met": false
+      },
+      {
+       "word": "presupposition",
+       "met": false
+      },
+      {
+       "word": "presumption",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement used to reach a conclusion?",
+        "answer": "Premise"
+       },
+       {
+        "question": "Something accepted as true without proof?",
+        "answer": "Assumption or presumption"
+       },
+       {
+        "question": "Which word emphasizes what a question already takes for granted?",
+        "answer": "Presupposition"
+       },
+       {
+        "question": "An initial judgment for or against something, accepted until there is reason to think otherwise?",
+        "answer": "Presumption"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 2,
    "previous": "6de898bd",
    "next": "1c26a06c",
@@ -140,7 +259,94 @@
     }
    ],
    "explanation": "Disdain is the feeling that someone is beneath you. James casts his fellow Bostonians as the tender-minded visitors and the people of Cripple Creek as the tough locals. The tough find the visitors’ softness funny. The visitors are a little afraid of people they consider callous, or unmoved by other people’s suffering.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/disdain+scorn+contempt",
+     "gloss": "the feeling that something is beneath notice, a low opinion often shown through mockery or flat rejection, and disrespect for what seems unworthy",
+     "parting": "Disdain, scorn and contempt are ways of looking down on someone or something, and an offer can meet any of the three. The choice depends on what the speaker wants to emphasize about that judgment. Contempt is the broad word for regarding something as worthless or despicable, and it can stay a private feeling. Disdain looks down from a height, treating someone or something as beneath notice: a disdainful glance, disdain for small talk. Scorn often brings that low opinion out into the open, in mockery or flat rejection: pour scorn on a plan, scorn an offer.",
+     "test": "Looking down on something as beneath you? *Disdain*. Does mockery or indignant rejection bring a low opinion into the open? *Scorn*. The broad word for feeling that something is unworthy of respect? *Contempt*. An offer can meet any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disdain",
+       "met": true
+      },
+      {
+       "word": "scorn",
+       "met": false
+      },
+      {
+       "word": "contempt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking down on something as beneath you?",
+        "answer": "Disdain"
+       },
+       {
+        "question": "Does mockery or indignant rejection bring a low opinion into the open?",
+        "answer": "Scorn"
+       },
+       {
+        "question": "The broad word for feeling that something is unworthy of respect?",
+        "answer": "Contempt"
+       }
+      ],
+      "rest": "An offer can meet any of the three."
+     }
+    },
+    {
+     "id": "kindness-and-cruelty/k/callous+heartless+pitiless",
+     "gloss": "hardened disregard for others’ pain, a lack of compassion, no mercy and too little sympathy",
+     "parting": "Callous, heartless, pitiless and unfeeling can all criticize a lack of concern for someone, though they differ in emphasis. Callous suggests someone has grown hard to others’ suffering: a callous person may notice another’s pain and still disregard it. Heartless is a plain word that criticizes a lack of pity. It applies both to people and to what they do or say, as in a heartless thing to say. Pitiless means showing no pity or mercy; it can also describe conditions that seem to offer no relief, as in a pitiless sun. Unfeeling points to a lack of the sympathy a moment called for, and can fit one thoughtless laugh as readily as a hard nature.",
+     "test": "Not caring about another’s pain, as if feelings had hardened? Callous. Which words emphasize the lack of pity in turning away someone who begs for mercy? Heartless or pitiless. Describing a sun that seems to offer no relief? Pitiless. Emphasizing the insensitivity of a laugh at another person’s suffering? Callous or unfeeling. A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "callous",
+       "met": true
+      },
+      {
+       "word": "heartless",
+       "met": false
+      },
+      {
+       "word": "pitiless",
+       "met": false
+      },
+      {
+       "word": "unfeeling",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not caring about another’s pain, as if feelings had hardened?",
+        "answer": "Callous"
+       },
+       {
+        "question": "Which words emphasize the lack of pity in turning away someone who begs for mercy?",
+        "answer": "Heartless or pitiless"
+       },
+       {
+        "question": "Describing a sun that seems to offer no relief?",
+        "answer": "Pitiless"
+       },
+       {
+        "question": "Emphasizing the insensitivity of a laugh at another person’s suffering?",
+        "answer": "Callous or unfeeling"
+       }
+      ],
+      "rest": "A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy."
+     }
+    }
+   ],
    "number": 3,
    "previous": "f5223c33",
    "next": "993cc874",
@@ -177,7 +383,47 @@
     }
    ],
    "explanation": "Each compartment is plausible. Spend an hour in it and its view of the world seems reasonable enough. Listen to the two confident uses of “of course,” though. The same person takes it for granted that everything must happen as it does and that people are free to choose otherwise. Changing compartments saves him the trouble of making those beliefs fit together.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/plausible+credible+believable",
+     "gloss": "seeming reasonable or likely, convincing enough to be taken seriously, or able to be accepted as true (the three meanings overlap considerably)",
+     "parting": "Plausible, credible and believable overlap: the same explanation can be all three. Plausible emphasizes seeming reasonable or likely to be true. It can express genuine approval, though a plausible excuse or liar may invite doubt. Credible and believable both mean capable of being believed; believable is the plainer word. Credible often suits evidence, witnesses and serious claims, but both words also describe convincing fiction. None guarantees truth, and credible does not require stronger evidence than believable.",
+     "test": "Seeming reasonable or likely? Plausible. Emphasizing that an account can be believed? Credible or believable. Something you can accept as true, in plainer words? Believable. Credible and believable can both describe an account you can accept as true. All three words overlap; they are not three grades of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plausible",
+       "met": true
+      },
+      {
+       "word": "credible",
+       "met": false
+      },
+      {
+       "word": "believable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeming reasonable or likely?",
+        "answer": "Plausible"
+       },
+       {
+        "question": "Emphasizing that an account can be believed?",
+        "answer": "Credible or believable"
+       },
+       {
+        "question": "Something you can accept as true, in plainer words?",
+        "answer": "Believable"
+       }
+      ],
+      "rest": "Credible and believable can both describe an account you can accept as true. All three words overlap; they are not three grades of certainty."
+     }
+    }
+   ],
    "number": 4,
    "previous": "1c26a06c",
    "next": "ccde0549",
@@ -260,7 +506,86 @@
     }
    ],
    "explanation": "Dapper is a word for a person’s neat, trim look, and applying it to a philosophy turns a system into a man in a smart suit. Pedantic is the next verdict, for someone who shows off learning or fusses over small rules. A whole philosophy gets the kind of quick judgment we might make about a stranger. When the reader says a system is out of “whack,” he means that something about it feels wrong. It fails to describe the world he knows.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dress/k/dapper+natty+well-groomed",
+     "gloss": "neat and trim in dress, smart and stylish, or tidy and carefully kept",
+     "parting": "A person can be dapper, natty and well-groomed at once, though dapper and natty praise neat, stylish dress while well-groomed focuses on careful upkeep. Dapper and natty are close in meaning, not different degrees of smartness. Dapper typically describes a man’s trim appearance, while natty is informal and readily describes either a person or one item of clothing. Well-groomed emphasizes a clean, tidy, carefully kept appearance and can include being well dressed. It can also describe a particular feature someone keeps tidy, such as a beard.",
+     "test": "Neat and stylish dress? *Dapper* or *natty*. An informal word for a neat, stylish person or garment? *Natty*. A tidy, carefully kept appearance? *Well-groomed*. Either dapper or natty may fit neat, stylish dress, and well-groomed can include smart dress too.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dapper",
+       "met": true
+      },
+      {
+       "word": "natty",
+       "met": false
+      },
+      {
+       "word": "well-groomed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Neat and stylish dress?",
+        "answer": "Dapper or natty"
+       },
+       {
+        "question": "An informal word for a neat, stylish person or garment?",
+        "answer": "Natty"
+       },
+       {
+        "question": "A tidy, carefully kept appearance?",
+        "answer": "Well-groomed"
+       }
+      ],
+      "rest": "Either dapper or natty may fit neat, stylish dress, and well-groomed can include smart dress too."
+     }
+    },
+    {
+     "id": "precision-and-vagueness/k/pedantic+nitpicking+exacting",
+     "gloss": "fussing over rules or showing off learning, finding petty faults, and demanding high standards",
+     "parting": "Pedantic, nitpicking and exacting can all describe a critic. Pedantic and nitpicking both criticize excessive concern with small points. Pedantic often focuses on minor rules or showing off learning; nitpicking emphasizes finding trivial faults. The same correction can be both. Exacting means demanding great care, skill or effort, without saying those demands are petty or misplaced. An exacting critic may also be pedantic or nitpicking, but high standards alone do not amount to either fault.",
+     "test": "Too concerned with minor rules or showing off learning? Pedantic. Finding trivial faults? Nitpicking. Demanding high standards, whether praised or criticized? Exacting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pedantic",
+       "met": true
+      },
+      {
+       "word": "nitpicking",
+       "met": false
+      },
+      {
+       "word": "exacting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too concerned with minor rules or showing off learning?",
+        "answer": "Pedantic"
+       },
+       {
+        "question": "Finding trivial faults?",
+        "answer": "Nitpicking"
+       },
+       {
+        "question": "Demanding high standards, whether praised or criticized?",
+        "answer": "Exacting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "ccde0549",
    "next": "db170fe5",
@@ -297,7 +622,47 @@
     }
    ],
    "explanation": "A makeshift is something you put together to get by until you have something better. Spencer’s critics think he settles for one cheap fix after another in his arguments. By the end of the list, James has turned those fixes into a whole building made of cracked boards. Then comes the dash. Half of England wants to give the man who built it one of the nation’s highest honors, burial in Westminster Abbey.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wear-and-neglect/k/ramshackle+rickety+makeshift",
+     "gloss": "in disrepair or loosely built, shaky, or serving as an improvised or temporary substitute",
+     "parting": "Ramshackle and rickety both say that something is unsound, while makeshift describes an improvised or temporary substitute for the usual or preferred thing. Ramshackle suggests that something is in poor repair or loosely put together. It often describes a whole building or vehicle. Rickety emphasizes shakiness and the risk of giving way. A makeshift arrangement can be sturdy. A shed may be both ramshackle and rickety, yet a makeshift shed does not have to be either.",
+     "test": "In disrepair or loosely put together? *Ramshackle*. Shaky and liable to give way? *Rickety*. An improvised or temporary substitute? *Makeshift*. A makeshift object need not be unsound.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ramshackle",
+       "met": false
+      },
+      {
+       "word": "rickety",
+       "met": false
+      },
+      {
+       "word": "makeshift",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "In disrepair or loosely put together?",
+        "answer": "Ramshackle"
+       },
+       {
+        "question": "Shaky and liable to give way?",
+        "answer": "Rickety"
+       },
+       {
+        "question": "An improvised or temporary substitute?",
+        "answer": "Makeshift"
+       }
+      ],
+      "rest": "A makeshift object need not be unsound."
+     }
+    }
+   ],
    "number": 7,
    "previous": "9a390867",
    "next": "d33113ae",
@@ -334,7 +699,47 @@
     }
    ],
    "explanation": "A distinction is a difference noticed or drawn, and James treats the word as a tool: when two sides quarrel, find the two meanings the disputed phrase hides, and the quarrel dissolves. In the story, “going round” can mean passing through the points of the compass, or facing the animal from every side, and each party is right in one sense. The anecdote is the whole method of pragmatism in miniature.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/nuance+nicety+distinction",
+     "gloss": "a slight shade of meaning, tone or feeling, a fine detail, and a recognized difference",
+     "parting": "Nuance, nicety and distinction can all name a fine point, though they need not refer to the same kind of thing. A distinction is any difference recognized or drawn, broad or fine: the distinction between weather and climate. A nuance is a slight shade of meaning, tone or feeling; it often takes close attention to appreciate and is often about how something is said or played. A nicety is a fine point of detail or procedure that takes care to get right. People often use the plural for details of proper behavior or procedure: the niceties of protocol. The phrase to a nicety means exactly.",
+     "test": "A shade of tone or meaning? *Nuance*. A fine point of detail or form? *Nicety*. Any difference drawn between two things? *Distinction*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nuance",
+       "met": false
+      },
+      {
+       "word": "nicety",
+       "met": false
+      },
+      {
+       "word": "distinction",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shade of tone or meaning?",
+        "answer": "Nuance"
+       },
+       {
+        "question": "A fine point of detail or form?",
+        "answer": "Nicety"
+       },
+       {
+        "question": "Any difference drawn between two things?",
+        "answer": "Distinction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "db170fe5",
    "next": "e72a1fda",
@@ -372,7 +777,47 @@
     }
    ],
    "explanation": "“Consequent upon” means “following as a result of.” The conduct James has in mind is what someone does because of a particular fact. To test two rival ideas, ask what would happen differently and what you would do differently if one were true instead of the other. If nothing would change, what is there to argue about?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/attendant+accompanying+consequent",
+     "gloss": "a more formal word for going with or resulting from something, going along with something, or following as a result",
+     "parting": "Attendant, accompanying and consequent all describe something tied to an event, action or condition, though they differ in formality and in whether they imply cause. Accompanying is the plain word for going along with something. Attendant is more formal and can describe either a condition that goes along with something or an effect that results from it; it does not require an unwelcome effect, since pleasures as well as risks can be attendant on something. Consequent explicitly means following as a result. The attendant costs of a change can also be called its accompanying costs, whereas calling them consequent costs emphasizes that the change causes them.",
+     "test": "Which more formal word can mean either going along with something or resulting from it? Attendant. Going along with something, as costs may go along with a change? Attendant or accompanying. Explicitly following as a result? Consequent. Calling the costs consequent says that the change causes them.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attendant",
+       "met": false
+      },
+      {
+       "word": "accompanying",
+       "met": false
+      },
+      {
+       "word": "consequent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which more formal word can mean either going along with something or resulting from it?",
+        "answer": "Attendant"
+       },
+       {
+        "question": "Going along with something, as costs may go along with a change?",
+        "answer": "Attendant or accompanying"
+       },
+       {
+        "question": "Explicitly following as a result?",
+        "answer": "Consequent"
+       }
+      ],
+      "rest": "Calling the costs consequent says that the change causes them."
+     }
+    }
+   ],
    "number": 9,
    "previous": "d33113ae",
    "next": "01df3fe7",
@@ -418,7 +863,94 @@
     }
    ],
    "explanation": "An incantation is a set of words spoken as a spell, and James uses it to say that philosophers often treat a grand word as magic: say the right name and the universe is yours. He calls the universe an enigma, something hard to understand, so that a name such as “God” or “Energy” looks like the key. The comparison with Solomon commanding spirits by their names makes an abstract habit vivid.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/k/incantation+spell+chant",
+     "gloss": "a magical formula, magic words or an enchantment, and rhythmic speech or song",
+     "parting": "Incantation, spell and chant can all be part of magic or ritual, though each centers on something different. An incantation is a formula of words meant to work magic, or the act of saying those words; figuratively, it can also be a repeated slogan treated as if the words themselves had power. A spell can be the magic words themselves or the enchantment they are meant to produce, so the same formula may be called either an incantation or a spell. A chant is rhythmic speech or song, often repeating the same words, and it need not involve magic. Chanting can be a way of delivering an incantation, though an incantation can also be spoken without it.",
+     "test": "A verbal formula meant to work magic? Incantation or spell. The enchantment itself? Spell. Rhythmic speech or song, magical or not? Chant. An incantation does not require chanting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incantation",
+       "met": true
+      },
+      {
+       "word": "spell",
+       "met": false
+      },
+      {
+       "word": "chant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A verbal formula meant to work magic?",
+        "answer": "Incantation or spell"
+       },
+       {
+        "question": "The enchantment itself?",
+        "answer": "Spell"
+       },
+       {
+        "question": "Rhythmic speech or song, magical or not?",
+        "answer": "Chant"
+       }
+      ],
+      "rest": "An incantation does not require chanting."
+     }
+    },
+    {
+     "id": "clarity-of-thought/k/enigma+mystery+puzzle",
+     "gloss": "a baffling person or thing, something unexplained, a problem to solve, or a difficult problem or a riddle",
+     "parting": "An enigma, mystery, puzzle or conundrum is something difficult to understand, though each has a different emphasis. An enigma is a baffling person, thing or situation that resists interpretation. A mystery is something unknown or unexplained. A puzzle invites an answer, sometimes because someone made it to be solved. A conundrum is a difficult or perplexing problem; it can also mean a riddle, especially one with a punning answer.",
+     "test": "A person whose motives are hard to understand? Enigma, mystery or puzzle. Something unknown or unexplained? Mystery. A difficult problem to work out? Puzzle or conundrum. The word for a riddle whose answer turns on a pun? Conundrum. Puzzle and conundrum can both name a problem to work out, and several of these may describe the same difficulty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enigma",
+       "met": true
+      },
+      {
+       "word": "mystery",
+       "met": false
+      },
+      {
+       "word": "puzzle",
+       "met": false
+      },
+      {
+       "word": "conundrum",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A person whose motives are hard to understand?",
+        "answer": "Enigma, mystery or puzzle"
+       },
+       {
+        "question": "Something unknown or unexplained?",
+        "answer": "Mystery"
+       },
+       {
+        "question": "A difficult problem to work out?",
+        "answer": "Puzzle or conundrum"
+       },
+       {
+        "question": "The word for a riddle whose answer turns on a pun?",
+        "answer": "Conundrum"
+       }
+      ],
+      "rest": "Puzzle and conundrum can both name a problem to work out, and several of these may describe the same difficulty."
+     }
+    }
+   ],
    "number": 10,
    "previous": "e72a1fda",
    "next": "01ecc739",
@@ -492,7 +1024,39 @@
     }
    ],
    "explanation": "Practicable means usable. The hotel corridor passes a simple test every guest understands. It gets you to your door. In one room someone is working out a theory of ultimate reality, while next door someone is proving that such theories are impossible. The corridor stands for a question all the guests can ask, even the man praying and the man arguing against belief in God. What difference would it make in practice if my idea were true?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/c/practicable+practical",
+     "gloss": "feasible or usable, and feasible, useful or sensible in practice",
+     "parting": "Practicable and practical can both describe a workable plan. Practicable emphasizes whether something can be carried out or used under the circumstances. Practical is broader: it can mean useful, sensible or concerned with actual action rather than theory, and it can describe a person’s approach. A plan can be practicable yet impractical if it can be done but is too inconvenient to be a sensible choice. In other contexts, calling a solution practical also implies that it can be put into effect.",
+     "test": "Can a plan be carried out under the circumstances? Practicable or practical. Sensible or concerned with action rather than theory? Practical. Both can describe a workable solution; use practical for a sensible, down-to-earth person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "practicable",
+       "met": true
+      },
+      {
+       "word": "practical",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Can a plan be carried out under the circumstances?",
+        "answer": "Practicable or practical"
+       },
+       {
+        "question": "Sensible or concerned with action rather than theory?",
+        "answer": "Practical"
+       }
+      ],
+      "rest": "Both can describe a workable solution; use practical for a sensible, down-to-earth person."
+     }
+    }
+   ],
    "number": 12,
    "previous": "01ecc739",
    "next": "527bcaad",
@@ -529,7 +1093,47 @@
     }
    ],
    "explanation": "Our preconceptions are the ideas we bring to a new fact. An explanation that upsets every one of them strikes us as “outrée,” or outlandish, and we hunt for something less strange. James gives the new truth a matchmaker’s job. It has to bring old opinion and new fact together on terms we can live with.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/preconception+prejudice+bias",
+     "gloss": "an idea or expectation formed beforehand, a judgment without good grounds, or a tendency to favor one side",
+     "parting": "Preconception, prejudice and bias all affect how people judge things, yet they are not the same. A preconception is an idea or expectation formed beforehand, especially before someone has enough knowledge or experience; it may prove right. A prejudice is an opinion or leaning someone forms or holds on to without good reason; it is often unfavorable, though it can be favorable. A bias is a tendency to favor one side or interpretation, whether consciously or not. The same unfair judgment can be both a prejudice and a bias: calling it a prejudice questions the reasons behind it, while calling it a bias draws attention to which side it favors. Bias need not arise before evidence is available.",
+     "test": "An expectation formed beforehand? Preconception. Which word emphasizes that an opinion is held without good reason? Prejudice. A tendency to favor one side? Bias. The same unfair judgment can be both prejudice and bias.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preconception",
+       "met": true
+      },
+      {
+       "word": "prejudice",
+       "met": false
+      },
+      {
+       "word": "bias",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An expectation formed beforehand?",
+        "answer": "Preconception"
+       },
+       {
+        "question": "Which word emphasizes that an opinion is held without good reason?",
+        "answer": "Prejudice"
+       },
+       {
+        "question": "A tendency to favor one side?",
+        "answer": "Bias"
+       }
+      ],
+      "rest": "The same unfair judgment can be both prejudice and bias."
+     }
+    }
+   ],
    "number": 13,
    "previous": "08a6fbdb",
    "next": "15eae5f1",
@@ -575,7 +1179,94 @@
     }
    ],
    "explanation": "August gives truth the air of someone whose rank commands respect. James lets us hear the pride in that picture by putting “haughty” and “remote” in the same list. To someone who reveres truth at such a distance, anything tested by its everyday usefulness looks makeshift, a substitute pressed into service. The critic thinks usefulness tells us what suits a particular person. How can that settle whether the idea agrees with the facts?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/venerable+august+distinguished+exalted",
+     "gloss": "deep respect, impressive dignity, recognized achievement or dignified appearance, and elevated standing",
+     "parting": "All four words can suggest high standing or respect, and their uses overlap. Venerable often connects respect with age, wisdom or character. August emphasizes impressive dignity or grandeur. Distinguished focuses on recognized achievement or a dignified appearance. Exalted stresses high rank, power or dignity and can separately describe noble ideals or intense joy. One person may be venerable, august and distinguished.",
+     "test": "Is the emphasis on respect for someone’s age, wisdom or character? Venerable. Impressive dignity or grandeur? August. Recognized achievement or dignified appearance? Distinguished. Raised to a high rank or position of power? Exalted. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venerable",
+       "met": false
+      },
+      {
+       "word": "august",
+       "met": true
+      },
+      {
+       "word": "distinguished",
+       "met": false
+      },
+      {
+       "word": "exalted",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on respect for someone’s age, wisdom or character?",
+        "answer": "Venerable"
+       },
+       {
+        "question": "Impressive dignity or grandeur?",
+        "answer": "August"
+       },
+       {
+        "question": "Recognized achievement or dignified appearance?",
+        "answer": "Distinguished"
+       },
+       {
+        "question": "Raised to a high rank or position of power?",
+        "answer": "Exalted"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    },
+    {
+     "id": "wear-and-neglect/k/ramshackle+rickety+makeshift",
+     "gloss": "in disrepair or loosely built, shaky, or serving as an improvised or temporary substitute",
+     "parting": "Ramshackle and rickety both say that something is unsound, while makeshift describes an improvised or temporary substitute for the usual or preferred thing. Ramshackle suggests that something is in poor repair or loosely put together. It often describes a whole building or vehicle. Rickety emphasizes shakiness and the risk of giving way. A makeshift arrangement can be sturdy. A shed may be both ramshackle and rickety, yet a makeshift shed does not have to be either.",
+     "test": "In disrepair or loosely put together? *Ramshackle*. Shaky and liable to give way? *Rickety*. An improvised or temporary substitute? *Makeshift*. A makeshift object need not be unsound.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ramshackle",
+       "met": false
+      },
+      {
+       "word": "rickety",
+       "met": false
+      },
+      {
+       "word": "makeshift",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "In disrepair or loosely put together?",
+        "answer": "Ramshackle"
+       },
+       {
+        "question": "Shaky and liable to give way?",
+        "answer": "Rickety"
+       },
+       {
+        "question": "An improvised or temporary substitute?",
+        "answer": "Makeshift"
+       }
+      ],
+      "rest": "A makeshift object need not be unsound."
+     }
+    }
+   ],
    "number": 14,
    "previous": "527bcaad",
    "next": "76934327",
@@ -612,7 +1303,47 @@
     }
    ],
    "explanation": "Menial work is the lowly work assigned to a servant. James gives the devil, the prince of darkness, the rank of gentleman and reserves the servant’s work for God. The dust is where people need help. Even divine dignity in the empyrean, the highest heaven, matters less to James than the work to be done down here.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/menial+lowly+plebeian",
+     "gloss": "of work regarded as low in status, low in rank or importance, and of the common people or supposedly unrefined",
+     "parting": "Menial, lowly and plebeian can all concern low social standing, but they are not interchangeable in every use. Menial chiefly describes work regarded as low in status and often as routine or requiring little skill. Lowly is broader, describing low rank or importance, as in a lowly job. Plebeian contrasts ordinary people with an upper class and can also suggest that the speaker looks down on certain tastes as unrefined. A task can be both menial and lowly, whereas plebeian points to social class rather than the nature of the work.",
+     "test": "Is the work looked down on as fit for a servant? Menial. Low rank or importance? Lowly. Ordinary social origins or supposedly unrefined tastes? Plebeian. Menial work can also be described as lowly.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "menial",
+       "met": true
+      },
+      {
+       "word": "lowly",
+       "met": false
+      },
+      {
+       "word": "plebeian",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the work looked down on as fit for a servant?",
+        "answer": "Menial"
+       },
+       {
+        "question": "Low rank or importance?",
+        "answer": "Lowly"
+       },
+       {
+        "question": "Ordinary social origins or supposedly unrefined tastes?",
+        "answer": "Plebeian"
+       }
+      ],
+      "rest": "Menial work can also be described as lowly."
+     }
+    }
+   ],
    "number": 15,
    "previous": "15eae5f1",
    "next": "bb949a5c",
@@ -649,7 +1380,55 @@
     }
    ],
    "explanation": "To refute a belief is to show that it is wrong. “Deemed” leaves the credit for that achievement entirely with the professor. All we have heard him produce by way of proof is an unflattering nickname.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/refute+rebut+deny",
+     "gloss": "answering a claim: disproving it, arguing against it, calling it untrue or contradicting it",
+     "parting": "Refute, rebut, deny and gainsay all answer a claim; the difference is whether the answer disproves it, argues against it or rejects it. Refute, in its stricter sense, means to show a claim to be false. It is also used to mean simply saying a claim is untrue, but that use can obscure whether evidence was offered. Rebut means to answer or counter a claim, usually with reasons or evidence, without necessarily settling the dispute. Deny says that a claim is untrue; a denial may be bare or supported by reasons. Gainsay is a formal word meaning to contradict or speak against something, now especially common in negatives such as “there is no gainsaying it.”",
+     "test": "Answering a claim with evidence that shows it to be false? *Refute* or *rebut*. Argued against, win or lose? *Rebut*. What is the plain word for saying that a claim is untrue? *Deny*. A formal word for contradicting or speaking against something? *Gainsay*. Gainsay often appears in negative expressions such as “there is no gainsaying it.” In looser use, to refute a claim can mean simply to say it is untrue.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "refute",
+       "met": true
+      },
+      {
+       "word": "rebut",
+       "met": false
+      },
+      {
+       "word": "deny",
+       "met": false
+      },
+      {
+       "word": "gainsay",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Answering a claim with evidence that shows it to be false?",
+        "answer": "Refute or rebut"
+       },
+       {
+        "question": "Argued against, win or lose?",
+        "answer": "Rebut"
+       },
+       {
+        "question": "What is the plain word for saying that a claim is untrue?",
+        "answer": "Deny"
+       },
+       {
+        "question": "A formal word for contradicting or speaking against something?",
+        "answer": "Gainsay"
+       }
+      ],
+      "rest": "Gainsay often appears in negative expressions such as “there is no gainsaying it.” In looser use, to refute a claim can mean simply to say it is untrue."
+     }
+    }
+   ],
    "number": 16,
    "previous": "76934327",
    "next": "63d56aef",
@@ -686,7 +1465,39 @@
     }
    ],
    "explanation": "Illustrious means famous and greatly admired. A hack is an ordinary writer who turns out work for pay. Once the play is over, calling the author either a genius or a hack cannot change a single scene. James asks us to imagine that the world, too, has ended. If every event stays the same and nothing more can happen, what difference does it make whether God or matter caused it all?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/r/illustrious+famous",
+     "gloss": "the more formal word for being widely known and honored, and the plain word for being known to many",
+     "parting": "Illustrious and famous both describe someone or something known far and wide, though famous stops at wide recognition while illustrious is a more formal word that also conveys admiration. Illustrious adds respect and distinction, usually for achievements. Famous emphasizes being known to a great many people. An illustrious career can also be called famous; calling it famous does not deny its merit, but it says less about why it is admired.",
+     "test": "Widely honored and distinguished, in a more formal word? Illustrious. Emphasizing wide recognition? Famous. Both can describe the same person or achievement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "illustrious",
+       "met": true
+      },
+      {
+       "word": "famous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Widely honored and distinguished, in a more formal word?",
+        "answer": "Illustrious"
+       },
+       {
+        "question": "Emphasizing wide recognition?",
+        "answer": "Famous"
+       }
+      ],
+      "rest": "Both can describe the same person or achievement."
+     }
+    }
+   ],
    "number": 17,
    "previous": "bb949a5c",
    "next": "4a922c62",
@@ -732,7 +1543,47 @@
     }
    ],
    "explanation": "To argue, in this sense, is to be evidence of something, and James turns the old design argument against itself. If a fit between a woodpecker and a grub shows design, then to the grub it shows a cruel designer. Exquisite, which usually praises delicate fineness, becomes ironic because the very perfection of the fit is the grub’s misfortune.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/argue+betoken+indicate",
+     "gloss": "giving grounds for a conclusion, pointing to something, or revealing a feeling, quality or intention",
+     "parting": "Argue, indicate and evince can all describe what evidence shows. Argue, in the sense used of evidence, means to give grounds for a conclusion: a careful letter argues attention to detail. Indicate means to point to or show something, or to be a sign of it; it can also mark a location, as a light indicates a ship’s position. Evince is formal and means to reveal a feeling, quality or intention. The same letter can indicate or evince eagerness; evince is more formal, with little difference in meaning here. Overall, argue emphasizes the inference drawn from evidence, while evince emphasizes the feeling or quality that shows through.",
+     "test": "Which verb presents a fact as grounds for drawing a conclusion? *Argue*. Pointing out the position of a ship? *Indicate*. Revealing a feeling, quality or intention, in formal language? *Evince*. A letter may indicate or evince eagerness; either works.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "argue",
+       "met": true
+      },
+      {
+       "word": "indicate",
+       "met": false
+      },
+      {
+       "word": "evince",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verb presents a fact as grounds for drawing a conclusion?",
+        "answer": "Argue"
+       },
+       {
+        "question": "Pointing out the position of a ship?",
+        "answer": "Indicate"
+       },
+       {
+        "question": "Revealing a feeling, quality or intention, in formal language?",
+        "answer": "Evince"
+       }
+      ],
+      "rest": "A letter may indicate or evince eagerness; either works."
+     }
+    }
+   ],
    "number": 18,
    "previous": "63d56aef",
    "next": "91a13fdb",
@@ -769,7 +1620,47 @@
     }
    ],
    "explanation": "Elation is a rush of delighted excitement. James imagines feeling it simply at being alive. In a lubberland, a land where one could have everything without working for it, that delight would quench even the desire to ask what free will might do for us. The question matters to someone who can imagine life going better than it does.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/elation+exhilaration+euphoria",
+     "gloss": "very high spirits, invigorating excitement and intense happiness",
+     "parting": "Elation, exhilaration and euphoria all describe strong feelings of happiness or excitement. Elation often suggests lifted spirits, especially after success or welcome news. Exhilaration emphasizes lively excitement and energy, whether from physical activity, companionship or an idea. Euphoria points to an intense state of happiness or well-being. They overlap in what brings them on, how long they last and how strong they feel: one victory can bring all three, and the words do not form a fixed scale from mildest to strongest.",
+     "test": "Excited happiness at a victory? Elation, exhilaration or euphoria. Lively, invigorating excitement? Exhilaration. Which word emphasizes a sense of intense well-being? Euphoria. The same experience can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elation",
+       "met": true
+      },
+      {
+       "word": "exhilaration",
+       "met": false
+      },
+      {
+       "word": "euphoria",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excited happiness at a victory?",
+        "answer": "Elation, exhilaration or euphoria"
+       },
+       {
+        "question": "Lively, invigorating excitement?",
+        "answer": "Exhilaration"
+       },
+       {
+        "question": "Which word emphasizes a sense of intense well-being?",
+        "answer": "Euphoria"
+       }
+      ],
+      "rest": "The same experience can fit all three."
+     }
+    }
+   ],
    "number": 19,
    "previous": "4a922c62",
    "next": "d5f53cb1",
@@ -806,7 +1697,55 @@
     }
    ],
    "explanation": "A formula is a settled form of words, like “The world is One!” James makes the number sound less sacred by asking why forty-three would not do just as well. Saying “One” with great respect still leaves a question unanswered. In what ways are the parts of the world actually connected?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/cliche+platitude+truism",
+     "gloss": "worn-out phrases or ideas, stale remarks offered as wisdom, obvious truths, and set forms of words",
+     "parting": "The same familiar saying can be a cliché, a platitude, a truism or a formula, depending on whether you notice its worn phrasing, hollow wisdom, obvious truth or fixed wording. A cliché is any phrase or idea worn out by use, such as “at the end of the day,” and it need not be true. A platitude is a remark worn dull by repetition and offered as if it were wise or comforting, often with a moral in it: everything happens for a reason. A truism is so plainly true that it hardly needs saying, and need not be a worn phrase at all: children grow up. A formula is a set form of words kept ready for a particular purpose, such as greeting someone, refusing a request or apologizing; it can be exactly right, though it is often used whether or not it fits.",
+     "test": "Worn-out wording or a worn-out idea? *Cliché*. A worn-out saying offered as wisdom or comfort? *Platitude* or *cliché*. Too obviously true to need saying? *Truism*. The set words kept for an occasion? *Formula*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cliché",
+       "met": false
+      },
+      {
+       "word": "platitude",
+       "met": false
+      },
+      {
+       "word": "truism",
+       "met": false
+      },
+      {
+       "word": "formula",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Worn-out wording or a worn-out idea?",
+        "answer": "Cliché"
+       },
+       {
+        "question": "A worn-out saying offered as wisdom or comfort?",
+        "answer": "Platitude or cliché"
+       },
+       {
+        "question": "Too obviously true to need saying?",
+        "answer": "Truism"
+       },
+       {
+        "question": "The set words kept for an occasion?",
+        "answer": "Formula"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "91a13fdb",
    "next": "dd647725",
@@ -843,7 +1782,47 @@
     }
    ],
    "explanation": "To relish something is to enjoy it greatly. James can see how some good might come from hardship. What he doubts is that any good could require quite so much horror. How could people ask God for help if he took pleasure in all that needless suffering? “His animal spirits are too high” makes that terrifying capacity for enjoyment sound like a case of excessive good cheer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/unction+gusto+relish",
+     "gloss": "hearty enjoyment or vigor, keen pleasure, and lively enthusiasm",
+     "parting": "You can eat the same meal with gusto, with relish or with zest, depending on whether you want to bring out hearty energy, keen pleasure or lively enthusiasm. Gusto is hearty energy in doing something: eating, singing, telling a story. Relish is keen pleasure, often savored. People can take that pleasure in something others find grim, as when bad news is told with relish. Zest is an eager, lively appetite, whether for one task or for life itself: a zest for life.",
+     "test": "Singing with hearty enthusiasm and energy? *Gusto* or *zest*. Keen pleasure, savored? *Relish*. An eager appetite for something, extending to life itself? *Zest*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gusto",
+       "met": false
+      },
+      {
+       "word": "relish",
+       "met": true
+      },
+      {
+       "word": "zest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Singing with hearty enthusiasm and energy?",
+        "answer": "Gusto or zest"
+       },
+       {
+        "question": "Keen pleasure, savored?",
+        "answer": "Relish"
+       },
+       {
+        "question": "An eager appetite for something, extending to life itself?",
+        "answer": "Zest"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 21,
    "previous": "d5f53cb1",
    "next": "349db9c2",
@@ -889,7 +1868,86 @@
     }
    ],
    "explanation": "To brook something is to allow or put up with it. “Brooks no degrees” gives absolute unity the voice of someone who refuses even the smallest concession. An infinitesimal degree of independence would spoil the claim just as surely as a single germ spoils the claim that the water is pure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/abide+tolerate+stand",
+     "gloss": "allowing or enduring something, an everyday word for putting up with it, and a formal word usually used to say what someone refuses to put up with",
+     "parting": "Tolerate, stand and brook can all mean to put up with something. Tolerate covers both enduring what you dislike and allowing it to happen. Stand is more conversational in this sense, especially with can or cannot: able to stand the noise, unable to stand criticism. Brook is formal and usually negative: brook no interference, will not brook delay. Such a refusal often sounds forceful, but the word does not require an official position or a command. All three verbs can describe the same limit on what someone will put up with.",
+     "test": "Which verbs fit “She would … no interference”? Tolerate, stand or brook. Putting up with something in conversational language? Stand. A formal word usually used to say what someone refuses to put up with? Brook. The difference is often formality and phrasing, not who has authority.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tolerate",
+       "met": false
+      },
+      {
+       "word": "stand",
+       "met": false
+      },
+      {
+       "word": "brook",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verbs fit “She would … no interference”?",
+        "answer": "Tolerate, stand or brook"
+       },
+       {
+        "question": "Putting up with something in conversational language?",
+        "answer": "Stand"
+       },
+       {
+        "question": "A formal word usually used to say what someone refuses to put up with?",
+        "answer": "Brook"
+       }
+      ],
+      "rest": "The difference is often formality and phrasing, not who has authority."
+     }
+    },
+    {
+     "id": "size/k/minuscule+infinitesimal+negligible",
+     "gloss": "extremely small, vanishingly small and unimportant enough to ignore",
+     "parting": "Minuscule, infinitesimal and negligible can all describe small amounts, with the emphasis on size or on how much the amount matters. Minuscule and infinitesimal emphasize how small it is, while negligible tells you it matters little enough to ignore. In everyday phrases such as a minuscule budget or an infinitesimal pause, neither word has a fixed cutoff. Infinitesimal often sounds more formal and can suggest an amount close to zero. Size alone does not tell you whether something is negligible: a tiny effect may still matter, while a measurable difference may be negligible for the purpose at hand.",
+     "test": "Extremely small? *Minuscule* or *infinitesimal*. A more formal word for an amount so small it seems close to zero? *Infinitesimal*. Emphasizing that a difference matters so little you can disregard it? *Negligible*. Size alone does not settle importance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "minuscule",
+       "met": false
+      },
+      {
+       "word": "infinitesimal",
+       "met": true
+      },
+      {
+       "word": "negligible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely small?",
+        "answer": "Minuscule or infinitesimal"
+       },
+       {
+        "question": "A more formal word for an amount so small it seems close to zero?",
+        "answer": "Infinitesimal"
+       },
+       {
+        "question": "Emphasizing that a difference matters so little you can disregard it?",
+        "answer": "Negligible"
+       }
+      ],
+      "rest": "Size alone does not settle importance."
+     }
+    }
+   ],
    "number": 22,
    "previous": "dd647725",
    "next": "48b5bbdb",
@@ -926,7 +1984,47 @@
     }
    ],
    "explanation": "James’s “competency” is his ability to do his job as a lecturer. He supposes that his listeners have already formed some opinion of it. The comic suggestion that he might break into song in a rich baritone shows how one surprise could change their opinion of the man and then even of the philosophy they heard from him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/competent+capable+proficient",
+     "gloss": "ability for a task, general ability or potential, and skill in a particular activity",
+     "parting": "Competent, capable and proficient all say that someone can do something, and the same nurse can be all three. Competent means having the ability a task needs; it can be strong praise (highly competent) or faint praise when more was hoped for. Capable is the broader word for someone who manages things well, and the phrase “capable of” also describes potential: a car capable of ninety miles an hour. Proficient describes skill in a particular activity, especially a learned one such as speaking a language or playing an instrument.",
+     "test": "Which words could describe a teacher with the skill a course requires? *Competent*, *capable* or *proficient*. Which word can describe the potential to do something still to be learned? *Capable*. Which word emphasizes skill in a particular activity? *Proficient*. Someone skilled at a task can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "competent",
+       "met": true
+      },
+      {
+       "word": "capable",
+       "met": false
+      },
+      {
+       "word": "proficient",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words could describe a teacher with the skill a course requires?",
+        "answer": "Competent, capable or proficient"
+       },
+       {
+        "question": "Which word can describe the potential to do something still to be learned?",
+        "answer": "Capable"
+       },
+       {
+        "question": "Which word emphasizes skill in a particular activity?",
+        "answer": "Proficient"
+       }
+      ],
+      "rest": "Someone skilled at a task can be all three."
+     }
+    }
+   ],
    "number": 23,
    "previous": "349db9c2",
    "next": "f270e7ff",
@@ -972,7 +2070,78 @@
     }
    ],
    "explanation": "A prejudice is an opinion formed before the evidence is weighed, and James says we try to keep even our old prejudices. To tinge something is to give it a slight coloring. A new fact spreads like a grease spot, changing some of our old beliefs. The color goes both ways, though. What we already believe shapes how we understand the new fact.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/preconception+prejudice+bias",
+     "gloss": "an idea or expectation formed beforehand, a judgment without good grounds, or a tendency to favor one side",
+     "parting": "Preconception, prejudice and bias all affect how people judge things, yet they are not the same. A preconception is an idea or expectation formed beforehand, especially before someone has enough knowledge or experience; it may prove right. A prejudice is an opinion or leaning someone forms or holds on to without good reason; it is often unfavorable, though it can be favorable. A bias is a tendency to favor one side or interpretation, whether consciously or not. The same unfair judgment can be both a prejudice and a bias: calling it a prejudice questions the reasons behind it, while calling it a bias draws attention to which side it favors. Bias need not arise before evidence is available.",
+     "test": "An expectation formed beforehand? Preconception. Which word emphasizes that an opinion is held without good reason? Prejudice. A tendency to favor one side? Bias. The same unfair judgment can be both prejudice and bias.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preconception",
+       "met": false
+      },
+      {
+       "word": "prejudice",
+       "met": true
+      },
+      {
+       "word": "bias",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An expectation formed beforehand?",
+        "answer": "Preconception"
+       },
+       {
+        "question": "Which word emphasizes that an opinion is held without good reason?",
+        "answer": "Prejudice"
+       },
+       {
+        "question": "A tendency to favor one side?",
+        "answer": "Bias"
+       }
+      ],
+      "rest": "The same unfair judgment can be both prejudice and bias."
+     }
+    },
+    {
+     "id": "color/k/tinge+tint",
+     "gloss": "a trace of color or quality, and a slight coloring or shade",
+     "parting": "Tinge and tint can both mean a slight coloring. Tinge emphasizes a trace of color or another quality, while tint can also name a particular shade. A pink tinge and a pink tint may describe the same appearance. Tinge is especially natural for a trace of feeling, such as sadness, but tint can also be used figuratively. Tint also names hair dye, and in one painting convention it means a color lightened with white.",
+     "test": "A slight coloring? *Tinge* or *tint*. A shade, a hair dye or a color lightened with white? *Tint*. For a slight coloring, either tinge or tint may fit, though tinge is the more usual choice for a trace of feeling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tinge",
+       "met": true
+      },
+      {
+       "word": "tint",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A slight coloring?",
+        "answer": "Tinge or tint"
+       },
+       {
+        "question": "A shade, a hair dye or a color lightened with white?",
+        "answer": "Tint"
+       }
+      ],
+      "rest": "For a slight coloring, either tinge or tint may fit, though tinge is the more usual choice for a trace of feeling."
+     }
+    }
+   ],
    "number": 24,
    "previous": "48b5bbdb",
    "next": "819c45ac",
@@ -1009,7 +2178,39 @@
     }
    ],
    "explanation": "An indelible mark is one that cannot be erased. James wonders whether the mind carries marks of its history as the body does in its tailbone. The bottle brings that possibility close to home. It can be filled with something new and still give it a taste of what came first.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/indelible+ineradicable+ingrained",
+     "gloss": "impossible to erase or forget, and deeply established",
+     "parting": "Indelible and ingrained can both describe something that persists. Indelible emphasizes a mark that cannot be erased or an impression that cannot be forgotten. Ingrained emphasizes being deeply embedded or firmly established, and therefore hard to remove or change. The words can overlap: a prejudice can be deeply ingrained and seem indelible. An indelible memory and an ingrained habit are typical combinations.",
+     "test": "Impossible to erase or forget? Indelible. Deeply embedded or firmly established? Ingrained. Both may describe the same lasting impression or attitude.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "indelible",
+       "met": true
+      },
+      {
+       "word": "ingrained",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Impossible to erase or forget?",
+        "answer": "Indelible"
+       },
+       {
+        "question": "Deeply embedded or firmly established?",
+        "answer": "Ingrained"
+       }
+      ],
+      "rest": "Both may describe the same lasting impression or attitude."
+     }
+    }
+   ],
    "number": 25,
    "previous": "f270e7ff",
    "next": "b379eb13",
@@ -1046,7 +2247,39 @@
     }
    ],
    "explanation": "To interpolate is to use what you know at two points to fill in what happened between them. You see the rattle in the baby’s hand, lose sight of it, then see it again. You assume it was there somewhere all along. James thinks the baby makes no such assumption. That is why the baby does not look for it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/interpolate+extrapolate",
+     "gloss": "estimating between known points or extending a pattern beyond what is known",
+     "parting": "In estimation, interpolate and extrapolate differ in where the estimate falls. To interpolate is to estimate between known data points; to extrapolate is to extend a pattern beyond the observed range. Estimating a missing reading between Monday’s and Wednesday’s readings is interpolation; extending their trend to Friday is extrapolation. Neither method guarantees accuracy, and both estimates depend on the data and the assumed pattern. Interpolate also means inserting material into a text or conversation.",
+     "test": "Filling a gap between known points? *Interpolate*. Extending a trend outside the observed range? *Extrapolate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "interpolate",
+       "met": true
+      },
+      {
+       "word": "extrapolate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Filling a gap between known points?",
+        "answer": "Interpolate"
+       },
+       {
+        "question": "Extending a trend outside the observed range?",
+        "answer": "Extrapolate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "819c45ac",
    "next": "89647af9",
@@ -1120,7 +2353,55 @@
     }
    ],
    "explanation": "A dupe is someone who has been deceived. On the view James describes, a theory can serve us wonderfully well in our calculations. We become its dupes if that success persuades us that the particles we calculated with must exist just as we pictured them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/dupe+patsy+mark+sucker",
+     "gloss": "someone deceived, someone set up for blame or easily used, someone easily fooled or targeted by a cheat, or a gullible person",
+     "parting": "A dupe, a patsy, a mark and a sucker may all be victims, or intended victims, of a trick, though each word takes a different view of them. Dupe is the standard word for someone who has been tricked, often into serving the deceiver’s purposes: the dupes of a cleverer man. Patsy is a casual word with a crime-story ring for someone set up to take the blame or simply easy to use. A mark is someone easy to fool or exploit, especially someone a con artist picks out to cheat: an easy mark. Sucker is a casual, often scornful word for anyone easily fooled, used by the cheat, by onlookers or by the victim afterward.",
+     "test": "Deceived, often into serving someone’s plan? *Dupe*. Set up to take the blame for others? *Patsy*. The one a con artist picks out? *Mark*. Someone easy to fool or take advantage of? *Patsy*, *mark* or *sucker*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dupe",
+       "met": true
+      },
+      {
+       "word": "patsy",
+       "met": false
+      },
+      {
+       "word": "mark",
+       "met": false
+      },
+      {
+       "word": "sucker",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deceived, often into serving someone’s plan?",
+        "answer": "Dupe"
+       },
+       {
+        "question": "Set up to take the blame for others?",
+        "answer": "Patsy"
+       },
+       {
+        "question": "The one a con artist picks out?",
+        "answer": "Mark"
+       },
+       {
+        "question": "Someone easy to fool or take advantage of?",
+        "answer": "Patsy, mark or sucker"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "89647af9",
    "next": "767f35c5",
@@ -1157,7 +2438,47 @@
     }
    ],
    "explanation": "An adversary is an opponent in a dispute. James keeps the same adversaries through three changes of tune. They dismiss the idea as absurd, concede that it is obvious, and finally want the credit for discovering it. By then even their boast is a tribute to the idea they attacked.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/enemy+foe+adversary",
+     "gloss": "a hostile person or force, a more literary word for someone you are fighting or competing against, and a formal word for an opponent in a contest or dispute",
+     "parting": "Enemy, foe and adversary all describe opposition. Enemy is the everyday word for a hostile person or group, and it can also name a harmful thing or influence, as when fear is an enemy of good judgment. Foe is a more literary or old-fashioned counterpart, familiar in poems and hymns as well as in the phrase friend or foe. Adversary is the formal word for an opponent in a contest or dispute, whether in court, politics or a game. It need not imply personal ill will and can suit an opponent you respect.",
+     "test": "The everyday word for a hostile person or a harmful force? *Enemy*. A more literary word for a hostile opponent? *Foe*. Which formal word is usual for the person arguing the other side of a case in court? *Adversary*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enemy",
+       "met": false
+      },
+      {
+       "word": "foe",
+       "met": false
+      },
+      {
+       "word": "adversary",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a hostile person or a harmful force?",
+        "answer": "Enemy"
+       },
+       {
+        "question": "A more literary word for a hostile opponent?",
+        "answer": "Foe"
+       },
+       {
+        "question": "Which formal word is usual for the person arguing the other side of a case in court?",
+        "answer": "Adversary"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 29,
    "previous": "e401b1d7",
    "next": "0f6f216b",
@@ -1203,7 +2524,86 @@
     }
    ],
    "explanation": "To assimilate an idea is to take it in and make it part of what you already know, and to corroborate it is to support it with agreeing evidence. James lines the two up with validate and verify, so that true ideas are defined by what we can do with them. False ideas are simply those that fail the same four tests.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "knowledge-and-learning/k/absorb+assimilate+integrate",
+     "gloss": "taking in information, absorbing it or fitting it into existing knowledge, and joining parts together",
+     "parting": "Absorb, assimilate and integrate describe different ways of taking things in or bringing parts together. Absorb and assimilate can both mean to take in and understand information, and they are often interchangeable in that sense. Assimilate can also emphasize fitting a new idea into what someone already understands. Integrate emphasizes combining parts into a whole, as when information from several sources is brought together. In social life, assimilation often emphasizes becoming like a wider group, while integration emphasizes joining or participating in it.",
+     "test": "Taking in and understanding information? Absorb or assimilate. Making new experience agree with existing beliefs, in the phrase “… it to those beliefs”? Assimilate. Combining parts into a whole? Integrate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "absorb",
+       "met": false
+      },
+      {
+       "word": "assimilate",
+       "met": true
+      },
+      {
+       "word": "integrate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Taking in and understanding information?",
+        "answer": "Absorb or assimilate"
+       },
+       {
+        "question": "Making new experience agree with existing beliefs, in the phrase “… it to those beliefs”?",
+        "answer": "Assimilate"
+       },
+       {
+        "question": "Combining parts into a whole?",
+        "answer": "Integrate"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "arguments-parts/k/substantiate+corroborate+confirm",
+     "gloss": "backing a claim with evidence, adding evidence that agrees with a claim or theory, or establishing the truth or giving further assurance",
+     "parting": "Substantiate, corroborate and confirm all describe supporting a claim. Substantiate emphasizes supplying evidence that makes it well founded. Corroborate stresses backing an account or theory with evidence that agrees with it, often from another source. Confirm can mean to establish that something is true or to provide further assurance. The same evidence may do all three: these verbs do not set three fixed levels of certainty, and corroborate does not guarantee independent evidence.",
+     "test": "Which word emphasizes supplying the evidence a claim needs? Substantiate. Adding evidence that agrees with an earlier account and strengthens it? Corroborate or confirm. Establishing that something is true or giving further assurance? Confirm. More than one may describe the same evidence.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "substantiate",
+       "met": false
+      },
+      {
+       "word": "corroborate",
+       "met": true
+      },
+      {
+       "word": "confirm",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes supplying the evidence a claim needs?",
+        "answer": "Substantiate"
+       },
+       {
+        "question": "Adding evidence that agrees with an earlier account and strengthens it?",
+        "answer": "Corroborate or confirm"
+       },
+       {
+        "question": "Establishing that something is true or giving further assurance?",
+        "answer": "Confirm"
+       }
+      ],
+      "rest": "More than one may describe the same evidence."
+     }
+    }
+   ],
    "number": 30,
    "previous": "767f35c5",
    "next": "2846e582",
@@ -1240,7 +2640,59 @@
     }
    ],
    "explanation": "A latent idea is one you still have even when it plays no part in what you are doing. Once James has no use for the house, knowing where it stands is like keeping something in cold storage. An emergency can put that same piece of knowledge back to work.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/latent+dormant+hidden",
+     "gloss": "present but not yet showing, inactive, out of sight or beyond ordinary observation",
+     "parting": "Latent, dormant, hidden and occult can all describe an infection, though an infection can escape notice while it is active. A talent, too, can be either latent or dormant. Each word suggests a different picture: something has not yet developed, is inactive for a time, is simply out of sight or lies beyond ordinary observation. Latent describes something present but not yet developed or shown, waiting to be brought out: latent talent, a latent infection. Dormant describes something inactive for a time, as if asleep, with the possibility of becoming active: a dormant volcano. Hidden is the plain word for anything out of sight, whether by chance or on purpose. In the hidden sense, occult describes something real that escapes ordinary observation: occult bleeding is detectable only by testing. Readers generally take occult to mean supernatural unless the context makes the hidden sense clear.",
+     "test": "Not yet developed or brought out? *Latent*. Could a talent be there but inactive, waiting to be brought out? *Latent* or *dormant*. Is a volcano quiet for now but capable of erupting again? *Dormant*. Simply out of sight? *Hidden*. Beyond ordinary observation, like bleeding that only a test can detect? *Occult*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "latent",
+       "met": true
+      },
+      {
+       "word": "dormant",
+       "met": false
+      },
+      {
+       "word": "hidden",
+       "met": false
+      },
+      {
+       "word": "occult",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not yet developed or brought out?",
+        "answer": "Latent"
+       },
+       {
+        "question": "Could a talent be there but inactive, waiting to be brought out?",
+        "answer": "Latent or dormant"
+       },
+       {
+        "question": "Is a volcano quiet for now but capable of erupting again?",
+        "answer": "Dormant"
+       },
+       {
+        "question": "Simply out of sight?",
+        "answer": "Hidden"
+       },
+       {
+        "question": "Beyond ordinary observation, like bleeding that only a test can detect?",
+        "answer": "Occult"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "0f6f216b",
    "next": "0c94b0ba",
@@ -1279,7 +2731,47 @@
     }
    ],
    "explanation": "Expedient means useful for a practical purpose. James lets the startling claim that truth is a matter of what works stand for a sentence before asking how long it has to work. Even a belief that fits every fact in sight may need correcting when experience boils over the edges of the formula.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/expedient+prudent+convenient",
+     "gloss": "practical usefulness, sensible caution and shrewd judgment",
+     "parting": "Expedient, prudent and politic can all praise the same choice. Expedient emphasizes usefulness for a practical purpose, often an immediate one; it can suggest sacrificing principle, but need not. Prudent stresses sensible care about consequences and risk. Politic highlights what is shrewd or advisable in the circumstances, often in managing other people’s reactions. A tactful compromise may be all three: useful, cautious and shrewd. Expedient and politic can be especially close, and neither necessarily implies dishonesty.",
+     "test": "Is usefulness for a practical purpose foremost? Expedient. Sensible care about consequences and risk? Prudent. Emphasizing how shrewdly a choice takes other people’s likely reactions into account? Politic. Several can fit the same choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "expedient",
+       "met": true
+      },
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "politic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is usefulness for a practical purpose foremost?",
+        "answer": "Expedient"
+       },
+       {
+        "question": "Sensible care about consequences and risk?",
+        "answer": "Prudent"
+       },
+       {
+        "question": "Emphasizing how shrewdly a choice takes other people’s likely reactions into account?",
+        "answer": "Politic"
+       }
+      ],
+      "rest": "Several can fit the same choice."
+     }
+    }
+   ],
    "number": 32,
    "previous": "2846e582",
    "next": "acce4454",
@@ -1316,7 +2808,39 @@
     }
    ],
    "explanation": "To graft is to join a new shoot to an older plant so that they grow together. The judge has a new case to fit to the old law, and a bit of slang that people take up becomes part of the language. In each case something happens to the old stock. James thinks that taking in a fresh fact can change what we already hold true.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "green-and-growing/k/graft+transplant",
+     "gloss": "joining a part to another plant, or moving a whole plant",
+     "parting": "Gardeners graft plants to join living parts and transplant them to give them a new growing place. In the garden, the question is whether a part is joined on or the whole is moved. To graft is to join a part onto something living so that the two grow together as one, as with a shoot, a bud or a piece of skin. To transplant is to move a whole plant, an organ or a person to a new place to live or grow there. In medicine the two overlap: transplanted tissue or an organ is also called a graft, as in graft rejection. Said of ideas and customs, graft often hints that the addition does not quite belong.",
+     "test": "Joining living plant parts so they grow together? Graft. Moving a plant somewhere else to grow? Transplant. Beyond gardening, transplanted tissue can also be called a graft; part versus whole is not a universal rule.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "graft",
+       "met": true
+      },
+      {
+       "word": "transplant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Joining living plant parts so they grow together?",
+        "answer": "Graft"
+       },
+       {
+        "question": "Moving a plant somewhere else to grow?",
+        "answer": "Transplant"
+       }
+      ],
+      "rest": "Beyond gardening, transplanted tissue can also be called a graft; part versus whole is not a universal rule."
+     }
+    }
+   ],
    "number": 33,
    "previous": "0c94b0ba",
    "next": "50ecaf8f",
@@ -1353,7 +2877,47 @@
     }
    ],
    "explanation": "The lawyer gives the account he finds most expedient, the one that best serves his purpose. James gives the sensation the client’s seat in court. All the facts concern the client, yet someone else gets to choose how to tell the story.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/expedient+prudent+convenient",
+     "gloss": "practical usefulness, sensible caution and shrewd judgment",
+     "parting": "Expedient, prudent and politic can all praise the same choice. Expedient emphasizes usefulness for a practical purpose, often an immediate one; it can suggest sacrificing principle, but need not. Prudent stresses sensible care about consequences and risk. Politic highlights what is shrewd or advisable in the circumstances, often in managing other people’s reactions. A tactful compromise may be all three: useful, cautious and shrewd. Expedient and politic can be especially close, and neither necessarily implies dishonesty.",
+     "test": "Is usefulness for a practical purpose foremost? Expedient. Sensible care about consequences and risk? Prudent. Emphasizing how shrewdly a choice takes other people’s likely reactions into account? Politic. Several can fit the same choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "expedient",
+       "met": true
+      },
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "politic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is usefulness for a practical purpose foremost?",
+        "answer": "Expedient"
+       },
+       {
+        "question": "Sensible care about consequences and risk?",
+        "answer": "Prudent"
+       },
+       {
+        "question": "Emphasizing how shrewdly a choice takes other people’s likely reactions into account?",
+        "answer": "Politic"
+       }
+      ],
+      "rest": "Several can fit the same choice."
+     }
+    }
+   ],
    "number": 34,
    "previous": "acce4454",
    "next": "a6447ca6",
@@ -1399,7 +2963,47 @@
     }
    ],
    "explanation": "Prodigious gives the group of stars an imposing size, which makes the drop to a kitchen utensil funny. A wain is a wagon, and the grand name “Charles’s Wain” suits someone who wants to ennoble the heavens. Myers is humorously indignant, acting as though naming those stars after a dipper were an insult to them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/colossal+prodigious+titanic",
+     "gloss": "enormous scale, an extent or degree that can inspire wonder, and immense size or power",
+     "parting": "Colossal, prodigious and titanic all emphasize exceptional size or degree. Colossal centers on enormous scale, whether in a statue, an achievement or a mistake. Prodigious often adds a sense of wonder: a prodigious memory, prodigious quantities of food. Titanic suggests immense size or power and is especially expressive with effort or struggle. A colossal, prodigious or titanic effort can be the same effort, described with a different emphasis; there is no fixed ranking among them.",
+     "test": "Mainly enormous scale? Colossal. A size, amount or degree so great that it inspires wonder? Prodigious. Emphasizing the immense power of an effort or struggle? Titanic. The words overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "colossal",
+       "met": false
+      },
+      {
+       "word": "prodigious",
+       "met": true
+      },
+      {
+       "word": "titanic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly enormous scale?",
+        "answer": "Colossal"
+       },
+       {
+        "question": "A size, amount or degree so great that it inspires wonder?",
+        "answer": "Prodigious"
+       },
+       {
+        "question": "Emphasizing the immense power of an effort or struggle?",
+        "answer": "Titanic"
+       }
+      ],
+      "rest": "The words overlap."
+     }
+    }
+   ],
    "number": 35,
    "previous": "50ecaf8f",
    "next": "f5131074",
@@ -1436,7 +3040,55 @@
     }
    ],
    "explanation": "Doctrinaire means sticking rigidly to a theory whatever the facts, and James hears that rigidity in the rationalist’s “must be.” The rationalist wants a universe in which everything fits together as tightly as the boards of a tub held by a band. Diogenes was a philosopher said to have lived in a tub. The pragmatist can accept a world in which some things are independent of the rest. James imagines him quite happy in a tub with loose boards. The gaps let in the sun.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/dogmatic+doctrinaire+rigid",
+     "gloss": "stating opinions as if no one could question them, theory-bound, unbending or forcing things to fit",
+     "parting": "Dogmatic, doctrinaire, rigid and procrustean can all describe inflexibility, though each focuses on something different: dogmatic on how someone asserts an opinion, doctrinaire on clinging to a theory, rigid on being unwilling or unable to bend and procrustean on forcing facts to fit a scheme. A dogmatic person lays down opinions as if beyond question and may be impatient with contradiction. In theology the word can be neutral, referring to doctrine itself. A doctrinaire person applies a theory whatever the circumstances. Doctrinaire can also be a noun for that person. Rigid is the plain word for thinking, rules or people that will not bend, and it can be neutral or even approving: a rigid principle. A Procrustean approach forces people or facts to fit a scheme. The word comes from a Greek myth in which guests were cut or stretched to fit a bed.",
+     "test": "Laying down opinions as settled? *Dogmatic*. A theory applied regardless of the facts? *Doctrinaire*. Simply unbending? *Rigid*. Cutting the case to fit the rule? *Procrustean*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogmatic",
+       "met": false
+      },
+      {
+       "word": "doctrinaire",
+       "met": true
+      },
+      {
+       "word": "rigid",
+       "met": false
+      },
+      {
+       "word": "procrustean",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Laying down opinions as settled?",
+        "answer": "Dogmatic"
+       },
+       {
+        "question": "A theory applied regardless of the facts?",
+        "answer": "Doctrinaire"
+       },
+       {
+        "question": "Simply unbending?",
+        "answer": "Rigid"
+       },
+       {
+        "question": "Cutting the case to fit the rule?",
+        "answer": "Procrustean"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "a6447ca6",
    "next": "422d4df4",
@@ -1473,7 +3125,55 @@
     }
    ],
    "explanation": "To placate someone is to ease their anger or hostility. With a magic wishing-cap you could have what you wanted at once, without having to win over anyone who might object. For James, wanting something is itself a reason for bringing it about. A perfectly rational world, in that sense, would grant every wish. Our water supply comes close. We turn a handle and the whole system does the rest.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/mollify+placate+appease",
+     "gloss": "softening anger or hurt, quieting hostility, pacifying someone or satisfying a need, and easing a feeling or appetite",
+     "parting": "Mollify, placate and appease can all describe calming an angry person, while assuage usually describes easing the anger itself. An apology could mollify, placate or appease someone who is angry. With assuage, people usually name the feeling the apology eases. Mollify is about softening: it suits hurt feelings as well as anger, and the relief can be partial or complete. To placate someone is to calm their anger. Words, gestures and concessions can all do that. Appease leans toward giving people what they demand, which is why it can sound like giving in; it can also satisfy a need, as in appease hunger. People usually speak of assuaging a feeling or an appetite rather than a person: assuage grief, fears or thirst.",
+     "test": "Which word pictures someone’s anger or hurt feelings softening? *Mollify*. Making someone less angry or hostile? *Mollify*, *placate* or *appease*. Calming someone, with the emphasis on meeting a demand? *Appease*. Satisfying hunger or thirst? *Appease* or *assuage*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mollify",
+       "met": false
+      },
+      {
+       "word": "placate",
+       "met": true
+      },
+      {
+       "word": "appease",
+       "met": false
+      },
+      {
+       "word": "assuage",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word pictures someone’s anger or hurt feelings softening?",
+        "answer": "Mollify"
+       },
+       {
+        "question": "Making someone less angry or hostile?",
+        "answer": "Mollify, placate or appease"
+       },
+       {
+        "question": "Calming someone, with the emphasis on meeting a demand?",
+        "answer": "Appease"
+       },
+       {
+        "question": "Satisfying hunger or thirst?",
+        "answer": "Appease or assuage"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 37,
    "previous": "f5131074",
    "next": "70778329",
@@ -1510,7 +3210,47 @@
     }
    ],
    "explanation": "Something that grows piecemeal comes into being a piece at a time. Each person in this imagined world can supply a piece by doing their best. When its maker asks whether you will join in, part of what happens to the world comes to depend on your answer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/fragmentary+piecemeal+partial",
+     "gloss": "in disconnected or incomplete pieces, done bit by bit and less than whole",
+     "parting": "All three words have to do with parts of a whole. Fragmentary draws attention to the pieces, piecemeal to how the work is done and partial to how much is there. Fragmentary describes disconnected or incomplete pieces, often what survives with the rest lost, though evidence can be fragmentary from the start: fragmentary evidence, fragmentary memories. Piecemeal is about how something is done, bit by bit, often where one plan was wanted: piecemeal reform. Partial is the plain word for incomplete, covering only part: a partial eclipse, a partial refund. A record can be called fragmentary or partial. Partial can also mean biased, favoring one side, a different sense that the sentence sorts out.",
+     "test": "Only pieces, disconnected or incomplete? *Fragmentary*. Done bit by bit, not all at once? *Piecemeal*. Simply not complete? *Partial*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fragmentary",
+       "met": false
+      },
+      {
+       "word": "piecemeal",
+       "met": true
+      },
+      {
+       "word": "partial",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Only pieces, disconnected or incomplete?",
+        "answer": "Fragmentary"
+       },
+       {
+        "question": "Done bit by bit, not all at once?",
+        "answer": "Piecemeal"
+       },
+       {
+        "question": "Simply not complete?",
+        "answer": "Partial"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 38,
    "previous": "422d4df4",
    "next": "e51634b2",
@@ -1556,7 +3296,90 @@
     }
    ],
    "explanation": "Saccharine means so sweet as to be hard to take. The promise that everything is already saved sounds that way to James. “Too idyllic” makes the promised happiness seem suspiciously perfect. He keeps the taste of sweetness in the reader’s mouth until the last question, when we reach the bitterness of losses we cannot escape.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "smell-and-taste/k/cloying+sickly+saccharine",
+     "gloss": "unpleasant excess in sweetness, richness or sentiment, nauseating sweetness, and excessive sweetness or sentiment",
+     "parting": "Cloying, sickly and saccharine can all describe an unpleasant excess, most often in sweetness. Cloying emphasizes how overwhelming something is, especially in sweetness, richness or sentiment. Something can be cloying from the first encounter. Sickly sweetness can make someone feel nauseated or disgusted. Saccharine emphasizes excessive sweetness, literal or figurative, and often criticizes sentiment that seems artificial or exaggerated. The same perfume can be cloying or sickly, and the same sentimental ending can be cloying or saccharine.",
+     "test": "Which word emphasizes how overwhelming rich food or lavish praise can become? *Cloying*. Which word emphasizes the queasy feeling a sweet smell gives you? *Sickly*. Which word likens exaggerated sentiment to too much sugar? *Saccharine*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cloying",
+       "met": false
+      },
+      {
+       "word": "sickly",
+       "met": false
+      },
+      {
+       "word": "saccharine",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes how overwhelming rich food or lavish praise can become?",
+        "answer": "Cloying"
+       },
+       {
+        "question": "Which word emphasizes the queasy feeling a sweet smell gives you?",
+        "answer": "Sickly"
+       },
+       {
+        "question": "Which word likens exaggerated sentiment to too much sugar?",
+        "answer": "Saccharine"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    },
+    {
+     "id": "calm/k/halcyon+golden+idyllic",
+     "gloss": "a happy past period recalled as peaceful, a happy or flourishing period, or an ideally peaceful or picturesque time or place",
+     "parting": "Halcyon, golden and idyllic can all describe an especially happy time, though each highlights something different. Halcyon suggests a peaceful, happy period. The familiar phrase halcyon days usually looks back fondly on such a time. Golden can describe a happy or flourishing period, as in those golden days before the war. A golden age is often a time regarded as especially successful, as in the golden age of radio. Idyllic suggests simple, peaceful charm, often associated with the countryside. It can describe a scene, a setting or a life, as in an idyllic village or an idyllic childhood.",
+     "test": "A happy, peaceful time remembered fondly? *Halcyon*, *golden* or *idyllic*. Which word especially suggests looking back on peaceful, happy days? *Halcyon*. An age remembered for the flourishing of an art or industry? *Golden*. A scene or a life of simple, picture-book peace? *Idyllic*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "halcyon",
+       "met": false
+      },
+      {
+       "word": "golden",
+       "met": false
+      },
+      {
+       "word": "idyllic",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A happy, peaceful time remembered fondly?",
+        "answer": "Halcyon, golden or idyllic"
+       },
+       {
+        "question": "Which word especially suggests looking back on peaceful, happy days?",
+        "answer": "Halcyon"
+       },
+       {
+        "question": "An age remembered for the flourishing of an art or industry?",
+        "answer": "Golden"
+       },
+       {
+        "question": "A scene or a life of simple, picture-book peace?",
+        "answer": "Idyllic"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 39,
    "previous": "70778329",
    "next": "edcaa454",
@@ -1602,7 +3425,82 @@
     }
    ],
    "explanation": "Dregs are the sediment left at the bottom of a cup. James allows that in life’s vicissitudes, its changes of fortune, a person may long to be taken home and sheltered. For James, the ideal is a goal we might reach. He sees no need to believe that it was already there at the beginning. Even then, as the cup suggests, we may have to leave some things behind forever. What we might save is worth the risk to him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/dregs+residue",
+     "gloss": "sediment or last remains, what remains regardless of its worth, or worthless waste",
+     "parting": "Dregs, residue and dross can all describe what is left behind or cast aside, though they differ in whether they judge its value. Dregs are sediment at the bottom of a liquid, or the last remains of something, often regarded as inferior; figuratively, the word often suggests what stays behind after the better part is gone. Residue is the neutral word for material remaining after a process and does not itself judge its worth, so the sediment in a bottle can be its dregs or its residue. Figuratively, dross directly dismisses something as worthless. Literally, it names the impurity that forms on molten metal.",
+     "test": "Sediment left at the bottom of a bottle? Dregs or residue. Worthless remains likened to the last of a drink? Dregs. What remains after a process, with no judgment of its worth? Residue. Waste or worthless material, with an image of impurities in metal? Dross.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dregs",
+       "met": true
+      },
+      {
+       "word": "residue",
+       "met": false
+      },
+      {
+       "word": "dross",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sediment left at the bottom of a bottle?",
+        "answer": "Dregs or residue"
+       },
+       {
+        "question": "Worthless remains likened to the last of a drink?",
+        "answer": "Dregs"
+       },
+       {
+        "question": "What remains after a process, with no judgment of its worth?",
+        "answer": "Residue"
+       },
+       {
+        "question": "Waste or worthless material, with an image of impurities in metal?",
+        "answer": "Dross"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "luck-and-fate/r/vicissitude+ups-and-downs",
+     "gloss": "a formal word for changes of fortune, often difficult ones, and an everyday phrase for a mix of good and bad experiences",
+     "parting": "Vicissitudes and ups and downs can describe the same changes of fortune in a life, career or market. Vicissitudes is formal and often draws attention to difficult turns; a single vicissitude is one change of circumstances. Ups and downs is the ordinary phrase for good and bad experiences, without implying that they balance equally.",
+     "test": "A formal word for changes of fortune, often difficult turns? *Vicissitude*. The everyday phrase for good and bad experiences taken together? *Ups and downs*. Both can describe the same experiences.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vicissitude",
+       "met": true
+      },
+      {
+       "word": "ups and downs",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for changes of fortune, often difficult turns?",
+        "answer": "Vicissitude"
+       },
+       {
+        "question": "The everyday phrase for good and bad experiences taken together?",
+        "answer": "Ups and downs"
+       }
+      ],
+      "rest": "Both can describe the same experiences."
+     }
+    }
+   ],
    "number": 40,
    "previous": "e51634b2",
    "next": "e7f18eb5",
@@ -1639,7 +3537,51 @@
     }
    ],
    "explanation": "An inkling is the faintest idea of something. The pets have no inkling of what a scene means, though they may be right there in the library taking part in it. James allows them daily evidence that some of what matters to them matters to us too. That much common ground lets him imagine higher powers whose hopes for the world we might share.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/hunch+inkling+instinct",
+     "gloss": "an intuitive guess, a slight awareness, and an unreasoned impulse or feeling",
+     "parting": "Hunch, inkling and instinct can all guide a response, though they differ in what the person senses or knows. A hunch is an intuitive guess or suspicion, not a fully worked-out conclusion. An inkling is a slight idea or awareness; it may come from a clue or something heard, though the word emphasizes limited awareness rather than how it arose. Instinct can mean a natural impulse or an intuitive feeling that guides a response without deliberate reasoning. Acting on a hunch and acting on instinct can describe the same choice.",
+     "test": "An intuitive guess or suspicion? Hunch. A slight idea or awareness? Inkling. A gut feeling that guides a choice? Hunch or instinct. An impulse to duck away from a light without stopping to think? Instinct. A hunch and an instinct may overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hunch",
+       "met": false
+      },
+      {
+       "word": "inkling",
+       "met": true
+      },
+      {
+       "word": "instinct",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An intuitive guess or suspicion?",
+        "answer": "Hunch"
+       },
+       {
+        "question": "A slight idea or awareness?",
+        "answer": "Inkling"
+       },
+       {
+        "question": "A gut feeling that guides a choice?",
+        "answer": "Hunch or instinct"
+       },
+       {
+        "question": "An impulse to duck away from a light without stopping to think?",
+        "answer": "Instinct"
+       }
+      ],
+      "rest": "A hunch and an instinct may overlap."
+     }
+    }
+   ],
    "number": 41,
    "previous": "edcaa454",
    "next": null,

@@ -8,7 +8,8 @@ export default {
     const notFound = () => new Response('Not found\n', { status: 404, headers: { 'content-type': 'text/plain; charset=utf-8' } })
     if (url.pathname.startsWith('/.well-known/')) return notFound()
     if (request.method !== 'GET' && request.method !== 'HEAD') return notFound()
-    const farm = await env.ASSETS.fetch(new Request(new URL('/', url), { headers: request.headers }))
+    // asked for afresh: what the browser says it already holds is about its own address, not this page
+    const farm = await env.ASSETS.fetch(new Request(new URL('/', url), { method: request.method }))
     if (!farm.ok) return notFound()
     const headers = new Headers(farm.headers)
     headers.set('cache-control', 'no-store')

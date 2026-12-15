@@ -48,7 +48,43 @@
     }
    ],
    "explanation": "The bad master disperses his riches, scattering them as fast as they come into his hands. Seneca gives him a king’s wealth and the wise guardian only a modest sum. Even with that head start the bad master comes off worse. By the time we reach the two fortunes, “poor in days” has already made us think of time as money.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/disperse+scatter",
+     "gloss": "breaking up or thinning out, or spreading in different directions",
+     "parting": "Disperse and scatter both mean spreading apart or making things spread apart, though one focuses on breaking up what was together and the other on spreading in various directions. A crowd can disperse slowly or in a rush. When a crowd scatters, people usually move off quickly in different directions. Disperse often emphasizes a gathered group or mass breaking up or thinning out: an audience disperses after a show, and fog disperses by noon. Scatter draws attention to things moving in different directions or ending up in different places, often irregularly.",
+     "test": "A crowd breaking up and moving off in different directions? *Disperse* or *scatter*. Fog thinning out until it is gone? *Disperse*. Sprinkling shredded coconut over icing? *Scatter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disperse",
+       "met": true
+      },
+      {
+       "word": "scatter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A crowd breaking up and moving off in different directions?",
+        "answer": "Disperse or scatter"
+       },
+       {
+        "question": "Fog thinning out until it is gone?",
+        "answer": "Disperse"
+       },
+       {
+        "question": "Sprinkling shredded coconut over icing?",
+        "answer": "Scatter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "b27dfb7f",
@@ -94,7 +130,43 @@
     }
    ],
    "explanation": "To be prostrate is to lie flat. Seneca makes us feel the weight of our vices twice over. They keep us from getting to our feet and even from lifting our eyes to see the truth. A chance to rest brings no respite, no brief relief from desire. The wind has died down, but the sea is still moving. For Seneca, even our free hours count for little if we are still too restless to choose how to spend them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "body/k/prostrate+prone",
+     "gloss": "lying stretched out or completely overcome, or lying face down",
+     "parting": "Prostrate and prone can both describe someone lying flat, but prostrate points to a body stretched out, while prone tells you which way it is facing. Prostrate means lying stretched out, often face down in worship, submission or exhaustion, but it can also mean simply lying flat. Prone means lying face down. Both words can describe the same person lying stretched out face down. Neither word by itself tells you why the person is lying that way. Prostrate with grief means completely overwhelmed and need not involve lying down. Prone to, meaning likely to, is a separate sense; lying face up is supine.",
+     "test": "Lying stretched out, often face down, or completely overcome by grief, illness or exhaustion? *Prostrate*. Lying stretched out face down? *Prone* or *prostrate*. Which word specifies that the person is face down? *Prone*. A person may lie prostrate in worship or submission, though the word alone does not tell you why they are lying down.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prostrate",
+       "met": true
+      },
+      {
+       "word": "prone",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lying stretched out, often face down, or completely overcome by grief, illness or exhaustion?",
+        "answer": "Prostrate"
+       },
+       {
+        "question": "Lying stretched out face down?",
+        "answer": "Prone or prostrate"
+       },
+       {
+        "question": "Which word specifies that the person is face down?",
+        "answer": "Prone"
+       }
+      ],
+      "rest": "A person may lie prostrate in worship or submission, though the word alone does not tell you why they are lying down."
+     }
+    }
+   ],
    "number": 2,
    "previous": "39105124",
    "next": "82c7357d",
@@ -168,7 +240,55 @@
     }
    ],
    "explanation": "To be prodigal with something is to spend it wastefully. These landowners reach for stones and heavy sticks over the smallest question of where a boundary lies. When it comes to their time, they lead the trespassers in themselves. Seneca uses the same verb, “distribute,” for the money they keep and the life they give away.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/extravagant+profligate+prodigal",
+     "gloss": "going beyond sensible limits, a more literary word for squandering resources or giving lavishly, a wasteful spender or the habits of one, and reckless waste or unrestrained living",
+     "parting": "Extravagant, prodigal, spendthrift and profligate all describe spending or giving without ordinary restraint, from exceeding a budget to reckless excess. Extravagant describes going beyond sensible or affordable limits. Prodigal is more literary and can mean either recklessly wasteful or lavishly generous; the returning prodigal recalls someone coming home after going astray. Spendthrift names a wasteful spender or describes their habits; despite its ending, it does not mean thrifty. Profligate strongly condemns reckless waste and can also describe morally unrestrained living. Spending one’s savings on luxuries could be called extravagant, prodigal or profligate, and spendthrift could describe the person or their habits. These words are not fixed degrees of severity.",
+     "test": "A price or claim that goes beyond sensible limits? Extravagant. A literary word for wastefulness or lavish generosity? Prodigal. A noun for someone who squanders money? Prodigal or spendthrift. Morally unrestrained living? Profligate. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extravagant",
+       "met": false
+      },
+      {
+       "word": "prodigal",
+       "met": true
+      },
+      {
+       "word": "spendthrift",
+       "met": false
+      },
+      {
+       "word": "profligate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A price or claim that goes beyond sensible limits?",
+        "answer": "Extravagant"
+       },
+       {
+        "question": "A literary word for wastefulness or lavish generosity?",
+        "answer": "Prodigal"
+       },
+       {
+        "question": "A noun for someone who squanders money?",
+        "answer": "Prodigal or spendthrift"
+       },
+       {
+        "question": "Morally unrestrained living?",
+        "answer": "Profligate"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 4,
    "previous": "82c7357d",
    "next": "2bdd1be3",
@@ -223,7 +343,121 @@
     }
    ],
    "explanation": "Seneca picks an elder, an old man in his hundredth year or older, and tells him that even now his death will be premature. How can death come too soon at that age? Each question takes a little more off the total. How often did he have a day to himself and spend it as he intended? How often could he say that his spirit did not quail, or shrink back in fear? By the time Seneca asks how little of himself the man has left, we can see how few of those hundred years he can count as his own.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/premature+early+hasty",
+     "gloss": "too soon, before the usual time or near the beginning, or hurried",
+     "parting": "Premature, early and hasty all have to do with timing or speed, though they measure different things. Premature means before the usual or proper time, often too soon for the circumstances. Early means before the usual time or near the beginning of a period, and it need not imply a mistake. Hasty describes hurried action, often with too little thought. The words can overlap: a decision can be both premature and hasty, yet a hurried decision may also come late.",
+     "test": "Too soon for the circumstances? Premature. Before the usual time or near the beginning of a period? Early. Hurried, often without enough thought? Hasty. More than one may describe the same action.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premature",
+       "met": true
+      },
+      {
+       "word": "early",
+       "met": false
+      },
+      {
+       "word": "hasty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too soon for the circumstances?",
+        "answer": "Premature"
+       },
+       {
+        "question": "Before the usual time or near the beginning of a period?",
+        "answer": "Early"
+       },
+       {
+        "question": "Hurried, often without enough thought?",
+        "answer": "Hasty"
+       }
+      ],
+      "rest": "More than one may describe the same action."
+     }
+    },
+    {
+     "id": "fear/k/quail+flinch+shrink",
+     "gloss": "losing courage in fear, recoiling suddenly or hesitating to face something difficult, and pulling back physically or feeling reluctant to face something",
+     "parting": "You can use quail, flinch or shrink to describe drawing back from something frightening or unpleasant. Quail emphasizes fear or failing courage. Flinch can mean a quick bodily reaction, while flinch from can also mean to hesitate or pull back from a difficult action. Shrink can describe bodily recoil or reluctance, as in shrink from a task. The figurative uses overlap.",
+     "test": "Losing courage in the face of something frightening? Quail. Making a quick, instinctive movement at a sudden touch? Flinch. Moving back or away in fear or disgust? Shrink. Flinch often suggests a quick reaction, while shrink is broader. Both flinch from and shrink from can describe reluctance to face a task.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "quail",
+       "met": true
+      },
+      {
+       "word": "flinch",
+       "met": false
+      },
+      {
+       "word": "shrink",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Losing courage in the face of something frightening?",
+        "answer": "Quail"
+       },
+       {
+        "question": "Making a quick, instinctive movement at a sudden touch?",
+        "answer": "Flinch"
+       },
+       {
+        "question": "Moving back or away in fear or disgust?",
+        "answer": "Shrink"
+       }
+      ],
+      "rest": "Flinch often suggests a quick reaction, while shrink is broader. Both flinch from and shrink from can describe reluctance to face a task."
+     }
+    },
+    {
+     "id": "youth-and-age/c/elder+older",
+     "gloss": "greater age or senior standing within a group, or greater age more generally",
+     "parting": "Elder and older can both compare people’s ages: an elder sister and an older sister can be the same person. Elder is chiefly used before a noun in family or group comparisons, or in the elder of the two. As a noun, it can also name a person of advanced age or someone older than another person, or a senior figure or officeholder in a community. Older is broader: it works for things and people, can follow a verb and is the usual choice before than in everyday English today.",
+     "test": "Naming a senior figure in a community? Elder. Before a family noun such as sister, to say who has lived longer? Elder or older. Comparing ages with than, or describing a thing’s age? Older.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elder",
+       "met": true
+      },
+      {
+       "word": "older",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Naming a senior figure in a community?",
+        "answer": "Elder"
+       },
+       {
+        "question": "Before a family noun such as sister, to say who has lived longer?",
+        "answer": "Elder or older"
+       },
+       {
+        "question": "Comparing ages with than, or describing a thing’s age?",
+        "answer": "Older"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 5,
    "previous": "ab773d42",
    "next": "6b296d04",
@@ -260,7 +494,55 @@
     }
    ],
    "explanation": "Human frailty is the weakness that makes our hold on life uncertain. Seneca begins at a safe distance with what “people” do, then turns to “you.” He gives us everything to fear and everything to desire, as though we knew perfectly well that we could die and counted on living forever.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/weakness+frailty+vulnerability",
+     "gloss": "a lack of strength or a particular fault or fondness, bodily delicacy or weakness of character, exposure to harm, and a small failing",
+     "parting": "Weakness, frailty, vulnerability and foible can all describe ways someone might be at a disadvantage. Weakness is a lack of strength, a fault or a fondness: a weakness for sweets. Frailty is physical feebleness and delicacy, or a failing of character, especially susceptibility to temptation. Vulnerability is openness to harm or attack. A foible is a minor personal flaw or quirk, often treated with amusement or indulgence. A tendency to give in can count as a weakness or frailty, and someone who sees it as minor might call it a foible. That same tendency may also make a person easier to manipulate.",
+     "test": "A fondness you find hard to resist? *Weakness*. A failing of character, such as giving in to temptation? *Weakness* or *frailty*. Openness to harm or attack? *Vulnerability*. A minor personal flaw or quirk? *Foible*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weakness",
+       "met": false
+      },
+      {
+       "word": "frailty",
+       "met": true
+      },
+      {
+       "word": "vulnerability",
+       "met": false
+      },
+      {
+       "word": "foible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A fondness you find hard to resist?",
+        "answer": "Weakness"
+       },
+       {
+        "question": "A failing of character, such as giving in to temptation?",
+        "answer": "Weakness or frailty"
+       },
+       {
+        "question": "Openness to harm or attack?",
+        "answer": "Vulnerability"
+       },
+       {
+        "question": "A minor personal flaw or quirk?",
+        "answer": "Foible"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "2bdd1be3",
    "next": "91964e3b",
@@ -306,7 +588,78 @@
     }
    ],
    "explanation": "A consolation is something that comforts us in trouble. Augustus prays for exemption from the burdens of empire, for a day when he will be free of them. Even while he works, he gets some pleasure from imagining that day. That is how a consolation can be both “sweet” and “unreal.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/solace+consolation+comfort",
+     "gloss": "a more formal word for relief in sorrow or distress, relief after a loss or disappointment, or broad everyday relief",
+     "parting": "Solace, consolation and comfort all ease sorrow or distress, and a widow might find any of them in her garden, though they vary in how broad the relief is and where it comes from. Comfort is the broad, everyday word for relief from distress, whether someone gives it or you find it for yourself, and it also covers physical ease. Consolation often follows a particular loss or disappointment. People often acknowledge that it offers only partial relief: some consolation, small consolation. Solace is the more formal word for relief in sorrow or distress, often found in something: solace in music, in work, in a garden. It often eases sorrow even while the cause remains.",
+     "test": "A more formal word for relief in sorrow or distress? *Solace*. Relief after loss or disappointment? *Solace*, *consolation* or *comfort*. Everyday relief from distress or bodily discomfort? *Comfort*. A small consolation can be something that partly makes up for a disappointment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "solace",
+       "met": false
+      },
+      {
+       "word": "consolation",
+       "met": true
+      },
+      {
+       "word": "comfort",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for relief in sorrow or distress?",
+        "answer": "Solace"
+       },
+       {
+        "question": "Relief after loss or disappointment?",
+        "answer": "Solace, consolation or comfort"
+       },
+       {
+        "question": "Everyday relief from distress or bodily discomfort?",
+        "answer": "Comfort"
+       }
+      ],
+      "rest": "A small consolation can be something that partly makes up for a disappointment."
+     }
+    },
+    {
+     "id": "freedom-and-constraint/k/exempt+immune",
+     "gloss": "free of something: an exception to it or protected against it",
+     "parting": "Exempt and immune both describe being free of something, though exempt emphasizes an exception and immune emphasizes protection or lack of susceptibility. Exempt means being free from a requirement, liability or effect that otherwise applies: exempt from tax, exempt from blame. Immune means being protected or not susceptible: immune to infection, immune to charm, immune from prosecution. Someone may be exempt or immune from a liability. “Immune to” often means something has no effect, while “immune from” often emphasizes protection, which can be legal or take other forms.",
+     "test": "Emphasizing the exception to a requirement, liability or effect that ordinarily applies? Exempt. Emphasizing protection or lack of susceptibility? Immune. Someone may be exempt or immune from a liability, and the words need not describe different outcomes. Exempt takes from; immune commonly takes to or from according to the sense.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "exempt",
+       "met": true
+      },
+      {
+       "word": "immune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the exception to a requirement, liability or effect that ordinarily applies?",
+        "answer": "Exempt"
+       },
+       {
+        "question": "Emphasizing protection or lack of susceptibility?",
+        "answer": "Immune"
+       }
+      ],
+      "rest": "Someone may be exempt or immune from a liability, and the words need not describe different outcomes. Exempt takes from; immune commonly takes to or from according to the sense."
+     }
+    }
+   ],
    "number": 7,
    "previous": "6b296d04",
    "next": "a4f7f8c9",
@@ -343,7 +696,47 @@
     }
    ],
    "explanation": "Something precocious appears unusually early in a child’s life. Drusus is still wearing the praetexta, the bordered toga of a Roman boy, and he can already sway a verdict. The boy sounds brave until Seneca calls him a “firebrand,” someone who stirs up trouble. Drusus complains that he never had a holiday, but Seneca thinks his own ambition kept him busy from childhood.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/precocious+mature+advanced",
+     "gloss": "developing early, being fully developed or being far along",
+     "parting": "Precocious, mature and advanced can all describe the same ability. They draw attention to how early it developed, how fully it has developed or how far along it is. Precocious means developing earlier than usual for one’s age. Mature means fully developed, physically or in qualities such as judgment. Advanced means far along in development, knowledge or age; it need not compare someone with others of the same age. A child may be precocious and advanced in reading without mature judgment.",
+     "test": "Developed unusually early for one’s age? Precocious. Fully developed, whether physically or in a quality such as judgment? Mature. Far along in development, knowledge or age? Advanced. More than one can apply.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precocious",
+       "met": true
+      },
+      {
+       "word": "mature",
+       "met": false
+      },
+      {
+       "word": "advanced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Developed unusually early for one’s age?",
+        "answer": "Precocious"
+       },
+       {
+        "question": "Fully developed, whether physically or in a quality such as judgment?",
+        "answer": "Mature"
+       },
+       {
+        "question": "Far along in development, knowledge or age?",
+        "answer": "Advanced"
+       }
+      ],
+      "rest": "More than one can apply."
+     }
+    }
+   ],
    "number": 8,
    "previous": "91964e3b",
    "next": "02f3a366",
@@ -389,7 +782,59 @@
     }
    ],
    "explanation": "Adversity is hardship, the opposite of the prosperity Cicero enjoyed when things went well. Seneca gives him a fault for each condition. In good times he could never keep quiet about his year as consul. When he was banished, or sent into exile, Seneca imagines him cursing the very office he kept praising. Then comes a small kindness to Cicero. The praise was deserved.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/ostracize+banish+exile",
+     "gloss": "social shunning, forced departure from a place, forced departure or life away from home, and exclusion from a group or occupation",
+     "parting": "Ostracize, banish, exile and blackball all describe ways of keeping someone out of a group or a place, or making them leave. To ostracize is to exclude someone socially, by shunning them or refusing to include or deal with them. To blackball is to vote against admitting someone to a club or group; more broadly, it can mean barring someone from a circle or occupation, and it can describe the same exclusion as ostracize. To banish is to send or drive someone away from a place, often by an order. To exile is to send someone away from their country or home, so a ruler may banish or exile the same person. Exile also names the condition of living away from home, whether forced or chosen, and a person living that way.",
+     "test": "Shun someone by pointedly refusing their company? *Ostracize*. Vote against admitting someone to a club? *Blackball*. Bar someone from a social circle by getting others to shun them? *Ostracize* or *blackball*. Order someone out of a room? *Banish*. Force someone to leave their country? *Banish* or *exile*. Someone can also choose to live in exile.",
+     "overlap": "Banish and exile can both describe sending someone away from their homeland. Ostracize and blackball can both describe social exclusion, while blackball also has the specific membership-vote sense.",
+     "words": [
+      {
+       "word": "ostracize",
+       "met": false
+      },
+      {
+       "word": "banish",
+       "met": true
+      },
+      {
+       "word": "exile",
+       "met": false
+      },
+      {
+       "word": "blackball",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Shun someone by pointedly refusing their company?",
+        "answer": "Ostracize"
+       },
+       {
+        "question": "Vote against admitting someone to a club?",
+        "answer": "Blackball"
+       },
+       {
+        "question": "Bar someone from a social circle by getting others to shun them?",
+        "answer": "Ostracize or blackball"
+       },
+       {
+        "question": "Order someone out of a room?",
+        "answer": "Banish"
+       },
+       {
+        "question": "Force someone to leave their country?",
+        "answer": "Banish or exile"
+       }
+      ],
+      "rest": "Someone can also choose to live in exile."
+     }
+    }
+   ],
    "number": 9,
    "previous": "a4f7f8c9",
    "next": "43f8c295",
@@ -426,7 +871,47 @@
     }
    ],
    "explanation": "People who “profess to teach” an art openly claim they can teach it. Seneca grants that even boys can master some arts well enough to pass them on. Learning how to spend our days and how to face death takes a lifetime. When our minds are always on the next task, when do we get to practice either lesson?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/profess+claim+purport",
+     "gloss": "declaring a belief, feeling or quality, making an assertion, or claiming or appearing to be or do something",
+     "parting": "Profess, claim and purport can all report what someone presents as true while leaving open whether it is true. Claim is the general word for reporting an assertion. Profess often describes someone declaring a belief, expressing a feeling or saying they have a quality, while purport is a formal word for how people or things present themselves or what they appear to be. Profess to be an expert, claim to be an expert and purport to be an expert can describe the same assertion: profess brings out the declaration, while purport can make the reporter’s distance from it more noticeable. People and documents can both claim or purport.",
+     "test": "Is the emphasis on openly declaring a belief, feeling or quality as your own? Profess. An assertion in general? Claim. A formal verb for presenting oneself as something or appearing to be something? Purport. When someone says they have a particular skill or identity, more than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "profess",
+       "met": true
+      },
+      {
+       "word": "claim",
+       "met": false
+      },
+      {
+       "word": "purport",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on openly declaring a belief, feeling or quality as your own?",
+        "answer": "Profess"
+       },
+       {
+        "question": "An assertion in general?",
+        "answer": "Claim"
+       },
+       {
+        "question": "A formal verb for presenting oneself as something or appearing to be something?",
+        "answer": "Purport"
+       }
+      ],
+      "rest": "When someone says they have a particular skill or identity, more than one may fit."
+     }
+    }
+   ],
    "number": 10,
    "previous": "02f3a366",
    "next": "d90213fb",
@@ -463,7 +948,39 @@
     }
    ],
    "explanation": "A yearning is a desire so strong that it hurts. Seneca makes it a kind of suffering even when all we want is for tomorrow to come. He pairs that ache with weariness. The more tired we are of today, the faster we wish it away. The man who spends each day as he chooses has enjoyed life “even to satiety,” until he has had his fill. He can welcome another day without needing it to make his life complete.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/yearning+longing",
+     "gloss": "aching desire, and a broader word for a strong wish, often for someone or something out of reach",
+     "parting": "Both words name a strong desire, often for someone or something absent or out of reach. Yearning often emphasizes both the ache of desire and its emotional pull. Longing is broader and can be quieter or equally intense. Neither word says that the desire will be fulfilled.",
+     "test": "Which word often brings out the ache of a strong desire? *Yearning*. A strong wish, quiet or intense, often for someone or something out of reach? *Longing* or *yearning*. Both can name the same feeling, and yearning does not guarantee greater intensity.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "yearning",
+       "met": true
+      },
+      {
+       "word": "longing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word often brings out the ache of a strong desire?",
+        "answer": "Yearning"
+       },
+       {
+        "question": "A strong wish, quiet or intense, often for someone or something out of reach?",
+        "answer": "Longing or yearning"
+       }
+      ],
+      "rest": "Both can name the same feeling, and yearning does not guarantee greater intensity."
+     }
+    }
+   ],
    "number": 11,
    "previous": "43f8c295",
    "next": "6f3e0967",
@@ -537,7 +1054,47 @@
     }
    ],
    "explanation": "To husband a supply is to manage it carefully so it lasts. Seneca imagines letting us see just how many years we have left. We think the hardest news would be that we have very few. Yet even a small supply is easy to divide once we know its size. Our own time needs the most careful husbandry because we never know when it will run out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "money/k/husbandry+thrift+economy",
+     "gloss": "carefully managing a supply, avoiding waste and using resources sparingly",
+     "parting": "Husbandry, thrift and economy all concern careful use of resources. Husbandry is the most formal: it suggests managing and conserving a supply, such as money, energy or breath. Thrift emphasizes avoiding waste and unnecessary spending. Economy also means careful or sparing use and extends readily beyond money, as in economy of words. Thrift and economy can describe the same restraint; the plural economies names particular savings.",
+     "test": "Managing and conserving a supply, in formal language? *Husbandry*. Avoiding waste or unnecessary spending foremost? *Thrift* or *economy*. Sparing use of words? *Economy*. The plural economies means particular savings.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "husbandry",
+       "met": true
+      },
+      {
+       "word": "thrift",
+       "met": false
+      },
+      {
+       "word": "economy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Managing and conserving a supply, in formal language?",
+        "answer": "Husbandry"
+       },
+       {
+        "question": "Avoiding waste or unnecessary spending foremost?",
+        "answer": "Thrift or economy"
+       },
+       {
+        "question": "Sparing use of words?",
+        "answer": "Economy"
+       }
+      ],
+      "rest": "The plural economies means particular savings."
+     }
+    }
+   ],
    "number": 13,
    "previous": "6f3e0967",
    "next": "0536aa35",
@@ -574,7 +1131,43 @@
     }
    ],
    "explanation": "To efface something is to erase the trace it leaves. Life cannot rub out what it has already written, and it keeps going so quietly that we get no warning of its speed. A king cannot make it wait. Yet when death arrives, even the busiest man must drop everything and attend to him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "beginnings-and-endings/k/efface+erase+wipe-out",
+     "gloss": "erasing a trace, removing a mark or record, and eliminating completely",
+     "parting": "Efface, erase and wipe out all describe making something disappear, though they differ in formality and scale. Erase is the usual word for removing a mark or record, as with an eraser or delete key, and it extends to memories and other traces. Wipe out emphasizes complete destruction or loss. A village can be wiped out, as can someone’s savings. Either loss can be sudden or gradual. Efface is more formal and often concerns a mark, memory or trace that is rubbed out, obscured or worn away. It can describe deliberate removal or the effects of time, and to efface oneself is to avoid drawing attention to oneself.",
+     "test": "Removing a mark or trace? Erase or efface. Emphasizing complete elimination? Wipe out. Efface is the more formal of the first two, and all three can figuratively describe a memory disappearing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "efface",
+       "met": true
+      },
+      {
+       "word": "erase",
+       "met": false
+      },
+      {
+       "word": "wipe out",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Removing a mark or trace?",
+        "answer": "Erase or efface"
+       },
+       {
+        "question": "Emphasizing complete elimination?",
+        "answer": "Wipe out"
+       }
+      ],
+      "rest": "Efface is the more formal of the first two, and all three can figuratively describe a memory disappearing."
+     }
+    }
+   ],
    "number": 14,
    "previous": "1b9a1f14",
    "next": "a46902ca",
@@ -611,7 +1204,47 @@
     }
    ],
    "explanation": "To live laboriously is to put great effort into living. The first few words make that effort sound like a good investment. Then Seneca names the price of getting ready for life, which is life itself. By the end he has brought the loss down to a size we can recognize. Waiting for tomorrow costs us today.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/laborious+painstaking+plodding",
+     "gloss": "requiring or showing a lot of effort, taking great care or making slow progress",
+     "parting": "Laborious, painstaking and plodding can all describe the same work from different angles. A laborious task takes considerable effort, often sustained. Laborious speech or writing can sound awkward because the effort shows. Painstaking emphasizes great care and thoroughness, though the work does not have to be slow. Plodding points to slow, steady progress and often suggests it lacks imagination or excitement. Careful work may also be laborious or plodding, but none of these words guarantees the others.",
+     "test": "Requiring much effort, or showing effort and lacking fluency? *Laborious*. Taking great care over details? *Painstaking*. Making slow, steady and perhaps uninspired progress? *Plodding*. The same work can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laborious",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      },
+      {
+       "word": "plodding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Requiring much effort, or showing effort and lacking fluency?",
+        "answer": "Laborious"
+       },
+       {
+        "question": "Taking great care over details?",
+        "answer": "Painstaking"
+       },
+       {
+        "question": "Making slow, steady and perhaps uninspired progress?",
+        "answer": "Plodding"
+       }
+      ],
+      "rest": "The same work can fit more than one."
+     }
+    }
+   ],
    "number": 15,
    "previous": "0536aa35",
    "next": "4ad8442c",
@@ -648,7 +1281,47 @@
     }
    ],
    "explanation": "A tranquil mind is quiet enough to let a memory stay awhile. Seneca gives it a remarkable freedom. Today comes only an hour at a time, but any day in the past will come when called. The busy mind is like an animal held in a wooden yoke across its neck. It cannot even turn its head to look back.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/tranquil+peaceful+still",
+     "gloss": "calm and restful, undisturbed or free from conflict, and motionless or quiet",
+     "parting": "Tranquil, peaceful and still can all suggest quiet. Tranquil and peaceful can both suggest undisturbed calm, while peaceful can also suggest freedom from conflict and still points to the absence of movement or sound. Tranquil and peaceful often describe the same scene: a tranquil or peaceful garden. Tranquil describes calm that nothing disturbs, and it suits places and moods alike: a tranquil lake, a tranquil evening. Peaceful means free from conflict, noise or worry. A peaceful death suggests a quiet end. Of these three words, only peaceful can specifically mean nonviolent, as in a peaceful protest. Still primarily describes a physical lack of movement or sound, as when someone stands still or a house is still. Its use for a mood grows out of that physical meaning.",
+     "test": "A quiet place or mood that nothing disturbs? *Tranquil* or *peaceful*. A protest held without violence? *Peaceful*. Without movement or sound? *Still*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tranquil",
+       "met": true
+      },
+      {
+       "word": "peaceful",
+       "met": false
+      },
+      {
+       "word": "still",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A quiet place or mood that nothing disturbs?",
+        "answer": "Tranquil or peaceful"
+       },
+       {
+        "question": "A protest held without violence?",
+        "answer": "Peaceful"
+       },
+       {
+        "question": "Without movement or sound?",
+        "answer": "Still"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 16,
    "previous": "a46902ca",
    "next": "61588c79",
@@ -722,7 +1395,47 @@
     }
    ],
    "explanation": "To brook a delay is to put up with it. Seneca gives the present the impatience of someone who refuses to wait, then points to the stars, the “host of heaven,” forever moving on their way. The busy man has only the present to call his own. Try to attend to everything at once and even that slips away.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/abide+tolerate+stand",
+     "gloss": "allowing or enduring something, an everyday word for putting up with it, and a formal word usually used to say what someone refuses to put up with",
+     "parting": "Tolerate, stand and brook can all mean to put up with something. Tolerate covers both enduring what you dislike and allowing it to happen. Stand is more conversational in this sense, especially with can or cannot: able to stand the noise, unable to stand criticism. Brook is formal and usually negative: brook no interference, will not brook delay. Such a refusal often sounds forceful, but the word does not require an official position or a command. All three verbs can describe the same limit on what someone will put up with.",
+     "test": "Which verbs fit “She would … no interference”? Tolerate, stand or brook. Putting up with something in conversational language? Stand. A formal word usually used to say what someone refuses to put up with? Brook. The difference is often formality and phrasing, not who has authority.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tolerate",
+       "met": false
+      },
+      {
+       "word": "stand",
+       "met": false
+      },
+      {
+       "word": "brook",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verbs fit “She would … no interference”?",
+        "answer": "Tolerate, stand or brook"
+       },
+       {
+        "question": "Putting up with something in conversational language?",
+        "answer": "Stand"
+       },
+       {
+        "question": "A formal word usually used to say what someone refuses to put up with?",
+        "answer": "Brook"
+       }
+      ],
+      "rest": "The difference is often formality and phrasing, not who has authority."
+     }
+    }
+   ],
    "number": 18,
    "previous": "61588c79",
    "next": "2dc1ecea",
@@ -759,7 +1472,55 @@
     }
    ],
    "explanation": "The old men are mortal, certain to die. Seneca lets them imagine that if they can make themselves believe a lie about their age, they might fool Fate too. It takes only a little bodily weakness to undo all that work. For Seneca, their desperate wish for more years shows how little of their long lives they have had to themselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dead-and-deadly/k/mortal+fatal+lethal+deadly",
+     "gloss": "causing or threatening death, bringing death or ruin, having killing power, or able to kill or used to mean “extremely”",
+     "parting": "Mortal, fatal, lethal and deadly all describe things that cause or threaten death, though they differ in how they are used and what else they can mean. A mortal wound and a fatal wound both cause death; a merely serious wound need not be either. Mortal danger threatens life, and a mortal enemy is unrelentingly hostile. Fatal also describes a disastrous result, as in a fatal mistake. Lethal and deadly both describe killing power, as in a lethal weapon or deadly poison. Lethal often sounds more technical. Deadly can also mean extremely, as in deadly serious or deadly dull. These are differences of meaning and use, not a ranking of severity.",
+     "test": "A death-causing wound? *Mortal* or *fatal*. A mistake that brings ruin? *Fatal*. Capable of killing? *Lethal* or *deadly*. A word that can mean extremely before adjectives such as serious or dull? *Deadly*. Both mortal and fatal fit a death-causing wound, and both lethal and deadly describe killing power.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mortal",
+       "met": true
+      },
+      {
+       "word": "fatal",
+       "met": false
+      },
+      {
+       "word": "lethal",
+       "met": false
+      },
+      {
+       "word": "deadly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A death-causing wound?",
+        "answer": "Mortal or fatal"
+       },
+       {
+        "question": "A mistake that brings ruin?",
+        "answer": "Fatal"
+       },
+       {
+        "question": "Capable of killing?",
+        "answer": "Lethal or deadly"
+       },
+       {
+        "question": "A word that can mean extremely before adjectives such as serious or dull?",
+        "answer": "Deadly"
+       }
+      ],
+      "rest": "Both mortal and fatal fit a death-causing wound, and both lethal and deadly describe killing power."
+     }
+    }
+   ],
    "number": 19,
    "previous": "86356703",
    "next": "9f03b467",
@@ -796,7 +1557,47 @@
     }
    ],
    "explanation": "Idle means free of work. These men have made hours of work of sitting in a chair. They hold councils over individual hairs, as if they had affairs of state to settle. Seneca jokes that they would sooner see their government fall than have a single hair out of place.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/lazy+idle+indolent",
+     "gloss": "unwilling to make an effort, not working or not busy, or fond of ease",
+     "parting": "Lazy, idle and indolent can all describe someone doing little. Lazy and indolent can both describe being unwilling to make an effort; indolent is the more formal or literary word. Neither is restricted to a permanent trait, and both can describe relaxed inactivity without strong criticism. Idle means not working or not busy, though it can also mean unwilling to work. An idle worker may have no work available; calling the worker lazy or indolent instead suggests reluctance to make an effort.",
+     "test": "Unwilling to work or make an effort? Lazy, idle or indolent. Simply not working or not busy? Idle. Reluctant to make an effort, in a more formal or literary word? Indolent. Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lazy",
+       "met": false
+      },
+      {
+       "word": "idle",
+       "met": true
+      },
+      {
+       "word": "indolent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unwilling to work or make an effort?",
+        "answer": "Lazy, idle or indolent"
+       },
+       {
+        "question": "Simply not working or not busy?",
+        "answer": "Idle"
+       },
+       {
+        "question": "Reluctant to make an effort, in a more formal or literary word?",
+        "answer": "Indolent"
+       }
+      ],
+      "rest": "Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort."
+     }
+    }
+   ],
    "number": 20,
    "previous": "2dc1ecea",
    "next": "f00e4066",
@@ -842,7 +1643,82 @@
     }
    ],
    "explanation": "A burlesque makes fun of something by exaggerating it. A playwright might think he had gone too far in making a man ask whether he was sitting down. Seneca has heard the question himself. He even gives his age credit for being inventive. Its one talent is thinking up new vices faster than the playwrights can put them onstage.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/mock-heroic+burlesque+parody",
+     "gloss": "comic imitation through exaggeration or mismatch, or a comic or poor imitation of a recognizable model",
+     "parting": "Burlesque and parody overlap in comic imitation: burlesque emphasizes exaggeration or mismatch, parody a recognizable likeness. Burlesque can treat the grand as trivial or the trivial as grand. Parody imitates a work, writer, style or genre closely enough to be recognized, often with comic distortion. Parody also names a poor or distorted imitation without deliberate humor, as in a parody of an angel. One comic work can be both burlesque and parody.",
+     "test": "Which word emphasizes the comic mismatch when a grand style is used for a trivial subject? *Burlesque*. A recognizable style imitated with comic exaggeration? *Burlesque* or *parody*. An imitation that falls far short of its model? *Parody*. A work can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "burlesque",
+       "met": true
+      },
+      {
+       "word": "parody",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes the comic mismatch when a grand style is used for a trivial subject?",
+        "answer": "Burlesque"
+       },
+       {
+        "question": "A recognizable style imitated with comic exaggeration?",
+        "answer": "Burlesque or parody"
+       },
+       {
+        "question": "An imitation that falls far short of its model?",
+        "answer": "Parody"
+       }
+      ],
+      "rest": "A work can be both."
+     }
+    },
+    {
+     "id": "knowledge-and-learning/k/imaginative+inventive+fanciful",
+     "gloss": "forming new ideas or mental pictures, devising new things and dreaming things up freely",
+     "parting": "Imaginative, inventive and fanciful all describe creativity of mind, though each highlights a different quality. Imaginative means having or showing imagination. Inventive emphasizes devising new things, methods or ideas. Fanciful suggests something freely dreamed up, often playfully, sometimes with a suggestion that it is unrealistic. The same design can be imaginative, inventive and fanciful: rich in vision, novel in how it works and playfully unusual. Inventive need not mean practical, and fanciful need not mean elaborate. Calling an explanation fanciful often questions its basis in fact, while calling a design fanciful can admire its playful freedom.",
+     "test": "Picturing possibilities vividly in the mind? *Imaginative*. Showing creativity in devising something new? *Imaginative* or *inventive*. Emphasizing how far an idea strays from reality or how playfully ornate a design is? *Fanciful*. More than one can describe the same work.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "imaginative",
+       "met": false
+      },
+      {
+       "word": "inventive",
+       "met": true
+      },
+      {
+       "word": "fanciful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Picturing possibilities vividly in the mind?",
+        "answer": "Imaginative"
+       },
+       {
+        "question": "Showing creativity in devising something new?",
+        "answer": "Imaginative or inventive"
+       },
+       {
+        "question": "Emphasizing how far an idea strays from reality or how playfully ornate a design is?",
+        "answer": "Fanciful"
+       }
+      ],
+      "rest": "More than one can describe the same work."
+     }
+    }
+   ],
    "number": 21,
    "previous": "9f03b467",
    "next": "4479f351",
@@ -888,7 +1764,86 @@
     }
    ],
    "explanation": "A futile effort can come to nothing even when the people making it work very hard. That is the sting in “laborious triflers.” Seneca even grants the scholars their answers. Suppose you do find out how many rowers Ulysses had. Keep the news to yourself and it gives you no pleasure. Tell other people and all they learn is how tiresome you are.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/futile+pointless",
+     "gloss": "producing no useful result, having no worthwhile purpose or failing to achieve its aim",
+     "parting": "Futile, pointless and abortive can all describe the same unsuccessful attempt. The choice depends on what the speaker wants to say about it. Futile focuses on producing no useful result. Pointless questions whether an action has any use or purpose worth pursuing; it can apply because success is impossible or because success would have little value. Abortive describes an attempt that fails to achieve its intended result, often stopping short. A futile attempt may have a worthwhile aim, and an abortive attempt may have been carefully planned.",
+     "test": "An effort seems useless because it cannot achieve anything? Futile or pointless. An attempt that would serve no worthwhile purpose even if it succeeded? Pointless. An attempt that failed to achieve its intended result? Abortive. The same attempt may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "futile",
+       "met": true
+      },
+      {
+       "word": "pointless",
+       "met": false
+      },
+      {
+       "word": "abortive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An effort seems useless because it cannot achieve anything?",
+        "answer": "Futile or pointless"
+       },
+       {
+        "question": "An attempt that would serve no worthwhile purpose even if it succeeded?",
+        "answer": "Pointless"
+       },
+       {
+        "question": "An attempt that failed to achieve its intended result?",
+        "answer": "Abortive"
+       }
+      ],
+      "rest": "The same attempt may fit more than one."
+     }
+    },
+    {
+     "id": "difficulty-and-ease/k/laborious+painstaking+plodding",
+     "gloss": "requiring or showing a lot of effort, taking great care or making slow progress",
+     "parting": "Laborious, painstaking and plodding can all describe the same work from different angles. A laborious task takes considerable effort, often sustained. Laborious speech or writing can sound awkward because the effort shows. Painstaking emphasizes great care and thoroughness, though the work does not have to be slow. Plodding points to slow, steady progress and often suggests it lacks imagination or excitement. Careful work may also be laborious or plodding, but none of these words guarantees the others.",
+     "test": "Requiring much effort, or showing effort and lacking fluency? *Laborious*. Taking great care over details? *Painstaking*. Making slow, steady and perhaps uninspired progress? *Plodding*. The same work can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laborious",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      },
+      {
+       "word": "plodding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Requiring much effort, or showing effort and lacking fluency?",
+        "answer": "Laborious"
+       },
+       {
+        "question": "Taking great care over details?",
+        "answer": "Painstaking"
+       },
+       {
+        "question": "Making slow, steady and perhaps uninspired progress?",
+        "answer": "Plodding"
+       }
+      ],
+      "rest": "The same work can fit more than one."
+     }
+    }
+   ],
    "number": 22,
    "previous": "f00e4066",
    "next": "6f0e9a4a",
@@ -925,7 +1880,43 @@
     }
    ],
    "explanation": "What we have to summon up, or find within ourselves, is the strength to step beyond the limits of one lifetime. Earlier thinkers spent their lives working out ideas that we can now explore for ourselves. Each time we question an idea of Socrates as if we were arguing with him, we make some of his time our own. We can “disport ourselves,” or enjoy ourselves, in any age we like, even joining the Cynics as they “out-herod” everyone else by behaving more outrageously than anyone else would dare.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/muster+summon",
+     "gloss": "gathering what is at hand, or calling something forth",
+     "parting": "Muster and summon can both describe bringing courage, strength or another inner resource into use. Muster suggests gathering what is available; summon suggests calling it forth. Muster also applies to gathering people, votes or support, while summon can mean calling someone to appear or calling an image to mind.",
+     "test": "Gathering up what courage or support is at hand? *Muster*. Drawing on courage or strength? *Muster* or *summon*. Bringing a memory to mind or calling someone to appear? *Summon*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "muster",
+       "met": false
+      },
+      {
+       "word": "summon",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Gathering up what courage or support is at hand?",
+        "answer": "Muster"
+       },
+       {
+        "question": "Drawing on courage or strength?",
+        "answer": "Muster or summon"
+       },
+       {
+        "question": "Bringing a memory to mind or calling someone to appear?",
+        "answer": "Summon"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "4479f351",
    "next": "10e79cf8",
@@ -971,7 +1962,86 @@
     }
    ],
    "explanation": "To hawk goods is to go about offering them for sale. These callers take their greetings from door to door as if they had something to sell. Their greetings are “interested” because they hope to get something in return. The patrons have a pretense of their own. They rush past in feigned hurry, acting as if they have no time to stop.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "buying-and-selling/k/vend+hawk+tout",
+     "gloss": "selling (in formal language), actively offering goods, often in public, or seeking customers or promoting someone or something",
+     "parting": "Vend, hawk and tout can all describe offering goods for sale, though they differ in formality and in how something is offered or promoted. Vend is a formal word for selling, familiar in vending machines and street vending, and it does not say whether the seller stays put or seeks out buyers. Hawk commonly describes offering goods in public, often by calling out or approaching people, and it also extends to pitching ideas or products in other settings. Tout emphasizes seeking customers or promoting someone or something through praise. The same street seller may vend, hawk and tout goods, yet tout can describe promotion even when no sale follows, including praise of a person.",
+     "test": "A formal word for selling, whether from a fixed spot or on the move? *Vend*. Which word brings to mind a seller calling out the names of the goods or taking them from buyer to buyer? *Hawk*. Which word emphasizes drumming up business or praising the merits of someone or something? *Tout*. A street seller can vend, hawk and tout the same goods.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vend",
+       "met": false
+      },
+      {
+       "word": "hawk",
+       "met": true
+      },
+      {
+       "word": "tout",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for selling, whether from a fixed spot or on the move?",
+        "answer": "Vend"
+       },
+       {
+        "question": "Which word brings to mind a seller calling out the names of the goods or taking them from buyer to buyer?",
+        "answer": "Hawk"
+       },
+       {
+        "question": "Which word emphasizes drumming up business or praising the merits of someone or something?",
+        "answer": "Tout"
+       }
+      ],
+      "rest": "A street seller can vend, hawk and tout the same goods."
+     }
+    },
+    {
+     "id": "lying-and-truth/k/pretend+feign+affect",
+     "gloss": "acting as if something were true, simulating a feeling or condition, or putting on a feeling or manner",
+     "parting": "Pretend, feign and affect can all describe acting as if you have a feeling. Pretend is the broad everyday verb, covering both deception and make-believe. Feign is more formal and often describes simulating a feeling or condition: feign interest or sleep. Affect can also mean putting on an appearance, especially an outward display of feeling or an adopted manner: affect indifference or an accent. Feign indifference and affect indifference can describe the same performance.",
+     "test": "Acting as if something were true, whether to deceive or in play? Pretend. Which more formal verb takes sleep as its direct object when someone pretends to be asleep? Feign. Adopting a manner or style for effect? Affect. Feign and affect can both fit a displayed feeling.",
+     "overlap": "Feign indifference and affect indifference can describe the same show of not caring. Neither establishes how strong the concealed feeling is.",
+     "words": [
+      {
+       "word": "pretend",
+       "met": false
+      },
+      {
+       "word": "feign",
+       "met": true
+      },
+      {
+       "word": "affect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting as if something were true, whether to deceive or in play?",
+        "answer": "Pretend"
+       },
+       {
+        "question": "Which more formal verb takes sleep as its direct object when someone pretends to be asleep?",
+        "answer": "Feign"
+       },
+       {
+        "question": "Adopting a manner or style for effect?",
+        "answer": "Affect"
+       }
+      ],
+      "rest": "Feign and affect can both fit a displayed feeling."
+     }
+    }
+   ],
    "number": 24,
    "previous": "6f0e9a4a",
    "next": "9336bb14",
@@ -1008,7 +2078,51 @@
     }
    ],
    "explanation": "To be on familiar terms with someone is to be as comfortable and informal with that person as old friends are with each other. Seneca invites us to visit the philosophers of the past by reading what they taught. No one at the door will say that Aristotle is “engaged,” or too busy to see us. Even in the middle of the night we can learn something from him and leave feeling better about ourselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/familiar+informal+intimate",
+     "gloss": "friendly ease, little ceremony and personal closeness",
+     "parting": "Familiar, informal and intimate all have to do with ease or closeness in social life, though each points to something different. Familiar and intimate can both describe close, friendly relationships. Familiar can also describe the easy manner of people who know one another well, or an unwelcome assumption of that closeness. Informal means relaxed or without much ceremony; on its own, it does not show personal closeness. Intimate can also describe a cozy, personal atmosphere, often in a small setting that need not be private. A gathering can be informal and intimate, but neither quality requires the other.",
+     "test": "On close, friendly terms? *Familiar* or *intimate*. Acting as if you know someone better than you do? *Familiar*. Little ceremony? *Informal*. A cozy, personal atmosphere? *Intimate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "familiar",
+       "met": true
+      },
+      {
+       "word": "informal",
+       "met": false
+      },
+      {
+       "word": "intimate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "On close, friendly terms?",
+        "answer": "Familiar or intimate"
+       },
+       {
+        "question": "Acting as if you know someone better than you do?",
+        "answer": "Familiar"
+       },
+       {
+        "question": "Little ceremony?",
+        "answer": "Informal"
+       },
+       {
+        "question": "A cozy, personal atmosphere?",
+        "answer": "Intimate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "10e79cf8",
    "next": "1947ae22",
@@ -1045,7 +2159,55 @@
     }
    ],
    "explanation": "A miserly heir would hate to part with a penny of the family fortune. Seneca lets us choose a family of thinkers and inherit everything they know. Then he changes the arithmetic of an inheritance. Teach someone else what you have learned and there are now two people who possess it in full.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/miserly+grasping+mercenary+rapacious",
+     "gloss": "extreme reluctance to spend, greedy desire for more, putting money over other concerns and aggressive greed",
+     "parting": "Miserly, grasping, mercenary and rapacious can all criticize the way people handle money, whether they hoard it, grab for more or put financial gain first. Miserly describes extreme reluctance to spend or give money. Grasping condemns greed for more money or possessions. Mercenary criticizes putting financial gain ahead of other considerations, as in a mercenary marriage or career choice. Rapacious emphasizes aggressive greed, often with disregard for those who suffer. These qualities can coexist: a landlord may hoard money, seek more of it and pursue it ruthlessly.",
+     "test": "Extremely reluctant to spend or give? *Miserly*. Aggressively reaching for more money or possessions? *Grasping* or *rapacious*. Putting financial gain ahead of other considerations? *Mercenary*. Is the emphasis on the aggression of someone’s greed? *Rapacious*. The same person may deserve several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "miserly",
+       "met": true
+      },
+      {
+       "word": "grasping",
+       "met": false
+      },
+      {
+       "word": "mercenary",
+       "met": false
+      },
+      {
+       "word": "rapacious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely reluctant to spend or give?",
+        "answer": "Miserly"
+       },
+       {
+        "question": "Aggressively reaching for more money or possessions?",
+        "answer": "Grasping or rapacious"
+       },
+       {
+        "question": "Putting financial gain ahead of other considerations?",
+        "answer": "Mercenary"
+       },
+       {
+        "question": "Is the emphasis on the aggression of someone’s greed?",
+        "answer": "Rapacious"
+       }
+      ],
+      "rest": "The same person may deserve several of these descriptions."
+     }
+    }
+   ],
    "number": 26,
    "previous": "9336bb14",
    "next": "50ecd1b1",
@@ -1082,7 +2244,55 @@
     }
    ],
    "explanation": "An irksome wait is one that wears on you. These people have to find something to fill the time until dinner, and even then they would gladly skip the whole interval. A day can feel very long to someone who wants most of it to disappear.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/galling+annoying",
+     "gloss": "an irritation that often stings with unfairness or humiliation, the everyday word for something irritating, something irritating or wearisome, and a formal word for something troublesome",
+     "parting": "Galling, annoying, irksome and vexatious all describe things that provoke displeasure, though they differ in tone and emphasis. Annoying is the everyday word for anything that causes irritation. Galling often emphasizes the sting of humiliation or unfairness. Irksome means irritating or wearisome, and it is often said of duties, restrictions or other things people have to endure. Vexatious is a formal word for something that causes bother, trouble or frustration. The same delay or demand can fit several of these descriptions.",
+     "test": "Stinging or provoking resentment, often from humiliation or unfairness? *Galling*. The everyday word for something that causes irritation? *Annoying*. Which word emphasizes how tiresome something is to endure? *Irksome*. Troublesome or frustrating, in a formal word? *Vexatious*. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "galling",
+       "met": false
+      },
+      {
+       "word": "annoying",
+       "met": false
+      },
+      {
+       "word": "irksome",
+       "met": true
+      },
+      {
+       "word": "vexatious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stinging or provoking resentment, often from humiliation or unfairness?",
+        "answer": "Galling"
+       },
+       {
+        "question": "The everyday word for something that causes irritation?",
+        "answer": "Annoying"
+       },
+       {
+        "question": "Which word emphasizes how tiresome something is to endure?",
+        "answer": "Irksome"
+       },
+       {
+        "question": "Troublesome or frustrating, in a formal word?",
+        "answer": "Vexatious"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 27,
    "previous": "1947ae22",
    "next": "3f763e96",
@@ -1128,7 +2338,78 @@
     }
    ],
    "explanation": "To be exempt from a law is to be free of a rule that binds others. Seneca has just shown time at work on stone and on ideas. It wears the stone away, but it can help an idea get a fairer hearing as the jealousy that feeds our prejudice fades. The wise man wins a freedom of his own. He can call back the past, use the present and look ahead, all in a single lifetime.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/exempt+immune",
+     "gloss": "free of something: an exception to it or protected against it",
+     "parting": "Exempt and immune both describe being free of something, though exempt emphasizes an exception and immune emphasizes protection or lack of susceptibility. Exempt means being free from a requirement, liability or effect that otherwise applies: exempt from tax, exempt from blame. Immune means being protected or not susceptible: immune to infection, immune to charm, immune from prosecution. Someone may be exempt or immune from a liability. “Immune to” often means something has no effect, while “immune from” often emphasizes protection, which can be legal or take other forms.",
+     "test": "Emphasizing the exception to a requirement, liability or effect that ordinarily applies? Exempt. Emphasizing protection or lack of susceptibility? Immune. Someone may be exempt or immune from a liability, and the words need not describe different outcomes. Exempt takes from; immune commonly takes to or from according to the sense.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "exempt",
+       "met": true
+      },
+      {
+       "word": "immune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the exception to a requirement, liability or effect that ordinarily applies?",
+        "answer": "Exempt"
+       },
+       {
+        "question": "Emphasizing protection or lack of susceptibility?",
+        "answer": "Immune"
+       }
+      ],
+      "rest": "Someone may be exempt or immune from a liability, and the words need not describe different outcomes. Exempt takes from; immune commonly takes to or from according to the sense."
+     }
+    },
+    {
+     "id": "doubt-and-belief/k/preconception+prejudice+bias",
+     "gloss": "an idea or expectation formed beforehand, a judgment without good grounds, or a tendency to favor one side",
+     "parting": "Preconception, prejudice and bias all affect how people judge things, yet they are not the same. A preconception is an idea or expectation formed beforehand, especially before someone has enough knowledge or experience; it may prove right. A prejudice is an opinion or leaning someone forms or holds on to without good reason; it is often unfavorable, though it can be favorable. A bias is a tendency to favor one side or interpretation, whether consciously or not. The same unfair judgment can be both a prejudice and a bias: calling it a prejudice questions the reasons behind it, while calling it a bias draws attention to which side it favors. Bias need not arise before evidence is available.",
+     "test": "An expectation formed beforehand? Preconception. Which word emphasizes that an opinion is held without good reason? Prejudice. A tendency to favor one side? Bias. The same unfair judgment can be both prejudice and bias.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preconception",
+       "met": false
+      },
+      {
+       "word": "prejudice",
+       "met": true
+      },
+      {
+       "word": "bias",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An expectation formed beforehand?",
+        "answer": "Preconception"
+       },
+       {
+        "question": "Which word emphasizes that an opinion is held without good reason?",
+        "answer": "Prejudice"
+       },
+       {
+        "question": "A tendency to favor one side?",
+        "answer": "Bias"
+       }
+      ],
+      "rest": "The same unfair judgment can be both prejudice and bias."
+     }
+    }
+   ],
    "number": 28,
    "previous": "50ecd1b1",
    "next": "fa08340b",
@@ -1211,7 +2492,51 @@
     }
    ],
    "explanation": "After the trouble of winning our own “preferments,” or promotions, comes the trouble of helping others win theirs. To canvass is to go about asking people for their votes. Once we can stop asking, it is our turn to vote. The same switch takes us from bringing a charge to judging one. Seneca calls the misery of it all “wretchedness.” We keep finding new things to be miserable about, and each brisk “then” leaves us no time off in between.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "questions/k/canvass+poll+survey",
+     "gloss": "seeking support or views, measuring opinion or recording votes, and gathering information",
+     "parting": "You may be asking people for information whether you canvass, poll or survey, though each word puts the focus in a different place. Canvass often emphasizes actively seeking votes, support or views, sometimes person by person. Poll usually means collecting responses to measure opinion; it can also mean recording votes. Survey means gathering information about a group or subject through questions or observation. An opinion poll is a kind of survey, and canvassing can gather opinions as well as seek support. These are overlapping activities, not necessarily three different methods.",
+     "test": "Asking a voter to support a candidate? Canvass. Asking a group for its views on a proposal? Canvass, poll or survey. Recording each member’s vote? Poll. Asking employees to describe their journeys to work in detail? Survey. A survey can include polling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "canvass",
+       "met": true
+      },
+      {
+       "word": "poll",
+       "met": false
+      },
+      {
+       "word": "survey",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Asking a voter to support a candidate?",
+        "answer": "Canvass"
+       },
+       {
+        "question": "Asking a group for its views on a proposal?",
+        "answer": "Canvass, poll or survey"
+       },
+       {
+        "question": "Recording each member’s vote?",
+        "answer": "Poll"
+       },
+       {
+        "question": "Asking employees to describe their journeys to work in detail?",
+        "answer": "Survey"
+       }
+      ],
+      "rest": "A survey can include polling."
+     }
+    }
+   ],
    "number": 30,
    "previous": "fa08340b",
    "next": "feabbef8",
@@ -1285,7 +2610,51 @@
     }
    ],
    "explanation": "To handle money scrupulously is to take great care to do exactly what is right. Paulinus treats the same money as if it belonged to someone else when there is a chance of personal gain, to himself when there is work to do, and to the public when every penny must be accounted for. After such praise, the suggestion that he might study his own mind comes as a surprise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/conscientious+scrupulous+careful",
+     "gloss": "doing your duty well, being exact or strictly honest, or paying close attention to avoid mistakes",
+     "parting": "All three words can describe someone who takes care with a task. Careful is the broad word for paying close attention and avoiding mistakes. Conscientious emphasizes taking responsibilities seriously and trying to do what is right. Scrupulous can emphasize exact attention to detail or concern to avoid wrongdoing. Conscientious and scrupulous overlap strongly in both care and honesty.",
+     "test": "Responsible, dutiful care? Conscientious. Paying very close attention to every detail? Scrupulous. Taking particular care to do what is right? Conscientious or scrupulous. Paying close attention and avoiding mistakes, broadly? Careful. Conscientious and scrupulous may praise the same care.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "conscientious",
+       "met": false
+      },
+      {
+       "word": "scrupulous",
+       "met": true
+      },
+      {
+       "word": "careful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Responsible, dutiful care?",
+        "answer": "Conscientious"
+       },
+       {
+        "question": "Paying very close attention to every detail?",
+        "answer": "Scrupulous"
+       },
+       {
+        "question": "Taking particular care to do what is right?",
+        "answer": "Conscientious or scrupulous"
+       },
+       {
+        "question": "Paying close attention and avoiding mistakes, broadly?",
+        "answer": "Careful"
+       }
+      ],
+      "rest": "Conscientious and scrupulous may praise the same care."
+     }
+    }
+   ],
    "number": 32,
    "previous": "feabbef8",
    "next": "b446a7eb",
@@ -1331,7 +2700,78 @@
     }
    ],
    "explanation": "Repose is rest, and the rest Seneca offers comes while Paulinus still has the strength to choose it. He wants him to begin before his knees grow feeble, or weak. After all the things there are to learn and practice, the list itself comes to rest in two quiet words, “deep repose.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/r/repose+rest",
+     "gloss": "a formal word and a plain one for relaxation or stillness",
+     "parting": "Repose and rest can both mean bodily relaxation, sleep or calm. Rest is the everyday word; repose is more formal or literary and often brings quiet stillness to mind. A face at rest and a face in repose can describe the same relaxed expression. Neither word requires sleep.",
+     "test": "A formal or literary word, often suggesting quiet stillness? *Repose*. The everyday word for relaxation, stillness or sleep? *Rest*. Both can describe the same state, awake or asleep.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "repose",
+       "met": true
+      },
+      {
+       "word": "rest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal or literary word, often suggesting quiet stillness?",
+        "answer": "Repose"
+       },
+       {
+        "question": "The everyday word for relaxation, stillness or sleep?",
+        "answer": "Rest"
+       }
+      ],
+      "rest": "Both can describe the same state, awake or asleep."
+     }
+    },
+    {
+     "id": "strength-and-weakness/k/weak+feeble+frail",
+     "gloss": "lacking strength, having little force or effect, and lacking strength and easily hurt or damaged",
+     "parting": "Weak, feeble and frail can all describe a lack of physical strength, though they differ in how broadly they apply and what they bring out. Weak is the broadest, covering signals, flavors, arguments and many other things as well as the body. Feeble emphasizes how little strength or force there is and can criticize something unconvincing or ineffective. Frail brings out delicacy or vulnerability. A voice or a person may be all three.",
+     "test": "Lacking strength in general? *Weak*. Does an attempt have very little force or effect? *Weak* or *feeble*. Mainly delicate or vulnerable? *Frail*. The same person or voice can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weak",
+       "met": false
+      },
+      {
+       "word": "feeble",
+       "met": true
+      },
+      {
+       "word": "frail",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking strength in general?",
+        "answer": "Weak"
+       },
+       {
+        "question": "Does an attempt have very little force or effect?",
+        "answer": "Weak or feeble"
+       },
+       {
+        "question": "Mainly delicate or vulnerable?",
+        "answer": "Frail"
+       }
+      ],
+      "rest": "The same person or voice can fit all three."
+     }
+    }
+   ],
    "number": 33,
    "previous": "be3ac213",
    "next": "1874ae8b",
@@ -1368,7 +2808,55 @@
     }
    ],
    "explanation": "To encumber a horse is to burden it with a load that gets in the way of its movement. Seneca says there will always be enough people who can manage supplies carefully and work hard. What sets Paulinus apart is his quick mind. Keeping track of grain leaves him as little chance to use it as a horse carrying a heavy pack has to show how fast it can run.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/hinder+hamper+impede",
+     "gloss": "a general word for getting in the way, restricting freedom or effectiveness, a more formal word for obstructing movement or progress, or weighing down with a burden",
+     "parting": "Hinder, hamper, impede and encumber all describe making movement, action or progress harder, though they differ in tone and emphasis. The first three can all mean to obstruct: hinder is a broad word. Hamper often emphasizes restricted freedom or effectiveness, and impede is more formal. The same roadworks can hinder, hamper or impede traffic. Encumber suggests burdening someone or something so that action becomes harder, as with luggage, duties or restrictive rules. These are differences of emphasis, not separate kinds of obstacle: the same rules may hinder, hamper, impede or encumber a project.",
+     "test": "Making progress or action harder? *Hinder*, *hamper* or *impede*. Is it the restriction on someone’s freedom or effectiveness that you want to emphasize? *Hamper*. A more formal word for obstructing movement or progress? *Impede*. Presenting the obstacle as a burden? *Encumber*. All four can describe the same obstacle, though hamper often stresses the loss of freedom.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hinder",
+       "met": false
+      },
+      {
+       "word": "hamper",
+       "met": false
+      },
+      {
+       "word": "impede",
+       "met": false
+      },
+      {
+       "word": "encumber",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making progress or action harder?",
+        "answer": "Hinder, hamper or impede"
+       },
+       {
+        "question": "Is it the restriction on someone’s freedom or effectiveness that you want to emphasize?",
+        "answer": "Hamper"
+       },
+       {
+        "question": "A more formal word for obstructing movement or progress?",
+        "answer": "Impede"
+       },
+       {
+        "question": "Presenting the obstacle as a burden?",
+        "answer": "Encumber"
+       }
+      ],
+      "rest": "All four can describe the same obstacle, though hamper often stresses the loss of freedom."
+     }
+    }
+   ],
    "number": 34,
    "previous": "b446a7eb",
    "next": null,

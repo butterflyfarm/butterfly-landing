@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "Calling ignorance the historian’s first requisite makes a lack of knowledge sound like a necessary qualification. Requisite is used as a noun: something required for the task. Strachey’s joke is that missing information performs the selection a historian must struggle to make. The calm perfection of its omissions makes ignorance seem almost an accomplished editor.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/r/requisite+necessary",
+     "gloss": "required for a purpose (formal), or needed (the everyday word)",
+     "parting": "Requisite means needed, as necessary does; requisite is the formal word, and necessary the plain one. Requisite usually ties the need to a purpose or a standard: the requisite permits, requisite to success. Necessary is the general word for whatever is needed, and also for what cannot be avoided: a necessary evil.",
+     "test": "Needed for a set purpose, in formal language? *Requisite*. Needed or unavoidable, said plainly? *Necessary*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "requisite",
+       "met": true
+      },
+      {
+       "word": "necessary",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Needed for a set purpose, in formal language?",
+        "answer": "Requisite"
+       },
+       {
+        "question": "Needed or unavoidable, said plainly?",
+        "answer": "Necessary"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "a5ce7186",
@@ -85,7 +117,47 @@
     }
    ],
    "explanation": "To quail is to lose nerve or shrink inwardly before something daunting. Strachey gives that reaction to the perspicacity, or keen judgment, of Gibbon: even a great historian’s insight would falter before so much material. Ranke and Gibbon, the German and English historians, stand for immense learning. The ocean threatens to submerge that learning, while the little bucket proposes a manageable task: careful selection rather than an impossible account of everything.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/quail+flinch+shrink",
+     "gloss": "losing courage in fear, recoiling suddenly or hesitating to face something difficult, and pulling back physically or feeling reluctant to face something",
+     "parting": "You can use quail, flinch or shrink to describe drawing back from something frightening or unpleasant. Quail emphasizes fear or failing courage. Flinch can mean a quick bodily reaction, while flinch from can also mean to hesitate or pull back from a difficult action. Shrink can describe bodily recoil or reluctance, as in shrink from a task. The figurative uses overlap.",
+     "test": "Losing courage in the face of something frightening? Quail. Making a quick, instinctive movement at a sudden touch? Flinch. Moving back or away in fear or disgust? Shrink. Flinch often suggests a quick reaction, while shrink is broader. Both flinch from and shrink from can describe reluctance to face a task.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "quail",
+       "met": true
+      },
+      {
+       "word": "flinch",
+       "met": false
+      },
+      {
+       "word": "shrink",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Losing courage in the face of something frightening?",
+        "answer": "Quail"
+       },
+       {
+        "question": "Making a quick, instinctive movement at a sudden touch?",
+        "answer": "Flinch"
+       },
+       {
+        "question": "Moving back or away in fear or disgust?",
+        "answer": "Shrink"
+       }
+      ],
+      "rest": "Flinch often suggests a quick reaction, while shrink is broader. Both flinch from and shrink from can describe reluctance to face a task."
+     }
+    }
+   ],
    "number": 2,
    "previous": "f2502db3",
    "next": "a1531d96",
@@ -122,7 +194,47 @@
     }
    ],
    "explanation": "Slipshod describes careless execution. The conventional biographies Strachey mocks heap up material without enough selection or design, while panegyric, formal praise, takes the place of judgment. His final joke gives their writing to the undertaker as one more funeral task.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/ham-fisted+slapdash",
+     "gloss": "clumsy or heavy-handed, hasty and careless, and inattentive or sloppy",
+     "parting": "Ham-fisted, slapdash and slipshod all criticize how something is done. Ham-fisted stresses clumsiness or heavy-handedness and can describe how someone uses their hands or handles a delicate situation. Slapdash combines haste with carelessness. Slipshod emphasizes insufficient care or attention without necessarily implying haste. The same work may be both slapdash and slipshod; ham-fisted handling need not involve literal force.",
+     "test": "Clumsy or heavy-handed handling? *Ham-fisted*. Hurried and careless? *Slapdash* or *slipshod*. Inattentive or sloppy, whatever the pace? *Slipshod*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ham-fisted",
+       "met": false
+      },
+      {
+       "word": "slapdash",
+       "met": false
+      },
+      {
+       "word": "slipshod",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Clumsy or heavy-handed handling?",
+        "answer": "Ham-fisted"
+       },
+       {
+        "question": "Hurried and careless?",
+        "answer": "Slapdash or slipshod"
+       },
+       {
+        "question": "Inattentive or sloppy, whatever the pace?",
+        "answer": "Slipshod"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 3,
    "previous": "a5ce7186",
    "next": "c22e1714",
@@ -159,7 +271,47 @@
     }
    ],
    "explanation": "Eminent means well known and respected in a field. What earned Manning and these other church leaders so much respect? Strachey says they were especially good at getting things done. The little remark about how many such men there are extends the joke about holiness and learning to a good part of the church leadership.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/c/eminent+imminent+immanent",
+     "gloss": "distinguished, about to happen or present within",
+     "parting": "Eminent, imminent and immanent sound nearly alike and are easily confused in writing, though one describes distinction, one tells how soon something will happen and one means existing within something. Eminent means famous and respected within a field: an eminent surgeon, an eminent historian. Imminent means about to happen, and it is often used for threats or decisive events: imminent danger, an imminent decision. Often used in religion and philosophy, immanent means present or at work within something: a God immanent in nature rather than above it.",
+     "test": "Distinguished or highly respected? Eminent. About to happen or expected very soon? Imminent. Present or operating within something? Immanent.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "eminent",
+       "met": true
+      },
+      {
+       "word": "imminent",
+       "met": false
+      },
+      {
+       "word": "immanent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Distinguished or highly respected?",
+        "answer": "Eminent"
+       },
+       {
+        "question": "About to happen or expected very soon?",
+        "answer": "Imminent"
+       },
+       {
+        "question": "Present or operating within something?",
+        "answer": "Immanent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 4,
    "previous": "a1531d96",
    "next": "f7552fcb",
@@ -233,7 +385,55 @@
     }
    ],
    "explanation": "A conspicuous place on the table is one where Manning is sure to see the book when he comes to visit. Mrs. Shuttleworth cannot undo his appointment, but she can let him know just what she thinks of it without saying a word.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/k/salient+prominent+notable",
+     "gloss": "what stands out among details, holds a leading place or draws attention, deserves mention, or catches the eye",
+     "parting": "Salient, prominent, notable and conspicuous all describe what stands out, and the same feature can be all four. Where they part is a matter of emphasis, not a line between important things and visible ones. Salient describes something that stands out as noticeable or important. People often use it for features worth picking out in a summary. Prominent means standing out in position or importance, or drawing attention; a person can also be prominent through public standing. Notable means worth noticing or mentioning because something is unusual, important or remarkable. Conspicuous means easy to see or notice, without itself praising the thing or judging its importance.",
+     "test": "Which word often picks out the points that stand out in a summary? Salient. Holding a leading position, as someone well known in public life might? Prominent. Worth noticing or mentioning as unusual or important? Notable. Standing out so as to catch the eye? Salient, prominent or conspicuous. The same feature can fit all four; conspicuous need not praise it or establish its importance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "salient",
+       "met": false
+      },
+      {
+       "word": "prominent",
+       "met": false
+      },
+      {
+       "word": "notable",
+       "met": false
+      },
+      {
+       "word": "conspicuous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word often picks out the points that stand out in a summary?",
+        "answer": "Salient"
+       },
+       {
+        "question": "Holding a leading position, as someone well known in public life might?",
+        "answer": "Prominent"
+       },
+       {
+        "question": "Worth noticing or mentioning as unusual or important?",
+        "answer": "Notable"
+       },
+       {
+        "question": "Standing out so as to catch the eye?",
+        "answer": "Salient, prominent or conspicuous"
+       }
+      ],
+      "rest": "The same feature can fit all four; conspicuous need not praise it or establish its importance."
+     }
+    }
+   ],
    "number": 6,
    "previous": "f7552fcb",
    "next": "0820884e",
@@ -279,7 +479,90 @@
     }
    ],
    "explanation": "Scrupulous describes honesty maintained with great care and concern for what is right. Impeccable strengthens that description: the person’s honesty is beyond reproach. Strachey nevertheless separates honest intention from respect for evidence. The sentence allows someone to be entirely sincere while still failing to examine a belief rigorously.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/conscientious+scrupulous+careful",
+     "gloss": "doing your duty well, being exact or strictly honest, or paying close attention to avoid mistakes",
+     "parting": "All three words can describe someone who takes care with a task. Careful is the broad word for paying close attention and avoiding mistakes. Conscientious emphasizes taking responsibilities seriously and trying to do what is right. Scrupulous can emphasize exact attention to detail or concern to avoid wrongdoing. Conscientious and scrupulous overlap strongly in both care and honesty.",
+     "test": "Responsible, dutiful care? Conscientious. Paying very close attention to every detail? Scrupulous. Taking particular care to do what is right? Conscientious or scrupulous. Paying close attention and avoiding mistakes, broadly? Careful. Conscientious and scrupulous may praise the same care.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "conscientious",
+       "met": false
+      },
+      {
+       "word": "scrupulous",
+       "met": true
+      },
+      {
+       "word": "careful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Responsible, dutiful care?",
+        "answer": "Conscientious"
+       },
+       {
+        "question": "Paying very close attention to every detail?",
+        "answer": "Scrupulous"
+       },
+       {
+        "question": "Taking particular care to do what is right?",
+        "answer": "Conscientious or scrupulous"
+       },
+       {
+        "question": "Paying close attention and avoiding mistakes, broadly?",
+        "answer": "Careful"
+       }
+      ],
+      "rest": "Conscientious and scrupulous may praise the same care."
+     }
+    },
+    {
+     "id": "quality/k/perfect+flawless+impeccable+infallible",
+     "gloss": "without fault or exactly right, without defects, or beyond fault",
+     "parting": "Perfect, flawless and impeccable can all praise the same performance, though they differ in focus and tone. Perfect can mean having nothing wrong with it or being exactly suited to a purpose, as in a perfect day for a picnic. Flawless stresses that there are no defects or mistakes. Impeccable is a more formal way to praise faultless quality or conduct.",
+     "test": "Exactly right for the purpose? *Perfect*. A performance with no defect or mistake? *Perfect*, *flawless* or *impeccable*. Faultless quality or conduct, more formally? *Impeccable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perfect",
+       "met": false
+      },
+      {
+       "word": "flawless",
+       "met": false
+      },
+      {
+       "word": "impeccable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exactly right for the purpose?",
+        "answer": "Perfect"
+       },
+       {
+        "question": "A performance with no defect or mistake?",
+        "answer": "Perfect, flawless or impeccable"
+       },
+       {
+        "question": "Faultless quality or conduct, more formally?",
+        "answer": "Impeccable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "1a7ac0df",
    "next": "7fbd730f",
@@ -353,7 +636,43 @@
     }
    ],
    "explanation": "Qualms are twinges of doubt or conscience, and these trouble Froude as a historian. The extravagant miracles make him uneasy about what he can responsibly claim to know. His concluding sentence offers a comic compromise: he admits that the account exceeds human knowledge, then gives the angels a knowledge large enough to cover it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/qualm+scruple+misgiving",
+     "gloss": "uneasy doubt, moral hesitation, and worry about a decision or outcome",
+     "parting": "A qualm, a scruple and a misgiving can all be an uneasy doubt about the same action. Qualm highlights the troubled feeling, often about whether something is right or wise. Scruple more specifically concerns what is morally right or proper. Misgiving stresses worry or apprehension about a decision or its consequences, and that worry can also be about right and wrong. These are differences of emphasis, not separate feelings that rule one another out.",
+     "test": "Hesitating over whether it is right to read someone’s private letter? Qualm or scruple. Worried about how a plan will turn out? Qualm or misgiving. Scruple puts the moral question first, while misgiving draws attention to the outcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "qualm",
+       "met": true
+      },
+      {
+       "word": "scruple",
+       "met": false
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hesitating over whether it is right to read someone’s private letter?",
+        "answer": "Qualm or scruple"
+       },
+       {
+        "question": "Worried about how a plan will turn out?",
+        "answer": "Qualm or misgiving"
+       }
+      ],
+      "rest": "Scruple puts the moral question first, while misgiving draws attention to the outcome."
+     }
+    }
+   ],
    "number": 9,
    "previous": "7fbd730f",
    "next": "ca5e9533",
@@ -390,7 +709,47 @@
     }
    ],
    "explanation": "Exemplary means good enough to serve as a model for others. Keble and Pusey followed religious practices associated with Roman Catholicism while remaining in the Church of England. Strachey pictures the difficulty of doing both as dancing on a tightrope. He gives them credit twice for setting such a fine example that others are still trying it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "praise/k/meritorious+laudable+commendable",
+     "gloss": "deserving credit or praise, worthy of praise, and worthy of imitation",
+     "parting": "Meritorious, laudable and exemplary can all praise an action or achievement. Meritorious and laudable both mean deserving praise and often fit the same act. Meritorious can also emphasize deserving reward or recognition; laudable often praises an aim or effort without guaranteeing success. Exemplary means good enough to serve as a model. It adds the idea of imitation, not a fixed higher grade of praise. An exemplary punishment has a different sense: one intended as a warning.",
+     "test": "Deserving praise? Laudable or meritorious. Emphasizing reward or recognized merit? Meritorious. Good enough to serve as a model? Exemplary. Several can describe the same conduct.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "meritorious",
+       "met": false
+      },
+      {
+       "word": "laudable",
+       "met": false
+      },
+      {
+       "word": "exemplary",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving praise?",
+        "answer": "Laudable or meritorious"
+       },
+       {
+        "question": "Emphasizing reward or recognized merit?",
+        "answer": "Meritorious"
+       },
+       {
+        "question": "Good enough to serve as a model?",
+        "answer": "Exemplary"
+       }
+      ],
+      "rest": "Several can describe the same conduct."
+     }
+    }
+   ],
    "number": 10,
    "previous": "5cf93c29",
    "next": "e1f8f04f",
@@ -427,7 +786,39 @@
     }
    ],
    "explanation": "The irony lies in the change of roles. People confessing their sins to Manning look to him for guidance, and he gives them reasons to stay out of the Roman Catholic Church. Yet when Manning speaks to the priest who hears his own confession, he says those very arguments are “fallacious,” based on faulty reasoning.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/irony+sarcasm",
+     "gloss": "a gap in meaning or expectation, and mocking expression",
+     "parting": "Irony and sarcasm can overlap in speech, because both can present words whose surface meaning is undercut by the attitude or judgment behind them. Irony has a wider reach than sarcasm. In verbal irony, the intended meaning is often the opposite of the apparent meaning, though it does not have to be. It can be gentle or amused and have no target. A telling mismatch in events can also be ironic without anyone speaking. Sarcasm typically uses verbal irony to mock, though the word can also be used more broadly for a cutting taunt. Sarcasm emphasizes the mocking edge, but neither word measures a fixed degree of cruelty.",
+     "test": "Mainly a contrast between what someone seems to say and what they mean, or a telling mismatch between what is expected and what happens? Irony. Is pointed mockery the main thing, as when apparent praise delivers a rebuke? Sarcasm. One remark may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irony",
+       "met": true
+      },
+      {
+       "word": "sarcasm",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly a contrast between what someone seems to say and what they mean, or a telling mismatch between what is expected and what happens?",
+        "answer": "Irony"
+       },
+       {
+        "question": "Is pointed mockery the main thing, as when apparent praise delivers a rebuke?",
+        "answer": "Sarcasm"
+       }
+      ],
+      "rest": "One remark may be both."
+     }
+    }
+   ],
    "number": 11,
    "previous": "ca5e9533",
    "next": "115eaab9",
@@ -464,7 +855,51 @@
     }
    ],
    "explanation": "Neophyte places Manning among beginners in his new religious community. Middle-aged makes that beginning striking: he has experience and ambition, yet no established standing with these superiors. The ladder image turns conversion into a loss of professional position. His age gives the return to its bottom rung an additional cost.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/fledgling+juvenile+youthful",
+     "gloss": "beginners: a young-bird image, a more formal word or the ordinary word",
+     "parting": "Fledgling, neophyte and novice can all describe a beginner. Fledgling borrows the image of a young bird beginning to fly; it can also describe a newly established organization or venture. Novice is an ordinary word for someone new to an activity, while neophyte is more formal. All three can describe the same new writer, regardless of age. In religion, neophyte can mean a new convert, while novice can name someone preparing to take religious vows.",
+     "test": "Using the image of a young bird for a beginner, or describing a newly established venture? Fledgling. A more formal name for a beginner, or a new religious convert? Neophyte. An ordinary word for someone new to an activity? Novice. Someone on probation in a religious order before taking vows? Neophyte or novice. All three can describe the same beginner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fledgling",
+       "met": false
+      },
+      {
+       "word": "neophyte",
+       "met": true
+      },
+      {
+       "word": "novice",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Using the image of a young bird for a beginner, or describing a newly established venture?",
+        "answer": "Fledgling"
+       },
+       {
+        "question": "A more formal name for a beginner, or a new religious convert?",
+        "answer": "Neophyte"
+       },
+       {
+        "question": "An ordinary word for someone new to an activity?",
+        "answer": "Novice"
+       },
+       {
+        "question": "Someone on probation in a religious order before taking vows?",
+        "answer": "Neophyte or novice"
+       }
+      ],
+      "rest": "All three can describe the same beginner."
+     }
+    }
+   ],
    "number": 12,
    "previous": "e1f8f04f",
    "next": "919354b8",
@@ -501,7 +936,43 @@
     }
    ],
    "explanation": "Astonished means greatly surprised. The word “grieved” tells us how deeply the meal disappointed these men. Fish was allowed on days when Catholics gave up meat for Lent, but four courses of it hardly suggested self-denial. One follower speaks of the cardinal’s taste for lobster salad as solemnly as if he were reporting a sin.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "surprise/k/surprised+astonished+amazed",
+     "gloss": "surprise at the unexpected, great surprise and great surprise often mixed with wonder",
+     "parting": "All three words describe how someone feels when something unexpected happens. Surprised is the broadest of the three; the feeling may be mild or strong, welcome or unwelcome. Astonished and amazed both emphasize great surprise and can often replace each other. Either may express admiration, disbelief or dismay: astonished at someone’s skill and amazed at someone’s skill can convey the same response. Amazed often carries a note of wonder.",
+     "test": "A general reaction to something unexpected? Surprised. Emphasizing great surprise? Astonished or amazed. Context tells us whether the response is admiring, doubtful or distressed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surprised",
+       "met": false
+      },
+      {
+       "word": "astonished",
+       "met": true
+      },
+      {
+       "word": "amazed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A general reaction to something unexpected?",
+        "answer": "Surprised"
+       },
+       {
+        "question": "Emphasizing great surprise?",
+        "answer": "Astonished or amazed"
+       }
+      ],
+      "rest": "Context tells us whether the response is admiring, doubtful or distressed."
+     }
+    }
+   ],
    "number": 13,
    "previous": "115eaab9",
    "next": "b2feb9f8",
@@ -538,7 +1009,47 @@
     }
    ],
    "explanation": "Talbot is so unsparing with flattery that he holds none of it back. Even the highest church officials get enough praise, a sly suggestion about how much they usually want. To “ring the changes” is to do something in many different ways. Talbot can make someone suffer in any number of ways and still win everyone’s approval for how tactfully he does it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/withering+scathing",
+     "gloss": "scornful and crushing, fiercely critical, or holding nothing back",
+     "parting": "Withering, scathing and unsparing can all describe harsh criticism. Withering suggests scorn that makes its target feel small or humiliated, as in a withering look or reply. Scathing emphasizes how severe the criticism is. Unsparing suggests showing no leniency or restraint: an unsparing assessment. A review can be all three.",
+     "test": "Crushing or humiliating scorn? *Withering*. Very severe criticism? *Scathing*. Showing no leniency or restraint? *Unsparing*. The same attack may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "withering",
+       "met": false
+      },
+      {
+       "word": "scathing",
+       "met": false
+      },
+      {
+       "word": "unsparing",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Crushing or humiliating scorn?",
+        "answer": "Withering"
+       },
+       {
+        "question": "Very severe criticism?",
+        "answer": "Scathing"
+       },
+       {
+        "question": "Showing no leniency or restraint?",
+        "answer": "Unsparing"
+       }
+      ],
+      "rest": "The same attack may fit all three."
+     }
+    }
+   ],
    "number": 14,
    "previous": "919354b8",
    "next": "1936c447",
@@ -575,7 +1086,43 @@
     }
    ],
    "explanation": "Had not scrupled means Searle felt no moral hesitation about calling Manning a thief. Now Talbot reports a panegyric, a tribute of lavish praise, from the same man, and credits the change to the Holy Ghost. Strachey supplies another explanation: instead of dismissing Searle as oeconomus, the manager of the archbishop’s household, Manning kept him on at a higher salary. The poor man’s gratitude brings the apparent change of heart down to a material benefit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/qualm+scruple+misgiving",
+     "gloss": "uneasy doubt, moral hesitation, and worry about a decision or outcome",
+     "parting": "A qualm, a scruple and a misgiving can all be an uneasy doubt about the same action. Qualm highlights the troubled feeling, often about whether something is right or wise. Scruple more specifically concerns what is morally right or proper. Misgiving stresses worry or apprehension about a decision or its consequences, and that worry can also be about right and wrong. These are differences of emphasis, not separate feelings that rule one another out.",
+     "test": "Hesitating over whether it is right to read someone’s private letter? Qualm or scruple. Worried about how a plan will turn out? Qualm or misgiving. Scruple puts the moral question first, while misgiving draws attention to the outcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "qualm",
+       "met": false
+      },
+      {
+       "word": "scruple",
+       "met": true
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hesitating over whether it is right to read someone’s private letter?",
+        "answer": "Qualm or scruple"
+       },
+       {
+        "question": "Worried about how a plan will turn out?",
+        "answer": "Qualm or misgiving"
+       }
+      ],
+      "rest": "Scruple puts the moral question first, while misgiving draws attention to the outcome."
+     }
+    }
+   ],
    "number": 15,
    "previous": "b2feb9f8",
    "next": "26b18c1d",
@@ -649,7 +1196,39 @@
     }
    ],
    "explanation": "To whet an appetite is to sharpen it as one sharpens a blade. In Strachey’s view, Manning spent years pretending to accept other people’s authority and hated doing it. That only made him hungrier for power. He grabs it with the “avidity,” or intense eagerness, of an autocrat, a ruler who wants to make every decision himself. The repeated “rule” leaves no doubt that he means to use his new power.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hunger-and-drink/c/whet+wet",
+     "gloss": "sharpening or making damp",
+     "parting": "Whet and wet sound the same in many accents but have different meanings. Whet means to sharpen—literally a blade, or figuratively an appetite, interest or curiosity. Wet means to make damp. Write whet your appetite when you mean to stimulate it, but wet your whistle when you mean to have a drink.",
+     "test": "Making a blade sharper or stirring someone’s interest? *Whet*. Making something damp? *Wet*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whet",
+       "met": true
+      },
+      {
+       "word": "wet",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making a blade sharper or stirring someone’s interest?",
+        "answer": "Whet"
+       },
+       {
+        "question": "Making something damp?",
+        "answer": "Wet"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "26b18c1d",
    "next": "12bd298f",
@@ -686,7 +1265,47 @@
     }
    ],
    "explanation": "Inopportune means that the time is wrong. The churchmen can accept the teaching about the Pope and still fear that announcing it now will shock people who do not understand the finer points of Catholic belief. They hesitate twice over “and yet” before raising even this mild objection. Only in the next question do they admit to themselves that the declaration might cause a scandal.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/inopportune+ill-timed+untimely",
+     "gloss": "a formal word for inconveniently timed, a plain one for badly timed, and too soon or wrong for the moment",
+     "parting": "Inopportune, ill-timed and untimely can all describe something happening at an unsuitable moment. Ill-timed is plain wording, while inopportune is more formal. An ill-timed or inopportune proposal may be reasonable in itself, though neither word settles that. Untimely also means happening too soon, before its proper time, especially in phrases such as an untimely death or an untimely end. The same interruption can be inopportune, ill-timed or untimely and context shows whether untimely means badly timed or too early.",
+     "test": "A formal word for an inconvenient moment? Inopportune. A plain word for a visit that comes at the wrong time? Ill-timed. Happening before the proper time, especially when describing a death or an end? Untimely. Untimely can also mean badly timed, so all three can describe an interruption at an unsuitable moment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inopportune",
+       "met": true
+      },
+      {
+       "word": "ill-timed",
+       "met": false
+      },
+      {
+       "word": "untimely",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for an inconvenient moment?",
+        "answer": "Inopportune"
+       },
+       {
+        "question": "A plain word for a visit that comes at the wrong time?",
+        "answer": "Ill-timed"
+       },
+       {
+        "question": "Happening before the proper time, especially when describing a death or an end?",
+        "answer": "Untimely"
+       }
+      ],
+      "rest": "Untimely can also mean badly timed, so all three can describe an interruption at an unsuitable moment."
+     }
+    }
+   ],
    "number": 18,
    "previous": "c29e4050",
    "next": "6c2dbffc",
@@ -723,7 +1342,55 @@
     }
    ],
    "explanation": "Incongruous makes the Cardinal’s hat seem out of place among the quiet stone surroundings. Strachey delays naming the object while describing its dust and tassels, so the last word has the force of a discovery. A badge of rank has become a neglected trophy. The small surviving object lets the portrait end with a visible measure of fading fame.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/incongruous+disparate+out-of-place",
+     "gloss": "out of keeping, unlike each other, not belonging or feeling that way, or outside the pattern",
+     "parting": "Incongruous, disparate, out of place and anomalous all involve a comparison, whether between things or between something and its setting or the usual pattern for its kind. Disparate compares things with one another: they differ markedly in kind or character. Incongruous sets a thing against its surroundings or what is expected: it jars with what is around it, sometimes to comic effect. Out of place is the plain phrase for the same mismatch, and is said of people’s feelings too: she felt out of place at the party. Anomalous describes something that departs from a rule or the expected pattern for its kind. The departure need not mean anything is wrong.",
+     "test": "Things markedly unlike each other in kind? *Disparate*. Something that jars with its surroundings? *Incongruous* or *out of place*. A plain phrase for something that does not belong where it is, or someone feeling awkward where they are? *Out of place*. An exception to the rule for its kind? *Anomalous*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incongruous",
+       "met": true
+      },
+      {
+       "word": "disparate",
+       "met": false
+      },
+      {
+       "word": "out of place",
+       "met": false
+      },
+      {
+       "word": "anomalous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Things markedly unlike each other in kind?",
+        "answer": "Disparate"
+       },
+       {
+        "question": "Something that jars with its surroundings?",
+        "answer": "Incongruous or out of place"
+       },
+       {
+        "question": "A plain phrase for something that does not belong where it is, or someone feeling awkward where they are?",
+        "answer": "Out of place"
+       },
+       {
+        "question": "An exception to the rule for its kind?",
+        "answer": "Anomalous"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "12bd298f",
    "next": "4c5a9e6a",
@@ -760,7 +1427,47 @@
     }
    ],
    "explanation": "An impetus is a force that sets something in motion or keeps it going. Strachey uses the word for what drove Nightingale to work so hard. The familiar story makes it easy to picture her gently comforting a dying soldier. Strachey’s “Demon” suggests a fiercer side to her devotion. She seems unable to stop working, as if some force inside her were giving the orders.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/k/momentum+impetus+drive",
+     "gloss": "continuing progress, a push forward, and personal determination or an organized effort",
+     "parting": "Momentum, impetus and drive all help get or keep things moving, though each usually has a different focus: ongoing progress, a motivating push or human determination. Momentum and impetus overlap, since a reform campaign can gain either. Literally, momentum is an object’s quantity of motion, which depends on its mass and velocity; figuratively, it is progress that tends to continue once it is under way: the campaign has momentum. Impetus is the push that starts or speeds something, often coming from outside: the report gave impetus to reform. Drive is the energy and determination a person brings to a task, and it can also mean an organized effort toward a goal: a recruitment drive.",
+     "test": "Progress already under way that tends to carry on? *Momentum*. A push that starts or speeds progress? *Impetus*. A person’s energy and determination, or an organized campaign? *Drive*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "momentum",
+       "met": false
+      },
+      {
+       "word": "impetus",
+       "met": true
+      },
+      {
+       "word": "drive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Progress already under way that tends to carry on?",
+        "answer": "Momentum"
+       },
+       {
+        "question": "A push that starts or speeds progress?",
+        "answer": "Impetus"
+       },
+       {
+        "question": "A person’s energy and determination, or an organized campaign?",
+        "answer": "Drive"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "6c2dbffc",
    "next": "eef31372",
@@ -797,7 +1504,55 @@
     }
    ],
    "explanation": "Summarily makes the rejection abrupt and without extended consideration. The large purpose Florence has proposed disappears into the small domestic action of her mother returning to embroidery. The contrast gives the sentence its sting: what is a possible life’s work to one woman is a disturbance successfully put aside by the other.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/summarily+hastily+abruptly",
+     "gloss": "without the usual formalities, hurriedly, suddenly or without ceremony",
+     "parting": "Summarily, hastily, abruptly and unceremoniously can all describe the same event, such as a dismissal, yet each stresses a different quality. Doing something summarily means skipping the usual steps or giving it little consideration, often acting quickly. Acting hastily means acting in a hurry, sometimes with too little thought or care. Abruptly means suddenly, with no gradual transition, and when said of speech or behavior it can also mean curtly. Unceremoniously means without ceremony or formality, often with little courtesy. A single dismissal can be all four: done at once without the usual steps, hurried, sudden and lacking courtesy. The words draw attention to different features of an event. Using one does not automatically imply that someone ought to have waited or given the matter more thought.",
+     "test": "Dismissed without going through the usual steps? *Summarily*. Dismissed in a hurry? *Hastily*. Dismissed suddenly, with no lead-up? *Abruptly*. Dismissed with a rough shove toward the door? *Unceremoniously*. One dismissal can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "summarily",
+       "met": true
+      },
+      {
+       "word": "hastily",
+       "met": false
+      },
+      {
+       "word": "abruptly",
+       "met": false
+      },
+      {
+       "word": "unceremoniously",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dismissed without going through the usual steps?",
+        "answer": "Summarily"
+       },
+       {
+        "question": "Dismissed in a hurry?",
+        "answer": "Hastily"
+       },
+       {
+        "question": "Dismissed suddenly, with no lead-up?",
+        "answer": "Abruptly"
+       },
+       {
+        "question": "Dismissed with a rough shove toward the door?",
+        "answer": "Unceremoniously"
+       }
+      ],
+      "rest": "One dismissal can be all four."
+     }
+    }
+   ],
    "number": 21,
    "previous": "4c5a9e6a",
    "next": "15fab96a",
@@ -834,7 +1589,47 @@
     }
    ],
    "explanation": "To circumvent an obstacle is to find a way around it. Strachey praises Nightingale’s skill at overcoming the pernicious, or harmful, effects of official procedure, then shows a case that defeats even her. The Purveyor, an official responsible for supplies, requires a Board’s authorization to unpack shirts already on hand. The three-week delay turns an administrative formality into a barrier between the patients and the care it should help provide.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/circumvent+evade+bypass",
+     "gloss": "getting past an obstacle: by finding a way around it (often a clever one), by dodging it or by simply going around",
+     "parting": "Circumvent, evade and bypass can all describe getting around an obstacle or restriction. Circumvent often emphasizes finding a clever way around it. Evade emphasizes escaping or avoiding something, including a pursuer, responsibility or direct answer. Bypass emphasizes going around something or leaving out an intermediate step. The same rule can be circumvented, evaded or bypassed; none of these words alone establishes whether the action is lawful or honest.",
+     "test": "Finding a way around a restriction? Circumvent, evade or bypass. Dodging a pursuer or a direct question? Evade. Which verb emphasizes skipping a step, as when you go straight to the director? Bypass. The same maneuver may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "circumvent",
+       "met": true
+      },
+      {
+       "word": "evade",
+       "met": false
+      },
+      {
+       "word": "bypass",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Finding a way around a restriction?",
+        "answer": "Circumvent, evade or bypass"
+       },
+       {
+        "question": "Dodging a pursuer or a direct question?",
+        "answer": "Evade"
+       },
+       {
+        "question": "Which verb emphasizes skipping a step, as when you go straight to the director?",
+        "answer": "Bypass"
+       }
+      ],
+      "rest": "The same maneuver may fit more than one."
+     }
+    }
+   ],
    "number": 22,
    "previous": "eef31372",
    "next": "e21c3607",
@@ -871,7 +1666,47 @@
     }
    ],
    "explanation": "Ventured makes the doctor’s objection sound like a risk. Nightingale’s short reply closes the discussion by turning the apparently impossible task into a requirement. The remembered authority lies in her quiet certainty, not in a raised voice. Repeating quietly at the end gives that restraint the final emphasis.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/venture+dare+presume",
+     "gloss": "trying something risky, showing courage or defiance, or assuming a right you may not have",
+     "parting": "Venture, dare and presume can all describe saying or doing something that someone might object to. Venture and dare can also describe taking a risk. Venture often introduces a remark tentatively or politely; dare brings out the courage or defiance involved. “Venture to ask” and “dare to ask” can describe the same question. “Presume to” treats an action as taking a liberty or assuming a right that may not be justified. It can accuse someone of overstepping, or acknowledge that possibility in your own apology. “How dare you” can express a similar objection.",
+     "test": "Risking an unwelcome or uncertain step? Venture or dare. Courage to act, or defiance in acting? Dare. Possibly overstepping? Presume. Venture and dare may fit the same action; “how dare you” and “do not presume to” can both object to a liberty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venture",
+       "met": true
+      },
+      {
+       "word": "dare",
+       "met": false
+      },
+      {
+       "word": "presume",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Risking an unwelcome or uncertain step?",
+        "answer": "Venture or dare"
+       },
+       {
+        "question": "Courage to act, or defiance in acting?",
+        "answer": "Dare"
+       },
+       {
+        "question": "Possibly overstepping?",
+        "answer": "Presume"
+       }
+      ],
+      "rest": "Venture and dare may fit the same action; “how dare you” and “do not presume to” can both object to a liberty."
+     }
+    }
+   ],
    "number": 23,
    "previous": "15fab96a",
    "next": "715177e2",
@@ -908,7 +1743,47 @@
     }
    ],
    "explanation": "Unsparing gives Nightingale’s criticism no leniency or restraint. The machine-gun comparison makes her sarcasm both accurately aimed and relentlessly destructive. Searched turns the officials into a line under fire. In this portrait, the same energy that sustains her work becomes a formidable weapon against those who obstruct it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/withering+scathing",
+     "gloss": "scornful and crushing, fiercely critical, or holding nothing back",
+     "parting": "Withering, scathing and unsparing can all describe harsh criticism. Withering suggests scorn that makes its target feel small or humiliated, as in a withering look or reply. Scathing emphasizes how severe the criticism is. Unsparing suggests showing no leniency or restraint: an unsparing assessment. A review can be all three.",
+     "test": "Crushing or humiliating scorn? *Withering*. Very severe criticism? *Scathing*. Showing no leniency or restraint? *Unsparing*. The same attack may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "withering",
+       "met": false
+      },
+      {
+       "word": "scathing",
+       "met": false
+      },
+      {
+       "word": "unsparing",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Crushing or humiliating scorn?",
+        "answer": "Withering"
+       },
+       {
+        "question": "Very severe criticism?",
+        "answer": "Scathing"
+       },
+       {
+        "question": "Showing no leniency or restraint?",
+        "answer": "Unsparing"
+       }
+      ],
+      "rest": "The same attack may fit all three."
+     }
+    }
+   ],
    "number": 24,
    "previous": "e21c3607",
    "next": "2d59330b",
@@ -945,7 +1820,43 @@
     }
    ],
    "explanation": "A fulcrum is the fixed support on which a lever turns. With that support, a person can lift a great weight. Nightingale hoped to use the reputation she had won in the Crimea to bring about much larger changes. For the public, the war was the whole story of her life. For her, it gave her the means to begin her most important work.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-as-metaphor/k/fulcrum+pivot",
+     "gloss": "a lever’s support or a source of leverage, and a point something turns around or depends on",
+     "parting": "A fulcrum and a pivot can be the same point. Fulcrum draws attention to the support on which a lever turns. Where the support sits affects how much force the lever can exert. Pivot draws attention to the point around which something turns. Figuratively, a fulcrum can give someone leverage, and the pivot of a plot is the person or event on which the story turns. Either word can name someone or something that plays a central part.",
+     "test": "The support on which a lever rests and turns? *Fulcrum* or *pivot*. A source of leverage in an undertaking? *Fulcrum*. The pin around which a hinge turns? *Pivot*. Either word can describe someone or something that plays a central part.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fulcrum",
+       "met": true
+      },
+      {
+       "word": "pivot",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The support on which a lever rests and turns?",
+        "answer": "Fulcrum or pivot"
+       },
+       {
+        "question": "A source of leverage in an undertaking?",
+        "answer": "Fulcrum"
+       },
+       {
+        "question": "The pin around which a hinge turns?",
+        "answer": "Pivot"
+       }
+      ],
+      "rest": "Either word can describe someone or something that plays a central part."
+     }
+    }
+   ],
    "number": 25,
    "previous": "715177e2",
    "next": "871e7137",
@@ -991,7 +1902,86 @@
     }
    ],
    "explanation": "Laconic gives the compressed telegram an extreme brevity. The qualifications that made Panmure’s request sound careful have disappeared, leaving a blunt instruction to favor his nephew. Discretion gives the telegraphist freedom to decide how to shorten the message. The use of that freedom exposes what the minister’s fuller wording had softened. The message then becomes a byword for favoritism: “deserving nephews” is the narrator’s ironic name for relatives whose connection recommends them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/r/laconic+brief",
+     "gloss": "a literary word for using very few words, and a plain word for a short reply or account",
+     "parting": "Laconic and brief can both mean using few words, though laconic is the literary word and narrower in use. Laconic can describe a person, reply or style that uses very few words and often hints at reserve or dry wit. The word comes from Laconia, home of the Spartans, who were famous for curt replies. Brief is the plain one and measures only length: a brief answer, a brief word or a brief account.",
+     "test": "Emphasizing how few words a person uses, often leaving more unsaid? *Laconic*. Simply saying that a reply or account is short? *Brief*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laconic",
+       "met": true
+      },
+      {
+       "word": "brief",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how few words a person uses, often leaving more unsaid?",
+        "answer": "Laconic"
+       },
+       {
+        "question": "Simply saying that a reply or account is short?",
+        "answer": "Brief"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "freedom-and-constraint/k/license+latitude+leeway",
+     "gloss": "permission or excessive liberty, scope, flexibility, and freedom to decide",
+     "parting": "License, latitude, leeway and discretion all deal with freedom to act or decide. License can mean permission to act, freedom to depart from convention or freedom carried beyond proper limits. Latitude is scope for action or thought. Leeway emphasizes room to adjust, including flexibility over time, money or rules. Discretion is freedom to decide by one’s own judgment. An editor given latitude, leeway or discretion may have the same freedom: the words bring out its scope, flexibility or reliance on judgment. Who grants the freedom is not what sets them apart.",
+     "test": "Permission to act? License. Freedom to change an editor’s plan as you see fit? License, latitude, leeway or discretion. Which word especially suggests a margin for error? Leeway. Freedom to decide by your own judgment? Discretion. All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "license",
+       "met": false
+      },
+      {
+       "word": "latitude",
+       "met": false
+      },
+      {
+       "word": "leeway",
+       "met": false
+      },
+      {
+       "word": "discretion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Permission to act?",
+        "answer": "License"
+       },
+       {
+        "question": "Freedom to change an editor’s plan as you see fit?",
+        "answer": "License, latitude, leeway or discretion"
+       },
+       {
+        "question": "Which word especially suggests a margin for error?",
+        "answer": "Leeway"
+       },
+       {
+        "question": "Freedom to decide by your own judgment?",
+        "answer": "Discretion"
+       }
+      ],
+      "rest": "All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits."
+     }
+    }
+   ],
    "number": 26,
    "previous": "2d59330b",
    "next": "4fd33662",
@@ -1028,7 +2018,55 @@
     }
    ],
    "explanation": "Irksome makes Nightingale’s demands a persistent annoyance to Panmure. His thoughts escape to a subject he would find more agreeable, before the language of duty apparently calls him back. The last phrase overturns that appearance. His resignation is to doing as little as possible, which makes the solemn declaration of duty sound hollow.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/galling+annoying",
+     "gloss": "an irritation that often stings with unfairness or humiliation, the everyday word for something irritating, something irritating or wearisome, and a formal word for something troublesome",
+     "parting": "Galling, annoying, irksome and vexatious all describe things that provoke displeasure, though they differ in tone and emphasis. Annoying is the everyday word for anything that causes irritation. Galling often emphasizes the sting of humiliation or unfairness. Irksome means irritating or wearisome, and it is often said of duties, restrictions or other things people have to endure. Vexatious is a formal word for something that causes bother, trouble or frustration. The same delay or demand can fit several of these descriptions.",
+     "test": "Stinging or provoking resentment, often from humiliation or unfairness? *Galling*. The everyday word for something that causes irritation? *Annoying*. Which word emphasizes how tiresome something is to endure? *Irksome*. Troublesome or frustrating, in a formal word? *Vexatious*. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "galling",
+       "met": false
+      },
+      {
+       "word": "annoying",
+       "met": false
+      },
+      {
+       "word": "irksome",
+       "met": true
+      },
+      {
+       "word": "vexatious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stinging or provoking resentment, often from humiliation or unfairness?",
+        "answer": "Galling"
+       },
+       {
+        "question": "The everyday word for something that causes irritation?",
+        "answer": "Annoying"
+       },
+       {
+        "question": "Which word emphasizes how tiresome something is to endure?",
+        "answer": "Irksome"
+       },
+       {
+        "question": "Troublesome or frustrating, in a formal word?",
+        "answer": "Vexatious"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 27,
    "previous": "871e7137",
    "next": "9e47d3bc",
@@ -1065,7 +2103,55 @@
     }
    ],
    "explanation": "Peremptory gives the Prime Minister’s letter the force of an instruction expected to settle the matter. Panmure defeats it through delay rather than open argument. Triumphantly then describes a thoroughly unsuitable result. The sentence makes an administrative victory belong to the person who has successfully obstructed a useful change.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "leadership-and-tyranny/k/peremptory+imperious+high-handed",
+     "gloss": "insisting on compliance, expecting obedience, disregarding others and taking control",
+     "parting": "Peremptory, imperious, high-handed and masterful can all describe a forceful way of dealing with others, though each points to something different. Peremptory suggests that refusal or discussion will not be accepted. Imperious suggests arrogantly expecting to be obeyed. High-handed criticizes someone for disregarding other people’s wishes or rights. Masterful emphasizes taking control and imposing one’s will, which may be admired or resented. Several may fit the same person or action.",
+     "test": "No refusal or discussion accepted? Peremptory. Arrogantly expecting obedience? Imperious. Disregarding others’ wishes or rights? High-handed. Forcefully taking control? Masterful. Choose the feature being emphasized; more than one can apply.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "peremptory",
+       "met": true
+      },
+      {
+       "word": "imperious",
+       "met": false
+      },
+      {
+       "word": "high-handed",
+       "met": false
+      },
+      {
+       "word": "masterful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "No refusal or discussion accepted?",
+        "answer": "Peremptory"
+       },
+       {
+        "question": "Arrogantly expecting obedience?",
+        "answer": "Imperious"
+       },
+       {
+        "question": "Disregarding others’ wishes or rights?",
+        "answer": "High-handed"
+       },
+       {
+        "question": "Forcefully taking control?",
+        "answer": "Masterful"
+       }
+      ],
+      "rest": "Choose the feature being emphasized; more than one can apply."
+     }
+    }
+   ],
    "number": 28,
    "previous": "4fd33662",
    "next": "540933a6",
@@ -1102,7 +2188,39 @@
     }
    ],
    "explanation": "An autocratic ruler can make decisions without having to answer to anyone else. Strachey compares Nightingale to emperors who seemed more powerful because so few people ever saw them. She could enjoy both “obscurity and fame” because everyone knew her name while very few could get near her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "leadership-and-tyranny/r/autocratic+dictatorial",
+     "gloss": "concentrated control and insistence on obedience",
+     "parting": "Autocratic and dictatorial overlap strongly: both can describe concentrated power or a person who expects obedience. Autocratic often puts the focus on concentrated control over decisions, while dictatorial often criticizes someone for insisting on having their own way. Both apply to governments and everyday relationships. Autocratic need not imply cruelty, but it is not simply a neutral or formal equivalent of dictatorial.",
+     "test": "Is the main point that one person controls the decisions? Autocratic. Is the insistence on obedience what stands out? Dictatorial. Both may describe the same ruler, manager or manner; the difference is often emphasis.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "autocratic",
+       "met": true
+      },
+      {
+       "word": "dictatorial",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that one person controls the decisions?",
+        "answer": "Autocratic"
+       },
+       {
+        "question": "Is the insistence on obedience what stands out?",
+        "answer": "Dictatorial"
+       }
+      ],
+      "rest": "Both may describe the same ruler, manager or manner; the difference is often emphasis."
+     }
+    }
+   ],
    "number": 29,
    "previous": "9e47d3bc",
    "next": "d7de5d83",
@@ -1139,7 +2257,55 @@
     }
    ],
    "explanation": "Singular means remarkably unusual. What strikes Strachey as so strange about these pages is how closely Nightingale connects God with the practical work of improving sanitation. He jokes that she has given God a job as an engineer. Even the Almighty, it seems, might find it exhausting to work for her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/singular+idiosyncratic+sui-generis",
+     "gloss": "remarkable or unique, personal and possibly odd, in its own class, or too good or distinctive to copy",
+     "parting": "Singular, idiosyncratic, sui generis and inimitable all describe something that stands apart from the ordinary, though they emphasize different qualities. Singular can mean remarkably unusual, exceptionally good or unique. Idiosyncratic emphasizes features particular to a person or thing, often with a suggestion of oddness. Sui generis means of its own kind, placing something in a class of its own. A speaker can use it that way without expressing admiration. Inimitable means too excellent or distinctive to imitate successfully, and is usually praise. One style can be singular, idiosyncratic and inimitable. Singular highlights how unusual it is, idiosyncratic points to its individual character and inimitable means others cannot successfully copy it.",
+     "test": "Describing someone’s courage as exceptional? *Singular*. Particular to a person or thing? *Idiosyncratic*. Unique, in a class of its own? *Singular* or *sui generis*. Too excellent or distinctive to imitate successfully? *Inimitable*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "singular",
+       "met": true
+      },
+      {
+       "word": "idiosyncratic",
+       "met": false
+      },
+      {
+       "word": "sui generis",
+       "met": false
+      },
+      {
+       "word": "inimitable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Describing someone’s courage as exceptional?",
+        "answer": "Singular"
+       },
+       {
+        "question": "Particular to a person or thing?",
+        "answer": "Idiosyncratic"
+       },
+       {
+        "question": "Unique, in a class of its own?",
+        "answer": "Singular or sui generis"
+       },
+       {
+        "question": "Too excellent or distinctive to imitate successfully?",
+        "answer": "Inimitable"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 30,
    "previous": "540933a6",
    "next": "98f7267f",
@@ -1185,7 +2351,39 @@
     }
    ],
    "explanation": "Taken aback catches Nightingale’s surprise when the Aga Khan asks, “Do you think you are improving?” She asks what the visitor means, then judges him by her own practical standard. Sanitary concerns hygiene and health: drainage and ventilation show what improvement means to her. To the Aga Khan it means believing more in God. Her verdict leaves those two measures of improvement quietly at odds.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clean-and-dirty/c/sanitary+sanitarium",
+     "gloss": "about hygiene; a place for medical treatment and recovery",
+     "parting": "Sanitary and sanitarium come from the same Latin word for health and look alike, but one describes hygiene and the other names a place. Sanitary can describe surroundings clean enough to help prevent disease, as in sanitary conditions, and it can also refer to the drains, toilets and water supply that help prevent disease; a sanitary inspector checks those facilities. A sanitarium was a place where people went for rest and treatment during long illnesses, especially tuberculosis; such institutions belong mostly to the past.",
+     "test": "Describing conditions, drains or habits that keep disease away? *Sanitary*. A place where people with a long illness went to recover? *Sanitarium*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sanitary",
+       "met": true
+      },
+      {
+       "word": "sanitarium",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Describing conditions, drains or habits that keep disease away?",
+        "answer": "Sanitary"
+       },
+       {
+        "question": "A place where people with a long illness went to recover?",
+        "answer": "Sanitarium"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "d7de5d83",
    "next": "871b1d5b",
@@ -1222,7 +2420,55 @@
     }
    ],
    "explanation": "Bestowed is a formal way of saying “given,” fitting for a public honor. Merit is the quality that makes someone deserve a reward. Why should it be “remarkable” that the Order of Merit goes to someone who deserves it? Strachey slyly suggests that people sometimes receive other honors for quite different reasons.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "giving-and-taking/k/give+grant+bestow",
+     "gloss": "giving in the everyday sense, allowing a request or giving a right, giving formally, or furnishing lasting funds or a quality",
+     "parting": "Give, grant, bestow and endow describe ways of providing something, from an ordinary gift to permission, an honor or lasting support. Give is the everyday verb for letting someone have something. Grant often means allowing what is requested or providing something within one’s power, such as leave, an interview or a right. Bestow is more formal and can lend a ceremonial air to an honor or favor, though with a smile or glance it may sound playful. Endow can mean setting up lasting financial support, as with a fund for a college or prize. Endowed with describes possessing a quality or capacity, often presented as a gift or natural aptitude.",
+     "test": "The everyday word for letting someone have something? Give. Emphasizing the giver’s authority to approve a request? Grant. Presenting an honor, gift or favor with a formal tone? Bestow. Providing lasting funds, or furnishing a person or thing with a quality? Endow. The same honor may be given, granted or bestowed; grant often emphasizes allowing a request.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "give",
+       "met": false
+      },
+      {
+       "word": "grant",
+       "met": false
+      },
+      {
+       "word": "bestow",
+       "met": true
+      },
+      {
+       "word": "endow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for letting someone have something?",
+        "answer": "Give"
+       },
+       {
+        "question": "Emphasizing the giver’s authority to approve a request?",
+        "answer": "Grant"
+       },
+       {
+        "question": "Presenting an honor, gift or favor with a formal tone?",
+        "answer": "Bestow"
+       },
+       {
+        "question": "Providing lasting funds, or furnishing a person or thing with a quality?",
+        "answer": "Endow"
+       }
+      ],
+      "rest": "The same honor may be given, granted or bestowed; grant often emphasizes allowing a request."
+     }
+    }
+   ],
    "number": 32,
    "previous": "98f7267f",
    "next": "3058a721",
@@ -1259,7 +2505,39 @@
     }
    ],
    "explanation": "Infirmity, in a phrase Strachey quotes from an earlier account of Arnold, turns a dislike of getting up early into something close to a weakness of his constitution, his physical makeup. The comparison with religious doubt places an ordinary daily difficulty beside a major question of faith. Arnold has overcome both, Strachey says, but getting out of bed proves the less complete victory. The solemn account of self-discipline acquires a familiar human scale.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/r/debility+weakness",
+     "gloss": "the everyday word for lack of strength, or a more formal word for weakness of body or mind",
+     "parting": "Weakness and infirmity both name a lack of strength, though weakness is the everyday word and covers far more ground. Weakness applies to a body, a structure or an argument, and can also mean a fault or a fondness: a weakness for sweets. Infirmity is more formal and commonly names bodily frailty or an ailment, especially with age, though it can also name a failing of character. The same physical limitation can be called either one, and an infirmity does not have to last for any set time.",
+     "test": "The general word for lack of strength or a fault? Weakness. A more formal word, commonly for bodily frailty or an ailment, especially in connection with aging? Infirmity. Either can describe a physical limitation or a failing of character.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weakness",
+       "met": false
+      },
+      {
+       "word": "infirmity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for lack of strength or a fault?",
+        "answer": "Weakness"
+       },
+       {
+        "question": "A more formal word, commonly for bodily frailty or an ailment, especially in connection with aging?",
+        "answer": "Infirmity"
+       }
+      ],
+      "rest": "Either can describe a physical limitation or a failing of character."
+     }
+    }
+   ],
    "number": 33,
    "previous": "871b1d5b",
    "next": "847f2af9",
@@ -1296,7 +2574,51 @@
     }
    ],
    "explanation": "Omnipresent makes Arnold’s authority seem present everywhere even while he rules from a distance. The heavenly comparison turns school government into a divine order, with chosen pupils exercising the headmaster’s power. The short repetition of remotely emphasizes the apparent paradox: he need not be personally near for his authority to be felt.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/ubiquitous+widespread",
+     "gloss": "found at every turn, spread over a wide area or among many people, common and usually unwelcome, or pervading every place",
+     "parting": "All four words describe how common something is in a place or among a group of people. They differ in how widely it occurs and sometimes in whether it is welcome. Ubiquitous and omnipresent both mean present everywhere, literally or seemingly: ubiquitous phones, omnipresent advertising. Ubiquitous often describes things encountered at every turn, while omnipresent can give a grander sense of an all-pervading presence. Widespread means present across a large area or among many people, without claiming that something is everywhere. Rife means common or prevalent, especially of something unwelcome, and normally follows a verb or takes “with”: rumors are rife, a town rife with gossip.",
+     "test": "Present everywhere, or seeming to be? Ubiquitous or omnipresent. Which word fits before “support” to say that many people backed a plan? Widespread. Common throughout a community, as corruption or rumors may be? Rife or widespread. The phrase “corruption is rife” shows how rife often follows a verb.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ubiquitous",
+       "met": false
+      },
+      {
+       "word": "widespread",
+       "met": false
+      },
+      {
+       "word": "rife",
+       "met": false
+      },
+      {
+       "word": "omnipresent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Present everywhere, or seeming to be?",
+        "answer": "Ubiquitous or omnipresent"
+       },
+       {
+        "question": "Which word fits before “support” to say that many people backed a plan?",
+        "answer": "Widespread"
+       },
+       {
+        "question": "Common throughout a community, as corruption or rumors may be?",
+        "answer": "Rife or widespread"
+       }
+      ],
+      "rest": "The phrase “corruption is rife” shows how rife often follows a verb."
+     }
+    }
+   ],
    "number": 34,
    "previous": "3058a721",
    "next": "aa579c7c",
@@ -1333,7 +2655,47 @@
     }
    ],
    "explanation": "Providential suggests that a higher power has kindly arranged things. Arnold thinks Greek and Latin are a gift to the young. Strachey wonders how lucky that makes the teacher who has spent his life learning them. Now Arnold can keep the boys hard at work on the rules of grammar and verse and feel sure he is doing them good.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/lucky+fortunate+providential",
+     "gloss": "good fortune in everyday words, the same in a more formal word, and especially favorable timing or divine care",
+     "parting": "Lucky, fortunate and providential can all describe favorable circumstances, though providential can also express belief in divine care. Lucky and fortunate are closest: fortunate is often slightly more formal, but either can describe an escape, a childhood or a helpful encounter. Providential can attribute events to divine care, or describe good fortune as if a protective power arranged it; in ordinary use it may simply emphasize especially favorable timing. The difference is not chance versus circumstance: the same event can be lucky, fortunate and providential.",
+     "test": "Good fortune in ordinary wording? Lucky or fortunate. Good fortune, in a word that often sounds slightly more formal? Fortunate. Divine care, or especially favorable circumstances as if help had been arranged? Providential. The same event may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lucky",
+       "met": false
+      },
+      {
+       "word": "fortunate",
+       "met": false
+      },
+      {
+       "word": "providential",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Good fortune in ordinary wording?",
+        "answer": "Lucky or fortunate"
+       },
+       {
+        "question": "Good fortune, in a word that often sounds slightly more formal?",
+        "answer": "Fortunate"
+       },
+       {
+        "question": "Divine care, or especially favorable circumstances as if help had been arranged?",
+        "answer": "Providential"
+       }
+      ],
+      "rest": "The same event may fit all three."
+     }
+    }
+   ],
    "number": 35,
    "previous": "847f2af9",
    "next": "b85f816b",
@@ -1370,7 +2732,55 @@
     }
    ],
    "explanation": "Toleration means allowing people to express views you disagree with. Arnold claims to believe in it, but Strachey jokes that he only tolerates people who agree with him. Britain used to send convicted prisoners to Australia, and “Botany Bay” was a familiar name for that punishment. Arnold sounds as if he is offering Mill the freedom to speak until we realize he is proposing to send him away as a prisoner.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/sufferance+tolerance+permission",
+     "gloss": "being merely put up with, willingness to accept or endure, consent, and actually allowing something",
+     "parting": "Sufferance, tolerance, toleration and permission all concern allowing something or putting up with it, and they emphasize different ways of doing that. On sufferance suggests being allowed to stay without a welcome or any assurance of remaining. Tolerance is often a person’s willingness to accept differences or endure annoyance. Toleration often refers to the practice of allowing something, especially beliefs or conduct people reject, though it overlaps with tolerance and is not limited to official policy. Permission is consent to do something; it may be stated or implied and need not involve dislike.",
+     "test": "Grudging acceptance, as in being allowed to stay without a welcome? Sufferance. Willingness to accept or endure? Tolerance. Consent to act, whether stated or implied? Permission. The act or practice of allowing something, especially a disputed belief? Toleration or tolerance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sufferance",
+       "met": false
+      },
+      {
+       "word": "tolerance",
+       "met": false
+      },
+      {
+       "word": "permission",
+       "met": false
+      },
+      {
+       "word": "toleration",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Grudging acceptance, as in being allowed to stay without a welcome?",
+        "answer": "Sufferance"
+       },
+       {
+        "question": "Willingness to accept or endure?",
+        "answer": "Tolerance"
+       },
+       {
+        "question": "Consent to act, whether stated or implied?",
+        "answer": "Permission"
+       },
+       {
+        "question": "The act or practice of allowing something, especially a disputed belief?",
+        "answer": "Toleration or tolerance"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "aa579c7c",
    "next": "ea9e018e",
@@ -1407,7 +2817,39 @@
     }
    ],
    "explanation": "Probing makes Ward’s questions search beneath the surface of Arnold’s position. None has been satisfactorily answered, yet the argument has a very definite physical result. Ward returns to further religious controversy; Arnold goes to bed for thirty-six hours. The sentence gives intellectual persistence a comic aftermath without pretending the debate has reached a conclusion.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "knowledge-and-learning/k/probing+prying+questing",
+     "gloss": "trying to find something out: examining closely, or intruding into private matters",
+     "parting": "Probing and prying can both describe questions or looks that seek information. Probing emphasizes a thorough, searching examination. Prying criticizes intrusion into private affairs. The same questions can be probing and prying: they may examine something closely while being unwelcome.",
+     "test": "A thorough, searching examination? Probing. Intrusion into private affairs? Prying. Both may describe the same questions or attention.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "probing",
+       "met": true
+      },
+      {
+       "word": "prying",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A thorough, searching examination?",
+        "answer": "Probing"
+       },
+       {
+        "question": "Intrusion into private affairs?",
+        "answer": "Prying"
+       }
+      ],
+      "rest": "Both may describe the same questions or attention."
+     }
+    }
+   ],
    "number": 37,
    "previous": "b85f816b",
    "next": "7a855204",
@@ -1444,7 +2886,55 @@
     }
    ],
    "explanation": "Recompensed means that Arnold’s love of flowers makes up for his lack of a musical ear. He finds in flowers the pleasure others find in music. Calling flowers his music completes that exchange between the senses. It gives an affectionate, personal answer to the fact that music itself means little to him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "money/k/recompense+compensate+reward",
+     "gloss": "a formal word for making up for harm or paying for work, payment for work or loss, recognition of merit, and covering a possible loss or paying someone back for one",
+     "parting": "Recompense and compensate emphasize what someone receives for work or loss, while reward emphasizes recognition and indemnify can describe either repayment for a loss or a promise of protection. Compensate means to make up for a loss, injury or expense, or to pay someone for work. Recompense covers similar returns more formally, as either a verb or a noun: recompense someone for their trouble; receive recompense. Reward emphasizes recognition of merit, effort or service. The same payment for work can compensate, recompense or reward its recipient. Indemnify means to protect someone against loss or liability, or to pay someone back for a loss they have already suffered, especially under a contract or insurance arrangement.",
+     "test": "Paying someone in recognition of their work? *Recompense*, *compensate* or *reward*. Making up for a loss someone has suffered? *Recompense*, *compensate* or *indemnify*. Emphasizing recognition of effort, service or merit? *Reward*. Promising to cover someone against future loss or liability? *Indemnify*. Recompense sounds more formal than compensate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "recompense",
+       "met": true
+      },
+      {
+       "word": "compensate",
+       "met": false
+      },
+      {
+       "word": "reward",
+       "met": false
+      },
+      {
+       "word": "indemnify",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Paying someone in recognition of their work?",
+        "answer": "Recompense, compensate or reward"
+       },
+       {
+        "question": "Making up for a loss someone has suffered?",
+        "answer": "Recompense, compensate or indemnify"
+       },
+       {
+        "question": "Emphasizing recognition of effort, service or merit?",
+        "answer": "Reward"
+       },
+       {
+        "question": "Promising to cover someone against future loss or liability?",
+        "answer": "Indemnify"
+       }
+      ],
+      "rest": "Recompense sounds more formal than compensate."
+     }
+    }
+   ],
    "number": 38,
    "previous": "ea9e018e",
    "next": "ad367775",
@@ -1481,7 +2971,47 @@
     }
    ],
    "explanation": "Earnest gives Arnold’s educational purpose a deep seriousness. Strachey sets that intention beside a legacy centered on sport and social correctness. Repeating worship transfers religious language to those later priorities. The contrast makes the influence of a teacher larger than, and unexpectedly different from, the program he believed he was carrying out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/earnest+wholehearted+heartfelt",
+     "gloss": "serious, unreserved and deeply felt",
+     "parting": "Earnest, wholehearted and heartfelt can all describe sincere feeling or commitment, though each highlights something different. Earnest emphasizes seriousness and conviction. Wholehearted points to having no reluctance and holding nothing back. Heartfelt stresses how deep the emotion runs. An apology can be all three: serious, unreserved and deeply felt. Describing a feeling this way does not mean approving of it; even dislike can be wholehearted.",
+     "test": "Serious and full of conviction? Earnest. Felt or done without reservation? Wholehearted. Deeply felt? Heartfelt. More than one may apply. Choose the word that brings out the quality you want to stress.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "earnest",
+       "met": true
+      },
+      {
+       "word": "wholehearted",
+       "met": false
+      },
+      {
+       "word": "heartfelt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and full of conviction?",
+        "answer": "Earnest"
+       },
+       {
+        "question": "Felt or done without reservation?",
+        "answer": "Wholehearted"
+       },
+       {
+        "question": "Deeply felt?",
+        "answer": "Heartfelt"
+       }
+      ],
+      "rest": "More than one may apply. Choose the word that brings out the quality you want to stress."
+     }
+    }
+   ],
    "number": 39,
    "previous": "7a855204",
    "next": "081b708c",
@@ -1518,7 +3048,47 @@
     }
    ],
    "explanation": "Frugal makes Gordon’s meals plain and sparing: a loaf and a plate are all there is to sweep away. The easy luxuries expected of a man of his class and station are absent, and even his clothes verge on the shabby. The memorable detail is the table drawer, into which the meal vanishes at the approach of his poor visitors. Strachey turns an account of self-denial into a small, quick action.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/frugal+stingy+parsimonious",
+     "gloss": "careful economy, an everyday word for giving or spending too little and a formal word for much the same thing",
+     "parting": "Frugal, stingy and parsimonious can all describe a person or an organization, and all three are about how sparingly someone spends or gives money or other resources. Frugal describes using money or other resources carefully and sparingly, often conveying approval of living simply. Stingy criticizes giving or spending too little; it can concern money, time or affection. Parsimonious makes a similar criticism in more formal language. The same small allowance might seem frugal to the person paying and stingy or parsimonious to the recipient; the choice conveys a judgment about that restraint.",
+     "test": "Careful use of resources, often viewed approvingly? Frugal. Everyday criticism of someone for giving or spending too little? Stingy. Formal criticism of spending or giving too little? Parsimonious. The same restraint can seem frugal to one person and stingy or parsimonious to another, whether they are describing a person or an organization.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "frugal",
+       "met": true
+      },
+      {
+       "word": "stingy",
+       "met": false
+      },
+      {
+       "word": "parsimonious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful use of resources, often viewed approvingly?",
+        "answer": "Frugal"
+       },
+       {
+        "question": "Everyday criticism of someone for giving or spending too little?",
+        "answer": "Stingy"
+       },
+       {
+        "question": "Formal criticism of spending or giving too little?",
+        "answer": "Parsimonious"
+       }
+      ],
+      "rest": "The same restraint can seem frugal to one person and stingy or parsimonious to another, whether they are describing a person or an organization."
+     }
+    }
+   ],
    "number": 40,
    "previous": "ad367775",
    "next": "2b692017",
@@ -1556,7 +3126,47 @@
     }
    ],
    "explanation": "Someone who is fatalistic believes that everything is decided in advance. For Gordon, it is God who decides. He looks for signs of what God intends and adds “D.V.” (“God willing”) whenever he writes about the future, as if the letters could protect him from harm. Yet if God decides everything, where does a sudden urge to do something reckless come from? Gordon can take even that urge as a sign that God is speaking through him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/pessimistic+fatalistic+defeatist",
+     "gloss": "thinking things will go badly, treating events as fixed beyond one’s control, and expecting or too readily accepting failure",
+     "parting": "Pessimistic, fatalistic and defeatist describe different attitudes toward an outcome. Being pessimistic means expecting things to go badly without necessarily giving up. Being fatalistic means treating the outcome as fixed beyond one’s control, an attitude that can sit alongside hope or dread. Being defeatist means expecting failure or being too ready to accept it. Calling someone defeatist usually conveys disapproval of that attitude. Someone can be pessimistic while still trying, or fatalistic without expecting things to fail; the same outlook can also fit all three words.",
+     "test": "Expecting an attempt to end in failure? *Pessimistic* or *defeatist*. Treating the outcome as fixed beyond your control? *Fatalistic*. Too readily accepting failure? *Defeatist*. The same outlook may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pessimistic",
+       "met": false
+      },
+      {
+       "word": "fatalistic",
+       "met": true
+      },
+      {
+       "word": "defeatist",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Expecting an attempt to end in failure?",
+        "answer": "Pessimistic or defeatist"
+       },
+       {
+        "question": "Treating the outcome as fixed beyond your control?",
+        "answer": "Fatalistic"
+       },
+       {
+        "question": "Too readily accepting failure?",
+        "answer": "Defeatist"
+       }
+      ],
+      "rest": "The same outlook may fit all three."
+     }
+    }
+   ],
    "number": 41,
    "previous": "081b708c",
    "next": "3260aa8c",
@@ -1593,7 +3203,47 @@
     }
    ],
    "explanation": "Palliatives make Gordon’s efforts resemble treatments that ease symptoms while leaving their cause in place. The empiric, an old word for a practitioner relying on experience rather than medical training and often a slighting name for a quack, treats the visible effects of a deeper illness. Strachey locates that cause in distant demand for enslaved people. The river image makes the trade find new routes around each obstruction; Gordon’s soaked paper makes undoing it seem almost impossible.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/palliative+curative+preventive",
+     "gloss": "aiming to ease symptoms, to end an illness or to reduce the risk of illness or complications",
+     "parting": "Palliative, curative and preventive name three aims a treatment can have: to ease, to cure or to prevent illness or complications. Palliative treatment aims to relieve pain and other symptoms rather than to cure; palliative care helps people live as well as they can with serious illness, and it can go alongside treatment meant to cure. Curative treatment aims to end the illness. Preventive treatment aims to reduce the risk of a disease or a complication, including during treatment for an existing illness. Outside medicine, a palliative is a measure that eases a problem without solving it.",
+     "test": "Aiming to relieve symptoms or improve comfort? *Palliative*. Aiming to cure the disease? *Curative*. Aiming to reduce the risk of illness or a complication? *Preventive*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "palliative",
+       "met": true
+      },
+      {
+       "word": "curative",
+       "met": false
+      },
+      {
+       "word": "preventive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Aiming to relieve symptoms or improve comfort?",
+        "answer": "Palliative"
+       },
+       {
+        "question": "Aiming to cure the disease?",
+        "answer": "Curative"
+       },
+       {
+        "question": "Aiming to reduce the risk of illness or a complication?",
+        "answer": "Preventive"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "2b692017",
    "next": "d44405d4",
@@ -1630,7 +3280,39 @@
     }
    ],
    "explanation": "Vertiginous makes Gordon’s rapid changes of direction seem dizzying. The repeated movement from one thing to another is followed by a concrete example: a job abandoned after three days. His refusal to make a conventional polite claim supplies the reason. The combination makes that sudden resignation both characteristic and more intelligible.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "speed/k/vertiginous+breakneck",
+     "gloss": "a dizzying height, speed or change, or a dangerously or extremely fast pace",
+     "parting": "A pace can be vertiginous because it feels dizzying or breakneck because it is dangerously or extremely fast. Vertiginous describes something dizzying or bewildering, including a height, a speed or a rate of change. Breakneck describes dangerously fast movement or an extremely fast pace. The same journey may be both: vertiginous captures how dizzying it feels, while breakneck stresses the dangerous or extreme speed.",
+     "test": "Dizzying or bewildering? *Vertiginous*. Dangerously or extremely fast? *Breakneck*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vertiginous",
+       "met": true
+      },
+      {
+       "word": "breakneck",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dizzying or bewildering?",
+        "answer": "Vertiginous"
+       },
+       {
+        "question": "Dangerously or extremely fast?",
+        "answer": "Breakneck"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "3260aa8c",
    "next": "7c67e25f",
@@ -1667,7 +3349,47 @@
     }
    ],
    "explanation": "Ambiguity means that the same words can be understood in more than one way. Strachey’s joke is that even his description of Gladstone’s speech is hard to understand. Gladstone adds so many exceptions and conditions that his listeners lose track of what he is saying. Yet a remark can suddenly strike them with tremendous force, like lightning from the very cloud that has hidden everything from view.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faulty-argument/k/equivocation+ambiguity+vagueness",
+     "gloss": "evasive wording or shifting sense, more than one meaning, and imprecision",
+     "parting": "Equivocation, ambiguity and vagueness can all leave meaning unsettled, though they work in different ways. Equivocation often means avoiding a clear commitment, for instance by using words that can be taken two ways; in logic, it is a shift in a term’s meaning within an argument. Ambiguity means being open to more than one interpretation and need not be deliberate. Vagueness emphasizes a lack of precision or detail. A statement can be both ambiguous and vague, and everyday uses of the two also overlap.",
+     "test": "Evasive wording, or a shift of sense within an argument? Equivocation. Open to more than one interpretation? Ambiguity. Not enough precision or detail? Vagueness. More than one description may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "equivocation",
+       "met": false
+      },
+      {
+       "word": "ambiguity",
+       "met": true
+      },
+      {
+       "word": "vagueness",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Evasive wording, or a shift of sense within an argument?",
+        "answer": "Equivocation"
+       },
+       {
+        "question": "Open to more than one interpretation?",
+        "answer": "Ambiguity"
+       },
+       {
+        "question": "Not enough precision or detail?",
+        "answer": "Vagueness"
+       }
+      ],
+      "rest": "More than one description may fit."
+     }
+    }
+   ],
    "number": 44,
    "previous": "d44405d4",
    "next": "820295da",
@@ -1750,7 +3472,82 @@
     }
    ],
    "explanation": "Vacillating gives the government a repeated movement between positions instead of a settled course. Each “or rather” replaces a polite description with a sharper one: Gordon’s wishes are really inspirations, and the government’s decisions are indecisions. Baring must mediate between the two. Headlong describes the rash plunge he might have made into Gordon’s plans. The closing razor-edge leaves him with a path requiring both courage and caution.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/dither+vacillate+waver",
+     "gloss": "delaying over a decision, shifting between choices, or hesitating between choices or losing firmness",
+     "parting": "A council making a decision might dither, vacillate or waver. All three can suggest indecision: dithering usually brings out fuss and delay, vacillating a swing between choices and wavering a loss of resolve. Dither means hesitating or delaying, often with nervous fuss, and is casual and can sound a little impatient: months of dithering. Vacillate describes indecision or shifting between alternatives, and can suggest weakness. Waver means either hesitating or beginning to weaken in a position already taken: a resolve that never wavered.",
+     "test": "A casual word for indecisive delay, often with fuss? Dither. Shifting back and forth between alternatives? Vacillate or waver. Beginning to lose firmness in a position already taken? Waver. A committee can dither while delaying a decision, vacillate between alternatives or waver in its support.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dither",
+       "met": false
+      },
+      {
+       "word": "vacillate",
+       "met": true
+      },
+      {
+       "word": "waver",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A casual word for indecisive delay, often with fuss?",
+        "answer": "Dither"
+       },
+       {
+        "question": "Shifting back and forth between alternatives?",
+        "answer": "Vacillate or waver"
+       },
+       {
+        "question": "Beginning to lose firmness in a position already taken?",
+        "answer": "Waver"
+       }
+      ],
+      "rest": "A committee can dither while delaying a decision, vacillate between alternatives or waver in its support."
+     }
+    },
+    {
+     "id": "delay-and-haste/k/pell-mell+headlong",
+     "gloss": "a head-first or reckless rush, hurried disorder, or confused haste",
+     "parting": "Headlong, pell-mell and helter-skelter can all describe uncontrolled haste. Headlong emphasizes a rapid or reckless rush and can literally mean head first. Pell-mell and helter-skelter both describe hurried disorder or confusion; there is no reliable rule that one means crowding together and the other scattering apart. All three can describe one person or many, and choosing among them often comes down to the picture and rhythm of the words rather than a difference in the event itself.",
+     "test": "With the head foremost in a fall? Headlong. In disorderly haste or confusion? Pell-mell or helter-skelter. Pell-mell and helter-skelter both describe hurried disorder, and more than one of the three can fit the same rush.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "headlong",
+       "met": true
+      },
+      {
+       "word": "pell-mell",
+       "met": false
+      },
+      {
+       "word": "helter-skelter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "With the head foremost in a fall?",
+        "answer": "Headlong"
+       },
+       {
+        "question": "In disorderly haste or confusion?",
+        "answer": "Pell-mell or helter-skelter"
+       }
+      ],
+      "rest": "Pell-mell and helter-skelter both describe hurried disorder, and more than one of the three can fit the same rush."
+     }
+    }
+   ],
    "number": 46,
    "previous": "820295da",
    "next": "89c2eea4",
@@ -1787,7 +3584,47 @@
     }
    ],
    "explanation": "Florid makes the speaker’s ceremonial language elaborate and showy. Hartington’s reply punctures the grand claim with a very particular success at an agricultural fair. The undertone lets his competing proudest moment sound like a private protest against public rhetoric. The repeated phrase places an impressive occasion and a prize pig on the same verbal footing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/florid+ornate+purple",
+     "gloss": "abundant flourishes, elaborate decoration or extravagant writing straining for effect",
+     "parting": "Florid, ornate and purple can all describe heavily decorated writing, and the same passage may earn all three. Florid suggests abundant flourishes and elaborate language, often judged excessive. Ornate means elaborately decorated and can praise or criticize a building or a sentence. Purple, in purple prose or a purple passage, criticizes writing that is extravagantly elaborate or emotional in its effort to impress.",
+     "test": "Does the writing abound in verbal flourishes? *Florid* or *ornate*. Is a ceiling elaborately decorated, whether you admire it or dislike it? *Ornate*. Extravagantly elaborate or emotional writing straining for effect? *Purple*. A passage full of flourishes may also sound purple if they seem to strain for effect.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "florid",
+       "met": true
+      },
+      {
+       "word": "ornate",
+       "met": false
+      },
+      {
+       "word": "purple",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the writing abound in verbal flourishes?",
+        "answer": "Florid or ornate"
+       },
+       {
+        "question": "Is a ceiling elaborately decorated, whether you admire it or dislike it?",
+        "answer": "Ornate"
+       },
+       {
+        "question": "Extravagantly elaborate or emotional writing straining for effect?",
+        "answer": "Purple"
+       }
+      ],
+      "rest": "A passage full of flourishes may also sound purple if they seem to strain for effect."
+     }
+    }
+   ],
    "number": 47,
    "previous": "da37a187",
    "next": "98545078",
@@ -1824,7 +3661,55 @@
     }
    ],
    "explanation": "To be slow with impunity is to take your time without suffering for it. In a love poem by Andrew Marvell, the speaker imagines Time racing up behind him in a winged chariot. He wants his beloved to see how little time they have left. Strachey gives a statesman the same warning. By the time he makes up his mind, it may be too late to prevent a disaster.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/amnesty+immunity+absolution",
+     "gloss": "a pardon or offer to forgo punishment for specified offenses, protection or exemption, release from guilt, and escape from consequences",
+     "parting": "To choose among these words, ask what someone is free from and whether anyone granted that freedom. An amnesty is an official pardon or a promise of freedom from prosecution or punishment. It applies to a group of people or a class of offenses, may cover political offenses and may set a deadline for coming forward. Immunity is protection from something such as prosecution, a penalty or interference, and it can also exempt someone from a duty. Authorities can grant it, sometimes after the act, or people such as diplomats can hold it by right. Even someone who has done nothing wrong can have immunity. Absolution is release from guilt or blame; in religious use it often means the forgiveness a priest pronounces after confession. Impunity means escaping punishment or, more broadly, the harmful consequences of an action. Immunity is one way to escape punishment. Impunity often suggests disapproval because someone got away with something.",
+     "test": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses? *Amnesty*. Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing? *Immunity*. Release from guilt or blame? *Absolution*. Emphasizing that someone gets away with a harmful act, however they escaped the consequences? *Impunity*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "amnesty",
+       "met": false
+      },
+      {
+       "word": "immunity",
+       "met": false
+      },
+      {
+       "word": "absolution",
+       "met": false
+      },
+      {
+       "word": "impunity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses?",
+        "answer": "Amnesty"
+       },
+       {
+        "question": "Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing?",
+        "answer": "Immunity"
+       },
+       {
+        "question": "Release from guilt or blame?",
+        "answer": "Absolution"
+       },
+       {
+        "question": "Emphasizing that someone gets away with a harmful act, however they escaped the consequences?",
+        "answer": "Impunity"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 48,
    "previous": "89c2eea4",
    "next": "aedac970",
@@ -1861,7 +3746,39 @@
     }
    ],
    "explanation": "Prevaricated puts evasive speech among Gladstone’s other means of avoiding a decision. Delays, difficulties, silence and disappearance make up a whole sequence of resistance. The slippery figure evades a heavier opponent’s grasp. Strachey turns a dispute over policy into a physical contest that one participant keeps refusing to bring to an end.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/c/prevaricate+procrastinate",
+     "gloss": "evading the truth, or putting things off",
+     "parting": "Prevaricate and procrastinate can both describe avoidance, but one stresses evading a straight answer and the other putting off action. Prevaricate means speaking or acting evasively to hide the truth or avoid committing yourself; procrastinate means putting off something that needs doing, often unnecessarily. Prevarication may delay a straight answer, while procrastination may delay giving any answer at all. Someone can do both, but postponing a task need not involve misleading anyone.",
+     "test": "Evading the truth or a straightforward answer? Prevaricate. Putting off something that needs doing, perhaps answering a question? Procrastinate. Someone can do both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prevaricate",
+       "met": true
+      },
+      {
+       "word": "procrastinate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Evading the truth or a straightforward answer?",
+        "answer": "Prevaricate"
+       },
+       {
+        "question": "Putting off something that needs doing, perhaps answering a question?",
+        "answer": "Procrastinate"
+       }
+      ],
+      "rest": "Someone can do both."
+     }
+    }
+   ],
    "number": 49,
    "previous": "98545078",
    "next": "5e18c5cb",
@@ -1898,7 +3815,47 @@
     }
    ],
    "explanation": "Incorrigible makes Gordon’s resistance to correction seem beyond remedy. His imagined decision as a superior is a joke at his own expense: he would refuse to employ the very man whose behavior he cannot change. Insubordination names that refusal to obey authority. His candor acknowledges the problem without offering any promise of becoming easier to command.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/inveterate+incorrigible+habitual",
+     "gloss": "a deeply established habit, being beyond correction, and a persistent trouble or fault",
+     "parting": "Inveterate, incorrigible and besetting all describe habits, tendencies or problems that persist. Inveterate refers to a deeply established habit or interest, or someone strongly given to it, as in an inveterate traveler. Incorrigible presents a person or habit as impossible to correct, either seriously or humorously. A liar can be both inveterate and incorrigible, because something deeply rooted is often hard to break. Besetting describes a persistent trouble or characteristic failing, as in a besetting weakness; it does not describe the person directly.",
+     "test": "An entrenched habit, or someone given to it? *Inveterate*. Beyond correction? *Incorrigible*. A persistently troubling problem or characteristic weakness? *Besetting*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inveterate",
+       "met": false
+      },
+      {
+       "word": "incorrigible",
+       "met": true
+      },
+      {
+       "word": "besetting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An entrenched habit, or someone given to it?",
+        "answer": "Inveterate"
+       },
+       {
+        "question": "Beyond correction?",
+        "answer": "Incorrigible"
+       },
+       {
+        "question": "A persistently troubling problem or characteristic weakness?",
+        "answer": "Besetting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 50,
    "previous": "aedac970",
    "next": "2540e57b",
@@ -1935,7 +3892,43 @@
     }
    ],
    "explanation": "Astounding means so surprising that Gordon can hardly believe it. What amazes him is that friends seem unable to meet without eating together. The Mahdi leads the forces besieging Gordon in Khartoum, yet Gordon says he would rather live as one of the Mahdi’s religious followers, the Dervishes, than go to dinner parties every night in London. Even as he imagines a general coming to his rescue, he worries that the man might invite him to dinner.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "surprise/k/astonishing+astounding+staggering",
+     "gloss": "extremely surprising, the same often said with extra emphasis, and overwhelming in scale or effect",
+     "parting": "Astonishing, astounding and staggering all describe something extremely surprising. Astonishing and astounding are close synonyms, and either can express admiration or criticism. Astounding may sound especially emphatic, but it does not require disbelief or a greater degree of surprise than astonishing. Staggering also expresses amazement, often at the size or extent of something, as if it made you reel: a staggering cost, staggering talent. All three can apply to an achievement, depending on the emphasis and tone you want.",
+     "test": "Extremely surprising, for good or ill? *Astonishing* or *astounding*. Emphasizing an overwhelming scale or effect? *Staggering*. These are overlapping choices.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "astonishing",
+       "met": false
+      },
+      {
+       "word": "astounding",
+       "met": true
+      },
+      {
+       "word": "staggering",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely surprising, for good or ill?",
+        "answer": "Astonishing or astounding"
+       },
+       {
+        "question": "Emphasizing an overwhelming scale or effect?",
+        "answer": "Staggering"
+       }
+      ],
+      "rest": "These are overlapping choices."
+     }
+    }
+   ],
    "number": 51,
    "previous": "5e18c5cb",
    "next": null,

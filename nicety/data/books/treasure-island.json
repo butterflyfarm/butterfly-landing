@@ -69,6 +69,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -149,6 +150,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -245,7 +247,47 @@
     }
    ],
    "explanation": "A miscellany is a collection of different kinds of things. Navigation tools, weapons and valuables belong readily in a sailor’s chest, but the shells interrupt that practical account. Jim’s unanswered question gives them a possible private importance without claiming to know what it was. From this assortment Jim singles out the shells, which suggest a life beyond the threatening man he knew.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "forms-and-genres/k/miscellany+anthology+collection",
+     "gloss": "gathered pieces: mixed, selected or simply assembled",
+     "parting": "Miscellany, anthology and collection can all describe writings gathered together, such as essays or poems in a book. A miscellany emphasizes variety in subject or form. An anthology stresses selection: pieces picked as the best or most fitting, often from the work of several writers but sometimes from just one. Collection is the broad term for pieces brought together, covering both miscellanies and anthologies. A varied selection of nature writing could be called all three; the labels point to different features rather than requiring different books.",
+     "test": "Which word emphasizes the variety of the pieces in a book? *Miscellany*. Which word emphasizes the editor’s choice of pieces for a book? *Anthology*. The broadest term for pieces brought together, often by one writer? *Collection*. A varied book of selected stories can fit all three descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "miscellany",
+       "met": true
+      },
+      {
+       "word": "anthology",
+       "met": false
+      },
+      {
+       "word": "collection",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes the variety of the pieces in a book?",
+        "answer": "Miscellany"
+       },
+       {
+        "question": "Which word emphasizes the editor’s choice of pieces for a book?",
+        "answer": "Anthology"
+       },
+       {
+        "question": "The broadest term for pieces brought together, often by one writer?",
+        "answer": "Collection"
+       }
+      ],
+      "rest": "A varied book of selected stories can fit all three descriptions."
+     }
+    }
+   ],
    "number": 4,
    "previous": "9bb0d70c",
    "next": "fd976d6d",
@@ -282,7 +324,51 @@
     }
    ],
    "explanation": "Obstinately describes a refusal to give way despite pressure or good reason to reconsider. Jim’s mother insists on being neither dishonest nor cheated, so the same determination that protects her principles now puts mother and son in danger. The balanced refusal of more and less makes her position sound exact; the distant whistle introduces a threat that will not respect her arithmetic. Obstinate makes the refusal a criticism: her insistence has lasted beyond the point where Jim thinks it sensible.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 5,
    "previous": "0f9f59fe",
    "next": "5e51b23f",
@@ -319,7 +405,55 @@
     }
    ],
    "explanation": "A calumny is a false, malicious statement intended to damage someone’s reputation. Trelawney’s word does more than deny the allegations: it treats the critics as spiteful and their dishonesty as obvious. Yet he supplies no evidence against their specific account of the sale. His praise of his friend and contempt for the critics show how readily he turns personal confidence into certainty. Transparent strengthens the dismissal, as though no reasonable reader could doubt his judgment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rumor-and-gossip/k/calumny+libel+slander+defamation",
+     "gloss": "a malicious lie about someone, a damaging falsehood usually published in writing, a damaging falsehood usually spoken and the general term for harming a reputation with false claims",
+     "parting": "Calumny, libel, slander and defamation all concern false statements that harm a reputation. The choice depends on whether the speaker means the legal wrong in general, the way the statement was made or the malice behind it. Defamation is damage to someone’s reputation through false statements. Libel and slander are more specific terms in traditional legal usage: libel is associated with writing or print, slander with speech, though the legal categories vary and go beyond that simple contrast. In ordinary use, people can use either word to accuse someone of spreading a damaging falsehood without saying exactly what form it took. Calumny is formal or literary and stresses a malicious false claim meant to damage a reputation. The same malicious printed allegation can therefore be described as libel, defamation or calumny.",
+     "test": "A formal or literary word that stresses the malice behind a damaging falsehood? *Calumny*. Traditionally, a written or printed falsehood harming a reputation? *Libel*. Traditionally, a spoken falsehood harming a reputation? *Slander*. The general term for harming someone’s reputation by making false statements? *Defamation*. Legal categories vary, and in ordinary use the same damaging lie may be called a libel, slander or calumny.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calumny",
+       "met": true
+      },
+      {
+       "word": "libel",
+       "met": false
+      },
+      {
+       "word": "slander",
+       "met": false
+      },
+      {
+       "word": "defamation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal or literary word that stresses the malice behind a damaging falsehood?",
+        "answer": "Calumny"
+       },
+       {
+        "question": "Traditionally, a written or printed falsehood harming a reputation?",
+        "answer": "Libel"
+       },
+       {
+        "question": "Traditionally, a spoken falsehood harming a reputation?",
+        "answer": "Slander"
+       },
+       {
+        "question": "The general term for harming someone’s reputation by making false statements?",
+        "answer": "Defamation"
+       }
+      ],
+      "rest": "Legal categories vary, and in ordinary use the same damaging lie may be called a libel, slander or calumny."
+     }
+    }
+   ],
    "number": 6,
    "previous": "fd976d6d",
    "next": "de795227",
@@ -356,7 +490,59 @@
     }
    ],
    "explanation": "A swagger is a bold, self-important walk or manner. Jim finds the sailors’ exaggerated bearing exciting, even when he also calls their walk clumsy. His comparison with kings and archbishops gives them the highest status he can imagine. His dream then turns those outward signs into the life he longs to join. Swagger belongs to the sailors’ appeal before he has experienced the dangers behind it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": false
+      },
+      {
+       "word": "swagger",
+       "met": true
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    }
+   ],
    "number": 7,
    "previous": "5e51b23f",
    "next": "936828f8",
@@ -393,7 +579,47 @@
     }
    ],
    "explanation": "Silver shows dexterity in the skillful way he handles his crutch. The bird comparison directs attention to the ease of his movement rather than its difficulty. Whistling, greeting guests and moving among the tables make that physical confidence part of his social charm. The description introduces a man at home in a busy room, able to make an unfamiliar visitor see competence and welcome in the same gestures.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/facility+dexterity+knack",
+     "gloss": "ease in doing something, nimble skill and a particular ability",
+     "parting": "Facility, dexterity and knack all name an ability to do something well, though they point to different things: ease, quick, exact handling or one particular skill. Facility suggests ease and readiness that make the work look effortless. The word can also carry a warning that work someone produces too easily may be shallow, as in a writer’s fatal facility. Dexterity is quick, precise skill, especially with the hands, as in manual dexterity. It can also be mental skill, as a good debater shows. Knack is the everyday word for a particular, often unexplained ability to do one thing well: a knack for parallel parking.",
+     "test": "Ease that makes work look effortless? *Facility*. Quick, exact handling? *Dexterity*. A particular ability to do one thing well, often hard to explain? *Knack*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "facility",
+       "met": false
+      },
+      {
+       "word": "dexterity",
+       "met": true
+      },
+      {
+       "word": "knack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ease that makes work look effortless?",
+        "answer": "Facility"
+       },
+       {
+        "question": "Quick, exact handling?",
+        "answer": "Dexterity"
+       },
+       {
+        "question": "A particular ability to do one thing well, often hard to explain?",
+        "answer": "Knack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "de795227",
    "next": "2a2d001a",
@@ -460,6 +686,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -515,7 +742,47 @@
     }
    ],
    "explanation": "Heartily gives the handshake warmth and physical vigor. It is enthusiastic enough to shake the barrel in which Jim is hiding, so the welcoming gesture reaches the secret listener too. Silver calls Dick a fine “figurehead,” like the carved figure at a ship’s bow, for a “gentleman of fortune,” a flattering name for a pirate, so agreeing feels like joining an admirable company. The hearty welcome has helped turn an honest crewman into a conspirator, while its outward friendliness almost touches the boy who has discovered the plot.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cordial+hearty+effusive",
+     "gloss": "friendly, wholehearted or vigorous, and freely expressive",
+     "parting": "A warm welcome can be cordial, hearty or effusive and the same one can be all three. Cordial means warmly friendly and often sounds formal. Hearty emphasizes wholehearted or vigorous warmth, which need not be loud. Effusive emphasizes how freely and fully someone shows feeling, in words or through other behavior.",
+     "test": "Warmly friendly? *Cordial*. Wholehearted or vigorous warmth? *Hearty*. Showing feeling freely and fully? *Effusive*. More than one can fit the same welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cordial",
+       "met": false
+      },
+      {
+       "word": "hearty",
+       "met": true
+      },
+      {
+       "word": "effusive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Warmly friendly?",
+        "answer": "Cordial"
+       },
+       {
+        "question": "Wholehearted or vigorous warmth?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Showing feeling freely and fully?",
+        "answer": "Effusive"
+       }
+      ],
+      "rest": "More than one can fit the same welcome."
+     }
+    }
+   ],
    "number": 10,
    "previous": "2a2d001a",
    "next": "58a03795",
@@ -552,7 +819,55 @@
     }
    ],
    "explanation": "Duplicity is deceit behind a false show of loyalty or honesty. Silver has just avowed, or openly admitted, that he knows the island, and Jim, who has overheard his plans for mutiny, hears every kindness beside them. The offer of a boy’s holiday ashore, the rueful joke about feeling young enough to forget his “timber leg,” and the promise to put up, or pack, a snack are all charming, and Jim can scarcely hide a shudder when the hand that goes with them touches his arm. The clap on the shoulder “in the friendliest way” ends the scene on the same warmth. Duplicity names the gap between that warmth and what Silver intends.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/deceit+deception+duplicity",
+     "gloss": "misleading by dishonesty, giving a false impression even without ill intent, a formal word for hiding real aims behind a show of honesty or a plain word for two-faced conduct",
+     "parting": "All four words can describe misleading someone, whether through one act or a continuing practice. Deceit emphasizes dishonesty; deception is also used without moral blame, as in a magician’s deception. Duplicity and double-dealing are close synonyms for conduct that hides real intentions behind a false show of honesty or loyalty. Duplicity sounds more formal. Neither requires dealings with two separate people: the doubleness can be between what someone professes and what they do.",
+     "test": "Dishonestly misleading someone? Deceit or deception. Misleading someone, even through a harmless illusion? Deception. False honesty or loyalty hiding real aims, in formal language? Duplicity. Two-faced conduct hiding real aims, in plainer language? Double-dealing. Deceit and deception can overlap when someone misleads another person dishonestly.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deceit",
+       "met": false
+      },
+      {
+       "word": "deception",
+       "met": false
+      },
+      {
+       "word": "duplicity",
+       "met": true
+      },
+      {
+       "word": "double-dealing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dishonestly misleading someone?",
+        "answer": "Deceit or deception"
+       },
+       {
+        "question": "Misleading someone, even through a harmless illusion?",
+        "answer": "Deception"
+       },
+       {
+        "question": "False honesty or loyalty hiding real aims, in formal language?",
+        "answer": "Duplicity"
+       },
+       {
+        "question": "Two-faced conduct hiding real aims, in plainer language?",
+        "answer": "Double-dealing"
+       }
+      ],
+      "rest": "Deceit and deception can overlap when someone misleads another person dishonestly."
+     }
+    }
+   ],
    "number": 11,
    "previous": "121055e0",
    "next": "8e011893",
@@ -589,7 +904,47 @@
     }
    ],
    "explanation": "Prodigious means remarkably great, and the grand word suits the squire’s enthusiasm. Praise ought to reassure Jim, but it leaves him feeling more helpless, and the count that follows shows why: seven to be relied on out of twenty-six, one of them a boy, so that six grown men face nineteen. Yet Jim, telling the story afterward, lets slip that safety did come through him, “by an odd train of circumstances,” so the squire’s extravagant faith turns out to be justified.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/colossal+prodigious+titanic",
+     "gloss": "enormous scale, an extent or degree that can inspire wonder, and immense size or power",
+     "parting": "Colossal, prodigious and titanic all emphasize exceptional size or degree. Colossal centers on enormous scale, whether in a statue, an achievement or a mistake. Prodigious often adds a sense of wonder: a prodigious memory, prodigious quantities of food. Titanic suggests immense size or power and is especially expressive with effort or struggle. A colossal, prodigious or titanic effort can be the same effort, described with a different emphasis; there is no fixed ranking among them.",
+     "test": "Mainly enormous scale? Colossal. A size, amount or degree so great that it inspires wonder? Prodigious. Emphasizing the immense power of an effort or struggle? Titanic. The words overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "colossal",
+       "met": false
+      },
+      {
+       "word": "prodigious",
+       "met": true
+      },
+      {
+       "word": "titanic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly enormous scale?",
+        "answer": "Colossal"
+       },
+       {
+        "question": "A size, amount or degree so great that it inspires wonder?",
+        "answer": "Prodigious"
+       },
+       {
+        "question": "Emphasizing the immense power of an effort or struggle?",
+        "answer": "Titanic"
+       }
+      ],
+      "rest": "The words overlap."
+     }
+    }
+   ],
    "number": 12,
    "previous": "58a03795",
    "next": "bc63c074",
@@ -647,6 +1002,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -727,6 +1083,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -786,7 +1143,39 @@
     }
    ],
    "explanation": "Topsy-turvy means upside down or in confused disorder. Jim cannot confidently name his physical state, but he can describe a world that will not stay in place. Silver, birds and a fixed hilltop seem to spin together, while sounds lose their distance and source. The informal word gives the terrifying experience a boy’s vocabulary.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/higgledy-piggledy+jumbled+topsy-turvy",
+     "gloss": "mixed together in confusion, or upside down or in great disorder",
+     "parting": "Jumbled and topsy-turvy can both describe the same disorder. Jumbled means mixed together in confusion: jumbled papers, jumbled memories. The individual things may still be recognizable; it is how they are arranged or connected that is confused. Topsy-turvy means upside down or in great disorder. It can suggest a reversal of the usual order, as when servants give their masters orders, but a topsy-turvy room need only be a muddle.",
+     "test": "Mixed together in confusion? Jumbled. Upside down, or in great disorder? Topsy-turvy. A room may be both; a topsy-turvy social order can specifically reverse the usual roles.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jumbled",
+       "met": false
+      },
+      {
+       "word": "topsy-turvy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mixed together in confusion?",
+        "answer": "Jumbled"
+       },
+       {
+        "question": "Upside down, or in great disorder?",
+        "answer": "Topsy-turvy"
+       }
+      ],
+      "rest": "A room may be both; a topsy-turvy social order can specifically reverse the usual roles."
+     }
+    }
+   ],
    "number": 15,
    "previous": "6887a08b",
    "next": "f33f999f",
@@ -824,7 +1213,47 @@
     }
    ],
    "explanation": "To maroon someone is to leave them stranded where they cannot get away. Jim’s own gloss makes it a pirate’s punishment, and his question sets that deliberate abandonment against the accident of a shipwreck. Gunn has managed to survive, but survival has not supplied ordinary human comforts. His dream of toasted cheese makes the deprivation more intimate than a general account of hunger. Christian diet means the familiar food of home in his speech, and a stone is fourteen pounds: Jim answers the tiny wish with a generous promise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/maroon+strand+abandon",
+     "gloss": "leaving someone cut off somewhere remote, stuck with no way onward or uncared for",
+     "parting": "To maroon, strand or abandon someone is to leave them stuck or without support. Maroon emphasizes isolation in a remote place, strand the lack of a way to continue and abandon the loss of someone’s care. To maroon is to leave someone in a remote place they cannot get away from (the word originally referred to leaving someone on an island); this can happen by design or by circumstance, as when snow maroons a village. To strand is to leave someone stuck with no way onward, by circumstance or by design: the strike stranded thousands. To abandon is to give up responsibility for someone; where they are left matters less than the care withdrawn.",
+     "test": "Left on a remote island with no way off? *Maroon* or *strand*. Stuck at a busy station because the last train has gone? *Strand*. Left without care or support? *Abandon*. Leaving someone on an island without transport or help may do all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "maroon",
+       "met": true
+      },
+      {
+       "word": "strand",
+       "met": false
+      },
+      {
+       "word": "abandon",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Left on a remote island with no way off?",
+        "answer": "Maroon or strand"
+       },
+       {
+        "question": "Stuck at a busy station because the last train has gone?",
+        "answer": "Strand"
+       },
+       {
+        "question": "Left without care or support?",
+        "answer": "Abandon"
+       }
+      ],
+      "rest": "Leaving someone on an island without transport or help may do all three."
+     }
+    }
+   ],
    "number": 16,
    "previous": "697f77f8",
    "next": "e8cef3b7",
@@ -878,6 +1307,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -950,6 +1380,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1005,7 +1436,47 @@
     }
    ],
    "explanation": "A cavalier answer treats another person’s concerns with dismissive disregard. Smollett refuses the courteous reassurance Silver requests and turns the responsibility for danger back on him. Jim’s adjective helps explain why Silver’s companion tries to stop him going in. Silver’s cheerful praise of a gentleman then recasts the hostile answer as a promise he can trust.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/devil-may-care+cavalier+reckless",
+     "gloss": "showing cheerful unconcern about risk, brushing aside what deserves attention or respect, and ignoring danger or consequences",
+     "parting": "Someone who takes too little care can be devil-may-care, cavalier or reckless, and the same driver may be all three. Devil-may-care puts the cheerful, carefree spirit first, and it can charm as well as alarm. Someone who is cavalier treats something that deserves concern or respect as beneath attention, whether that is a rule, a fact or someone’s feelings. It need involve no physical danger. Reckless is the plain word for ignoring danger or consequences.",
+     "test": "Piloting a boat with cheerful disregard for danger? *Devil-may-care* or *reckless*. Offhand disregard for what deserves respect? *Cavalier*. Which word stresses the danger or consequences someone ignores? *Reckless*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "devil-may-care",
+       "met": false
+      },
+      {
+       "word": "cavalier",
+       "met": true
+      },
+      {
+       "word": "reckless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Piloting a boat with cheerful disregard for danger?",
+        "answer": "Devil-may-care or reckless"
+       },
+       {
+        "question": "Offhand disregard for what deserves respect?",
+        "answer": "Cavalier"
+       },
+       {
+        "question": "Which word stresses the danger or consequences someone ignores?",
+        "answer": "Reckless"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "b17358f5",
    "next": "593b5439",
@@ -1042,7 +1513,47 @@
     }
    ],
    "explanation": "A broadside is a forceful verbal attack, borrowing its image from a ship firing the guns along one side. Smollett extends the image by saying he fired red-hot, making his anger sound deliberate and controlled. He is less satisfied with his own men. The remark about discipline interrupts his reassurance and turns part of the attack on them. His claim that they can drub the attackers, beat them soundly, comes with a condition. If you choose makes victory depend on their conduct rather than on his confidence alone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/broadside+snipe+attack",
+     "gloss": "a forceful blast of criticism, making sly or petty digs or the plain word for any hostile remarks",
+     "parting": "Broadside, snipe and attack all deal with hostile criticism, and their force sets them apart: one heavy blast, small digs or criticism of any size. A broadside is a forceful, strongly worded blast of criticism, like a warship firing every gun on one side, whether aimed at one policy or a whole institution. To snipe is to make sly or petty critical digs, often again and again; the noun is sniping. Attack is the plain word for hostile criticism of any size, argued or not: a personal attack.",
+     "test": "One forceful, strongly worded blast of criticism? *Broadside*. Making sly or petty digs? *Snipe*. The everyday word for hostile criticism of any force or size? *Attack*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "broadside",
+       "met": true
+      },
+      {
+       "word": "snipe",
+       "met": false
+      },
+      {
+       "word": "attack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "One forceful, strongly worded blast of criticism?",
+        "answer": "Broadside"
+       },
+       {
+        "question": "Making sly or petty digs?",
+        "answer": "Snipe"
+       },
+       {
+        "question": "The everyday word for hostile criticism of any force or size?",
+        "answer": "Attack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "2cc81639",
    "next": "ff23151b",
@@ -1100,6 +1611,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1164,7 +1676,94 @@
     }
    ],
    "explanation": "Callous describes an apparent lack of feeling for suffering, as though sympathy had hardened. Jim hears a song about a nearly destroyed crew beside men who have just lost companions, and judges their singing against those deaths. A quaver is a wavering note in the voice. Its mournful sound does not persuade him that the singers feel grief. The comparison with the sea makes their indifference seem as impersonal as the water that can drown them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/callous+heartless+pitiless",
+     "gloss": "hardened disregard for others’ pain, a lack of compassion, no mercy and too little sympathy",
+     "parting": "Callous, heartless, pitiless and unfeeling can all criticize a lack of concern for someone, though they differ in emphasis. Callous suggests someone has grown hard to others’ suffering: a callous person may notice another’s pain and still disregard it. Heartless is a plain word that criticizes a lack of pity. It applies both to people and to what they do or say, as in a heartless thing to say. Pitiless means showing no pity or mercy; it can also describe conditions that seem to offer no relief, as in a pitiless sun. Unfeeling points to a lack of the sympathy a moment called for, and can fit one thoughtless laugh as readily as a hard nature.",
+     "test": "Not caring about another’s pain, as if feelings had hardened? Callous. Which words emphasize the lack of pity in turning away someone who begs for mercy? Heartless or pitiless. Describing a sun that seems to offer no relief? Pitiless. Emphasizing the insensitivity of a laugh at another person’s suffering? Callous or unfeeling. A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "callous",
+       "met": true
+      },
+      {
+       "word": "heartless",
+       "met": false
+      },
+      {
+       "word": "pitiless",
+       "met": false
+      },
+      {
+       "word": "unfeeling",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not caring about another’s pain, as if feelings had hardened?",
+        "answer": "Callous"
+       },
+       {
+        "question": "Which words emphasize the lack of pity in turning away someone who begs for mercy?",
+        "answer": "Heartless or pitiless"
+       },
+       {
+        "question": "Describing a sun that seems to offer no relief?",
+        "answer": "Pitiless"
+       },
+       {
+        "question": "Emphasizing the insensitivity of a laugh at another person’s suffering?",
+        "answer": "Callous or unfeeling"
+       }
+      ],
+      "rest": "A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy."
+     }
+    },
+    {
+     "id": "voice/k/quaver+tremble+crack",
+     "gloss": "a wavering voice, a shaking voice or body, or a sudden break in the voice",
+     "parting": "Quaver, tremble and crack all describe a voice that does not hold steady. Quaver and tremble mean much the same thing for a shaking voice. Quaver draws attention to the wavering sound, and tremble can also describe shaking hands, lips or other parts of the body. A voice cracks when it breaks or changes pitch abruptly. The same voice can quaver or tremble and then crack, but a crack is a sudden change rather than ongoing unsteadiness.",
+     "test": "An unsteady, shaking voice? Quaver or tremble. Shaking in the hands or body? Tremble. An abrupt break or change of pitch in the voice? Crack.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "quaver",
+       "met": true
+      },
+      {
+       "word": "tremble",
+       "met": false
+      },
+      {
+       "word": "crack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An unsteady, shaking voice?",
+        "answer": "Quaver or tremble"
+       },
+       {
+        "question": "Shaking in the hands or body?",
+        "answer": "Tremble"
+       },
+       {
+        "question": "An abrupt break or change of pitch in the voice?",
+        "answer": "Crack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "ff23151b",
    "next": "6cbb9377",
@@ -1201,7 +1800,51 @@
     }
    ],
    "explanation": "Muttering is low, indistinct speech, often suggesting dissatisfaction or threat. Applied to the current, it makes the water sound as though it has a voice Jim cannot quite understand. Quickening, bubbling higher and muttering louder build together, giving speed a sound and a rising surface. The little dancing boat looks lively in an entirely different sense: its apparent playfulness conceals how little control Jim has over it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/mutter+mumble+slur",
+     "gloss": "low indistinct speech, unclear articulation or blurred sounds",
+     "parting": "Mutter, mumble and slur all apply to speech that is hard to make out. Mutter and mumble both describe low, indistinct speech: mutter often suggests speaking under one’s breath, to oneself or in complaint, while mumble emphasizes unclear articulation, whatever the mood. Slur emphasizes sounds running together rather than being formed distinctly. A person may mumble or mutter an apology, and the speech may also be slurred. All three describe how the words come out without saying why, and none means that every word is impossible to understand.",
+     "test": "Speaking quietly and indistinctly? *Mutter* or *mumble*. Which word suggests a complaint spoken under one’s breath? *Mutter*. Which word emphasizes unclear articulation in quiet speech? *Mumble*. Sounds running together? *Slur*. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mutter",
+       "met": true
+      },
+      {
+       "word": "mumble",
+       "met": false
+      },
+      {
+       "word": "slur",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Speaking quietly and indistinctly?",
+        "answer": "Mutter or mumble"
+       },
+       {
+        "question": "Which word suggests a complaint spoken under one’s breath?",
+        "answer": "Mutter"
+       },
+       {
+        "question": "Which word emphasizes unclear articulation in quiet speech?",
+        "answer": "Mumble"
+       },
+       {
+        "question": "Sounds running together?",
+        "answer": "Slur"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 23,
    "previous": "b948e450",
    "next": "c59b78e0",
@@ -1238,7 +1881,63 @@
     }
    ],
    "explanation": "Intermittent movement stops and starts instead of continuing steadily. The schooner repeatedly hangs in irons, pointing into the wind and unable to sail forward, while the current carries both craft at the same speed. That lost sailing time is why Jim thinks he could “overhaul her,” catch up with her, in the old sailing sense. His thirst makes the water breaker, a container of drinking water aboard the ship, as attractive as the adventure. The practical need keeps his courage from sounding like fearlessness for its own sake.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/sporadic+occasional+intermittent",
+     "gloss": "scattered in time or place, happening from time to time, stopping and starting with breaks, coming in uneven bursts, or coming in sudden brief spurts",
+     "parting": "Sporadic, occasional, intermittent, fitful and spasmodic can all describe things that come and go, though each points to a different pattern. Sporadic describes events scattered in time or place with no regular order. Occasional simply means happening from time to time. Intermittent emphasizes breaks between periods when something goes on or appears. Fitful emphasizes an uneven stop-and-start pattern, often suggesting restlessness. Spasmodic suggests brief, sudden bursts of effort or activity that are not kept up. The words overlap: intermittent and fitful can describe the same light. Intermittent draws attention to the breaks, and fitful to the uneven way the light comes and goes.",
+     "test": "Scattered occurrences? Sporadic. Visits scattered at irregular intervals, with long gaps between them? Sporadic, occasional or intermittent. Which word emphasizes the breaks between periods of activity? Intermittent. Which word emphasizes the unevenness of sleep that keeps breaking off? Fitful. Which word emphasizes how sudden and brief each burst of effort is? Spasmodic. The same activity may fit several descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sporadic",
+       "met": false
+      },
+      {
+       "word": "occasional",
+       "met": false
+      },
+      {
+       "word": "intermittent",
+       "met": true
+      },
+      {
+       "word": "fitful",
+       "met": false
+      },
+      {
+       "word": "spasmodic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Scattered occurrences?",
+        "answer": "Sporadic"
+       },
+       {
+        "question": "Visits scattered at irregular intervals, with long gaps between them?",
+        "answer": "Sporadic, occasional or intermittent"
+       },
+       {
+        "question": "Which word emphasizes the breaks between periods of activity?",
+        "answer": "Intermittent"
+       },
+       {
+        "question": "Which word emphasizes the unevenness of sleep that keeps breaking off?",
+        "answer": "Fitful"
+       },
+       {
+        "question": "Which word emphasizes how sudden and brief each burst of effort is?",
+        "answer": "Spasmodic"
+       }
+      ],
+      "rest": "The same activity may fit several descriptions."
+     }
+    }
+   ],
    "number": 24,
    "previous": "6cbb9377",
    "next": "d10d2f49",
@@ -1275,7 +1974,47 @@
     }
    ],
    "explanation": "A pretext is the reason someone gives while concealing the real reason for an action. Hands’s request for wine is full of hesitation, as if he is inventing the need while speaking. Jim also doubts the claim that brandy is too strong for him. He can see what the excuse is meant to achieve without yet knowing the plan behind it. The word therefore separates the stated reason from the immediate purpose Jim has detected: Hands wants the deck to himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/pretext+excuse",
+     "gloss": "a reason offered to justify an action, a stated reason that keeps the real one hidden or a front",
+     "parting": "Excuse, pretext and stalking-horse all name something put forward to account for an action or hide a real aim, though they range from a genuine explanation to an outright front. An excuse is a reason offered to explain or justify an action; it may be genuine or invented. A pretext is a stated reason that conceals the real purpose. A stalking-horse is a front, often a person or thing put forward while the real aim remains hidden. An excuse becomes a pretext when it covers another motive; calling it a stalking-horse makes that use of a cover especially vivid.",
+     "test": "A reason offered in explanation or defense? Excuse. A stated reason used as cover for the real one? Excuse, pretext or stalking-horse. A person put forward as a front for someone else’s purpose? Stalking-horse.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "excuse",
+       "met": false
+      },
+      {
+       "word": "pretext",
+       "met": true
+      },
+      {
+       "word": "stalking-horse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A reason offered in explanation or defense?",
+        "answer": "Excuse"
+       },
+       {
+        "question": "A stated reason used as cover for the real one?",
+        "answer": "Excuse, pretext or stalking-horse"
+       },
+       {
+        "question": "A person put forward as a front for someone else’s purpose?",
+        "answer": "Stalking-horse"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "c59b78e0",
    "next": "4653590f",
@@ -1312,7 +2051,47 @@
     }
    ],
    "explanation": "To flourish is to grow vigorously. The bushes thrive in the wreck precisely because the ship has stopped functioning as a ship. Dilapidation names its broken-down condition, so the flourishing plants and decaying vessel occupy the same image without contradiction. Jim sees sadness as well as evidence of calm water.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/flourish+thrive+prosper",
+     "gloss": "growing vigorously, doing well and succeeding, especially materially",
+     "parting": "Flourish, thrive and prosper all mean succeeding or growing well, though the first two are especially close. Flourish often evokes vigorous growth or a period of success. Thrive emphasizes doing well and can name what supports it, as in thrive on attention. Prosper often points to material or financial success, though it can also apply more broadly. A business can flourish, thrive and prosper at the same time.",
+     "test": "Which two words are especially close for vigorous growth or successful development? Flourish or thrive. A business doing well? Flourish, thrive or prosper. Material or financial success foremost? Prosper. Flourish and thrive often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flourish",
+       "met": true
+      },
+      {
+       "word": "thrive",
+       "met": false
+      },
+      {
+       "word": "prosper",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which two words are especially close for vigorous growth or successful development?",
+        "answer": "Flourish or thrive"
+       },
+       {
+        "question": "A business doing well?",
+        "answer": "Flourish, thrive or prosper"
+       },
+       {
+        "question": "Material or financial success foremost?",
+        "answer": "Prosper"
+       }
+      ],
+      "rest": "Flourish and thrive often overlap."
+     }
+    }
+   ],
    "number": 26,
    "previous": "d10d2f49",
    "next": "71dbef4f",
@@ -1349,7 +2128,55 @@
     }
    ],
    "explanation": "A feint is a pretended move meant to mislead or distract someone. Hands tests Jim’s reactions, and Jim recognizes the pattern from a childhood chasing game. That familiarity briefly restores his confidence without removing the mortal danger. The final distinction between prolonging the contest and escaping it gives his courage a limit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/stratagem+ruse+subterfuge",
+     "gloss": "cunning plans, deceptive tricks, deceit used to achieve an aim and pretended moves",
+     "parting": "Stratagem, ruse, subterfuge and feint can all be used to gain an advantage through cunning or deceit. A stratagem emphasizes the clever plan, a ruse the trick, subterfuge the use of deceit to achieve an aim and a feint the deceptive move. A stratagem is a cunning plan to gain an advantage, often by outwitting someone; the word comes from war and sounds a little grand, whether used in business, politics or a game. A ruse is a trick or pretense meant to deceive, often simple and sometimes harmless: a ruse to get him out of the house. Subterfuge is deceit used to achieve an aim, often by hiding what you are doing or getting around a rule, and it can name either the practice or a single trick: by subterfuge. A feint is a pretended move meant to draw a response, as in boxing, fencing or battle, often while the real blow comes from elsewhere.",
+     "test": "A cunning plan to gain an advantage? Stratagem. A roundabout drive planned to mislead someone about where a house stands? Stratagem, ruse or subterfuge. Deceit used to hide something or get around an obstacle? Subterfuge. A pretended move to draw a response? Feint. A pretended retreat could be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stratagem",
+       "met": false
+      },
+      {
+       "word": "ruse",
+       "met": false
+      },
+      {
+       "word": "subterfuge",
+       "met": false
+      },
+      {
+       "word": "feint",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A cunning plan to gain an advantage?",
+        "answer": "Stratagem"
+       },
+       {
+        "question": "A roundabout drive planned to mislead someone about where a house stands?",
+        "answer": "Stratagem, ruse or subterfuge"
+       },
+       {
+        "question": "Deceit used to hide something or get around an obstacle?",
+        "answer": "Subterfuge"
+       },
+       {
+        "question": "A pretended move to draw a response?",
+        "answer": "Feint"
+       }
+      ],
+      "rest": "A pretended retreat could be all four."
+     }
+    }
+   ],
    "number": 27,
    "previous": "4653590f",
    "next": "740263b7",
@@ -1386,7 +2213,39 @@
     }
    ],
    "explanation": "A refrain is a line or group of lines that recurs in a song or poem, and by extension a phrase someone repeats over and over. The parrot’s pieces of eight names old silver coins, but its most urgent meaning to Jim is the identity of its owner. The repeated words first occupy the darkness without explanation; the recognition comes afterward. Wearisome describes an old nuisance that has suddenly become an alarm. A familiar sound overturns Jim’s belief that he has reached safety.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "forms-and-genres/k/refrain+chorus",
+     "gloss": "a repeated part: a line in a poem or song, or a whole section of a song",
+     "parting": "Refrain and chorus both name a part that repeats at intervals, though one can be just a line or two without music while the other is a full section of a song. A refrain is a line or a few lines repeated through a poem or song, usually at the end of each stanza. A chorus is a recurring section of a song, often between the verses and sometimes sung by everyone. A song’s refrain is often its chorus, but a refrain can be one short line inside a stanza.",
+     "test": "A line that keeps coming back inside a stanza without forming a section of its own? *Refrain*. A whole section sung with the same words after each verse of a song? *Refrain* or *chorus*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "refrain",
+       "met": true
+      },
+      {
+       "word": "chorus",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A line that keeps coming back inside a stanza without forming a section of its own?",
+        "answer": "Refrain"
+       },
+       {
+        "question": "A whole section sung with the same words after each verse of a song?",
+        "answer": "Refrain or chorus"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "71dbef4f",
    "next": "c991b3e4",
@@ -1423,7 +2282,47 @@
     }
    ],
    "explanation": "Pluckily means with brave determination, especially against a stronger opponent. Jim immediately limits the claim to how he hopes he appeared. The position against the wall and the contrast between his face and his heart let readers see courage as maintained behavior rather than a comfortable feeling. His uncertainty about the impression he made also belongs to the account: he wants to have stood up well, but will not pretend that he felt hopeful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/plucky+spunky+feisty",
+     "gloss": "determined courage, lively spirit, and spirited determination or readiness to fight back",
+     "parting": "Plucky, spunky and feisty can all suggest spirit, though feisty does not always mean bravery. Plucky and spunky both praise lively courage and determination: plucky often brings out persistence through difficulty, while spunky is an informal, especially American word for lively courage or spirit. Either can describe the same brave response. Feisty can also praise spirit, but may instead mean touchy or ready to argue and fight back, without implying courage. None of the three requires a small or young person, though that association can make the praise sound patronizing.",
+     "test": "Determined courage in the face of difficulty? *Plucky* or *spunky*. A more informal, especially American word for plucky? *Spunky*. A combative spirit? *Feisty*. Plucky and spunky overlap on courage, with spunky more informal. Feisty emphasizes lively resistance and can be admiring or critical; being feisty need not mean being brave.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plucky",
+       "met": true
+      },
+      {
+       "word": "spunky",
+       "met": false
+      },
+      {
+       "word": "feisty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Determined courage in the face of difficulty?",
+        "answer": "Plucky or spunky"
+       },
+       {
+        "question": "A more informal, especially American word for plucky?",
+        "answer": "Spunky"
+       },
+       {
+        "question": "A combative spirit?",
+        "answer": "Feisty"
+       }
+      ],
+      "rest": "Plucky and spunky overlap on courage, with spunky more informal. Feisty emphasizes lively resistance and can be admiring or critical; being feisty need not mean being brave."
+     }
+    }
+   ],
    "number": 29,
    "previous": "740263b7",
    "next": "b5ba2e44",
@@ -1460,7 +2359,47 @@
     }
    ],
    "explanation": "A furtive glance is secretive and uneasy, as though its owner does not want the watching to be noticed. Silver’s folded arms and pipe advertise calm, yet he keeps “the tail” of his eye, its corner, on the men he has just threatened. They whisper at the far end of the house, and when they look up it is at Silver, not at Jim, so their glances answer his and the room becomes a contest of watching beneath an apparent stillness. The church comparison sharpens the difference between his displayed calm and his real vigilance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/k/surreptitious+furtive+stealthy",
+     "gloss": "secretly done, secretive in manner and sometimes uneasy, or quiet and cautious to avoid notice",
+     "parting": "Surreptitious, furtive and stealthy can all describe trying to avoid notice. Surreptitious emphasizes acting in secret, often because the act would be disapproved of. Furtive emphasizes a secretive manner and can suggest guilty nervousness, though actual guilt is not required. Stealthy often emphasizes moving quietly and cautiously, though it can also describe other unnoticed acts. A glance or an approach can fit more than one of these words. None guarantees going unnoticed, and considerate acts can be secretive too.",
+     "test": "Mainly done in secret? Surreptitious. Does the secretive manner suggest someone is nervous about being caught? Furtive. Moving or acting quietly and cautiously to avoid notice? Stealthy. These emphases overlap; none proves guilt or guarantees going unnoticed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surreptitious",
+       "met": false
+      },
+      {
+       "word": "furtive",
+       "met": true
+      },
+      {
+       "word": "stealthy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly done in secret?",
+        "answer": "Surreptitious"
+       },
+       {
+        "question": "Does the secretive manner suggest someone is nervous about being caught?",
+        "answer": "Furtive"
+       },
+       {
+        "question": "Moving or acting quietly and cautiously to avoid notice?",
+        "answer": "Stealthy"
+       }
+      ],
+      "rest": "These emphases overlap; none proves guilt or guarantees going unnoticed."
+     }
+    }
+   ],
    "number": 30,
    "previous": "c991b3e4",
    "next": "e4f360a6",
@@ -1497,7 +2436,47 @@
     }
    ],
    "explanation": "Staunch means firm and dependable in loyalty. Silver, who has just declared himself “on squire’s side now,” recognizes that quality in the boy who has wrecked his plans, and hopes it will now serve his own survival. In the same breath he dismisses Hands and O’Brien, his own accomplices. A power of good means a great deal of good, but the partnership Silver wistfully imagines would have been a pirate’s.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/steadfast+staunch+constant",
+     "gloss": "firmness, committed support and a course that never turns aside",
+     "parting": "Steadfast, staunch and unswerving all describe firm commitment. Steadfast emphasizes steadiness in loyalty or purpose, including when it is tested. Staunch especially suits a committed friend, supporter or opponent. Unswerving pictures a course held without turning aside. A friend’s loyalty can be described by all three; none guarantees that the loyalty is wisely placed.",
+     "test": "Steadiness in loyalty or purpose foremost? *Steadfast*. Firm support for a friend or cause? *Steadfast*, *staunch* or *unswerving*. Which word pictures a course that never turns aside? *Unswerving*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "steadfast",
+       "met": false
+      },
+      {
+       "word": "staunch",
+       "met": true
+      },
+      {
+       "word": "unswerving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Steadiness in loyalty or purpose foremost?",
+        "answer": "Steadfast"
+       },
+       {
+        "question": "Firm support for a friend or cause?",
+        "answer": "Steadfast, staunch or unswerving"
+       },
+       {
+        "question": "Which word pictures a course that never turns aside?",
+        "answer": "Unswerving"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "b5ba2e44",
    "next": "9280ea08",
@@ -1534,7 +2513,43 @@
     }
    ],
    "explanation": "To depose a leader is to remove them from power. Silver reads the verdict aloud but treats it as a sample of George’s handwriting, praising the neatness instead of acknowledging its authority. His remark about a future captain makes the challenge sound premature, and the request for a light reduces the messenger to a small service. The speech shows how a person can resist an official act by refusing to behave as though it has taken effect.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politics-and-governance/k/depose+overthrow",
+     "gloss": "removing someone from office, or bringing down a ruler or system",
+     "parting": "Depose and overthrow can both describe removing a ruler from power. Depose emphasizes removing someone from an office or position of authority, often by force. Overthrow emphasizes bringing down a ruler, government or established order, also often by force. A ruler can be deposed or overthrown without the whole system changing, and overthrow also readily applies to a system or institution.",
+     "test": "Is the focus on removing someone from office or a position of authority? Depose. Bringing down a system of government? Overthrow. Forcibly removing a ruler from power? Depose or overthrow.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "depose",
+       "met": true
+      },
+      {
+       "word": "overthrow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the focus on removing someone from office or a position of authority?",
+        "answer": "Depose"
+       },
+       {
+        "question": "Bringing down a system of government?",
+        "answer": "Overthrow"
+       },
+       {
+        "question": "Forcibly removing a ruler from power?",
+        "answer": "Depose or overthrow"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 32,
    "previous": "e4f360a6",
    "next": "d7b4a33e",
@@ -1571,7 +2586,47 @@
     }
    ],
    "explanation": "Derisively means with ridicule or contempt. Silver mocks the idea that the damaged Bible retains the authority to bind an oath, comparing it to an ordinary book of songs. Dick’s response turns the rebuke into an advantage: a Bible that binds no more than a book of ballads would let a man swear without being held to his oath, and that strikes him as “worth having too.” The joke depends on that reversal. What Silver offers as a dismissive answer becomes, for Dick, unexpectedly welcome news.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/derisive+scornful+snide",
+     "gloss": "ridicule, contempt and indirect belittling",
+     "parting": "Derisive, scornful and snide can all express a low opinion of someone or something, and a single remark can be all three. Derisive points to ridicule or mocking contempt, while scornful means feeling or showing that someone or something is unworthy of respect. Snide describes a sly, sneering put-down, often slipped into a hint or a polite-looking comment. In such a remark, derisive emphasizes the mockery, scornful the contempt and snide the sly delivery. Neither derisive nor scornful requires laughter.",
+     "test": "Is it the ridicule in the laugh or remark that stands out? Derisive. Is it the feeling that someone or something is beneath respect that stands out? Scornful. Sly, sneering put-down? Snide. One remark can fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "derisive",
+       "met": true
+      },
+      {
+       "word": "scornful",
+       "met": false
+      },
+      {
+       "word": "snide",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is it the ridicule in the laugh or remark that stands out?",
+        "answer": "Derisive"
+       },
+       {
+        "question": "Is it the feeling that someone or something is beneath respect that stands out?",
+        "answer": "Scornful"
+       },
+       {
+        "question": "Sly, sneering put-down?",
+        "answer": "Snide"
+       }
+      ],
+      "rest": "One remark can fit several."
+     }
+    }
+   ],
    "number": 33,
    "previous": "9280ea08",
    "next": "0a312da7",
@@ -1638,6 +2693,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1706,7 +2762,86 @@
     }
    ],
    "explanation": "Perjury is the crime of deliberately lying under oath about something that matters to the case. Short of perjury sets a firm boundary on the doctor’s promise: he will try to save Silver, but will not lie in court to do it. A concession is something one side grants the other, often to reach an agreement. Calling his promise a concession makes the doctor sound like a negotiator, although what he offers is mercy rather than an ordinary bargain. The passage makes compassion compatible with a limit. Silver’s grateful comparison with his mother shows how generous the qualified promise sounds to someone who fears hanging.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/r/perjury+lying-under-oath",
+     "gloss": "the crime of knowingly giving false testimony under oath or affirmation on a point that matters, or deliberately saying something untrue while sworn to tell the truth",
+     "parting": "Perjury and lying under oath can describe the same deliberate lie in sworn testimony, though one names a specific crime and the other simply describes what happened. Perjury is the legal offense of giving deliberate false testimony under oath or affirmation on a material point, meaning something that matters to the proceeding. Lying under oath describes knowingly saying something false while sworn to tell the truth. The phrase by itself leaves open whether the statement meets the legal requirements for perjury. The same testimony can be described either way, and neither expression covers an honest mistake.",
+     "test": "Naming the crime of a deliberate lie under oath on a point that matters? *Perjury*. Saying plainly that someone lied after swearing to tell the truth? *Lying under oath*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perjury",
+       "met": true
+      },
+      {
+       "word": "lying under oath",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Naming the crime of a deliberate lie under oath on a point that matters?",
+        "answer": "Perjury"
+       },
+       {
+        "question": "Saying plainly that someone lied after swearing to tell the truth?",
+        "answer": "Lying under oath"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "negotiation-and-agreement/k/concession+compromise+leverage",
+     "gloss": "yielded ground, mutual give-and-take, bargaining power and a token offer meant to pacify",
+     "parting": "Concession, compromise, leverage and sop all come up in bargaining, each naming a different piece of it. A concession is something yielded or allowed. A compromise is an agreement or arrangement reached when each side gives some ground. Leverage is power or an advantage that can help influence the result. A sop is something offered to pacify someone while leaving their main demand unmet. A concession may help form a compromise or be dismissed as a sop, while leverage may help win a concession without guaranteeing success.",
+     "test": "The general word for something yielded or allowed? Concession. An agreement reached when each side gives some ground? Compromise. Power or an advantage that can help influence the result? Leverage. A token offered to pacify someone whose main demand remains unmet? Sop. The four words emphasize different parts of bargaining, and the same offer can be both a concession and a sop.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "concession",
+       "met": true
+      },
+      {
+       "word": "compromise",
+       "met": false
+      },
+      {
+       "word": "leverage",
+       "met": false
+      },
+      {
+       "word": "sop",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for something yielded or allowed?",
+        "answer": "Concession"
+       },
+       {
+        "question": "An agreement reached when each side gives some ground?",
+        "answer": "Compromise"
+       },
+       {
+        "question": "Power or an advantage that can help influence the result?",
+        "answer": "Leverage"
+       },
+       {
+        "question": "A token offered to pacify someone whose main demand remains unmet?",
+        "answer": "Sop"
+       }
+      ],
+      "rest": "The four words emphasize different parts of bargaining, and the same offer can be both a concession and a sop."
+     }
+    }
+   ],
    "number": 35,
    "previous": "0a312da7",
    "next": "ffec53f7",
@@ -1780,7 +2915,47 @@
     }
    ],
    "explanation": "To forbear is to hold yourself back from an action or remark. Jim cannot forbear his quiet accusation because Silver has once again adjusted his loyalty to the prospect of survival. Silver’s composure is impressive, but Jim’s reaction separates adaptability from trustworthiness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/forbear+refrain+hold-back",
+     "gloss": "a formal word for choosing not to act, keeping from acting, and an everyday phrase for restraining yourself or something else",
+     "parting": "Forbear, refrain and hold back all describe restraint, but they differ in how formal they are and in what you can restrain. Forbear and refrain both mean keeping yourself from an action. Forbear is the more formal word and often suggests patience or courtesy, though cannot forbear can express an irresistible wish to speak or praise. Refrain is familiar in requests and rules, but also describes freely chosen restraint. Hold back is the everyday phrase and is broader: you can hold back anger, information or a crowd as well as hold back from acting.",
+     "test": "Formal wording for choosing not to act? Forbear or refrain. A word for keeping yourself from doing something, common in rules and also used for a personal choice? Refrain. Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing? Hold back. Forbear sounds more formal and often suggests patience or courtesy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forbear",
+       "met": true
+      },
+      {
+       "word": "refrain",
+       "met": false
+      },
+      {
+       "word": "hold back",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formal wording for choosing not to act?",
+        "answer": "Forbear or refrain"
+       },
+       {
+        "question": "A word for keeping yourself from doing something, common in rules and also used for a personal choice?",
+        "answer": "Refrain"
+       },
+       {
+        "question": "Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing?",
+        "answer": "Hold back"
+       }
+      ],
+      "rest": "Forbear sounds more formal and often suggests patience or courtesy."
+     }
+    }
+   ],
    "number": 37,
    "previous": "ffec53f7",
    "next": "8d2e86e7",
@@ -1817,7 +2992,55 @@
     }
    ],
    "explanation": "Dereliction is a blameworthy failure to carry out a duty. Trelawney thinks sparing Silver from prosecution makes him neglect a serious obligation, even though he has agreed to do it. Silver’s polite thanks makes that compromise harder to bear. The millstone image gives the deaths a weight that good manners cannot remove, and the final command rejects any suggestion that the agreement amounts to forgiveness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/lapse+slip+oversight",
+     "gloss": "a temporary failure of memory, attention or conduct, a minor mistake, an accidental omission or blameworthy neglect of duty",
+     "parting": "Lapse, slip, oversight and dereliction all describe mistakes or failures, each stressing something different. A lapse is a temporary failure of memory, attention or conduct. A slip is a minor or careless mistake. An oversight is an unintentional failure to notice or do something. Dereliction emphasizes a blameworthy failure to fulfill a duty. The same missed action may be called a lapse, an oversight or a dereliction, depending on the circumstances and the judgment you mean to express.",
+     "test": "A temporary failure of memory, attention or conduct? Lapse. A minor or careless mistake? Slip. An unintentional failure to notice or do something? Oversight. A blameworthy failure to fulfill a duty? Dereliction. More than one can describe the same failure.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lapse",
+       "met": false
+      },
+      {
+       "word": "slip",
+       "met": false
+      },
+      {
+       "word": "oversight",
+       "met": false
+      },
+      {
+       "word": "dereliction",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A temporary failure of memory, attention or conduct?",
+        "answer": "Lapse"
+       },
+       {
+        "question": "A minor or careless mistake?",
+        "answer": "Slip"
+       },
+       {
+        "question": "An unintentional failure to notice or do something?",
+        "answer": "Oversight"
+       },
+       {
+        "question": "A blameworthy failure to fulfill a duty?",
+        "answer": "Dereliction"
+       }
+      ],
+      "rest": "More than one can describe the same failure."
+     }
+    }
+   ],
    "number": 38,
    "previous": "fdb7ee62",
    "next": "0f3a4172",
@@ -1854,7 +3077,47 @@
     }
    ],
    "explanation": "To connive at something is to knowingly allow a wrong rather than prevent it. Gunn has let Silver escape, then presents his cooperation as a way to protect everyone else. The missing money might turn that excuse into a fresh grievance, but Jim’s final sentence treats it as an acceptable price for being rid of a dangerous man. The phrase connived at identifies permission or assistance without claiming that Gunn designed the whole escape.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/collude+conspire+connive",
+     "gloss": "cooperating behind others’ backs to deceive them or gain an unfair advantage, plotting together, or scheming in secret or knowingly allowing wrongdoing",
+     "parting": "Collude, conspire and connive can all describe people joining in a secret plan to deceive someone. Collude means to cooperate secretly to deceive others or gain an unfair advantage. Conspire emphasizes planning or acting together, typically for a wrongful purpose; it can also be playful, as in conspiring to arrange a surprise, or figurative, as when circumstances conspire against someone. Connive can also mean to scheme or work together in secret, whereas connive at wrongdoing has a different emphasis: knowingly allowing it or looking away, without necessarily helping to plan it.",
+     "test": "Joining in a secret plan to deceive someone? Collude, conspire or connive. Which verb emphasizes making a secret plan together? Conspire. Knowingly allowing wrongdoing without necessarily planning it? Connive. In the same secret scheme, collude, conspire and connive can all fit: collude emphasizes cooperation, conspire emphasizes the shared plan and connive can also mean to scheme.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "collude",
+       "met": false
+      },
+      {
+       "word": "conspire",
+       "met": false
+      },
+      {
+       "word": "connive",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Joining in a secret plan to deceive someone?",
+        "answer": "Collude, conspire or connive"
+       },
+       {
+        "question": "Which verb emphasizes making a secret plan together?",
+        "answer": "Conspire"
+       },
+       {
+        "question": "Knowingly allowing wrongdoing without necessarily planning it?",
+        "answer": "Connive"
+       }
+      ],
+      "rest": "In the same secret scheme, collude, conspire and connive can all fit: collude emphasizes cooperation, conspire emphasizes the shared plan and connive can also mean to scheme."
+     }
+    }
+   ],
    "number": 39,
    "previous": "8d2e86e7",
    "next": "eb2f2add",
@@ -1891,7 +3154,55 @@
     }
    ],
    "explanation": "Notable means worth noticing; Jim uses it with a gentle smile for a man whose distinction is his singing in church. Jim’s correction from three weeks to nineteen days makes the waste exact and funny. Ben Gunn ends with the very lodge-keeping job he dreaded on the island, yet remains a great favorite, even while serving as a butt, someone the country boys laugh at.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/k/salient+prominent+notable",
+     "gloss": "what stands out among details, holds a leading place or draws attention, deserves mention, or catches the eye",
+     "parting": "Salient, prominent, notable and conspicuous all describe what stands out, and the same feature can be all four. Where they part is a matter of emphasis, not a line between important things and visible ones. Salient describes something that stands out as noticeable or important. People often use it for features worth picking out in a summary. Prominent means standing out in position or importance, or drawing attention; a person can also be prominent through public standing. Notable means worth noticing or mentioning because something is unusual, important or remarkable. Conspicuous means easy to see or notice, without itself praising the thing or judging its importance.",
+     "test": "Which word often picks out the points that stand out in a summary? Salient. Holding a leading position, as someone well known in public life might? Prominent. Worth noticing or mentioning as unusual or important? Notable. Standing out so as to catch the eye? Salient, prominent or conspicuous. The same feature can fit all four; conspicuous need not praise it or establish its importance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "salient",
+       "met": false
+      },
+      {
+       "word": "prominent",
+       "met": false
+      },
+      {
+       "word": "notable",
+       "met": true
+      },
+      {
+       "word": "conspicuous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word often picks out the points that stand out in a summary?",
+        "answer": "Salient"
+       },
+       {
+        "question": "Holding a leading position, as someone well known in public life might?",
+        "answer": "Prominent"
+       },
+       {
+        "question": "Worth noticing or mentioning as unusual or important?",
+        "answer": "Notable"
+       },
+       {
+        "question": "Standing out so as to catch the eye?",
+        "answer": "Salient, prominent or conspicuous"
+       }
+      ],
+      "rest": "The same feature can fit all four; conspicuous need not praise it or establish its importance."
+     }
+    }
+   ],
    "number": 40,
    "previous": "0f3a4172",
    "next": null,

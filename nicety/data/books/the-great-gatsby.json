@@ -111,6 +111,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -179,6 +180,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -251,6 +253,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -340,6 +343,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -395,7 +399,47 @@
     }
    ],
    "explanation": "Desolate means so sad or lonely that nothing seems left, a word for grief at its bleakest. Nick applies it to a whole city in mock mourning, and the exaggeration is the joke, a town plunged into grief because Daisy has moved away. He keeps going with invented details, cars marked in black like a mourning wreath and “a persistent wail” all night. Daisy takes the flattery with delight and calls it “gorgeous,” which adds to the comedy, since the picture is one of misery.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/desolate+bleak+forsaken",
+     "gloss": "lonely or empty, comfortless, and abandoned",
+     "parting": "Desolate, bleak and forsaken can describe a place or life lacking comfort. Desolate emphasizes emptiness, loneliness or abandonment, in a landscape or a person’s feelings. Bleak often emphasizes bare exposure or a lack of hope, as in a winter view or a discouraging prospect. The same landscape can be both desolate and bleak. Forsaken makes abandonment explicit: people or places have been left without care or companionship, though a person may feel forsaken even among others.",
+     "test": "Emptiness or loneliness foremost? *Desolate*. Is bare exposure or a lack of hope foremost? *Bleak*. Abandonment by others? *Forsaken*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "desolate",
+       "met": true
+      },
+      {
+       "word": "bleak",
+       "met": false
+      },
+      {
+       "word": "forsaken",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emptiness or loneliness foremost?",
+        "answer": "Desolate"
+       },
+       {
+        "question": "Is bare exposure or a lack of hope foremost?",
+        "answer": "Bleak"
+       },
+       {
+        "question": "Abandonment by others?",
+        "answer": "Forsaken"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 6,
    "previous": "9b40e01c",
    "next": "b9399802",
@@ -449,6 +493,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -500,7 +545,47 @@
     }
    ],
    "explanation": "Infinitesimal is a formal, emphatic word for extremely small. “An infinitesimal hesitation” is a pause of almost no length that is still long enough for Nick to notice. Tom, sorting the people at the table into his imagined superior race, stops briefly before including his own wife. Naming so slight a pause shows how closely Nick is watching; Daisy’s wink lets him share her response to the boast.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/minuscule+infinitesimal+negligible",
+     "gloss": "extremely small, vanishingly small and unimportant enough to ignore",
+     "parting": "Minuscule, infinitesimal and negligible can all describe small amounts, with the emphasis on size or on how much the amount matters. Minuscule and infinitesimal emphasize how small it is, while negligible tells you it matters little enough to ignore. In everyday phrases such as a minuscule budget or an infinitesimal pause, neither word has a fixed cutoff. Infinitesimal often sounds more formal and can suggest an amount close to zero. Size alone does not tell you whether something is negligible: a tiny effect may still matter, while a measurable difference may be negligible for the purpose at hand.",
+     "test": "Extremely small? *Minuscule* or *infinitesimal*. A more formal word for an amount so small it seems close to zero? *Infinitesimal*. Emphasizing that a difference matters so little you can disregard it? *Negligible*. Size alone does not settle importance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "minuscule",
+       "met": false
+      },
+      {
+       "word": "infinitesimal",
+       "met": true
+      },
+      {
+       "word": "negligible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely small?",
+        "answer": "Minuscule or infinitesimal"
+       },
+       {
+        "question": "A more formal word for an amount so small it seems close to zero?",
+        "answer": "Infinitesimal"
+       },
+       {
+        "question": "Emphasizing that a difference matters so little you can disregard it?",
+        "answer": "Negligible"
+       }
+      ],
+      "rest": "Size alone does not settle importance."
+     }
+    }
+   ],
    "number": 8,
    "previous": "b9399802",
    "next": "7c8df898",
@@ -537,7 +622,39 @@
     }
    ],
    "explanation": "A smirk is a smile that looks smug or irritatingly silly. A smile or a grin can be warm, but Nick sees self-satisfaction in Daisy’s smirk, a word that often hints at pleasure at someone else’s expense. An absolute smirk is complete and unmistakable, and placed on “her lovely face” it turns her beauty into evidence against her. The secret society Nick imagines explains what the smirk says: Daisy seems pleased to have shown that she and Tom belong to a knowing, privileged circle.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/smirk+simper+leer",
+     "gloss": "a smug smile, and an unpleasant or lewd look",
+     "parting": "Smirk and leer describe facial expressions disapprovingly, and the same expression can fit both. A smirk is a smile that seems smug, self-satisfied or knowingly amused. A leer is an unpleasant look or smile, often suggesting sexual interest or malicious amusement. Smirk focuses on the self-satisfaction; leer brings out the unpleasant suggestion in the look. Someone can smirk privately or share a knowing leer with a companion.",
+     "test": "A smile that seems smug or self-satisfied? Smirk. An unpleasant look or smile suggesting lust or malice? Leer. A knowing smile may be described by either, depending on what the observer reads into it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "smirk",
+       "met": true
+      },
+      {
+       "word": "leer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that seems smug or self-satisfied?",
+        "answer": "Smirk"
+       },
+       {
+        "question": "An unpleasant look or smile suggesting lust or malice?",
+        "answer": "Leer"
+       }
+      ],
+      "rest": "A knowing smile may be described by either, depending on what the observer reads into it."
+     }
+    }
+   ],
    "number": 9,
    "previous": "c3f6afc4",
    "next": "9525b750",
@@ -574,7 +691,47 @@
     }
    ],
    "explanation": "An intimation is a hint that makes something known without saying it. Nick reads Gatsby’s gesture as a wish to be left alone: the hint is wordless, and its meaning is Nick’s interpretation. An intimation of trouble can be a first faint sign, but “sudden” makes this one arrive all at once. The uncertainty continues when Nick makes out only a tiny green light where Gatsby is reaching.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/innuendo+insinuation+intimation",
+     "gloss": "suggestive hinting, an unpleasant suggestion or an indication",
+     "parting": "Innuendo, insinuation and intimation can all involve hinting at something. The first two are close, and a remark hinting that a colleague pads his expenses can be called either an innuendo or an insinuation. Innuendo is indirect hinting, often sexual or damaging to someone’s reputation, whether in one remark or across a whole conversation, and it can be playful as well as cruel. An insinuation is an indirect suggestion, usually an unpleasant one about a person, often phrased to leave room for denial. Intimation is a formal word for a hint or indication, with nothing damaging or sexual built into it; it can also be a faint inward sense that something is so or is coming.",
+     "test": "Hinting that a colleague has claimed expenses dishonestly? Innuendo or insinuation. Which word emphasizes the sexual double meaning of a joke? Innuendo. A faint inward sense that trouble is coming? Intimation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "innuendo",
+       "met": false
+      },
+      {
+       "word": "insinuation",
+       "met": false
+      },
+      {
+       "word": "intimation",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hinting that a colleague has claimed expenses dishonestly?",
+        "answer": "Innuendo or insinuation"
+       },
+       {
+        "question": "Which word emphasizes the sexual double meaning of a joke?",
+        "answer": "Innuendo"
+       },
+       {
+        "question": "A faint inward sense that trouble is coming?",
+        "answer": "Intimation"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "7c8df898",
    "next": "b9151151",
@@ -611,7 +768,47 @@
     }
    ],
    "explanation": "Desolate gives the land an empty, lifeless, comfortless quality. Even the motor road seems to “shrink away” from it. Fitzgerald’s “fantastic farm” grows ashes instead of wheat, and its houses, chimneys and smoke seem made from the same barren substance. The desolation reaches the people too: they move through the air as if already crumbling into the waste around them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/desolate+bleak+forsaken",
+     "gloss": "lonely or empty, comfortless, and abandoned",
+     "parting": "Desolate, bleak and forsaken can describe a place or life lacking comfort. Desolate emphasizes emptiness, loneliness or abandonment, in a landscape or a person’s feelings. Bleak often emphasizes bare exposure or a lack of hope, as in a winter view or a discouraging prospect. The same landscape can be both desolate and bleak. Forsaken makes abandonment explicit: people or places have been left without care or companionship, though a person may feel forsaken even among others.",
+     "test": "Emptiness or loneliness foremost? *Desolate*. Is bare exposure or a lack of hope foremost? *Bleak*. Abandonment by others? *Forsaken*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "desolate",
+       "met": true
+      },
+      {
+       "word": "bleak",
+       "met": false
+      },
+      {
+       "word": "forsaken",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emptiness or loneliness foremost?",
+        "answer": "Desolate"
+       },
+       {
+        "question": "Is bare exposure or a lack of hope foremost?",
+        "answer": "Bleak"
+       },
+       {
+        "question": "Abandonment by others?",
+        "answer": "Forsaken"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 11,
    "previous": "9525b750",
    "next": "995aa395",
@@ -669,6 +866,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -782,6 +980,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -858,6 +1057,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -922,7 +1122,86 @@
     }
    ],
    "explanation": "Languid describes slow, relaxed movement without energy, as in a languid wave of the hand, and it can suggest weakness, boredom or graceful ease. Shrill describes a voice that is high-pitched and sharp, and it is seldom praise. Side by side, the two give Mrs. McKee an odd mixture, a piercing voice in a listless body, energetic in noise and idle in everything else. The list of four adjectives builds toward a verdict. Shrill and languid describe her manner, handsome seems to soften the picture, and horrible lands as the blunt last word. The second sentence supplies the evidence, a boast about being photographed 127 times that shows a woman pleased to be looked at.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/languid+listless+lethargic",
+     "gloss": "slow and relaxed or weak, low in energy or enthusiasm, or markedly sluggish",
+     "parting": "Languid, listless and lethargic can all describe low energy, and the same person may be all three. Languid often suggests slow, relaxed ease, though it can also mean weakness from tiredness or illness. Listless emphasizes how little energy or enthusiasm someone has. Lethargic suggests being sluggish and slow to respond, physically or mentally. Only languid readily describes graceful ease in an admiring way.",
+     "test": "Slow, relaxed ease, or weakness from tiredness or illness? *Languid*. Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy? *Listless*. Sluggish and slow to respond? *Lethargic*. More than one may describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "languid",
+       "met": true
+      },
+      {
+       "word": "listless",
+       "met": false
+      },
+      {
+       "word": "lethargic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow, relaxed ease, or weakness from tiredness or illness?",
+        "answer": "Languid"
+       },
+       {
+        "question": "Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy?",
+        "answer": "Listless"
+       },
+       {
+        "question": "Sluggish and slow to respond?",
+        "answer": "Lethargic"
+       }
+      ],
+      "rest": "More than one may describe the same person."
+     }
+    },
+    {
+     "id": "voice/k/strident+shrill+piercing",
+     "gloss": "harsh and grating, sharply high-pitched, or penetrating",
+     "parting": "Strident, shrill and piercing all describe sounds that are hard to ignore. Usually, strident points to harshness, shrill to high pitch and piercing to the way a sound cuts through other noise. A scream, for example, can be shrill and piercing at once. Strident emphasizes harshness, sometimes with an insistent quality, and usually suggests that the speaker or writer finds the sound unpleasant. Shrill emphasizes a sharp, high pitch. It often sounds critical, especially of an overexcited protest, but can simply describe a trumpet, a bird or another high sound without disapproval. Piercing emphasizes sharpness and carrying power, as with a whistle that cuts through surrounding noise.",
+     "test": "Loud and harsh in a way that grates? *Strident*. Sharp and high-pitched? *Shrill* or *piercing*. Sharp enough to cut through surrounding sound? *Piercing*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "strident",
+       "met": false
+      },
+      {
+       "word": "shrill",
+       "met": true
+      },
+      {
+       "word": "piercing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Loud and harsh in a way that grates?",
+        "answer": "Strident"
+       },
+       {
+        "question": "Sharp and high-pitched?",
+        "answer": "Shrill or piercing"
+       },
+       {
+        "question": "Sharp enough to cut through surrounding sound?",
+        "answer": "Piercing"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 16,
    "previous": "1934ac6d",
    "next": "632e3d80",
@@ -959,7 +1238,55 @@
     }
    ],
    "explanation": "To flounce is to move with abrupt, exaggerated motions, often showing impatience. Myrtle’s irritation about the ice becomes part of a performance: she flounces toward the dog, kisses it ecstatically, then sweeps into the kitchen like a grand hostess commanding a staff. The imaginary dozen chefs inflate the importance of her small apartment. Flounce captures the showy movement; Fitzgerald’s scene supplies its comedy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/mince+pace+stalk",
+     "gloss": "dainty steps, measured walking, a stiff walk or abrupt, exaggerated movement",
+     "parting": "Mince, pace, stalk and flounce all describe how someone moves, though flouncing need not involve walking. The difference can lie in the steps themselves or in the attitude the movement suggests. Mince describes short, quick steps that give the impression of someone trying to look dainty. Pace means to walk at a steady rate, often back and forth; worry may prompt it, though it does not have to. Stalk, in this sense, describes a stiff, proud or angry walk. Flounce describes abrupt, exaggerated movement, commonly showing impatience or annoyance; it can be an exit or a movement in a chair or bed. Someone may pace with mincing steps or stalk out with a flounce: the words pick out different features of movement, so each need not point to a different mood.",
+     "test": "Short steps that look deliberately dainty? Mince. Steady walking, often back and forth? Pace. A stiff, proud or angry walk? Stalk. Abrupt, exaggerated movement, often showing annoyance? Flounce. The descriptions can combine.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mince",
+       "met": false
+      },
+      {
+       "word": "pace",
+       "met": false
+      },
+      {
+       "word": "stalk",
+       "met": false
+      },
+      {
+       "word": "flounce",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Short steps that look deliberately dainty?",
+        "answer": "Mince"
+       },
+       {
+        "question": "Steady walking, often back and forth?",
+        "answer": "Pace"
+       },
+       {
+        "question": "A stiff, proud or angry walk?",
+        "answer": "Stalk"
+       },
+       {
+        "question": "Abrupt, exaggerated movement, often showing annoyance?",
+        "answer": "Flounce"
+       }
+      ],
+      "rest": "The descriptions can combine."
+     }
+    }
+   ],
    "number": 17,
    "previous": "12b21841",
    "next": "456c80b9",
@@ -996,7 +1323,47 @@
     }
    ],
    "explanation": "Deft means skillful in a quick, neat way, and it is usually praise: deft fingers, a deft repair, a deft answer to a hard question. Fitzgerald gives the word to violence. A “short deft movement” is small, quick and efficient, and that note of praise for neatness makes the blow more chilling, as if it were practiced.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "criticism/k/assured+deft+masterly",
+     "gloss": "confident execution, skillful handling and exceptional command",
+     "parting": "Assured, deft and masterly all praise accomplished work. Assured emphasizes confident control. Deft emphasizes skillful, neat handling, often with apparent ease or quickness. Masterly is strong praise for exceptional skill. The same performance can be all three; masterly does not mean flawless, and deft does not require speed in every setting.",
+     "test": "Confident control foremost? *Assured*. Neat, skillful handling? *Deft*. Exceptional command of the craft? *Masterly*. The same work may deserve all three descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "assured",
+       "met": false
+      },
+      {
+       "word": "deft",
+       "met": true
+      },
+      {
+       "word": "masterly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Confident control foremost?",
+        "answer": "Assured"
+       },
+       {
+        "question": "Neat, skillful handling?",
+        "answer": "Deft"
+       },
+       {
+        "question": "Exceptional command of the craft?",
+        "answer": "Masterly"
+       }
+      ],
+      "rest": "The same work may deserve all three descriptions."
+     }
+    }
+   ],
    "number": 18,
    "previous": "632e3d80",
    "next": "427c0ab4",
@@ -1033,7 +1400,55 @@
     }
    ],
    "explanation": "To be prodigal is to spend freely, often too freely, whether the thing spent is money, time or praise, and prodigality is the noun. Fitzgerald gives the word to laughter, “spilled with prodigality, tipped out at a cheerful word,” as if the guests had so much of it that none needed saving for a good joke. The verbs carry the same picture, laughter spilled and tipped out like a drink. Prodigality keeps its hint of waste, which suits a party where everything is poured out for whoever comes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/extravagant+profligate+prodigal",
+     "gloss": "going beyond sensible limits, a more literary word for squandering resources or giving lavishly, a wasteful spender or the habits of one, and reckless waste or unrestrained living",
+     "parting": "Extravagant, prodigal, spendthrift and profligate all describe spending or giving without ordinary restraint, from exceeding a budget to reckless excess. Extravagant describes going beyond sensible or affordable limits. Prodigal is more literary and can mean either recklessly wasteful or lavishly generous; the returning prodigal recalls someone coming home after going astray. Spendthrift names a wasteful spender or describes their habits; despite its ending, it does not mean thrifty. Profligate strongly condemns reckless waste and can also describe morally unrestrained living. Spending one’s savings on luxuries could be called extravagant, prodigal or profligate, and spendthrift could describe the person or their habits. These words are not fixed degrees of severity.",
+     "test": "A price or claim that goes beyond sensible limits? Extravagant. A literary word for wastefulness or lavish generosity? Prodigal. A noun for someone who squanders money? Prodigal or spendthrift. Morally unrestrained living? Profligate. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extravagant",
+       "met": false
+      },
+      {
+       "word": "prodigal",
+       "met": true
+      },
+      {
+       "word": "spendthrift",
+       "met": false
+      },
+      {
+       "word": "profligate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A price or claim that goes beyond sensible limits?",
+        "answer": "Extravagant"
+       },
+       {
+        "question": "A literary word for wastefulness or lavish generosity?",
+        "answer": "Prodigal"
+       },
+       {
+        "question": "A noun for someone who squanders money?",
+        "answer": "Prodigal or spendthrift"
+       },
+       {
+        "question": "Morally unrestrained living?",
+        "answer": "Profligate"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 19,
    "previous": "456c80b9",
    "next": "cbab36de",
@@ -1070,7 +1485,47 @@
     }
    ],
    "explanation": "Premature means happening before the right or usual time, as in a premature announcement or premature gray hair. The premature moon has risen while it is still twilight, early enough to look out of place. Nick’s joke builds on the word. Everything at Gatsby’s parties is ordered in, so the early moon seems to have been delivered with the supper, a little ahead of schedule, “out of a caterer’s basket.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/premature+early+hasty",
+     "gloss": "too soon, before the usual time or near the beginning, or hurried",
+     "parting": "Premature, early and hasty all have to do with timing or speed, though they measure different things. Premature means before the usual or proper time, often too soon for the circumstances. Early means before the usual time or near the beginning of a period, and it need not imply a mistake. Hasty describes hurried action, often with too little thought. The words can overlap: a decision can be both premature and hasty, yet a hurried decision may also come late.",
+     "test": "Too soon for the circumstances? Premature. Before the usual time or near the beginning of a period? Early. Hurried, often without enough thought? Hasty. More than one may describe the same action.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premature",
+       "met": true
+      },
+      {
+       "word": "early",
+       "met": false
+      },
+      {
+       "word": "hasty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too soon for the circumstances?",
+        "answer": "Premature"
+       },
+       {
+        "question": "Before the usual time or near the beginning of a period?",
+        "answer": "Early"
+       },
+       {
+        "question": "Hurried, often without enough thought?",
+        "answer": "Hasty"
+       }
+      ],
+      "rest": "More than one may describe the same action."
+     }
+    }
+   ],
    "number": 20,
    "previous": "427c0ab4",
    "next": "3746ecf6",
@@ -1108,7 +1563,39 @@
     }
    ],
    "explanation": "To ascertain is to find out for certain, usually by checking or investigating, as in ascertaining the facts. It often sounds formal, at home in reports and official letters, and the drunk guest’s choice of it is part of the joke. He speaks of the books as if he had carried out an inquiry, and the short, solemn “I ascertained” sounds like a report of findings. What he has established is that the books are real, a discovery that suggests he expected a rich man’s library to be fake, rows of cardboard spines kept for show.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/r/ascertain+find-out",
+     "gloss": "a formal word for establishing a fact for certain or an everyday phrase for discovering a fact",
+     "parting": "Ascertain and find out can both mean to discover a fact. Ascertain is formal and emphasizes establishing something for certain, often through inquiry or checking. Find out is the everyday phrase and can describe the same deliberate inquiry or an accidental discovery. “Find someone out” has a further use: to discover their deception or wrongdoing.",
+     "test": "A formal way to describe discovering a fact, with emphasis on establishing it for certain? Ascertain. Discovering a fact in everyday language? Find out. Find out works for accidental discoveries as well as inquiry, and “find someone out” means to discover their deception.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ascertain",
+       "met": true
+      },
+      {
+       "word": "find out",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal way to describe discovering a fact, with emphasis on establishing it for certain?",
+        "answer": "Ascertain"
+       },
+       {
+        "question": "Discovering a fact in everyday language?",
+        "answer": "Find out"
+       }
+      ],
+      "rest": "Find out works for accidental discoveries as well as inquiry, and “find someone out” means to discover their deception."
+     }
+    }
+   ],
    "number": 21,
    "previous": "cbab36de",
    "next": "4119713f",
@@ -1145,7 +1632,47 @@
     }
    ],
    "explanation": "Formality here is stiff, correct behavior, the opposite of ease. For a moment Gatsby’s smile offers perfect ease, and then it vanishes. A rough-neck is a rough, rowdy man, and the word sits oddly beside elegant, preparing for speech that tries too hard. The formality sounds built with effort, and “just missed being absurd” leaves it balanced at the edge of comedy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "management-and-bureaucracy/k/officialdom+bureaucracy+formality",
+     "gloss": "the officials of a government or organization as a group, an administrative system or its officials or procedures, or a step required by rules or custom",
+     "parting": "Officialdom, bureaucracy and formality can all figure in official business, from the people who carry it out to the steps it requires. The difference is not simply people versus system: officialdom and bureaucracy can both name officials, while a formality is a required act and can occur outside official business. Officialdom means officials as a group and often conveys criticism of how remote they seem or how much importance they give to rules. Bureaucracy can name the administrative body too, or the system of offices and procedures through which it works; it can also criticize excessive procedure and paperwork. A formality is an act or step required by rules or custom, sometimes largely routine: a mere formality.",
+     "test": "Officials as a group? *Officialdom* or *bureaucracy*. An administrative system or the procedures it requires? *Bureaucracy*. A step required by rules or custom, sometimes largely routine? *Formality*. Officialdom often carries a critical tone.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "officialdom",
+       "met": false
+      },
+      {
+       "word": "bureaucracy",
+       "met": false
+      },
+      {
+       "word": "formality",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Officials as a group?",
+        "answer": "Officialdom or bureaucracy"
+       },
+       {
+        "question": "An administrative system or the procedures it requires?",
+        "answer": "Bureaucracy"
+       },
+       {
+        "question": "A step required by rules or custom, sometimes largely routine?",
+        "answer": "Formality"
+       }
+      ],
+      "rest": "Officialdom often carries a critical tone."
+     }
+    }
+   ],
    "number": 22,
    "previous": "3746ecf6",
    "next": "33ca6e76",
@@ -1182,7 +1709,47 @@
     }
    ],
    "explanation": "Convivial describes friendly enjoyment of company, here among guests eating and drinking together. Fitzgerald pairs it with puppyish for girls who rest their heads on men’s shoulders and swoon backward, trusting someone to catch them. Against all that ease stands Gatsby. The repeated negatives make the host conspicuously absent from the intimacy his own party has created.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/convivial+hearty+expansive",
+     "gloss": "enjoyable company, wholehearted warmth or vigor, and talking freely and openly",
+     "parting": "Convivial, hearty and expansive can all describe someone in company, with the emphasis on shared enjoyment, warmth or open expression. Convivial emphasizes enjoyable company, often with food, drink and conversation. Hearty suggests warm, wholehearted or vigorous friendliness: a hearty welcome need not be loud. Expansive describes someone who opens up and talks freely, often in a relaxed or enthusiastic way. A host can be all three, but a convivial occasion can also be quiet, and an expansive speaker may monopolize the conversation.",
+     "test": "Enjoyable company, often around a table? *Convivial*. Warm, wholehearted or vigorous friendliness? *Hearty*. Opening up and speaking freely or enthusiastically? *Expansive*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "convivial",
+       "met": true
+      },
+      {
+       "word": "hearty",
+       "met": false
+      },
+      {
+       "word": "expansive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Enjoyable company, often around a table?",
+        "answer": "Convivial"
+       },
+       {
+        "question": "Warm, wholehearted or vigorous friendliness?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Opening up and speaking freely or enthusiastically?",
+        "answer": "Expansive"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "4119713f",
    "next": "1452bb68",
@@ -1244,6 +1811,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1324,6 +1892,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1405,6 +1974,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1443,6 +2013,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1498,7 +2069,47 @@
     }
    ],
    "explanation": "Retribution is punishment given in return for a wrong and often seen as deserved, as in divine retribution, punishment sent by God. Gatsby swears to tell “God’s truth” and raises his right hand, the gesture of someone taking an oath, as if inviting God to strike him if he lies. Nick describes the gesture as an order, the hand telling divine retribution “to stand by,” like a servant waiting for instructions. Turning a solemn oath into a stage direction lets Nick show his doubt without stating it. A man who must call on heaven to back him up sounds like a man who expects not to be believed. Compared with revenge, retribution more strongly presents punishment as a deserved repayment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/retribution+reprisal+revenge",
+     "gloss": "punishment seen as deserved, retaliation and settling a score",
+     "parting": "Retribution, reprisal and revenge can all describe harm done in answer to a real or perceived wrong, and the choice depends on how that repayment is seen: as deserved punishment, as retaliation or as settling a score. Retribution is punishment felt to be deserved, and it may come from the law, from fate or from God, with no one person carrying it out. A reprisal is an act of retaliation, often by one side against the other in a conflict, and it may fall on people who did not do the first harm. Revenge is settling a score: harm done by those who feel wronged, one person or a whole group, whether or not the wrong was real.",
+     "test": "Presented as deserved punishment? *Retribution*. Emphasizing that one side is striking back for an earlier act by the other? *Reprisal*. Settling a score when someone feels wronged? *Revenge*. One attack can fit all three descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "retribution",
+       "met": true
+      },
+      {
+       "word": "reprisal",
+       "met": false
+      },
+      {
+       "word": "revenge",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Presented as deserved punishment?",
+        "answer": "Retribution"
+       },
+       {
+        "question": "Emphasizing that one side is striking back for an earlier act by the other?",
+        "answer": "Reprisal"
+       },
+       {
+        "question": "Settling a score when someone feels wronged?",
+        "answer": "Revenge"
+       }
+      ],
+      "rest": "One attack can fit all three descriptions."
+     }
+    }
+   ],
    "number": 27,
    "previous": "a30bc805",
    "next": "47c81c18",
@@ -1535,7 +2146,55 @@
     }
    ],
    "explanation": "Threadbare first describes cloth worn so thin that the threads show, like a threadbare rug or threadbare cuffs. Phrases can wear threadbare too, used so often that they have lost their freshness and force. Gatsby’s story is made of such phrases, the familiar language of adventure tales, so it calls up no picture of a real life, only a stuffed figure in a turban leaking sawdust as it chases a tiger. The image carries the worn-cloth idea further: the story is a cheap prop coming apart at the seams.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wear-and-neglect/k/shabby+threadbare+worn",
+     "gloss": "past its best, so thin the weave shows, showing use, unraveling",
+     "parting": "Worn, shabby, threadbare and frayed can all describe the same coat. The difference is what you notice about its condition. Worn is the plain word for something marked by use, whether it is a coat, a step or a stone trough. Shabby suggests that something looks past its best through wear or too little care. It can describe a cuff, a whole coat, a room or a piece of furniture, and also a person dressed in worn clothes. Threadbare describes cloth worn so thin that the threads of the weave show through. Frayed describes cloth, rope or cord coming apart at the edges. The same shabby cuff can be threadbare in patches and frayed along the edge.",
+     "test": "Does wear or poor care make all or part of something look past its best? *Shabby*. Cloth worn thin enough to show the weave? *Threadbare*. Simply showing signs of use? *Worn*. Threads coming loose at an edge? *Frayed*. One coat can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shabby",
+       "met": false
+      },
+      {
+       "word": "threadbare",
+       "met": true
+      },
+      {
+       "word": "worn",
+       "met": false
+      },
+      {
+       "word": "frayed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does wear or poor care make all or part of something look past its best?",
+        "answer": "Shabby"
+       },
+       {
+        "question": "Cloth worn thin enough to show the weave?",
+        "answer": "Threadbare"
+       },
+       {
+        "question": "Simply showing signs of use?",
+        "answer": "Worn"
+       },
+       {
+        "question": "Threads coming loose at an edge?",
+        "answer": "Frayed"
+       }
+      ],
+      "rest": "One coat can be all four."
+     }
+    }
+   ],
    "number": 28,
    "previous": "55f9d371",
    "next": "386ad169",
@@ -1572,7 +2231,47 @@
     }
    ],
    "explanation": "To dispense is to give something out, as a pharmacist dispenses medicine or a machine dispenses tickets. Nick now sees Gatsby’s parties that way. The mansion gives out light to whoever comes, and the guests are “casual moths” drawn in and flying off again, with no bond between host and guest. Starlight makes the gift grand and a little unreal. Against that scale the request is tiny, and modesty in “the modesty of the demand” means smallness, not shyness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/dispense+waive+do-without",
+     "gloss": "setting something aside or managing without it, choosing not to insist on a right or requirement, and managing without something in everyday language",
+     "parting": "Dispense with, waive and do without can all describe going ahead without something. Dispense with emphasizes setting something aside or managing without it, often because it is considered unnecessary. Waive emphasizes choosing not to insist on a right, claim or requirement. Do without is the broad everyday phrase for managing without something, by choice or necessity. A requirement may be waived or dispensed with. What someone waives or dispenses with is only part of what determines which expression fits.",
+     "test": "Which verb goes with “with” to mean setting something aside, often because it seems unnecessary? Dispense. Choosing not to exercise a right you hold? Waive. Managing without something, in everyday language? Do without. Waive and dispense with can both describe dropping a requirement. Dispense with can also mean managing without something.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dispense",
+       "met": true
+      },
+      {
+       "word": "waive",
+       "met": false
+      },
+      {
+       "word": "do without",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verb goes with “with” to mean setting something aside, often because it seems unnecessary?",
+        "answer": "Dispense"
+       },
+       {
+        "question": "Choosing not to exercise a right you hold?",
+        "answer": "Waive"
+       },
+       {
+        "question": "Managing without something, in everyday language?",
+        "answer": "Do without"
+       }
+      ],
+      "rest": "Waive and dispense with can both describe dropping a requirement. Dispense with can also mean managing without something."
+     }
+    }
+   ],
    "number": 29,
    "previous": "47c81c18",
    "next": "2f55eb10",
@@ -1609,7 +2308,47 @@
     }
    ],
    "explanation": "To fumble is to handle something clumsily, as when you fumble for your keys or fumble with a zipper. “Fumbled with a series of beginnings” moves the verb from hands to speech: Gatsby picks up one opening after another and loses hold of each, and the broken starts that follow show it. The word suits a man who is usually smooth and is now unsure how to raise an awkward subject.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/fumble+grope+feel",
+     "gloss": "handling or searching clumsily, searching uncertainly, or simply searching by touch",
+     "parting": "Fumble, grope and feel for all describe handling or searching by touch, though with different emphases. Fumble draws attention to clumsy handling or awkward searching: fumble with a button, fumble for a key. Grope stresses an uncertain search, often when you cannot see clearly, and extends to thought: grope for an answer. Feel for is the plain phrase for trying to find something by touch, without suggesting whether the task is easy or hard.",
+     "test": "Awkward handling or searching? *Fumble*. Searching by touch, with uncertainty foremost? *Grope*. Simply searching by touch? *Feel*. Someone trying to find a key in the dark might feel, grope or fumble for it.",
+     "overlap": "Fumble and grope both extend to speech and thought (fumble for words, grope for an answer), and there the difference narrows to awkwardness against uncertainty.",
+     "words": [
+      {
+       "word": "fumble",
+       "met": true
+      },
+      {
+       "word": "grope",
+       "met": false
+      },
+      {
+       "word": "feel",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Awkward handling or searching?",
+        "answer": "Fumble"
+       },
+       {
+        "question": "Searching by touch, with uncertainty foremost?",
+        "answer": "Grope"
+       },
+       {
+        "question": "Simply searching by touch?",
+        "answer": "Feel"
+       }
+      ],
+      "rest": "Someone trying to find a key in the dark might feel, grope or fumble for it."
+     }
+    }
+   ],
    "number": 30,
    "previous": "386ad169",
    "next": "fc94ef49",
@@ -1667,6 +2406,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1726,7 +2466,51 @@
     }
    ],
    "explanation": "Obstinate describes a refusal that holds out against argument, persuasion or money. It often blames, as in an obstinate child, but Nick turns it into a dry compliment. The brewer wanted the neighboring cottages thatched like an old European village, and their owners would not be bought. The closing epigram is sharper still: Americans are willing, even eager, to accept dependence like serfs bound to a lord, yet refuse the appearance of peasant life. The capitals in “Found a Family” mock the grandeur of his plan.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 32,
    "previous": "fc94ef49",
    "next": "f2222328",
@@ -1763,7 +2547,47 @@
     }
    ],
    "explanation": "Colossal means enormous in size or scale. Fitzgerald gives the word to something with no size at all, the vitality of an illusion, meaning its life and growing force. Colossal can admire, as in a colossal achievement, or condemn, as in a colossal blunder, and the sentence holds both. Gatsby’s dream is magnificent, and too big for any real person to match. Tumbled makes Daisy’s falling short sound like an accident rather than a failure, which fits Nick’s insistence that it was not her fault.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "size/k/colossal+prodigious+titanic",
+     "gloss": "enormous scale, an extent or degree that can inspire wonder, and immense size or power",
+     "parting": "Colossal, prodigious and titanic all emphasize exceptional size or degree. Colossal centers on enormous scale, whether in a statue, an achievement or a mistake. Prodigious often adds a sense of wonder: a prodigious memory, prodigious quantities of food. Titanic suggests immense size or power and is especially expressive with effort or struggle. A colossal, prodigious or titanic effort can be the same effort, described with a different emphasis; there is no fixed ranking among them.",
+     "test": "Mainly enormous scale? Colossal. A size, amount or degree so great that it inspires wonder? Prodigious. Emphasizing the immense power of an effort or struggle? Titanic. The words overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "colossal",
+       "met": true
+      },
+      {
+       "word": "prodigious",
+       "met": false
+      },
+      {
+       "word": "titanic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly enormous scale?",
+        "answer": "Colossal"
+       },
+       {
+        "question": "A size, amount or degree so great that it inspires wonder?",
+        "answer": "Prodigious"
+       },
+       {
+        "question": "Emphasizing the immense power of an effort or struggle?",
+        "answer": "Titanic"
+       }
+      ],
+      "rest": "The words overlap."
+     }
+    }
+   ],
    "number": 33,
    "previous": "77e1c300",
    "next": "033a423e",
@@ -1800,7 +2624,47 @@
     }
    ],
    "explanation": "Fluctuating describes warmth that rises and falls instead of remaining steady. Nick presents the changing warmth of Daisy’s voice as something Gatsby’s imagination cannot surpass, or “over-dream.” The restless quality of “feverish” becomes part of its attraction. A voice that changes from moment to moment is nevertheless a “deathless song”: the sentence joins variation to an image of lasting enchantment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/fluctuating+varying+wavering",
+     "gloss": "irregular rises and falls, differences or changes, and unsteadiness",
+     "parting": "Fluctuating, varying and wavering all describe things that do not stay steady or uniform, though they point to different patterns. Fluctuating emphasizes irregular rises and falls or changes back and forth. Varying is broader: it means differing from case to case or changing over time, without specifying a pattern. Wavering can describe an unsteady movement, indecision or weakening resolve. Confidence can fluctuate, vary or waver. Fluctuate highlights irregular ups and downs, vary can point to differences from one situation to another and waver suggests that confidence is faltering.",
+     "test": "Rising and falling irregularly? Fluctuating or varying. The broad word for differing from case to case or changing over time, without specifying a pattern? Varying. Trembling, indecisive or losing determination? Wavering. Varying can also describe irregular ups and downs more generally, and wavering can describe an unsteady light or voice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fluctuating",
+       "met": true
+      },
+      {
+       "word": "varying",
+       "met": false
+      },
+      {
+       "word": "wavering",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Rising and falling irregularly?",
+        "answer": "Fluctuating or varying"
+       },
+       {
+        "question": "The broad word for differing from case to case or changing over time, without specifying a pattern?",
+        "answer": "Varying"
+       },
+       {
+        "question": "Trembling, indecisive or losing determination?",
+        "answer": "Wavering"
+       }
+      ],
+      "rest": "Varying can also describe irregular ups and downs more generally, and wavering can describe an unsteady light or voice."
+     }
+    }
+   ],
    "number": 34,
    "previous": "f2222328",
    "next": "3369efc5",
@@ -1837,7 +2701,47 @@
     }
    ],
    "explanation": "Vulgar means lacking taste or refinement, often in a showy way. Fitzgerald sets it in a phrase that condemns and honors at once: “a vast, vulgar, and meretricious beauty,” huge, gaudy and attractive only on the surface, yet still beauty. A “Platonic conception” is an ideal image; Gatsby invents himself to match it. The religious echo of Jesus being “about His Father’s business” treats that invention as a vocation. Vulgar exposes the dream’s taste while the rest honors the dreamer’s faith.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/vulgar+common+coarse",
+     "gloss": "tasteless or indecent, rough or unrefined, and stupidly insensitive",
+     "parting": "Vulgar, coarse and crass can all criticize a lack of refinement or sensitivity. Vulgar concerns poor taste or crude, indecent expression. Coarse describes rough or unrefined speech and manners, so a joke can be vulgar and coarse with little difference. Crass emphasizes gross insensitivity or lack of judgment. The same remark can be all three.",
+     "test": "Poor taste in furnishings? *Vulgar*. Crude, unrefined speech or manners? *Coarse* or *vulgar*. Gross insensitivity or lack of judgment? *Crass*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vulgar",
+       "met": true
+      },
+      {
+       "word": "coarse",
+       "met": false
+      },
+      {
+       "word": "crass",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Poor taste in furnishings?",
+        "answer": "Vulgar"
+       },
+       {
+        "question": "Crude, unrefined speech or manners?",
+        "answer": "Coarse or vulgar"
+       },
+       {
+        "question": "Gross insensitivity or lack of judgment?",
+        "answer": "Crass"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "033a423e",
    "next": "270b1797",
@@ -1874,7 +2778,39 @@
     }
    ],
    "explanation": "A reverie is a daydream in which someone becomes absorbed, often pleasantly. Young Gatsby’s reveries give his imagination an outlet, somewhere for it to go beyond his everyday circumstances. Fitzgerald pictures their comfort as a world whose rock rests securely on a fairy’s wing: something apparently solid depends on something impossibly delicate. The dreams promise that reality may be less fixed than it looks.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/r/reverie+daydream",
+     "gloss": "a literary word for dreamlike thought or an everyday word for letting your thoughts drift",
+     "parting": "Reverie and daydream both describe absorbed, dreamlike thought while awake, usually pleasant. Reverie is more literary; daydream is the everyday word. A reverie or daydream can involve wishes, memories or imagined scenes. What someone is thinking about does not determine which word fits. Daydream also works as a verb.",
+     "test": "Dreamlike thought, in a more literary tone? Reverie. Drifting thought in everyday wording, or the activity as a verb? Daydream. As nouns, either can often describe the same drifting thoughts.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reverie",
+       "met": true
+      },
+      {
+       "word": "daydream",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dreamlike thought, in a more literary tone?",
+        "answer": "Reverie"
+       },
+       {
+        "question": "Drifting thought in everyday wording, or the activity as a verb?",
+        "answer": "Daydream"
+       }
+      ],
+      "rest": "As nouns, either can often describe the same drifting thoughts."
+     }
+    }
+   ],
    "number": 36,
    "previous": "3369efc5",
    "next": "00dc4005",
@@ -1920,7 +2856,94 @@
     }
    ],
    "explanation": "To be appalled is to be deeply shocked or dismayed by something you find dreadful, and here, as often, the shock carries a verdict. Nick uses it twice, first for West Egg and then for its “raw vigor,” so Daisy’s distaste builds toward something like moral outrage at a place that is only new and loud. What appalls her is energy. To chafe under something is to be irritated by its restraint, the way skin is rubbed sore by a tight collar, and West Egg’s crude new vigor chafes under “the old euphemisms,” the mild, polite words used in place of blunt ones. Nick’s repetition makes us hear Daisy’s recoil from the energy of West Egg.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "surprise/k/shocked+appalled+horrified",
+     "gloss": "upsetting surprise or offense, strong dismay, horror or extreme shock, and stunned distress",
+     "parting": "Shocked, appalled, horrified and aghast all describe feeling deeply disturbed; news of a cruelty can leave someone shocked, appalled or horrified, though each word has its own emphasis. Shocked is the broadest, covering an upsetting surprise or offense to one’s sense of what is proper. Appalled suggests dismay and often conveys that a person thinks something is seriously wrong, though older uses can emphasize fear. Horrified stresses horror or extreme shock, sometimes at something a person finds deeply improper. Aghast suggests being struck with shock or horror, often visibly stunned. It usually follows a verb, as in stood aghast or looked aghast; using it before a noun is uncommon, though it occurs, especially in literary writing.",
+     "test": "Upset by a surprise or offended? *Shocked*. Deep dismay foremost? *Appalled*. Filled with horror at news of a cruelty? *Shocked*, *appalled*, *horrified* or *aghast*. Which word commonly follows “stood” or “looked” to describe someone struck with horror? *Aghast*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shocked",
+       "met": false
+      },
+      {
+       "word": "appalled",
+       "met": true
+      },
+      {
+       "word": "horrified",
+       "met": false
+      },
+      {
+       "word": "aghast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Upset by a surprise or offended?",
+        "answer": "Shocked"
+       },
+       {
+        "question": "Deep dismay foremost?",
+        "answer": "Appalled"
+       },
+       {
+        "question": "Filled with horror at news of a cruelty?",
+        "answer": "Shocked, appalled, horrified or aghast"
+       },
+       {
+        "question": "Which word commonly follows “stood” or “looked” to describe someone struck with horror?",
+        "answer": "Aghast"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "anger/k/bristle+bridle+chafe",
+     "gloss": "reacting angrily or defensively, showing resentment, or feeling impatient",
+     "parting": "Bristle, bridle and chafe all describe reacting angrily or impatiently to something. Bristle and bridle can both describe anger or offense without a visible gesture. Bristle calls up hair standing on end and can suggest defensiveness, while bridle often suggests offended dignity and evokes someone raising their head. Chafe can describe irritation or impatience, often at a restriction. The image is of skin rubbed sore, and the feeling can be brief. The same objection can fit more than one of these words.",
+     "test": "An angry or defensive reaction, like hair standing on end? Bristle. Reacting with offended dignity, as if lifting your chin? Bridle. Impatience with a restriction, as if it rubbed you sore? Chafe. Bristle and bridle can describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bristle",
+       "met": false
+      },
+      {
+       "word": "bridle",
+       "met": false
+      },
+      {
+       "word": "chafe",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An angry or defensive reaction, like hair standing on end?",
+        "answer": "Bristle"
+       },
+       {
+        "question": "Reacting with offended dignity, as if lifting your chin?",
+        "answer": "Bridle"
+       },
+       {
+        "question": "Impatience with a restriction, as if it rubbed you sore?",
+        "answer": "Chafe"
+       }
+      ],
+      "rest": "Bristle and bridle can describe the same response."
+     }
+    }
+   ],
    "number": 37,
    "previous": "270b1797",
    "next": "6810bd31",
@@ -1974,6 +2997,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2025,7 +3049,47 @@
     }
    ],
    "explanation": "Incredulous means unable or unwilling to believe; incredulously is the adverb describing Gatsby’s response. Nick only ventured his remark, offering it with some caution, and states what most people take as plain fact. Gatsby is the one who cannot believe it, repeating the words back as if they were absurd. That reversal is the point of the exchange: to Gatsby, the unbelievable thing is the idea that the past cannot be repeated. His wild glance then makes the past seem almost physically within reach. Incredible describes what seems unbelievable; incredulous describes the person who disbelieves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/incredulous+disbelieving+unconvinced",
+     "gloss": "unwilling or unable to believe, not accepting as true or not persuaded",
+     "parting": "Incredulous, disbelieving and unconvinced can all describe someone who does not accept a claim, though someone who is unconvinced may still be making up their mind. Incredulous and disbelieving both mean not accepting something as true, and either can describe a person or an expression. Incredulous often suggests surprise or difficulty believing, while disbelieving need not carry that feeling. Unconvinced means not persuaded that something is true, right or satisfactory; it can leave the matter uncertain rather than reject it outright. The same response may fit all three, though unconvinced says less about how strong the doubt or disbelief is, or how it is shown.",
+     "test": "Which word emphasizes surprise at something you can hardly believe? Incredulous. Feeling or showing disbelief? Incredulous or disbelieving. Not persuaded that something is true or satisfactory? Unconvinced. Someone who is unconvinced may still be unsure or may disbelieve the claim. The same response may fit more than one word.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incredulous",
+       "met": true
+      },
+      {
+       "word": "disbelieving",
+       "met": false
+      },
+      {
+       "word": "unconvinced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes surprise at something you can hardly believe?",
+        "answer": "Incredulous"
+       },
+       {
+        "question": "Feeling or showing disbelief?",
+        "answer": "Incredulous or disbelieving"
+       },
+       {
+        "question": "Not persuaded that something is true or satisfactory?",
+        "answer": "Unconvinced"
+       }
+      ],
+      "rest": "Someone who is unconvinced may still be unsure or may disbelieve the claim. The same response may fit more than one word."
+     }
+    }
+   ],
    "number": 39,
    "previous": "6810bd31",
    "next": "d22ddef4",
@@ -2062,7 +3126,55 @@
     }
    ],
    "explanation": "An affront is an insult that offends someone’s dignity or a principle they hold, as in an affront to common decency. A slight emphasizes neglect or disregard; an affront emphasizes an offense to dignity or something valued. The same act can be both. Nick borrows that weight for a comic exaggeration. In such heat every needless movement uses up some of the energy everyone shares, “the common store of life,” and so a butler’s pointless gesture becomes an offense against life itself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/insult+slight+snub+affront",
+     "gloss": "a rude remark or act, dismissive neglect, a cold rejection, or an offense to dignity",
+     "parting": "Insult, slight, snub and affront all name ways of giving offense or showing disrespect. An insult is an offensive remark or act, often intentional, though sometimes unintended. A slight suggests disrespect through neglect or insufficient attention, such as overlooking someone or leaving them out, and it too may be unintended. A snub emphasizes pointed rejection or coldness, as when a greeting is deliberately ignored. An affront emphasizes an offense to dignity or to something valued, such as justice or decency. The words overlap: a deliberate snub is also an insult.",
+     "test": "The general word for an offensive remark or act? *Insult*. Disrespect through neglect or insufficient attention? *Slight*. A pointed rejection or cold response? *Snub*. An offense to dignity or principle? *Affront*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "insult",
+       "met": false
+      },
+      {
+       "word": "slight",
+       "met": false
+      },
+      {
+       "word": "snub",
+       "met": false
+      },
+      {
+       "word": "affront",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for an offensive remark or act?",
+        "answer": "Insult"
+       },
+       {
+        "question": "Disrespect through neglect or insufficient attention?",
+        "answer": "Slight"
+       },
+       {
+        "question": "A pointed rejection or cold response?",
+        "answer": "Snub"
+       },
+       {
+        "question": "An offense to dignity or principle?",
+        "answer": "Affront"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 40,
    "previous": "2d8058f9",
    "next": "7562655a",
@@ -2099,7 +3211,47 @@
     }
    ],
    "explanation": "Morbid describes a mind that dwells on death or gloom more than seems healthy. “Don’t be morbid” is its everyday, reproving use, the thing people say when talk turns toward dark thoughts. Daisy has said nothing about death. She has only looked ahead at thirty more years of empty afternoons, and Jordan treats that picture of endless boredom as gloom to be brushed aside. The word tells a friend to stop brooding, and it suggests the brooding is a little self-indulgent. Jordan’s remedy is as light as Daisy’s cry is dramatic, since life “starts all over again” when the weather turns cool.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dead-and-deadly/k/morbid+macabre+ghoulish",
+     "gloss": "a seemingly unhealthy interest in disturbing subjects, a disturbing connection with death or injury, and a taste for gruesome things or a resemblance to a ghoul",
+     "parting": "Morbid, macabre and ghoulish can all describe something connected with death or other disturbing subjects. Morbid draws attention to an interest that seems unhealthy, macabre to what makes something grim and unsettling and ghoulish to someone’s taste for gruesome things. Morbid emphasizes how unhealthy it seems to dwell on death, disease or suffering; it can describe a mood or even the subject itself, as in a morbid fact. Macabre often describes a story, joke or sight made disturbing because it involves or suggests death or injury. Ghoulish suggests a fascination with death or disaster, often with a hint that someone enjoys the gruesome details; it can also describe a grin or mask fit for a ghoul, and at Halloween it can be playful. A curiosity about death can be both morbid and ghoulish.",
+     "test": "An unhealthy fascination with death or disaster? *Morbid* or *ghoulish*. A story or sight made grim by a link with death or injury? *Macabre*. Does a grin or a mask look fit for a ghoul? *Ghoulish*. The same interest can be both morbid and ghoulish.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "morbid",
+       "met": true
+      },
+      {
+       "word": "macabre",
+       "met": false
+      },
+      {
+       "word": "ghoulish",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An unhealthy fascination with death or disaster?",
+        "answer": "Morbid or ghoulish"
+       },
+       {
+        "question": "A story or sight made grim by a link with death or injury?",
+        "answer": "Macabre"
+       },
+       {
+        "question": "Does a grin or a mask look fit for a ghoul?",
+        "answer": "Ghoulish"
+       }
+      ],
+      "rest": "The same interest can be both morbid and ghoulish."
+     }
+    }
+   ],
    "number": 41,
    "previous": "d22ddef4",
    "next": "5238bb15",
@@ -2182,7 +3334,82 @@
     }
    ],
    "explanation": "Sensuous describes something that affects the senses, often pleasantly, through color, warmth, taste or the feel of a slow summer day. Jordan’s overripe city, with funny fruits ready to fall into your hands, is that kind of lazy pleasure. Sensual, often mixed up with it, leans toward bodily and sexual appetite, and sensuous can carry a trace of that too. That suggestion seems to unsettle Tom: the word has “the effect of further disquieting” him. To disquiet someone is to make them uneasy. Further matters, because Tom is uneasy already. Both his wife and his lover seem to be slipping from his control. In that mood a word about pleasure sounds like a threat.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/c/sensuous+sensual",
+     "gloss": "delight through the senses and physical, especially sexual, pleasure",
+     "parting": "Sensuous and sensual can both describe pleasure through the senses. Sensuous describes delight in color, texture, sound, scent or taste. Sensual emphasizes physical, especially sexual, enjoyment. Still, the meanings overlap and sensuous can carry a sexual charge too; context shows whether a sensuous description invites broad sensory delight or specifically erotic pleasure.",
+     "test": "Which word traditionally emphasizes how color or texture strikes the senses? *Sensuous*. Bodily enjoyment, especially sexual pleasure? *Sensual* or *sensuous*. The words overlap and can sometimes be used for each other in romantic descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sensuous",
+       "met": true
+      },
+      {
+       "word": "sensual",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word traditionally emphasizes how color or texture strikes the senses?",
+        "answer": "Sensuous"
+       },
+       {
+        "question": "Bodily enjoyment, especially sexual pleasure?",
+        "answer": "Sensual or sensuous"
+       }
+      ],
+      "rest": "The words overlap and can sometimes be used for each other in romantic descriptions."
+     }
+    },
+    {
+     "id": "fear/k/disquiet+unease+anxiety+angst",
+     "gloss": "formal concern, troubled discomfort, focused or general worry, and deep dread or nagging worry",
+     "parting": "Disquiet, unease, anxiety and angst all describe an unsettled mind, though they differ in how formal they are and what they focus on. Disquiet is a formal word for troubled concern, whether personal or shared: public disquiet over a plan. Unease is a less formal word for a similar feeling of discomfort or concern that something is not right, often before its cause is clear. Anxiety is worry or apprehension, focused on an outcome or felt more generally. Angst often suggests deep dread or insecurity about life and meaning, though it can also concern a particular problem and be used lightly.",
+     "test": "A more formal word for worry that one person or a whole group feels? *Disquiet*. Worried discomfort about a change that seems wrong? *Disquiet*, *unease* or *anxiety*. Which word brings out deep insecurity about life and its meaning? *Angst*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disquiet",
+       "met": true
+      },
+      {
+       "word": "unease",
+       "met": false
+      },
+      {
+       "word": "anxiety",
+       "met": false
+      },
+      {
+       "word": "angst",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for worry that one person or a whole group feels?",
+        "answer": "Disquiet"
+       },
+       {
+        "question": "Worried discomfort about a change that seems wrong?",
+        "answer": "Disquiet, unease or anxiety"
+       },
+       {
+        "question": "Which word brings out deep insecurity about life and its meaning?",
+        "answer": "Angst"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "5238bb15",
    "next": "8248260b",
@@ -2219,7 +3446,39 @@
     }
    ],
    "explanation": "A portent is a sign that something important is coming, and portentous things seem to announce it, usually with a note of warning: a portentous silence, a portentous dream. Mendelssohn’s Wedding March is grand ceremonial music, the familiar sound of a wedding, and the adjective lets it sound like a warning as it bursts into the hot, tense room. Portentous has a second sense, solemn in a self-important way, as in a portentous speech, and that suits the booming chords as well. Jordan’s dismal joke about marrying in this heat lets the air out of all that grandeur.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "menace/r/portentous+ominous",
+     "gloss": "a weighty omen or pompous solemnity, and a sign of trouble ahead",
+     "parting": "Both portentous and ominous can point to trouble ahead, though ominous is the plainer word for an unfavorable sign. Portentous is more literary and often gives the sign a weightier, momentous quality; it also means pompously solemn or self-important. Context decides whether portentous suggests a warning, conveys an air of importance or plays on both meanings.",
+     "test": "A sign pointing to something momentous, in a more literary word? Portentous. A plainer word for a sign of trouble ahead? Ominous. Both can point to trouble ahead, while portentous also means pompously solemn or self-important.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "portentous",
+       "met": true
+      },
+      {
+       "word": "ominous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sign pointing to something momentous, in a more literary word?",
+        "answer": "Portentous"
+       },
+       {
+        "question": "A plainer word for a sign of trouble ahead?",
+        "answer": "Ominous"
+       }
+      ],
+      "rest": "Both can point to trouble ahead, while portentous also means pompously solemn or self-important."
+     }
+    }
+   ],
    "number": 44,
    "previous": "ddb55d3e",
    "next": "f936c36b",
@@ -2265,7 +3524,39 @@
     }
    ],
    "explanation": "A libertine pursues pleasure, especially sexual pleasure, without moral restraint. A prig is smugly fussy about proper behavior and pleased with his own correctness. The words name opposite failings, too little restraint and too much self-righteousness. Tom, who keeps a lover in the city, is now speaking up for family life, and Nick’s word for the change is “transition,” as if Tom had traveled from one type to its opposite. Calling it “so complete” is the joke: not a trace of the libertine shows in the speech, which is why Nick wants to laugh even while he is angry.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/libertine+womanizer",
+     "gloss": "a person who pursues pleasure without restraint and a man who pursues casual affairs with women",
+     "parting": "One person can be both a libertine and a womanizer, though the two words highlight different behavior. A libertine seeks pleasure without moral restraint, especially sexual pleasure. Libertine is more literary than womanizer and can describe indulgence in other pleasures too. A womanizer is a man who habitually pursues casual sexual relationships with women. The word emphasizes that repeated pursuit. Neither word requires a philosophy defending that behavior.",
+     "test": "Someone pursuing pleasure without restraint, especially sexual pleasure? Libertine. Which word specifically names a man’s habit of pursuing casual affairs with women? Womanizer. One person can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "libertine",
+       "met": true
+      },
+      {
+       "word": "womanizer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Someone pursuing pleasure without restraint, especially sexual pleasure?",
+        "answer": "Libertine"
+       },
+       {
+        "question": "Which word specifically names a man’s habit of pursuing casual affairs with women?",
+        "answer": "Womanizer"
+       }
+      ],
+      "rest": "One person can be both."
+     }
+    }
+   ],
    "number": 45,
    "previous": "8248260b",
    "next": "d32aa022",
@@ -2302,7 +3593,47 @@
     }
    ],
    "explanation": "Formidable describes something powerful enough to inspire fear or respect, as in a formidable opponent. Nick gives the word to the stroke of thirty, as if the birthday were a clock striking the hour and the sound itself were something to dread. The stroke then “died away,” fading like a chime, under the comfort of Jordan’s hand. The opening sentence sets up the fear with a joke, repeating thinning three times, from the list of friends to enthusiasm to hair, so that the dread of age arrives with a smile.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/daunting+formidable+forbidding",
+     "gloss": "discouraging to face, impressive enough to inspire fear or respect, or unwelcoming or threatening in appearance",
+     "parting": "Daunting, formidable and forbidding can all describe something difficult to face. Daunting emphasizes how it discourages or intimidates you. Formidable highlights impressive difficulty, power or ability, which may inspire respect as well as fear. Forbidding stresses an unwelcoming or intimidating appearance. One demanding task can be daunting, formidable and forbidding. The words describe different impressions of the same difficulty.",
+     "test": "Emphasizing how a prospect shakes someone’s confidence? Daunting. Impressively difficult, powerful or capable? Formidable. Looking unwelcoming or threatening? Forbidding. More than one may fit the same task or person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "daunting",
+       "met": false
+      },
+      {
+       "word": "formidable",
+       "met": true
+      },
+      {
+       "word": "forbidding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how a prospect shakes someone’s confidence?",
+        "answer": "Daunting"
+       },
+       {
+        "question": "Impressively difficult, powerful or capable?",
+        "answer": "Formidable"
+       },
+       {
+        "question": "Looking unwelcoming or threatening?",
+        "answer": "Forbidding"
+       }
+      ],
+      "rest": "More than one may fit the same task or person."
+     }
+    }
+   ],
    "number": 46,
    "previous": "f936c36b",
    "next": "dba21de7",
@@ -2339,7 +3670,55 @@
     }
    ],
    "explanation": "A racket is a loud, disturbing noise, such as banging, crashing or shouting. The word is informal, as in the kids are making a racket. Here “violent racket” becomes ominous when Wilson explains that he has locked Myrtle upstairs. Fitzgerald lets the noise come first and the explanation after, then sets it against Wilson’s “calmly.” The wild sound overhead and the flat, matter-of-fact voice make each other more disturbing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sound/k/cacophony+din+racket+discord",
+     "gloss": "harshly clashing sounds, overwhelming noise, a loud disturbance and notes or sounds that clash",
+     "parting": "Cacophony, din, racket and discord all describe sound that is jarring, overwhelming or out of harmony. Cacophony is a harsh mixture of clashing sounds, usually judged unpleasant. Din emphasizes loud, confused, sustained noise that can drown out other sounds. Racket is a casual word for a loud disturbance. People often use it when the noise exasperates them. Discord is about notes or sounds that do not blend smoothly, though in music that clash can create tension or expressive force.",
+     "test": "A harsh mixture of clashing sounds? *Cacophony*. Loud, confused, sustained noise from a crowd of people shouting? *Din* or *racket*. A casual word for a loud disturbance that gets on someone’s nerves? *Racket*. Notes or sounds that do not blend smoothly? *Discord*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cacophony",
+       "met": false
+      },
+      {
+       "word": "din",
+       "met": false
+      },
+      {
+       "word": "racket",
+       "met": true
+      },
+      {
+       "word": "discord",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A harsh mixture of clashing sounds?",
+        "answer": "Cacophony"
+       },
+       {
+        "question": "Loud, confused, sustained noise from a crowd of people shouting?",
+        "answer": "Din or racket"
+       },
+       {
+        "question": "A casual word for a loud disturbance that gets on someone’s nerves?",
+        "answer": "Racket"
+       },
+       {
+        "question": "Notes or sounds that do not blend smoothly?",
+        "answer": "Discord"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 47,
    "previous": "d32aa022",
    "next": "450c8e4a",
@@ -2397,6 +3776,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2452,7 +3832,47 @@
     }
    ],
    "explanation": "A vigil is a sustained watch, especially at night, as at a sickbed or before a holy day. Gatsby keeps a long watch outside Daisy’s house, and Nick’s “sacredness” gives his vigil the air of devotion. He stands guard as though over something holy, and even a friend’s presence marred it, or spoiled it. Scrutiny, a close and searching look, shows how intently he keeps it. Nick has just seen Tom and Daisy sitting quietly together. His parting words, “watching over nothing,” bring out the distance between the danger Gatsby imagines and what Nick has seen inside.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "death-and-mourning/k/wake+vigil+lying-in-state",
+     "gloss": "a gathering to remember the dead, a long watch and the ceremonial display of a body",
+     "parting": "Wake, vigil and lying in state can all accompany a death, though they name different observances: a gathering, a sustained watch or a ceremonial display. A wake gathers people to remember the dead or pay respects, often with the body present, and sometimes with food, drink and stories; it can also follow the funeral. A vigil is a sustained watch, often quiet or overnight, and can be kept beside someone still alive. Lying in state, now especially associated with public figures, is a ceremonial display of a body before burial or cremation so that people can pay their respects.",
+     "test": "Family and friends gathering to remember someone after the funeral? *Wake*. A watch kept through the night beside someone who is ill? *Vigil*. A public figure’s body ceremonially displayed for public tribute? *Lying in state*. A watch beside the dead can be both a wake and a vigil.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wake",
+       "met": false
+      },
+      {
+       "word": "vigil",
+       "met": true
+      },
+      {
+       "word": "lying in state",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Family and friends gathering to remember someone after the funeral?",
+        "answer": "Wake"
+       },
+       {
+        "question": "A watch kept through the night beside someone who is ill?",
+        "answer": "Vigil"
+       },
+       {
+        "question": "A public figure’s body ceremonially displayed for public tribute?",
+        "answer": "Lying in state"
+       }
+      ],
+      "rest": "A watch beside the dead can be both a wake and a vigil."
+     }
+    }
+   ],
    "number": 49,
    "previous": "450c8e4a",
    "next": "f5c64845",
@@ -2526,7 +3946,47 @@
     }
    ],
    "explanation": "Redolent starts with smell, as in a kitchen redolent of garlic, and Fitzgerald begins with orchids, whose scent fills the room. He then carries the word on to things that have no smell at all, snobbery and dance orchestras, so it widens into its second sense of calling something to mind. Daisy’s whole world seems to give off the air of these things, the way a room gives off perfume. Calling the snobbery “pleasant, cheerful” is a sly touch, since it shows how comfortable looking down on others can feel from the inside. Money and fashion have built the apparently natural atmosphere she inhabits.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "smell-and-taste/k/fragrant+redolent+heady",
+     "gloss": "pleasant-smelling, smelling strongly of something or bringing it vividly to mind, and exhilarating or almost intoxicating",
+     "parting": "Fragrant, redolent and heady can all describe a smell, though each highlights something different. Fragrant says the smell is pleasant. The phrase “redolent of” tells you what something smells strongly of, whether the smell is pleasant or unpleasant. It can also tell you what something strongly calls to mind. Heady suggests a powerful, exhilarating or almost intoxicating effect. A garden can be fragrant, redolent of roses and heady at the same time.",
+     "test": "Pleasant-smelling? *Fragrant*. Smelling strongly of something named? *Redolent*. Powerfully exhilarating or almost intoxicating? *Heady*. These qualities can occur together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fragrant",
+       "met": false
+      },
+      {
+       "word": "redolent",
+       "met": true
+      },
+      {
+       "word": "heady",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Pleasant-smelling?",
+        "answer": "Fragrant"
+       },
+       {
+        "question": "Smelling strongly of something named?",
+        "answer": "Redolent"
+       },
+       {
+        "question": "Powerfully exhilarating or almost intoxicating?",
+        "answer": "Heady"
+       }
+      ],
+      "rest": "These qualities can occur together."
+     }
+    }
+   ],
    "number": 51,
    "previous": "f5c64845",
    "next": "a38993f4",
@@ -2563,7 +4023,55 @@
     }
    ],
    "explanation": "A mood, smell or idea pervades something when it spreads throughout it. “Pervaded with a melancholy beauty” makes Gatsby’s whole idea of Louisville soaked in one feeling. Daisy is gone, but his memories of her still color the city: the beauty and the sadness reach through everything he sees.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/suffuse+flood+fill",
+     "gloss": "spreading through or over, arriving or existing in abundance, taking up all or nearly all the space, and being present throughout",
+     "parting": "Suffuse, flood, fill and pervade can all describe light, a smell or a feeling occupying a place. Suffuse emphasizes spreading through or over it, often as color or light does. Flood suggests abundance, whether arriving or already present. Fill is the everyday choice when something takes up all or nearly all of a space. Pervade emphasizes that something, such as a smell, is present in every part of a place. Light can suffuse, flood, fill or pervade the same room: the choice changes emphasis, not necessarily the event.",
+     "test": "Emphasizing a spreading presence? *Suffuse*. Arriving or present in abundance? *Flood*. Taking up all or nearly all the space, said plainly? *Fill*. Emphasizing that a smell or feeling reaches every part of a place? *Pervade*. More than one can describe the same light or feeling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "suffuse",
+       "met": false
+      },
+      {
+       "word": "flood",
+       "met": false
+      },
+      {
+       "word": "fill",
+       "met": false
+      },
+      {
+       "word": "pervade",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a spreading presence?",
+        "answer": "Suffuse"
+       },
+       {
+        "question": "Arriving or present in abundance?",
+        "answer": "Flood"
+       },
+       {
+        "question": "Taking up all or nearly all the space, said plainly?",
+        "answer": "Fill"
+       },
+       {
+        "question": "Emphasizing that a smell or feeling reaches every part of a place?",
+        "answer": "Pervade"
+       }
+      ],
+      "rest": "More than one can describe the same light or feeling."
+     }
+    }
+   ],
    "number": 52,
    "previous": "e44484a8",
    "next": "27ea6921",
@@ -2625,6 +4133,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2684,7 +4193,39 @@
     }
    ],
    "explanation": "Amorphous means without a definite shape or structure. Trees usually have clear outlines, so the word makes this scene dreamlike, their edges blurred. The rest of the sentence sustains that unreality: a world “material without being real,” where ghosts drift fortuitously, by chance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/r/amorphous+shapeless",
+     "gloss": "the formal word for lacking form or structure, and the plain word for having no clear shape",
+     "parting": "Amorphous is the formal word and shapeless the plain one for something with no clear shape. Amorphous comes from the Greek for “without form” and goes beyond outline to structure: a mass, a crowd, a plan or a movement can be amorphous. In science, the word also describes a solid whose atoms lack the repeating long-range order of a crystal. Shapeless fits a coat and a plan alike, and is often a complaint about something that should have had a shape: a shapeless hat, a shapeless novel.",
+     "test": "The formal word for a group, idea or plan with no clear structure, or for a solid whose atoms have no long-range repeating pattern? *Amorphous*. The plain word for a coat, a novel or a plan with no clear outline or structure? *Shapeless*. A plan can be either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "amorphous",
+       "met": true
+      },
+      {
+       "word": "shapeless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The formal word for a group, idea or plan with no clear structure, or for a solid whose atoms have no long-range repeating pattern?",
+        "answer": "Amorphous"
+       },
+       {
+        "question": "The plain word for a coat, a novel or a plan with no clear outline or structure?",
+        "answer": "Shapeless"
+       }
+      ],
+      "rest": "A plan can be either."
+     }
+    }
+   ],
    "number": 54,
    "previous": "27ea6921",
    "next": "7842f04a",
@@ -2742,6 +4283,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2806,7 +4348,78 @@
     }
    ],
    "explanation": "To recede is to draw back from a point already reached, usually slowly, as a tide recedes from the shore. Fitzgerald gives the word to the future, which “year by year recedes before us,” before meaning ahead of. The future does not simply lie far off. It moves away as we move toward it, so the distance never closes, and the present tense and the word “us” widen the sentence from Gatsby to everyone. Eluded, from elude, to escape or stay out of reach, completes the picture. What recedes is never caught, however far we “stretch out our arms.” Orgastic evokes the imagined ecstasy of fulfillment, giving the hope an intense pleasure. The last sentence turns the same motion into rowing against a current, “borne back,” carried back, as steadily as the future pulls away ahead.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/recede+ebb+retreat",
+     "gloss": "moving farther away, flowing out or weakening, and withdrawing from a position",
+     "parting": "Recede, ebb and retreat can all describe moving or pulling back, each with a different emphasis. Recede means moving back or farther away, often gradually: water, a hairline, sounds or figures in the distance can recede. Ebb means flowing out, as a tide does, or gradually weakening, as strength or feeling can. Retreat emphasizes withdrawing from a position, especially when people or armies do it, though glaciers and water can retreat too. A tide can recede, ebb or retreat; retreat does not require a deliberate choice.",
+     "test": "A coastline seeming farther away as your boat sails out? *Recede*. Tidewater moving back from the shore? *Recede*, *ebb* or *retreat*. Pulling back from an opponent as a tactic? *Retreat*. Water can recede, ebb or retreat; retreat also readily describes a person or army withdrawing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "recede",
+       "met": true
+      },
+      {
+       "word": "ebb",
+       "met": false
+      },
+      {
+       "word": "retreat",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A coastline seeming farther away as your boat sails out?",
+        "answer": "Recede"
+       },
+       {
+        "question": "Tidewater moving back from the shore?",
+        "answer": "Recede, ebb or retreat"
+       },
+       {
+        "question": "Pulling back from an opponent as a tactic?",
+        "answer": "Retreat"
+       }
+      ],
+      "rest": "Water can recede, ebb or retreat; retreat also readily describes a person or army withdrawing."
+     }
+    },
+    {
+     "id": "freedom-and-constraint/k/elude+evade",
+     "gloss": "slipping out of reach or avoiding something",
+     "parting": "Elude and evade both mean to escape or avoid, and both can describe deliberate action. Elude often emphasizes staying beyond someone’s reach or grasp, while evade often has to do with avoiding a question, obligation or capture. An idea or name can elude the mind with no intention of its own, and evade can also be used figuratively, as when sleep evades someone. The difference is a tendency in how the words are used, not a line between purposeful and accidental escape.",
+     "test": "Which word usually fits a name or idea that stays beyond the mind’s grasp? *Elude*. Which word usually fits avoiding a question, a duty or a tax? *Evade*. Either word can describe escaping pursuit or capture.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elude",
+       "met": true
+      },
+      {
+       "word": "evade",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word usually fits a name or idea that stays beyond the mind’s grasp?",
+        "answer": "Elude"
+       },
+       {
+        "question": "Which word usually fits avoiding a question, a duty or a tax?",
+        "answer": "Evade"
+       }
+      ],
+      "rest": "Either word can describe escaping pursuit or capture."
+     }
+    }
+   ],
    "number": 56,
    "previous": "7842f04a",
    "next": null,

@@ -48,7 +48,55 @@
     }
    ],
    "explanation": "Imperiously means in a commanding way that takes obedience for granted, often with an air of pride. No person gives Mole the order, but spring feels like an authority calling him outside. His tunnel becomes a carriage drive, giving an ordinary animal entrance the importance of a grand house. The change of scale is playful. A powerful seasonal impulse takes the form of a summons addressed to one small, overworked householder.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "leadership-and-tyranny/k/peremptory+imperious+high-handed",
+     "gloss": "insisting on compliance, expecting obedience, disregarding others and taking control",
+     "parting": "Peremptory, imperious, high-handed and masterful can all describe a forceful way of dealing with others, though each points to something different. Peremptory suggests that refusal or discussion will not be accepted. Imperious suggests arrogantly expecting to be obeyed. High-handed criticizes someone for disregarding other people’s wishes or rights. Masterful emphasizes taking control and imposing one’s will, which may be admired or resented. Several may fit the same person or action.",
+     "test": "No refusal or discussion accepted? Peremptory. Arrogantly expecting obedience? Imperious. Disregarding others’ wishes or rights? High-handed. Forcefully taking control? Masterful. Choose the feature being emphasized; more than one can apply.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "peremptory",
+       "met": false
+      },
+      {
+       "word": "imperious",
+       "met": true
+      },
+      {
+       "word": "high-handed",
+       "met": false
+      },
+      {
+       "word": "masterful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "No refusal or discussion accepted?",
+        "answer": "Peremptory"
+       },
+       {
+        "question": "Arrogantly expecting obedience?",
+        "answer": "Imperious"
+       },
+       {
+        "question": "Disregarding others’ wishes or rights?",
+        "answer": "High-handed"
+       },
+       {
+        "question": "Forcefully taking control?",
+        "answer": "Masterful"
+       }
+      ],
+      "rest": "Choose the feature being emphasized; more than one can apply."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "8af99089",
@@ -85,7 +133,55 @@
     }
    ],
    "explanation": "Seclusion is a state of being apart from others or shut away from the outside world. The cellarage, or underground rooms, makes that separation physical. Birdsong seems almost like a shout because Mole’s hearing has grown dulled by the quiet below. The comparison gives pleasure a surprising force.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/seclusion+isolation+privacy",
+     "gloss": "shut away, cut off, free from scrutiny or disturbance, and shielded",
+     "parting": "Seclusion, isolation, privacy and insulation can all describe limits on contact, attention or outside influence, though they differ in what they put first: being shut away, being cut off, being left undisturbed or being shielded. Seclusion is being shut away from company and outside life, often in a quiet, out-of-the-way place and often by choice. Isolation means being separated or cut off from others. Compared with seclusion, it more often suggests involuntary separation or loneliness, though a cabin in the woods can offer either seclusion or isolation. Privacy is freedom from being watched or disturbed, which a person can keep in the middle of a city and lose in a crowd. Insulation emphasizes protection from outside contact or influence, without implying loneliness. Wealth or power can provide that protection.",
+     "test": "Living apart from company in a remote cabin? *Seclusion* or *isolation*. In company but cut off from other people’s support? *Isolation*. Free from being watched or disturbed? *Privacy*. Shielded from outside contact or influence? *Insulation*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "seclusion",
+       "met": true
+      },
+      {
+       "word": "isolation",
+       "met": false
+      },
+      {
+       "word": "privacy",
+       "met": false
+      },
+      {
+       "word": "insulation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Living apart from company in a remote cabin?",
+        "answer": "Seclusion or isolation"
+       },
+       {
+        "question": "In company but cut off from other people’s support?",
+        "answer": "Isolation"
+       },
+       {
+        "question": "Free from being watched or disturbed?",
+        "answer": "Privacy"
+       },
+       {
+        "question": "Shielded from outside contact or influence?",
+        "answer": "Insulation"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "e31373fd",
    "next": "6dfcd522",
@@ -131,7 +227,90 @@
     }
    ],
    "explanation": "To meander is to move along a winding or indirect course. Mole’s aimless wandering unexpectedly brings him to something more exciting than a planned destination. Sinuous describes the river’s many curves and suggests the supple movement of a lively animal. Chasing, chuckling and gripping then turn its movements into play. The water belongs to the same animated world as the traveler, even before he meets the animals who live beside it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/meander+wander+roam",
+     "gloss": "following bends or wandering casually, or finding a passage through gaps",
+     "parting": "Meander and thread one’s way can both describe an indirect route. Meander suggests a winding course or casual wandering. Thread one’s way emphasizes finding a passage through gaps, obstacles or a complicated space. A walker can meander while picking a path between obstacles. Thread draws attention to finding that way through, whereas meander does not require obstacles or careful steering.",
+     "test": "A winding course or casual wandering? Meander. Picking a passage through gaps or obstacles? Thread. The same walk can involve both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "meander",
+       "met": true
+      },
+      {
+       "word": "thread",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A winding course or casual wandering?",
+        "answer": "Meander"
+       },
+       {
+        "question": "Picking a passage through gaps or obstacles?",
+        "answer": "Thread"
+       }
+      ],
+      "rest": "The same walk can involve both."
+     }
+    },
+    {
+     "id": "shapes-and-patterns/k/sinuous+serpentine+winding+curving",
+     "gloss": "having many curves or showing suppleness, twisting like a snake, following a turning or spiral course, and bending away from a straight line",
+     "parting": "These words can all describe a line or course that bends. Curving is the broadest: even one bend is enough. Winding suggests a twisting course, including repeated turns or a spiral. Sinuous emphasizes a series of curves. When it describes movement, it can also suggest suppleness and grace. Serpentine makes the likeness to a snake especially clear. The same river may be winding, sinuous or serpentine.",
+     "test": "Simply bending away from a straight line? *Curving*. Following a spiral course? *Winding*. Following a course with many curves and turns? *Sinuous* or *winding*. Supple movement? *Sinuous*. Is the resemblance to a snake what stands out? *Serpentine*. A river that twists like a snake can fit all four words.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sinuous",
+       "met": true
+      },
+      {
+       "word": "serpentine",
+       "met": false
+      },
+      {
+       "word": "winding",
+       "met": false
+      },
+      {
+       "word": "curving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply bending away from a straight line?",
+        "answer": "Curving"
+       },
+       {
+        "question": "Following a spiral course?",
+        "answer": "Winding"
+       },
+       {
+        "question": "Following a course with many curves and turns?",
+        "answer": "Sinuous or winding"
+       },
+       {
+        "question": "Supple movement?",
+        "answer": "Sinuous"
+       },
+       {
+        "question": "Is the resemblance to a snake what stands out?",
+        "answer": "Serpentine"
+       }
+      ],
+      "rest": "A river that twists like a snake can fit all four words."
+     }
+    }
+   ],
    "number": 3,
    "previous": "8af99089",
    "next": "0c2d41b2",
@@ -168,7 +347,47 @@
     }
    ],
    "explanation": "Solemnly gives Rat’s declaration serious dignity, as though his leisure deserved a formal pronouncement. His “nothing—absolutely nothing” sounds like an oath, while “simply messing about” names a casual pleasure. He becomes so absorbed in explaining it that the boat strikes the bank. The solemn manner and the small mishap make his devotion to boating affectionately funny.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/serious+grave+solemn",
+     "gloss": "in earnest or important, weighty and often concerned, and dignified or deeply sincere",
+     "parting": "A face or voice without lightness or joking can be serious, grave or solemn. Serious is the broad word and also describes important matters: a serious talk, a serious illness. Grave suggests weight and often concern, though a grave expression can also convey dignity without worry. Solemn emphasizes earnest dignity and often suggests ceremony or a deeply meant commitment: a solemn vow, a solemn procession, a child’s solemn handshake. These qualities can overlap; none of the three rules out the others.",
+     "test": "Not joking, or treating something as important? *Serious*. Deeply serious, often with concern? *Grave*. Dignified and earnest, often with ceremony? *Solemn*. A face or voice may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": false
+      },
+      {
+       "word": "solemn",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not joking, or treating something as important?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Deeply serious, often with concern?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Dignified and earnest, often with ceremony?",
+        "answer": "Solemn"
+       }
+      ],
+      "rest": "A face or voice may fit all three."
+     }
+    }
+   ],
    "number": 4,
    "previous": "6dfcd522",
    "next": "303f6025",
@@ -205,7 +424,47 @@
     }
    ],
    "explanation": "An impromptu affair is an occasion arranged on the spot rather than planned in advance. Rat uses the phrase to answer Otter’s complaint that he was not invited. Otter calls the picnickers greedy beggars even as he heads straight for their provender, or food. Rat’s mildly formal reply answers the teasing complaint with good manners and keeps the meeting friendly.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ceremonies-and-occasions/k/impromptu+spontaneous+improvised",
+     "gloss": "done without preparation, arising freely or made on the spot",
+     "parting": "Impromptu, spontaneous and improvised can all describe something unplanned. More than one can fit the same event, depending on which aspect someone wants to emphasize. Impromptu describes something done or arranged without advance preparation, such as an impromptu meeting or speech. Spontaneous emphasizes something that arises naturally or freely, without planning or prompting, like spontaneous applause. Improvised emphasizes creating or performing something as the need arises, with little preparation or with whatever is available. An unprepared speech may be both impromptu and improvised; it may also be spontaneous if the speaker decides on the spur of the moment to give it.",
+     "test": "Is the lack of advance preparation what matters? *Impromptu*. Is the emphasis on something happening naturally, without planning or prompting? *Spontaneous*. Is the point that someone made or performed something on the spot as the need arose? *Improvised*. An unprepared speech can be both impromptu and improvised.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impromptu",
+       "met": true
+      },
+      {
+       "word": "spontaneous",
+       "met": false
+      },
+      {
+       "word": "improvised",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the lack of advance preparation what matters?",
+        "answer": "Impromptu"
+       },
+       {
+        "question": "Is the emphasis on something happening naturally, without planning or prompting?",
+        "answer": "Spontaneous"
+       },
+       {
+        "question": "Is the point that someone made or performed something on the spot as the need arose?",
+        "answer": "Improvised"
+       }
+      ],
+      "rest": "An unprepared speech can be both impromptu and improvised."
+     }
+    }
+   ],
    "number": 5,
    "previous": "0c2d41b2",
    "next": "35800571",
@@ -242,7 +501,55 @@
     }
    ],
    "explanation": "Errant can mean wandering in literary use. The mayfly’s unsteady swerve also brings to mind the familiar sense of straying off course. Swerving athwart, or across, the current, the mayfly resembles the “young bloods,” spirited young men enjoying life too freely. That social comparison briefly gives the insect a little character before the sudden cloop ends its excursion. Otter’s equally sudden disappearance allows animal appetite to interrupt the polite conversation without an explanation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/wayward+errant+unruly",
+     "gloss": "hard to guide, straying off course, disorderly or hard to discipline, and loudly resisting control",
+     "parting": "Wayward, errant, unruly and obstreperous can all describe going against expected behavior, and their meanings overlap. Wayward emphasizes being hard to guide or predict. Errant is more formal and emphasizes straying from a proper or intended course, in conduct or direction. Unruly emphasizes disorder or resisting discipline and control. Obstreperous describes someone who is hard to control and noticeably noisy, and that noise is what distinguishes the word from unruly. A wayward person can also be unruly, and unruly behavior can be noisy; these words are not fixed stages of worsening conduct.",
+     "test": "Difficult to guide or predict? Wayward. A more formal word for straying from a proper or intended course? Errant. Disorderly or resistant to discipline? Unruly. Noisy and difficult to control? Obstreperous. One person or incident can fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wayward",
+       "met": false
+      },
+      {
+       "word": "errant",
+       "met": true
+      },
+      {
+       "word": "unruly",
+       "met": false
+      },
+      {
+       "word": "obstreperous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Difficult to guide or predict?",
+        "answer": "Wayward"
+       },
+       {
+        "question": "A more formal word for straying from a proper or intended course?",
+        "answer": "Errant"
+       },
+       {
+        "question": "Disorderly or resistant to discipline?",
+        "answer": "Unruly"
+       },
+       {
+        "question": "Noisy and difficult to control?",
+        "answer": "Obstreperous"
+       }
+      ],
+      "rest": "One person or incident can fit several."
+     }
+    }
+   ],
    "number": 6,
    "previous": "303f6025",
    "next": "8fa28bfd",
@@ -279,7 +586,47 @@
     }
    ],
    "explanation": "Voluble describes someone who talks readily, fluently and at length. Toad’s talk is powered by an imagination that masters him, even as he tries to master his listener. Playing upon Mole as on a harp makes persuasion a performance that draws out the desired response. Glowing colors completes the picture of enthusiasm spreading through language. The abundance of talk matters because it turns an untested plan into an emotionally attractive adventure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/garrulous+voluble+loquacious",
+     "gloss": "excessive talk, a ready flow of words or a formal way to say someone talks a lot",
+     "parting": "Garrulous, voluble and loquacious describe how much someone talks or how readily the words flow. Garrulous usually criticizes excessive talk, especially about minor matters, though the speaker may be described affectionately. Voluble emphasizes words flowing readily and fluently, often rapidly, though the thoughts need not be coherent. Loquacious is a formal word for talkative. The three can overlap: a ready flow of words may also seem excessive or trivial.",
+     "test": "Excessive talk, especially about minor matters? Garrulous. A ready, fluent flow of words? Voluble. Talkative in more formal wording? Loquacious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "garrulous",
+       "met": false
+      },
+      {
+       "word": "voluble",
+       "met": true
+      },
+      {
+       "word": "loquacious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excessive talk, especially about minor matters?",
+        "answer": "Garrulous"
+       },
+       {
+        "question": "A ready, fluent flow of words?",
+        "answer": "Voluble"
+       },
+       {
+        "question": "Talkative in more formal wording?",
+        "answer": "Loquacious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "35800571",
    "next": "0558e374",
@@ -316,7 +663,51 @@
     }
    ],
    "explanation": "Irredeemable means beyond recovery or repair. The dash suspends the cart for an instant before the crash turns pride and joy into a wreck. Canary-colored keeps its cheerful appearance visible at the moment of destruction. The word gives the narrator’s verdict on the damage an absolute force.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wear-and-neglect/k/irredeemable+irreparable+beyond-repair",
+     "gloss": "past saving, impossible to put right or past mending",
+     "parting": "Nothing can put right what is irredeemable, irreparable or beyond repair, and one mistake can be irredeemable or irreparable; the words differ in what they stress. Irredeemable describes something that cannot be saved, improved or recovered, such as an irredeemable wreck or an irredeemable bore. Of the three, it is the usual choice for someone’s character. Irreparable is said of damage, harm or loss that cannot be undone, often because its effects run on: irreparable harm to a reputation. Beyond repair is the plain expression for something broken that nobody can mend, such as a watch or a roof. It can extend to a body, a friendship or a marriage.",
+     "test": "Someone whose character seems past saving or improvement? *Irredeemable*. A mistake whose consequences make it impossible to put right? *Irredeemable* or *irreparable*. Which adjective emphasizes harm or loss that cannot be undone? *Irreparable*. In plain words, a thing or a relationship that is past mending? *Beyond repair*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irredeemable",
+       "met": true
+      },
+      {
+       "word": "irreparable",
+       "met": false
+      },
+      {
+       "word": "beyond repair",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Someone whose character seems past saving or improvement?",
+        "answer": "Irredeemable"
+       },
+       {
+        "question": "A mistake whose consequences make it impossible to put right?",
+        "answer": "Irredeemable or irreparable"
+       },
+       {
+        "question": "Which adjective emphasizes harm or loss that cannot be undone?",
+        "answer": "Irreparable"
+       },
+       {
+        "question": "In plain words, a thing or a relationship that is past mending?",
+        "answer": "Beyond repair"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "8fa28bfd",
    "next": "389f9fcf",
@@ -353,7 +744,47 @@
     }
    ],
    "explanation": "Placid gives Toad’s satisfied expression an untroubled calm. It is strikingly out of place after the crash: instead of being furious about his caravan, he sits absorbed in the vehicle that destroyed it. His short breathing and repeated imitation of its horn reveal excitement beneath the placid face.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/calm+serene+placid",
+     "gloss": "free from agitation, peaceful and untroubled, and undisturbed or not easily stirred",
+     "parting": "Calm, serene and placid can all describe a peaceful person or scene. Calm is the broad word for being free from agitation. Serene often suggests a particularly peaceful, untroubled quality. Placid emphasizes being undisturbed or not easily stirred. A calm expression can also be serene or placid: these words do not say whether that appearance comes naturally or takes effort, and they do not guarantee what the person feels underneath.",
+     "test": "Freedom from agitation, broadly described? *Calm*. Emphasizing a peaceful, untroubled quality? *Serene*. Emphasizing being undisturbed or not easily stirred? *Placid*. Several may fit the same expression or scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calm",
+       "met": false
+      },
+      {
+       "word": "serene",
+       "met": false
+      },
+      {
+       "word": "placid",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Freedom from agitation, broadly described?",
+        "answer": "Calm"
+       },
+       {
+        "question": "Emphasizing a peaceful, untroubled quality?",
+        "answer": "Serene"
+       },
+       {
+        "question": "Emphasizing being undisturbed or not easily stirred?",
+        "answer": "Placid"
+       }
+      ],
+      "rest": "Several may fit the same expression or scene."
+     }
+    }
+   ],
    "number": 9,
    "previous": "0558e374",
    "next": "935a32c6",
@@ -390,7 +821,43 @@
     }
    ],
    "explanation": "Luxuriant means growing richly and abundantly. Tangled locks gives the flowers long, thick hair, while the river becomes a mirror returning a laughing face. The plant is not merely recorded as plentiful. It arrives like a delighted performer aware of its own reflection. That playful human behavior makes the riverbank’s seasonal changes feel like a company of distinct personalities coming into view.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "green-and-growing/k/verdant+lush+luxuriant",
+     "gloss": "rich in growth or sensory pleasure; thick and abundant in growth, or full of imaginative ideas",
+     "parting": "Lush and luxuriant can both describe vegetation growing thickly and abundantly, and in that sense they often mean much the same: either can describe a lawn, ivy or other rich growth. Lush also describes things that give rich sensory pleasure, such as lush colors or music. Luxuriant emphasizes abundant growth and extends naturally to thick hair or an imagination full of invention. Knowing these wider uses helps more than trying to separate richness from quantity in every plant description.",
+     "test": "Rich sensory effects, such as colors or music? Lush. Thick, abundant vegetation? Lush or luxuriant. An imagination producing ideas in abundance? Luxuriant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lush",
+       "met": false
+      },
+      {
+       "word": "luxuriant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Rich sensory effects, such as colors or music?",
+        "answer": "Lush"
+       },
+       {
+        "question": "Thick, abundant vegetation?",
+        "answer": "Lush or luxuriant"
+       },
+       {
+        "question": "An imagination producing ideas in abundance?",
+        "answer": "Luxuriant"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "389f9fcf",
    "next": "88a4b7ae",
@@ -427,7 +894,47 @@
     }
    ],
    "explanation": "Diffident means hesitant or lacking confidence in putting oneself forward. Grahame imagines the dog-rose as a shy performer arriving on stage. Delaying and delicately reinforce its tentative entrance, while the imagined gavotte, a formal dance, gives the arrival ceremony. June announces itself through the welcome appearance of a personality rather than a date on a calendar.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/diffident+timorous+self-doubting",
+     "gloss": "shyness from low confidence, fearfulness and self-questioning",
+     "parting": "Diffident, timorous and self-doubting overlap when someone is unsure of themselves, though they lean toward shyness, fear or self-questioning. Diffident emphasizes feeling shy or holding back because you lack confidence. Timorous is a more literary word for nervousness, fearfulness or low confidence; it need not involve physical danger. Self-doubting focuses on questioning your own judgment or ability. A hesitant person may fit all three descriptions.",
+     "test": "Shy because you lack confidence in yourself? Diffident. A more literary word for feeling nervous, fearful or unsure of yourself? Timorous. Questioning your own judgment or ability? Self-doubting. These can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "diffident",
+       "met": true
+      },
+      {
+       "word": "timorous",
+       "met": false
+      },
+      {
+       "word": "self-doubting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Shy because you lack confidence in yourself?",
+        "answer": "Diffident"
+       },
+       {
+        "question": "A more literary word for feeling nervous, fearful or unsure of yourself?",
+        "answer": "Timorous"
+       },
+       {
+        "question": "Questioning your own judgment or ability?",
+        "answer": "Self-doubting"
+       }
+      ],
+      "rest": "These can describe the same person."
+     }
+    }
+   ],
    "number": 11,
    "previous": "935a32c6",
    "next": "6c5a9500",
@@ -464,7 +971,47 @@
     }
    ],
    "explanation": "Purposeful means directed by a clear intention. Rat reads that quality in a line of footprints rather than in Mole’s face or words. The fresh sole marks of the goloshes, protective overshoes, make that intention legible. Straight and direct reinforce the impression that Mole knew where he wanted to go.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/resolute+purposeful+single-minded",
+     "gloss": "standing firm, acting with a clear aim or focusing on one goal",
+     "parting": "A campaign can be resolute, purposeful and single-minded at once, since all three can describe how someone pursues a goal, yet each highlights a different quality. Resolute stresses firmness: being determined and not easily turned aside. Purposeful emphasizes acting with a clear aim, often with determination, as in a purposeful stride or a purposeful life. Single-minded describes focusing on one goal rather than dividing attention among several. Single-minded can praise focus or criticize a narrow concern, and none of the three implies that the aim is good.",
+     "test": "Standing firm and not easily turned aside? *Resolute*. Showing a clear aim, as when someone strides straight toward a destination? *Purposeful*. Focusing on one goal rather than dividing attention? *Single-minded*. More than one can describe the same person or effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resolute",
+       "met": false
+      },
+      {
+       "word": "purposeful",
+       "met": true
+      },
+      {
+       "word": "single-minded",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Standing firm and not easily turned aside?",
+        "answer": "Resolute"
+       },
+       {
+        "question": "Showing a clear aim, as when someone strides straight toward a destination?",
+        "answer": "Purposeful"
+       },
+       {
+        "question": "Focusing on one goal rather than dividing attention?",
+        "answer": "Single-minded"
+       }
+      ],
+      "rest": "More than one can describe the same person or effort."
+     }
+    }
+   ],
    "number": 12,
    "previous": "88a4b7ae",
    "next": "159178cb",
@@ -501,7 +1048,47 @@
     }
    ],
    "explanation": "Arduous describes activity that demands sustained effort and endurance. The animals treat recovery from such work as a social right, protected by their rules of etiquette. The progression from strenuous to heroic to even moderately active comically reduces what may be expected of anyone in winter. The muscles and energy explain why rest is earned, while the formal exemption makes taking it sound like good manners.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/hard+difficult+arduous",
+     "gloss": "not easy: the everyday word, the slightly more formal one or the formal one for strenuous effort",
+     "parting": "Hard, difficult and arduous each say something is not easy, and hard and difficult often overlap in this sense: a hard question is a difficult one. Tone and the kind of effort needed guide the choice. Hard is the everyday word, and especially natural for things that are painful to bear: hard times, a hard thing to watch. Difficult is a little more formal; it suits problems, questions and decisions that need thought, and can describe hardship too. Arduous is the formal word for what takes strenuous, tiring effort, often sustained: a climb, a journey, a negotiation. The effort can be mental as well as physical.",
+     "test": "The everyday way to say something is not easy? Hard. Not easy, a little more formally? Difficult. Emphasizing strenuous, tiring effort, in formal language? Arduous. All three words can fit the same climb, even a short one. Hard and difficult can also describe experiences that are painful to bear. Arduous effort can be mental as well as physical.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hard",
+       "met": false
+      },
+      {
+       "word": "difficult",
+       "met": false
+      },
+      {
+       "word": "arduous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday way to say something is not easy?",
+        "answer": "Hard"
+       },
+       {
+        "question": "Not easy, a little more formally?",
+        "answer": "Difficult"
+       },
+       {
+        "question": "Emphasizing strenuous, tiring effort, in formal language?",
+        "answer": "Arduous"
+       }
+      ],
+      "rest": "All three words can fit the same climb, even a short one. Hard and difficult can also describe experiences that are painful to bear. Arduous effort can be mental as well as physical."
+     }
+    }
+   ],
    "number": 13,
    "previous": "6c5a9500",
    "next": "80f3e965",
@@ -538,7 +1125,47 @@
     }
    ],
    "explanation": "Perky means cheerful and lively in a bright, bouncy way. The robins’ energetic hopping looks absurdly like pride in an accomplishment. The branches have been broken by the weight of snow, but the little birds appear to take credit for the damage. Conceited adds Otter’s teasing judgment to their liveliness. The joke depends on the mismatch between their small bodies and the large feat they seem to claim.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/perky+chirpy+bubbly",
+     "gloss": "bouncy cheerfulness, birdlike liveliness and overflowing high spirits, all informal",
+     "parting": "Perky, chirpy and bubbly are informal words for lively cheerfulness. Perky often suggests bright, alert energy and a bouncy liveliness. Chirpy recalls a bird’s bright call, though it can describe a face or mood as readily as a voice. Bubbly suggests high spirits rising and spilling over like bubbles, often with sociable enthusiasm. These images are just different ways to describe the same cheerful person; they do not require particular movements or sounds.",
+     "test": "Bright, alert cheerfulness foremost? *Perky*. A cheerful liveliness with the suggestion of a bird’s chirp? *Chirpy*. Overflowing high spirits, often sociable? *Bubbly*. These are choices of emphasis and image, not separate kinds of person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perky",
+       "met": true
+      },
+      {
+       "word": "chirpy",
+       "met": false
+      },
+      {
+       "word": "bubbly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Bright, alert cheerfulness foremost?",
+        "answer": "Perky"
+       },
+       {
+        "question": "A cheerful liveliness with the suggestion of a bird’s chirp?",
+        "answer": "Chirpy"
+       },
+       {
+        "question": "Overflowing high spirits, often sociable?",
+        "answer": "Bubbly"
+       }
+      ],
+      "rest": "These are choices of emphasis and image, not separate kinds of person."
+     }
+    }
+   ],
    "number": 14,
    "previous": "159178cb",
    "next": "6309c5b3",
@@ -575,7 +1202,47 @@
     }
    ],
    "explanation": "Laborious savings suggests money accumulated through slow, difficult effort. Going without makes the cost personal: Mole has given up other pleasures for these possessions. Their value explains why he wants to expatiate on them, or talk about them at length, even when supper is waiting. Rat hides his own hunger and examines each object seriously. Laborious lets us feel the history behind the household things, so his patient attention becomes a way of respecting Mole’s life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/laborious+painstaking+plodding",
+     "gloss": "requiring or showing a lot of effort, taking great care or making slow progress",
+     "parting": "Laborious, painstaking and plodding can all describe the same work from different angles. A laborious task takes considerable effort, often sustained. Laborious speech or writing can sound awkward because the effort shows. Painstaking emphasizes great care and thoroughness, though the work does not have to be slow. Plodding points to slow, steady progress and often suggests it lacks imagination or excitement. Careful work may also be laborious or plodding, but none of these words guarantees the others.",
+     "test": "Requiring much effort, or showing effort and lacking fluency? *Laborious*. Taking great care over details? *Painstaking*. Making slow, steady and perhaps uninspired progress? *Plodding*. The same work can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laborious",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      },
+      {
+       "word": "plodding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Requiring much effort, or showing effort and lacking fluency?",
+        "answer": "Laborious"
+       },
+       {
+        "question": "Taking great care over details?",
+        "answer": "Painstaking"
+       },
+       {
+        "question": "Making slow, steady and perhaps uninspired progress?",
+        "answer": "Plodding"
+       }
+      ],
+      "rest": "The same work can fit more than one."
+     }
+    }
+   ],
    "number": 15,
    "previous": "80f3e965",
    "next": "f206dbb0",
@@ -621,7 +1288,82 @@
     }
    ],
    "explanation": "Tongue-tied means unable to speak freely through shyness or nerves. The mouse can stand up and look around, but cannot begin the performance. Coaxing tries to win cooperation through gentle encouragement. Rat’s eventual shaking abandons that gentleness, suggesting how eager helpers can add to the pressure they intend to relieve. The sequence grows busier while the silence remains unchanged.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "silence/k/mute+speechless+tongue-tied",
+     "gloss": "wordless, unable to say anything and struggling to speak freely from nerves",
+     "parting": "Mute, speechless and tongue-tied all concern silence or trouble speaking, from saying nothing at all to struggling for words. Mute can describe someone who says nothing, or something expressed without words. The word gives no reason for the silence. Speechless means unable to speak or find words, often from surprise or strong emotion. Tongue-tied commonly describes difficulty speaking freely because of shyness, embarrassment or nerves. Someone in shock can be both mute and speechless, while a nervous speaker can be tongue-tied without falling completely silent. All three words leave open how long the silence or difficulty speaking lasts.",
+     "test": "Silent or expressing something without words? *Mute*. Has a shock left someone silent and unable to find words? *Mute* or *speechless*. Struggling to speak freely through nerves or embarrassment? *Tongue-tied*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mute",
+       "met": false
+      },
+      {
+       "word": "speechless",
+       "met": false
+      },
+      {
+       "word": "tongue-tied",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Silent or expressing something without words?",
+        "answer": "Mute"
+       },
+       {
+        "question": "Has a shock left someone silent and unable to find words?",
+        "answer": "Mute or speechless"
+       },
+       {
+        "question": "Struggling to speak freely through nerves or embarrassment?",
+        "answer": "Tongue-tied"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "persuasion-and-evasion/k/cajole+coax+persuade",
+     "gloss": "flattery or persistent persuasion, gentle encouragement, and sweet talk",
+     "parting": "Cajole, coax and wheedle overlap in winning someone over. Cajole often highlights flattery or gentle, persistent efforts to win someone over. Coax emphasizes gentle, patient encouragement and can also describe getting an animal or machine to respond. Wheedle often centers on sweet talk or ingratiating appeals. Cajole and wheedle are particularly close; neither requires a lie. The same appeal may be cajoling, coaxing or wheedling, with different emphasis.",
+     "test": "Gentle, patient encouragement foremost? Coax. Flattering or ingratiating persuasion? Cajole or wheedle. One appeal can fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cajole",
+       "met": false
+      },
+      {
+       "word": "coax",
+       "met": true
+      },
+      {
+       "word": "wheedle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Gentle, patient encouragement foremost?",
+        "answer": "Coax"
+       },
+       {
+        "question": "Flattering or ingratiating persuasion?",
+        "answer": "Cajole or wheedle"
+       }
+      ],
+      "rest": "One appeal can fit several."
+     }
+    }
+   ],
    "number": 16,
    "previous": "6309c5b3",
    "next": "7b085342",
@@ -695,7 +1437,55 @@
     }
    ],
    "explanation": "Rancor is bitter resentment that often lasts a long time. The familiar objects receive Mole without it, as though they could have resented being left behind. Their imagined forgiveness lets him recognize a continuing bond without being reproached for his absence. Mellow firelight gives the welcome a visible softness. The personification turns a room into a companion that can hold a place for him while his life grows beyond it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/grudge+rancor+acrimony+venom",
+     "gloss": "lasting resentment over a perceived wrong, bitter resentment, angry ill feeling and intense malice",
+     "parting": "Grudge, rancor, acrimony and venom all name ill will. They differ in whether the feeling centers on a particular wrong or extends more broadly and in how people express it. A person can hold a grudge against someone over a perceived wrong, often for years: bear a grudge against him. Rancor is broader, a bitterness that often lasts, need not trace to a single cause and can stay unspoken. Acrimony is bitter, angry ill feeling, most often heard in what people say to each other during a quarrel, a lawsuit or a parting, though it need not be spoken: the meeting ended in acrimony. Venom is intense malice. People usually show it in hurtful words, a tone of voice or a glance, but they can also keep it to themselves.",
+     "test": "Ill will held against someone over a perceived wrong? *Grudge*. Deep-seated bitter ill will? *Rancor*. Bitter ill feeling in a reply or dispute? *Rancor* or *acrimony*. Intense malice, spoken or harbored? *Venom*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "grudge",
+       "met": false
+      },
+      {
+       "word": "rancor",
+       "met": true
+      },
+      {
+       "word": "acrimony",
+       "met": false
+      },
+      {
+       "word": "venom",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ill will held against someone over a perceived wrong?",
+        "answer": "Grudge"
+       },
+       {
+        "question": "Deep-seated bitter ill will?",
+        "answer": "Rancor"
+       },
+       {
+        "question": "Bitter ill feeling in a reply or dispute?",
+        "answer": "Rancor or acrimony"
+       },
+       {
+        "question": "Intense malice, spoken or harbored?",
+        "answer": "Venom"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "7b085342",
    "next": "9e4ababe",
@@ -732,7 +1522,47 @@
     }
    ],
    "explanation": "To bluster is to talk loudly and aggressively, often with little substance behind it, and a blustering spirit is the mood behind such talk. A good deal of Toad’s seems to evaporate when his costume comes off. Panoply means an impressive complete outfit, originally a full suit of armor. The clothes have helped him play the Terror of the Highway, but without them he becomes merely Toad. His feeble giggle makes the drop in authority audible as well as visible.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/bravado+bluster+swagger",
+     "gloss": "showy boldness, aggressive talk and conspicuous confidence",
+     "parting": "Bravado, bluster and swagger can describe the same display of confidence. Bravado emphasizes a show of boldness meant to impress or intimidate; it may cover fear, though it does not have to. Bluster stresses loud, aggressive or boastful talk, often suggesting more noise than substance. Swagger emphasizes conspicuous, often arrogant confidence in a walk or a person’s general manner. A swaggering speech can contain both bravado and bluster: the words draw attention to different features of the performance.",
+     "test": "Is the point of the bold display to impress or intimidate? Bravado. Loud, aggressive or boastful talk? Bluster. Is it the conspicuously confident walk or manner that stands out? Swagger. Each emphasizes a different feature, and more than one can describe the same speech or performance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bravado",
+       "met": false
+      },
+      {
+       "word": "bluster",
+       "met": true
+      },
+      {
+       "word": "swagger",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the point of the bold display to impress or intimidate?",
+        "answer": "Bravado"
+       },
+       {
+        "question": "Loud, aggressive or boastful talk?",
+        "answer": "Bluster"
+       },
+       {
+        "question": "Is it the conspicuously confident walk or manner that stands out?",
+        "answer": "Swagger"
+       }
+      ],
+      "rest": "Each emphasizes a different feature, and more than one can describe the same speech or performance."
+     }
+    }
+   ],
    "number": 19,
    "previous": "2880786e",
    "next": "7a843164",
@@ -769,7 +1599,47 @@
     }
    ],
    "explanation": "Oratory is the art or practice of formal public speaking. Grahame gives Badger’s private lecture that grand name, and “waves” makes his voice roll powerfully through the door. Toad’s sobs seem to prove that the speech has worked. The small qualification “for the time being” then limits his conversion, or change of belief. He can be sincerely moved in the moment without becoming reliably different afterward.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/rhetoric+oratory+eloquence",
+     "gloss": "persuasive language, public speaking and expressive power",
+     "parting": "Rhetoric, oratory and eloquence overlap when it comes to effective expression. Rhetoric is persuasive language or the art of it, though the word can also criticize impressive language as empty or insincere. Oratory is public speaking and the skill involved, especially in formal speeches. Eloquence praises how fluently, movingly or persuasively someone communicates. Writing, a gesture or even a silence can show eloquence as well as speech. One address can display all three.",
+     "test": "Persuasive language or its techniques, perhaps criticized as empty? Rhetoric. Public speaking or skill in it? Oratory. The power to move or persuade someone through expression? Eloquence. A speech may display all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rhetoric",
+       "met": false
+      },
+      {
+       "word": "oratory",
+       "met": true
+      },
+      {
+       "word": "eloquence",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Persuasive language or its techniques, perhaps criticized as empty?",
+        "answer": "Rhetoric"
+       },
+       {
+        "question": "Public speaking or skill in it?",
+        "answer": "Oratory"
+       },
+       {
+        "question": "The power to move or persuade someone through expression?",
+        "answer": "Eloquence"
+       }
+      ],
+      "rest": "A speech may display all three."
+     }
+    }
+   ],
    "number": 20,
    "previous": "9e4ababe",
    "next": "fb6b323b",
@@ -806,7 +1676,47 @@
     }
    ],
    "explanation": "Incorrigible means impossible to reform or correct. The chairman applies it before asking how severely Toad can be punished, making the sentence sound like a judgment on his entire character. Cheerfully gives the official’s severity an unsettling lightness, and the final dismissal of doubt makes fairness sound like an inconvenience already disposed of. The courtroom’s confident language becomes part of the joke at its own expense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/inveterate+incorrigible+habitual",
+     "gloss": "a deeply established habit, being beyond correction, and a persistent trouble or fault",
+     "parting": "Inveterate, incorrigible and besetting all describe habits, tendencies or problems that persist. Inveterate refers to a deeply established habit or interest, or someone strongly given to it, as in an inveterate traveler. Incorrigible presents a person or habit as impossible to correct, either seriously or humorously. A liar can be both inveterate and incorrigible, because something deeply rooted is often hard to break. Besetting describes a persistent trouble or characteristic failing, as in a besetting weakness; it does not describe the person directly.",
+     "test": "An entrenched habit, or someone given to it? *Inveterate*. Beyond correction? *Incorrigible*. A persistently troubling problem or characteristic weakness? *Besetting*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inveterate",
+       "met": false
+      },
+      {
+       "word": "incorrigible",
+       "met": true
+      },
+      {
+       "word": "besetting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An entrenched habit, or someone given to it?",
+        "answer": "Inveterate"
+       },
+       {
+        "question": "Beyond correction?",
+        "answer": "Incorrigible"
+       },
+       {
+        "question": "A persistently troubling problem or characteristic weakness?",
+        "answer": "Besetting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "7a843164",
    "next": "74c7adea",
@@ -880,7 +1790,51 @@
     }
    ],
    "explanation": "Rapt means completely absorbed or carried away by an experience. The short sequence of descriptions removes Rat from ordinary conversation before the sentence gives his surrender a shape. Dandled means rocked or bounced gently, as an adult might soothe a baby. The music’s power is therefore sustaining rather than hostile. Calling his soul a happy infant makes helplessness feel like trust, not humiliation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/attentive+rapt+absorbed",
+     "gloss": "close focus, deep immersion, full engagement and spellbound fascination",
+     "parting": "Attentive, rapt, absorbed and enthralled all describe paying attention, though they point to different kinds of focus. Attentive means paying close attention, and it can also describe being considerate of someone’s needs. Rapt can describe someone deep in thought or thoroughly fascinated by what they see or hear, as in the phrase rapt attention. Absorbed means having your attention fully engaged, whether by a story, an activity or your own thoughts. Enthralled emphasizes how completely something fascinates a person, as in enthralled by a performance. Rapt and enthralled can often describe the same audience, and neither requires pleasure; a disturbing story can fascinate too. In fact, an audience may fit all four descriptions, without the words forming a fixed scale of intensity.",
+     "test": "Paying close attention? Attentive. Attention fully engaged? Absorbed or rapt. Held by fascination? Rapt or enthralled. These descriptions can fit the same person. Someone enthralled by a performance may watch with rapt attention.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attentive",
+       "met": false
+      },
+      {
+       "word": "rapt",
+       "met": true
+      },
+      {
+       "word": "absorbed",
+       "met": false
+      },
+      {
+       "word": "enthralled",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Paying close attention?",
+        "answer": "Attentive"
+       },
+       {
+        "question": "Attention fully engaged?",
+        "answer": "Absorbed or rapt"
+       },
+       {
+        "question": "Held by fascination?",
+        "answer": "Rapt or enthralled"
+       }
+      ],
+      "rest": "These descriptions can fit the same person. Someone enthralled by a performance may watch with rapt attention."
+     }
+    }
+   ],
    "number": 23,
    "previous": "74c7adea",
    "next": "007df82d",
@@ -917,7 +1871,47 @@
     }
    ],
    "explanation": "Oblivion is the forgetfulness that comes over Mole and Rat the moment the breeze touches them after their meeting with Pan. Neither remembers it. The forgetting is presented as a gift because a divine encounter could make ordinary pleasures seem inadequate afterward. Awful has its older sense of inspiring awe, and after-lives means the animals’ later lives rather than an existence after death. The passage imagines mercy as allowing them to return to small joys without being overshadowed by a greater experience.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivion+amnesia+blank",
+     "gloss": "being forgotten or unaware, memory loss, and a gap in recall or understanding",
+     "parting": "Oblivion, amnesia and a blank can all have to do with forgetting, though each points to something different. Oblivion can mean being forgotten by others or being unaware of what is happening. Amnesia is partial or total loss of memory, and people also use it figuratively when a whole society seems to forget. A blank is a gap where knowledge or a memory should be; that gap can be brief or extensive, and calling it a blank leaves the cause open.",
+     "test": "Being forgotten or losing awareness? *Oblivion*. Loss of memory itself? *Amnesia*. A gap in what someone can recall or understand? *Blank*. The same missing memories can be described as amnesia or as a blank.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivion",
+       "met": true
+      },
+      {
+       "word": "amnesia",
+       "met": false
+      },
+      {
+       "word": "blank",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Being forgotten or losing awareness?",
+        "answer": "Oblivion"
+       },
+       {
+        "question": "Loss of memory itself?",
+        "answer": "Amnesia"
+       },
+       {
+        "question": "A gap in what someone can recall or understand?",
+        "answer": "Blank"
+       }
+      ],
+      "rest": "The same missing memories can be described as amnesia or as a blank."
+     }
+    }
+   ],
    "number": 24,
    "previous": "7cb4de5e",
    "next": "179a8cee",
@@ -954,7 +1948,39 @@
     }
    ],
    "explanation": "Self-satisfied means pleased with oneself without much awareness of one’s faults. Toad’s restored comfort quickly restores that familiar opinion of himself. Sanguine means cheerfully hopeful, which helps explain how readily a pleasant evening displaces his recent distress. The girl’s care has genuinely helped him, but the return to the animal he had been of old leaves open whether hardship has taught him anything.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/smug+complacent+self-satisfied",
+     "gloss": "uncritical satisfaction with oneself or a situation, and excessive pleasure in oneself",
+     "parting": "Complacent and self-satisfied can both criticize being too pleased with oneself, though complacent also covers uncritical satisfaction with a situation. Self-satisfied centers on excessive pleasure in oneself or one’s achievements. Complacent often suggests that you have overlooked a fault or risk. A self-satisfied winner and a complacent winner may be equally pleased with themselves; complacent can draw attention to a failure to consider what still needs work. Complacency about security concerns how you judge the situation; it need not involve admiring yourself.",
+     "test": "Uncritically satisfied with a situation, often overlooking faults or risks? Complacent. Excessively pleased with oneself? Self-satisfied or complacent.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "complacent",
+       "met": false
+      },
+      {
+       "word": "self-satisfied",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Uncritically satisfied with a situation, often overlooking faults or risks?",
+        "answer": "Complacent"
+       },
+       {
+        "question": "Excessively pleased with oneself?",
+        "answer": "Self-satisfied or complacent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "007df82d",
    "next": "628ce98a",
@@ -991,7 +2017,47 @@
     }
    ],
    "explanation": "An artifice is a deliberately contrived trick. The washerwoman asks to be gagged, bound and dumped in a corner so she can claim Toad overpowered her, although he has paid for her help. A “picturesque fiction,” a colorful story of her own, will help her keep her situation, or job. The narrator’s “not very convincing” leaves the scheme’s weakness plainly visible.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/artifice+ruse+trickery",
+     "gloss": "a contrived trick or the skill behind it, a misleading move, and the use of tricks",
+     "parting": "Artifice, ruse and trickery can all describe deception, and the same trick can be an artifice for the way it is contrived or a ruse for the impression it gives. An artifice is a device someone has thought up with care. Artifice can also mean the cunning that goes into such devices. A ruse is one trick to mislead someone about what is really happening, often a simple one: a ruse to get him out of the house. Trickery names the use of tricks to deceive, whether in one incident or as a general practice; it is the plainest word of the three.",
+     "test": "The skill that goes into devising a trick? *Artifice*. A trick devised to throw someone off? *Artifice* or *ruse*. Deception as a habit or a way of doing business? *Trickery*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "artifice",
+       "met": true
+      },
+      {
+       "word": "ruse",
+       "met": false
+      },
+      {
+       "word": "trickery",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The skill that goes into devising a trick?",
+        "answer": "Artifice"
+       },
+       {
+        "question": "A trick devised to throw someone off?",
+        "answer": "Artifice or ruse"
+       },
+       {
+        "question": "Deception as a habit or a way of doing business?",
+        "answer": "Trickery"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "179a8cee",
    "next": "eda9a1a5",
@@ -1028,7 +2094,47 @@
     }
    ],
    "explanation": "Hazardous means involving significant risk. Toad expects the escape to be dangerous, but familiar clothing makes the guards helpful rather than suspicious. Hair-brained, now usually spelled hare-brained, describes a rash, poorly considered scheme. His slight humiliation is comic because the welcome belongs to the woman he is impersonating, not to his own importance. Success therefore depends on accepting a borrowed social identity that he would ordinarily consider beneath him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "risk/k/hazardous+perilous+treacherous",
+     "gloss": "risk, danger often described in more emphatic or literary terms, and hidden or unpredictable danger",
+     "parting": "Hazardous, perilous and treacherous all point to danger and can even fit the same crossing. Hazardous and perilous are especially close: both can apply to the same undertaking, and neither sets a fixed degree of risk. Hazardous is common for risky conditions and activities, while perilous often sounds more emphatic or literary. Said of ground, water or conditions, treacherous emphasizes hidden or unpredictable danger, as though something could betray one’s trust. A treacherous crossing may therefore be hazardous and perilous too.",
+     "test": "Risky conditions, activities or undertakings? Hazardous or perilous. Danger, in wording that often sounds emphatic or literary? Perilous. Hidden or unpredictable danger in conditions? Treacherous. Several may describe the same crossing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hazardous",
+       "met": true
+      },
+      {
+       "word": "perilous",
+       "met": false
+      },
+      {
+       "word": "treacherous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Risky conditions, activities or undertakings?",
+        "answer": "Hazardous or perilous"
+       },
+       {
+        "question": "Danger, in wording that often sounds emphatic or literary?",
+        "answer": "Perilous"
+       },
+       {
+        "question": "Hidden or unpredictable danger in conditions?",
+        "answer": "Treacherous"
+       }
+      ],
+      "rest": "Several may describe the same crossing."
+     }
+    }
+   ],
    "number": 27,
    "previous": "628ce98a",
    "next": "4381b039",
@@ -1065,7 +2171,47 @@
     }
    ],
    "explanation": "Undiminished means not reduced in amount or intensity. The sentence keeps offering signs of change, then insists that warmth and color remain at full strength. Summer’s “pomp,” its splendid display, includes the tawny, yellow-brown patches in the woods. Those rich details make the coming departure harder to recognize through sight alone. The apparently unchanged abundance helps explain why Rat senses a change he cannot yet account for.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/undiminished+intact+unchanged",
+     "gloss": "not reduced, whole and undamaged, or the same as before",
+     "parting": "Undiminished, intact and unchanged describe things that have stayed the same in some respect, whether it is strength or amount, wholeness or the condition of something overall. Undiminished means no weaker or smaller in amount than before: undiminished hope, undiminished light. Intact means whole and undamaged: the seal was intact. Unchanged means the same as before. A vase can remain intact while its color changes; an already damaged vase can remain unchanged without being intact.",
+     "test": "Not reduced in strength or amount? *Undiminished*. Whole, nothing broken or missing? *Intact*. Just as it was before? *Unchanged*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "undiminished",
+       "met": true
+      },
+      {
+       "word": "intact",
+       "met": false
+      },
+      {
+       "word": "unchanged",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not reduced in strength or amount?",
+        "answer": "Undiminished"
+       },
+       {
+        "question": "Whole, nothing broken or missing?",
+        "answer": "Intact"
+       },
+       {
+        "question": "Just as it was before?",
+        "answer": "Unchanged"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "eda9a1a5",
    "next": "cc7a1e1c",
@@ -1102,7 +2248,47 @@
     }
    ],
    "explanation": "To reminisce is to think or talk about past experiences, often with pleasure; reminiscence is the noun. The birds become so absorbed in remembering together that they forget their listener. Rat has no share in their memories, yet their stories awaken a burning desire for unfamiliar places. Recollection draws the speakers together while stirring a longing to travel in someone outside their shared past.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/reminisce+hark-back+look-back",
+     "gloss": "dwelling on past experiences, returning to something earlier and thinking about the past",
+     "parting": "Reminisce, hark back and look back can all be about returning to the past. Reminisce emphasizes dwelling on past experiences, often with pleasure, in thought or conversation. Hark back means to return to something earlier, whether a subject, experience or style. Look back is the broad everyday phrase for thinking about the past. All three can describe the same fond conversation; hark back and look back do not require a particular mood.",
+     "test": "Which word emphasizes dwelling on past experiences, often fondly? Reminisce. Returning to an earlier subject or style? Hark back. Thinking about the past more generally? Look back. Their uses overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reminisce",
+       "met": true
+      },
+      {
+       "word": "hark back",
+       "met": false
+      },
+      {
+       "word": "look back",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes dwelling on past experiences, often fondly?",
+        "answer": "Reminisce"
+       },
+       {
+        "question": "Returning to an earlier subject or style?",
+        "answer": "Hark back"
+       },
+       {
+        "question": "Thinking about the past more generally?",
+        "answer": "Look back"
+       }
+      ],
+      "rest": "Their uses overlap."
+     }
+    }
+   ],
    "number": 29,
    "previous": "4381b039",
    "next": "3a78e429",
@@ -1139,7 +2325,39 @@
     }
    ],
    "explanation": "Irrevocable means impossible to take back or undo. The Sea Rat applies it to a passing moment, making delay itself seem like a choice that cannot be repaired: act “now ere,” now before, the moment passes. Against that pressure, the banging door and the “blithesome,” or cheerful, step make leaving sound as easy as walking out of a room. He even promises a homecoming “some day long hence,” once the cup has been drained, so the leap he urges sounds both urgent and safe.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/irrevocable+irreversible",
+     "gloss": "past undoing: beyond recall, beyond reversal",
+     "parting": "Irrevocable and irreversible both describe what cannot be undone, and they often overlap. Irrevocable commonly emphasizes finality: a decision, commitment or gift cannot be withdrawn or canceled. Irreversible commonly emphasizes that a change cannot be reversed or a former state recovered. Even so, that contrast between withdrawal and reversal is a common difference of emphasis, not a strict rule. A decision can be irrevocable or irreversible, and either word can describe a lasting change.",
+     "test": "Emphasizing that something cannot be withdrawn or canceled? Irrevocable. Emphasizing that a change cannot be reversed? Irreversible. When either emphasis fits, either word may work.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irrevocable",
+       "met": true
+      },
+      {
+       "word": "irreversible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing that something cannot be withdrawn or canceled?",
+        "answer": "Irrevocable"
+       },
+       {
+        "question": "Emphasizing that a change cannot be reversed?",
+        "answer": "Irreversible"
+       }
+      ],
+      "rest": "When either emphasis fits, either word may work."
+     }
+    }
+   ],
    "number": 30,
    "previous": "cc7a1e1c",
    "next": "e731b7d4",
@@ -1176,7 +2394,39 @@
     }
    ],
    "explanation": "Discreet means careful not to intrude or draw attention to a delicate matter. Mole leaves rather than waiting to see whether his suggestion is obeyed, giving Rat room to begin without an audience. The alternating scribbling and pencil-sucking keeps recovery small and believable. More sucking than writing still counts as a beginning. Mole’s satisfaction comes from noticing that first change without demanding an immediate return to cheerfulness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/c/discreet+discrete",
+     "gloss": "tactful or unobtrusive, or separate",
+     "parting": "Discreet and discrete sound the same and grew from one Latin word for separating. In writing, their spellings distinguish them. Discreet, ending in -eet, means careful not to draw attention or give away what should be kept quiet: discreet staff, a discreet inquiry, a discreet cough. Discrete, ending in -ete, means separate and distinct, in parts that can be told apart: discrete stages, discrete units.",
+     "test": "Careful about what is revealed or noticed? Discreet. Individually separate? Discrete. A discreet inquiry is cautious; a discrete inquiry is a separate one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discreet",
+       "met": true
+      },
+      {
+       "word": "discrete",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful about what is revealed or noticed?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Individually separate?",
+        "answer": "Discrete"
+       }
+      ],
+      "rest": "A discreet inquiry is cautious; a discrete inquiry is a separate one."
+     }
+    }
+   ],
    "number": 31,
    "previous": "3a78e429",
    "next": "5c5376c5",
@@ -1213,7 +2463,43 @@
     }
    ],
    "explanation": "To coax is to try to persuade gently and patiently. Toad tries it on the laundry as though dirty clothes could be talked round, then turns to slapping and punching. The clothes smile back like sinners who refuse to repent, “happy in their original sin,” the stain that Christian teaching says everyone is born with. Neither kindness nor force converts them. His failure becomes a comic contest of wills with things that cannot obey.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/cajole+coax+persuade",
+     "gloss": "flattery or persistent persuasion, gentle encouragement, and sweet talk",
+     "parting": "Cajole, coax and wheedle overlap in winning someone over. Cajole often highlights flattery or gentle, persistent efforts to win someone over. Coax emphasizes gentle, patient encouragement and can also describe getting an animal or machine to respond. Wheedle often centers on sweet talk or ingratiating appeals. Cajole and wheedle are particularly close; neither requires a lie. The same appeal may be cajoling, coaxing or wheedling, with different emphasis.",
+     "test": "Gentle, patient encouragement foremost? Coax. Flattering or ingratiating persuasion? Cajole or wheedle. One appeal can fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cajole",
+       "met": false
+      },
+      {
+       "word": "coax",
+       "met": true
+      },
+      {
+       "word": "wheedle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Gentle, patient encouragement foremost?",
+        "answer": "Coax"
+       },
+       {
+        "question": "Flattering or ingratiating persuasion?",
+        "answer": "Cajole or wheedle"
+       }
+      ],
+      "rest": "One appeal can fit several."
+     }
+    }
+   ],
    "number": 32,
    "previous": "e731b7d4",
    "next": "266ff872",
@@ -1287,7 +2573,47 @@
     }
    ],
    "explanation": "Cocky means boldly self-confident in a way that can irritate others. Rat reports that the animals took sides: the River-bankers defended Toad, while the Wild Wood animals grew cocky and declared him finished. The repeated never makes their certainty sound triumphant. Toad is sitting at Rat’s table as he hears it, so their boast that he would never come back is already wrong.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/confident+assured+cocky",
+     "gloss": "self-belief or certainty, self-possession, and brash confidence",
+     "parting": "Confident, assured and cocky all describe confidence, though confident and assured can praise it while cocky finds fault. Confident covers self-belief shown in manner or actions as well as certainty about an outcome. Assured often suggests calm control; in phrases such as a confident or assured reply, there may be little difference between the two. Calling someone cocky judges their confidence brash or conceited, and the person using the word may sound amused. Someone can be confident and cocky; the criticism lies in how the confidence comes across.",
+     "test": "Showing confidence in a reply or performance? *Confident* or *assured*. Sure that something will happen? *Confident*. Does the confidence sound brash or conceited? *Cocky*. Assured often suggests calm control.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "confident",
+       "met": false
+      },
+      {
+       "word": "assured",
+       "met": false
+      },
+      {
+       "word": "cocky",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing confidence in a reply or performance?",
+        "answer": "Confident or assured"
+       },
+       {
+        "question": "Sure that something will happen?",
+        "answer": "Confident"
+       },
+       {
+        "question": "Does the confidence sound brash or conceited?",
+        "answer": "Cocky"
+       }
+      ],
+      "rest": "Assured often suggests calm control."
+     }
+    }
+   ],
    "number": 34,
    "previous": "266ff872",
    "next": "98be16bb",
@@ -1324,7 +2650,55 @@
     }
    ],
    "explanation": "Grahame uses racy in the older sense of lively and full of distinctive zest. That sense survives in descriptions of storytelling, though today a racy story more often suggests something mildly sexual. Toad improves events by adding what he thinks of afterward. The long invented category turns that familiar temptation into a comic label, while inadequate dismisses reality for failing to be entertaining enough. The narrator’s final question briefly sides with the storyteller, inviting enjoyment of the embellishment without asking us to mistake it for fact.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/muscular+vigorous+forceful",
+     "gloss": "robust expression, energy, strength of effect, and zest or mild impropriety",
+     "parting": "Muscular, vigorous, forceful and racy can all praise lively prose, sometimes the same passage, with different things standing out: the build, the energy, the effect, the flavor. Muscular is a reviewer’s image of a strong body: firm, strong prose, often direct and spare, though it can be richly descriptive. Vigorous stresses the writer’s energy, felt in pace and drive: vigorous lines, a vigorous defense. Forceful stresses strength of expression or impact: an argument can press its point home, and a dramatic scene can make a powerful impression. Racy is lively and full of zest, with a flavor of its own; today it more often hints at the mildly improper, so the older sense is easier to recognize when the context points to style.",
+     "test": "Does the writing suggest the firm strength of a well-built body? *Muscular*. Full of energy and drive? *Vigorous*. Expressed with strength or emphasis? *Forceful*. Does the telling have a distinctive zest, or does it hint at something mildly improper? *Racy*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "muscular",
+       "met": false
+      },
+      {
+       "word": "vigorous",
+       "met": false
+      },
+      {
+       "word": "forceful",
+       "met": false
+      },
+      {
+       "word": "racy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the writing suggest the firm strength of a well-built body?",
+        "answer": "Muscular"
+       },
+       {
+        "question": "Full of energy and drive?",
+        "answer": "Vigorous"
+       },
+       {
+        "question": "Expressed with strength or emphasis?",
+        "answer": "Forceful"
+       },
+       {
+        "question": "Does the telling have a distinctive zest, or does it hint at something mildly improper?",
+        "answer": "Racy"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "7545b133",
    "next": "70132f3d",
@@ -1361,7 +2735,47 @@
     }
    ],
    "explanation": "Consummate means complete or exceptionally skillful. Strategy and matchless valor give the victory the language of an epic campaign. A proper handling of sticks then brings that grandeur down to the practical means by which the animals won. Clean sheets make the reward comfortably domestic after all the heroic language.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/accomplished+consummate+masterly",
+     "gloss": "highly skilled, supremely skilled or complete in some respect, and showing an expert’s command",
+     "parting": "Accomplished, consummate and masterly can all praise high skill in a person or performance. Accomplished means highly skilled, often suggesting developed ability. Masterly emphasizes the command of a master; consummate suggests skill at its highest or most complete level. These are differences of emphasis, not fixed grades. Consummate also means complete or supreme in a quality, whether admirable or not: consummate happiness, a consummate fool.",
+     "test": "Showing high skill? *Accomplished*, *consummate* or *masterly*. Suggesting skill at its highest level? *Consummate*. Suggesting an expert’s command? *Masterly*. All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accomplished",
+       "met": false
+      },
+      {
+       "word": "consummate",
+       "met": true
+      },
+      {
+       "word": "masterly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing high skill?",
+        "answer": "Accomplished, consummate or masterly"
+       },
+       {
+        "question": "Suggesting skill at its highest level?",
+        "answer": "Consummate"
+       },
+       {
+        "question": "Suggesting an expert’s command?",
+        "answer": "Masterly"
+       }
+      ],
+      "rest": "All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool."
+     }
+    }
+   ],
    "number": 36,
    "previous": "98be16bb",
    "next": "32c5b443",
@@ -1398,7 +2812,47 @@
     }
    ],
    "explanation": "To bear the brunt is to take the main force or hardest share of an attack or hardship. Toad credits Mole and Rat with that burden while placing himself among the ordinary ranks. This is an unexpected way for him to divide the credit. Yet his modest responses still make him the center of attention, and he enjoys it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/brunt+burden+impact",
+     "gloss": "the worst of what someone suffers, the weight they carry, and a strike or the effect something has",
+     "parting": "When brunt, burden and impact describe the same event, brunt points to its main force, burden to the weight someone carries and impact to a strike or an effect, good or bad. The brunt is the main or worst force of a blow, an attack or a hardship. The word usually appears in phrases like bear the brunt of the cuts or take the brunt of the blame. A burden is a load someone carries, usually over time, and it often involves a duty. Debt and responsibility can both be burdens. An impact is one thing striking another, or more broadly the effect something has, good or bad.",
+     "test": "The main or worst part of a blow or hardship that someone bears? *Brunt*. A weight carried? *Burden*. The strike itself, or the effect something has? *Impact*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brunt",
+       "met": true
+      },
+      {
+       "word": "burden",
+       "met": false
+      },
+      {
+       "word": "impact",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The main or worst part of a blow or hardship that someone bears?",
+        "answer": "Brunt"
+       },
+       {
+        "question": "A weight carried?",
+        "answer": "Burden"
+       },
+       {
+        "question": "The strike itself, or the effect something has?",
+        "answer": "Impact"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 37,
    "previous": "70132f3d",
    "next": "4d8186b5",
@@ -1435,7 +2889,47 @@
     }
    ],
    "explanation": "Fractious can mean irritable or difficult to control. The young weasels are both. The parents manage that behavior by turning Badger into a frightening figure who will carry naughty children away. A base libel is a shameful false accusation, used loosely rather than as a technical legal claim. The narrator promptly corrects it by pointing out Badger’s fondness for children.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/fretful+fractious+irritable",
+     "gloss": "quarrelsome temper or unruliness, readiness to be annoyed, and distress or irritation",
+     "parting": "Fractious, irritable and fretful can all describe someone cranky and unsettled. Fractious can draw attention to how hard the person is to manage, irritable to how easily they get annoyed and fretful to how their distress shows. Irritable means easily annoyed. Fractious can mean much the same, often suggesting quarrelsome bad temper; it also means unruly or difficult to manage. Fretful describes distress or irritation, often showing in restless movement or complaining. The same tired child can be irritable, fractious and fretful all at once.",
+     "test": "Quarrelsome or difficult to manage? Fractious. Easily annoyed? Irritable or fractious. Distress or irritation showing in unsettled behavior? Fretful. Several can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fractious",
+       "met": true
+      },
+      {
+       "word": "irritable",
+       "met": false
+      },
+      {
+       "word": "fretful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quarrelsome or difficult to manage?",
+        "answer": "Fractious"
+       },
+       {
+        "question": "Easily annoyed?",
+        "answer": "Irritable or fractious"
+       },
+       {
+        "question": "Distress or irritation showing in unsettled behavior?",
+        "answer": "Fretful"
+       }
+      ],
+      "rest": "Several can describe the same person."
+     }
+    }
+   ],
    "number": 38,
    "previous": "32c5b443",
    "next": null,

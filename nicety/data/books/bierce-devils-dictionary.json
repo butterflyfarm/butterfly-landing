@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "Manifestly means plainly, in a way anyone can see. An absurdity is ordinarily something plainly contrary to reason or sense, and Bierce’s definition begins as if it will say so. Its final words quietly change the test: the belief need only conflict with the speaker’s own opinion. A claim to obvious truth becomes a disclosure of personal bias, and the dictionary’s confident tone lets that substitution pass almost as common sense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/r/manifest+obvious",
+     "gloss": "a more formal word for plain to see, and easy to recognize",
+     "parting": "As adjectives, manifest and obvious can both mean plain to see or understand: a manifest or obvious error. Manifest is more formal and can emphasize that something shows clearly; obvious is the everyday word and also works in formal writing. Either can sound impatient in context. Manifest is also a verb meaning to show or become apparent; obvious is not.",
+     "test": "The more formal adjective, or a verb meaning to show or become apparent? Manifest. Everyday word that also fits formal writing? Obvious. A manifest error and an obvious error both work.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "manifest",
+       "met": true
+      },
+      {
+       "word": "obvious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more formal adjective, or a verb meaning to show or become apparent?",
+        "answer": "Manifest"
+       },
+       {
+        "question": "Everyday word that also fits formal writing?",
+        "answer": "Obvious"
+       }
+      ],
+      "rest": "A manifest error and an obvious error both work."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "00adb042",
@@ -159,7 +191,47 @@
     }
    ],
    "explanation": "Magnanimity, the quality of being magnanimous, is generosity of spirit, especially toward someone in one’s power. Bierce leaves the noble word in place but supplies a financial motive for the state’s forgiveness. An amnesty pardons a group of offenders; in this definition, its apparent generosity begins precisely where punishment stops being economical.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/magnanimous+forgiving+big-hearted",
+     "gloss": "a generous spirit, readiness to pardon and warm generosity",
+     "parting": "Magnanimous, forgiving and big-hearted can all praise a generous spirit. Magnanimous is formal and often praises generosity toward a rival or someone less powerful, but it does not require superiority or a contest. Forgiving emphasizes readiness to let a wrong go. Big-hearted is an informal word for a kind, generous nature, whether or not forgiveness is involved. The same response to an injury can be magnanimous, forgiving and big-hearted.",
+     "test": "Praising generosity toward a defeated opponent in a formal word? *Magnanimous*. Generously pardoning someone you could punish? *Magnanimous* or *forgiving*. A warm, generous nature in everyday language? *Big-hearted*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "magnanimous",
+       "met": true
+      },
+      {
+       "word": "forgiving",
+       "met": false
+      },
+      {
+       "word": "big-hearted",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Praising generosity toward a defeated opponent in a formal word?",
+        "answer": "Magnanimous"
+       },
+       {
+        "question": "Generously pardoning someone you could punish?",
+        "answer": "Magnanimous or forgiving"
+       },
+       {
+        "question": "A warm, generous nature in everyday language?",
+        "answer": "Big-hearted"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 4,
    "previous": "424c8578",
    "next": "8f2be94e",
@@ -196,7 +268,55 @@
     }
    ],
    "explanation": "A platitude can offer a familiar, dull thought as wisdom. Calling applause its echo suggests that an audience rewards what it already knows. The sound comes back without adding anything, just as the remark supplied no fresh thought. The entire definition reduces public approval to this small exchange.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/cliche+platitude+truism",
+     "gloss": "worn-out phrases or ideas, stale remarks offered as wisdom, obvious truths, and set forms of words",
+     "parting": "The same familiar saying can be a cliché, a platitude, a truism or a formula, depending on whether you notice its worn phrasing, hollow wisdom, obvious truth or fixed wording. A cliché is any phrase or idea worn out by use, such as “at the end of the day,” and it need not be true. A platitude is a remark worn dull by repetition and offered as if it were wise or comforting, often with a moral in it: everything happens for a reason. A truism is so plainly true that it hardly needs saying, and need not be a worn phrase at all: children grow up. A formula is a set form of words kept ready for a particular purpose, such as greeting someone, refusing a request or apologizing; it can be exactly right, though it is often used whether or not it fits.",
+     "test": "Worn-out wording or a worn-out idea? *Cliché*. A worn-out saying offered as wisdom or comfort? *Platitude* or *cliché*. Too obviously true to need saying? *Truism*. The set words kept for an occasion? *Formula*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cliché",
+       "met": false
+      },
+      {
+       "word": "platitude",
+       "met": true
+      },
+      {
+       "word": "truism",
+       "met": false
+      },
+      {
+       "word": "formula",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Worn-out wording or a worn-out idea?",
+        "answer": "Cliché"
+       },
+       {
+        "question": "A worn-out saying offered as wisdom or comfort?",
+        "answer": "Platitude or cliché"
+       },
+       {
+        "question": "Too obviously true to need saying?",
+        "answer": "Truism"
+       },
+       {
+        "question": "The set words kept for an occasion?",
+        "answer": "Formula"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 5,
    "previous": "edfcbdcf",
    "next": "84c41c6f",
@@ -234,7 +354,55 @@
     }
    ],
    "explanation": "Calamity normally means a great disaster. Bierce begins with a serious lesson about how little control we have over what happens. His first kind of disaster is easy to recognize—we suffer some bad luck. In the second, all that has gone wrong is that someone else has been lucky. Only envy could make someone else’s good fortune seem like a disaster to us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/calamity+mishap+setback",
+     "gloss": "a disaster, an unfortunate accident, a check on progress and bad luck",
+     "parting": "Calamity, mishap, setback and misfortune can describe overlapping kinds of trouble. Calamity emphasizes serious damage or distress. Mishap names an unfortunate accident, often a minor one but not necessarily. Setback emphasizes a check or reversal in progress, without guaranteeing recovery. Misfortune is the broad term for bad luck or an unhappy event. A single accident may be a mishap, a setback and a misfortune; calling it a calamity gives its consequences greater weight.",
+     "test": "Mainly serious damage or distress? Calamity. An unfortunate accident? Mishap or misfortune. Progress interrupted or reversed? Setback. Bad luck, or an unhappy event in the broad sense? Misfortune. More than one may describe the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calamity",
+       "met": true
+      },
+      {
+       "word": "mishap",
+       "met": false
+      },
+      {
+       "word": "setback",
+       "met": false
+      },
+      {
+       "word": "misfortune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly serious damage or distress?",
+        "answer": "Calamity"
+       },
+       {
+        "question": "An unfortunate accident?",
+        "answer": "Mishap or misfortune"
+       },
+       {
+        "question": "Progress interrupted or reversed?",
+        "answer": "Setback"
+       },
+       {
+        "question": "Bad luck, or an unhappy event in the broad sense?",
+        "answer": "Misfortune"
+       }
+      ],
+      "rest": "More than one may describe the same event."
+     }
+    }
+   ],
    "number": 6,
    "previous": "8f2be94e",
    "next": "ca959c35",
@@ -271,7 +439,55 @@
     }
    ],
    "explanation": "Fortitude is courage in enduring pain or difficulty. Bierce praises a person’s ability to bear trouble, then reveals that the suffering belongs to somebody else. The compliment collapses: no endurance has been required. Callousness is made to look like strength by quietly moving the pain away from the person receiving the praise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/mettle+nerve+pluck+fortitude",
+     "gloss": "spirit under trial, steady bravery, spirited resolve and endurance",
+     "parting": "Mettle, nerve, pluck and fortitude can all describe strength in facing difficulty. Mettle emphasizes the spirit and ability a challenge tests. Nerve stresses courage and steadiness under pressure. Pluck is spirited determination, often warmly admired. Fortitude emphasizes courage in bearing pain or adversity. The same ordeal can call for all four.",
+     "test": "Spirit or ability tested by a challenge? *Mettle*. Steadiness under pressure? *Nerve*. Spirited determination? *Pluck*. Endurance of suffering? *Fortitude*. All four can describe the same courage.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mettle",
+       "met": false
+      },
+      {
+       "word": "nerve",
+       "met": false
+      },
+      {
+       "word": "pluck",
+       "met": false
+      },
+      {
+       "word": "fortitude",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirit or ability tested by a challenge?",
+        "answer": "Mettle"
+       },
+       {
+        "question": "Steadiness under pressure?",
+        "answer": "Nerve"
+       },
+       {
+        "question": "Spirited determination?",
+        "answer": "Pluck"
+       },
+       {
+        "question": "Endurance of suffering?",
+        "answer": "Fortitude"
+       }
+      ],
+      "rest": "All four can describe the same courage."
+     }
+    }
+   ],
    "number": 7,
    "previous": "84c41c6f",
    "next": "5796d263",
@@ -308,7 +524,47 @@
     }
    ],
    "explanation": "Allaying someone’s concern means making that person worry less. A clock can tell a man what time it is. How could it tell him how much longer he has to live? Bierce gives the clock credit for comforting him with the answer he wants to hear.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hunger-and-drink/k/slake+satisfy",
+     "gloss": "quenching thirst or a craving, meeting a need, or easing distress",
+     "parting": "Slake, satisfy and allay can all describe bringing relief or giving someone what they need. Slake is a literary word for quenching thirst or a craving. Satisfy has a wider range than slake. Someone can satisfy an appetite or desire and can also satisfy a requirement. Allay emphasizes easing or putting to rest something troubling, such as hunger, fear or suspicion. These uses overlap.",
+     "test": "Quenching thirst or a craving, in a literary tone? *Slake*. Meeting a need or requirement more generally? *Satisfy*. Easing hunger, fear or another troubling feeling, perhaps until it is gone? *Allay*. Thirst or hunger can be allayed as well as satisfied.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "slake",
+       "met": false
+      },
+      {
+       "word": "satisfy",
+       "met": false
+      },
+      {
+       "word": "allay",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quenching thirst or a craving, in a literary tone?",
+        "answer": "Slake"
+       },
+       {
+        "question": "Meeting a need or requirement more generally?",
+        "answer": "Satisfy"
+       },
+       {
+        "question": "Easing hunger, fear or another troubling feeling, perhaps until it is gone?",
+        "answer": "Allay"
+       }
+      ],
+      "rest": "Thirst or hunger can be allayed as well as satisfied."
+     }
+    }
+   ],
    "number": 8,
    "previous": "ca959c35",
    "next": "2e55242a",
@@ -345,7 +601,47 @@
     }
    ],
    "explanation": "An adversary is an opponent in a dispute or contest. Even after the compromise, each side still sees the other as an adversary. Each is pleased to have gained something he had no right to. And what did he lose? “Nothing except” makes the loss sound small until we learn that he gave up what he had every right to keep.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/enemy+foe+adversary",
+     "gloss": "a hostile person or force, a more literary word for someone you are fighting or competing against, and a formal word for an opponent in a contest or dispute",
+     "parting": "Enemy, foe and adversary all describe opposition. Enemy is the everyday word for a hostile person or group, and it can also name a harmful thing or influence, as when fear is an enemy of good judgment. Foe is a more literary or old-fashioned counterpart, familiar in poems and hymns as well as in the phrase friend or foe. Adversary is the formal word for an opponent in a contest or dispute, whether in court, politics or a game. It need not imply personal ill will and can suit an opponent you respect.",
+     "test": "The everyday word for a hostile person or a harmful force? *Enemy*. A more literary word for a hostile opponent? *Foe*. Which formal word is usual for the person arguing the other side of a case in court? *Adversary*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enemy",
+       "met": false
+      },
+      {
+       "word": "foe",
+       "met": false
+      },
+      {
+       "word": "adversary",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a hostile person or a harmful force?",
+        "answer": "Enemy"
+       },
+       {
+        "question": "A more literary word for a hostile opponent?",
+        "answer": "Foe"
+       },
+       {
+        "question": "Which formal word is usual for the person arguing the other side of a case in court?",
+        "answer": "Adversary"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "5796d263",
    "next": "c3fd9221",
@@ -382,7 +678,39 @@
     }
    ],
    "explanation": "Envy is the wish to have another person’s advantage, often mixed with discontent or resentment. Bierce makes congratulations its polite outward form: civility covers the feeling that someone else’s success has stirred. The definition compresses an accusation into four words, asking whether the generous social gesture conceals resentment. Its joke depends on the gap between the courtesy expressed and the motive it imagines.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 10,
    "previous": "2e55242a",
    "next": "2a33967d",
@@ -419,7 +747,47 @@
     }
    ],
    "explanation": "A connoisseur is an expert judge in a field of taste, such as wine or painting. Bierce keeps the expertise and shrinks everything around it: the specialist knows everything about one thing and nothing about anything else. The story proves the point. A wine-bibber, an old word for a heavy drinker, is revived after a railway accident with a taste of wine, and he spends his last breath identifying it: Pauillac is a wine village in the Bordeaux region, and 1873 the year of the vintage. Even at death, expertise is all he has to say.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "books-and-scholarship/k/connoisseur+aesthete+expert",
+     "gloss": "informed taste, appreciation of beauty and art, and specialized knowledge",
+     "parting": "A connoisseur, an aesthete and an expert can all be the same person, though the words point to different qualities: informed taste, devotion to beauty or specialized knowledge. A connoisseur is a knowledgeable judge in a field of taste, such as art or wine. An aesthete may have a special appreciation of beauty and art, or may present themselves that way. That appreciation need not make them an expert. The word expert is broader: someone with specialized knowledge or skill in any field. A connoisseur is therefore a kind of expert.",
+     "test": "Which word specifically names an expert judge in a field of taste? *Connoisseur*. Special devotion to beauty and art? *Aesthete*. Specialized knowledge or skill in any field? *Expert*. These descriptions can apply to the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "connoisseur",
+       "met": true
+      },
+      {
+       "word": "aesthete",
+       "met": false
+      },
+      {
+       "word": "expert",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word specifically names an expert judge in a field of taste?",
+        "answer": "Connoisseur"
+       },
+       {
+        "question": "Special devotion to beauty and art?",
+        "answer": "Aesthete"
+       },
+       {
+        "question": "Specialized knowledge or skill in any field?",
+        "answer": "Expert"
+       }
+      ],
+      "rest": "These descriptions can apply to the same person."
+     }
+    }
+   ],
    "number": 11,
    "previous": "c3fd9221",
    "next": "2841d57c",
@@ -456,7 +824,39 @@
     }
    ],
    "explanation": "Enamored means in love with, or strongly charmed by, someone or something. Giving a statesman love for “existing evils” turns political loyalty into infatuation. The apparent contrast with the Liberal offers no escape, since he would replace those evils only with others; the joke is aimed at both sides.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/r/enamored+in-love",
+     "gloss": "love or admiration in a literary or playful voice, and the same feeling in everyday language",
+     "parting": "Enamored and in love can express the same kind of romantic attachment, though they differ in tone rather than reliably showing how deep the feeling is. Enamored can give it a more literary, formal or playful voice, while in love is the everyday phrase. Both also extend to enthusiasm for places, ideas or things: enamored of a city or in love with it.",
+     "test": "Romantic feeling in a literary or playful voice? *Enamored*. The everyday phrase for romantic attachment? *In love*. Compare “enamored of him” with “in love with him.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enamored",
+       "met": true
+      },
+      {
+       "word": "in love",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Romantic feeling in a literary or playful voice?",
+        "answer": "Enamored"
+       },
+       {
+        "question": "The everyday phrase for romantic attachment?",
+        "answer": "In love"
+       }
+      ],
+      "rest": "Compare “enamored of him” with “in love with him.”"
+     }
+    }
+   ],
    "number": 12,
    "previous": "2a33967d",
    "next": "5394e564",
@@ -493,7 +893,47 @@
     }
    ],
    "explanation": "Formidable describes power that inspires fear or respect. The enemy is too dangerous to confront, so contempt becomes the safer expression of hostility. Bierce reverses the apparent balance: looking down on someone may conceal fear of that person’s strength. The cautious observer can preserve a sense of superiority without testing it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/daunting+formidable+forbidding",
+     "gloss": "discouraging to face, impressive enough to inspire fear or respect, or unwelcoming or threatening in appearance",
+     "parting": "Daunting, formidable and forbidding can all describe something difficult to face. Daunting emphasizes how it discourages or intimidates you. Formidable highlights impressive difficulty, power or ability, which may inspire respect as well as fear. Forbidding stresses an unwelcoming or intimidating appearance. One demanding task can be daunting, formidable and forbidding. The words describe different impressions of the same difficulty.",
+     "test": "Emphasizing how a prospect shakes someone’s confidence? Daunting. Impressively difficult, powerful or capable? Formidable. Looking unwelcoming or threatening? Forbidding. More than one may fit the same task or person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "daunting",
+       "met": false
+      },
+      {
+       "word": "formidable",
+       "met": true
+      },
+      {
+       "word": "forbidding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how a prospect shakes someone’s confidence?",
+        "answer": "Daunting"
+       },
+       {
+        "question": "Impressively difficult, powerful or capable?",
+        "answer": "Formidable"
+       },
+       {
+        "question": "Looking unwelcoming or threatening?",
+        "answer": "Forbidding"
+       }
+      ],
+      "rest": "More than one may fit the same task or person."
+     }
+    }
+   ],
    "number": 13,
    "previous": "2841d57c",
    "next": "db25137e",
@@ -530,7 +970,39 @@
     }
    ],
    "explanation": "Ingenious praises clever design and invention. Bierce applies it to a legal arrangement whose attraction is stated as a separation of profit from responsibility. Repeating “individual” makes the imbalance exact: the same person is present for the benefit and absent for the burden. The approving adjective sharpens the criticism.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/c/ingenuous+ingenious",
+     "gloss": "innocent, or inventive",
+     "parting": "Ingenuous and ingenious look alike but mean different things. Ingenuous describes innocent frankness or simplicity, sometimes with a hint of naivety. Ingenious describes cleverness and invention: an ingenious answer offers a resourceful idea; an ingenuous answer is open and unsuspecting. The same answer can be both.",
+     "test": "Innocent and openly sincere? Ingenuous. Clever and inventive? Ingenious. Neither quality rules out the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ingenuous",
+       "met": false
+      },
+      {
+       "word": "ingenious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Innocent and openly sincere?",
+        "answer": "Ingenuous"
+       },
+       {
+        "question": "Clever and inventive?",
+        "answer": "Ingenious"
+       }
+      ],
+      "rest": "Neither quality rules out the other."
+     }
+    }
+   ],
    "number": 14,
    "previous": "5394e564",
    "next": "650a6425",
@@ -567,7 +1039,47 @@
     }
    ],
    "explanation": "Perilous means full of serious danger. How does a coward decide what to do in an emergency? He runs away. Bierce gives the legs the job of thinking, as if they could decide faster than the head. In real danger, that quick decision might even be wise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "risk/k/dangerous+risky+perilous",
+     "gloss": "able or likely to cause harm, involving a chance of harm or failure, and posing a serious threat",
+     "parting": "Dangerous, risky and perilous overlap in describing the possibility of harm, with differences in how much weight they give to the chance of harm or its seriousness. Dangerous is the broad everyday word for something able or likely to cause harm. Risky stresses the chance of an unwanted outcome, including loss or failure, and it can describe circumstances as well as a choice someone makes. Perilous is more formal and often emphasizes how serious the threat is. The same crossing may be dangerous, risky and perilous; they do not form a fixed scale of severity.",
+     "test": "Possible or likely harm, in everyday wording? Dangerous. Mainly the chance of harm, loss or failure? Risky. Serious hazard, in more formal wording? Perilous. More than one can describe the same situation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dangerous",
+       "met": false
+      },
+      {
+       "word": "risky",
+       "met": false
+      },
+      {
+       "word": "perilous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Possible or likely harm, in everyday wording?",
+        "answer": "Dangerous"
+       },
+       {
+        "question": "Mainly the chance of harm, loss or failure?",
+        "answer": "Risky"
+       },
+       {
+        "question": "Serious hazard, in more formal wording?",
+        "answer": "Perilous"
+       }
+      ],
+      "rest": "More than one can describe the same situation."
+     }
+    }
+   ],
    "number": 15,
    "previous": "db25137e",
    "next": "072f7fa9",
@@ -604,7 +1116,55 @@
     }
    ],
    "explanation": "Robust means strong and healthy. The old men think that getting up at dawn, taking cold baths and walking before breakfast have made them robust. Bierce calls this “mortifying the flesh,” or deliberately making the body suffer. In his account, the men were strong enough to survive the routine in the first place. Why do we never see a weak person taking that early walk? Bierce jokes that the routine has already killed them all.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/robust+sturdy+stalwart",
+     "gloss": "vigorous or resilient, solidly built, loyal and dependable, and thick and strong, heavyset or determined",
+     "parting": "Robust, sturdy, stalwart and stout can all express strength, and their uses overlap. Robust often points to vigorous health or resistance to strain. Sturdy emphasizes a solid build and can also praise firmness of character. Stalwart commonly describes someone loyal and dependable; it can also describe someone strongly built, though that use is more old-fashioned. Stout describes a thick and strong object, a heavy build or firm courage and resistance. A supporter may be stout, sturdy or stalwart, and the same object may be both robust and sturdy.",
+     "test": "Mainly vigorous health? *Robust*. Is a cabinet built solidly enough to stand up to rough treatment? *Robust* or *sturdy*. Dependable loyalty? *Stalwart*. Thickness and strength, or determined resistance? *Stout*. Stalwart can also mean strongly built, an older use.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "robust",
+       "met": true
+      },
+      {
+       "word": "sturdy",
+       "met": false
+      },
+      {
+       "word": "stalwart",
+       "met": false
+      },
+      {
+       "word": "stout",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly vigorous health?",
+        "answer": "Robust"
+       },
+       {
+        "question": "Is a cabinet built solidly enough to stand up to rough treatment?",
+        "answer": "Robust or sturdy"
+       },
+       {
+        "question": "Dependable loyalty?",
+        "answer": "Stalwart"
+       },
+       {
+        "question": "Thickness and strength, or determined resistance?",
+        "answer": "Stout"
+       }
+      ],
+      "rest": "Stalwart can also mean strongly built, an older use."
+     }
+    }
+   ],
    "number": 16,
    "previous": "650a6425",
    "next": "6524e720",
@@ -641,7 +1201,55 @@
     }
    ],
    "explanation": "To deliberate is to think carefully before deciding. Deliberation is that careful thought. To know which side your bread is buttered on is to know what is to your advantage. Bierce imagines someone actually inspecting a piece of bread. For all that careful thought, the only question is “What is best for me?”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/discuss+deliberate+confer",
+     "gloss": "talking or writing about a subject, considering carefully, consulting and examining thoroughly",
+     "parting": "Discuss, deliberate, confer and canvass are all ways of examining or talking over a subject or question. To discuss something is to talk or write about it, usually considering it in some detail. To deliberate is to weigh a question carefully before deciding, alone or with others. To confer is to consult with someone, often to exchange views or reach a decision. To canvass a question is to examine or debate it thoroughly. These activities often overlap: a committee may discuss a plan, confer with experts and deliberate before deciding.",
+     "test": "Talking or writing about a subject? *Discuss*. Weighing a question carefully before deciding? *Deliberate*. Consulting with someone? *Confer*. Examining a question thoroughly? *Canvass*. Several can describe the same conversation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discuss",
+       "met": false
+      },
+      {
+       "word": "deliberate",
+       "met": true
+      },
+      {
+       "word": "confer",
+       "met": false
+      },
+      {
+       "word": "canvass",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Talking or writing about a subject?",
+        "answer": "Discuss"
+       },
+       {
+        "question": "Weighing a question carefully before deciding?",
+        "answer": "Deliberate"
+       },
+       {
+        "question": "Consulting with someone?",
+        "answer": "Confer"
+       },
+       {
+        "question": "Examining a question thoroughly?",
+        "answer": "Canvass"
+       }
+      ],
+      "rest": "Several can describe the same conversation."
+     }
+    }
+   ],
    "number": 17,
    "previous": "072f7fa9",
    "next": "5373695f",
@@ -715,7 +1323,39 @@
     }
    ],
    "explanation": "To disabuse someone of a mistaken belief is to help them see that it is false. Bierce’s neighbor accepted the old belief because he thought it would benefit him. Now you offer him another mistake. What makes it “better”? Perhaps believing it will benefit him even more.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/r/disabuse+set-straight",
+     "gloss": "a formal word for freeing someone from a mistaken belief, or an everyday expression for correcting a person or the record",
+     "parting": "To disabuse someone and to set someone straight both mean to correct a mistaken understanding. Disabuse is more formal, and when you state the mistaken belief, you introduce it with “of.” Set someone straight is the everyday expression, and about or on can introduce the subject of the correction. You can also set the facts, matters or the record straight. Either expression can be used in speech or writing.",
+     "test": "A formal word for correcting someone’s mistaken understanding? Disabuse. An everyday expression for correcting someone or the record itself? Set straight. With disabuse, of introduces the mistaken belief when you state it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disabuse",
+       "met": true
+      },
+      {
+       "word": "set straight",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for correcting someone’s mistaken understanding?",
+        "answer": "Disabuse"
+       },
+       {
+        "question": "An everyday expression for correcting someone or the record itself?",
+        "answer": "Set straight"
+       }
+      ],
+      "rest": "With disabuse, of introduces the mistaken belief when you state it."
+     }
+    }
+   ],
    "number": 19,
    "previous": "5373695f",
    "next": "58201b6a",
@@ -752,7 +1392,39 @@
     }
    ],
    "explanation": "To dissemble is to hide motives or feelings behind a false appearance. A clean shirt changes what can be seen without washing the character underneath it. The ordinary act of dressing supplies the whole moral image: looking respectable need not mean becoming respectable.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/fudge+dissimulate+dissemble",
+     "gloss": "blurring an issue or manipulating figures, or putting on a false front",
+     "parting": "Fudge and dissemble can both describe misleading behavior, though they emphasize different aspects of it. To fudge an answer is to leave it vague or evade the issue; to fudge figures is to manipulate them. To dissemble is to hide real feelings, beliefs or intentions behind a false appearance, in speech or behavior. Someone may do both at once, and neither word rules out an outright lie.",
+     "test": "Blurring an issue or manipulating figures? Fudge. Hiding real feelings or intentions by giving a false impression? Dissemble. One evasive answer may do both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fudge",
+       "met": false
+      },
+      {
+       "word": "dissemble",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Blurring an issue or manipulating figures?",
+        "answer": "Fudge"
+       },
+       {
+        "question": "Hiding real feelings or intentions by giving a false impression?",
+        "answer": "Dissemble"
+       }
+      ],
+      "rest": "One evasive answer may do both."
+     }
+    }
+   ],
    "number": 20,
    "previous": "9adb3c2a",
    "next": "08bb780a",
@@ -826,7 +1498,39 @@
     }
    ],
    "explanation": "Enterprise is the initiative and resourcefulness to make use of an opportunity. Bierce’s offender has plenty of it, but too little judgment. The language initially resembles praise for a successful opportunity-seeker. “An unfortunate attachment” sounds like an ill-chosen love affair, but attachment also names seizure or custody by legal process. The romantic phrase turns the adventurer’s opportunity into his capture.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ambition/k/initiative+enterprise",
+     "gloss": "starting without prompting and taking things on resourcefully",
+     "parting": "As personal qualities, initiative and enterprise both suggest a readiness to act rather than wait. Initiative emphasizes starting or acting without instructions. Enterprise emphasizes readiness and resourcefulness in attempting something, often something new or demanding. Taking initiative can be a small first move; showing enterprise may also involve finding an opportunity and making something of it. The same action can show both.",
+     "test": "Acting without waiting to be told? *Initiative*. Showing resourcefulness in taking on a venture? *Enterprise*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "initiative",
+       "met": false
+      },
+      {
+       "word": "enterprise",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting without waiting to be told?",
+        "answer": "Initiative"
+       },
+       {
+        "question": "Showing resourcefulness in taking on a venture?",
+        "answer": "Enterprise"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "08bb780a",
    "next": "aa375fdc",
@@ -863,7 +1567,55 @@
     }
    ],
    "explanation": "To bestow something is to give it to someone, as you might give a gift or grant a favor. Bierce suggests that people will lose interest in you if you have no favors to give and no money. Then he adds one more way to lose friends. Tell people the truth, even when they would prefer to hear something else. He calls the honest person “addicted,” as if telling the truth were a bad habit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "giving-and-taking/k/give+grant+bestow",
+     "gloss": "giving in the everyday sense, allowing a request or giving a right, giving formally, or furnishing lasting funds or a quality",
+     "parting": "Give, grant, bestow and endow describe ways of providing something, from an ordinary gift to permission, an honor or lasting support. Give is the everyday verb for letting someone have something. Grant often means allowing what is requested or providing something within one’s power, such as leave, an interview or a right. Bestow is more formal and can lend a ceremonial air to an honor or favor, though with a smile or glance it may sound playful. Endow can mean setting up lasting financial support, as with a fund for a college or prize. Endowed with describes possessing a quality or capacity, often presented as a gift or natural aptitude.",
+     "test": "The everyday word for letting someone have something? Give. Emphasizing the giver’s authority to approve a request? Grant. Presenting an honor, gift or favor with a formal tone? Bestow. Providing lasting funds, or furnishing a person or thing with a quality? Endow. The same honor may be given, granted or bestowed; grant often emphasizes allowing a request.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "give",
+       "met": false
+      },
+      {
+       "word": "grant",
+       "met": false
+      },
+      {
+       "word": "bestow",
+       "met": true
+      },
+      {
+       "word": "endow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for letting someone have something?",
+        "answer": "Give"
+       },
+       {
+        "question": "Emphasizing the giver’s authority to approve a request?",
+        "answer": "Grant"
+       },
+       {
+        "question": "Presenting an honor, gift or favor with a formal tone?",
+        "answer": "Bestow"
+       },
+       {
+        "question": "Providing lasting funds, or furnishing a person or thing with a quality?",
+        "answer": "Endow"
+       }
+      ],
+      "rest": "The same honor may be given, granted or bestowed; grant often emphasizes allowing a request."
+     }
+    }
+   ],
    "number": 23,
    "previous": "f7889f02",
    "next": "9731e936",
@@ -900,7 +1652,59 @@
     }
    ],
    "explanation": "Occult means hidden from ordinary perception or understanding. It gives mock scientific dignity to the claim that a quill transmits the bird’s mind to the page. As the goose gains intellectual powers, the writer becomes a merely mechanical operator. A goose can mean a foolish person, so “very great geese” restores the insult concealed in the whole explanation: literary greatness may be only a greater degree of foolishness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/latent+dormant+hidden",
+     "gloss": "present but not yet showing, inactive, out of sight or beyond ordinary observation",
+     "parting": "Latent, dormant, hidden and occult can all describe an infection, though an infection can escape notice while it is active. A talent, too, can be either latent or dormant. Each word suggests a different picture: something has not yet developed, is inactive for a time, is simply out of sight or lies beyond ordinary observation. Latent describes something present but not yet developed or shown, waiting to be brought out: latent talent, a latent infection. Dormant describes something inactive for a time, as if asleep, with the possibility of becoming active: a dormant volcano. Hidden is the plain word for anything out of sight, whether by chance or on purpose. In the hidden sense, occult describes something real that escapes ordinary observation: occult bleeding is detectable only by testing. Readers generally take occult to mean supernatural unless the context makes the hidden sense clear.",
+     "test": "Not yet developed or brought out? *Latent*. Could a talent be there but inactive, waiting to be brought out? *Latent* or *dormant*. Is a volcano quiet for now but capable of erupting again? *Dormant*. Simply out of sight? *Hidden*. Beyond ordinary observation, like bleeding that only a test can detect? *Occult*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "latent",
+       "met": false
+      },
+      {
+       "word": "dormant",
+       "met": false
+      },
+      {
+       "word": "hidden",
+       "met": false
+      },
+      {
+       "word": "occult",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not yet developed or brought out?",
+        "answer": "Latent"
+       },
+       {
+        "question": "Could a talent be there but inactive, waiting to be brought out?",
+        "answer": "Latent or dormant"
+       },
+       {
+        "question": "Is a volcano quiet for now but capable of erupting again?",
+        "answer": "Dormant"
+       },
+       {
+        "question": "Simply out of sight?",
+        "answer": "Hidden"
+       },
+       {
+        "question": "Beyond ordinary observation, like bleeding that only a test can detect?",
+        "answer": "Occult"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 24,
    "previous": "aa375fdc",
    "next": "5f7abedf",
@@ -937,7 +1741,47 @@
     }
    ],
    "explanation": "To expound is to set something out in detail, usually with the seriousness of explaining an idea. Bierce’s opening echoes the Book of Job’s description of the grave, where “the wicked cease from troubling,” and shrinks that trouble to other people’s talk about themselves. Expound, applied to one’s own personal affairs, lends private talk an air of importance. In this heaven the good are simply those willing to listen, and heavenly peace becomes an uninterrupted chance to hold the floor.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/elucidate+expound+explicate",
+     "gloss": "clarifying, setting out in detail or analyzing closely",
+     "parting": "Elucidate, expound and explicate are formal words for explaining, and all three can describe what someone does when explaining the same text. Elucidate emphasizes making something obscure clearer. Expound emphasizes presenting and explaining an idea, theory or text in detail. Explicate emphasizes analyzing meaning closely, especially in a text. These are different emphases, not separate stages; an explanation can do all three, in speech or writing.",
+     "test": "Is the main aim to make something obscure clearer? Elucidate. Is the emphasis on setting out a theory systematically for an audience? Expound. Closely analyzing meaning? Explicate. The same explanation may do all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elucidate",
+       "met": false
+      },
+      {
+       "word": "expound",
+       "met": true
+      },
+      {
+       "word": "explicate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main aim to make something obscure clearer?",
+        "answer": "Elucidate"
+       },
+       {
+        "question": "Is the emphasis on setting out a theory systematically for an audience?",
+        "answer": "Expound"
+       },
+       {
+        "question": "Closely analyzing meaning?",
+        "answer": "Explicate"
+       }
+      ],
+      "rest": "The same explanation may do all three."
+     }
+    }
+   ],
    "number": 25,
    "previous": "9731e936",
    "next": "fca97049",
@@ -974,7 +1818,39 @@
     }
    ],
    "explanation": "Espousing means adopting or actively supporting a cause or belief. Bierce makes that support depend on a promise of personal advantage. Impartiality then appears only when neither side offers enough temptation. The definition keeps the outward behavior of fair judgment while replacing its usual motive with a failed search for profit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/r/espouse+adopt",
+     "gloss": "taking up or supporting a belief or cause (more formal), or taking up an idea or method or legally taking a child into one’s family",
+     "parting": "Espouse and adopt overlap when someone takes up a cause or belief. Espouse is more formal and emphasizes taking up or supporting a belief, cause or way of life. Adopt has a wider range: it can also cover a policy, method, habit, name or child. When either word is used for a cause or belief, the word alone does not say how openly someone supports it, how sincere that support is or how long it will last.",
+     "test": "A formal word for taking up or supporting a cause or belief? Espouse. Taking up a method or habit, or taking a child into a family? Adopt. For a cause or belief, either works, with espouse the more formal choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "espouse",
+       "met": true
+      },
+      {
+       "word": "adopt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for taking up or supporting a cause or belief?",
+        "answer": "Espouse"
+       },
+       {
+        "question": "Taking up a method or habit, or taking a child into a family?",
+        "answer": "Adopt"
+       }
+      ],
+      "rest": "For a cause or belief, either works, with espouse the more formal choice."
+     }
+    }
+   ],
    "number": 26,
    "previous": "5f7abedf",
    "next": "de94f236",
@@ -1011,7 +1887,47 @@
     }
    ],
    "explanation": "Improvident describes a failure to make sensible provision for the future. Bierce’s noun, improvidence, initially seems to involve provision after all. The dates expose the mistake: today’s needs consume tomorrow’s income. The neat balance of the sentence gives an orderly appearance to a habit that steadily empties the future.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/injudicious+imprudent+ill-advised",
+     "gloss": "poor judgment, too little caution and failure to provide for future needs",
+     "parting": "Injudicious, imprudent and improvident all criticize unwise decisions or behavior, though each points to a different failing. Injudicious is a broad criticism of poor judgment and can describe an action, a remark or a plan. Imprudent stresses too little caution about risks or consequences. Improvident emphasizes failing to provide for future needs, often by using resources carelessly now. Spending the money needed for next month’s rent is one mistake that all three words can describe: improvident highlights the neglected future need, imprudent the risk and injudicious the poor judgment.",
+     "test": "Poor judgment? Injudicious. Too little caution about risks or consequences? Imprudent. Failing to provide for future needs? Improvident. More than one may describe the same decision.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "injudicious",
+       "met": false
+      },
+      {
+       "word": "imprudent",
+       "met": false
+      },
+      {
+       "word": "improvident",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Poor judgment?",
+        "answer": "Injudicious"
+       },
+       {
+        "question": "Too little caution about risks or consequences?",
+        "answer": "Imprudent"
+       },
+       {
+        "question": "Failing to provide for future needs?",
+        "answer": "Improvident"
+       }
+      ],
+      "rest": "More than one may describe the same decision."
+     }
+    }
+   ],
    "number": 27,
    "previous": "fca97049",
    "next": "be5e51ef",
@@ -1048,7 +1964,39 @@
     }
    ],
    "explanation": "Zeal is energetic devotion to a purpose. An interregnum is the time between rulers, when all that remains of the last ruler on the throne is a warm spot. Bierce calls the rivals “worthy persons,” as though they were eager to do their country a service. Each wants to warm the cushion by sitting on it himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/zeal+fervor+ardor",
+     "gloss": "energetic devotion and passionate intensity",
+     "parting": "Zeal and fervor both express intense passion or devotion, and religious zeal and religious fervor are both common. Zeal stresses energetic devotion to a pursuit: reforming zeal, missionary zeal, the zeal of the newly converted. Fervor stresses the heat of the feeling itself, in one heart or a whole crowd, and it can spread: religious fervor, patriotic fervor. One cause can call up both: the fervor of a rally, then the zeal of the volunteers knocking on doors the next morning.",
+     "test": "Energetic devotion to a cause or pursuit? *Zeal*. The heat of passionate feeling? *Fervor*. A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "zeal",
+       "met": true
+      },
+      {
+       "word": "fervor",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Energetic devotion to a cause or pursuit?",
+        "answer": "Zeal"
+       },
+       {
+        "question": "The heat of passionate feeling?",
+        "answer": "Fervor"
+       }
+      ],
+      "rest": "A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor."
+     }
+    }
+   ],
    "number": 28,
    "previous": "de94f236",
    "next": "e19ee1a6",
@@ -1085,7 +2033,47 @@
     }
    ],
    "explanation": "Unduly means more than is justified. Bierce claims that anything worth keeping is impossible to lose. If you can lose it, he says, it was never worth keeping. Either way, he leaves the jealous person nothing worth worrying about.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/unduly+overly+excessively",
+     "gloss": "more than is warranted, too much, and too much with more emphasis or to an extreme degree",
+     "parting": "Unduly, overly and excessively can all say that something goes too far, and the same treatment can be called unduly, overly or excessively harsh. Overly is the everyday word for too much: overly cautious. Excessively often sounds more emphatic, and when describing something it can simply mean extremely: excessively rank vegetation. Unduly means more than the situation warrants: unduly harsh, unduly optimistic. After “not,” overly can express understatement: not overly comfortable can mean not very comfortable.",
+     "test": "More than the situation justifies? *Unduly*. Too much, said plainly? *Overly*. Too much, said with more emphasis? *Excessively*. Someone can be unduly, overly or excessively cautious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unduly",
+       "met": true
+      },
+      {
+       "word": "overly",
+       "met": false
+      },
+      {
+       "word": "excessively",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "More than the situation justifies?",
+        "answer": "Unduly"
+       },
+       {
+        "question": "Too much, said plainly?",
+        "answer": "Overly"
+       },
+       {
+        "question": "Too much, said with more emphasis?",
+        "answer": "Excessively"
+       }
+      ],
+      "rest": "Someone can be unduly, overly or excessively cautious."
+     }
+    }
+   ],
    "number": 29,
    "previous": "be5e51ef",
    "next": "8c1215e1",
@@ -1122,7 +2110,47 @@
     }
    ],
    "explanation": "A convulsion is a violent, involuntary movement of the body. Bierce describes laughter through its physical symptoms, making delight resemble a medical disorder. Calling it incurable sustains that clinical voice while treating a welcome human response as an affliction. The joke comes from the sober accuracy of the details as much as their misplaced tone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/convulsion+seizure+spasm",
+     "gloss": "violent involuntary shaking, a sudden burst of abnormal electrical activity in the brain or a sudden involuntary muscle contraction",
+     "parting": "Convulsion, seizure and spasm all describe involuntary events in the body, and a seizure can include convulsions. A convulsion is sudden, violent, uncontrolled movement of the body or a limb. A seizure is an episode of abnormal electrical activity in the brain; it may show up as shaking, altered awareness or other symptoms. A spasm is a sudden involuntary contraction of a muscle or group of muscles. Spasm can also mean a brief burst of activity or feeling: a spasm of coughing or fear.",
+     "test": "Violent, uncontrolled shaking of the body or a limb? *Convulsion*. A sudden burst of abnormal electrical activity in the brain, with or without shaking? *Seizure*. A sudden involuntary muscle contraction, or a brief burst of activity or feeling? *Spasm*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "convulsion",
+       "met": true
+      },
+      {
+       "word": "seizure",
+       "met": false
+      },
+      {
+       "word": "spasm",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Violent, uncontrolled shaking of the body or a limb?",
+        "answer": "Convulsion"
+       },
+       {
+        "question": "A sudden burst of abnormal electrical activity in the brain, with or without shaking?",
+        "answer": "Seizure"
+       },
+       {
+        "question": "A sudden involuntary muscle contraction, or a brief burst of activity or feeling?",
+        "answer": "Spasm"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "e19ee1a6",
    "next": "f8a7fe3a",
@@ -1159,7 +2187,51 @@
     }
    ],
    "explanation": "Servility, the quality of being servile, shows in the readers’ excessive willingness to submit to authority. A lexicographer is simply someone who compiles a dictionary; Bierce, writing one himself, makes him a pestilent fellow and then locates the fault partly in readers, who treat his record of language as a law governing it. “As one having authority” borrows the Gospel’s description of how Jesus taught, which raises the dictionary-maker’s standing further still. The distinction between a chronicle and a statute makes Bierce’s argument precise: recording what happens does not establish what must happen.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/subservient+servile+submissive",
+     "gloss": "putting your judgment or purpose second to someone else’s, too eager to serve or please, and ready to yield",
+     "parting": "Said of a person’s manner, subservient and servile usually criticize excessive obedience or eagerness to please; submissive describes a readiness to yield without necessarily making that criticism. Subservient can emphasize putting one’s judgment or interests below another’s, and can describe an institution serving someone else’s purposes. Servile often makes the obedience sound degrading or fawning. Either word can describe the same fawning manner, however.",
+     "test": "Does the speaker criticize excessive obedience? Subservient or servile. Is someone’s judgment being treated as less important than another person’s? Subservient. Does the speaker emphasize a fawning eagerness to please? Servile. Simply emphasizing a readiness to yield? Submissive. Submissive can describe yielding without criticism, while subservient and servile usually suggest excessive obedience and often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "subservient",
+       "met": false
+      },
+      {
+       "word": "servile",
+       "met": true
+      },
+      {
+       "word": "submissive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the speaker criticize excessive obedience?",
+        "answer": "Subservient or servile"
+       },
+       {
+        "question": "Is someone’s judgment being treated as less important than another person’s?",
+        "answer": "Subservient"
+       },
+       {
+        "question": "Does the speaker emphasize a fawning eagerness to please?",
+        "answer": "Servile"
+       },
+       {
+        "question": "Simply emphasizing a readiness to yield?",
+        "answer": "Submissive"
+       }
+      ],
+      "rest": "Submissive can describe yielding without criticism, while subservient and servile usually suggest excessive obedience and often overlap."
+     }
+    }
+   ],
    "number": 31,
    "previous": "8c1215e1",
    "next": "546f834f",
@@ -1205,7 +2277,94 @@
     }
    ],
    "explanation": "A syllogism draws a conclusion from two premises. A premise is a statement the argument takes as true. Bierce’s major premise assumes that sixty workers can always do a job sixty times as fast as one. But a posthole is a narrow hole for a single post. Where would all sixty men stand to dig it at once? The arithmetic is right even though the premise is wrong. Bierce calls this a “double certainty” after warning us from the start that his logic follows the rules of human “misunderstanding.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/syllogism+deduction+dialectic",
+     "gloss": "reasoning in a fixed form, reasoning from premises to what must follow or the conclusion drawn, and testing views through questions and objections",
+     "parting": "Syllogism, deduction and dialectic all name ways of reasoning, from a strict two-premise pattern to a back-and-forth exchange of views. A syllogism is a deductive argument in a fixed form with two premises and a conclusion. Deduction is broader than syllogism. It can name reasoning in which the conclusion is intended to follow necessarily from the premises, or it can refer to the conclusion reached by that reasoning. Dialectic seeks understanding through questions, objections and opposed arguments. One can appear inside another, since a dialectical exchange can contain deductions and syllogisms. Calling an argument a syllogism does not guarantee that the reasoning is valid.",
+     "test": "What is the specific name for a deduction with two premises linked in a set form? Syllogism. Reasoning whose conclusion is meant to follow necessarily? Deduction. Examining views through questions and opposed arguments? Dialectic. A dialectical exchange can use deductions and syllogisms.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "syllogism",
+       "met": true
+      },
+      {
+       "word": "deduction",
+       "met": false
+      },
+      {
+       "word": "dialectic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What is the specific name for a deduction with two premises linked in a set form?",
+        "answer": "Syllogism"
+       },
+       {
+        "question": "Reasoning whose conclusion is meant to follow necessarily?",
+        "answer": "Deduction"
+       },
+       {
+        "question": "Examining views through questions and opposed arguments?",
+        "answer": "Dialectic"
+       }
+      ],
+      "rest": "A dialectical exchange can use deductions and syllogisms."
+     }
+    },
+    {
+     "id": "arguments-parts/k/premise+assumption+presupposition",
+     "gloss": "a statement people reason from, something accepted without proof, something taken for granted beforehand, or an idea taken as true because it is likely",
+     "parting": "Premise, assumption, presupposition and presumption can all describe a starting point for reasoning. A premise is a statement someone reasons from; it may be spelled out or left implicit. An assumption is something accepted as true without proof for the purpose at hand. A presupposition is something taken for granted beforehand, often in the background of a claim or question. A presumption is a kind of assumption, especially a judgment people start with and accept unless they have reason to think otherwise. A single belief can fit several of these words; they mark its role in the argument, not four separate kinds of belief.",
+     "test": "A statement used to reach a conclusion? Premise. Something accepted as true without proof? Assumption or presumption. Which word emphasizes what a question already takes for granted? Presupposition. An initial judgment for or against something, accepted until there is reason to think otherwise? Presumption. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premise",
+       "met": true
+      },
+      {
+       "word": "assumption",
+       "met": false
+      },
+      {
+       "word": "presupposition",
+       "met": false
+      },
+      {
+       "word": "presumption",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement used to reach a conclusion?",
+        "answer": "Premise"
+       },
+       {
+        "question": "Something accepted as true without proof?",
+        "answer": "Assumption or presumption"
+       },
+       {
+        "question": "Which word emphasizes what a question already takes for granted?",
+        "answer": "Presupposition"
+       },
+       {
+        "question": "An initial judgment for or against something, accepted until there is reason to think otherwise?",
+        "answer": "Presumption"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 32,
    "previous": "f8a7fe3a",
    "next": "d4049ca9",
@@ -1242,7 +2401,47 @@
     }
    ],
    "explanation": "Loquacity is talkativeness, the quality of being loquacious. The supposed symptom appears only when the observer wants a turn. A judgment of somebody else’s speech becomes an admission of one’s own impatience to speak. Calling the talker a sufferer disguises who is actually inconvenienced.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/garrulous+voluble+loquacious",
+     "gloss": "excessive talk, a ready flow of words or a formal way to say someone talks a lot",
+     "parting": "Garrulous, voluble and loquacious describe how much someone talks or how readily the words flow. Garrulous usually criticizes excessive talk, especially about minor matters, though the speaker may be described affectionately. Voluble emphasizes words flowing readily and fluently, often rapidly, though the thoughts need not be coherent. Loquacious is a formal word for talkative. The three can overlap: a ready flow of words may also seem excessive or trivial.",
+     "test": "Excessive talk, especially about minor matters? Garrulous. A ready, fluent flow of words? Voluble. Talkative in more formal wording? Loquacious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "garrulous",
+       "met": false
+      },
+      {
+       "word": "voluble",
+       "met": false
+      },
+      {
+       "word": "loquacious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excessive talk, especially about minor matters?",
+        "answer": "Garrulous"
+       },
+       {
+        "question": "A ready, fluent flow of words?",
+        "answer": "Voluble"
+       },
+       {
+        "question": "Talkative in more formal wording?",
+        "answer": "Loquacious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "546f834f",
    "next": "46cb9398",
@@ -1279,7 +2478,39 @@
     }
    ],
    "explanation": "Discreet describes restraint about what one says or reveals. Bierce’s lexicographer, or dictionary writer, hints that other professions profit from superstition, then prudently withholds their names. The silence does the accusing. Calling the making of money a “high purpose” gives the mock definition a second ironic turn.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/c/discreet+discrete",
+     "gloss": "tactful or unobtrusive, or separate",
+     "parting": "Discreet and discrete sound the same and grew from one Latin word for separating. In writing, their spellings distinguish them. Discreet, ending in -eet, means careful not to draw attention or give away what should be kept quiet: discreet staff, a discreet inquiry, a discreet cough. Discrete, ending in -ete, means separate and distinct, in parts that can be told apart: discrete stages, discrete units.",
+     "test": "Careful about what is revealed or noticed? Discreet. Individually separate? Discrete. A discreet inquiry is cautious; a discrete inquiry is a separate one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discreet",
+       "met": true
+      },
+      {
+       "word": "discrete",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful about what is revealed or noticed?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Individually separate?",
+        "answer": "Discrete"
+       }
+      ],
+      "rest": "A discreet inquiry is cautious; a discrete inquiry is a separate one."
+     }
+    }
+   ],
    "number": 34,
    "previous": "d4049ca9",
    "next": "3709a889",
@@ -1316,7 +2547,55 @@
     }
    ],
    "explanation": "A misdemeanor is a less serious crime than a felony. Bierce preserves that difference in degree but treats seriousness as social rank. A minor offender has not earned entry to the best criminal company. Words of status and dignity make crime resemble an exclusive society whose members look down on modest achievements.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/felony+misdemeanor+offense+infraction",
+     "gloss": "a serious crime, a lesser crime, any breach of law and a violation that is often minor",
+     "parting": "Offense can name any breach of law, while felony, misdemeanor and, in some places, infraction distinguish offenses by how seriously the law treats them. Offense is the general word for any breach of the law, and covers the other three. A felony is a serious crime, such as burglary, arson or murder. In federal law and most states, it is a crime punishable by more than a year in prison. A misdemeanor is a lesser crime, usually punishable by a fine or up to a year in a local jail, and outside court the word can be used half-jokingly for a small wrong: youthful misdemeanors. In many American jurisdictions, an infraction is the lowest grade of offense, such as a minor traffic violation, often punished by a fine alone. More generally, infraction means a breach of a rule or law, not necessarily a minor one.",
+     "test": "A serious crime in American law, such as burglary or arson? *Felony*. A lesser crime with lighter penalties? *Misdemeanor*. Any breach of the law? *Offense* or *infraction*. The violation behind a speeding ticket, in states that grade it as the lowest offense? *Infraction*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "felony",
+       "met": false
+      },
+      {
+       "word": "misdemeanor",
+       "met": true
+      },
+      {
+       "word": "offense",
+       "met": false
+      },
+      {
+       "word": "infraction",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A serious crime in American law, such as burglary or arson?",
+        "answer": "Felony"
+       },
+       {
+        "question": "A lesser crime with lighter penalties?",
+        "answer": "Misdemeanor"
+       },
+       {
+        "question": "Any breach of the law?",
+        "answer": "Offense or infraction"
+       },
+       {
+        "question": "The violation behind a speeding ticket, in states that grade it as the lowest offense?",
+        "answer": "Infraction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "46cb9398",
    "next": "943a0d3d",
@@ -1353,7 +2632,47 @@
     }
    ],
    "explanation": "Nepotism means using one’s power or influence to give jobs or other advantages to relatives, friends or associates because of those ties. The grandmother makes the family connection unmistakable, while the closing justification presents the choice as service to the party. No argument connects the two. The official-sounding purpose merely covers the personal preference already visible in the appointment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politics-and-governance/k/favoritism+nepotism+cronyism",
+     "gloss": "unfair preference: for anyone, for family or for friends",
+     "parting": "All three describe unfair preference: favoritism is the broad word, while nepotism and cronyism single out family or friendship. Favoritism means giving one person or group better treatment than others without a fair reason, whether at home, in a classroom or at work. Nepotism chiefly means giving relatives an unfair advantage, especially in hiring. The word comes from the Italian for nephew. People sometimes extend the term to friends, though the usual connection is family. Cronyism means giving friends and allies an unfair advantage when awarding posts or contracts, and the word expresses disapproval.",
+     "test": "Unfair preference for one person or group over others? *Favoritism*. Which word usually points to family ties in an unfair appointment? *Nepotism*. Which word singles out friendship as the reason for an unfair appointment? *Cronyism*. The last two are forms of favoritism.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "favoritism",
+       "met": false
+      },
+      {
+       "word": "nepotism",
+       "met": true
+      },
+      {
+       "word": "cronyism",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unfair preference for one person or group over others?",
+        "answer": "Favoritism"
+       },
+       {
+        "question": "Which word usually points to family ties in an unfair appointment?",
+        "answer": "Nepotism"
+       },
+       {
+        "question": "Which word singles out friendship as the reason for an unfair appointment?",
+        "answer": "Cronyism"
+       }
+      ],
+      "rest": "The last two are forms of favoritism."
+     }
+    }
+   ],
    "number": 36,
    "previous": "3709a889",
    "next": "ef5d232e",
@@ -1390,7 +2709,55 @@
     }
    ],
    "explanation": "To conjecture is to form an opinion without sufficient proof. Bierce’s astronomers use new conjectures to remove old guesses, making progress sound like one uncertainty displacing another. The small word “away” gives speculation an oddly practical power: the earlier account disappears even though the replacement has not earned greater certainty.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/theory+hypothesis+conjecture",
+     "gloss": "explanatory ideas, proposed explanations or starting assumptions, claims based on incomplete evidence or broad statements drawn from particular cases",
+     "parting": "Theory, hypothesis, conjecture and generalization all name claims or ideas, though each points to a different role. A theory is an explanation or system of explanatory ideas; in everyday speech it can also be a hunch. A hypothesis is an explanation put forward for testing, or an assumption taken as a starting point for reasoning. A conjecture is an opinion or claim not backed by enough evidence or proof. A generalization draws a broad statement or principle from particular cases. The same claim about why plants grow may be a theory that offers an explanation, a hypothesis under investigation, a conjecture lacking support and a generalization drawn from particular plants. They mark different roles, not fixed stages of certainty.",
+     "test": "A system of ideas that explains how something works? Theory. A proposed explanation or assumption being considered or tested? Hypothesis. Is the point that the claim still lacks enough evidence or proof? Conjecture. Drawing a broad statement from particular cases? Generalization. More than one label may fit; they are not fixed stages of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "hypothesis",
+       "met": false
+      },
+      {
+       "word": "conjecture",
+       "met": true
+      },
+      {
+       "word": "generalization",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A system of ideas that explains how something works?",
+        "answer": "Theory"
+       },
+       {
+        "question": "A proposed explanation or assumption being considered or tested?",
+        "answer": "Hypothesis"
+       },
+       {
+        "question": "Is the point that the claim still lacks enough evidence or proof?",
+        "answer": "Conjecture"
+       },
+       {
+        "question": "Drawing a broad statement from particular cases?",
+        "answer": "Generalization"
+       }
+      ],
+      "rest": "More than one label may fit; they are not fixed stages of certainty."
+     }
+    }
+   ],
    "number": 37,
    "previous": "943a0d3d",
    "next": "c3a6062d",
@@ -1427,7 +2794,55 @@
     }
    ],
    "explanation": "A dupe is someone who has been deceived. Bierce allows the palm-reader one accurate judgment: in his joke, a customer who offers a hand has already shown a readiness to believe. The final sentence then relocates the deception. It lies less in failing to read character than in withholding the one reading Bierce says every hand spells out. The absurdly precise 947th method, credited to an invented authority, files palmistry among hundreds of ways to obtain money by deception.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/dupe+patsy+mark+sucker",
+     "gloss": "someone deceived, someone set up for blame or easily used, someone easily fooled or targeted by a cheat, or a gullible person",
+     "parting": "A dupe, a patsy, a mark and a sucker may all be victims, or intended victims, of a trick, though each word takes a different view of them. Dupe is the standard word for someone who has been tricked, often into serving the deceiver’s purposes: the dupes of a cleverer man. Patsy is a casual word with a crime-story ring for someone set up to take the blame or simply easy to use. A mark is someone easy to fool or exploit, especially someone a con artist picks out to cheat: an easy mark. Sucker is a casual, often scornful word for anyone easily fooled, used by the cheat, by onlookers or by the victim afterward.",
+     "test": "Deceived, often into serving someone’s plan? *Dupe*. Set up to take the blame for others? *Patsy*. The one a con artist picks out? *Mark*. Someone easy to fool or take advantage of? *Patsy*, *mark* or *sucker*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dupe",
+       "met": true
+      },
+      {
+       "word": "patsy",
+       "met": false
+      },
+      {
+       "word": "mark",
+       "met": false
+      },
+      {
+       "word": "sucker",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deceived, often into serving someone’s plan?",
+        "answer": "Dupe"
+       },
+       {
+        "question": "Set up to take the blame for others?",
+        "answer": "Patsy"
+       },
+       {
+        "question": "The one a con artist picks out?",
+        "answer": "Mark"
+       },
+       {
+        "question": "Someone easy to fool or take advantage of?",
+        "answer": "Patsy, mark or sucker"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 38,
    "previous": "ef5d232e",
    "next": "6341edd3",
@@ -1464,7 +2879,47 @@
     }
    ],
    "explanation": "Discreditable means likely to bring someone shame or harm their reputation. Bierce perversely attaches the shame to being first, while arriving afterward becomes honorable. Priority and subsequence simply mean coming before and after; their formal sound helps conceal the reversal. The plagiarist’s defense turns copying into coincidence and assigns the embarrassment to the original writer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/k/discreditable+disreputable+disgraceful",
+     "gloss": "reflecting badly on someone, having a bad name or looking shabby, and being shameful",
+     "parting": "Discreditable, disreputable and disgraceful can all express disapproval, though they focus on different things. Discreditable points to what harms someone’s good name or reflects badly on them: discreditable conduct. Disreputable describes someone or something with a bad reputation or an unrespectable appearance: a disreputable bar, a disreputable old hat. Disgraceful condemns something as shameful or shockingly bad: disgraceful behavior. Discreditable often sounds more restrained than disgraceful, but these are not fixed levels of severity, and the same conduct can be called any of the three.",
+     "test": "Reflecting badly on someone? *Discreditable*. Having a bad name or an unrespectable appearance? *Disreputable*. Condemned as shameful or shockingly bad? *Disgraceful*. The judgments can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discreditable",
+       "met": true
+      },
+      {
+       "word": "disreputable",
+       "met": false
+      },
+      {
+       "word": "disgraceful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Reflecting badly on someone?",
+        "answer": "Discreditable"
+       },
+       {
+        "question": "Having a bad name or an unrespectable appearance?",
+        "answer": "Disreputable"
+       },
+       {
+        "question": "Condemned as shameful or shockingly bad?",
+        "answer": "Disgraceful"
+       }
+      ],
+      "rest": "The judgments can overlap."
+     }
+    }
+   ],
    "number": 39,
    "previous": "c3a6062d",
    "next": "a8e5aba2",
@@ -1501,7 +2956,39 @@
     }
    ],
    "explanation": "Vicissitudes are changes of circumstance or fortune, often unwelcome ones. Applied to possession, the grand word suggests an object passing unpredictably into other hands. Bierce defines portability through the risk of losing what can easily be carried away. The solemn abstraction gives a small theft the dignity of a historical change.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/r/vicissitude+ups-and-downs",
+     "gloss": "a formal word for changes of fortune, often difficult ones, and an everyday phrase for a mix of good and bad experiences",
+     "parting": "Vicissitudes and ups and downs can describe the same changes of fortune in a life, career or market. Vicissitudes is formal and often draws attention to difficult turns; a single vicissitude is one change of circumstances. Ups and downs is the ordinary phrase for good and bad experiences, without implying that they balance equally.",
+     "test": "A formal word for changes of fortune, often difficult turns? *Vicissitude*. The everyday phrase for good and bad experiences taken together? *Ups and downs*. Both can describe the same experiences.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vicissitude",
+       "met": true
+      },
+      {
+       "word": "ups and downs",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for changes of fortune, often difficult turns?",
+        "answer": "Vicissitude"
+       },
+       {
+        "question": "The everyday phrase for good and bad experiences taken together?",
+        "answer": "Ups and downs"
+       }
+      ],
+      "rest": "Both can describe the same experiences."
+     }
+    }
+   ],
    "number": 40,
    "previous": "6341edd3",
    "next": "f9f23193",
@@ -1538,7 +3025,55 @@
     }
    ],
    "explanation": "Posterity means future generations. Bierce turns them into an appeals court that reverses the verdict of a popular author’s own time, and the appellant, the party who asks a higher court to reconsider, is the rival his contemporaries overlooked. The legal image shows how confidence in future justice can also express resentment of the audience one has now.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/progeny+offspring+issue",
+     "gloss": "a formal word for descendants, an everyday word for children or young animals, a legal word for descendants, and a word for future generations",
+     "parting": "All four words can refer to later generations. Progeny, offspring and issue can all name children or descendants, while posterity usually means future generations more broadly. Progeny is formal and applies to people, animals and plants, often collectively but sometimes to a single descendant. Offspring is an everyday biological term and can mean one child or several, of any age. Issue is formal and is especially common in inheritance law and genealogy. Posterity normally refers to people yet to come, though in older usage it can also mean a particular person’s descendants.",
+     "test": "A formal word for the descendants of people, animals or plants? *Progeny*. An animal’s young or, figuratively, an idea’s children? *Progeny* or *offspring*. Which legal term for descendants completes “died without …”? *Issue*. Future generations generally? *Posterity*. The first three often overlap.",
+     "overlap": "Progeny, offspring and issue can describe the same family relationship.",
+     "words": [
+      {
+       "word": "progeny",
+       "met": false
+      },
+      {
+       "word": "offspring",
+       "met": false
+      },
+      {
+       "word": "issue",
+       "met": false
+      },
+      {
+       "word": "posterity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for the descendants of people, animals or plants?",
+        "answer": "Progeny"
+       },
+       {
+        "question": "An animal’s young or, figuratively, an idea’s children?",
+        "answer": "Progeny or offspring"
+       },
+       {
+        "question": "Which legal term for descendants completes “died without …”?",
+        "answer": "Issue"
+       },
+       {
+        "question": "Future generations generally?",
+        "answer": "Posterity"
+       }
+      ],
+      "rest": "The first three often overlap."
+     }
+    }
+   ],
    "number": 41,
    "previous": "a8e5aba2",
    "next": "ec809b1c",
@@ -1575,7 +3110,39 @@
     }
    ],
    "explanation": "Vagrant describes something wandering without a settled place. Bierce makes the opinion resemble a person accused of vagrancy. “Without visible means of support” echoes the wording of old vagrancy laws; support then changes from a way to live to reasons for a belief. The compact definition turns that social accusation into a test of an opinion’s evidence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wealth-and-poverty/k/vagrant+homeless",
+     "gloss": "without a settled home: one word suggests wandering and often sounds disapproving, and the other states the fact plainly",
+     "parting": "Vagrant and homeless can describe the same person without a settled home, though vagrant suggests wandering and often sounds disapproving. Vagrant names someone who wanders with no settled home or work, and it can recall the disapproval of old laws under which being a vagrant was itself an offense. Homeless is the usual word today: it states the plain fact of having no settled home, whether or not the person moves about, and carries no judgment about them.",
+     "test": "Wandering without a settled home or work, often said with disapproval? *Vagrant*. Without a home, stated plainly? *Homeless*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vagrant",
+       "met": true
+      },
+      {
+       "word": "homeless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wandering without a settled home or work, often said with disapproval?",
+        "answer": "Vagrant"
+       },
+       {
+        "question": "Without a home, stated plainly?",
+        "answer": "Homeless"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "f9f23193",
    "next": "97a22f0e",
@@ -1612,7 +3179,47 @@
     }
    ],
    "explanation": "To recollect is to bring something back to memory. Bierce’s additions turn that recovery into invention. The final phrase goes further: the supposed memory was never knowledge in the first place. A confident act of remembering becomes a small piece of creative work.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/remember+recall+recollect",
+     "gloss": "keeping information in mind, bringing it back or not forgetting to do something; bringing something back to mind; and calling something back to mind, more formally",
+     "parting": "Remember, recall and recollect overlap in bringing the past to mind. Remember is the broad everyday word: it can mean keeping information as well as retrieving it, and “remember to” introduces something you must not forget to do. Recall and recollect commonly focus on bringing something back to mind; recollect is more formal. Either can describe a hard search or a memory that comes easily. The difference is not that recall is effortless and recollect takes work.",
+     "test": "Keeping information in mind, or not forgetting to do something? Remember. Bringing an event or detail back to mind? Remember, recall or recollect. Bringing something back to mind in a more formal tone? Recollect. The word alone does not tell us how much effort was needed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remember",
+       "met": false
+      },
+      {
+       "word": "recall",
+       "met": false
+      },
+      {
+       "word": "recollect",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keeping information in mind, or not forgetting to do something?",
+        "answer": "Remember"
+       },
+       {
+        "question": "Bringing an event or detail back to mind?",
+        "answer": "Remember, recall or recollect"
+       },
+       {
+        "question": "Bringing something back to mind in a more formal tone?",
+        "answer": "Recollect"
+       }
+      ],
+      "rest": "The word alone does not tell us how much effort was needed."
+     }
+    }
+   ],
    "number": 43,
    "previous": "ec809b1c",
    "next": "1c4c1600",
@@ -1649,7 +3256,39 @@
     }
    ],
    "explanation": "Reparation is an act of making amends for a wrong. Bierce uses satisfaction twice: the first is what is given to redress harm, the second the pleasure the wrongdoer took in causing it. His mock subtraction makes repair cost the offender something. The word names that repair, not merely regret or a request to be forgiven.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/reparation+compensation",
+     "gloss": "making amends for a wrong, or making up for a loss",
+     "parting": "Reparation and compensation both mean making up for harm or loss, though reparation centers on a wrong done and compensation on the loss itself. Reparation means making amends for a wrong, by paying or otherwise helping the person harmed. Compensation makes up for a loss or injury, commonly by a payment, whether or not anyone was at fault; it can also describe something that offsets a disadvantage without involving wrongdoing. The same payment can serve both purposes. Compensation emphasizes what the person who suffered the loss receives to make up for it, while reparation emphasizes making amends for the wrong done.",
+     "test": "Making amends for a wrong? *Reparation*. Making up for a loss or injury? *Compensation*. A payment for harm caused by wrongdoing can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reparation",
+       "met": true
+      },
+      {
+       "word": "compensation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making amends for a wrong?",
+        "answer": "Reparation"
+       },
+       {
+        "question": "Making up for a loss or injury?",
+        "answer": "Compensation"
+       }
+      ],
+      "rest": "A payment for harm caused by wrongdoing can be both."
+     }
+    }
+   ],
    "number": 44,
    "previous": "97a22f0e",
    "next": "bd8750fb",
@@ -1695,7 +3334,90 @@
     }
    ],
    "explanation": "Resolute describes firm purpose, often approvingly. Obstinate usually criticizes an unreasonable refusal to change. Bierce makes the difference depend entirely on whether we approve of the course being followed. The joke does not examine the person’s reasons; it exposes how readily our choice of adjective can substitute for that examination.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/resolute+purposeful+single-minded",
+     "gloss": "standing firm, acting with a clear aim or focusing on one goal",
+     "parting": "A campaign can be resolute, purposeful and single-minded at once, since all three can describe how someone pursues a goal, yet each highlights a different quality. Resolute stresses firmness: being determined and not easily turned aside. Purposeful emphasizes acting with a clear aim, often with determination, as in a purposeful stride or a purposeful life. Single-minded describes focusing on one goal rather than dividing attention among several. Single-minded can praise focus or criticize a narrow concern, and none of the three implies that the aim is good.",
+     "test": "Standing firm and not easily turned aside? *Resolute*. Showing a clear aim, as when someone strides straight toward a destination? *Purposeful*. Focusing on one goal rather than dividing attention? *Single-minded*. More than one can describe the same person or effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resolute",
+       "met": true
+      },
+      {
+       "word": "purposeful",
+       "met": false
+      },
+      {
+       "word": "single-minded",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Standing firm and not easily turned aside?",
+        "answer": "Resolute"
+       },
+       {
+        "question": "Showing a clear aim, as when someone strides straight toward a destination?",
+        "answer": "Purposeful"
+       },
+       {
+        "question": "Focusing on one goal rather than dividing attention?",
+        "answer": "Single-minded"
+       }
+      ],
+      "rest": "More than one can describe the same person or effort."
+     }
+    },
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 45,
    "previous": "1c4c1600",
    "next": "0a13fd4d",
@@ -1732,7 +3454,39 @@
     }
    ],
    "explanation": "Astrology interprets human affairs through the positions of stars and planets. Bierce places it among the means by which people explain their actions without accepting responsibility for them. The burden can be detached, shifted and unloaded, as though blame were luggage. The distant star becomes one more convenient shoulder on which to put it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/c/astronomy+astrology",
+     "gloss": "studying space scientifically and reading the sky for signs of people’s character or fate",
+     "parting": "Astronomy and astrology both look to the stars and planets, but astronomy studies them as a science and astrology reads them for meaning in people’s lives. Astronomy is the scientific study of stars, planets and space. Astrology is the practice of reading people’s character or future in the positions of the sun, moon and planets.",
+     "test": "Studying stars, planets and space scientifically? *Astronomy*. Interpreting the positions of the sun, moon and planets as signs about human character or events? *Astrology*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "astronomy",
+       "met": false
+      },
+      {
+       "word": "astrology",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Studying stars, planets and space scientifically?",
+        "answer": "Astronomy"
+       },
+       {
+        "question": "Interpreting the positions of the sun, moon and planets as signs about human character or events?",
+        "answer": "Astrology"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 46,
    "previous": "bd8750fb",
    "next": "3ee76784",
@@ -1806,7 +3560,47 @@
     }
    ],
    "explanation": "A sycophant flatters or submits to someone powerful to gain an advantage. Sycophantic describes that behavior. Bierce’s flatterer crawls on his belly to avoid the humiliation of being kicked. He has already humiliated himself by crawling. With “He is sometimes an editor,” Bierce suggests that even someone who decides what gets published may be afraid to displease the powerful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/fawning+sycophantic+toadying",
+     "gloss": "exaggerated admiration, excessive deference to someone influential, or an informal and scornful word for seeking someone powerful’s favor through flattery or service",
+     "parting": "Fawning, sycophantic and toadying all criticize overdone praise or deference, though fawning centers on gushing display while the other two stress yielding to someone powerful for gain. Fawning describes exaggerated admiration, affection or deference, often meant to win favor. Sycophantic and toadying are close synonyms for flattering or submitting to someone influential for advantage. Toadying is the more informal and openly scornful of the two words. Both sycophantic and toadying can describe what someone says, including eager agreement, or what someone does for a powerful person, including running errands. The same flattering reply can be fawning in its show of admiration and sycophantic or toadying because it shows deference to someone powerful.",
+     "test": "Emphasizing the show of exaggerated admiration or deference? Fawning. Flattering submission to someone influential for advantage? Sycophantic or toadying. An informal, scornful word for showing excessive deference to someone influential for gain? Toadying. All three words may fit an extravagant compliment paid to a patron.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fawning",
+       "met": false
+      },
+      {
+       "word": "sycophantic",
+       "met": true
+      },
+      {
+       "word": "toadying",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the show of exaggerated admiration or deference?",
+        "answer": "Fawning"
+       },
+       {
+        "question": "Flattering submission to someone influential for advantage?",
+        "answer": "Sycophantic or toadying"
+       },
+       {
+        "question": "An informal, scornful word for showing excessive deference to someone influential for gain?",
+        "answer": "Toadying"
+       }
+      ],
+      "rest": "All three words may fit an extravagant compliment paid to a patron."
+     }
+    }
+   ],
    "number": 48,
    "previous": "3ee76784",
    "next": "2bb02273",
@@ -1843,7 +3637,47 @@
     }
    ],
    "explanation": "Imbued means filled or permeated with a quality. Bierce borrows the language of the Christian Trinity, one God in three Persons, and makes Usage, Custom and Conventionality its literary counterpart, so that reverence for accepted usage becomes a kind of religious faith. The promised reward initially sounds like literary immortality, but “as long as the fashion” sets a much shorter term. Conformity may win approval without giving a book lasting life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "knowledge-and-learning/c/imbue+instill",
+     "gloss": "filling someone or something with a quality, gradually developing a quality in someone, and adding a quality with either the recipient or the quality right after the verb",
+     "parting": "Imbue, instill and infuse all put a quality into someone or something, and the trap is which way around the sentence goes. Imbue fills someone or something with a quality, so what you imbue is the person or thing filled: imbue a child with confidence. Instill puts an idea, habit or feeling into someone gradually, so what you instill is the quality: instill confidence in a child. Infuse works either way around and can suggest bringing fresh life to something: infuse hope into a campaign or infuse a campaign with hope.",
+     "test": "Putting the person or thing right after the verb, with the quality after “with”? Imbue or infuse. Building up a quality gradually, with the quality right after the verb and the person after “in” or “into”? Instill. Taking either the quality or the thing filled right after the verb, often suggesting that the quality brings fresh life to something? Infuse.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "imbue",
+       "met": true
+      },
+      {
+       "word": "instill",
+       "met": false
+      },
+      {
+       "word": "infuse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Putting the person or thing right after the verb, with the quality after “with”?",
+        "answer": "Imbue or infuse"
+       },
+       {
+        "question": "Building up a quality gradually, with the quality right after the verb and the person after “in” or “into”?",
+        "answer": "Instill"
+       },
+       {
+        "question": "Taking either the quality or the thing filled right after the verb, often suggesting that the quality brings fresh life to something?",
+        "answer": "Infuse"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 49,
    "previous": "5199075e",
    "next": null,

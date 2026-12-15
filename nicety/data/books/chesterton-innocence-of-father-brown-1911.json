@@ -48,7 +48,55 @@
     }
    ],
    "explanation": "Flambeau’s height is singular because it sets him apart wherever he goes. Valentin can imagine the thief looking like a duchess quite easily. The real stretch of the imagination would be to picture him looking short.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/singular+idiosyncratic+sui-generis",
+     "gloss": "remarkable or unique, personal and possibly odd, in its own class, or too good or distinctive to copy",
+     "parting": "Singular, idiosyncratic, sui generis and inimitable all describe something that stands apart from the ordinary, though they emphasize different qualities. Singular can mean remarkably unusual, exceptionally good or unique. Idiosyncratic emphasizes features particular to a person or thing, often with a suggestion of oddness. Sui generis means of its own kind, placing something in a class of its own. A speaker can use it that way without expressing admiration. Inimitable means too excellent or distinctive to imitate successfully, and is usually praise. One style can be singular, idiosyncratic and inimitable. Singular highlights how unusual it is, idiosyncratic points to its individual character and inimitable means others cannot successfully copy it.",
+     "test": "Describing someone’s courage as exceptional? *Singular*. Particular to a person or thing? *Idiosyncratic*. Unique, in a class of its own? *Singular* or *sui generis*. Too excellent or distinctive to imitate successfully? *Inimitable*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "singular",
+       "met": true
+      },
+      {
+       "word": "idiosyncratic",
+       "met": false
+      },
+      {
+       "word": "sui generis",
+       "met": false
+      },
+      {
+       "word": "inimitable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Describing someone’s courage as exceptional?",
+        "answer": "Singular"
+       },
+       {
+        "question": "Particular to a person or thing?",
+        "answer": "Idiosyncratic"
+       },
+       {
+        "question": "Unique, in a class of its own?",
+        "answer": "Singular or sui generis"
+       },
+       {
+        "question": "Too excellent or distinctive to imitate successfully?",
+        "answer": "Inimitable"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "2a3ecee9",
@@ -85,7 +133,47 @@
     }
    ],
    "explanation": "A dull face seems to show little quickness of mind. The priest’s face puts Valentin in mind of a dumpling, and his eyes look as empty as the sea. By the time the priest fumbles with his parcels, it is easy to take a first impression for proof.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/obtuse+dense+dull",
+     "gloss": "missing the point, slow to understand or lacking mental spark",
+     "parting": "Obtuse, dense and dull all criticize slow understanding, and the same person can be called any of them. Obtuse is fairly formal and often suggests failing to grasp a point, hint or feeling that should be obvious; the failure may even seem deliberate. Dense is a more casual word for being slow to understand, whether on one occasion or generally. Dull suggests not being mentally quick or lively, which may be a lasting quality or a temporary state.",
+     "test": "A fairly formal word for failing to grasp an obvious point or hint? *Obtuse*. Slow to understand, said casually? *Dense*. Lacking mental quickness or liveliness? *Dull*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "obtuse",
+       "met": false
+      },
+      {
+       "word": "dense",
+       "met": false
+      },
+      {
+       "word": "dull",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A fairly formal word for failing to grasp an obvious point or hint?",
+        "answer": "Obtuse"
+       },
+       {
+        "question": "Slow to understand, said casually?",
+        "answer": "Dense"
+       },
+       {
+        "question": "Lacking mental quickness or liveliness?",
+        "answer": "Dull"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "c9450081",
    "next": "26913c7e",
@@ -131,7 +219,94 @@
     }
    ],
    "explanation": "A truism is a statement so plainly true that it hardly needs saying, and Chesterton’s joke is that the French make history by acting on one. The sentence is itself a paradox, a statement that looks contradictory until it is thought through, and it turns the word’s usual dullness upside down.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/cliche+platitude+truism",
+     "gloss": "worn-out phrases or ideas, stale remarks offered as wisdom, obvious truths, and set forms of words",
+     "parting": "The same familiar saying can be a cliché, a platitude, a truism or a formula, depending on whether you notice its worn phrasing, hollow wisdom, obvious truth or fixed wording. A cliché is any phrase or idea worn out by use, such as “at the end of the day,” and it need not be true. A platitude is a remark worn dull by repetition and offered as if it were wise or comforting, often with a moral in it: everything happens for a reason. A truism is so plainly true that it hardly needs saying, and need not be a worn phrase at all: children grow up. A formula is a set form of words kept ready for a particular purpose, such as greeting someone, refusing a request or apologizing; it can be exactly right, though it is often used whether or not it fits.",
+     "test": "Worn-out wording or a worn-out idea? *Cliché*. A worn-out saying offered as wisdom or comfort? *Platitude* or *cliché*. Too obviously true to need saying? *Truism*. The set words kept for an occasion? *Formula*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cliché",
+       "met": false
+      },
+      {
+       "word": "platitude",
+       "met": false
+      },
+      {
+       "word": "truism",
+       "met": true
+      },
+      {
+       "word": "formula",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Worn-out wording or a worn-out idea?",
+        "answer": "Cliché"
+       },
+       {
+        "question": "A worn-out saying offered as wisdom or comfort?",
+        "answer": "Platitude or cliché"
+       },
+       {
+        "question": "Too obviously true to need saying?",
+        "answer": "Truism"
+       },
+       {
+        "question": "The set words kept for an occasion?",
+        "answer": "Formula"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "figures-of-speech/k/paradox+oxymoron+contradiction",
+     "gloss": "an apparent conflict that may make a point, a pairing of seemingly incompatible terms and an actual inconsistency",
+     "parting": "Paradox, oxymoron and contradiction all deal with ideas, words or claims that seem to collide, though a paradox can turn on an unexpected idea, an oxymoron on the terms put together and a contradiction on an actual conflict. A rhetorical paradox seems at odds with itself or contrary to expectation, yet invites an interpretation that makes a point. An oxymoron brings apparently incompatible terms together, as in a deafening silence, and can produce a paradoxical effect. A contradiction is a real conflict between claims, meanings or actions, such as saying one thing and doing its opposite, and it need not make a revealing or witty point.",
+     "test": "A statement that seems to contradict itself or go against common sense, yet may make a point? Paradox. Apparently incompatible terms brought together? Oxymoron. Conflicting claims, meanings or actions? Contradiction.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "paradox",
+       "met": true
+      },
+      {
+       "word": "oxymoron",
+       "met": false
+      },
+      {
+       "word": "contradiction",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement that seems to contradict itself or go against common sense, yet may make a point?",
+        "answer": "Paradox"
+       },
+       {
+        "question": "Apparently incompatible terms brought together?",
+        "answer": "Oxymoron"
+       },
+       {
+        "question": "Conflicting claims, meanings or actions?",
+        "answer": "Contradiction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 3,
    "previous": "2a3ecee9",
    "next": "1420927e",
@@ -214,7 +389,78 @@
     }
    ],
    "explanation": "The deepening sky has the grandeur that “sublime” would lead us to expect. Chesterton gives the word to the holiday crowd instead. Its vulgarity is there in the ungainly shapes on the benches and the shriek from the swing. For a moment even these rough edges of an ordinary outing share in the grandeur overhead.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/sublime+numinous+transcendent",
+     "gloss": "awe-inspiring or exceptionally fine, and going beyond ordinary limits",
+     "parting": "Sublime and transcendent can both praise something that seems beyond the ordinary. Sublime emphasizes extraordinary grandeur, beauty or excellence that inspires admiration or awe. Transcendent emphasizes surpassing ordinary limits, whether of experience or achievement; in religion it can describe existence beyond the material world. A sublime or transcendent performance may earn much the same praise. The difference is emphasis, not a fixed ranking of excellence.",
+     "test": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence? Sublime. Mainly about going beyond ordinary limits? Transcendent. Either can express exceptional praise.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sublime",
+       "met": true
+      },
+      {
+       "word": "transcendent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence?",
+        "answer": "Sublime"
+       },
+       {
+        "question": "Mainly about going beyond ordinary limits?",
+        "answer": "Transcendent"
+       }
+      ],
+      "rest": "Either can express exceptional praise."
+     }
+    },
+    {
+     "id": "manners/k/vulgar+common+coarse",
+     "gloss": "tasteless or indecent, rough or unrefined, and stupidly insensitive",
+     "parting": "Vulgar, coarse and crass can all criticize a lack of refinement or sensitivity. Vulgar concerns poor taste or crude, indecent expression. Coarse describes rough or unrefined speech and manners, so a joke can be vulgar and coarse with little difference. Crass emphasizes gross insensitivity or lack of judgment. The same remark can be all three.",
+     "test": "Poor taste in furnishings? *Vulgar*. Crude, unrefined speech or manners? *Coarse* or *vulgar*. Gross insensitivity or lack of judgment? *Crass*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vulgar",
+       "met": true
+      },
+      {
+       "word": "coarse",
+       "met": false
+      },
+      {
+       "word": "crass",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Poor taste in furnishings?",
+        "answer": "Vulgar"
+       },
+       {
+        "question": "Crude, unrefined speech or manners?",
+        "answer": "Coarse or vulgar"
+       },
+       {
+        "question": "Gross insensitivity or lack of judgment?",
+        "answer": "Crass"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 5,
    "previous": "1420927e",
    "next": "f6799dbb",
@@ -251,7 +497,47 @@
     }
    ],
    "explanation": "To be bound by something is to be obliged to obey it, as a person is bound by a promise or a law. Father Brown takes the charge that the Church puts reason too low and answers it twice. The first time he puts reason above everything on earth. The second time he goes higher still, with the two words “God himself.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/incumbent+obligatory+bound",
+     "gloss": "a duty that falls to someone, something required or someone obliged to act",
+     "parting": "The same obligation can be stated in different sentence patterns with incumbent, obligatory and bound. Saying that it is incumbent on someone to act names the person who carries the duty; the wording is formal. Obligatory describes the action or requirement: attendance is obligatory. Bound describes someone obliged to act: bound by a promise, bound to help. Any of the three can apply to moral or legal duties; where the obligation comes from does not set them apart. Incumbent also describes a current officeholder, and “bound to” can express certainty in other uses.",
+     "test": "Formally describing a duty that falls to someone? Incumbent. Describing something a person is required to do? Obligatory. Describing the person obliged to act? Bound. All three can express the same duty. Compare “It is incumbent on her to help” with “Helping is obligatory for her” and “She is bound to help.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incumbent",
+       "met": false
+      },
+      {
+       "word": "obligatory",
+       "met": false
+      },
+      {
+       "word": "bound",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formally describing a duty that falls to someone?",
+        "answer": "Incumbent"
+       },
+       {
+        "question": "Describing something a person is required to do?",
+        "answer": "Obligatory"
+       },
+       {
+        "question": "Describing the person obliged to act?",
+        "answer": "Bound"
+       }
+      ],
+      "rest": "All three can express the same duty. Compare “It is incumbent on her to help” with “Helping is obligatory for her” and “She is bound to help.”"
+     }
+    }
+   ],
    "number": 6,
    "previous": "e6cf92cf",
    "next": "fcec6675",
@@ -288,7 +574,47 @@
     }
    ],
    "explanation": "An unfathomable mystery is one you can never get to the bottom of. The tall priest bows his head as if humbled by the limits of human understanding. He can keep it bowed, and his voice just as quiet, while threatening to tear his companion to pieces.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/inexplicable+unfathomable",
+     "gloss": "beyond explanation, understanding or interpretation",
+     "parting": "Inexplicable, unfathomable and inscrutable can describe the same difficulty in understanding, though each emphasizes something different. Inexplicable means beyond explanation, or seemingly so. Unfathomable pictures a depth one cannot get to the bottom of. Inscrutable emphasizes that something is hard to read or interpret, especially a face, motive or person.",
+     "test": "No apparent explanation? Inexplicable. Too deep to understand or get to the bottom of? Unfathomable. Hard to read or interpret? Inscrutable. Several may fit the same person or problem.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inexplicable",
+       "met": false
+      },
+      {
+       "word": "unfathomable",
+       "met": true
+      },
+      {
+       "word": "inscrutable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "No apparent explanation?",
+        "answer": "Inexplicable"
+       },
+       {
+        "question": "Too deep to understand or get to the bottom of?",
+        "answer": "Unfathomable"
+       },
+       {
+        "question": "Hard to read or interpret?",
+        "answer": "Inscrutable"
+       }
+      ],
+      "rest": "Several may fit the same person or problem."
+     }
+    }
+   ],
    "number": 7,
    "previous": "f6799dbb",
    "next": "4fd043f6",
@@ -362,7 +688,59 @@
     }
    ],
    "explanation": "Lucidity is the quality of being clear and easy to follow. “Lumbering” makes the explanation sound as if it moves with heavy, awkward steps. Yet Brown takes just one sentence to explain the whole chase. Since the thief would leave no tracks, the man he was robbing had to leave them for him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/inane+muddled+confused",
+     "gloss": "silly and pointless, mixed up, unclear or disordered, disconnected or unintelligible, and clear in thought or expression",
+     "parting": "Inane, muddled, confused, incoherent and lucid all concern clarity and good sense, with the first four naming faults and the last praising clarity. Inane criticizes something as silly and pointless. Muddled and confused both describe unclear or disordered thought; muddled often suggests ideas mixed up together. Incoherent emphasizes disconnected or unintelligible expression, and it can describe an internally inconsistent plan. These faults can overlap: confused speech may also be incoherent and inane. Lucid praises clear thought or expression.",
+     "test": "Silly and pointless? Inane. Ideas or facts mixed up together? Confused or muddled. Lacking clear connection or intelligible expression? Incoherent. Clear in thought or expression? Lucid. Several criticisms may fit the same speech; confused and muddled overlap, with muddled often suggesting things jumbled together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inane",
+       "met": false
+      },
+      {
+       "word": "muddled",
+       "met": false
+      },
+      {
+       "word": "confused",
+       "met": false
+      },
+      {
+       "word": "incoherent",
+       "met": false
+      },
+      {
+       "word": "lucid",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Silly and pointless?",
+        "answer": "Inane"
+       },
+       {
+        "question": "Ideas or facts mixed up together?",
+        "answer": "Confused or muddled"
+       },
+       {
+        "question": "Lacking clear connection or intelligible expression?",
+        "answer": "Incoherent"
+       },
+       {
+        "question": "Clear in thought or expression?",
+        "answer": "Lucid"
+       }
+      ],
+      "rest": "Several criticisms may fit the same speech; confused and muddled overlap, with muddled often suggesting things jumbled together."
+     }
+    }
+   ],
    "number": 9,
    "previous": "4fd043f6",
    "next": "0875ef43",
@@ -408,7 +786,90 @@
     }
    ],
    "explanation": "Valentin is ruthless while a criminal is at large. Once the man is caught, the same detective uses his influence to ease sentences and improve prisons. As a freethinker he judges religious questions for himself. The narrator finds something cold even in the mercy of the French thinkers Valentin belongs to.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/ruthless+merciless+remorseless",
+     "gloss": "no pity, no mercy, and no regret for wrongdoing or no sign of letting up",
+     "parting": "Ruthless, merciless and remorseless can all suggest a kind of hardness, though each brings out something different. Ruthless and merciless both describe a lack of pity or compassion. Ruthless often emphasizes determination despite the harm caused, and it needs no stated goal. It can also praise unsentimental firmness, as in ruthless editing. Merciless emphasizes that someone refuses to spare another person. Applied to conditions such as heat, it suggests that they give no relief. Remorseless can mean feeling no regret for wrongdoing, or being relentless and unyielding, as in remorseless questioning. The same treatment can be ruthless, merciless and remorseless.",
+     "test": "Pressing on despite the harm you cause, or being firm without letting feelings sway you? Ruthless. Treating someone without pity? Ruthless or merciless. Describing harsh conditions that go on and on without relief? Merciless or remorseless. Feeling no regret for wrongdoing? Remorseless. The same treatment can be all three. Ruthless and merciless both suggest a lack of pity or compassion, though ruthless often emphasizes determination despite the harm caused.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ruthless",
+       "met": true
+      },
+      {
+       "word": "merciless",
+       "met": false
+      },
+      {
+       "word": "remorseless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Pressing on despite the harm you cause, or being firm without letting feelings sway you?",
+        "answer": "Ruthless"
+       },
+       {
+        "question": "Treating someone without pity?",
+        "answer": "Ruthless or merciless"
+       },
+       {
+        "question": "Describing harsh conditions that go on and on without relief?",
+        "answer": "Merciless or remorseless"
+       },
+       {
+        "question": "Feeling no regret for wrongdoing?",
+        "answer": "Remorseless"
+       }
+      ],
+      "rest": "The same treatment can be all three. Ruthless and merciless both suggest a lack of pity or compassion, though ruthless often emphasizes determination despite the harm caused."
+     }
+    },
+    {
+     "id": "church-and-belief/k/agnostic+atheist+freethinker",
+     "gloss": "treating God’s existence as unknown or unknowable, having no belief in any god, or thinking independently about religion",
+     "parting": "Agnostic, atheist and freethinker address different questions: what is known about God, what someone believes and how they form religious views. An agnostic holds that whether God exists is unknown or cannot be known. An atheist believes there are no gods, or simply lacks belief in any god. A freethinker forms views through independent reason rather than accepting religious authority. These descriptions can combine: a person may be an agnostic atheist and a freethinker, while a freethinker need not reject belief in God.",
+     "test": "Is God’s existence treated as unknown or unknowable? *Agnostic*. Believing there are no gods, or simply lacking belief in any god? *Atheist*. Forming religious views by one’s own reason rather than religious authority, whether or not one believes in God? *Freethinker*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "agnostic",
+       "met": false
+      },
+      {
+       "word": "atheist",
+       "met": false
+      },
+      {
+       "word": "freethinker",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is God’s existence treated as unknown or unknowable?",
+        "answer": "Agnostic"
+       },
+       {
+        "question": "Believing there are no gods, or simply lacking belief in any god?",
+        "answer": "Atheist"
+       },
+       {
+        "question": "Forming religious views by one’s own reason rather than religious authority, whether or not one believes in God?",
+        "answer": "Freethinker"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "bb4bc060",
    "next": "91a79663",
@@ -445,7 +906,47 @@
     }
    ],
    "explanation": "The silence is morbid because everyone is filling it with gruesome stories about lovers. Father Brown breaks the spell with a question so ordinary that the guests have to turn around to see who could possibly have asked it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dead-and-deadly/k/morbid+macabre+ghoulish",
+     "gloss": "a seemingly unhealthy interest in disturbing subjects, a disturbing connection with death or injury, and a taste for gruesome things or a resemblance to a ghoul",
+     "parting": "Morbid, macabre and ghoulish can all describe something connected with death or other disturbing subjects. Morbid draws attention to an interest that seems unhealthy, macabre to what makes something grim and unsettling and ghoulish to someone’s taste for gruesome things. Morbid emphasizes how unhealthy it seems to dwell on death, disease or suffering; it can describe a mood or even the subject itself, as in a morbid fact. Macabre often describes a story, joke or sight made disturbing because it involves or suggests death or injury. Ghoulish suggests a fascination with death or disaster, often with a hint that someone enjoys the gruesome details; it can also describe a grin or mask fit for a ghoul, and at Halloween it can be playful. A curiosity about death can be both morbid and ghoulish.",
+     "test": "An unhealthy fascination with death or disaster? *Morbid* or *ghoulish*. A story or sight made grim by a link with death or injury? *Macabre*. Does a grin or a mask look fit for a ghoul? *Ghoulish*. The same interest can be both morbid and ghoulish.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "morbid",
+       "met": true
+      },
+      {
+       "word": "macabre",
+       "met": false
+      },
+      {
+       "word": "ghoulish",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An unhealthy fascination with death or disaster?",
+        "answer": "Morbid or ghoulish"
+       },
+       {
+        "question": "A story or sight made grim by a link with death or injury?",
+        "answer": "Macabre"
+       },
+       {
+        "question": "Does a grin or a mask look fit for a ghoul?",
+        "answer": "Ghoulish"
+       }
+      ],
+      "rest": "The same interest can be both morbid and ghoulish."
+     }
+    }
+   ],
    "number": 11,
    "previous": "0875ef43",
    "next": "3dd19277",
@@ -482,7 +983,47 @@
     }
    ],
    "explanation": "Impetuous describes a rush to act before there is time to think things through. The doctor hardly pauses for thought, but he knows just what to do. His “impetuous practicality” sends him straight to the wet hair while O’Brien is still trying to take in the question.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/impulsive+impetuous+rash",
+     "gloss": "acting on a sudden urge, acting hastily and often forcefully, and taking too little care",
+     "parting": "An action taken without stopping to think can be called impulsive, impetuous or rash, though each highlights a different side of it. Impulsive emphasizes acting on a sudden urge without planning. Impetuous suggests hasty action, often with force or strong feeling, and can also describe forceful movement, such as a torrent. Rash criticizes a lack of caution or proper thought. An impulsive gesture can also be generous or welcome; whether it is rash depends on how its risks are judged.",
+     "test": "Acting on a sudden urge without planning? *Impulsive*. Is the emphasis on rushing ahead without thinking things through? *Impetuous*. Criticizing someone for acting without enough thought or caution? *Rash*. All three may fit one action, though a welcome impulsive gesture need not be judged rash.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impulsive",
+       "met": false
+      },
+      {
+       "word": "impetuous",
+       "met": true
+      },
+      {
+       "word": "rash",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting on a sudden urge without planning?",
+        "answer": "Impulsive"
+       },
+       {
+        "question": "Is the emphasis on rushing ahead without thinking things through?",
+        "answer": "Impetuous"
+       },
+       {
+        "question": "Criticizing someone for acting without enough thought or caution?",
+        "answer": "Rash"
+       }
+      ],
+      "rest": "All three may fit one action, though a welcome impulsive gesture need not be judged rash."
+     }
+    }
+   ],
    "number": 12,
    "previous": "91a79663",
    "next": "748c6c32",
@@ -528,7 +1069,86 @@
     }
    ],
    "explanation": "A frenzy is a burst of feeling so wild that it gets the better of you. At first there is just a cackle, a sharp, broken laugh at Brown’s answer. By the time Brown has given much the same answer twice, Simon is shaking his fists. The joke of “a frenzy of French logic” is that the more certain the doctor is of his reasoning, the less control he has over himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/frenzy+fervor+excitement",
+     "gloss": "wild agitation, passionate feeling and stirred-up emotion",
+     "parting": "Frenzy, fervor and excitement all describe heightened feeling or energy: frenzy brings out wildness and loss of control, fervor often has a focus and excitement is the broad term. A frenzy is wild, uncontrolled activity or feeling: a frenzy of rage, a feeding frenzy. Fervor is intense, passionate feeling, usually focused on something, such as a cause, a belief or a campaign: revolutionary fervor. Excitement is the broad word for being stirred up, pleasantly or not, without saying how far it goes: the excitement of a first visit, the excitement of a fire.",
+     "test": "Wild, uncontrolled feeling or activity? *Frenzy*. Is the emphasis on the warmth of passionate feeling? *Fervor*. Stirred up, pleasantly or not? *Excitement*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "frenzy",
+       "met": true
+      },
+      {
+       "word": "fervor",
+       "met": false
+      },
+      {
+       "word": "excitement",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wild, uncontrolled feeling or activity?",
+        "answer": "Frenzy"
+       },
+       {
+        "question": "Is the emphasis on the warmth of passionate feeling?",
+        "answer": "Fervor"
+       },
+       {
+        "question": "Stirred up, pleasantly or not?",
+        "answer": "Excitement"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "voice/k/titter+chuckle+cackle",
+     "gloss": "laughs: quiet, harsh, loud",
+     "parting": "Chuckle, cackle and guffaw describe laughs, with the emphasis on a quiet sound, a harsh sound or a loud burst. A chuckle is a quiet, low laugh that can show amusement or satisfaction. Someone can chuckle to themselves or share the laugh with others. A cackle is harsh and broken, like a hen’s, often gleeful and sometimes at someone else’s expense. A guffaw is a loud, unrestrained burst; it can be hearty, or it can sound mocking.",
+     "test": "A quiet, low laugh? *Chuckle*. A harsh, broken laugh like a hen’s call? *Cackle*. A loud laugh let out freely? *Guffaw*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "chuckle",
+       "met": false
+      },
+      {
+       "word": "cackle",
+       "met": true
+      },
+      {
+       "word": "guffaw",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A quiet, low laugh?",
+        "answer": "Chuckle"
+       },
+       {
+        "question": "A harsh, broken laugh like a hen’s call?",
+        "answer": "Cackle"
+       },
+       {
+        "question": "A loud laugh let out freely?",
+        "answer": "Guffaw"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "3dd19277",
    "next": "b71cf6b8",
@@ -611,7 +1231,82 @@
     }
    ],
    "explanation": "A fastidious host is hard to please, and this hotel can afford to be very choosy about its guests. In a plutocracy, where wealth gives people power, even the rich will pay for the privilege of getting past the door. That makes the business topsy-turvy. Its customers do the work of winning approval.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/k/particular+fussy+fastidious",
+     "gloss": "definite preferences about what someone will accept, excessive concern, and exacting care or standards",
+     "parting": "Particular, fussy and fastidious can all describe someone who is hard to please. Particular emphasizes what the person wants or accepts. Fussy usually criticizes caring too much about details or being hard to satisfy. Fastidious describes exacting attention or standards, often in taste or cleanliness, and can praise careful work as well as criticize demanding preferences. The same cook can be particular about ingredients, fussy about them in a critic’s view and fastidious in selecting or handling them.",
+     "test": "Definite preferences about what you will accept? Particular. Caring too much about details? Fussy. Hard to satisfy about what you will accept? Particular, fussy or fastidious. Exacting care or standards, often in taste or cleanliness? Fastidious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "particular",
+       "met": false
+      },
+      {
+       "word": "fussy",
+       "met": false
+      },
+      {
+       "word": "fastidious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Definite preferences about what you will accept?",
+        "answer": "Particular"
+       },
+       {
+        "question": "Caring too much about details?",
+        "answer": "Fussy"
+       },
+       {
+        "question": "Hard to satisfy about what you will accept?",
+        "answer": "Particular, fussy or fastidious"
+       },
+       {
+        "question": "Exacting care or standards, often in taste or cleanliness?",
+        "answer": "Fastidious"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "order-and-disorder/k/higgledy-piggledy+jumbled+topsy-turvy",
+     "gloss": "mixed together in confusion, or upside down or in great disorder",
+     "parting": "Jumbled and topsy-turvy can both describe the same disorder. Jumbled means mixed together in confusion: jumbled papers, jumbled memories. The individual things may still be recognizable; it is how they are arranged or connected that is confused. Topsy-turvy means upside down or in great disorder. It can suggest a reversal of the usual order, as when servants give their masters orders, but a topsy-turvy room need only be a muddle.",
+     "test": "Mixed together in confusion? Jumbled. Upside down, or in great disorder? Topsy-turvy. A room may be both; a topsy-turvy social order can specifically reverse the usual roles.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jumbled",
+       "met": false
+      },
+      {
+       "word": "topsy-turvy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mixed together in confusion?",
+        "answer": "Jumbled"
+       },
+       {
+        "question": "Upside down, or in great disorder?",
+        "answer": "Topsy-turvy"
+       }
+      ],
+      "rest": "A room may be both; a topsy-turvy social order can specifically reverse the usual roles."
+     }
+    }
+   ],
    "number": 15,
    "previous": "b71cf6b8",
    "next": "b932a166",
@@ -648,7 +1343,47 @@
     }
    ],
    "explanation": "The question seems trivial because it concerns something as slight as a change of pace. Brown takes it seriously enough to try out reasons for running. He gets into difficulties the moment the only purpose he can find for running is to walk.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/k/trivial+minor+marginal",
+     "gloss": "little importance, lesser scale or rank, and slight extent or an edge position",
+     "parting": "Trivial, minor and marginal can all describe something small or secondary. Trivial describes something of little importance and often dismisses its significance. Minor means smaller or less important, serious or prominent than others of its kind. Marginal can mean slight, outside the main concern or near a boundary. The same small difference may be called trivial, minor or marginal. Trivial judges its importance, minor compares its size with others and marginal emphasizes how slight the difference or its effect is. Calling something minor does not guarantee that it deserves attention, and calling it trivial does not make it unreal. A marginal case lies near a boundary; a minor role is subordinate.",
+     "test": "Dismissing something as having little importance? Trivial. Emphasizing lesser scale or rank beside others of the same kind? Minor. At the edge of a category? Marginal. All three can fit the same small difference, with trivial more readily dismissing its significance. A marginal case lies near a boundary. A minor role is a subordinate one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "trivial",
+       "met": true
+      },
+      {
+       "word": "minor",
+       "met": false
+      },
+      {
+       "word": "marginal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dismissing something as having little importance?",
+        "answer": "Trivial"
+       },
+       {
+        "question": "Emphasizing lesser scale or rank beside others of the same kind?",
+        "answer": "Minor"
+       },
+       {
+        "question": "At the edge of a category?",
+        "answer": "Marginal"
+       }
+      ],
+      "rest": "All three can fit the same small difference, with trivial more readily dismissing its significance. A marginal case lies near a boundary. A minor role is a subordinate one."
+     }
+    }
+   ],
    "number": 16,
    "previous": "825d9a77",
    "next": "6a631645",
@@ -694,7 +1429,94 @@
     }
    ],
    "explanation": "The diners’ benignity is an easy kindness. They speak of ministers by their first names and can find a good word even for an opponent’s poetry. Outside this room a Tory is supposed to curse the Chancellor’s taxes as “extortions,” as if he were taking money by force. At dinner the taxes scarcely come up.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/benevolent+benign+kindly",
+     "gloss": "well-wishing, gentle or harmless, and kind",
+     "parting": "Benevolent, benign and kindly can all describe kindness, though each brings out a different quality. Benevolent emphasizes goodwill and often generous help, as in a benevolent patron or a benevolent fund set up for people in need. Benign suggests gentleness and a lack of hostility, and it can also describe favorable conditions or something harmless. Kindly often brings out personal warmth in a manner or expression, as in a kindly smile. The same smile could be benevolent, benign or kindly, with a different emphasis.",
+     "test": "A smile that shows goodwill? Benevolent, benign or kindly. Describing a mild climate or a harmless condition? Benign. Personal warmth in someone’s nature, manner or expression? Kindly. These qualities can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "benevolent",
+       "met": false
+      },
+      {
+       "word": "benign",
+       "met": true
+      },
+      {
+       "word": "kindly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that shows goodwill?",
+        "answer": "Benevolent, benign or kindly"
+       },
+       {
+        "question": "Describing a mild climate or a harmless condition?",
+        "answer": "Benign"
+       },
+       {
+        "question": "Personal warmth in someone’s nature, manner or expression?",
+        "answer": "Kindly"
+       }
+      ],
+      "rest": "These qualities can overlap."
+     }
+    },
+    {
+     "id": "law-and-crime/k/embezzlement+fraud+extortion+misappropriation",
+     "gloss": "theft of entrusted property, deceit for gain, gain by force or threats, and taking or use without permission",
+     "parting": "Embezzlement, fraud, extortion and misappropriation can involve getting money, property or an advantage by dishonest means, force or threats. Some involve misusing property someone already holds. Embezzlement is theft of money or property entrusted to someone, such as an employee, a treasurer or a trustee; until the theft, the person held it lawfully. Fraud is using deceit to try to get money or an advantage, which may involve false claims, concealment or another dishonest scheme. Extortion is getting money, property or an advantage by force or by threatening violence, exposure (as in blackmail) or official action. Misappropriation is putting money or property to a use it was not meant for, or taking it without the right to do so; it need not mean pocketing anything.",
+     "test": "Dishonestly taking or diverting money or property entrusted to you? *Embezzlement* or *misappropriation*. Using deceit to try to get money or an advantage? *Fraud*. Getting money, property or an advantage by force or threats? *Extortion*. Taking or using money or property without authority? *Misappropriation*. The same transaction may fit more than one description.",
+     "overlap": "A treasurer who secretly takes entrusted funds for personal use may be described as embezzling and misappropriating the same money.",
+     "words": [
+      {
+       "word": "embezzlement",
+       "met": false
+      },
+      {
+       "word": "fraud",
+       "met": false
+      },
+      {
+       "word": "extortion",
+       "met": true
+      },
+      {
+       "word": "misappropriation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dishonestly taking or diverting money or property entrusted to you?",
+        "answer": "Embezzlement or misappropriation"
+       },
+       {
+        "question": "Using deceit to try to get money or an advantage?",
+        "answer": "Fraud"
+       },
+       {
+        "question": "Getting money, property or an advantage by force or threats?",
+        "answer": "Extortion"
+       },
+       {
+        "question": "Taking or using money or property without authority?",
+        "answer": "Misappropriation"
+       }
+      ],
+      "rest": "The same transaction may fit more than one description."
+     }
+    }
+   ],
    "number": 17,
    "previous": "b932a166",
    "next": "fe539b66",
@@ -731,7 +1553,47 @@
     }
    ],
    "explanation": "A principle is a rule that guides conduct, and the Duke’s is anything but a lofty one: he makes a joke when he has one and says the moment is too serious when he does not. Both ways win him praise, and the sentence shows how little principle a public man may need.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/canon+precept+principle",
+     "gloss": "an authoritative standard to judge by, a rule for conduct, or a basic truth or guiding rule",
+     "parting": "Canon, precept and principle can all name rules or standards, and their meanings overlap. Canon emphasizes an authoritative rule or a standard of judgment. Precept emphasizes a rule meant to guide behavior or thought, often a moral teaching. Principle can name a fundamental truth, a basis for reasoning or a rule guiding conduct. A moral precept may also be a principle.",
+     "test": "An authoritative rule or standard for judging, foremost? Canon. A rule meant to guide conduct or thought? Precept or principle. A fundamental truth on which an argument rests? Principle. A rule for conduct may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "canon",
+       "met": false
+      },
+      {
+       "word": "precept",
+       "met": false
+      },
+      {
+       "word": "principle",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An authoritative rule or standard for judging, foremost?",
+        "answer": "Canon"
+       },
+       {
+        "question": "A rule meant to guide conduct or thought?",
+        "answer": "Precept or principle"
+       },
+       {
+        "question": "A fundamental truth on which an argument rests?",
+        "answer": "Principle"
+       }
+      ],
+      "rest": "A rule for conduct may fit more than one."
+     }
+    }
+   ],
    "number": 18,
    "previous": "6a631645",
    "next": "28d57736",
@@ -777,7 +1639,86 @@
     }
    ],
    "explanation": "The plutocrats have enough wealth to command service so smooth they hardly see the person providing it. Now the waiter needs their attention, and they dread having to be benevolent, to show him a little kindness. Chesterton can imagine what an aristocrat or a democrat would do. These powerful men can think of nothing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wealth-and-poverty/k/plutocrat+magnate+tycoon+mogul",
+     "gloss": "a person whose wealth brings power (often in public life), a wealthy and influential figure (often in a particular industry), a rich and powerful business leader, or a powerful figure especially in entertainment or media",
+     "parting": "Plutocrat, magnate, tycoon and mogul can all describe a rich and powerful person, though plutocrat singles out wealth as the source of power and the other three are especially common in business. A plutocrat is someone whose great wealth brings power or influence, especially in public life, and the word is often critical. Magnate, tycoon and mogul can all describe a wealthy, powerful business figure, with little difference in a phrase such as media magnate, media tycoon or media mogul. Magnate is often paired with an industry, such as shipping or steel. Tycoon applies broadly to business or industry and does not require a self-made fortune or a bold personality. Mogul is especially familiar in entertainment and media.",
+     "test": "Power or influence through great wealth, often described critically? *Plutocrat*. A wealthy, powerful business figure? *Magnate*, *tycoon* or *mogul*. Magnate is often paired with the name of an industry, and mogul is especially familiar in entertainment and media.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plutocrat",
+       "met": true
+      },
+      {
+       "word": "magnate",
+       "met": false
+      },
+      {
+       "word": "tycoon",
+       "met": false
+      },
+      {
+       "word": "mogul",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Power or influence through great wealth, often described critically?",
+        "answer": "Plutocrat"
+       },
+       {
+        "question": "A wealthy, powerful business figure?",
+        "answer": "Magnate, tycoon or mogul"
+       }
+      ],
+      "rest": "Magnate is often paired with the name of an industry, and mogul is especially familiar in entertainment and media."
+     }
+    },
+    {
+     "id": "kindness-and-cruelty/k/benevolent+benign+kindly",
+     "gloss": "well-wishing, gentle or harmless, and kind",
+     "parting": "Benevolent, benign and kindly can all describe kindness, though each brings out a different quality. Benevolent emphasizes goodwill and often generous help, as in a benevolent patron or a benevolent fund set up for people in need. Benign suggests gentleness and a lack of hostility, and it can also describe favorable conditions or something harmless. Kindly often brings out personal warmth in a manner or expression, as in a kindly smile. The same smile could be benevolent, benign or kindly, with a different emphasis.",
+     "test": "A smile that shows goodwill? Benevolent, benign or kindly. Describing a mild climate or a harmless condition? Benign. Personal warmth in someone’s nature, manner or expression? Kindly. These qualities can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "benevolent",
+       "met": true
+      },
+      {
+       "word": "benign",
+       "met": false
+      },
+      {
+       "word": "kindly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that shows goodwill?",
+        "answer": "Benevolent, benign or kindly"
+       },
+       {
+        "question": "Describing a mild climate or a harmless condition?",
+        "answer": "Benign"
+       },
+       {
+        "question": "Personal warmth in someone’s nature, manner or expression?",
+        "answer": "Kindly"
+       }
+      ],
+      "rest": "These qualities can overlap."
+     }
+    }
+   ],
    "number": 19,
    "previous": "fe539b66",
    "next": "505abaa9",
@@ -823,7 +1764,86 @@
     }
    ],
    "explanation": "Rococo means extravagantly ornate. Brown calls the diners “rococo excrescences,” fancy bits of decoration sticking out from the main design. Imagine being told that at your own dinner you were part of the trim. The thief’s method was subtle. He drew attention away from the very thing everyone could see, the black coat that would do equally well for a guest or a waiter.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/rococo+flowery+embellished",
+     "gloss": "fanciful ornament, elaborate language and added details",
+     "parting": "Rococo, flowery and embellished can describe the same passage, with the emphasis falling on intricate ornament, fancy language or added details. Rococo recalls the light, curling ornament of an eighteenth-century style; applied to prose, it suggests intricate decoration. Flowery describes language rich in fancy or elaborate expressions, often as a criticism. Embellished means enhanced with added details or ornament, and an embellished account may contain invented ones.",
+     "test": "Intricate, curling ornament reminiscent of eighteenth-century decoration? *Rococo*. Elaborate, fancy language? *Flowery*. Added detail or ornament, factual or invented? *Embellished*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rococo",
+       "met": true
+      },
+      {
+       "word": "flowery",
+       "met": false
+      },
+      {
+       "word": "embellished",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intricate, curling ornament reminiscent of eighteenth-century decoration?",
+        "answer": "Rococo"
+       },
+       {
+        "question": "Elaborate, fancy language?",
+        "answer": "Flowery"
+       },
+       {
+        "question": "Added detail or ornament, factual or invented?",
+        "answer": "Embellished"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "subtlety-and-obviousness/k/subtle+nuanced+understated",
+     "gloss": "delicate effects, fine distinctions and quiet expression",
+     "parting": "Subtle, nuanced and understated can all describe how a performer handles fine details, whether the overall effect is quiet or dramatic. Subtle draws attention to details that are easy to miss, nuanced to the fine distinctions the performance brings out and understated to the performer’s restraint. A subtle hint or change takes attention to catch, and the word can warn as well as praise. A nuanced account, argument or performance brings out fine differences instead of treating its topic as simple, and calling it nuanced is usually praise. Understated style, dress or manner makes a quiet impression, without heavy emphasis.",
+     "test": "Does it take attention to notice? *Subtle*. Does it catch fine shades instead of simplifying? *Nuanced*. Does it have a quiet effect, without heavy emphasis? *Subtle* or *understated*. Understated draws attention to restraint.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "subtle",
+       "met": true
+      },
+      {
+       "word": "nuanced",
+       "met": false
+      },
+      {
+       "word": "understated",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does it take attention to notice?",
+        "answer": "Subtle"
+       },
+       {
+        "question": "Does it catch fine shades instead of simplifying?",
+        "answer": "Nuanced"
+       },
+       {
+        "question": "Does it have a quiet effect, without heavy emphasis?",
+        "answer": "Subtle or understated"
+       }
+      ],
+      "rest": "Understated draws attention to restraint."
+     }
+    }
+   ],
    "number": 20,
    "previous": "28d57736",
    "next": "8bf235e4",
@@ -860,7 +1880,39 @@
     }
    ],
    "explanation": "To contrive to do something is to find a clever way to manage it. The thief has to look like two different people at the same instant, and he manages it just by leaning against a wall. After that, “He had only to” makes each step sound easier than the last. Then Brown gets an “Only” of his own.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/contrive+invent",
+     "gloss": "working out a clever way, and creating something new",
+     "parting": "Contrive and invent can both describe coming up with something, though they put the focus in different places. Contrive emphasizes the planning or ingenuity used to bring about a result, often despite a difficulty. Invent emphasizes creating something new, such as a device or method; it also means making up a story or excuse. A device may be both contrived and invented. Contrive does not require creating something original, while invent does not necessarily suggest a difficult problem.",
+     "test": "Drawing attention to the cleverness or planning someone uses to bring about a result? *Contrive*. Emphasizing a new creation, or a made-up story or excuse? *Invent*. Both can apply to the same device or plan.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contrive",
+       "met": true
+      },
+      {
+       "word": "invent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Drawing attention to the cleverness or planning someone uses to bring about a result?",
+        "answer": "Contrive"
+       },
+       {
+        "question": "Emphasizing a new creation, or a made-up story or excuse?",
+        "answer": "Invent"
+       }
+      ],
+      "rest": "Both can apply to the same device or plan."
+     }
+    }
+   ],
    "number": 21,
    "previous": "505abaa9",
    "next": "c3065f57",
@@ -897,7 +1949,47 @@
     }
    ],
    "explanation": "Laborious work takes considerable effort. Brown politely allows that being a gentleman must be very hard work. The sting is in “almost.” He sounds as if he is making a generous allowance for the waiter, the one who has been doing the work.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/laborious+painstaking+plodding",
+     "gloss": "requiring or showing a lot of effort, taking great care or making slow progress",
+     "parting": "Laborious, painstaking and plodding can all describe the same work from different angles. A laborious task takes considerable effort, often sustained. Laborious speech or writing can sound awkward because the effort shows. Painstaking emphasizes great care and thoroughness, though the work does not have to be slow. Plodding points to slow, steady progress and often suggests it lacks imagination or excitement. Careful work may also be laborious or plodding, but none of these words guarantees the others.",
+     "test": "Requiring much effort, or showing effort and lacking fluency? *Laborious*. Taking great care over details? *Painstaking*. Making slow, steady and perhaps uninspired progress? *Plodding*. The same work can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laborious",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      },
+      {
+       "word": "plodding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Requiring much effort, or showing effort and lacking fluency?",
+        "answer": "Laborious"
+       },
+       {
+        "question": "Taking great care over details?",
+        "answer": "Painstaking"
+       },
+       {
+        "question": "Making slow, steady and perhaps uninspired progress?",
+        "answer": "Plodding"
+       }
+      ],
+      "rest": "The same work can fit more than one."
+     }
+    }
+   ],
    "number": 22,
    "previous": "8bf235e4",
    "next": "19ae2653",
@@ -934,7 +2026,47 @@
     }
    ],
    "explanation": "Flambeau calls his imitation dexterous, as if choosing the right house for a theft took the skill of a writer choosing a setting. He is so pleased to have brought off a “cosy” Christmas crime that even his repentance strikes him as rather badly timed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/adroit+deft+dexterous",
+     "gloss": "clever or resourceful in handling things, neat in execution, and nimble with the hands or mind",
+     "parting": "Adroit, deft and dexterous all praise skillful handling and can describe both physical and mental skill. Adroit suggests clever or resourceful handling, including when a situation is difficult. Deft suggests neat, skillful execution, often with apparent ease. Dexterous especially suggests skill with the hands, but also extends to mental agility. The same action can deserve more than one of these words.",
+     "test": "Which word emphasizes resourcefulness in handling a tricky situation? *Adroit*. Neat, skillful execution? *Deft*. Which word is especially associated with skillful use of the hands? *Dexterous*. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "adroit",
+       "met": false
+      },
+      {
+       "word": "deft",
+       "met": false
+      },
+      {
+       "word": "dexterous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes resourcefulness in handling a tricky situation?",
+        "answer": "Adroit"
+       },
+       {
+        "question": "Neat, skillful execution?",
+        "answer": "Deft"
+       },
+       {
+        "question": "Which word is especially associated with skillful use of the hands?",
+        "answer": "Dexterous"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 23,
    "previous": "c3065f57",
    "next": "44a8798c",
@@ -971,7 +2103,47 @@
     }
    ],
    "explanation": "The bourgeois conventions are the familiar ways of a comfortable middle-class household. Its very ordinariness helps the players invent. One costume looks remarkably like the lampshade from the sitting room, and the kitchen flour does nicely for white face paint.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/bourgeois+middle-class+suburban",
+     "gloss": "middle-class values or membership in the middle or capitalist class, a social position between the working and upper classes, and city outskirts or comfortable conformity",
+     "parting": "Bourgeois, middle-class and suburban can describe the same household while pointing to different things. Middle-class names a social position tied to particular occupations, education, resources and expectations, with boundaries that vary by place and period. Bourgeois can refer to that class, to owners of capital in Marxist usage or critically to values seen as conventional and materialistic. Suburban first describes areas on the outskirts of a city, and sometimes carries a judgment of comfortable conformity.",
+     "test": "Which word can name owners of capital in Marxist usage or express criticism of conventional, materialistic values? *Bourgeois*. A social position between the working and upper classes, varying by place and time? *Bourgeois* or *middle-class*. On a city’s outskirts, or suggesting comfortable conformity? *Suburban*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bourgeois",
+       "met": true
+      },
+      {
+       "word": "middle-class",
+       "met": false
+      },
+      {
+       "word": "suburban",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word can name owners of capital in Marxist usage or express criticism of conventional, materialistic values?",
+        "answer": "Bourgeois"
+       },
+       {
+        "question": "A social position between the working and upper classes, varying by place and time?",
+        "answer": "Bourgeois or middle-class"
+       },
+       {
+        "question": "On a city’s outskirts, or suggesting comfortable conformity?",
+        "answer": "Suburban"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 24,
    "previous": "19ae2653",
    "next": "380646b7",
@@ -1008,7 +2180,51 @@
     }
    ],
    "explanation": "To denounce something is to speak out forcefully against it. Fischer suspects the man who talks Socialism. Brown thinks a thief would go further than keeping quiet about it. He might make a great show of condemning it. Brown delivers that forceful word “demurely,” with the mildest of manners.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/deplore+decry+denounce",
+     "gloss": "strongly regret or disapprove, criticize openly, or condemn forcefully or inform against someone",
+     "parting": "Deplore, decry and denounce can all express disapproval, and how strongly someone disapproves need not settle which word fits. Deplore commonly combines disapproval with regret and also has an older sense of grieving over a loss. Decry emphasizes openly criticizing someone or something as bad or worthless. Denounce emphasizes forceful, often public condemnation; denouncing someone to the authorities means informing against them.",
+     "test": "Strong regret or disapproval? Deplore. Which word stresses running someone or something down in public? Decry. Publicly condemning a wrong? Decry or denounce. Informing against someone? Denounce.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deplore",
+       "met": false
+      },
+      {
+       "word": "decry",
+       "met": false
+      },
+      {
+       "word": "denounce",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Strong regret or disapproval?",
+        "answer": "Deplore"
+       },
+       {
+        "question": "Which word stresses running someone or something down in public?",
+        "answer": "Decry"
+       },
+       {
+        "question": "Publicly condemning a wrong?",
+        "answer": "Decry or denounce"
+       },
+       {
+        "question": "Informing against someone?",
+        "answer": "Denounce"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "44a8798c",
    "next": "b413a339",
@@ -1045,7 +2261,47 @@
     }
    ],
    "explanation": "To be startled is to be taken by surprise so suddenly that you might jump. Chesterton gives the word to the stillness that falls instead. Then Brown breaks the silence by laughing so hard that Fischer has to prompt him for the three words that explain the joke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "surprise/k/startled+alarmed+shaken",
+     "gloss": "a sudden jolt, fear of trouble and a loss of calm",
+     "parting": "Startled, alarmed and shaken describe different reactions to something sudden or troubling, and they can happen together. Startled describes the jolt caused by something sudden. Alarmed describes fear or concern that something is wrong or may go wrong. Shaken means something has upset your calm or confidence, and you may tremble or feel weak. These are not fixed stages: someone can be alarmed without being startled, or shaken while the danger is still unfolding.",
+     "test": "A jolt from something sudden? *Startled*. Fear or concern that something is wrong or may go wrong? *Alarmed*. Composure disturbed, perhaps visibly? *Shaken*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "startled",
+       "met": true
+      },
+      {
+       "word": "alarmed",
+       "met": false
+      },
+      {
+       "word": "shaken",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A jolt from something sudden?",
+        "answer": "Startled"
+       },
+       {
+        "question": "Fear or concern that something is wrong or may go wrong?",
+        "answer": "Alarmed"
+       },
+       {
+        "question": "Composure disturbed, perhaps visibly?",
+        "answer": "Shaken"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "380646b7",
    "next": "f2de05b2",
@@ -1119,7 +2375,47 @@
     }
    ],
    "explanation": "Brown ventures his question as if speaking up at all took some nerve. The man at the door gives him a confident answer. All Brown has to risk now is a second little question about the footprints between the man’s boots.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/venture+dare+presume",
+     "gloss": "trying something risky, showing courage or defiance, or assuming a right you may not have",
+     "parting": "Venture, dare and presume can all describe saying or doing something that someone might object to. Venture and dare can also describe taking a risk. Venture often introduces a remark tentatively or politely; dare brings out the courage or defiance involved. “Venture to ask” and “dare to ask” can describe the same question. “Presume to” treats an action as taking a liberty or assuming a right that may not be justified. It can accuse someone of overstepping, or acknowledge that possibility in your own apology. “How dare you” can express a similar objection.",
+     "test": "Risking an unwelcome or uncertain step? Venture or dare. Courage to act, or defiance in acting? Dare. Possibly overstepping? Presume. Venture and dare may fit the same action; “how dare you” and “do not presume to” can both object to a liberty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venture",
+       "met": true
+      },
+      {
+       "word": "dare",
+       "met": false
+      },
+      {
+       "word": "presume",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Risking an unwelcome or uncertain step?",
+        "answer": "Venture or dare"
+       },
+       {
+        "question": "Courage to act, or defiance in acting?",
+        "answer": "Dare"
+       },
+       {
+        "question": "Possibly overstepping?",
+        "answer": "Presume"
+       }
+      ],
+      "rest": "Venture and dare may fit the same action; “how dare you” and “do not presume to” can both object to a liberty."
+     }
+    }
+   ],
    "number": 28,
    "previous": "f2de05b2",
    "next": "250c5b61",
@@ -1202,7 +2498,86 @@
     }
    ],
    "explanation": "Showy clothes are bright or elaborate enough to draw the eye. Brown gives the invisible man three splendid colors, and Angus wonders which of them is “raving mad,” or utterly mad. The answer walks right past them. They see those colors so often on a postman that they scarcely see the man.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "theatricality-and-understatement/k/showy+flashy+ostentatious",
+     "gloss": "eye-catching, brash in style, and meant to impress or attract notice",
+     "parting": "Showy, flashy and ostentatious can all describe a display that draws attention. Showy emphasizes an eye-catching appearance and can praise flowers as well as criticize clothes or behavior. Flashy suggests a striking, brash style, often judged tasteless; the display may be costly rather than cheap. Ostentatious emphasizes an apparent wish to impress or attract notice, whether through possessions, generosity, piety or another display. The same outfit or action may fit more than one word; the three words do not mark fixed degrees of disapproval.",
+     "test": "Eye-catching appearance foremost? *Showy*. Striking, brash style, often judged tasteless? *Flashy*. A display meant to impress or attract notice? *Ostentatious*. More than one can describe the same display.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "showy",
+       "met": true
+      },
+      {
+       "word": "flashy",
+       "met": false
+      },
+      {
+       "word": "ostentatious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Eye-catching appearance foremost?",
+        "answer": "Showy"
+       },
+       {
+        "question": "Striking, brash style, often judged tasteless?",
+        "answer": "Flashy"
+       },
+       {
+        "question": "A display meant to impress or attract notice?",
+        "answer": "Ostentatious"
+       }
+      ],
+      "rest": "More than one can describe the same display."
+     }
+    },
+    {
+     "id": "clarity-of-thought/k/delirious+manic+raving",
+     "gloss": "acutely confused or wild with joy, full of frantic energy, or talking wildly",
+     "parting": "Delirious, manic and raving can all describe a person in an extreme state, with the emphasis on confusion or wild joy, frantic energy or wild speech. In medicine, delirious means affected by delirium, a disturbed and confused mental state; in everyday use it also describes wild joy or excitement, as in a delirious crowd. In medicine, manic relates to mania, a state of abnormally elevated or irritable mood with increased energy or activity. In everyday use, it can suggest driven, racing energy and can describe a mood, a person or a schedule. Raving can describe wild or irrational talk, as in fever or fury. In raving mad, it only intensifies the word mad. To rave about something is to praise it enthusiastically. The everyday uses diagnose nothing.",
+     "test": "Confused, as with fever, or wild with joy? *Delirious*. Frantic, racing energy? *Manic*. Talking wildly? *Raving*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "delirious",
+       "met": false
+      },
+      {
+       "word": "manic",
+       "met": false
+      },
+      {
+       "word": "raving",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Confused, as with fever, or wild with joy?",
+        "answer": "Delirious"
+       },
+       {
+        "question": "Frantic, racing energy?",
+        "answer": "Manic"
+       },
+       {
+        "question": "Talking wildly?",
+        "answer": "Raving"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "250c5b61",
    "next": "8314d2f5",
@@ -1239,7 +2614,47 @@
     }
    ],
    "explanation": "To connect the objects plausibly is to tell a story about them that someone could believe. Brown can do that several times over with the very same objects. Each extra theory makes it clearer why a good fit alone cannot tell him which story is true.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/plausible+credible+believable",
+     "gloss": "seeming reasonable or likely, convincing enough to be taken seriously, or able to be accepted as true (the three meanings overlap considerably)",
+     "parting": "Plausible, credible and believable overlap: the same explanation can be all three. Plausible emphasizes seeming reasonable or likely to be true. It can express genuine approval, though a plausible excuse or liar may invite doubt. Credible and believable both mean capable of being believed; believable is the plainer word. Credible often suits evidence, witnesses and serious claims, but both words also describe convincing fiction. None guarantees truth, and credible does not require stronger evidence than believable.",
+     "test": "Seeming reasonable or likely? Plausible. Emphasizing that an account can be believed? Credible or believable. Something you can accept as true, in plainer words? Believable. Credible and believable can both describe an account you can accept as true. All three words overlap; they are not three grades of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plausible",
+       "met": true
+      },
+      {
+       "word": "credible",
+       "met": false
+      },
+      {
+       "word": "believable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeming reasonable or likely?",
+        "answer": "Plausible"
+       },
+       {
+        "question": "Emphasizing that an account can be believed?",
+        "answer": "Credible or believable"
+       },
+       {
+        "question": "Something you can accept as true, in plainer words?",
+        "answer": "Believable"
+       }
+      ],
+      "rest": "Credible and believable can both describe an account you can accept as true. All three words overlap; they are not three grades of certainty."
+     }
+    }
+   ],
    "number": 31,
    "previous": "d6be7fea",
    "next": "730e0ce4",
@@ -1285,7 +2700,82 @@
     }
    ],
    "explanation": "To repress an impulse is to hold it back. Brown checks a momentary urge to dance, one that lasts only an instant. But his words have already given him away. Only a man wild with relief could put the dentist in the same breath as sunrise and birdsong.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "composure/k/repress+suppress",
+     "gloss": "keeping feelings down or out of awareness, and holding back feelings, symptoms or information",
+     "parting": "Repress and suppress overlap when they mean holding back a feeling or its expression: either can describe checking anger or a laugh. Yet each is more usual in certain contexts. Repress can suggest feelings kept down over time, and in psychological writing it can mean keeping them out of awareness. Suppress is also the usual choice for preventing information from becoming public or stopping a symptom. Even so, do not read that specialized contrast into every ordinary sentence: repressing anger does not have to be unconscious, and suppress is not limited to a single moment.",
+     "test": "Keeping feelings out of awareness in the psychological sense? *Repress*. Which verb is usual for preventing publication or stopping a cough? *Suppress*. Holding back anger or a laugh? *Repress* or *suppress*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "repress",
+       "met": true
+      },
+      {
+       "word": "suppress",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keeping feelings out of awareness in the psychological sense?",
+        "answer": "Repress"
+       },
+       {
+        "question": "Which verb is usual for preventing publication or stopping a cough?",
+        "answer": "Suppress"
+       },
+       {
+        "question": "Holding back anger or a laugh?",
+        "answer": "Repress or suppress"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "duration/k/evanescent+passing+momentary",
+     "gloss": "fading away, temporary or very brief",
+     "parting": "Evanescent, passing and momentary all describe something that does not last. Evanescent is literary and emphasizes fading or vanishing. Passing is the ordinary word for something temporary, such as an interest or phase. Momentary emphasizes a very brief duration, as in a pause or glimpse. A feeling can be both passing and evanescent, or momentary and evanescent; these are differences of emphasis, not precise units of time.",
+     "test": "Fading or vanishing, in literary language? *Evanescent*. An everyday word for a temporary interest or phase? *Passing*. Which word stresses that a pause or glimpse lasts only a moment? *Momentary*. More than one word can describe the same brief impression.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "evanescent",
+       "met": false
+      },
+      {
+       "word": "passing",
+       "met": false
+      },
+      {
+       "word": "momentary",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Fading or vanishing, in literary language?",
+        "answer": "Evanescent"
+       },
+       {
+        "question": "An everyday word for a temporary interest or phase?",
+        "answer": "Passing"
+       },
+       {
+        "question": "Which word stresses that a pause or glimpse lasts only a moment?",
+        "answer": "Momentary"
+       }
+      ],
+      "rest": "More than one word can describe the same brief impression."
+     }
+    }
+   ],
    "number": 32,
    "previous": "8314d2f5",
    "next": "fbab188f",
@@ -1359,7 +2849,47 @@
     }
    ],
    "explanation": "The mediaeval ballads, songs from the Middle Ages, are Father Brown’s authority on fairies. Flambeau trusts the look of the moon. Brown has read enough about fairyland to agree to go there and still think his friend ought to be wary.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "eras/k/medieval+victorian+edwardian",
+     "gloss": "the Middle Ages, which can suggest crudeness; Britain from 1837 to 1901, which can suggest strictness; and Britain from 1901 to 1910, which can evoke the leisure of the well-off",
+     "parting": "Medieval, Victorian and Edwardian all name historical periods, and people often use medieval and Victorian to criticize something in the present. Medieval belongs to the Middle Ages, roughly 500 to 1500; used as a criticism of a law, a prison or the plumbing today, it can mean cruel, crude or hopelessly behind the times. Victorian covers Queen Victoria’s reign, 1837 to 1901; as a judgment it can suggest strict respectability or prudishness: Victorian ideas about children. Edwardian refers to Edward VII’s short reign from 1901 to 1910, though the term often covers the years up to 1914. It mostly stays a period word; when it carries a mood, it usually recalls the leisured comfort of the well-off before the First World War, an image that leaves out the hardship of those years.",
+     "test": "The Middle Ages, or, figuratively, cruel, crude or behind the times? *Medieval*. Queen Victoria’s reign, or, figuratively, strict about propriety or easily shocked? *Victorian*. The years from 1901 to about 1914? *Edwardian*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "medieval",
+       "met": true
+      },
+      {
+       "word": "Victorian",
+       "met": false
+      },
+      {
+       "word": "Edwardian",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The Middle Ages, or, figuratively, cruel, crude or behind the times?",
+        "answer": "Medieval"
+       },
+       {
+        "question": "Queen Victoria’s reign, or, figuratively, strict about propriety or easily shocked?",
+        "answer": "Victorian"
+       },
+       {
+        "question": "The years from 1901 to about 1914?",
+        "answer": "Edwardian"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "fbab188f",
    "next": "c1386e21",
@@ -1396,7 +2926,47 @@
     }
    ],
    "explanation": "To reply placidly is to answer without a trace of agitation. The old man takes the charge of theft so calmly that he volunteers a whole career of it. Even when he announces who he is, he can spare some attention for a salted almond.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/calm+serene+placid",
+     "gloss": "free from agitation, peaceful and untroubled, and undisturbed or not easily stirred",
+     "parting": "Calm, serene and placid can all describe a peaceful person or scene. Calm is the broad word for being free from agitation. Serene often suggests a particularly peaceful, untroubled quality. Placid emphasizes being undisturbed or not easily stirred. A calm expression can also be serene or placid: these words do not say whether that appearance comes naturally or takes effort, and they do not guarantee what the person feels underneath.",
+     "test": "Freedom from agitation, broadly described? *Calm*. Emphasizing a peaceful, untroubled quality? *Serene*. Emphasizing being undisturbed or not easily stirred? *Placid*. Several may fit the same expression or scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calm",
+       "met": false
+      },
+      {
+       "word": "serene",
+       "met": false
+      },
+      {
+       "word": "placid",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Freedom from agitation, broadly described?",
+        "answer": "Calm"
+       },
+       {
+        "question": "Emphasizing a peaceful, untroubled quality?",
+        "answer": "Serene"
+       },
+       {
+        "question": "Emphasizing being undisturbed or not easily stirred?",
+        "answer": "Placid"
+       }
+      ],
+      "rest": "Several may fit the same expression or scene."
+     }
+    }
+   ],
    "number": 35,
    "previous": "59e106d5",
    "next": "317145a5",
@@ -1433,7 +3003,43 @@
     }
    ],
    "explanation": "Devout means deeply and sincerely religious, and the brothers are set against each other by it: one is on his way to prayer at dawn, the other has been drinking all night. Chesterton adds a joke about whether the colonel’s glass was his last on Tuesday or his first on Wednesday.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/pious+devout+sanctimonious",
+     "gloss": "religiously devoted or making a show of goodness, and deeply religious or wholeheartedly committed",
+     "parting": "Pious and devout can both describe deep religious commitment, whether felt inwardly or shown in worship and conduct. A pious believer and a devout believer may be equally sincere. Pious also has a critical use for a show of virtue or religious goodness; devout does not ordinarily carry that suggestion. A pious hope has little prospect of fulfillment, while devout can extend to wholehearted commitment outside religion.",
+     "test": "Deep religious commitment? Pious or devout. A show of goodness, or a hope with little prospect of fulfillment? Pious. Wholehearted commitment to a cause outside religion? Devout.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pious",
+       "met": false
+      },
+      {
+       "word": "devout",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep religious commitment?",
+        "answer": "Pious or devout"
+       },
+       {
+        "question": "A show of goodness, or a hope with little prospect of fulfillment?",
+        "answer": "Pious"
+       },
+       {
+        "question": "Wholehearted commitment to a cause outside religion?",
+        "answer": "Devout"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "c1386e21",
    "next": "b56e2692",
@@ -1479,7 +3085,98 @@
     }
    ],
    "explanation": "To strut is to walk stiffly, full of your own importance. To the man in the tower even that walk looks insolent, as if the man below were openly showing him disrespect. Brown has just told us who thinks himself important enough to judge the whole world. It is the man looking down.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": true
+      },
+      {
+       "word": "swagger",
+       "met": false
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    },
+    {
+     "id": "politeness-and-rudeness/k/rude+impolite+insolent",
+     "gloss": "a direct way to criticize bad manners, a milder or more formal way to criticize them, or arrogant disrespect",
+     "parting": "Rude, impolite and insolent all criticize bad manners, and a single reply can be all three. Rude is the more direct everyday criticism; impolite can put the same judgment more mildly or formally, without being limited to small lapses. Insolent adds arrogant disrespect, whereas bad manners alone do not show arrogance or an intention to insult.",
+     "test": "Direct, everyday criticism of bad manners? Rude. Milder or more formal disapproval of manners? Impolite. Arrogant disrespect? Insolent. Rude and impolite can both fit, with impolite often sounding more restrained.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rude",
+       "met": false
+      },
+      {
+       "word": "impolite",
+       "met": false
+      },
+      {
+       "word": "insolent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Direct, everyday criticism of bad manners?",
+        "answer": "Rude"
+       },
+       {
+        "question": "Milder or more formal disapproval of manners?",
+        "answer": "Impolite"
+       },
+       {
+        "question": "Arrogant disrespect?",
+        "answer": "Insolent"
+       }
+      ],
+      "rest": "Rude and impolite can both fit, with impolite often sounding more restrained."
+     }
+    }
+   ],
    "number": 37,
    "previous": "317145a5",
    "next": "1badc52f",
@@ -1516,7 +3213,39 @@
     }
    ],
    "explanation": "Sophistries are clever arguments that sound convincing but fall apart on examination. Brown allows that they can fool the very person who uses them. If Kalon has talked himself into believing murder is permissible, Brown can at least say in his defense that he did not knowingly go against his conscience.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faulty-argument/k/sophistry+casuistry+spin",
+     "gloss": "clever but misleading reasoning and presentation slanted to favor a particular view",
+     "parting": "Sophistry and spin can both make a case seem persuasive, one through reasoning and the other through presentation. Sophistry emphasizes clever but misleading or unsound reasoning. Someone may use it deliberately to deceive others or to justify something to themselves. Spin emphasizes presentation shaped to favor an interest or interpretation, as in political publicity. It can use selective facts, omissions or misleading and false claims. The terms overlap: a misleading argument can be both sophistry and spin.",
+     "test": "Clever but unsound or misleading reasoning? *Sophistry*. Presentation shaped to favor a particular interpretation? *Spin*. The same case can involve both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sophistry",
+       "met": true
+      },
+      {
+       "word": "spin",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Clever but unsound or misleading reasoning?",
+        "answer": "Sophistry"
+       },
+       {
+        "question": "Presentation shaped to favor a particular interpretation?",
+        "answer": "Spin"
+       }
+      ],
+      "rest": "The same case can involve both."
+     }
+    }
+   ],
    "number": 38,
    "previous": "b56e2692",
    "next": "49b0ea9c",
@@ -1553,7 +3282,39 @@
     }
    ],
    "explanation": "A stoic can bear hardship without showing distress. Brown thinks Kalon has carried that self-control a shade too far. A man might master his fear a moment after a crash and a scream. Kalon never even turned his head. To Brown that missing first movement means he knew what was coming.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "composure/c/stoic+stoical",
+     "gloss": "a noun or adjective for bearing hardship without complaint, and an adjective only",
+     "parting": "Stoic and stoical are equivalent adjectives for bearing pain or hardship without complaint or much outward emotion. Stoic can also be a noun naming someone who responds that way; stoical cannot. A stoic silence and a stoical silence describe the same quality, without meaning that the person feels no pain. With a capital, Stoic refers to the ancient school of philosophy from which the everyday words developed.",
+     "test": "A noun for someone who endures without complaint? Stoic. An adjective for enduring without complaint? Stoic or stoical. Stoic also works as an adjective, with no difference in degree of endurance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stoic",
+       "met": true
+      },
+      {
+       "word": "stoical",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A noun for someone who endures without complaint?",
+        "answer": "Stoic"
+       },
+       {
+        "question": "An adjective for enduring without complaint?",
+        "answer": "Stoic or stoical"
+       }
+      ],
+      "rest": "Stoic also works as an adjective, with no difference in degree of endurance."
+     }
+    }
+   ],
    "number": 39,
    "previous": "1badc52f",
    "next": "7068064e",
@@ -1599,7 +3360,47 @@
     }
    ],
    "explanation": "A treacherous Hector would betray someone who trusted him. A timid Achilles would shrink from a fight. Brown chooses two heroes of the Trojan War so that Flambeau can feel how startling each change of character would be, even before he knows what happened between the two modern soldiers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/treacherous+traitorous+disloyal",
+     "gloss": "deceitfully breaking trust, betraying your own side or cause, and failing in loyalty more broadly",
+     "parting": "Treacherous, traitorous and disloyal overlap in describing failures of loyalty. Treacherous emphasizes deceitful betrayal or untrustworthiness. Traitorous describes turning against your own side, especially your country or cause, though it can apply to personal betrayal too. Disloyal is the broader word for failing in loyalty and can cover conduct short of betrayal. One act may fit all three. Treacherous also has a separate physical sense for hidden or unpredictable danger.",
+     "test": "Deceitful betrayal foremost? Treacherous. Betrayal characterized as a traitor’s act? Traitorous. Failure of loyalty more broadly? Disloyal. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "treacherous",
+       "met": true
+      },
+      {
+       "word": "traitorous",
+       "met": false
+      },
+      {
+       "word": "disloyal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deceitful betrayal foremost?",
+        "answer": "Treacherous"
+       },
+       {
+        "question": "Betrayal characterized as a traitor’s act?",
+        "answer": "Traitorous"
+       },
+       {
+        "question": "Failure of loyalty more broadly?",
+        "answer": "Disloyal"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 40,
    "previous": "49b0ea9c",
    "next": "e31a8877",
@@ -1645,7 +3446,90 @@
     }
    ],
    "explanation": "Brown repeats his question obstinately, sticking to it when Flambeau wants an explanation. Everyone remembers seeing the sword broken. Brown keeps asking who saw it whole. Flambeau stands bewildered until Brown locates the missing piece under a monument. Then he seems “galvanised into existence,” jolted into speech as if an electric current had brought him to life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    },
+    {
+     "id": "leadership-and-tyranny/k/magnetic+galvanizing+inspiring",
+     "gloss": "a pull, a jolt and a lift",
+     "parting": "Something magnetic, galvanizing or inspiring has a strong effect on people, working like a pull, a jolt or a lift. Magnetic is about attraction: people are drawn toward a person, performance or place, whether or not they are led anywhere. Something galvanizing shocks or excites people into action. The word evokes an electric jolt. Inspiring awakens enthusiasm, hope or confidence; a book, a prospect or an example can be inspiring as readily as a person.",
+     "test": "Drawing people in? *Magnetic*. Shocking or exciting people into action as if with a jolt? *Galvanizing*. Awakening enthusiasm or hope? *Inspiring*. One speaker can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "magnetic",
+       "met": false
+      },
+      {
+       "word": "galvanizing",
+       "met": true
+      },
+      {
+       "word": "inspiring",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Drawing people in?",
+        "answer": "Magnetic"
+       },
+       {
+        "question": "Shocking or exciting people into action as if with a jolt?",
+        "answer": "Galvanizing"
+       },
+       {
+        "question": "Awakening enthusiasm or hope?",
+        "answer": "Inspiring"
+       }
+      ],
+      "rest": "One speaker can be all three."
+     }
+    }
+   ],
    "number": 41,
    "previous": "7068064e",
    "next": "47fd50bd",
@@ -1682,7 +3566,47 @@
     }
    ],
    "explanation": "Calling the tower prosaic takes some of the romance out of living in one. This tower stands so close to a railway that passing trains shake its walls. Once that everyday nuisance is firmly in mind, Chesterton can get a surprise just by exchanging the house and the train in his sentence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/prosaic+mundane+pedestrian",
+     "gloss": "unpoetic, everyday and uninspired",
+     "parting": "Prosaic, mundane and pedestrian can all describe something ordinary, with nothing to lift it. Mundane and prosaic can be neutral, as when they describe a practical question or an ordinary reason, while pedestrian usually expresses disappointment. Mundane describes the everyday round of chores and routine, ordinary and often dull: a mundane question about parking. Prosaic means matter-of-fact rather than poetic, and can suggest a lack of imagination; a prosaic reason is simply the ordinary one, whereas calling a writer prosaic is a criticism. Pedestrian, from the Latin for going on foot, expresses criticism when used of work or style: something that walks where it should fly, dull and without inspiration.",
+     "test": "Matter-of-fact in tone, with little sense of poetry? *Prosaic*. Everyday and routine, perhaps dull? *Mundane* or *prosaic*. Dull and uninspired in execution? *Pedestrian*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prosaic",
+       "met": true
+      },
+      {
+       "word": "mundane",
+       "met": false
+      },
+      {
+       "word": "pedestrian",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Matter-of-fact in tone, with little sense of poetry?",
+        "answer": "Prosaic"
+       },
+       {
+        "question": "Everyday and routine, perhaps dull?",
+        "answer": "Mundane or prosaic"
+       },
+       {
+        "question": "Dull and uninspired in execution?",
+        "answer": "Pedestrian"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "e31a8877",
    "next": "3abb0720",
@@ -1728,7 +3652,90 @@
     }
    ],
    "explanation": "Conceivable means possible even to imagine. Brown is willing to imagine Royce very drunk indeed. He still cannot picture him aiming for a neck and getting a leg. Brown speaks so volubly, the words tumbling out so fast, that the inspector never gets a turn. He saves the whisky for last. Could a “dipsomaniac,” a man with an uncontrollable craving for drink, really have fought for the bottle just to throw it aside?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/likely+probable+plausible",
+     "gloss": "expected, expected in slightly more formal language, believable or imaginable",
+     "parting": "An explanation can be likely or probable if you expect it to be true, plausible if it sounds reasonable or conceivable if you can imagine it. Likely and probable both describe what is expected to be true or to happen; likely is the everyday choice, while probable is slightly more formal. Use “likely to win” or “it is probable that they will win.” Plausible describes what seems reasonable or believable; an explanation can be both plausible and probable. Conceivable means possible to imagine or think of, without saying anything about the chances. A conceivable explanation may also be plausible and probable, though calling it merely conceivable can express doubt.",
+     "test": "Expected to be true or to happen? Likely or probable. Seems reasonable or believable? Plausible. Possible to imagine? Conceivable. The same explanation may fit all four; say “likely to win” or “it is probable that they will win.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "likely",
+       "met": false
+      },
+      {
+       "word": "probable",
+       "met": false
+      },
+      {
+       "word": "plausible",
+       "met": false
+      },
+      {
+       "word": "conceivable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Expected to be true or to happen?",
+        "answer": "Likely or probable"
+       },
+       {
+        "question": "Seems reasonable or believable?",
+        "answer": "Plausible"
+       },
+       {
+        "question": "Possible to imagine?",
+        "answer": "Conceivable"
+       }
+      ],
+      "rest": "The same explanation may fit all four; say “likely to win” or “it is probable that they will win.”"
+     }
+    },
+    {
+     "id": "ways-of-speaking/k/garrulous+voluble+loquacious",
+     "gloss": "excessive talk, a ready flow of words or a formal way to say someone talks a lot",
+     "parting": "Garrulous, voluble and loquacious describe how much someone talks or how readily the words flow. Garrulous usually criticizes excessive talk, especially about minor matters, though the speaker may be described affectionately. Voluble emphasizes words flowing readily and fluently, often rapidly, though the thoughts need not be coherent. Loquacious is a formal word for talkative. The three can overlap: a ready flow of words may also seem excessive or trivial.",
+     "test": "Excessive talk, especially about minor matters? Garrulous. A ready, fluent flow of words? Voluble. Talkative in more formal wording? Loquacious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "garrulous",
+       "met": false
+      },
+      {
+       "word": "voluble",
+       "met": true
+      },
+      {
+       "word": "loquacious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excessive talk, especially about minor matters?",
+        "answer": "Garrulous"
+       },
+       {
+        "question": "A ready, fluent flow of words?",
+        "answer": "Voluble"
+       },
+       {
+        "question": "Talkative in more formal wording?",
+        "answer": "Loquacious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "47fd50bd",
    "next": "db0b8c98",
@@ -1765,7 +3772,47 @@
     }
    ],
    "explanation": "Grisly means gruesome enough to make you shudder. Brown lets the noose, the bloody knife and the pistol suggest every horror the word can carry before he calls them instruments of “a curious mercy.” Gilder has to ask one more question to understand why anyone trying to save Sir Aaron would have to struggle with him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dead-and-deadly/k/ghastly+macabre",
+     "gloss": "horrifying or deathly-looking (informally very unpleasant), disturbing because of a connection with death or injury, and gruesome, often involving injury or death",
+     "parting": "Ghastly, macabre and grisly all describe things that horrify or shock, though each highlights a different side: terror or a deathly look, a disturbing tie to death or injury or a sense of raw gruesomeness. Ghastly describes something horrifying or deathly-looking; informally it can simply mean very unpleasant, as in ghastly weather. Macabre emphasizes a disturbing link with death or injury, in a story, joke, image or real event. Grisly means gruesome and horrifying. Injuries, violent deaths and remains are common subjects, and an imagined horror can also be grisly. The same discovery can be all three at once, each word picking out its horror, its deathly side or its gruesomeness.",
+     "test": "Emphasizing the fright something gives you, its deathly look or simply how unpleasant it is? *Ghastly*. Emphasizing what a disturbing sight brings to mind about death or injury? *Macabre*. Emphasizing the gruesomeness of what you see or imagine? *Grisly*. The same discovery may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ghastly",
+       "met": false
+      },
+      {
+       "word": "macabre",
+       "met": false
+      },
+      {
+       "word": "grisly",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the fright something gives you, its deathly look or simply how unpleasant it is?",
+        "answer": "Ghastly"
+       },
+       {
+        "question": "Emphasizing what a disturbing sight brings to mind about death or injury?",
+        "answer": "Macabre"
+       },
+       {
+        "question": "Emphasizing the gruesomeness of what you see or imagine?",
+        "answer": "Grisly"
+       }
+      ],
+      "rest": "The same discovery may fit all three."
+     }
+    }
+   ],
    "number": 44,
    "previous": "3abb0720",
    "next": "9a1f9d9b",

@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "Egotism is excessive self-importance, often revealed in talk or writing about oneself. Thoreau expects the charge because his book will be full of “I,” then answers with a joke: other books also express a particular person’s outlook, though they may hide the pronoun. He presents his first-person writing as more open, not necessarily more self-centered.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/c/egoism+egotism",
+     "gloss": "self-interest or inflated self-importance, and excessive concern with one’s own importance",
+     "parting": "Egoism and egotism overlap in describing self-centeredness, though egoism also turns on self-interest and has a place in philosophy. Egoism emphasizes self-interest, though in everyday use it can also mean inflated self-importance. In philosophy, psychological egoism holds that self-interest ultimately motivates everything people do, while ethical egoism holds that people ought to pursue their own interests. Egotism stresses excessive self-importance, especially in thinking, speaking or writing about yourself. Calling an account egotistical or egoistic can criticize self-centeredness either way; the useful difference is whether you are stressing self-importance or self-interest.",
+     "test": "Self-interest, particularly as a motive or philosophical principle? Egoism. Excessive self-importance? Egoism or egotism. Egotism is the usual word for thinking, speaking or writing too much about your own importance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "egoism",
+       "met": false
+      },
+      {
+       "word": "egotism",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Self-interest, particularly as a motive or philosophical principle?",
+        "answer": "Egoism"
+       },
+       {
+        "question": "Excessive self-importance?",
+        "answer": "Egoism or egotism"
+       }
+      ],
+      "rest": "Egotism is the usual word for thinking, speaking or writing too much about your own importance."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "fc93f886",
@@ -94,7 +126,78 @@
     }
    ],
    "explanation": "Resignation is acceptance of an unwelcome situation when further resistance seems useless. Confirmed means firmly settled, as in a confirmed habit. What looks like calm acceptance, Thoreau says, may be despair that has become a way of life. He calls that despair “stereotyped” because it follows the same fixed pattern even when people think they are having fun. Real play comes after work, and these people never quite stop working.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/resignation+despair",
+     "gloss": "accepting an unwelcome situation and losing hope",
+     "parting": "Resignation and despair can both be responses to a difficult situation, though one centers on acceptance and the other on hopelessness. Resignation emphasizes accepting something unwelcome because it seems unchangeable. Despair emphasizes feeling that there is no hope. Faced with the same separation, a person may accept it without being overwhelmed by hopelessness, or despair without accepting it. Both responses can also coexist.",
+     "test": "Accepting something unwelcome because it seems unchangeable? *Resignation*. Feeling there is no hope? *Despair*. Both may describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resignation",
+       "met": true
+      },
+      {
+       "word": "despair",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Accepting something unwelcome because it seems unchangeable?",
+        "answer": "Resignation"
+       },
+       {
+        "question": "Feeling there is no hope?",
+        "answer": "Despair"
+       }
+      ],
+      "rest": "Both may describe the same response."
+     }
+    },
+    {
+     "id": "will-and-stubbornness/k/confirmed+inveterate+habitual",
+     "gloss": "firmly settled, deeply rooted or regularly repeated",
+     "parting": "Confirmed, inveterate and habitual can all describe an established pattern. Confirmed emphasizes being firmly settled in a habit, belief or condition. Inveterate emphasizes how long-standing and deeply rooted a habit or tendency is, often suggesting that it would be hard to change. Habitual emphasizes what is usual or regularly repeated. All three words can describe the same smoker. Confirmed emphasizes how firmly settled the person is in the habit, inveterate how deeply rooted the habit is and habitual how regularly the person smokes. None of the words by itself says whether the habit is good or bad.",
+     "test": "Firmly settled in a habit, belief or condition? Confirmed. Long-standing and deeply rooted? Inveterate. Usual or regularly repeated? Habitual. More than one can apply.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "confirmed",
+       "met": true
+      },
+      {
+       "word": "inveterate",
+       "met": false
+      },
+      {
+       "word": "habitual",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Firmly settled in a habit, belief or condition?",
+        "answer": "Confirmed"
+       },
+       {
+        "question": "Long-standing and deeply rooted?",
+        "answer": "Inveterate"
+       },
+       {
+        "question": "Usual or regularly repeated?",
+        "answer": "Habitual"
+       }
+      ],
+      "rest": "More than one can apply."
+     }
+    }
+   ],
    "number": 2,
    "previous": "3855eb56",
    "next": "35e12eae",
@@ -152,6 +255,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -207,7 +311,39 @@
     }
    ],
    "explanation": "Precedent is the word of courts and committees, where what was decided before guides what is decided now, and in ordinary speech something is “without precedent” when nothing like it has happened. Thoreau turns the idea against itself. Precedents can only show what has already been tried, and so little has been tried that they cannot set a limit on what people are able to do. “Judge of,” meaning form a judgment about, is older usage; today we would say judge what he can do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/c/precedent+precedence",
+     "gloss": "an earlier example to follow, or priority in order, rank or importance",
+     "parting": "Precedent and precedence sound almost alike and both come from going before, but one is an example to follow and the other a place in line. A precedent is an earlier case or event used as a guide or a justification: set a precedent, without precedent. Precedence is priority in order, rank or importance: safety takes precedence over speed.",
+     "test": "An earlier example to follow? *Precedent*. Priority in order, rank or importance? *Precedence*. The plural of precedent is precedents.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precedent",
+       "met": true
+      },
+      {
+       "word": "precedence",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An earlier example to follow?",
+        "answer": "Precedent"
+       },
+       {
+        "question": "Priority in order, rank or importance?",
+        "answer": "Precedence"
+       }
+      ],
+      "rest": "The plural of precedent is precedents."
+     }
+    }
+   ],
    "number": 4,
    "previous": "35e12eae",
    "next": "a1dbc80d",
@@ -244,7 +380,43 @@
     }
    ],
    "explanation": "A vantage is a position that gives an advantage, here a clearer perspective for judging. Thoreau’s “vantage ground” expresses the idea also found in vantage point. He makes poverty, when it is freely chosen, the high ground from which a person can look at human life clearly, because someone who owns little has little to defend and little to be distracted by.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/vantage+standpoint+viewpoint",
+     "gloss": "a good place to see from or a perspective, a position to judge from, and a way of looking",
+     "parting": "Vantage, standpoint and viewpoint all name a place to see or judge from. A vantage, usually heard in vantage point, is a position that gives a good view. Used figuratively, vantage point can simply mean the perspective someone has. A hilltop offers a literal vantage, while distance or long experience can offer a figurative one. The word began as a shortened form of advantage. A standpoint can be a literal place to look from, but it usually means the position from which someone judges something. It often comes from their circumstances, interests or principles, as in judging from the standpoint of a believer. A viewpoint is a way of looking at something, often close to an opinion, and can also be a literal place to look from.",
+     "test": "A hilltop from which someone can see the whole valley? *Vantage*, *standpoint* or *viewpoint*. Someone’s opinion on an issue? *Standpoint* or *viewpoint*. Vantage point often suggests the advantage of a good view, while standpoint often draws attention to what shapes someone’s judgment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vantage",
+       "met": true
+      },
+      {
+       "word": "standpoint",
+       "met": false
+      },
+      {
+       "word": "viewpoint",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A hilltop from which someone can see the whole valley?",
+        "answer": "Vantage, standpoint or viewpoint"
+       },
+       {
+        "question": "Someone’s opinion on an issue?",
+        "answer": "Standpoint or viewpoint"
+       }
+      ],
+      "rest": "Vantage point often suggests the advantage of a good view, while standpoint often draws attention to what shapes someone’s judgment."
+     }
+    }
+   ],
    "number": 5,
    "previous": "d13968d1",
    "next": "6de13b7a",
@@ -320,6 +492,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -416,7 +589,43 @@
     }
    ],
    "explanation": "Becoming says that clothes suit their wearer, and it usually praises a hat or a color for flattering a face. Thoreau stretches it from looks to fitness for the moment. Purple was the color of kings and emperors, the most splendid thing a person could wear, and for a soldier struck by a cannonball rags are just as fitting.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dress/k/becoming+flattering+suitable",
+     "gloss": "attractive on the wearer, making someone look good or presenting them favorably, or appropriate for a person, purpose or occasion",
+     "parting": "Becoming, flattering and suitable can describe clothes, but looking good on someone and being right for an occasion are different judgments. Becoming and flattering both describe clothes that make the wearer look attractive, and the same dress can be both. Becoming sounds more old-fashioned. Flattering also applies readily to photographs, portraits and descriptions that present someone favorably. Suitable means appropriate for a person, purpose or occasion. Clothes can be suitable for an activity without being particularly becoming or flattering, or attractive without being suitable for the occasion.",
+     "test": "Does it make the wearer look attractive? *Becoming* or *flattering*. Is it appropriate for the person, activity or occasion? *Suitable*. The same clothes can satisfy both questions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "becoming",
+       "met": true
+      },
+      {
+       "word": "flattering",
+       "met": false
+      },
+      {
+       "word": "suitable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does it make the wearer look attractive?",
+        "answer": "Becoming or flattering"
+       },
+       {
+        "question": "Is it appropriate for the person, activity or occasion?",
+        "answer": "Suitable"
+       }
+      ],
+      "rest": "The same clothes can satisfy both questions."
+     }
+    }
+   ],
    "number": 8,
    "previous": "c7c67007",
    "next": "ef98553d",
@@ -474,6 +683,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -529,7 +739,47 @@
     }
    ],
    "explanation": "Consummate means supremely skilled, or complete and perfect in a quality, and consummate skill is one of its most common pairings. Thoreau uses the phrase with heavy irony. The farmer’s skill is real, and the finely sprung trap he sets is built to catch “comfort and independence.” Then he steps into it himself, caught by the very property meant to free him. The more perfect the skill, the more complete the self-defeat, which is why the grand word sharpens the joke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/accomplished+consummate+masterly",
+     "gloss": "highly skilled, supremely skilled or complete in some respect, and showing an expert’s command",
+     "parting": "Accomplished, consummate and masterly can all praise high skill in a person or performance. Accomplished means highly skilled, often suggesting developed ability. Masterly emphasizes the command of a master; consummate suggests skill at its highest or most complete level. These are differences of emphasis, not fixed grades. Consummate also means complete or supreme in a quality, whether admirable or not: consummate happiness, a consummate fool.",
+     "test": "Showing high skill? *Accomplished*, *consummate* or *masterly*. Suggesting skill at its highest level? *Consummate*. Suggesting an expert’s command? *Masterly*. All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accomplished",
+       "met": false
+      },
+      {
+       "word": "consummate",
+       "met": true
+      },
+      {
+       "word": "masterly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing high skill?",
+        "answer": "Accomplished, consummate or masterly"
+       },
+       {
+        "question": "Suggesting skill at its highest level?",
+        "answer": "Consummate"
+       },
+       {
+        "question": "Suggesting an expert’s command?",
+        "answer": "Masterly"
+       }
+      ],
+      "rest": "All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool."
+     }
+    }
+   ],
    "number": 10,
    "previous": "ef98553d",
    "next": "78de9b1a",
@@ -575,7 +825,94 @@
     }
    ],
    "explanation": "A precept is a rule meant to guide how people act or think, the kind of advice parents and preachers give, and “by precept and example” is the old pairing for teaching through what you say and what you do. Thoreau’s respectable citizen teaches “gravely,” with all the weight of a moral lesson, and the lesson turns out to be the need for superfluous things, more than anyone needs. Glow-shoes is an old name for galoshes, overshoes worn against the wet. Superfluous judges the rooms and equipment by need, not their price or quality. The joke comes to a point in “empty guest chambers for empty guests,” where empty slides from the rooms to the people: the spare rooms hold nothing, and the guests, the phrase suggests, have little in them either.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/creed+tenet+doctrine",
+     "gloss": "a set or statement of beliefs or a principle to live by, a belief someone holds, a teaching or set of teachings, and a rule for conduct",
+     "parting": "Creed, tenet, doctrine and precept all name beliefs or rules that guide thought, teaching or conduct. A creed is a statement or set of beliefs, or a guiding principle someone lives by. A tenet is a belief or principle held to be true, often within a larger system. A doctrine is a principle or body of teaching. A precept is a rule meant to guide conduct. The same principle can fit more than one description: honesty may be someone’s personal creed, a tenet of their philosophy, a doctrine they teach and a precept they follow.",
+     "test": "A set or statement of the beliefs someone lives by? Creed. Is the emphasis on one particular belief someone holds within a larger system? Tenet. A belief or set of beliefs that a group teaches? Doctrine. Is the emphasis on what the rule tells someone to do? Precept. One principle can fit several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "creed",
+       "met": false
+      },
+      {
+       "word": "tenet",
+       "met": false
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      },
+      {
+       "word": "precept",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A set or statement of the beliefs someone lives by?",
+        "answer": "Creed"
+       },
+       {
+        "question": "Is the emphasis on one particular belief someone holds within a larger system?",
+        "answer": "Tenet"
+       },
+       {
+        "question": "A belief or set of beliefs that a group teaches?",
+        "answer": "Doctrine"
+       },
+       {
+        "question": "Is the emphasis on what the rule tells someone to do?",
+        "answer": "Precept"
+       }
+      ],
+      "rest": "One principle can fit several of these descriptions."
+     }
+    },
+    {
+     "id": "effort-and-efficiency/k/otiose+idle+superfluous",
+     "gloss": "lacking substance, unnecessary or uncalled for",
+     "parting": "Idle, superfluous and gratuitous can all criticize something as empty, unnecessary or unjustified. Idle talk, threats or fears lack useful purpose, serious intent or real grounds. Superfluous means more than is needed or wanted: superfluous words, a superfluous visit. Gratuitous means uncalled for or lacking justification: a gratuitous insult or gratuitous worry. Something gratuitous can still have a motive; the word questions whether it is warranted.",
+     "test": "Lacking serious intent, useful purpose or real grounds? *Idle*. More than is needed or wanted? *Superfluous*. Uncalled for or lacking justification? *Gratuitous*. A threat or remark may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "superfluous",
+       "met": true
+      },
+      {
+       "word": "gratuitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking serious intent, useful purpose or real grounds?",
+        "answer": "Idle"
+       },
+       {
+        "question": "More than is needed or wanted?",
+        "answer": "Superfluous"
+       },
+       {
+        "question": "Uncalled for or lacking justification?",
+        "answer": "Gratuitous"
+       }
+      ],
+      "rest": "A threat or remark may fit more than one description."
+     }
+    }
+   ],
    "number": 11,
    "previous": "703d8560",
    "next": "e5d3a145",
@@ -612,7 +949,47 @@
     }
    ],
    "explanation": "A predicament is a difficult or awkward situation, often hard to get out of and sometimes faintly comic. Thoreau’s example is a perfect one. A man has been earnest, eager and serious, about meeting a famous deaf woman, and when he is handed one end of her ear trumpet, a horn held to the ear to help a deaf person hear, he finds he has nothing to say. Here the man’s difficulty is his embarrassment when he finally gets the introduction he wanted. Thoreau imagines Maine and Texas in the man’s position. They may gain a fast way to talk before they have anything to say. The last sentence draws the moral, that speed of talk has been mistaken for its sense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/predicament+plight+dilemma",
+     "gloss": "an awkward position, an unfortunate situation that often stirs concern, and a hard choice or difficult problem",
+     "parting": "Predicament, plight and dilemma all name a hard situation, though each tends to bring out something different. A predicament is a difficult, unpleasant or embarrassing position. Plight emphasizes an unfortunate condition and often invites concern. Dilemma commonly emphasizes a hard choice, though it also has the broader meaning of a difficult problem. The three can overlap: a person facing a dilemma may also be in a predicament or a plight.",
+     "test": "A difficult situation someone is caught in? *Predicament*, *plight* or *dilemma*. An unfortunate condition inviting concern? *Plight*. Emphasizing a hard choice between alternatives? *Dilemma*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "predicament",
+       "met": true
+      },
+      {
+       "word": "plight",
+       "met": false
+      },
+      {
+       "word": "dilemma",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A difficult situation someone is caught in?",
+        "answer": "Predicament, plight or dilemma"
+       },
+       {
+        "question": "An unfortunate condition inviting concern?",
+        "answer": "Plight"
+       },
+       {
+        "question": "Emphasizing a hard choice between alternatives?",
+        "answer": "Dilemma"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "78de9b1a",
    "next": "1c55e968",
@@ -649,7 +1026,55 @@
     }
    ],
    "explanation": "Bestow is a formal verb for giving. Thoreau questions the value of generous donations when the giver’s way of life helps create the suffering being relieved. Hacking at branches treats visible effects; striking at the root addresses their cause. By his account, even the most generous giver may be one more of the thousand hacking at the branches.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "giving-and-taking/k/give+grant+bestow",
+     "gloss": "giving in the everyday sense, allowing a request or giving a right, giving formally, or furnishing lasting funds or a quality",
+     "parting": "Give, grant, bestow and endow describe ways of providing something, from an ordinary gift to permission, an honor or lasting support. Give is the everyday verb for letting someone have something. Grant often means allowing what is requested or providing something within one’s power, such as leave, an interview or a right. Bestow is more formal and can lend a ceremonial air to an honor or favor, though with a smile or glance it may sound playful. Endow can mean setting up lasting financial support, as with a fund for a college or prize. Endowed with describes possessing a quality or capacity, often presented as a gift or natural aptitude.",
+     "test": "The everyday word for letting someone have something? Give. Emphasizing the giver’s authority to approve a request? Grant. Presenting an honor, gift or favor with a formal tone? Bestow. Providing lasting funds, or furnishing a person or thing with a quality? Endow. The same honor may be given, granted or bestowed; grant often emphasizes allowing a request.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "give",
+       "met": false
+      },
+      {
+       "word": "grant",
+       "met": false
+      },
+      {
+       "word": "bestow",
+       "met": true
+      },
+      {
+       "word": "endow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for letting someone have something?",
+        "answer": "Give"
+       },
+       {
+        "question": "Emphasizing the giver’s authority to approve a request?",
+        "answer": "Grant"
+       },
+       {
+        "question": "Presenting an honor, gift or favor with a formal tone?",
+        "answer": "Bestow"
+       },
+       {
+        "question": "Providing lasting funds, or furnishing a person or thing with a quality?",
+        "answer": "Endow"
+       }
+      ],
+      "rest": "The same honor may be given, granted or bestowed; grant often emphasizes allowing a request."
+     }
+    }
+   ],
    "number": 13,
    "previous": "e5d3a145",
    "next": "e0e8b81d",
@@ -711,6 +1136,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -791,6 +1217,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -846,7 +1273,39 @@
     }
    ],
    "explanation": "The extremities are the hands and feet, the parts of the body farthest from its center, and the word is nearly always plural in this sense. Cold in the extremities is one of the plain bodily signs of dying, as is the rattle in the throat. Thoreau chooses the flat, medical word on purpose: there is nothing soft or vague in it, and he wants death, if it comes, to be faced as exactly as life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "body/k/limb+extremity",
+     "gloss": "an arm or leg, or a hand or foot or sometimes a whole limb in medicine",
+     "parting": "Limb and extremity can both mean a whole arm or leg, though extremity often points only to the far ends. Limb usually means an arm, leg or corresponding part such as a bird’s wing. Extremity often means an outermost part of the body, especially a hand or foot, and is common in the plural extremities. In medical language, however, an upper or lower extremity can mean the whole arm or leg.",
+     "test": "A whole arm or leg? *Limb* or *extremity*. An outermost part, often a hand or foot? *Extremity*. In medical use, an upper or lower extremity can be a whole limb.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "limb",
+       "met": false
+      },
+      {
+       "word": "extremity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A whole arm or leg?",
+        "answer": "Limb or extremity"
+       },
+       {
+        "question": "An outermost part, often a hand or foot?",
+        "answer": "Extremity"
+       }
+      ],
+      "rest": "In medical use, an upper or lower extremity can be a whole limb."
+     }
+    }
+   ],
    "number": 16,
    "previous": "9b7d2be6",
    "next": "8aba1092",
@@ -913,6 +1372,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1031,6 +1491,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1082,7 +1543,51 @@
     }
    ],
    "explanation": "Rapt means deeply absorbed, as in rapt attention or rapt in thought. Thoreau’s revery, now usually spelled reverie, holds him unaware of time until the sun or a passing wagon recalls it. His “broad margin” compares life to a page with open space around its writing. What others might call idleness becomes happy absorption, a time of growth “far better than any work of the hands.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/attentive+rapt+absorbed",
+     "gloss": "close focus, deep immersion, full engagement and spellbound fascination",
+     "parting": "Attentive, rapt, absorbed and enthralled all describe paying attention, though they point to different kinds of focus. Attentive means paying close attention, and it can also describe being considerate of someone’s needs. Rapt can describe someone deep in thought or thoroughly fascinated by what they see or hear, as in the phrase rapt attention. Absorbed means having your attention fully engaged, whether by a story, an activity or your own thoughts. Enthralled emphasizes how completely something fascinates a person, as in enthralled by a performance. Rapt and enthralled can often describe the same audience, and neither requires pleasure; a disturbing story can fascinate too. In fact, an audience may fit all four descriptions, without the words forming a fixed scale of intensity.",
+     "test": "Paying close attention? Attentive. Attention fully engaged? Absorbed or rapt. Held by fascination? Rapt or enthralled. These descriptions can fit the same person. Someone enthralled by a performance may watch with rapt attention.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attentive",
+       "met": false
+      },
+      {
+       "word": "rapt",
+       "met": true
+      },
+      {
+       "word": "absorbed",
+       "met": false
+      },
+      {
+       "word": "enthralled",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Paying close attention?",
+        "answer": "Attentive"
+       },
+       {
+        "question": "Attention fully engaged?",
+        "answer": "Absorbed or rapt"
+       },
+       {
+        "question": "Held by fascination?",
+        "answer": "Rapt or enthralled"
+       }
+      ],
+      "rest": "These descriptions can fit the same person. Someone enthralled by a performance may watch with rapt attention."
+     }
+    }
+   ],
    "number": 20,
    "previous": "ead5f273",
    "next": "7f64cd1f",
@@ -1128,7 +1633,86 @@
     }
    ],
    "explanation": "To weather a storm is to come through it, and the rents, or tears, in the sails show what the sails went through. A ship, like a business in a recession, can weather the storm and still come out damaged. Graphically means vividly enough to picture, though a graphic account today can also be explicit in disturbing detail. Thoreau’s question treats the torn canvas as a kind of writing, better than any printed account of the voyage. Printers use proof sheets to check for mistakes before printing a book. Every tear in these sails is evidence of what happened, so there is nothing to correct.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/weather+endure+survive",
+     "gloss": "withstanding trouble, bearing it, and continuing to live or exist",
+     "parting": "Weather, endure and survive can all describe getting through hardship. Weather emphasizes withstanding a storm or crisis; endure emphasizes bearing something painful or hard. Survive emphasizes continuing to live, exist or function despite a threat. A business can weather or survive a crisis, and a person can endure or survive an ordeal. None suggests that getting through will necessarily be easy or that no harm will be done, and all can describe a struggle still in progress. Endure also means to last, and survive can mean to outlive another person.",
+     "test": "Is the emphasis on withstanding a storm or crisis? Weather. Bearing something painful or hard? Endure. Continuing to live or function despite a threat? Survive. All three can describe the same ordeal, and if the meaning is to outlive someone, use survive.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weather",
+       "met": true
+      },
+      {
+       "word": "endure",
+       "met": false
+      },
+      {
+       "word": "survive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on withstanding a storm or crisis?",
+        "answer": "Weather"
+       },
+       {
+        "question": "Bearing something painful or hard?",
+        "answer": "Endure"
+       },
+       {
+        "question": "Continuing to live or function despite a threat?",
+        "answer": "Survive"
+       }
+      ],
+      "rest": "All three can describe the same ordeal, and if the meaning is to outlive someone, use survive."
+     }
+    },
+    {
+     "id": "style/k/vivid+graphic+lurid",
+     "gloss": "strong impressions, explicit detail and sensational treatment",
+     "parting": "Vivid, graphic and lurid can all describe strikingly detailed accounts. Vivid makes a scene easy to imagine, through sight, sound or other impressions. Graphic emphasizes clear, explicit detail; it often warns of disturbing content, though it can also simply mean that a description gives a clear picture. Lurid emphasizes shocking or sensational detail, often judged excessive or tasteless. A description can be vivid and graphic without being lurid; a lurid account may be all three.",
+     "test": "Does an account give you a clear picture of a scene? *Vivid* or *graphic*. Clear, explicit detail, perhaps disturbing? *Graphic*. Does the account present something in a shocking or sensational way? *Lurid*. A vivid or graphic account may also be lurid if it plays up the shock.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vivid",
+       "met": false
+      },
+      {
+       "word": "graphic",
+       "met": true
+      },
+      {
+       "word": "lurid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does an account give you a clear picture of a scene?",
+        "answer": "Vivid or graphic"
+       },
+       {
+        "question": "Clear, explicit detail, perhaps disturbing?",
+        "answer": "Graphic"
+       },
+       {
+        "question": "Does the account present something in a shocking or sensational way?",
+        "answer": "Lurid"
+       }
+      ],
+      "rest": "A vivid or graphic account may also be lurid if it plays up the shock."
+     }
+    }
+   ],
    "number": 21,
    "previous": "af296f08",
    "next": "cc4e70d6",
@@ -1165,7 +1749,47 @@
     }
    ],
    "explanation": "To modulate a sound is to vary its pitch, strength or tone. Thoreau imagines the air and woods doing a musician’s work, changing the distant bells into a melody. “Strained” suggests filtering, as though the sound had passed through a cloth; “conversed” makes every leaf and needle a participant. Here modulated concerns the sound’s altered character, not the distinct musical sense of changing key.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/modulate+moderate+vary",
+     "gloss": "adjusting a sound, toning it down or changing it in any way",
+     "parting": "Modulate, moderate and vary can all describe changing a voice. Which word fits depends on what kind of change you want to emphasize. Modulate emphasizes adjusting pitch, strength or tone, often for an effect. Moderate means to reduce intensity, making the voice quieter or less forceful. Vary is the broad word for change and can describe deliberate adjustment too: a speaker may vary or modulate their voice skillfully. Toning a voice down is one possible adjustment. Someone can also modulate or vary a voice without making it quieter or less forceful.",
+     "test": "Adjusting pitch, strength or tone? *Modulate* or *vary*. Reducing intensity? *Moderate*. Simply changing or making less uniform? *Vary*. Modulate emphasizes the adjustment, while a voice can also vary without anyone meaning it to.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "modulate",
+       "met": true
+      },
+      {
+       "word": "moderate",
+       "met": false
+      },
+      {
+       "word": "vary",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Adjusting pitch, strength or tone?",
+        "answer": "Modulate or vary"
+       },
+       {
+        "question": "Reducing intensity?",
+        "answer": "Moderate"
+       },
+       {
+        "question": "Simply changing or making less uniform?",
+        "answer": "Vary"
+       }
+      ],
+      "rest": "Modulate emphasizes the adjustment, while a voice can also vary without anyone meaning it to."
+     }
+    }
+   ],
    "number": 22,
    "previous": "7f64cd1f",
    "next": "94df5b5c",
@@ -1223,6 +1847,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1278,7 +1903,47 @@
     }
    ],
    "explanation": "As an adjective, kindred describes things or people alike in nature or feeling, and Thoreau finds “something kindred to me” in the woods themselves. As a noun, kindred means one’s family or blood relations, and Thoreau echoes that sense without using the word again: “the nearest of blood to me and humanest was not a person.” The two senses meet, and the woods become a kind of family.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/kin+kindred+relations",
+     "gloss": "an old word for family members, a literary one and a plain one",
+     "parting": "Kin, kindred and relations can all name the people you are connected to by blood or marriage, and they differ mainly in tone. Relations is the plain word for the people themselves, the ones at the wedding and on the phone, though Americans more often say relatives. Kin is short and old, and keeps a sense of family ties: next of kin, distant kin. Kindred is the literary word; as a noun it sounds biblical or tribal, and today it is more often used as an adjective, as in a kindred spirit.",
+     "test": "Your family as a group, in a short old word, also used on forms to name your closest relative? *Kin*. A literary noun for your relatives, or the adjective for someone who thinks and feels much as you do? *Kindred*. The plain plural for people connected by blood or marriage? *Relations*. Americans more often say relatives.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "kin",
+       "met": false
+      },
+      {
+       "word": "kindred",
+       "met": true
+      },
+      {
+       "word": "relations",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Your family as a group, in a short old word, also used on forms to name your closest relative?",
+        "answer": "Kin"
+       },
+       {
+        "question": "A literary noun for your relatives, or the adjective for someone who thinks and feels much as you do?",
+        "answer": "Kindred"
+       },
+       {
+        "question": "The plain plural for people connected by blood or marriage?",
+        "answer": "Relations"
+       }
+      ],
+      "rest": "Americans more often say relatives."
+     }
+    }
+   ],
    "number": 24,
    "previous": "94df5b5c",
    "next": "550bb6d0",
@@ -1315,7 +1980,55 @@
     }
    ],
    "explanation": "Wholesome describes what is good for you, in body or in character, and it usually goes with food, air or family entertainment, as in a wholesome breakfast. Thoreau applies it to being alone, which turns a word for healthy habits into a claim about the mind. Solitude, in his account, is not a sacrifice but a kind of nourishment. The next sentence gives the other side. Company is “wearisome,” tiring, and “dissipating,” scattering one’s energy and attention. The famous turn follows, “the companion that was so companionable as solitude,” which makes solitude itself the best company. Going out among people, “abroad among men,” can therefore feel lonelier than remaining in one’s own rooms.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/beneficial+salutary+wholesome",
+     "gloss": "bringing any good effect, often doing good through something unwelcome, good for body or character, or healthful surroundings or a pleasant neighborhood",
+     "parting": "Beneficial, salutary, wholesome and salubrious can all describe something that does good, whether the benefit lies in the result, the influence or the surroundings. The choice depends on what does the good and how it helps. Beneficial is the general word for a good effect of any kind: beneficial rain, a beneficial change. Something salutary does good, often through something unwelcome: a salutary warning, a salutary defeat. Wholesome can mean good for physical health, as plain food is, or good for character, as a good teacher may be. When applied to entertainment, the word can sound faintly mocking. Salubrious means healthful and is said chiefly of air, climate or surroundings, or of a pleasant neighborhood; it is easily mistaken for salutary.",
+     "test": "The general word for a good effect of any kind? *Beneficial*. A defeat that does someone good by teaching a lesson? *Beneficial* or *salutary*. Which word praises food for nourishing the body and an influence for nourishing character? *Wholesome*. Which word for a healthful climate can also describe a pleasant part of town? *Salubrious*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beneficial",
+       "met": false
+      },
+      {
+       "word": "salutary",
+       "met": false
+      },
+      {
+       "word": "wholesome",
+       "met": true
+      },
+      {
+       "word": "salubrious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for a good effect of any kind?",
+        "answer": "Beneficial"
+       },
+       {
+        "question": "A defeat that does someone good by teaching a lesson?",
+        "answer": "Beneficial or salutary"
+       },
+       {
+        "question": "Which word praises food for nourishing the body and an influence for nourishing character?",
+        "answer": "Wholesome"
+       },
+       {
+        "question": "Which word for a healthful climate can also describe a pleasant part of town?",
+        "answer": "Salubrious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "93e1562a",
    "next": "7c7e9e69",
@@ -1373,6 +2086,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1407,6 +2121,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1458,7 +2173,39 @@
     }
    ],
    "explanation": "Musty describes the smell of damp, mold and closed air, as in a musty basement or musty old books. Thoreau gives it to cheese, where it suggests a stale taste, and then makes the cheese ourselves, served up at every meal as “that old musty cheese that we are.” The joke is that each “new taste” is of the same old cheese. Company met three times a day has nothing fresh to offer, only the same stale self served again.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "smell-and-taste/k/musty+fusty+stale",
+     "gloss": "an old, damp or moldy smell, or a broader lack of freshness",
+     "parting": "Musty and stale can both describe air or things that have lost freshness, though musty points to a specific kind of smell while stale applies more widely. Musty suggests a stale, damp or moldy smell, often associated with old books or poorly aired rooms. Stale is broader: it can describe air or food that is no longer fresh, as well as an idea that has lost its freshness and appeal. The same room can smell both musty and stale; musty describes what the room smells like, even if there is no mold.",
+     "test": "Smelling old, damp, moldy or poorly aired? *Musty*. Lacking freshness more generally? *Stale*. Both may describe the same air or object.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "musty",
+       "met": true
+      },
+      {
+       "word": "stale",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Smelling old, damp, moldy or poorly aired?",
+        "answer": "Musty"
+       },
+       {
+        "question": "Lacking freshness more generally?",
+        "answer": "Stale"
+       }
+      ],
+      "rest": "Both may describe the same air or object."
+     }
+    }
+   ],
    "number": 27,
    "previous": "7c7e9e69",
    "next": "2e218a4a",
@@ -1512,6 +2259,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1563,7 +2311,47 @@
     }
    ],
    "explanation": "To deter someone is to keep them from doing something by making them expect an unwelcome result. The usual deterrents are threats, fines or guard dogs, and Thoreau names the most famous guard dog of all, Cerberus, the three-headed hound of Greek myth that guarded the gates of the underworld. No fierce gatekeeper, he says, ever kept him away from a house as “effectually,” as effectively, as a host making a parade, a great fuss and show, over feeding him. The joke turns the usual logic around. Lavish hospitality ought to invite a guest back, but Thoreau reads it as a hint not to come again, as if so much trouble could only mean once was enough.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/discourage+dissuade+deter",
+     "gloss": "reducing willingness, persuading someone not to act and holding someone back from acting",
+     "parting": "Discourage, dissuade and deter overlap in turning someone away from an action. Discourage is broad: it can reduce confidence or willingness, express disapproval or make an activity less likely. Dissuade emphasizes persuading someone against a course of action. Deter emphasizes what holds someone back, often a risk, difficulty or unwelcome consequence. A warning can discourage, dissuade or deter; the choice of verb depends on which effect of the warning you want to stress, not whether someone speaks.",
+     "test": "Causing someone to lose confidence? Discourage. Persuading someone against a course of action? Discourage or dissuade. A risk or difficulty holding someone back from acting? Discourage or deter. More than one may describe the same warning.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discourage",
+       "met": false
+      },
+      {
+       "word": "dissuade",
+       "met": false
+      },
+      {
+       "word": "deter",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Causing someone to lose confidence?",
+        "answer": "Discourage"
+       },
+       {
+        "question": "Persuading someone against a course of action?",
+        "answer": "Discourage or dissuade"
+       },
+       {
+        "question": "A risk or difficulty holding someone back from acting?",
+        "answer": "Discourage or deter"
+       }
+      ],
+      "rest": "More than one may describe the same warning."
+     }
+    }
+   ],
    "number": 29,
    "previous": "2e218a4a",
    "next": "a477aa37",
@@ -1621,6 +2409,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1697,6 +2486,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1752,7 +2542,47 @@
     }
    ],
    "explanation": "To saunter is to walk at a slow, relaxed, casual pace. The woodchopper’s whistling and unhurried movement make him seem at home in his own company, and that ease suggests “a prince in disguise” to the townsman. The image offers another way of seeing the man whom Thoreau cannot decide whether to call wise or ignorant.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/saunter+amble+stroll+mosey",
+     "gloss": "casual, easy or leisurely walking",
+     "parting": "Saunter, amble and stroll all describe easy, unhurried walking, and often any of them could describe the same walk. Saunter can bring out a casual, unconcerned air; amble draws attention to the easy pace; stroll is an everyday word for leisurely walking, often for pleasure. These are possible emphases, not separate kinds of walk, and none rules out a definite destination.",
+     "test": "A walk that suggests a casual air? Saunter. An easy, unhurried walk? Saunter, amble or stroll. A familiar word for leisurely walking? Stroll. Amble draws attention to the easy pace.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "saunter",
+       "met": true
+      },
+      {
+       "word": "amble",
+       "met": false
+      },
+      {
+       "word": "stroll",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A walk that suggests a casual air?",
+        "answer": "Saunter"
+       },
+       {
+        "question": "An easy, unhurried walk?",
+        "answer": "Saunter, amble or stroll"
+       },
+       {
+        "question": "A familiar word for leisurely walking?",
+        "answer": "Stroll"
+       }
+      ],
+      "rest": "Amble draws attention to the easy pace."
+     }
+    }
+   ],
    "number": 32,
    "previous": "5311a894",
    "next": "5d5849e6",
@@ -1806,6 +2636,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1857,7 +2688,55 @@
     }
    ],
    "explanation": "Irreverent means lacking the respect usually shown to something serious or sacred, and today it is often used approvingly of humor that pokes fun at the solemn, as in an irreverent comedy. Thoreau uses it seriously, as blame. Ancient poems and myths suggest to him that people once treated husbandry, or farming, as “a sacred art.” He sees farmers rushing to grow large crops with little respect for that art. He blames them for “heedlessness” too, for paying too little attention to what they do and what comes of it. The final “merely” shrinks the farmers’ whole aim to size alone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/irreverent+impious+profane",
+     "gloss": "disrespectful toward serious or sacred things, lacking religious reverence, offensive (through religious disrespect or obscenity) or simply secular, and violating what is held sacred",
+     "parting": "Irreverent, impious, profane and sacrilegious can overlap in describing disrespect for the sacred. Irreverent also applies to secular authority or solemnity and can praise playful disrespect. Impious is a formal word people use to criticize someone for showing too little respect for God or religion. Profane can describe irreligious disrespect or offensive language; in another sense it simply means secular. Sacrilegious emphasizes violating or grossly disrespecting something held sacred. The words do not form a fixed scale: an irreverent act may offend deeply, and sacrilegious may be used in a lighthearted complaint.",
+     "test": "The broad word for disrespect toward people or things generally taken seriously? *Irreverent*. Criticizing a person or an act for showing too little reverence for God or religion? *Irreverent*, *impious* or *profane*. Blasphemous or obscene language, or simply secular matters? *Profane*. A violation of something held sacred? *Sacrilegious*. Context determines seriousness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irreverent",
+       "met": true
+      },
+      {
+       "word": "impious",
+       "met": false
+      },
+      {
+       "word": "profane",
+       "met": false
+      },
+      {
+       "word": "sacrilegious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad word for disrespect toward people or things generally taken seriously?",
+        "answer": "Irreverent"
+       },
+       {
+        "question": "Criticizing a person or an act for showing too little reverence for God or religion?",
+        "answer": "Irreverent, impious or profane"
+       },
+       {
+        "question": "Blasphemous or obscene language, or simply secular matters?",
+        "answer": "Profane"
+       },
+       {
+        "question": "A violation of something held sacred?",
+        "answer": "Sacrilegious"
+       }
+      ],
+      "rest": "Context determines seriousness."
+     }
+    }
+   ],
    "number": 34,
    "previous": "5d5849e6",
    "next": "865ef808",
@@ -1894,7 +2773,47 @@
     }
    ],
    "explanation": "Incessant describes something continuing or recurring with little respite, often as a complaint. Thoreau makes the village gossip sound ceaseless, then finds it refreshing in “homœopathic doses,” meaning very small amounts, with an allusion to the highly diluted preparations of homeopathy. The comparison with rustling leaves and peeping frogs turns talk into another natural sound. The pleasure comes from his brief visits, despite the chatter’s constant flow.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/interminable+endless+unending",
+     "gloss": "going on without apparent end and often tediously long, having or seeming to have no end, or continuing with little pause",
+     "parting": "Interminable, endless and incessant all describe something that goes on and on. Like endless, interminable can mean having or seeming to have no end. It commonly expresses impatience at how long something drags on. Endless can express pleasure or complaint, or simply describe how long something lasts. Incessant emphasizes continuing or recurring with little pause, often annoyingly. Endless questions and incessant questions can describe the same stream of talk; incessant gives particular weight to the lack of a break.",
+     "test": "Tediously long? Interminable. Having or seeming to have no end? Interminable or endless. Continuing with little pause, often annoyingly? Incessant. Context can make several choices appropriate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "interminable",
+       "met": false
+      },
+      {
+       "word": "endless",
+       "met": false
+      },
+      {
+       "word": "incessant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Tediously long?",
+        "answer": "Interminable"
+       },
+       {
+        "question": "Having or seeming to have no end?",
+        "answer": "Interminable or endless"
+       },
+       {
+        "question": "Continuing with little pause, often annoyingly?",
+        "answer": "Incessant"
+       }
+      ],
+      "rest": "Context can make several choices appropriate."
+     }
+    }
+   ],
    "number": 35,
    "previous": "dabeb612",
    "next": "96d7b745",
@@ -1940,7 +2859,86 @@
     }
    ],
    "explanation": "A hermit lives alone, apart from other people, sometimes to pray in solitude. Austere suggests severe simplicity and restraint. Thoreau gives the pond a hermit’s character: its long isolation becomes a disciplined way of life that has preserved its purity. He then imagines mixing its water with another pond’s, or losing it in the ocean, as a waste of that hard-kept sweetness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/recluse+hermit+loner",
+     "gloss": "avoiding social life, living in solitude and keeping to oneself",
+     "parting": "Recluse, hermit and loner all name people who stand apart from others, whether by living in solitude or simply keeping to themselves. A recluse avoids company and lives apart from ordinary social life. A hermit also lives in solitude, with a traditional link to religious retreat, though in everyday use a hermit need not be religious or live somewhere remote. A loner prefers to act independently or keep to themselves and can do so while living or working among others. Recluse and hermit overlap closely; their difference is often one of association and tone, not a fixed degree of isolation.",
+     "test": "Living apart and avoiding company? *Recluse* or *hermit*. Which word for someone living in solitude can suggest religious retreat? *Hermit*. Keeping to oneself or acting alone while among others? *Loner*. None determines whether the person feels lonely.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "recluse",
+       "met": false
+      },
+      {
+       "word": "hermit",
+       "met": true
+      },
+      {
+       "word": "loner",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Living apart and avoiding company?",
+        "answer": "Recluse or hermit"
+       },
+       {
+        "question": "Which word for someone living in solitude can suggest religious retreat?",
+        "answer": "Hermit"
+       },
+       {
+        "question": "Keeping to oneself or acting alone while among others?",
+        "answer": "Loner"
+       }
+      ],
+      "rest": "None determines whether the person feels lonely."
+     }
+    },
+    {
+     "id": "solemnity-and-lightness/k/sober+austere+stern",
+     "gloss": "serious and restrained, severe or starkly plain, and strict",
+     "parting": "Sober, austere and stern can describe someone who looks or sounds serious, and more than one can fit the same person. Sober centers on seriousness and restraint. Austere can suggest severity or extreme plainness in someone’s manner, in a style or in how they live. It can also describe a bare room. Stern stresses strictness and firmness, especially when someone exercises authority or discipline. Someone can be stern about what they demand of themselves as well as of others.",
+     "test": "Serious and restrained? *Sober*. Plain to the point of bareness? *Austere*. Strict or severe in manner? *Austere* or *stern*. Several may fit one person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sober",
+       "met": false
+      },
+      {
+       "word": "austere",
+       "met": true
+      },
+      {
+       "word": "stern",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and restrained?",
+        "answer": "Sober"
+       },
+       {
+        "question": "Plain to the point of bareness?",
+        "answer": "Austere"
+       },
+       {
+        "question": "Strict or severe in manner?",
+        "answer": "Austere or stern"
+       }
+      ],
+      "rest": "Several may fit one person."
+     }
+    }
+   ],
    "number": 36,
    "previous": "865ef808",
    "next": "5217975a",
@@ -1986,7 +2984,98 @@
     }
    ],
    "explanation": "Grasping describes someone greedy for money or possessions, as in a grasping landlord. Thoreau imagines that the farmer has spent so long grabbing things that his fingers have grown into “talons,” the claws of a bird of prey. The harpies of Greek myth were monsters that snatched things with just such claws. Ruthlessly means without pity or concern for the harm done, as when the farmer stripped the shores bare. “Skin-flint,” an old word for a miser, is also a joke about the name Flint. Why should the pond bear his name just because his farm “abutted on” it, or bordered it? By “so it is not named for me,” Thoreau means that he refuses to accept that name for the pond.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/miserly+grasping+mercenary+rapacious",
+     "gloss": "extreme reluctance to spend, greedy desire for more, putting money over other concerns and aggressive greed",
+     "parting": "Miserly, grasping, mercenary and rapacious can all criticize the way people handle money, whether they hoard it, grab for more or put financial gain first. Miserly describes extreme reluctance to spend or give money. Grasping condemns greed for more money or possessions. Mercenary criticizes putting financial gain ahead of other considerations, as in a mercenary marriage or career choice. Rapacious emphasizes aggressive greed, often with disregard for those who suffer. These qualities can coexist: a landlord may hoard money, seek more of it and pursue it ruthlessly.",
+     "test": "Extremely reluctant to spend or give? *Miserly*. Aggressively reaching for more money or possessions? *Grasping* or *rapacious*. Putting financial gain ahead of other considerations? *Mercenary*. Is the emphasis on the aggression of someone’s greed? *Rapacious*. The same person may deserve several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "miserly",
+       "met": false
+      },
+      {
+       "word": "grasping",
+       "met": true
+      },
+      {
+       "word": "mercenary",
+       "met": false
+      },
+      {
+       "word": "rapacious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely reluctant to spend or give?",
+        "answer": "Miserly"
+       },
+       {
+        "question": "Aggressively reaching for more money or possessions?",
+        "answer": "Grasping or rapacious"
+       },
+       {
+        "question": "Putting financial gain ahead of other considerations?",
+        "answer": "Mercenary"
+       },
+       {
+        "question": "Is the emphasis on the aggression of someone’s greed?",
+        "answer": "Rapacious"
+       }
+      ],
+      "rest": "The same person may deserve several of these descriptions."
+     }
+    },
+    {
+     "id": "kindness-and-cruelty/k/ruthless+merciless+remorseless",
+     "gloss": "no pity, no mercy, and no regret for wrongdoing or no sign of letting up",
+     "parting": "Ruthless, merciless and remorseless can all suggest a kind of hardness, though each brings out something different. Ruthless and merciless both describe a lack of pity or compassion. Ruthless often emphasizes determination despite the harm caused, and it needs no stated goal. It can also praise unsentimental firmness, as in ruthless editing. Merciless emphasizes that someone refuses to spare another person. Applied to conditions such as heat, it suggests that they give no relief. Remorseless can mean feeling no regret for wrongdoing, or being relentless and unyielding, as in remorseless questioning. The same treatment can be ruthless, merciless and remorseless.",
+     "test": "Pressing on despite the harm you cause, or being firm without letting feelings sway you? Ruthless. Treating someone without pity? Ruthless or merciless. Describing harsh conditions that go on and on without relief? Merciless or remorseless. Feeling no regret for wrongdoing? Remorseless. The same treatment can be all three. Ruthless and merciless both suggest a lack of pity or compassion, though ruthless often emphasizes determination despite the harm caused.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ruthless",
+       "met": true
+      },
+      {
+       "word": "merciless",
+       "met": false
+      },
+      {
+       "word": "remorseless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Pressing on despite the harm you cause, or being firm without letting feelings sway you?",
+        "answer": "Ruthless"
+       },
+       {
+        "question": "Treating someone without pity?",
+        "answer": "Ruthless or merciless"
+       },
+       {
+        "question": "Describing harsh conditions that go on and on without relief?",
+        "answer": "Merciless or remorseless"
+       },
+       {
+        "question": "Feeling no regret for wrongdoing?",
+        "answer": "Remorseless"
+       }
+      ],
+      "rest": "The same treatment can be all three. Ruthless and merciless both suggest a lack of pity or compassion, though ruthless often emphasizes determination despite the harm caused."
+     }
+    }
+   ],
    "number": 37,
    "previous": "96d7b745",
    "next": "6cb796ce",
@@ -2023,7 +3112,39 @@
     }
    ],
    "explanation": "Enterprise is the ability to see a chance to do something and find a way to do it on your own. “Want of” means a lack of it. The surprise is that the very people busy buying and selling lack enterprise. They follow the same routine all their lives, as bound to it as serfs were to a lord’s land. Thoreau’s guiding spirit urges him to take as much pleasure in earning his living as he would in playing a game, and to enjoy the land without having to buy it. “Thy” is an old word for “your.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ambition/k/initiative+enterprise",
+     "gloss": "starting without prompting and taking things on resourcefully",
+     "parting": "As personal qualities, initiative and enterprise both suggest a readiness to act rather than wait. Initiative emphasizes starting or acting without instructions. Enterprise emphasizes readiness and resourcefulness in attempting something, often something new or demanding. Taking initiative can be a small first move; showing enterprise may also involve finding an opportunity and making something of it. The same action can show both.",
+     "test": "Acting without waiting to be told? *Initiative*. Showing resourcefulness in taking on a venture? *Enterprise*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "initiative",
+       "met": false
+      },
+      {
+       "word": "enterprise",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting without waiting to be told?",
+        "answer": "Initiative"
+       },
+       {
+        "question": "Showing resourcefulness in taking on a venture?",
+        "answer": "Enterprise"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 38,
    "previous": "5217975a",
    "next": "fe3a2f81",
@@ -2081,6 +3202,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2153,6 +3275,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2204,7 +3327,55 @@
     }
    ],
    "explanation": "Irksome describes something that annoys or wearies, as in an irksome duty or an irksome rule. Thoreau’s “go a long way off” means if you go far enough away. From a distance the very noise that annoyed you sounds like music. The joke is on us. How petty our daily complaints can seem when we hear such sweetness in a sound we could hardly bear up close. That pettiness is what Thoreau means by “the meanness of our lives.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/galling+annoying",
+     "gloss": "an irritation that often stings with unfairness or humiliation, the everyday word for something irritating, something irritating or wearisome, and a formal word for something troublesome",
+     "parting": "Galling, annoying, irksome and vexatious all describe things that provoke displeasure, though they differ in tone and emphasis. Annoying is the everyday word for anything that causes irritation. Galling often emphasizes the sting of humiliation or unfairness. Irksome means irritating or wearisome, and it is often said of duties, restrictions or other things people have to endure. Vexatious is a formal word for something that causes bother, trouble or frustration. The same delay or demand can fit several of these descriptions.",
+     "test": "Stinging or provoking resentment, often from humiliation or unfairness? *Galling*. The everyday word for something that causes irritation? *Annoying*. Which word emphasizes how tiresome something is to endure? *Irksome*. Troublesome or frustrating, in a formal word? *Vexatious*. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "galling",
+       "met": false
+      },
+      {
+       "word": "annoying",
+       "met": false
+      },
+      {
+       "word": "irksome",
+       "met": true
+      },
+      {
+       "word": "vexatious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stinging or provoking resentment, often from humiliation or unfairness?",
+        "answer": "Galling"
+       },
+       {
+        "question": "The everyday word for something that causes irritation?",
+        "answer": "Annoying"
+       },
+       {
+        "question": "Which word emphasizes how tiresome something is to endure?",
+        "answer": "Irksome"
+       },
+       {
+        "question": "Troublesome or frustrating, in a formal word?",
+        "answer": "Vexatious"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 41,
    "previous": "460e5604",
    "next": "d60eb3af",
@@ -2241,7 +3412,43 @@
     }
    ],
    "explanation": "Internecine comes from a Latin word meaning murderous. Samuel Johnson’s dictionary of 1755 defined it as tending to mutual destruction, and that sense, a war deadly to both sides, is the one Thoreau uses: the ground is strewn with dead of both colors. Today the word is used mostly of conflict within one group, as in internecine feuds inside a party. The Myrmidons were the warriors of Achilles in Homer’s Iliad, and with legions and a battlefield they make a fight on a woodpile sound like an epic war.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/internecine+fratricidal",
+     "gloss": "conflict within a group or conflict destructive to both sides, and killing one’s own brother or fighting within a group as if its members were brothers",
+     "parting": "Internecine and fratricidal can both describe conflict within a group, with fratricidal giving that strife the emotional force of kin killing kin. Internecine applies to fighting inside a group, party or family, often damaging to that group. It can also describe a conflict that is destructive to both sides, even between separate groups. The older sense was deadly or marked by great slaughter. In its literal sense, fratricidal describes the killing of one’s own brother. In its figurative sense, it describes conflict within a people or organization as if brothers were fighting each other. The same civil war or party quarrel can be both.",
+     "test": "Conflict within a group? *Internecine* or *fratricidal*. A conflict between separate groups that is destructive to both? *Internecine*. Killing one’s own brother, or a conflict such as a civil war seen as brother fighting brother? *Fratricidal*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "internecine",
+       "met": true
+      },
+      {
+       "word": "fratricidal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Conflict within a group?",
+        "answer": "Internecine or fratricidal"
+       },
+       {
+        "question": "A conflict between separate groups that is destructive to both?",
+        "answer": "Internecine"
+       },
+       {
+        "question": "Killing one’s own brother, or a conflict such as a civil war seen as brother fighting brother?",
+        "answer": "Fratricidal"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "837b9fdf",
    "next": "c6de27cb",
@@ -2287,7 +3494,47 @@
     }
    ],
    "explanation": "To divine something is to work it out by intuition or guesswork, without being told, as you might divine a friend’s mood from a silence. The verb is related to divination, the old art of reading signs to learn what is hidden. Thoreau tries to guess what the loon will do next. “Endeavoring” keeps the guess uncertain, and the checkers image makes the bird his opponent. An adversary is an opponent in a contest or a conflict, and the word gives the bird equal standing. Man and loon become two players at checkers, and the loon’s piece keeps vanishing beneath the board.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/enemy+foe+adversary",
+     "gloss": "a hostile person or force, a more literary word for someone you are fighting or competing against, and a formal word for an opponent in a contest or dispute",
+     "parting": "Enemy, foe and adversary all describe opposition. Enemy is the everyday word for a hostile person or group, and it can also name a harmful thing or influence, as when fear is an enemy of good judgment. Foe is a more literary or old-fashioned counterpart, familiar in poems and hymns as well as in the phrase friend or foe. Adversary is the formal word for an opponent in a contest or dispute, whether in court, politics or a game. It need not imply personal ill will and can suit an opponent you respect.",
+     "test": "The everyday word for a hostile person or a harmful force? *Enemy*. A more literary word for a hostile opponent? *Foe*. Which formal word is usual for the person arguing the other side of a case in court? *Adversary*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enemy",
+       "met": false
+      },
+      {
+       "word": "foe",
+       "met": false
+      },
+      {
+       "word": "adversary",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a hostile person or a harmful force?",
+        "answer": "Enemy"
+       },
+       {
+        "question": "A more literary word for a hostile opponent?",
+        "answer": "Foe"
+       },
+       {
+        "question": "Which formal word is usual for the person arguing the other side of a case in court?",
+        "answer": "Adversary"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "d60eb3af",
    "next": "b5a147b9",
@@ -2358,6 +3605,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2396,6 +3644,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2464,6 +3713,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2494,6 +3744,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2566,6 +3817,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2642,6 +3894,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2697,7 +3950,55 @@
     }
    ],
    "explanation": "To pervade is to be present throughout something. Thoreau looks through a hole in the ice into the fishes’ quiet parlor, where softened light spreads as though through ground glass. The fishes’ “cool and even temperament” matches the calm surroundings, and a “perennial waveless serenity,” a lasting stillness, reigns below the frozen surface. Calling this underwater room heaven turns a winter chore into a discovery of beauty close at hand.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/suffuse+flood+fill",
+     "gloss": "spreading through or over, arriving or existing in abundance, taking up all or nearly all the space, and being present throughout",
+     "parting": "Suffuse, flood, fill and pervade can all describe light, a smell or a feeling occupying a place. Suffuse emphasizes spreading through or over it, often as color or light does. Flood suggests abundance, whether arriving or already present. Fill is the everyday choice when something takes up all or nearly all of a space. Pervade emphasizes that something, such as a smell, is present in every part of a place. Light can suffuse, flood, fill or pervade the same room: the choice changes emphasis, not necessarily the event.",
+     "test": "Emphasizing a spreading presence? *Suffuse*. Arriving or present in abundance? *Flood*. Taking up all or nearly all the space, said plainly? *Fill*. Emphasizing that a smell or feeling reaches every part of a place? *Pervade*. More than one can describe the same light or feeling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "suffuse",
+       "met": false
+      },
+      {
+       "word": "flood",
+       "met": false
+      },
+      {
+       "word": "fill",
+       "met": false
+      },
+      {
+       "word": "pervade",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a spreading presence?",
+        "answer": "Suffuse"
+       },
+       {
+        "question": "Arriving or present in abundance?",
+        "answer": "Flood"
+       },
+       {
+        "question": "Taking up all or nearly all the space, said plainly?",
+        "answer": "Fill"
+       },
+       {
+        "question": "Emphasizing that a smell or feeling reaches every part of a place?",
+        "answer": "Pervade"
+       }
+      ],
+      "rest": "More than one can describe the same light or feeling."
+     }
+    }
+   ],
    "number": 48,
    "previous": "0dcf78f0",
    "next": "dbceb32e",
@@ -2734,7 +4035,55 @@
     }
    ],
    "explanation": "License, in this sense, is freedom to go beyond the usual limits, and the word often hints at too much freedom. Poetic license allows a writer to depart from fact or convention for artistic effect. Thoreau’s point is how little of it the imagination needs: give it “the least license” and it dives deeper and soars higher than nature does. “The amount of it is” is an old way of saying the sum of it is, or in short, and “give it the least license” is a compressed condition meaning if you give it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/license+latitude+leeway",
+     "gloss": "permission or excessive liberty, scope, flexibility, and freedom to decide",
+     "parting": "License, latitude, leeway and discretion all deal with freedom to act or decide. License can mean permission to act, freedom to depart from convention or freedom carried beyond proper limits. Latitude is scope for action or thought. Leeway emphasizes room to adjust, including flexibility over time, money or rules. Discretion is freedom to decide by one’s own judgment. An editor given latitude, leeway or discretion may have the same freedom: the words bring out its scope, flexibility or reliance on judgment. Who grants the freedom is not what sets them apart.",
+     "test": "Permission to act? License. Freedom to change an editor’s plan as you see fit? License, latitude, leeway or discretion. Which word especially suggests a margin for error? Leeway. Freedom to decide by your own judgment? Discretion. All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "license",
+       "met": true
+      },
+      {
+       "word": "latitude",
+       "met": false
+      },
+      {
+       "word": "leeway",
+       "met": false
+      },
+      {
+       "word": "discretion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Permission to act?",
+        "answer": "License"
+       },
+       {
+        "question": "Freedom to change an editor’s plan as you see fit?",
+        "answer": "License, latitude, leeway or discretion"
+       },
+       {
+        "question": "Which word especially suggests a margin for error?",
+        "answer": "Leeway"
+       },
+       {
+        "question": "Freedom to decide by your own judgment?",
+        "answer": "Discretion"
+       }
+      ],
+      "rest": "All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits."
+     }
+    }
+   ],
    "number": 49,
    "previous": "44dcf107",
    "next": "206f7732",
@@ -2817,7 +4166,82 @@
     }
    ],
    "explanation": "Luxuriant describes growth that is thick and rich, like vines, foliage or a full head of hair. It is easily mixed up with luxurious, which means richly comfortable or indulgent: a luxuriant garden is lush, a luxurious hotel offers indulgent comfort. Thoreau’s “luxuriant foliage” is made of thawing sand and clay, and the word’s sense of abundant growth suits the “excess of energy” he gives the Artist, the Creator imagined playing at new designs. Inert means motionless or unable to move on its own, or lacking the energy to act, and the still-frozen side of the bank lies inert beside the flowing, leafy one.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "green-and-growing/k/verdant+lush+luxuriant",
+     "gloss": "rich in growth or sensory pleasure; thick and abundant in growth, or full of imaginative ideas",
+     "parting": "Lush and luxuriant can both describe vegetation growing thickly and abundantly, and in that sense they often mean much the same: either can describe a lawn, ivy or other rich growth. Lush also describes things that give rich sensory pleasure, such as lush colors or music. Luxuriant emphasizes abundant growth and extends naturally to thick hair or an imagination full of invention. Knowing these wider uses helps more than trying to separate richness from quantity in every plant description.",
+     "test": "Rich sensory effects, such as colors or music? Lush. Thick, abundant vegetation? Lush or luxuriant. An imagination producing ideas in abundance? Luxuriant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lush",
+       "met": false
+      },
+      {
+       "word": "luxuriant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Rich sensory effects, such as colors or music?",
+        "answer": "Lush"
+       },
+       {
+        "question": "Thick, abundant vegetation?",
+        "answer": "Lush or luxuriant"
+       },
+       {
+        "question": "An imagination producing ideas in abundance?",
+        "answer": "Luxuriant"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "diligence-and-laziness/k/supine+passive+inert",
+     "gloss": "failing to act when action is called for, letting things happen without resisting, or showing no movement or activity",
+     "parting": "Supine, passive and inert can all describe inaction. Supine criticizes a failure to act when action is called for, whether to resist wrongdoing or to help. Passive describes letting things happen without intervening or resisting; it may be neutral or critical. Inert emphasizes a lack of activity or movement. The same committee could be called supine, passive or inert, depending on which aspect of its inaction you want to stress. In chemistry, an inert gas does not readily react with other substances.",
+     "test": "Failing to act or resist when action is called for? *Supine*. Letting things happen without intervening? *Passive*. Lacking activity or movement? *Inert*. More than one can describe the same inaction.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "supine",
+       "met": false
+      },
+      {
+       "word": "passive",
+       "met": false
+      },
+      {
+       "word": "inert",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Failing to act or resist when action is called for?",
+        "answer": "Supine"
+       },
+       {
+        "question": "Letting things happen without intervening?",
+        "answer": "Passive"
+       },
+       {
+        "question": "Lacking activity or movement?",
+        "answer": "Inert"
+       }
+      ],
+      "rest": "More than one can describe the same inaction."
+     }
+    }
+   ],
    "number": 51,
    "previous": "206f7732",
    "next": "75e9431a",
@@ -2854,7 +4278,47 @@
     }
    ],
    "explanation": "Invective is harsh language used to attack someone, as in a furious speech or newspaper article. Thoreau makes a debate out of a quarrel with squirrels. His argument is a stamp of the foot. The squirrels answer with a “strain of invective,” a stream of insults. He can almost hear words in their scolding. “No you don’t” runs right into “chickaree,” a name for the red squirrel that echoes its call. By calling their answer “irresistible,” he makes it sound as if the squirrels have won the debate.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/invective+abuse+vitriol",
+     "gloss": "insulting or strongly critical language, verbal insults, or bitter, corrosive criticism",
+     "parting": "Invective, abuse and vitriol can all describe hostile language. Invective is the formal word for insulting or strongly critical language and the usual one when such an attack is viewed as rhetoric: someone may admire invective while condemning its use. It need not be skillful. Abuse is the broader everyday word for insulting language, crude or eloquent. Vitriol emphasizes bitter, corrosive hostility, drawing on the image of acid. The words overlap: a tirade can be called invective, abuse or vitriol.",
+     "test": "A formal word for insulting or strongly critical language? *Invective*. An everyday word for insulting language of any kind? *Abuse*. Emphasizing bitter, corrosive hostility? *Vitriol*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "invective",
+       "met": true
+      },
+      {
+       "word": "abuse",
+       "met": false
+      },
+      {
+       "word": "vitriol",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for insulting or strongly critical language?",
+        "answer": "Invective"
+       },
+       {
+        "question": "An everyday word for insulting language of any kind?",
+        "answer": "Abuse"
+       },
+       {
+        "question": "Emphasizing bitter, corrosive hostility?",
+        "answer": "Vitriol"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 52,
    "previous": "0fe50c70",
    "next": "c22e1854",
@@ -2900,7 +4364,47 @@
     }
    ],
    "explanation": "Clamor is a loud, confused noise, here the calls of many geese, so “hushed clamor” sounds like a contradiction. It catches the moment the geese spy the light: their din drops at once, though the flock is still calling as it wheels down onto the pond. Consolation is comfort given for a loss or a hardship, and “mutual consolation,” the comfort the birds seem to give one another, completes Thoreau’s picture of weary travelers arriving late, grumbling and comforting each other.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/solace+consolation+comfort",
+     "gloss": "a more formal word for relief in sorrow or distress, relief after a loss or disappointment, or broad everyday relief",
+     "parting": "Solace, consolation and comfort all ease sorrow or distress, and a widow might find any of them in her garden, though they vary in how broad the relief is and where it comes from. Comfort is the broad, everyday word for relief from distress, whether someone gives it or you find it for yourself, and it also covers physical ease. Consolation often follows a particular loss or disappointment. People often acknowledge that it offers only partial relief: some consolation, small consolation. Solace is the more formal word for relief in sorrow or distress, often found in something: solace in music, in work, in a garden. It often eases sorrow even while the cause remains.",
+     "test": "A more formal word for relief in sorrow or distress? *Solace*. Relief after loss or disappointment? *Solace*, *consolation* or *comfort*. Everyday relief from distress or bodily discomfort? *Comfort*. A small consolation can be something that partly makes up for a disappointment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "solace",
+       "met": false
+      },
+      {
+       "word": "consolation",
+       "met": true
+      },
+      {
+       "word": "comfort",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for relief in sorrow or distress?",
+        "answer": "Solace"
+       },
+       {
+        "question": "Relief after loss or disappointment?",
+        "answer": "Solace, consolation or comfort"
+       },
+       {
+        "question": "Everyday relief from distress or bodily discomfort?",
+        "answer": "Comfort"
+       }
+      ],
+      "rest": "A small consolation can be something that partly makes up for a disappointment."
+     }
+    }
+   ],
    "number": 53,
    "previous": "75e9431a",
    "next": "0b6d7584",
@@ -2958,6 +4462,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3009,7 +4514,47 @@
     }
    ],
    "explanation": "To stagnate is to stop moving or developing, and the word comes from still water, which goes stale and foul when nothing flows through it. A career, an economy or a town can stagnate. Thoreau’s village would stagnate without the unexplored forests and meadows around it, so the wild country plays the part of the fresh current that keeps the water sweet. “Would” makes it a danger, not a fact.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/stagnate+falter+founder",
+     "gloss": "a halt in progress, a loss of steadiness or momentum, and sinking, failing or running into serious trouble",
+     "parting": "Stagnate, falter and founder all describe something failing to keep going well: a project that stagnates makes no progress, one that falters loses momentum and one that founders is in serious trouble or has failed. These descriptions need not rule out recovery. To stagnate is to fail to develop or make progress, with a suggestion of water going stale. To falter is to lose steadiness, confidence or momentum, and it can include a pause or hesitation. When a vessel founders, it sinks; when a plan or undertaking does, it runs into serious trouble or fails.",
+     "test": "Failing to develop or make progress? *Stagnate*. Losing steadiness, confidence or momentum? *Falter*. Failing or running into serious trouble, or literally sinking? *Founder*. A faltering or foundering effort may still recover.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stagnate",
+       "met": true
+      },
+      {
+       "word": "falter",
+       "met": false
+      },
+      {
+       "word": "founder",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Failing to develop or make progress?",
+        "answer": "Stagnate"
+       },
+       {
+        "question": "Losing steadiness, confidence or momentum?",
+        "answer": "Falter"
+       },
+       {
+        "question": "Failing or running into serious trouble, or literally sinking?",
+        "answer": "Founder"
+       }
+      ],
+      "rest": "A faltering or foundering effort may still recover."
+     }
+    }
+   ],
    "number": 55,
    "previous": "0b6d7584",
    "next": "e2349775",
@@ -3046,7 +4591,47 @@
     }
    ],
    "explanation": "Conformity is behavior that matches a rule, standard or custom, often because others expect it, and the word often carries a note of disapproval, as in the pressure toward conformity. Thoreau shows how it forms. His own feet wore a path to the pond within a week, without his meaning to. Insensibly means without noticing, so habit makes its track before anyone decides to follow it. The mind, he says, is just as soft and “impressible,” easily marked. Then the image widens. If one man’s path lasts for years, the highways of a whole society must be worn into ruts, the deep grooves wheels cut in a road, which hold every cart to the same line. Pairing conformity with tradition makes both a groove that is easier to stay in than to leave.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rebellion-and-conformity/k/conformity+compliance+obedience",
+     "gloss": "matching accepted standards, fulfilling requirements and following an authority",
+     "parting": "Following rules can be a matter of conformity, compliance or obedience. Conformity emphasizes matching a standard, custom or accepted pattern. Compliance emphasizes fulfilling a request or requirement. Obedience emphasizes doing as an authority directs. The same act under the same regulations can fit all three words: conformity to regulations, compliance with regulations and obedience to regulations. Conformity can also come from social habit without anyone issuing an order.",
+     "test": "Matching an accepted pattern or custom? Conformity. Following a regulation laid down by an authority? Conformity, compliance or obedience. Emphasizing submission to an authority’s direction? Obedience. Compliance often draws attention to whether a particular requirement was met.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "conformity",
+       "met": true
+      },
+      {
+       "word": "compliance",
+       "met": false
+      },
+      {
+       "word": "obedience",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Matching an accepted pattern or custom?",
+        "answer": "Conformity"
+       },
+       {
+        "question": "Following a regulation laid down by an authority?",
+        "answer": "Conformity, compliance or obedience"
+       },
+       {
+        "question": "Emphasizing submission to an authority’s direction?",
+        "answer": "Obedience"
+       }
+      ],
+      "rest": "Compliance often draws attention to whether a particular requirement was met."
+     }
+    }
+   ],
    "number": 56,
    "previous": "6ac4655b",
    "next": "eb98d96f",
@@ -3120,7 +4705,47 @@
     }
    ],
    "explanation": "Superfluous means more than is needed. Thoreau pairs it with its own noun. Superfluous wealth, money beyond what we need, can buy only superfluities, things we can do without. He compares the pleasures of a simple life to the sweetest meat, close to the bone. With little to spare, you are less likely to become a “trifler,” someone who spends time on things of little importance. Thoreau argues that you lose nothing of real value even in practical matters by showing magnanimity, or generosity of spirit. Money cannot buy even “one necessary of the soul,” a single thing the soul needs.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/otiose+idle+superfluous",
+     "gloss": "lacking substance, unnecessary or uncalled for",
+     "parting": "Idle, superfluous and gratuitous can all criticize something as empty, unnecessary or unjustified. Idle talk, threats or fears lack useful purpose, serious intent or real grounds. Superfluous means more than is needed or wanted: superfluous words, a superfluous visit. Gratuitous means uncalled for or lacking justification: a gratuitous insult or gratuitous worry. Something gratuitous can still have a motive; the word questions whether it is warranted.",
+     "test": "Lacking serious intent, useful purpose or real grounds? *Idle*. More than is needed or wanted? *Superfluous*. Uncalled for or lacking justification? *Gratuitous*. A threat or remark may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "superfluous",
+       "met": true
+      },
+      {
+       "word": "gratuitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking serious intent, useful purpose or real grounds?",
+        "answer": "Idle"
+       },
+       {
+        "question": "More than is needed or wanted?",
+        "answer": "Superfluous"
+       },
+       {
+        "question": "Uncalled for or lacking justification?",
+        "answer": "Gratuitous"
+       }
+      ],
+      "rest": "A threat or remark may fit more than one description."
+     }
+    }
+   ],
    "number": 58,
    "previous": "eb98d96f",
    "next": "b5a4083a",
@@ -3157,7 +4782,47 @@
     }
    ],
    "explanation": "Obsequious attendance is excessively eager, submissive service. Thoreau sets its outward attentiveness against the table’s lack of sincerity and truth. The board is the dining table: he leaves it hungry despite abundant food because it offers none of the human warmth he wants. The ices, frozen desserts, become a final joke about hospitality already cold enough.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/unctuous+obsequious+servile",
+     "gloss": "insincere smoothness, excessive eagerness to please or slavish submission",
+     "parting": "Unctuous, obsequious and servile can all criticize a manner that tries too hard to please. Unctuous emphasizes smooth, oily flattery or concern that seems insincere. Obsequious stresses being overly eager to please or obey. Servile closely overlaps with obsequious, often making that submissiveness sound degrading. A fawning manner may fit all three.",
+     "test": "Chiefly oily, seemingly insincere charm? Unctuous. Excessive eagerness to please or obey? Obsequious or servile. Which word often makes submission sound especially degrading? Servile.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unctuous",
+       "met": false
+      },
+      {
+       "word": "obsequious",
+       "met": true
+      },
+      {
+       "word": "servile",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Chiefly oily, seemingly insincere charm?",
+        "answer": "Unctuous"
+       },
+       {
+        "question": "Excessive eagerness to please or obey?",
+        "answer": "Obsequious or servile"
+       },
+       {
+        "question": "Which word often makes submission sound especially degrading?",
+        "answer": "Servile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 59,
    "previous": "894df2c4",
    "next": "0cc33c13",
@@ -3194,7 +4859,47 @@
     }
    ],
    "explanation": "A semblance is an outward appearance, sometimes a misleading one. In older writing it can also mean a likeness. The egg was laid in the alburnum, the young wood just under the bark. By the time the insect eats its way out, that wood has dried into what looks like its tomb, a wooden panel called a table leaf. Thoreau wonders what new life might already be stirring inside society’s dull routines. He cannot promise that John or Jonathan, the ordinary people he names, will recognize it. Even the brightest light leaves us in darkness if it blinds us. Waiting for time to pass will do us little good unless we learn to see what is possible. A morning star appears before sunrise. If even our sun is only a morning star, the brightest day we know may be just the first sign of a brighter one to come.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/charade+pretense+sham",
+     "gloss": "a deceptive performance, a fake or an outward appearance",
+     "parting": "Charade, sham and semblance all have to do with how something looks from the outside, though in very different ways. Charade and sham can both describe something falsely presented as genuine: a public consultation could be called either. Charade emphasizes an empty or deceptive performance, while sham bluntly calls something fake or merely for show. Semblance names an outward appearance without necessarily accusing anyone of deceit: a semblance of agreement may be only apparent, while some semblance of order can mean a limited degree of real order.",
+     "test": "Emphasizing a deceptive performance? Charade. Calling something fake or merely for show? Sham. An outward appearance, without necessarily implying deceit? Semblance. Charade and sham can describe the same event.",
+     "overlap": "Charade and sham do not establish who is fooled: either may deceive its audience or be obvious to everyone.",
+     "words": [
+      {
+       "word": "charade",
+       "met": false
+      },
+      {
+       "word": "sham",
+       "met": false
+      },
+      {
+       "word": "semblance",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a deceptive performance?",
+        "answer": "Charade"
+       },
+       {
+        "question": "Calling something fake or merely for show?",
+        "answer": "Sham"
+       },
+       {
+        "question": "An outward appearance, without necessarily implying deceit?",
+        "answer": "Semblance"
+       }
+      ],
+      "rest": "Charade and sham can describe the same event."
+     }
+    }
+   ],
    "number": 60,
    "previous": "b5a4083a",
    "next": null,

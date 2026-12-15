@@ -57,7 +57,86 @@
     }
    ],
    "explanation": "A caper is a playful leap or skip. Calling the dog’s movement ancient lets his age remain visible even in a moment of youthful pleasure. Levity names his playful lightness; his supposed shame makes him seem aware of a standard of dignity. A few measured paces restore his composure. The two words turn a small change of movement into a recognizable performance of respectable behavior.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/caper+skip+prance",
+     "gloss": "playful leaps, hops and high springing steps",
+     "parting": "Skip, caper and prance overlap in describing light, springing movement. Skip names a hopping or bouncing step. Caper suggests lively, playful leaping or dancing about. Prance suggests high, springy steps, like a horse’s, and can describe either playful movement or showing off. The choice depends on the movement and the impression it gives, not on a rule that skipping is plain, capering wild and prancing vain.",
+     "test": "Playful leaping or dancing about? Caper. Hopping or bouncing steps? Skip. High, springy steps, perhaps for show? Prance. A child’s playful movement may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "caper",
+       "met": true
+      },
+      {
+       "word": "skip",
+       "met": false
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Playful leaping or dancing about?",
+        "answer": "Caper"
+       },
+       {
+        "question": "Hopping or bouncing steps?",
+        "answer": "Skip"
+       },
+       {
+        "question": "High, springy steps, perhaps for show?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "A child’s playful movement may fit more than one."
+     }
+    },
+    {
+     "id": "solemnity-and-lightness/k/levity+frivolity",
+     "gloss": "humor or lightness of manner, silly fun or lack of serious purpose, and cheerful high spirits",
+     "parting": "Levity, frivolity and gaiety all describe lightness of spirit or manner, though each points to a different quality. Levity emphasizes humor or lightness. It is especially noticeable with a subject people usually take seriously or in a setting where they usually act seriously. Frivolity suggests silly fun or a lack of serious purpose. Gaiety focuses on cheerful high spirits. Any of the three can be welcomed or judged inappropriate in context: a moment of levity may help a tense meeting, while gaiety can jar with someone’s grief. None is always more blameworthy than the others.",
+     "test": "Lightness or humor against a serious background? *Levity*. Silly fun or a lack of serious purpose? *Frivolity*. Cheerful high spirits? *Gaiety*. Any of them can be welcome or out of place, depending on the context.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "levity",
+       "met": true
+      },
+      {
+       "word": "frivolity",
+       "met": false
+      },
+      {
+       "word": "gaiety",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lightness or humor against a serious background?",
+        "answer": "Levity"
+       },
+       {
+        "question": "Silly fun or a lack of serious purpose?",
+        "answer": "Frivolity"
+       },
+       {
+        "question": "Cheerful high spirits?",
+        "answer": "Gaiety"
+       }
+      ],
+      "rest": "Any of them can be welcome or out of place, depending on the context."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "a3ed04b6",
@@ -131,7 +210,47 @@
     }
    ],
    "explanation": "To bluster is to speak loudly and aggressively, often with less effect than the speaker intends. Stanley turns a missing stick into an urgent inquiry, then a string of commands. His insistence that he remembers its position tries to make certainty substitute for actually finding it. Bluster captures the pressure his voice puts on the household, rather than simply reporting that he is annoyed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/bravado+bluster+swagger",
+     "gloss": "showy boldness, aggressive talk and conspicuous confidence",
+     "parting": "Bravado, bluster and swagger can describe the same display of confidence. Bravado emphasizes a show of boldness meant to impress or intimidate; it may cover fear, though it does not have to. Bluster stresses loud, aggressive or boastful talk, often suggesting more noise than substance. Swagger emphasizes conspicuous, often arrogant confidence in a walk or a person’s general manner. A swaggering speech can contain both bravado and bluster: the words draw attention to different features of the performance.",
+     "test": "Is the point of the bold display to impress or intimidate? Bravado. Loud, aggressive or boastful talk? Bluster. Is it the conspicuously confident walk or manner that stands out? Swagger. Each emphasizes a different feature, and more than one can describe the same speech or performance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bravado",
+       "met": false
+      },
+      {
+       "word": "bluster",
+       "met": true
+      },
+      {
+       "word": "swagger",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the point of the bold display to impress or intimidate?",
+        "answer": "Bravado"
+       },
+       {
+        "question": "Loud, aggressive or boastful talk?",
+        "answer": "Bluster"
+       },
+       {
+        "question": "Is it the conspicuously confident walk or manner that stands out?",
+        "answer": "Swagger"
+       }
+      ],
+      "rest": "Each emphasizes a different feature, and more than one can describe the same speech or performance."
+     }
+    }
+   ],
    "number": 3,
    "previous": "a3ed04b6",
    "next": "3a26ddb5",
@@ -168,7 +287,63 @@
     }
    ],
    "explanation": "To heave something can mean to throw it, often with force. Mrs. Kember makes it sound as though a handkerchief might take some muscle to throw. She barely seems to care whether she gets it. Only at the end of the request does she raise the question of whether she even has one.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/carry+bear+lug",
+     "gloss": "moving a load: the general word, the formal word, a word for carrying or dragging with effort, or a word for great force",
+     "parting": "Moving or lifting a load is the common ground, and the words split on how formal they sound and how much effort shows. Carry is the general word for holding something while moving it. For carrying something, bear is the formal or literary word, and it fits coffins, torches, banners and news especially well. With groceries, bear sounds solemn and a speaker can use that solemnity for a joke. Bear also means to support a weight, as a beam bears a load. Lug means to carry or drag something heavy or bulky, with effort and often a note of complaint. Heave emphasizes a forceful lift, pull or throw, whether a single effort or sustained hauling.",
+     "test": "The everyday word for holding something while moving it? Carry. A formal or literary word for holding and moving something? Bear. Supporting the weight of a load, as a beam does? Carry or bear. Carrying something heavy or bulky, with the effort foremost? Lug. Dragging a heavy load into place with effort? Lug or heave. A forceful lift, pull or throw? Heave. Lug emphasizes effort, while heave stresses force.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "carry",
+       "met": false
+      },
+      {
+       "word": "bear",
+       "met": false
+      },
+      {
+       "word": "lug",
+       "met": false
+      },
+      {
+       "word": "heave",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for holding something while moving it?",
+        "answer": "Carry"
+       },
+       {
+        "question": "A formal or literary word for holding and moving something?",
+        "answer": "Bear"
+       },
+       {
+        "question": "Supporting the weight of a load, as a beam does?",
+        "answer": "Carry or bear"
+       },
+       {
+        "question": "Carrying something heavy or bulky, with the effort foremost?",
+        "answer": "Lug"
+       },
+       {
+        "question": "Dragging a heavy load into place with effort?",
+        "answer": "Lug or heave"
+       },
+       {
+        "question": "A forceful lift, pull or throw?",
+        "answer": "Heave"
+       }
+      ],
+      "rest": "Lug emphasizes effort, while heave stresses force."
+     }
+    }
+   ],
    "number": 4,
    "previous": "0740c3c7",
    "next": "98f60094",
@@ -205,7 +380,47 @@
     }
    ],
    "explanation": "Flecked means marked with scattered small touches of a different color. The silver flecks break up the blue surface without covering it, while the gold belongs to the sand below. Kicking raises another small burst of color from the bottom.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shapes-and-patterns/k/variegated+speckled+flecked",
+     "gloss": "two or more colors, small spots, and small marks or particles",
+     "parting": "On a surface with a second color, variegated often suggests broad patches or streaks, speckled suggests small spots and flecked suggests small marks or bits. Even so, they overlap: a leaf’s flecks or speckles can give it variegated coloring, and either speckled or flecked can describe gray marks in hair or stone. Something variegated shows two or more colors, often in patches or streaks. In gardens the word describes a leaf edged or patterned in a second color, like variegated ivy. Feathers and marble can be variegated too. Speckled means marked with small spots, like an egg or a trout. Something flecked has small marks or bits scattered over it, many or few and often of another color: hair flecked with gray, a dark sea flecked with white.",
+     "test": "Which word emphasizes the different colors of a leaf with a cream edge? *Variegated*. Small spots of silver in dark hair? *Speckled* or *flecked*. Tiny particles of gold scattered over a surface? *Flecked*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "variegated",
+       "met": false
+      },
+      {
+       "word": "speckled",
+       "met": false
+      },
+      {
+       "word": "flecked",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes the different colors of a leaf with a cream edge?",
+        "answer": "Variegated"
+       },
+       {
+        "question": "Small spots of silver in dark hair?",
+        "answer": "Speckled or flecked"
+       },
+       {
+        "question": "Tiny particles of gold scattered over a surface?",
+        "answer": "Flecked"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 5,
    "previous": "3a26ddb5",
    "next": "fb56b3ca",
@@ -279,7 +494,47 @@
     }
    ],
    "explanation": "Quaint means charmingly odd. Linda is in the middle of telling herself how little she cares for the boy when she glances down. His wide, toothless grin seems to ask how she could possibly dislike him. It is a small comic answer to a dark thought, and before Linda can finish the thought she is smiling too.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/quaint+old-fashioned+dated",
+     "gloss": "charmingly unusual or old-fashioned, following an earlier style or custom, and showing its age",
+     "parting": "Quaint, old-fashioned and dated can all describe how a look, habit, idea or object recalls an earlier time. They can express different attitudes toward that connection. Quaint suggests that something is charming because it is unusual or recalls an earlier time, though it can sound patronizing. Old-fashioned says that something follows an earlier style or way of thinking, with approval or criticism depending on context. Dated often criticizes something for showing its age or no longer fitting present tastes. The same cloak can be old-fashioned in style, quaint in its appealing oddness or dated to someone who finds it out of step today.",
+     "test": "Charming because it is unusual or recalls an earlier time? *Quaint*. Describing a style as out of date? *Old-fashioned* or *dated*. Emphasizing that a style shows its age, usually unfavorably? *Dated*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "quaint",
+       "met": true
+      },
+      {
+       "word": "old-fashioned",
+       "met": false
+      },
+      {
+       "word": "dated",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Charming because it is unusual or recalls an earlier time?",
+        "answer": "Quaint"
+       },
+       {
+        "question": "Describing a style as out of date?",
+        "answer": "Old-fashioned or dated"
+       },
+       {
+        "question": "Emphasizing that a style shows its age, usually unfavorably?",
+        "answer": "Dated"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "fb56b3ca",
    "next": "09d4a696",
@@ -316,7 +571,47 @@
     }
    ],
    "explanation": "Incredulous means unable or unwilling to believe something. Kezia’s voice makes that disbelief audible. She can ask about everybody in the abstract, then finds her own inclusion astonishing. Her question about simply refusing treats death as though it were an instruction she might disobey. The ordinary movements of her leg and toes keep her intensely alive while she considers it. Incredulous captures the gap between hearing a fact and accepting that it applies to oneself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/incredulous+disbelieving+unconvinced",
+     "gloss": "unwilling or unable to believe, not accepting as true or not persuaded",
+     "parting": "Incredulous, disbelieving and unconvinced can all describe someone who does not accept a claim, though someone who is unconvinced may still be making up their mind. Incredulous and disbelieving both mean not accepting something as true, and either can describe a person or an expression. Incredulous often suggests surprise or difficulty believing, while disbelieving need not carry that feeling. Unconvinced means not persuaded that something is true, right or satisfactory; it can leave the matter uncertain rather than reject it outright. The same response may fit all three, though unconvinced says less about how strong the doubt or disbelief is, or how it is shown.",
+     "test": "Which word emphasizes surprise at something you can hardly believe? Incredulous. Feeling or showing disbelief? Incredulous or disbelieving. Not persuaded that something is true or satisfactory? Unconvinced. Someone who is unconvinced may still be unsure or may disbelieve the claim. The same response may fit more than one word.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incredulous",
+       "met": true
+      },
+      {
+       "word": "disbelieving",
+       "met": false
+      },
+      {
+       "word": "unconvinced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes surprise at something you can hardly believe?",
+        "answer": "Incredulous"
+       },
+       {
+        "question": "Feeling or showing disbelief?",
+        "answer": "Incredulous or disbelieving"
+       },
+       {
+        "question": "Not persuaded that something is true or satisfactory?",
+        "answer": "Unconvinced"
+       }
+      ],
+      "rest": "Someone who is unconvinced may still be unsure or may disbelieve the claim. The same response may fit more than one word."
+     }
+    }
+   ],
    "number": 8,
    "previous": "53852ea7",
    "next": "e54fe903",
@@ -353,7 +648,47 @@
     }
    ],
    "explanation": "Precarious describes something whose balance or security is uncertain. Pyramids normally suggest a stable arrangement, but these displays are packed so high and tightly that stability seems almost magical. The imagined conjurer would have to keep everything suspended through skill or trickery. Precarious makes us anticipate a fall even though none occurs. The same expectation can attach to a job, an agreement or a fragile plan.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "risk/k/precarious+unstable+shaky",
+     "gloss": "insecure, liable to shift or break down, and wobbly or hard to rely on",
+     "parting": "Precarious, unstable and shaky all describe a condition that may not hold. Precarious emphasizes insecurity and the possibility of a fall or loss, as in a precarious perch or livelihood. Something unstable is liable to shift, change or break down, and the cause may be internal or external. Shaky is an everyday word for wobbling, weakness or doubtful reliability. All three can describe the same ladder or agreement.",
+     "test": "Is the insecurity of a perch or livelihood foremost? *Precarious*. Is the emphasis on how readily something may shift or change? *Unstable*. Wobbly or unreliable, in everyday wording? *Shaky*. All three can describe the same ladder or agreement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precarious",
+       "met": true
+      },
+      {
+       "word": "unstable",
+       "met": false
+      },
+      {
+       "word": "shaky",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the insecurity of a perch or livelihood foremost?",
+        "answer": "Precarious"
+       },
+       {
+        "question": "Is the emphasis on how readily something may shift or change?",
+        "answer": "Unstable"
+       },
+       {
+        "question": "Wobbly or unreliable, in everyday wording?",
+        "answer": "Shaky"
+       }
+      ],
+      "rest": "All three can describe the same ladder or agreement."
+     }
+    }
+   ],
    "number": 9,
    "previous": "09d4a696",
    "next": "e92156cc",
@@ -427,7 +762,43 @@
     }
    ],
    "explanation": "Repentant describes Isabel’s sorrow for her unkindness. Her response is to offer Lottie instruction rather than a spoken apology. “Exactly like a grown-up” gives her new helpfulness a comic dignity: after using her greater confidence to belittle Lottie, she tries using it to help. The offer shows a changed response, without making a particular act of repair part of the adjective’s definition.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/penitent+repentant+contrite",
+     "gloss": "sorrow for wrongdoing, remorse that may come with a change of heart and often humble remorse",
+     "parting": "Penitent, repentant and contrite are close synonyms for feeling or showing sorrow over wrongdoing. All three can describe humble regret and a wish to do better; neither quality belongs to one word alone. Penitent has religious associations, especially as a noun for someone seeking forgiveness. Repentant can suggest turning away from the wrong, and contrite often suggests that someone humbly admits fault, though none guarantees reform. A penitent, repentant or contrite expression may show the same sorrow.",
+     "test": "Feeling or showing sorrow for wrongdoing? *Penitent*, *repentant* or *contrite*. Which word can also be a noun for someone seeking forgiveness? *Penitent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "penitent",
+       "met": false
+      },
+      {
+       "word": "repentant",
+       "met": true
+      },
+      {
+       "word": "contrite",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Feeling or showing sorrow for wrongdoing?",
+        "answer": "Penitent, repentant or contrite"
+       },
+       {
+        "question": "Which word can also be a noun for someone seeking forgiveness?",
+        "answer": "Penitent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "e92156cc",
    "next": "db20dbaf",
@@ -510,7 +881,94 @@
     }
    ],
    "explanation": "To intone is to speak with little change in pitch, often solemnly or almost like chanting. Jonathan’s repeated declaration makes age sound like a final answer to a practical question. Speckled gives the gray hairs the pattern of small contrasting spots, like the silver marks on a black bird’s breast. That domestic bird comparison brings his solemn self-presentation down to a familiar, faintly comic image.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/sing+chant+croon",
+     "gloss": "making music with the voice, reciting in rhythm or to a simple tune, singing or speaking softly in a low voice, or reciting on a fairly even pitch, often solemnly",
+     "parting": "Sing, chant, croon and intone all describe how someone uses their voice. Sing is the general word for making music with the voice. Chant can mean saying words repeatedly in rhythm or singing them to a relatively simple melodic pattern. To croon is to sing, hum or speak in a soft, low voice, often gently. To intone is to say or recite words with little change in pitch, often solemnly. A prayer may be chanted or intoned, and crooning can be a kind of singing; which word fits best depends on what stands out in the delivery.",
+     "test": "The general word for making music with the voice? Sing. Words repeated in rhythm or sung to a simple, repeated tune? Chant. Singing, humming or speaking in a soft, low voice? Croon. Words said or recited on a fairly even pitch, often solemnly? Intone. These descriptions can fit the same performance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sing",
+       "met": false
+      },
+      {
+       "word": "chant",
+       "met": false
+      },
+      {
+       "word": "croon",
+       "met": false
+      },
+      {
+       "word": "intone",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for making music with the voice?",
+        "answer": "Sing"
+       },
+       {
+        "question": "Words repeated in rhythm or sung to a simple, repeated tune?",
+        "answer": "Chant"
+       },
+       {
+        "question": "Singing, humming or speaking in a soft, low voice?",
+        "answer": "Croon"
+       },
+       {
+        "question": "Words said or recited on a fairly even pitch, often solemnly?",
+        "answer": "Intone"
+       }
+      ],
+      "rest": "These descriptions can fit the same performance."
+     }
+    },
+    {
+     "id": "shapes-and-patterns/k/variegated+speckled+flecked",
+     "gloss": "two or more colors, small spots, and small marks or particles",
+     "parting": "On a surface with a second color, variegated often suggests broad patches or streaks, speckled suggests small spots and flecked suggests small marks or bits. Even so, they overlap: a leaf’s flecks or speckles can give it variegated coloring, and either speckled or flecked can describe gray marks in hair or stone. Something variegated shows two or more colors, often in patches or streaks. In gardens the word describes a leaf edged or patterned in a second color, like variegated ivy. Feathers and marble can be variegated too. Speckled means marked with small spots, like an egg or a trout. Something flecked has small marks or bits scattered over it, many or few and often of another color: hair flecked with gray, a dark sea flecked with white.",
+     "test": "Which word emphasizes the different colors of a leaf with a cream edge? *Variegated*. Small spots of silver in dark hair? *Speckled* or *flecked*. Tiny particles of gold scattered over a surface? *Flecked*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "variegated",
+       "met": false
+      },
+      {
+       "word": "speckled",
+       "met": true
+      },
+      {
+       "word": "flecked",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes the different colors of a leaf with a cream edge?",
+        "answer": "Variegated"
+       },
+       {
+        "question": "Small spots of silver in dark hair?",
+        "answer": "Speckled or flecked"
+       },
+       {
+        "question": "Tiny particles of gold scattered over a surface?",
+        "answer": "Flecked"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "db20dbaf",
    "next": "7e2d8ddf",
@@ -547,7 +1005,47 @@
     }
    ],
    "explanation": "Serene means calm and free from disturbance. The small cloud is given that composure while the sea briefly sounds deep and troubled beneath it. Once it passes, the water seems to wake from a dark dream and become quiet again. Serene belongs to the cloud, whose untroubled movement contrasts with the fear that has just filled the garden.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/calm+serene+placid",
+     "gloss": "free from agitation, peaceful and untroubled, and undisturbed or not easily stirred",
+     "parting": "Calm, serene and placid can all describe a peaceful person or scene. Calm is the broad word for being free from agitation. Serene often suggests a particularly peaceful, untroubled quality. Placid emphasizes being undisturbed or not easily stirred. A calm expression can also be serene or placid: these words do not say whether that appearance comes naturally or takes effort, and they do not guarantee what the person feels underneath.",
+     "test": "Freedom from agitation, broadly described? *Calm*. Emphasizing a peaceful, untroubled quality? *Serene*. Emphasizing being undisturbed or not easily stirred? *Placid*. Several may fit the same expression or scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calm",
+       "met": false
+      },
+      {
+       "word": "serene",
+       "met": true
+      },
+      {
+       "word": "placid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Freedom from agitation, broadly described?",
+        "answer": "Calm"
+       },
+       {
+        "question": "Emphasizing a peaceful, untroubled quality?",
+        "answer": "Serene"
+       },
+       {
+        "question": "Emphasizing being undisturbed or not easily stirred?",
+        "answer": "Placid"
+       }
+      ],
+      "rest": "Several may fit the same expression or scene."
+     }
+    }
+   ],
    "number": 14,
    "previous": "91f2a471",
    "next": "3ea9519c",
@@ -584,7 +1082,55 @@
     }
    ],
    "explanation": "Stammering is speech broken by pauses, hesitation or repeated sounds. Laura begins with a borrowed adult voice, then hears how affected, how put on, it sounds and loses her fluency. The abrupt little questions let us hear her searching for a more natural way to speak. The contrast turns the change in her speech into a small moment of self-awareness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/halting+stammering+inarticulate",
+     "gloss": "hesitant delivery, interrupted speech, difficulty expressing oneself and a flustered burst",
+     "parting": "Halting, stammering, inarticulate and splutter all describe speech that is hesitant, interrupted or unclear, though each points to a different kind of trouble. Halting speech is slow and hesitant, with pauses. Stammering involves involuntary stops, repeated sounds or broken starts. Inarticulate describes difficulty expressing oneself clearly, or sounds that do not form clear words. Spluttering suggests broken, rapid bursts, often under strong emotion. These can overlap: a person may stammer out halting words or splutter inarticulately. None of them by itself tells you the cause, how long the trouble lasts or anything about the speaker’s intelligence.",
+     "test": "Slow and hesitant? *Halting*. Involuntary stops or repeated sounds? *Stammering*. Trouble putting thoughts into clear words, or sounds without clear words? *Inarticulate*. Broken, rapid bursts? *Splutter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "halting",
+       "met": false
+      },
+      {
+       "word": "stammering",
+       "met": true
+      },
+      {
+       "word": "inarticulate",
+       "met": false
+      },
+      {
+       "word": "splutter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow and hesitant?",
+        "answer": "Halting"
+       },
+       {
+        "question": "Involuntary stops or repeated sounds?",
+        "answer": "Stammering"
+       },
+       {
+        "question": "Trouble putting thoughts into clear words, or sounds without clear words?",
+        "answer": "Inarticulate"
+       },
+       {
+        "question": "Broken, rapid bursts?",
+        "answer": "Splutter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 15,
    "previous": "7e2d8ddf",
    "next": "8c4f0351",
@@ -621,7 +1167,55 @@
     }
    ],
    "explanation": "Conspicuous means easy to see or notice. The workman treats visibility as an advantage for the marquee, a large party tent. A “bang slap in the eye” expresses the desired effect more vigorously than a polite design recommendation would. Laura briefly hesitates over his manner while understanding his point perfectly: the tent should demand attention.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/k/salient+prominent+notable",
+     "gloss": "what stands out among details, holds a leading place or draws attention, deserves mention, or catches the eye",
+     "parting": "Salient, prominent, notable and conspicuous all describe what stands out, and the same feature can be all four. Where they part is a matter of emphasis, not a line between important things and visible ones. Salient describes something that stands out as noticeable or important. People often use it for features worth picking out in a summary. Prominent means standing out in position or importance, or drawing attention; a person can also be prominent through public standing. Notable means worth noticing or mentioning because something is unusual, important or remarkable. Conspicuous means easy to see or notice, without itself praising the thing or judging its importance.",
+     "test": "Which word often picks out the points that stand out in a summary? Salient. Holding a leading position, as someone well known in public life might? Prominent. Worth noticing or mentioning as unusual or important? Notable. Standing out so as to catch the eye? Salient, prominent or conspicuous. The same feature can fit all four; conspicuous need not praise it or establish its importance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "salient",
+       "met": false
+      },
+      {
+       "word": "prominent",
+       "met": false
+      },
+      {
+       "word": "notable",
+       "met": false
+      },
+      {
+       "word": "conspicuous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word often picks out the points that stand out in a summary?",
+        "answer": "Salient"
+       },
+       {
+        "question": "Holding a leading position, as someone well known in public life might?",
+        "answer": "Prominent"
+       },
+       {
+        "question": "Worth noticing or mentioning as unusual or important?",
+        "answer": "Notable"
+       },
+       {
+        "question": "Standing out so as to catch the eye?",
+        "answer": "Salient, prominent or conspicuous"
+       }
+      ],
+      "rest": "The same feature can fit all four; conspicuous need not praise it or establish its importance."
+     }
+    }
+   ],
    "number": 16,
    "previous": "3ea9519c",
    "next": "2a5687c5",
@@ -658,7 +1252,55 @@
     }
    ],
    "explanation": "Rapturous means expressing intense delight or approval. Jose praises the sandwiches with a warmth large enough to sound like an artistic revelation, then invites the cook to name the impressive number of kinds. Her mother has asked her to pacify the cook, so the rapture also works as diplomacy, and the cook’s broad smile shows that it succeeds.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/gung-ho+rapturous+gushing+rhapsodic",
+     "gloss": "eagerness to act, ecstatic delight, an outpouring of feeling or praise, and ecstatic, often lyrical expression",
+     "parting": "Gung-ho, rapturous, gushing and rhapsodic all describe strong enthusiasm from different angles. Gung-ho emphasizes eagerness to act, sometimes with too little caution. Rapturous expresses intense delight or approval: rapturous applause, a rapturous welcome. Gushing suggests feeling or praise poured out so freely that it seems excessive. Rhapsodic suggests ecstatic, often lyrical praise or expression. A review can be rapturous, gushing or rhapsodic; which word you choose reflects how you judge its enthusiasm. The subject alone does not settle the choice.",
+     "test": "Eager enthusiasm for action? Gung-ho. Intense delight or approval? Rapturous. Feeling or praise expressed so freely that it seems excessive? Gushing. A review that pours out ecstatic praise? Rapturous, gushing or rhapsodic. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gung-ho",
+       "met": false
+      },
+      {
+       "word": "rapturous",
+       "met": true
+      },
+      {
+       "word": "gushing",
+       "met": false
+      },
+      {
+       "word": "rhapsodic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Eager enthusiasm for action?",
+        "answer": "Gung-ho"
+       },
+       {
+        "question": "Intense delight or approval?",
+        "answer": "Rapturous"
+       },
+       {
+        "question": "Feeling or praise expressed so freely that it seems excessive?",
+        "answer": "Gushing"
+       },
+       {
+        "question": "A review that pours out ecstatic praise?",
+        "answer": "Rapturous, gushing or rhapsodic"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 17,
    "previous": "8c4f0351",
    "next": "b9a6678a",
@@ -695,7 +1337,47 @@
     }
    ],
    "explanation": "Relish is keen enjoyment. The delivery man’s pleasure lies in possessing and telling dramatic news, while Laura is horrified by what it means. The brief phrase with relish makes the same information sound different in his mouth. It draws attention to the teller’s appetite for an audience.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/unction+gusto+relish",
+     "gloss": "hearty enjoyment or vigor, keen pleasure, and lively enthusiasm",
+     "parting": "You can eat the same meal with gusto, with relish or with zest, depending on whether you want to bring out hearty energy, keen pleasure or lively enthusiasm. Gusto is hearty energy in doing something: eating, singing, telling a story. Relish is keen pleasure, often savored. People can take that pleasure in something others find grim, as when bad news is told with relish. Zest is an eager, lively appetite, whether for one task or for life itself: a zest for life.",
+     "test": "Singing with hearty enthusiasm and energy? *Gusto* or *zest*. Keen pleasure, savored? *Relish*. An eager appetite for something, extending to life itself? *Zest*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gusto",
+       "met": false
+      },
+      {
+       "word": "relish",
+       "met": true
+      },
+      {
+       "word": "zest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Singing with hearty enthusiasm and energy?",
+        "answer": "Gusto or zest"
+       },
+       {
+        "question": "Keen pleasure, savored?",
+        "answer": "Relish"
+       },
+       {
+        "question": "An eager appetite for something, extending to life itself?",
+        "answer": "Zest"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 18,
    "previous": "2a5687c5",
    "next": "143c9da9",
@@ -732,7 +1414,47 @@
     }
    ],
    "explanation": "Tactless means insensitive to how a remark will affect others or suit the occasion. The judgment follows Mrs. Sheridan’s fidgeting with her cup and reads as her thought, not the narrator’s verdict: a man’s death has been mentioned, and she hears it as a lapse of manners at her successful party. Mr. Sheridan has raised a serious matter, and the word shows how much she wants the afternoon left undisturbed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/candid+blunt+tactless",
+     "gloss": "honest, direct without softening the words or inconsiderate of others’ feelings",
+     "parting": "Candid, blunt and tactless can all describe how someone speaks, though they focus on different things. Candid means speaking honestly and openly, often about your views or failings. Blunt means direct and unsoftened; it can be welcomed as honesty or disliked as roughness. Tactless faults someone for not considering the listener or the occasion. A remark can be candid, blunt and tactless at once, but a blunt warning can also be tactful when serious danger calls for clear words.",
+     "test": "Open and honest? Candid. Direct without softening? Blunt. Insensitive to the listener’s feelings or to the occasion? Tactless. More than one word may fit the same remark. Choose the one that emphasizes what matters most.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "candid",
+       "met": false
+      },
+      {
+       "word": "blunt",
+       "met": false
+      },
+      {
+       "word": "tactless",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Open and honest?",
+        "answer": "Candid"
+       },
+       {
+        "question": "Direct without softening?",
+        "answer": "Blunt"
+       },
+       {
+        "question": "Insensitive to the listener’s feelings or to the occasion?",
+        "answer": "Tactless"
+       }
+      ],
+      "rest": "More than one word may fit the same remark. Choose the one that emphasizes what matters most."
+     }
+    }
+   ],
    "number": 19,
    "previous": "b9a6678a",
    "next": "57db408d",
@@ -778,7 +1500,90 @@
     }
    ],
    "explanation": "An oily smile seems too smooth, as if the person smiling were trying hard to please. Em’s sister offers to thank Laura for the basket, but her face, as swollen as Em’s, can only try for a smile. At the bed her voice sounds both fond and sly, as though she has a lovely secret to share. Now it is Laura who struggles to find something polite to say. She apologizes to the dead man for her hat.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/ingratiating+smarmy+oily",
+     "gloss": "an effort to get someone to like you, overdone sweetness or untrustworthy smoothness",
+     "parting": "Ingratiating, smarmy and oily can all criticize overly smooth or eager behavior, though each points to a different flaw. Ingratiating describes trying to get someone to like you or look on you favorably, often when that purpose shows. Smarmy is an informal, disapproving word for excessive or unconvincing charm. Oily describes a voice or manner whose slickness invites distrust. A flattering performance may fit all three: ingratiating notes the effort to please, smarmy faults the overdone sweetness and oily emphasizes the untrustworthy smoothness.",
+     "test": "Trying to get someone to like you or look on you favorably? *Ingratiating*. Overdone or unconvincing sweetness? *Smarmy*. Smooth in a way that invites distrust? *Oily*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ingratiating",
+       "met": false
+      },
+      {
+       "word": "smarmy",
+       "met": false
+      },
+      {
+       "word": "oily",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Trying to get someone to like you or look on you favorably?",
+        "answer": "Ingratiating"
+       },
+       {
+        "question": "Overdone or unconvincing sweetness?",
+        "answer": "Smarmy"
+       },
+       {
+        "question": "Smooth in a way that invites distrust?",
+        "answer": "Oily"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "honesty-and-deceit/k/sly+cunning+crafty+shifty",
+     "gloss": "having a hidden purpose or a knowing look, clever at getting what you want, skillful with indirect or tricky methods, or evasive in a way that seems untrustworthy",
+     "parting": "Sly, cunning, crafty and shifty can all suggest that someone is hiding something, though a word may emphasize a hidden purpose, clever means or simply an evasive look. Sly emphasizes a purpose kept quietly out of sight, though a sly joke may be merely knowing. Cunning and crafty overlap in describing cleverness used to get an advantage; people can use either word to admire the skill or criticize the deceit. Shifty suggests evasiveness and untrustworthiness in a person’s behavior or manner.",
+     "test": "A quiet, hidden purpose or knowing joke? *Sly*. Clever means of gaining an advantage? *Cunning* or *crafty*. An evasive, untrustworthy-seeming manner? *Shifty*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sly",
+       "met": true
+      },
+      {
+       "word": "cunning",
+       "met": false
+      },
+      {
+       "word": "crafty",
+       "met": false
+      },
+      {
+       "word": "shifty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A quiet, hidden purpose or knowing joke?",
+        "answer": "Sly"
+       },
+       {
+        "question": "Clever means of gaining an advantage?",
+        "answer": "Cunning or crafty"
+       },
+       {
+        "question": "An evasive, untrustworthy-seeming manner?",
+        "answer": "Shifty"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "143c9da9",
    "next": "1b088a7b",
@@ -815,7 +1620,55 @@
     }
    ],
    "explanation": "Stammering is speech broken by hesitations or repeated sounds and words. Laura’s repeated “isn’t life” reaches for a thought she cannot finish. The interruption comes from feeling beyond what she can express, rather than from a lack of anything to say. Laurie completes no explanation either: he repeats her unfinished shape of words, turning it into an expression of shared understanding.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/halting+stammering+inarticulate",
+     "gloss": "hesitant delivery, interrupted speech, difficulty expressing oneself and a flustered burst",
+     "parting": "Halting, stammering, inarticulate and splutter all describe speech that is hesitant, interrupted or unclear, though each points to a different kind of trouble. Halting speech is slow and hesitant, with pauses. Stammering involves involuntary stops, repeated sounds or broken starts. Inarticulate describes difficulty expressing oneself clearly, or sounds that do not form clear words. Spluttering suggests broken, rapid bursts, often under strong emotion. These can overlap: a person may stammer out halting words or splutter inarticulately. None of them by itself tells you the cause, how long the trouble lasts or anything about the speaker’s intelligence.",
+     "test": "Slow and hesitant? *Halting*. Involuntary stops or repeated sounds? *Stammering*. Trouble putting thoughts into clear words, or sounds without clear words? *Inarticulate*. Broken, rapid bursts? *Splutter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "halting",
+       "met": false
+      },
+      {
+       "word": "stammering",
+       "met": true
+      },
+      {
+       "word": "inarticulate",
+       "met": false
+      },
+      {
+       "word": "splutter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow and hesitant?",
+        "answer": "Halting"
+       },
+       {
+        "question": "Involuntary stops or repeated sounds?",
+        "answer": "Stammering"
+       },
+       {
+        "question": "Trouble putting thoughts into clear words, or sounds without clear words?",
+        "answer": "Inarticulate"
+       },
+       {
+        "question": "Broken, rapid bursts?",
+        "answer": "Splutter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "57db408d",
    "next": "e0e3a5da",
@@ -852,7 +1705,55 @@
     }
    ],
    "explanation": "To flounce is to move with a sudden, exaggerated show of annoyance. Josephine manages to flounce even on her pillow. She can already picture the porter’s head disappearing under her father’s enormous hat. A moment later she has to clench her hands to keep from shaking the bed with laughter as the sisters used to do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/mince+pace+stalk",
+     "gloss": "dainty steps, measured walking, a stiff walk or abrupt, exaggerated movement",
+     "parting": "Mince, pace, stalk and flounce all describe how someone moves, though flouncing need not involve walking. The difference can lie in the steps themselves or in the attitude the movement suggests. Mince describes short, quick steps that give the impression of someone trying to look dainty. Pace means to walk at a steady rate, often back and forth; worry may prompt it, though it does not have to. Stalk, in this sense, describes a stiff, proud or angry walk. Flounce describes abrupt, exaggerated movement, commonly showing impatience or annoyance; it can be an exit or a movement in a chair or bed. Someone may pace with mincing steps or stalk out with a flounce: the words pick out different features of movement, so each need not point to a different mood.",
+     "test": "Short steps that look deliberately dainty? Mince. Steady walking, often back and forth? Pace. A stiff, proud or angry walk? Stalk. Abrupt, exaggerated movement, often showing annoyance? Flounce. The descriptions can combine.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mince",
+       "met": false
+      },
+      {
+       "word": "pace",
+       "met": false
+      },
+      {
+       "word": "stalk",
+       "met": false
+      },
+      {
+       "word": "flounce",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Short steps that look deliberately dainty?",
+        "answer": "Mince"
+       },
+       {
+        "question": "Steady walking, often back and forth?",
+        "answer": "Pace"
+       },
+       {
+        "question": "A stiff, proud or angry walk?",
+        "answer": "Stalk"
+       },
+       {
+        "question": "Abrupt, exaggerated movement, often showing annoyance?",
+        "answer": "Flounce"
+       }
+      ],
+      "rest": "The descriptions can combine."
+     }
+    }
+   ],
    "number": 22,
    "previous": "1b088a7b",
    "next": "1d58d389",
@@ -889,7 +1790,47 @@
     }
    ],
    "explanation": "Excusable means understandable enough to be forgiven, even if an action would normally be judged wrong. Constantia first offers that allowance for weakness, then begins to question whether weakness is a fault at all in this situation. Her repeated invitation to be weak turns an accusation into permission. The word gives her a way to loosen a demanding standard before she has quite stopped believing in it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/excusable+justifiable+forgivable",
+     "gloss": "able to be overlooked or justified, defensible as right or reasonable, or open to pardon",
+     "parting": "Excusable, justifiable and forgivable can overlap when people explain why an act or response was reasonable or why they are willing to pardon it. Excusable suggests that circumstances give reason to overlook or pardon a fault. It can also mean that an act was justified in the circumstances. Justifiable means that reasons can be offered to defend it as right or reasonable, without necessarily making it beyond criticism. Forgivable emphasizes that a fault can be pardoned. A mistake may be both excusable because of its circumstances and forgivable to the person affected.",
+     "test": "Circumstances give reason to overlook a fault? *Excusable* or *forgivable*. Reasons make an act defensible? *Justifiable* or *excusable*. A fault can be pardoned? *Forgivable* or *excusable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "excusable",
+       "met": true
+      },
+      {
+       "word": "justifiable",
+       "met": false
+      },
+      {
+       "word": "forgivable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Circumstances give reason to overlook a fault?",
+        "answer": "Excusable or forgivable"
+       },
+       {
+        "question": "Reasons make an act defensible?",
+        "answer": "Justifiable or excusable"
+       },
+       {
+        "question": "A fault can be pardoned?",
+        "answer": "Forgivable or excusable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "e0e3a5da",
    "next": "e01ceb63",
@@ -926,7 +1867,47 @@
     }
    ],
    "explanation": "Forlorn means sad and lonely, as if abandoned or forgotten. The birds’ cries seem to move inside Josephine, giving a sound to a feeling she cannot readily name. Weak makes that feeling small and vulnerable rather than dramatic. The question at the end leaves her uncertain about what has been lost or neglected.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/forlorn+bereft+disconsolate",
+     "gloss": "loneliness, loss or lack, and deep unhappiness",
+     "parting": "Forlorn, bereft and disconsolate can all describe an unhappy person, though they tend to emphasize loneliness, loss and lack of comfort respectively. The same widow at a graveside could be called any of the three. Forlorn suggests sadness and loneliness, as if abandoned; it can also be said of a person or thing that looks neglected or pitiful. Bereft can describe sadness after a death or departure; bereft of something can mean deprived of it or simply lacking it, as in bereft of hope or ideas. Disconsolate captures deep unhappiness with little comfort, often seen in a face or a walk, and it suits a disappointment as well as a grief.",
+     "test": "Sad and lonely after someone dear has gone away? *Forlorn* or *bereft*. Feeling a loss, or lacking something? *Bereft*. Deeply unhappy and without comfort? *Disconsolate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forlorn",
+       "met": true
+      },
+      {
+       "word": "bereft",
+       "met": false
+      },
+      {
+       "word": "disconsolate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sad and lonely after someone dear has gone away?",
+        "answer": "Forlorn or bereft"
+       },
+       {
+        "question": "Feeling a loss, or lacking something?",
+        "answer": "Bereft"
+       },
+       {
+        "question": "Deeply unhappy and without comfort?",
+        "answer": "Disconsolate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 24,
    "previous": "1d58d389",
    "next": "0f234d92",
@@ -1000,7 +1981,39 @@
     }
    ],
    "explanation": "Fervently means with intense, earnest feeling. Reginald answers a casual question about doves with more warmth than the subject seems to require. His feeling for Anne spills into his agreement with her, so the adverb tells us more than the reply itself. Her laughter moves toward the birds instead of directly toward him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/passionate+ardent+fervent",
+     "gloss": "intensely earnest feeling, or force and intensity",
+     "parting": "Fervent and vehement both describe intense feeling, though they point to different qualities. Fervent emphasizes earnestness, especially in wishes, hopes, beliefs or thanks. Vehement emphasizes force, whether in a feeling or in its expression: a vehement desire, a vehement denial. A fervent appeal brings out passionate earnestness; a vehement appeal brings out force. The same appeal can be both, and vehemence need not be anger.",
+     "test": "Intensely earnest feeling, as in a deeply felt hope or wish? Fervent. Forceful feeling or expression, as in a denial? Vehement. Both can describe a deeply felt conviction as well as how it is expressed; a fervent appeal emphasizes earnestness, while a vehement one emphasizes force.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fervent",
+       "met": true
+      },
+      {
+       "word": "vehement",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intensely earnest feeling, as in a deeply felt hope or wish?",
+        "answer": "Fervent"
+       },
+       {
+        "question": "Forceful feeling or expression, as in a denial?",
+        "answer": "Vehement"
+       }
+      ],
+      "rest": "Both can describe a deeply felt conviction as well as how it is expressed; a fervent appeal emphasizes earnestness, while a vehement one emphasizes force."
+     }
+    }
+   ],
    "number": 26,
    "previous": "0f234d92",
    "next": "0a20b45e",
@@ -1037,7 +2050,47 @@
     }
    ],
    "explanation": "A twinge is a brief, sharp pain. Ma Parker’s face prepares for it before the action that will cause it has begun, showing how familiar that pain has become. The word describes an individual stab, while the sentence reveals years of repetition behind it. That difference makes a small physical moment carry a history of strain.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/ache+throb+twinge",
+     "gloss": "a persistent dull pain, a pulsing pain or a brief sharp pain",
+     "parting": "Ache, throb and twinge can describe pain by how it feels over time, whether it lingers, beats like a pulse or passes in a moment. An ache is a dull, steady pain that lingers in a tooth, the back or even the heart. A throb comes in beats, rising and falling like a pulse. A twinge is brief and sharp, felt for a moment and gone. They combine freely: a throbbing ache, a twinge in an aching knee.",
+     "test": "Dull, and still there? *Ache*. Beating like a pulse? *Throb*. A quick, sharp stab that passes? *Twinge*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ache",
+       "met": false
+      },
+      {
+       "word": "throb",
+       "met": false
+      },
+      {
+       "word": "twinge",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dull, and still there?",
+        "answer": "Ache"
+       },
+       {
+        "question": "Beating like a pulse?",
+        "answer": "Throb"
+       },
+       {
+        "question": "A quick, sharp stab that passes?",
+        "answer": "Twinge"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 27,
    "previous": "21ec34f1",
    "next": "acdfb7a3",
@@ -1074,7 +2127,43 @@
     }
    ],
    "explanation": "To coax is to try to persuade through gentleness, affection or patient encouragement. The child’s embrace does some of the persuading before he asks, “Gi’ us a penny,” give me a penny. Ma Parker’s refusal does not end the familiar exchange, and she is already reaching for her purse when she asks what he will give in return. His answer makes the affection seem more valuable than any bargain. Coax describes an influence that works through closeness rather than pressure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/cajole+coax+persuade",
+     "gloss": "flattery or persistent persuasion, gentle encouragement, and sweet talk",
+     "parting": "Cajole, coax and wheedle overlap in winning someone over. Cajole often highlights flattery or gentle, persistent efforts to win someone over. Coax emphasizes gentle, patient encouragement and can also describe getting an animal or machine to respond. Wheedle often centers on sweet talk or ingratiating appeals. Cajole and wheedle are particularly close; neither requires a lie. The same appeal may be cajoling, coaxing or wheedling, with different emphasis.",
+     "test": "Gentle, patient encouragement foremost? Coax. Flattering or ingratiating persuasion? Cajole or wheedle. One appeal can fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cajole",
+       "met": false
+      },
+      {
+       "word": "coax",
+       "met": true
+      },
+      {
+       "word": "wheedle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Gentle, patient encouragement foremost?",
+        "answer": "Coax"
+       },
+       {
+        "question": "Flattering or ingratiating persuasion?",
+        "answer": "Cajole or wheedle"
+       }
+      ],
+      "rest": "One appeal can fit several."
+     }
+    }
+   ],
    "number": 28,
    "previous": "0a20b45e",
    "next": "0219ac9d",
@@ -1111,7 +2200,55 @@
     }
    ],
    "explanation": "Frayed describes material whose edges have begun to unravel through wear. Applying it to clouds makes the sky resemble old cloth, complete with holes and stains. Even looking out of the room offers no fresh, untouched surface. The little window opens onto so much worn-looking sky that the dreariness seems to stretch far beyond the kitchen.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wear-and-neglect/k/shabby+threadbare+worn",
+     "gloss": "past its best, so thin the weave shows, showing use, unraveling",
+     "parting": "Worn, shabby, threadbare and frayed can all describe the same coat. The difference is what you notice about its condition. Worn is the plain word for something marked by use, whether it is a coat, a step or a stone trough. Shabby suggests that something looks past its best through wear or too little care. It can describe a cuff, a whole coat, a room or a piece of furniture, and also a person dressed in worn clothes. Threadbare describes cloth worn so thin that the threads of the weave show through. Frayed describes cloth, rope or cord coming apart at the edges. The same shabby cuff can be threadbare in patches and frayed along the edge.",
+     "test": "Does wear or poor care make all or part of something look past its best? *Shabby*. Cloth worn thin enough to show the weave? *Threadbare*. Simply showing signs of use? *Worn*. Threads coming loose at an edge? *Frayed*. One coat can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shabby",
+       "met": false
+      },
+      {
+       "word": "threadbare",
+       "met": false
+      },
+      {
+       "word": "worn",
+       "met": false
+      },
+      {
+       "word": "frayed",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does wear or poor care make all or part of something look past its best?",
+        "answer": "Shabby"
+       },
+       {
+        "question": "Cloth worn thin enough to show the weave?",
+        "answer": "Threadbare"
+       },
+       {
+        "question": "Simply showing signs of use?",
+        "answer": "Worn"
+       },
+       {
+        "question": "Threads coming loose at an edge?",
+        "answer": "Frayed"
+       }
+      ],
+      "rest": "One coat can be all four."
+     }
+    }
+   ],
    "number": 29,
    "previous": "acdfb7a3",
    "next": "3e813976",
@@ -1148,7 +2285,47 @@
     }
    ],
    "explanation": "Icy means bitterly cold. Ma Parker wants to hide, and the icy wind blows her apron up like a balloon, making her stand out in the street. Even the questions she imagines people asking would be too much. She has run through every place she can think of when the rain begins. The story ends on three plain words.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/frosty+icy+glacial",
+     "gloss": "chilly in manner, cold as ice, cold as a glacier, or hard and unyielding",
+     "parting": "Each word borrows something cold or hard to describe an unfriendly manner, and one stare can be frosty, icy, glacial or stony. They differ in the picture they draw, not in a fixed order of severity. Frosty, icy and glacial all draw on cold. Frosty can suggest a guarded chill, and frosty relations can thaw. Icy points to marked coldness or unfriendliness, as in icy politeness. Glacial gives the image of extreme cold special force. In this sense, it describes the atmosphere of a room or the formality of an interaction as readily as a person. In a separate sense, glacial also means extremely slow. Stony draws on hardness rather than cold, suggesting an unyielding expression that may show little feeling or a grim resistance, as in a stony silence.",
+     "test": "A cold, unfriendly stare? *Frosty*, *icy* or *glacial*. Hard, unresponsive or unyielding? *Stony*. The same stare may fit all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "frosty",
+       "met": false
+      },
+      {
+       "word": "icy",
+       "met": true
+      },
+      {
+       "word": "glacial",
+       "met": false
+      },
+      {
+       "word": "stony",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A cold, unfriendly stare?",
+        "answer": "Frosty, icy or glacial"
+       },
+       {
+        "question": "Hard, unresponsive or unyielding?",
+        "answer": "Stony"
+       }
+      ],
+      "rest": "The same stare may fit all four."
+     }
+    }
+   ],
    "number": 30,
    "previous": "0219ac9d",
    "next": "ff7fab3d",
@@ -1185,7 +2362,47 @@
     }
    ],
    "explanation": "Congenial means suited to someone’s tastes or nature, and therefore agreeable to them. Isabel presents her new friends as people who suit her, which makes William’s unease sound like resistance to her happiness. The word claims compatibility, not that the friends are kind or reliable. She laughs her way past the charge she half voices, “killed our love or something,” and her last complaint, that he grudges her the new house and the servants, widens the quarrel from her friends to their whole new life.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/congenial+favorable+suitable",
+     "gloss": "suited to tastes or nature, helpful or approving, or fit for a purpose",
+     "parting": "Congenial, favorable and suitable can all describe conditions that work well for someone or something, though each stresses something different. Congenial describes something agreeable because it suits a person’s tastes or nature. It can also describe conditions that match the needs of a plant or an activity. Favorable means helpful, advantageous or approving: favorable winds, a favorable review. Suitable means fit for a particular person, purpose or situation. The same climate can be congenial, favorable or suitable for a plant, emphasizing how well it matches the plant’s nature, helps it thrive or meets its needs. With people, congenial company suggests an enjoyable match, while suitable company says the pairing is appropriate without necessarily promising that you will enjoy it.",
+     "test": "A climate that suits a plant and helps it thrive? *Congenial*, *favorable* or *suitable*. Helpful, advantageous or approving? *Favorable*. Fit for a particular person, purpose or situation? *Suitable*. All three words can describe the same climate for a plant: congenial highlights a match with the plant’s nature, favorable points to the help the conditions give it and suitable stresses how well the climate meets its needs. Congenial company also suggests people whose tastes or temperament you enjoy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "congenial",
+       "met": true
+      },
+      {
+       "word": "favorable",
+       "met": false
+      },
+      {
+       "word": "suitable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A climate that suits a plant and helps it thrive?",
+        "answer": "Congenial, favorable or suitable"
+       },
+       {
+        "question": "Helpful, advantageous or approving?",
+        "answer": "Favorable"
+       },
+       {
+        "question": "Fit for a particular person, purpose or situation?",
+        "answer": "Suitable"
+       }
+      ],
+      "rest": "All three words can describe the same climate for a plant: congenial highlights a match with the plant’s nature, favorable points to the help the conditions give it and suitable stresses how well the climate meets its needs. Congenial company also suggests people whose tastes or temperament you enjoy."
+     }
+    }
+   ],
    "number": 31,
    "previous": "3e813976",
    "next": "38fbff09",
@@ -1222,7 +2439,51 @@
     }
    ],
    "explanation": "Malignant means intensely hostile or harmful. The complaint treats an unhelpful post as evidence that the whole world is hostile, an extravagant response to a small disappointment. Bill’s complacent announcement had assumed there would be letters for them. The sudden change from comfortable expectation to cosmic grievance makes the group’s self-importance comic. Malignant brings the disproportion into a single, dramatically accusing word.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/malicious+malevolent+malign",
+     "gloss": "intended harm, ill will or harmful influence, harmful nature or effect, and intense hostility or harmfulness",
+     "parting": "Malicious, malevolent, malign and malignant overlap in describing ill will or harm. Malicious often suggests an intention or inclination to hurt, sometimes in a small or sly way, and can describe an act, expression or disposition. Malevolent emphasizes ill will, as in a malevolent glare or an imagined hostile power, and can also describe a harmful influence or effect. Malign commonly describes something harmful in nature or effect, especially an influence. Malignant, in its moral sense, is a strong formal word for intense hostility or harmfulness.",
+     "test": "Emphasizing the wish to hurt behind a spiteful little trick? Malicious or malevolent. Describing an influence by the harm it does? Malevolent or malign. Intensely hostile or harmful, in a strong formal word? Malignant. Several words can describe the same rumor: malicious and malevolent suggest ill will, and malign emphasizes its harmful influence.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "malicious",
+       "met": false
+      },
+      {
+       "word": "malevolent",
+       "met": false
+      },
+      {
+       "word": "malign",
+       "met": false
+      },
+      {
+       "word": "malignant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing the wish to hurt behind a spiteful little trick?",
+        "answer": "Malicious or malevolent"
+       },
+       {
+        "question": "Describing an influence by the harm it does?",
+        "answer": "Malevolent or malign"
+       },
+       {
+        "question": "Intensely hostile or harmful, in a strong formal word?",
+        "answer": "Malignant"
+       }
+      ],
+      "rest": "Several words can describe the same rumor: malicious and malevolent suggest ill will, and malign emphasizes its harmful influence."
+     }
+    }
+   ],
    "number": 32,
    "previous": "ff7fab3d",
    "next": "205946fe",
@@ -1259,7 +2520,55 @@
     }
    ],
    "explanation": "Odious means extremely unpleasant or repulsive. Isabel applies a whole series of condemning words to what has just happened, then imagines the laughing audience multiplied from four to forty. Their reaching hands make the exposure feel almost physical. What the group enjoyed as a joke now appalls her. Odious marks the point at which their amusement becomes something she recoils from, including her own part in it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/detestable+hateful",
+     "gloss": "deserving hatred, deserving or showing hatred, extremely bad or deserving strong condemnation, and extremely unpleasant or repulsive",
+     "parting": "Detestable, hateful, execrable and odious can all express strong disapproval, though they differ in how much they suggest hatred, disgust or a judgment of poor quality. Detestable is a straightforward verdict that something deserves hatred: a detestable act, a detestable face. Hateful can mean the same, but it also describes what expresses hatred: hateful comments, a hateful look. Detestable does not work that way: hateful can describe the hatred someone shows in a look, while someone else can call that same look detestable to say how strongly they dislike it. Execrable comes from a verb meaning to curse. In formal language it can strongly condemn conduct, while today it often describes extremely poor quality, as in execrable coffee. Odious suggests something extremely unpleasant or repulsive and readily describes people, behavior and unwelcome duties: an odious task.",
+     "test": "Deserving hatred, as a verdict? *Detestable* or *hateful*. Full of hatred, as a look or a remark? *Hateful*. Extremely bad in quality, or, in formal use, deserving fierce condemnation for wrongdoing? *Execrable*. Extremely unpleasant or repulsive, as a task or a person? *Odious*. Hateful can also mean deserving hatred.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "detestable",
+       "met": false
+      },
+      {
+       "word": "hateful",
+       "met": false
+      },
+      {
+       "word": "execrable",
+       "met": false
+      },
+      {
+       "word": "odious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving hatred, as a verdict?",
+        "answer": "Detestable or hateful"
+       },
+       {
+        "question": "Full of hatred, as a look or a remark?",
+        "answer": "Hateful"
+       },
+       {
+        "question": "Extremely bad in quality, or, in formal use, deserving fierce condemnation for wrongdoing?",
+        "answer": "Execrable"
+       },
+       {
+        "question": "Extremely unpleasant or repulsive, as a task or a person?",
+        "answer": "Odious"
+       }
+      ],
+      "rest": "Hateful can also mean deserving hatred."
+     }
+    }
+   ],
    "number": 33,
    "previous": "38fbff09",
    "next": "87813750",
@@ -1296,7 +2605,55 @@
     }
    ],
    "explanation": "Stifling describes an oppressively hot or close atmosphere that makes breathing feel difficult. The mixture of paint, cooked bones and rubber gives the closeness a particular smell. Glaring brightness adds another kind of pressure after the dark open deck. The description makes the room uncomfortable through several senses at once.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "heat/k/stifling+airless+stuffy",
+     "gloss": "suffocating conditions, little fresh air or breeze, stale enclosed air, and uncomfortably humid or airless conditions",
+     "parting": "Stifling, airless, stuffy and close can all describe air that makes a room uncomfortable. Stifling emphasizes an oppressive or suffocating feeling, often from intense heat or shut-in air. Airless and stuffy both point to an uncomfortable lack of fresh air: stuffy commonly describes a poorly ventilated room or vehicle, while airless can also describe still weather without a breeze. When used of a room or the weather, close describes air that feels uncomfortably humid or a place with too little fresh air. One room may be all four, but the words do not form a fixed scale of severity.",
+     "test": "Oppressively hot, or making it feel hard to breathe? *Stifling*. Weather without a breeze? *Airless*. A poorly ventilated room with stale air? *Airless*, *stuffy* or *close*. Warm and heavy, as the air before a storm? *Close*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stifling",
+       "met": true
+      },
+      {
+       "word": "airless",
+       "met": false
+      },
+      {
+       "word": "stuffy",
+       "met": false
+      },
+      {
+       "word": "close",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Oppressively hot, or making it feel hard to breathe?",
+        "answer": "Stifling"
+       },
+       {
+        "question": "Weather without a breeze?",
+        "answer": "Airless"
+       },
+       {
+        "question": "A poorly ventilated room with stale air?",
+        "answer": "Airless, stuffy or close"
+       },
+       {
+        "question": "Warm and heavy, as the air before a storm?",
+        "answer": "Close"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "205946fe",
    "next": "392973c8",
@@ -1342,7 +2699,70 @@
     }
    ],
    "explanation": "A berth is a sleeping place on a ship or train, often a bunk, and Grandma confidently claims the upper one. Nimbly describes her quick, light climb up the tiny steps. The movement answers Fenella’s doubt more convincingly than an assurance could, and Grandma’s repeated laugh shows her pleasure in surprising the child.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ships-and-journeys/c/berth+birth",
+     "gloss": "a bunk or an allotted place, and being born or coming into existence",
+     "parting": "Berth and birth sound the same, and their spellings keep two unrelated meanings apart. A berth is a place to sleep on a ship or train, a ship’s place at a dock or, by extension, a spot on a team or in a competition: a playoff berth. Birth is being born or a beginning: the birth of jazz. In the phrase give a wide berth, the picture is a ship keeping clear of another, so it is spelled berth, not birth.",
+     "test": "A bunk, a ship’s place at a dock or a spot in a competition? Berth. Being born or a beginning? Birth. To give someone a wide berth is to keep well away from them.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "berth",
+       "met": true
+      },
+      {
+       "word": "birth",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A bunk, a ship’s place at a dock or a spot in a competition?",
+        "answer": "Berth"
+       },
+       {
+        "question": "Being born or a beginning?",
+        "answer": "Birth"
+       }
+      ],
+      "rest": "To give someone a wide berth is to keep well away from them."
+     }
+    },
+    {
+     "id": "speed/k/swift+fleet+nimble",
+     "gloss": "speed itself, or quick and agile movement",
+     "parting": "Both words can suggest quickness, but swift is about the speed and nimble is about the lightness and ease that let a body or a mind change course. Swift is the general word for fast, whether in movement or in events, and can describe how fast something moves or how soon something happens: a swift current, a swift reply, a swift decision. Nimble need not mean high speed in a straight line; it suggests quick, light, sure movement of the feet or fingers and the ability to turn without losing balance. A nimble mind adapts with that same ease.",
+     "test": "Moving fast, or happening promptly? *Swift*. Light and quick enough to turn, dodge or adapt? *Nimble*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "swift",
+       "met": false
+      },
+      {
+       "word": "nimble",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Moving fast, or happening promptly?",
+        "answer": "Swift"
+       },
+       {
+        "question": "Light and quick enough to turn, dodge or adapt?",
+        "answer": "Nimble"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "87813750",
    "next": "7f4611f7",
@@ -1425,7 +2845,94 @@
     }
    ],
    "explanation": "Shabby means worn and faded with use. The woman’s hair, face and even her eyes have come to match her shabby ermine toque, a small fur hat. To Miss Brill even the gloved hand looks like a little yellow paw. Even when the man walks away, it is the hat that stands there alone. For a moment the drum seems to take her side. Then the band speeds up and even an old man who hobbles along, walking with difficulty, keeps time with the music.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wear-and-neglect/k/shabby+threadbare+worn",
+     "gloss": "past its best, so thin the weave shows, showing use, unraveling",
+     "parting": "Worn, shabby, threadbare and frayed can all describe the same coat. The difference is what you notice about its condition. Worn is the plain word for something marked by use, whether it is a coat, a step or a stone trough. Shabby suggests that something looks past its best through wear or too little care. It can describe a cuff, a whole coat, a room or a piece of furniture, and also a person dressed in worn clothes. Threadbare describes cloth worn so thin that the threads of the weave show through. Frayed describes cloth, rope or cord coming apart at the edges. The same shabby cuff can be threadbare in patches and frayed along the edge.",
+     "test": "Does wear or poor care make all or part of something look past its best? *Shabby*. Cloth worn thin enough to show the weave? *Threadbare*. Simply showing signs of use? *Worn*. Threads coming loose at an edge? *Frayed*. One coat can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shabby",
+       "met": true
+      },
+      {
+       "word": "threadbare",
+       "met": false
+      },
+      {
+       "word": "worn",
+       "met": false
+      },
+      {
+       "word": "frayed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does wear or poor care make all or part of something look past its best?",
+        "answer": "Shabby"
+       },
+       {
+        "question": "Cloth worn thin enough to show the weave?",
+        "answer": "Threadbare"
+       },
+       {
+        "question": "Simply showing signs of use?",
+        "answer": "Worn"
+       },
+       {
+        "question": "Threads coming loose at an edge?",
+        "answer": "Frayed"
+       }
+      ],
+      "rest": "One coat can be all four."
+     }
+    },
+    {
+     "id": "movement/k/shuffle+hobble+limp+waddle",
+     "gloss": "dragging feet, difficult walking or an uneven gait",
+     "parting": "Shuffle, hobble and limp all describe ways of walking without a free, even stride. To shuffle is to move with the feet barely lifted, often sliding along the ground. Hobble describes walking awkwardly or with difficulty, often from pain, stiffness or injury. Someone who limps walks unevenly, commonly favoring a painful or weak leg or foot, though trouble in both feet can cause a limp too. Hobble and limp can describe the same painful walk: hobble emphasizes the difficulty, while limp brings out the uneven gait. Either can involve shuffling steps.",
+     "test": "Feet sliding, hardly lifted? Shuffle. Awkward, difficult walking on painful feet? Hobble or limp. Walking unevenly, often favoring a leg or foot? Limp. Either a hobble or a limp can involve shuffling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shuffle",
+       "met": false
+      },
+      {
+       "word": "hobble",
+       "met": true
+      },
+      {
+       "word": "limp",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Feet sliding, hardly lifted?",
+        "answer": "Shuffle"
+       },
+       {
+        "question": "Awkward, difficult walking on painful feet?",
+        "answer": "Hobble or limp"
+       },
+       {
+        "question": "Walking unevenly, often favoring a leg or foot?",
+        "answer": "Limp"
+       }
+      ],
+      "rest": "Either a hobble or a limp can involve shuffling."
+     }
+    }
+   ],
    "number": 37,
    "previous": "7f4611f7",
    "next": "1698242e",
@@ -1471,7 +2978,86 @@
     }
    ],
    "explanation": "Solemn means very serious and dignified. The little dog trots on and off as if it took its part quite seriously, and suddenly Miss Brill can see a part for herself. She even imagines what would happen if the old man she reads to learned he had an actress for a reader. The frail head, so weak and delicate on the pillow, lifts at once. At last she has his full attention.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/serious+grave+solemn",
+     "gloss": "in earnest or important, weighty and often concerned, and dignified or deeply sincere",
+     "parting": "A face or voice without lightness or joking can be serious, grave or solemn. Serious is the broad word and also describes important matters: a serious talk, a serious illness. Grave suggests weight and often concern, though a grave expression can also convey dignity without worry. Solemn emphasizes earnest dignity and often suggests ceremony or a deeply meant commitment: a solemn vow, a solemn procession, a child’s solemn handshake. These qualities can overlap; none of the three rules out the others.",
+     "test": "Not joking, or treating something as important? *Serious*. Deeply serious, often with concern? *Grave*. Dignified and earnest, often with ceremony? *Solemn*. A face or voice may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": false
+      },
+      {
+       "word": "solemn",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not joking, or treating something as important?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Deeply serious, often with concern?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Dignified and earnest, often with ceremony?",
+        "answer": "Solemn"
+       }
+      ],
+      "rest": "A face or voice may fit all three."
+     }
+    },
+    {
+     "id": "strength-and-weakness/k/weak+feeble+frail",
+     "gloss": "lacking strength, having little force or effect, and lacking strength and easily hurt or damaged",
+     "parting": "Weak, feeble and frail can all describe a lack of physical strength, though they differ in how broadly they apply and what they bring out. Weak is the broadest, covering signals, flavors, arguments and many other things as well as the body. Feeble emphasizes how little strength or force there is and can criticize something unconvincing or ineffective. Frail brings out delicacy or vulnerability. A voice or a person may be all three.",
+     "test": "Lacking strength in general? *Weak*. Does an attempt have very little force or effect? *Weak* or *feeble*. Mainly delicate or vulnerable? *Frail*. The same person or voice can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weak",
+       "met": false
+      },
+      {
+       "word": "feeble",
+       "met": false
+      },
+      {
+       "word": "frail",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking strength in general?",
+        "answer": "Weak"
+       },
+       {
+        "question": "Does an attempt have very little force or effect?",
+        "answer": "Weak or feeble"
+       },
+       {
+        "question": "Mainly delicate or vulnerable?",
+        "answer": "Frail"
+       }
+      ],
+      "rest": "The same person or voice can fit all three."
+     }
+    }
+   ],
    "number": 38,
    "previous": "b649d70f",
    "next": "b793ca00",
@@ -1508,7 +3094,47 @@
     }
    ],
    "explanation": "Resolute means firm and unwavering in purpose. Miss Brill imagines that steadiness in the men’s voices, giving the hoped-for song a confident support beneath its beauty. The older listeners would then add a quieter accompaniment, allowing everyone a place in the music. Resolute tells us what kind of assurance her imagined community would provide.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/resolute+purposeful+single-minded",
+     "gloss": "standing firm, acting with a clear aim or focusing on one goal",
+     "parting": "A campaign can be resolute, purposeful and single-minded at once, since all three can describe how someone pursues a goal, yet each highlights a different quality. Resolute stresses firmness: being determined and not easily turned aside. Purposeful emphasizes acting with a clear aim, often with determination, as in a purposeful stride or a purposeful life. Single-minded describes focusing on one goal rather than dividing attention among several. Single-minded can praise focus or criticize a narrow concern, and none of the three implies that the aim is good.",
+     "test": "Standing firm and not easily turned aside? *Resolute*. Showing a clear aim, as when someone strides straight toward a destination? *Purposeful*. Focusing on one goal rather than dividing attention? *Single-minded*. More than one can describe the same person or effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resolute",
+       "met": true
+      },
+      {
+       "word": "purposeful",
+       "met": false
+      },
+      {
+       "word": "single-minded",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Standing firm and not easily turned aside?",
+        "answer": "Resolute"
+       },
+       {
+        "question": "Showing a clear aim, as when someone strides straight toward a destination?",
+        "answer": "Purposeful"
+       },
+       {
+        "question": "Focusing on one goal rather than dividing attention?",
+        "answer": "Single-minded"
+       }
+      ],
+      "rest": "More than one can describe the same person or effort."
+     }
+    }
+   ],
    "number": 39,
    "previous": "1698242e",
    "next": "c3e7e5d5",
@@ -1545,7 +3171,47 @@
     }
    ],
    "explanation": "Indifferent means not caring about something or its outcome. Leila tries to imitate that lack of interest because her companions seem to possess it so easily. Every new detail defeats the attempt. Calling tissue-paper scraps a keepsake makes the scale of her excitement visible, since even the discarded wrapping feels worth saving. Indifferent names the manner she thinks she should adopt, not the feeling the reader sees in her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/apathetic+indifferent+incurious",
+     "gloss": "little enthusiasm, no concern or preference, and no wish to find out",
+     "parting": "Apathetic, indifferent and incurious all describe a lack of interest or engagement. Apathetic often emphasizes having little enthusiasm or emotional response. Indifferent often emphasizes not caring about something or having no preference between alternatives. Apathetic and indifferent overlap. Either can describe how little someone cares about one issue while leaving open how much they care about others. Incurious focuses on having no wish to know or investigate.",
+     "test": "Is the main point how little enthusiasm or emotion someone shows? Apathetic. Is the main point that someone does not care or has no preference? Indifferent. No wish to find out? Incurious. Apathetic and indifferent may describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "apathetic",
+       "met": false
+      },
+      {
+       "word": "indifferent",
+       "met": true
+      },
+      {
+       "word": "incurious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point how little enthusiasm or emotion someone shows?",
+        "answer": "Apathetic"
+       },
+       {
+        "question": "Is the main point that someone does not care or has no preference?",
+        "answer": "Indifferent"
+       },
+       {
+        "question": "No wish to find out?",
+        "answer": "Incurious"
+       }
+      ],
+      "rest": "Apathetic and indifferent may describe the same response."
+     }
+    }
+   ],
    "number": 40,
    "previous": "b793ca00",
    "next": "cb12b4bf",
@@ -1582,7 +3248,47 @@
     }
    ],
    "explanation": "Elderly means advanced in years. Leila’s partner uses the word for the woman he imagines sitting beside her years from now. He never has to say how old Leila herself will be. Already he has her pointing out her own daughter on the dance floor. In the time it takes him to tell it, Leila can hear the end of her dancing days in the music of her first ball.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/venerable+elderly+aged",
+     "gloss": "deeply respected, old in ordinary use or old in formal use",
+     "parting": "Venerable, elderly and aged can describe the same older person. Venerable emphasizes respect, often associated with age, wisdom or long history. Elderly describes someone old or aging; aged, pronounced with two syllables, means old and is more formal. Elderly can sound gentler than old, but politeness depends on context and neither elderly nor aged necessarily means someone is frail. With one syllable, aged can simply state an age, as in aged forty.",
+     "test": "Emphasizing respect, often associated with age? Venerable. Describing advanced age in ordinary use? Elderly. Describing advanced age more formally? Aged. The same person can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venerable",
+       "met": false
+      },
+      {
+       "word": "elderly",
+       "met": true
+      },
+      {
+       "word": "aged",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing respect, often associated with age?",
+        "answer": "Venerable"
+       },
+       {
+        "question": "Describing advanced age in ordinary use?",
+        "answer": "Elderly"
+       },
+       {
+        "question": "Describing advanced age more formally?",
+        "answer": "Aged"
+       }
+      ],
+      "rest": "The same person can fit all three."
+     }
+    }
+   ],
    "number": 41,
    "previous": "c3e7e5d5",
    "next": "62dd4293",
@@ -1619,7 +3325,47 @@
     }
    ],
    "explanation": "To act haughtily is to treat others as beneath you. Leila puts on that manner when accepting another partner, as though distance could protect her from fresh hurt. The movement of the dance soon takes over, and the separate sights merge into one beautiful flying wheel. When she is bumped into the fat man who upset her, she smiles at him more radiantly than ever and does not even recognize him. Haughtily captures a temporary defense that pleasure dissolves before she can maintain it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/arrogant+haughty+supercilious",
+     "gloss": "exaggerated self-importance, proud aloofness and disdainful superiority",
+     "parting": "Arrogant, haughty and supercilious all criticize a sense of superiority. Arrogant often emphasizes exaggerated claims to importance or dismissive treatment of others. Haughty suggests proud aloofness: a manner that shows you regard others as beneath your notice. Supercilious emphasizes disdain, often apparent in a look, tone or reply. The difference is what the speaker wants to emphasize, and more than one of these words can describe the same behavior. An arrogant person may be cold, a haughty person may speak rudely and superciliousness need not be confined to a raised eyebrow.",
+     "test": "Overbearing claims to superiority? *Arrogant*. Proud, aloof superiority? *Haughty*. Disdainful superiority in manner? *Haughty* or *supercilious*. One person can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "arrogant",
+       "met": false
+      },
+      {
+       "word": "haughty",
+       "met": true
+      },
+      {
+       "word": "supercilious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Overbearing claims to superiority?",
+        "answer": "Arrogant"
+       },
+       {
+        "question": "Proud, aloof superiority?",
+        "answer": "Haughty"
+       },
+       {
+        "question": "Disdainful superiority in manner?",
+        "answer": "Haughty or supercilious"
+       }
+      ],
+      "rest": "One person can be all three."
+     }
+    }
+   ],
    "number": 42,
    "previous": "cb12b4bf",
    "next": "27d90eb0",
@@ -1656,7 +3402,39 @@
     }
    ],
    "explanation": "A lament is a song or poem that expresses grief. To Miss Meadows, every note sounds like someone in distress. The sounds grow louder and harder to hold back as the sigh becomes a sob and then a groan. By the end even her arms have joined in. It takes both hands to conduct all that sorrow.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "complaint/k/lament+bemoan+bewail",
+     "gloss": "expressing grief or regret, or voicing sorrow or discontent, often with a note of complaint",
+     "parting": "Lament and bemoan can both express grief, regret or dissatisfaction: people can lament or bemoan a death, a lost opportunity or the decline of manners. Lament readily suggests mourning. Bemoan can sound mournful too, with a more noticeable note of complaint. That is a difference of emphasis, not a division between deep grief and shallow complaint. Neither word shows how sincere the feeling is.",
+     "test": "Expressing grief or regret over a loss? Lament or bemoan. Which verb tends to give regret a more mournfully complaining tone? Bemoan. Both words can fit the same loss, and bemoan need not mean shallower or less sincere feeling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lament",
+       "met": true
+      },
+      {
+       "word": "bemoan",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Expressing grief or regret over a loss?",
+        "answer": "Lament or bemoan"
+       },
+       {
+        "question": "Which verb tends to give regret a more mournfully complaining tone?",
+        "answer": "Bemoan"
+       }
+      ],
+      "rest": "Both words can fit the same loss, and bemoan need not mean shallower or less sincere feeling."
+     }
+    }
+   ],
    "number": 43,
    "previous": "62dd4293",
    "next": "42674869",
@@ -1693,7 +3471,43 @@
     }
    ],
    "explanation": "A crescendo is a gradual increase in musical loudness. Miss Meadows asks for that rising force before a break and a slow dwindling into a whisper. The contrast makes the disappearance of pleasure something the singers must perform, not merely name. Her instructions turn feeling into changes of volume and pace. Outside music, crescendo can name the peak itself, as in reach a crescendo; Miss Meadows uses it in the musician’s sense, the climb.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "art-and-music/k/crescendo+diminuendo+swell",
+     "gloss": "a gradual increase in loudness or the peak a buildup reaches, and a gradual increase in sound, amount or intensity",
+     "parting": "Crescendo and swell can both describe sound growing louder or fuller, though crescendo comes from music and swell is a general word for growth or expansion. In music, crescendo means a gradual increase in loudness, and in a score it directs the performer to make the sound gradually louder; outside music, it can name either the buildup or the peak it reaches. When used of sound, swell suggests the sound growing fuller, like a rising wave.",
+     "test": "A sound growing gradually louder? *Crescendo* or *swell*. The peak of a buildup of noise or excitement in everyday speech? *Crescendo*. Which word likens a sound growing fuller to a rising wave? *Swell*. A rising sound may take either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "crescendo",
+       "met": true
+      },
+      {
+       "word": "swell",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sound growing gradually louder?",
+        "answer": "Crescendo or swell"
+       },
+       {
+        "question": "The peak of a buildup of noise or excitement in everyday speech?",
+        "answer": "Crescendo"
+       },
+       {
+        "question": "Which word likens a sound growing fuller to a rising wave?",
+        "answer": "Swell"
+       }
+      ],
+      "rest": "A rising sound may take either."
+     }
+    }
+   ],
    "number": 44,
    "previous": "27d90eb0",
    "next": "83d09e99",
@@ -1730,7 +3544,55 @@
     }
    ],
    "explanation": "Subdued means quieter or less lively than usual, often because of distress or fatigue. The teacher treats quiet behavior as a matter of honor, but the pupils scarcely need that appeal. Their dampened spirits have already removed the energy to misbehave. The final detail of blowing noses makes the cause visible without a general explanation. Subdued describes an emotional change as well as the resulting low level of noise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "silence/k/hushed+muted+subdued",
+     "gloss": "quietness, reduced intensity, less liveliness or a more restrained tone, and sound dulled, often by a covering",
+     "parting": "Hushed, muted, subdued and muffled can all describe sound that is quiet or softened, though each stresses something different. Hushed suggests quietness or stillness, often associated with attention, suspense or discretion. Muted and subdued both describe reduced intensity and can apply to colors or reactions too; said of a person, subdued often suggests less liveliness than usual. Muffled suggests sound dulled or obscured, as by a covering or a wall, yet muffled sound can still be powerful. None of the four points to a single fixed cause, and a voice can be hushed, muted or subdued.",
+     "test": "Mainly quietness or stillness? *Hushed*. Reduced intensity? *Muted* or *subdued*. Someone quieter or less lively than usual? *Subdued*. Sound dulled or obscured? *Muffled*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hushed",
+       "met": false
+      },
+      {
+       "word": "muted",
+       "met": false
+      },
+      {
+       "word": "subdued",
+       "met": true
+      },
+      {
+       "word": "muffled",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly quietness or stillness?",
+        "answer": "Hushed"
+       },
+       {
+        "question": "Reduced intensity?",
+        "answer": "Muted or subdued"
+       },
+       {
+        "question": "Someone quieter or less lively than usual?",
+        "answer": "Subdued"
+       },
+       {
+        "question": "Sound dulled or obscured?",
+        "answer": "Muffled"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 45,
    "previous": "42674869",
    "next": "9b4d32c4",
@@ -1767,7 +3629,47 @@
     }
    ],
    "explanation": "A reek is a strong, unpleasant smell. The mother sits outside with the baby while the father fights his way back into the pub. What a difference between the effort he has to make to get in and the ease with which the reek of beer floats out. The noise of all those voices reaches the street along with the smell.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "smell-and-taste/k/whiff+stench+reek",
+     "gloss": "a slight or passing smell, a strong and offensive odor, and a foul smell—or, as a verb, to give one off",
+     "parting": "Whiff, stench and reek all deal with smells, though a whiff is brief or faint and can be pleasant or unpleasant while stench and reek are strong and offensive. A whiff is a smell you catch briefly or faintly. Stench and reek both describe strong, offensive odors and can refer to the same smell. Stench is the usual noun; reek is used far more often as a verb, as when something reeks of what is causing the smell.",
+     "test": "A smell caught briefly or faintly? *Whiff*. A strong, offensive smell? *Stench* or *reek*. Giving off a strong, offensive smell? *Reek*. Stench is the usual noun.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whiff",
+       "met": false
+      },
+      {
+       "word": "stench",
+       "met": false
+      },
+      {
+       "word": "reek",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smell caught briefly or faintly?",
+        "answer": "Whiff"
+       },
+       {
+        "question": "A strong, offensive smell?",
+        "answer": "Stench or reek"
+       },
+       {
+        "question": "Giving off a strong, offensive smell?",
+        "answer": "Reek"
+       }
+      ],
+      "rest": "Stench is the usual noun."
+     }
+    }
+   ],
    "number": 46,
    "previous": "83d09e99",
    "next": "5b663e3c",
@@ -1804,7 +3706,55 @@
     }
    ],
    "explanation": "Jaunty means lively, cheerful and confidently at ease, especially in movement or appearance. Mansfield makes spring a young woman, ready to run up to Mr. Neave, blow in his white beard and drag sweetly on his arm. He cannot square up and stride off to meet her, jaunty as a young man, and “once more” tells us he used to. The word names a manner he remembers but can no longer summon.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/blithe+airy+breezy",
+     "gloss": "carefree, light and offhand with a sometimes dismissive air, cheerfully brisk, and lively with self-confidence",
+     "parting": "A light manner can be blithe, airy, breezy or jaunty. Blithe emphasizes carefree cheerfulness or heedless unconcern. Airy suggests light, offhand ease and can make a reply or promise sound dismissive. Breezy emphasizes cheerful briskness and informality. Jaunty suggests lively self-confidence, in a reply or tune as well as a walk or tilted hat. The same reply can fit several: each word brings out a different quality in the reply, whatever the speaker actually feels.",
+     "test": "Is someone cheerfully ignoring something that deserves concern? *Blithe*. Which word makes a dismissive wave seem light and effortless? *Airy*. Cheerfully brisk and casual? *Breezy*. Lively and self-confident? *Jaunty*. A reply or manner may fit several.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "blithe",
+       "met": false
+      },
+      {
+       "word": "airy",
+       "met": false
+      },
+      {
+       "word": "breezy",
+       "met": false
+      },
+      {
+       "word": "jaunty",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is someone cheerfully ignoring something that deserves concern?",
+        "answer": "Blithe"
+       },
+       {
+        "question": "Which word makes a dismissive wave seem light and effortless?",
+        "answer": "Airy"
+       },
+       {
+        "question": "Cheerfully brisk and casual?",
+        "answer": "Breezy"
+       },
+       {
+        "question": "Lively and self-confident?",
+        "answer": "Jaunty"
+       }
+      ],
+      "rest": "A reply or manner may fit several."
+     }
+    }
+   ],
    "number": 47,
    "previous": "9b4d32c4",
    "next": "3713e04a",
@@ -1841,7 +3791,47 @@
     }
    ],
    "explanation": "Suave means smoothly charming and confident in manner, sometimes suspiciously so. Harold’s immaculate appearance and relaxed smile make his late return look effortless rather than apologetic. Seen through his father’s frustration, that polish begins to seem like a way of avoiding accountability. Sauntered reinforces the lack of hurry. The passage sets his social charm against his lateness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/urbane+suave+debonair",
+     "gloss": "cultivated courtesy, smooth charm and a mild, untroubled manner",
+     "parting": "Urbane, suave and bland can all describe someone’s manner in company, with the emphasis on courtesy, charm or mildness. Urbane describes polished, courteous ease in company. Suave emphasizes smooth, confident charm and can suggest that it is calculated. Bland describes a mild, untroubled manner showing little strong emotion; in context it may seem complacent or evasive. The same host can be urbane and suave, while a bland reply draws attention to its mild surface rather than to social charm. These words describe manners, not a scale of honesty.",
+     "test": "Polished courtesy and social ease? *Urbane*. Smooth, confident charm? *Suave*. A mild, untroubled manner? *Bland*. Context determines whether the manner is admired or distrusted.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "urbane",
+       "met": false
+      },
+      {
+       "word": "suave",
+       "met": true
+      },
+      {
+       "word": "bland",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Polished courtesy and social ease?",
+        "answer": "Urbane"
+       },
+       {
+        "question": "Smooth, confident charm?",
+        "answer": "Suave"
+       },
+       {
+        "question": "A mild, untroubled manner?",
+        "answer": "Bland"
+       }
+      ],
+      "rest": "Context determines whether the manner is admired or distrusted."
+     }
+    }
+   ],
    "number": 48,
    "previous": "5b663e3c",
    "next": "66ad689e",
@@ -1878,7 +3868,39 @@
     }
    ],
    "explanation": "Artful means clever at working out a trick. Ellen wants to say out loud how much she wants a ride, but she is afraid of being laughed at. If she calls out in her sleep, she can pretend she had no say in what came out. The little question at the end invites her listener to admire how neatly she solved the problem.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/artful+artless",
+     "gloss": "skillful or cunning, and natural or unskilled",
+     "parting": "Artful and artless contrast calculation with naturalness, but both also have senses tied to skill. An artful reply may be cleverly devised, whether admired for its skill or criticized as deceptive. An artless reply is natural and uncalculated, though the word can instead mean unskilled. Calling a trick artful does not make it harmless, and artless writing is not always clumsy: an artless style can be praised for seeming unaffected.",
+     "test": "Cleverly devised or skillfully made? Artful. Natural and uncalculated? Artless. Check the context: artless can also criticize a lack of skill.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "artful",
+       "met": true
+      },
+      {
+       "word": "artless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Cleverly devised or skillfully made?",
+        "answer": "Artful"
+       },
+       {
+        "question": "Natural and uncalculated?",
+        "answer": "Artless"
+       }
+      ],
+      "rest": "Check the context: artless can also criticize a lack of skill."
+     }
+    }
+   ],
    "number": 49,
    "previous": "3713e04a",
    "next": null,

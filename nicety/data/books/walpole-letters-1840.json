@@ -48,7 +48,55 @@
     }
    ],
    "explanation": "Verse is poetry, set against the prose Walpole writes in his letters. He measures the difference in paper. West has managed in three or four lines what Walpole thought would take him three or four whole sides of a sheet.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "forms-and-genres/k/stanza+verse+couplet+quatrain",
+     "gloss": "a block of lines, poetry or a stanza, a pair of lines, or a four-line unit",
+     "parting": "Stanza, verse, couplet and quatrain can all name groups of lines, and verse can also name poetry as a whole. A verse can also be a stanza of a poem, song or hymn. In older usage it can mean a single line of poetry. A stanza groups lines into one unit of a poem. It can be any length, is usually set off by a space and often follows the same pattern of rhyme and beat as other stanzas in the poem. A couplet is two lines that belong together, usually rhyming. A quatrain is a four-line unit of a poem or a whole poem of four lines. Couplet and quatrain give the line count, while stanza tells us the lines form a unit.",
+     "test": "A group of lines forming a section of a poem, without specifying the line count? *Stanza* or *verse*. Poetry as a whole, or, in older usage, a single line of it? *Verse*. Two lines that belong together, usually rhyming? *Couplet*. Four lines that form a unit within a poem or make up the whole poem? *Quatrain*. A section of lines in a poem or song can also be called a verse, and a couplet or quatrain can itself be a stanza.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stanza",
+       "met": false
+      },
+      {
+       "word": "verse",
+       "met": true
+      },
+      {
+       "word": "couplet",
+       "met": false
+      },
+      {
+       "word": "quatrain",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A group of lines forming a section of a poem, without specifying the line count?",
+        "answer": "Stanza or verse"
+       },
+       {
+        "question": "Poetry as a whole, or, in older usage, a single line of it?",
+        "answer": "Verse"
+       },
+       {
+        "question": "Two lines that belong together, usually rhyming?",
+        "answer": "Couplet"
+       },
+       {
+        "question": "Four lines that form a unit within a poem or make up the whole poem?",
+        "answer": "Quatrain"
+       }
+      ],
+      "rest": "A section of lines in a poem or song can also be called a verse, and a couplet or quatrain can itself be a stanza."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "6f2f67fc",
@@ -86,7 +134,47 @@
     }
    ],
    "explanation": "Ennui is a weary boredom. Walpole makes it a man he has murdered and still cannot get rid of. Then he offers an English translation for the French word. The very thing a host calls “entertaining people” is enough to bore him to death.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/tedium+boredom+ennui",
+     "gloss": "wearying dullness, everyday lack of interest and listless dissatisfaction",
+     "parting": "Tedium, boredom and ennui can all describe feeling uninterested or unengaged, and none of them says how long that feeling lasts. Tedium emphasizes wearying dullness, often in something lengthy or repetitive, and can name either that quality or the feeling it causes. Boredom is the everyday word for not feeling interested or engaged. Ennui is a more literary word for listless boredom or dissatisfaction, often when life offers too little interest or excitement.",
+     "test": "Wearying dullness, often from length or repetition? Tedium. The everyday word for feeling uninterested? Boredom. A more literary word for listless dissatisfaction? Ennui. Context, not a fixed time limit, guides the choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tedium",
+       "met": false
+      },
+      {
+       "word": "boredom",
+       "met": false
+      },
+      {
+       "word": "ennui",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wearying dullness, often from length or repetition?",
+        "answer": "Tedium"
+       },
+       {
+        "question": "The everyday word for feeling uninterested?",
+        "answer": "Boredom"
+       },
+       {
+        "question": "A more literary word for listless dissatisfaction?",
+        "answer": "Ennui"
+       }
+      ],
+      "rest": "Context, not a fixed time limit, guides the choice."
+     }
+    }
+   ],
    "number": 2,
    "previous": "903c68d3",
    "next": "7a56bcb2",
@@ -123,7 +211,39 @@
     }
    ],
    "explanation": "Balmerino is so intrepid, so fearless in the face of danger, that Walpole can hardly tell his courage from indifference. He takes the very emblem of his danger and uses it as a lady might use a fan, to keep a conversation private.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/r/intrepid+fearless",
+     "gloss": "a formal word for courage, and a plainer word for it",
+     "parting": "Intrepid and fearless both praise courage that is not stopped by fear. Fearless is the plainer, wider-ranging word: a fearless child, critic or decision. Intrepid is more formal and emphatic, often suggesting adventurous courage, as in an intrepid explorer or reporter. Adventure is a common association, not a requirement. Neither word requires knowing that the person feels no fear.",
+     "test": "A formal, emphatic word that often suggests adventurous courage? *Intrepid*. Plainer praise for courage? *Fearless*. Often either word can describe the courage shown.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "intrepid",
+       "met": true
+      },
+      {
+       "word": "fearless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal, emphatic word that often suggests adventurous courage?",
+        "answer": "Intrepid"
+       },
+       {
+        "question": "Plainer praise for courage?",
+        "answer": "Fearless"
+       }
+      ],
+      "rest": "Often either word can describe the courage shown."
+     }
+    }
+   ],
    "number": 3,
    "previous": "6f2f67fc",
    "next": "5c48c2ad",
@@ -160,7 +280,47 @@
     }
    ],
    "explanation": "Consummate prudence would be perfect good judgment. Walpole can already hear his ghost laughing at the idea that he ever had it. He expects future generations to forget the election bribery and remember their ancestors as wise and honest men. Walpole gets the long white beard of a wise man. In an old test of innocence a person had to walk over red-hot plow blades, and Pitt’s descendants will think he could walk over nine hundred without a burn.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/accomplished+consummate+masterly",
+     "gloss": "highly skilled, supremely skilled or complete in some respect, and showing an expert’s command",
+     "parting": "Accomplished, consummate and masterly can all praise high skill in a person or performance. Accomplished means highly skilled, often suggesting developed ability. Masterly emphasizes the command of a master; consummate suggests skill at its highest or most complete level. These are differences of emphasis, not fixed grades. Consummate also means complete or supreme in a quality, whether admirable or not: consummate happiness, a consummate fool.",
+     "test": "Showing high skill? *Accomplished*, *consummate* or *masterly*. Suggesting skill at its highest level? *Consummate*. Suggesting an expert’s command? *Masterly*. All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accomplished",
+       "met": false
+      },
+      {
+       "word": "consummate",
+       "met": true
+      },
+      {
+       "word": "masterly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing high skill?",
+        "answer": "Accomplished, consummate or masterly"
+       },
+       {
+        "question": "Suggesting skill at its highest level?",
+        "answer": "Consummate"
+       },
+       {
+        "question": "Suggesting an expert’s command?",
+        "answer": "Masterly"
+       }
+      ],
+      "rest": "All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool."
+     }
+    }
+   ],
    "number": 4,
    "previous": "7a56bcb2",
    "next": "74e93a62",
@@ -197,7 +357,39 @@
     }
    ],
    "explanation": "In his gallant days the King showed women special attention. Walpole lets us picture him bringing out a whole handful of jewels for the ladies at court before we see how little his gallantry cost him. The stones were damaged, and the women had to draw lots for them. Walpole jokes that if a king gives a watch to a woman who has been robbed, it would take a queen to do the same for a man like him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/courtly+gallant+chivalrous",
+     "gloss": "attentive courtesy, or a courteous manner that can suggest honor or protection",
+     "parting": "Gallant and chivalrous can both describe considerate or protective courtesy. Traditionally they have been used especially of men showing it toward women. Gallant often highlights attentive, gracious behavior; chivalrous more readily evokes an ideal of honor, generosity and protection associated with knights. Either can describe the same gesture. Gallant also has a separate sense meaning brave.",
+     "test": "Is the emphasis on attentive courtesy? Gallant. Courtesy or protection tied to an ideal of honor? Chivalrous. Both may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gallant",
+       "met": true
+      },
+      {
+       "word": "chivalrous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on attentive courtesy?",
+        "answer": "Gallant"
+       },
+       {
+        "question": "Courtesy or protection tied to an ideal of honor?",
+        "answer": "Chivalrous"
+       }
+      ],
+      "rest": "Both may fit."
+     }
+    }
+   ],
    "number": 5,
    "previous": "5c48c2ad",
    "next": "8d83ffa4",
@@ -234,7 +426,55 @@
     }
    ],
    "explanation": "The parson thinks the gamblers impious because even a possible sign from God gives them an excuse for a bet. He imagines the trumpet announcing the Last Judgment. Would the men recognize it? They would take bets on whether the noise came from a puppet show.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/irreverent+impious+profane",
+     "gloss": "disrespectful toward serious or sacred things, lacking religious reverence, offensive (through religious disrespect or obscenity) or simply secular, and violating what is held sacred",
+     "parting": "Irreverent, impious, profane and sacrilegious can overlap in describing disrespect for the sacred. Irreverent also applies to secular authority or solemnity and can praise playful disrespect. Impious is a formal word people use to criticize someone for showing too little respect for God or religion. Profane can describe irreligious disrespect or offensive language; in another sense it simply means secular. Sacrilegious emphasizes violating or grossly disrespecting something held sacred. The words do not form a fixed scale: an irreverent act may offend deeply, and sacrilegious may be used in a lighthearted complaint.",
+     "test": "The broad word for disrespect toward people or things generally taken seriously? *Irreverent*. Criticizing a person or an act for showing too little reverence for God or religion? *Irreverent*, *impious* or *profane*. Blasphemous or obscene language, or simply secular matters? *Profane*. A violation of something held sacred? *Sacrilegious*. Context determines seriousness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irreverent",
+       "met": false
+      },
+      {
+       "word": "impious",
+       "met": true
+      },
+      {
+       "word": "profane",
+       "met": false
+      },
+      {
+       "word": "sacrilegious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad word for disrespect toward people or things generally taken seriously?",
+        "answer": "Irreverent"
+       },
+       {
+        "question": "Criticizing a person or an act for showing too little reverence for God or religion?",
+        "answer": "Irreverent, impious or profane"
+       },
+       {
+        "question": "Blasphemous or obscene language, or simply secular matters?",
+        "answer": "Profane"
+       },
+       {
+        "question": "A violation of something held sacred?",
+        "answer": "Sacrilegious"
+       }
+      ],
+      "rest": "Context determines seriousness."
+     }
+    }
+   ],
    "number": 6,
    "previous": "74e93a62",
    "next": "9b094284",
@@ -271,7 +511,55 @@
     }
    ],
    "explanation": "Someone sulky is out of temper and reluctant to speak. Lord Petersham can barely be bothered to change his wife’s words when he finally answers her. Walpole gives him the grievance of a ghost waiting for someone to speak first, though Lady Caroline has called to him twice.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/sullen+sulky+morose",
+     "gloss": "resentful withdrawal, withdrawal in annoyance, gloomy ill humor and bad-tempered unfriendliness",
+     "parting": "Sullen, sulky, morose and surly all describe bad temper, and they overlap. Sullen and sulky both suggest resentful withdrawal and can describe the same response, though sulky can sound childish. Morose emphasizes gloomy ill humor and an unsociable manner. Surly emphasizes unfriendliness in how someone deals with others.",
+     "test": "Resentful and withdrawn? Sullen or sulky. Which word for resentful withdrawal can itself sound childish? Sulky. Gloomy and ill-humored? Morose. Bad-tempered and unfriendly in manner? Surly. Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sullen",
+       "met": false
+      },
+      {
+       "word": "sulky",
+       "met": true
+      },
+      {
+       "word": "morose",
+       "met": false
+      },
+      {
+       "word": "surly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Resentful and withdrawn?",
+        "answer": "Sullen or sulky"
+       },
+       {
+        "question": "Which word for resentful withdrawal can itself sound childish?",
+        "answer": "Sulky"
+       },
+       {
+        "question": "Gloomy and ill-humored?",
+        "answer": "Morose"
+       },
+       {
+        "question": "Bad-tempered and unfriendly in manner?",
+        "answer": "Surly"
+       }
+      ],
+      "rest": "Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response."
+     }
+    }
+   ],
    "number": 7,
    "previous": "8d83ffa4",
    "next": "f836ce94",
@@ -308,7 +596,47 @@
     }
    ],
    "explanation": "Something formidable inspires fear or respect. Of all the things in this story, the one Walpole finds so impressive is lying quite still on a magistrate’s table. The robber himself cries and begs. Walpole thinks a little luck might have let the earl rob him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/daunting+formidable+forbidding",
+     "gloss": "discouraging to face, impressive enough to inspire fear or respect, or unwelcoming or threatening in appearance",
+     "parting": "Daunting, formidable and forbidding can all describe something difficult to face. Daunting emphasizes how it discourages or intimidates you. Formidable highlights impressive difficulty, power or ability, which may inspire respect as well as fear. Forbidding stresses an unwelcoming or intimidating appearance. One demanding task can be daunting, formidable and forbidding. The words describe different impressions of the same difficulty.",
+     "test": "Emphasizing how a prospect shakes someone’s confidence? Daunting. Impressively difficult, powerful or capable? Formidable. Looking unwelcoming or threatening? Forbidding. More than one may fit the same task or person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "daunting",
+       "met": false
+      },
+      {
+       "word": "formidable",
+       "met": true
+      },
+      {
+       "word": "forbidding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing how a prospect shakes someone’s confidence?",
+        "answer": "Daunting"
+       },
+       {
+        "question": "Impressively difficult, powerful or capable?",
+        "answer": "Formidable"
+       },
+       {
+        "question": "Looking unwelcoming or threatening?",
+        "answer": "Forbidding"
+       }
+      ],
+      "rest": "More than one may fit the same task or person."
+     }
+    }
+   ],
    "number": 8,
    "previous": "9b094284",
    "next": "89a011fe",
@@ -345,7 +673,47 @@
     }
    ],
    "explanation": "A vivacious person has a liveliness that draws people in. Walpole gives St. Leger plenty of that, an equal share of absurdity and only “flashes of parts,” or glimpses of talent. One flash comes in court, where St. Leger has a case over a duel with a “sharper,” or cheat. The judge seems to think him a little too eager to swear that he will tell the truth. St. Leger pretends that taking oaths comes naturally to him because his father used to ask people to take them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/vivacious+lively+animated",
+     "gloss": "spirited charm, energy in general, and energy that shows in speech, expression or gesture",
+     "parting": "Lively is the general word for energy that shows, while vivacious and animated point to more specific kinds. The words overlap, and a conversation can be lively, animated or vivacious. Lively serves for people, places, debates and tunes alike: a lively town, lively questions. Vivacious describes high spirits and charm that others find attractive: a vivacious host. Animated describes energy and interest showing in someone’s speech, facial expressions or gestures: an animated conversation, animated by the news.",
+     "test": "Spirited charm others find attractive? *Vivacious*. General energy that shows? *Lively*. A conversation full of interest and energy? *Lively* or *animated*. A conversation can be any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vivacious",
+       "met": true
+      },
+      {
+       "word": "lively",
+       "met": false
+      },
+      {
+       "word": "animated",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirited charm others find attractive?",
+        "answer": "Vivacious"
+       },
+       {
+        "question": "General energy that shows?",
+        "answer": "Lively"
+       },
+       {
+        "question": "A conversation full of interest and energy?",
+        "answer": "Lively or animated"
+       }
+      ],
+      "rest": "A conversation can be any of the three."
+     }
+    }
+   ],
    "number": 9,
    "previous": "f836ce94",
    "next": "62a03952",
@@ -382,7 +750,47 @@
     }
    ],
    "explanation": "Walpole coins serendipity for the knack of discovering something you were not looking for. It takes both luck and “sagacity,” the good sense to see what a chance clue means. A prince sees which side of the road a mule grazed on and works out that it was blind in one eye. At dinner, Shaftsbury sees a mother treating her daughter with such unusual respect that he guesses the daughter now outranks her by marriage to a duke. That little “almost” is exact. Walpole usually finds just what he was looking for.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/serendipity+coincidence+accident",
+     "gloss": "a lucky turn of events or a discovery made by happy chance, things matching by chance, and an unplanned event",
+     "parting": "Serendipity, coincidence and accident can describe the same unplanned event from different angles. Serendipity emphasizes a happy or useful chance, especially an unexpected discovery. Coincidence emphasizes events or circumstances that match in a striking way with no apparent causal link; they need not happen at exactly the same time. Accident emphasizes that something was unintended or unplanned. It often names a harmful mishap, though a welcome discovery can also happen by accident. Finding something useful by accident can be serendipity too.",
+     "test": "A happy chance, especially a useful discovery? Serendipity. Two details that match in a striking way and seem to fit together by chance? Coincidence. An unintended event? Accident. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serendipity",
+       "met": true
+      },
+      {
+       "word": "coincidence",
+       "met": false
+      },
+      {
+       "word": "accident",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A happy chance, especially a useful discovery?",
+        "answer": "Serendipity"
+       },
+       {
+        "question": "Two details that match in a striking way and seem to fit together by chance?",
+        "answer": "Coincidence"
+       },
+       {
+        "question": "An unintended event?",
+        "answer": "Accident"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 10,
    "previous": "89a011fe",
    "next": "c93faf3e",
@@ -419,7 +827,47 @@
     }
    ],
    "explanation": "A coronation is the ceremony of crowning a monarch. Walpole measures the excitement of this one by how much more the crowd could stand. After a night and a day awake, people still wanted tickets to a ball they had only imagined. By the end the crowd has given a whole century its name.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ceremonies-and-occasions/k/investiture+coronation+installation",
+     "gloss": "conferring an office, rank or honor, crowning a monarch or consort, and formally placing someone in office",
+     "parting": "Investiture, coronation and installation can all name ceremonies, though the central act may be granting an honor or rank, crowning someone or formally placing someone in office. Investiture grants an office, rank or honor, often in a ceremony with robes or insignia. Coronation is the formal crowning of a monarch or the monarch’s consort. Installation formally places someone in office, especially in a church or college. The same ceremony may be both an installation and an investiture, and a coronation can also be an investiture. What sets the words apart is the official act they name, not a fixed set of ceremonial objects.",
+     "test": "Formally conferring an honor such as a knighthood? *Investiture*. The formal crowning of a monarch? *Coronation*. Formally placing someone in office? *Installation* or *investiture*. An installation or coronation can also be an investiture.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "investiture",
+       "met": false
+      },
+      {
+       "word": "coronation",
+       "met": true
+      },
+      {
+       "word": "installation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formally conferring an honor such as a knighthood?",
+        "answer": "Investiture"
+       },
+       {
+        "question": "The formal crowning of a monarch?",
+        "answer": "Coronation"
+       },
+       {
+        "question": "Formally placing someone in office?",
+        "answer": "Installation or investiture"
+       }
+      ],
+      "rest": "An installation or coronation can also be an investiture."
+     }
+    }
+   ],
    "number": 11,
    "previous": "62a03952",
    "next": "d590dbe1",
@@ -456,7 +904,55 @@
     }
    ],
    "explanation": "Indecorous means breaking the rules of good form, and Walpole calls the spectators’ clapping “a terrible indecorum,” since a solemn ceremony asks for silence. He then undercuts his own scolding with “Bartholomew-fair doings,” a fair known for its rowdy entertainments, which implies that the show had earned the applause. The comedy is the horse: trained so carefully never to turn its rump toward the King, it entered the hall backwards.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/unseemly+improper",
+     "gloss": "unfitting for the situation, against accepted standards, unwelcome or inappropriate, and contrary to good form",
+     "parting": "Unseemly, improper, untoward and indecorous can all describe behavior that is out of place. Unseemly emphasizes what seems unfitting for a situation or a person’s position. Improper is broad enough to cover manners, ethics, rules or procedures. Indecorous emphasizes a lack of dignity or good form. The same quarrel at a wedding can be all three. Untoward can also mean inappropriate or out of place, but it extends to unwelcome or adverse events and conditions. It need not imply that the problem is unexpected or left vague.",
+     "test": "An out-of-place remark at a wedding? Unseemly, improper, untoward or indecorous. Against the rules for handling a payment? Improper. An unwelcome or adverse turn of events? Untoward. Which word especially calls attention to a breach of dignified good form? Indecorous.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unseemly",
+       "met": false
+      },
+      {
+       "word": "improper",
+       "met": false
+      },
+      {
+       "word": "untoward",
+       "met": false
+      },
+      {
+       "word": "indecorous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An out-of-place remark at a wedding?",
+        "answer": "Unseemly, improper, untoward or indecorous"
+       },
+       {
+        "question": "Against the rules for handling a payment?",
+        "answer": "Improper"
+       },
+       {
+        "question": "An unwelcome or adverse turn of events?",
+        "answer": "Untoward"
+       },
+       {
+        "question": "Which word especially calls attention to a breach of dignified good form?",
+        "answer": "Indecorous"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "c93faf3e",
    "next": "d6a62e84",
@@ -493,7 +989,47 @@
     }
    ],
    "explanation": "Walpole thinks it pedantic to make a show of learning in company. He has a place for books in his day, though the compliment shrinks as he pays it. They are very amusing once he has run out of other things to do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/k/pedantic+nitpicking+exacting",
+     "gloss": "fussing over rules or showing off learning, finding petty faults, and demanding high standards",
+     "parting": "Pedantic, nitpicking and exacting can all describe a critic. Pedantic and nitpicking both criticize excessive concern with small points. Pedantic often focuses on minor rules or showing off learning; nitpicking emphasizes finding trivial faults. The same correction can be both. Exacting means demanding great care, skill or effort, without saying those demands are petty or misplaced. An exacting critic may also be pedantic or nitpicking, but high standards alone do not amount to either fault.",
+     "test": "Too concerned with minor rules or showing off learning? Pedantic. Finding trivial faults? Nitpicking. Demanding high standards, whether praised or criticized? Exacting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pedantic",
+       "met": true
+      },
+      {
+       "word": "nitpicking",
+       "met": false
+      },
+      {
+       "word": "exacting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too concerned with minor rules or showing off learning?",
+        "answer": "Pedantic"
+       },
+       {
+        "question": "Finding trivial faults?",
+        "answer": "Nitpicking"
+       },
+       {
+        "question": "Demanding high standards, whether praised or criticized?",
+        "answer": "Exacting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "d590dbe1",
    "next": "62fdb771",
@@ -530,7 +1066,47 @@
     }
    ],
    "explanation": "Paltry means so small or slight as to deserve scorn. For a moment it sounds as if Walpole is paying Bath a compliment by comparing its river to the famous rivers of Paris and Rome. One word lets him insult all three at once.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/paltry+meager+piddling",
+     "gloss": "scorned as pitifully small, disappointingly small or poor, and dismissed as trivial",
+     "parting": "Paltry, meager and piddling all judge something to be too small or poor. Paltry adds scorn for how small or worthless something is: a paltry sum, a paltry excuse. Meager emphasizes a disappointing lack in amount or quality: meager rations, meager evidence. Piddling is an informal, dismissive word for something treated as trivial: a piddling sum, piddling complaints. The same payment could be paltry, meager or piddling; the choice is a matter of emphasis and tone, not a fixed size threshold.",
+     "test": "Scorning something as small or worthless? *Paltry* or *piddling*. Emphasizing a disappointing lack? *Meager*. An informal word for dismissing something as trivial? *Piddling*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "paltry",
+       "met": true
+      },
+      {
+       "word": "meager",
+       "met": false
+      },
+      {
+       "word": "piddling",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Scorning something as small or worthless?",
+        "answer": "Paltry or piddling"
+       },
+       {
+        "question": "Emphasizing a disappointing lack?",
+        "answer": "Meager"
+       },
+       {
+        "question": "An informal word for dismissing something as trivial?",
+        "answer": "Piddling"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "d6a62e84",
    "next": "ef5b829f",
@@ -567,7 +1143,47 @@
     }
    ],
    "explanation": "“Evidently” means that something is plain to see. To Walpole it is just as obvious that Wesley is putting on a performance in the pulpit as it is that David Garrick, the famous actor, is performing onstage. What gives the preacher away to Walpole’s ear is how fast and evenly he speaks, like a schoolboy repeating a lesson he knows by heart.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/palpable+tangible+evident",
+     "gloss": "readily felt or plainly obvious, touchable or concrete, and plain to see",
+     "parting": "Palpable, tangible and evident can all say that something is plainly there, though each brings a different image. Palpable and tangible can both mean able to be felt by touch. Figuratively, palpable often makes a feeling seem almost physically present: palpable tension. Tangible often emphasizes concrete, identifiable results or evidence: tangible progress. Evident means plain to see or understand, often from signs. Tension can be palpable, tangible or evident; the choice shifts the image or emphasis rather than marking a fixed degree of certainty.",
+     "test": "Does the tension in a room seem almost physical? *Palpable* or *tangible*. Concrete or definite enough to identify? *Tangible*. Is an error plain to see or understand? *Palpable* or *evident*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "palpable",
+       "met": false
+      },
+      {
+       "word": "tangible",
+       "met": false
+      },
+      {
+       "word": "evident",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the tension in a room seem almost physical?",
+        "answer": "Palpable or tangible"
+       },
+       {
+        "question": "Concrete or definite enough to identify?",
+        "answer": "Tangible"
+       },
+       {
+        "question": "Is an error plain to see or understand?",
+        "answer": "Palpable or evident"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 15,
    "previous": "62fdb771",
    "next": "a73619e4",
@@ -604,7 +1220,39 @@
     }
    ],
    "explanation": "Intimate means very close and personal, and Walpole’s reasoning about intimacy is a quiet piece of social observation. With the young there is no shared ground for talk, so no real friendship can begin; and among the old survivors are people one has long disliked. The result is a loneliness that he names with a wine image, “the unenviable lees of life,” the dregs left at the bottom after the good part has been drunk.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/intimate+familiar",
+     "gloss": "deeply personal or private, and showing the ease of people who know each other well",
+     "parting": "Intimate and familiar can both describe personal closeness: intimate often suggests private feelings or a deeply personal bond, while familiar can suggest the ease of knowing someone well. Familiar can itself mean close or friendly. When that ease is unwelcome or unearned, familiar can suggest assuming too much closeness. The words overlap; familiarity does not rule out deep affection.",
+     "test": "Is the focus on a private feeling or a deeply personal connection? *Intimate*. Showing the ease of knowing someone well, or acting as if you know them better than you do? *Familiar*. Either word can describe a close relationship.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "intimate",
+       "met": true
+      },
+      {
+       "word": "familiar",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the focus on a private feeling or a deeply personal connection?",
+        "answer": "Intimate"
+       },
+       {
+        "question": "Showing the ease of knowing someone well, or acting as if you know them better than you do?",
+        "answer": "Familiar"
+       }
+      ],
+      "rest": "Either word can describe a close relationship."
+     }
+    }
+   ],
    "number": 16,
    "previous": "ef5b829f",
    "next": "c10b0b0b",
@@ -641,7 +1289,47 @@
     }
    ],
    "explanation": "Mediocre means no better than ordinary. Walpole counts himself among the writers he puts down, which makes it hard for him to find comfortable company. A great writer shows him how far he falls short. A writer just as good as he is lets him hear how he must sound to other people.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/mediocre+middling+indifferent",
+     "gloss": "only moderate (usually said critically), average or not very good (sometimes said with restraint)",
+     "parting": "Mediocre, middling and indifferent can all describe ordinary or unimpressive quality. Mediocre means only moderate or not very good and is usually disapproving, and it does not depend on any earlier expectation. Middling places something in the middle range and can be matter-of-fact or dismissive. In this quality sense, indifferent also means not very good, rather than uninterested. All three words can describe the same performance. The main difference may be tone, with middling often milder and indifferent more literary. Indifferent can understate criticism, but need not conceal a worse judgment.",
+     "test": "An ordinary, unimpressive performance? Mediocre, middling or indifferent. Which word emphasizes the middle of the range? Middling. Which word can judge a voice as not very good but also describe someone who takes no interest? Indifferent. Middling can be more matter-of-fact.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mediocre",
+       "met": true
+      },
+      {
+       "word": "middling",
+       "met": false
+      },
+      {
+       "word": "indifferent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An ordinary, unimpressive performance?",
+        "answer": "Mediocre, middling or indifferent"
+       },
+       {
+        "question": "Which word emphasizes the middle of the range?",
+        "answer": "Middling"
+       },
+       {
+        "question": "Which word can judge a voice as not very good but also describe someone who takes no interest?",
+        "answer": "Indifferent"
+       }
+      ],
+      "rest": "Middling can be more matter-of-fact."
+     }
+    }
+   ],
    "number": 17,
    "previous": "a73619e4",
    "next": "2ee31911",
@@ -678,7 +1366,39 @@
     }
    ],
    "explanation": "To prescribe rules is to say with authority what others must do. With people ignoring the law all over London, Walpole jokes that he can still show who makes the rules in his house by suspending the four-person limit himself. Mrs. Abington may bring as many people as she likes. Why does he avoid saying she may bring as many as she can gather? He doubts his house could hold all her admirers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/c/prescribe+proscribe",
+     "gloss": "laying down a rule or treatment, and forbidding",
+     "parting": "Prescribe and proscribe differ by one letter but give different directions. Prescribe can mean laying down a rule for someone to follow or specifying a course of treatment. Proscribe means to forbid something, especially officially or by law. A prescribed rule may itself contain a prohibition; the difference is between laying down the rule and forbidding the activity.",
+     "test": "Laying down a rule or recommending a treatment? Prescribe. Forbidding an activity or thing? Proscribe.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prescribe",
+       "met": true
+      },
+      {
+       "word": "proscribe",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Laying down a rule or recommending a treatment?",
+        "answer": "Prescribe"
+       },
+       {
+        "question": "Forbidding an activity or thing?",
+        "answer": "Proscribe"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "c10b0b0b",
    "next": "242cdc0f",
@@ -715,7 +1435,51 @@
     }
    ],
    "explanation": "To plunder is to carry off other people’s goods by force. Walpole thinks the rioters barely bothered to hide their robbery behind a claim to be defending their faith. He pictures Religion itself leading a band of robbers, the “banditti.” It is the rioters who drank so much that they were dying faster than they could steal.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/plunder+pillage+loot+ransack",
+     "gloss": "ruthlessly stealing goods, violently robbing a place, stealing goods or wealth especially during disorder, and searching thoroughly and often roughly",
+     "parting": "Plunder, pillage, loot and ransack can all describe stripping a place of goods, especially in war or disorder, though the first three focus on taking what is there and ransack on searching thoroughly, often roughly. Plunder suggests predatory taking, often on a large scale, and extends to wealth taken through fraud or exploitation. Pillage strongly evokes violent robbery of a place, especially during conflict. Loot commonly suggests taking advantage of disorder, though it also describes large-scale theft through corruption. As nouns, plunder and loot can both name the goods taken, and loot can also be a casual word for money or gifts. Ransack can also mean searching through a place and stealing from it, but it can describe a search in which nothing is stolen.",
+     "test": "Violently stripping a captured town of goods? *Plunder*, *pillage* or *loot*. Stripping an institution of wealth through corruption? *Plunder* or *loot*. Searching thoroughly and often roughly, with or without theft? *Ransack*. Soldiers can plunder, pillage or loot the same town, and they may ransack it too; yet only ransack can also mean a thorough search without theft, as in searching the drawers for lost keys.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plunder",
+       "met": true
+      },
+      {
+       "word": "pillage",
+       "met": false
+      },
+      {
+       "word": "loot",
+       "met": false
+      },
+      {
+       "word": "ransack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Violently stripping a captured town of goods?",
+        "answer": "Plunder, pillage or loot"
+       },
+       {
+        "question": "Stripping an institution of wealth through corruption?",
+        "answer": "Plunder or loot"
+       },
+       {
+        "question": "Searching thoroughly and often roughly, with or without theft?",
+        "answer": "Ransack"
+       }
+      ],
+      "rest": "Soldiers can plunder, pillage or loot the same town, and they may ransack it too; yet only ransack can also mean a thorough search without theft, as in searching the drawers for lost keys."
+     }
+    }
+   ],
    "number": 19,
    "previous": "2ee31911",
    "next": "b2fc3d1f",
@@ -752,7 +1516,47 @@
     }
    ],
    "explanation": "Orthodoxy is what people accept as the right belief. Walpole invites Cole to pick the orthodox apostle. To do so he must call the other heterodox, at odds with accepted belief. If even an apostle can be wrong, so can Cole or Walpole. How can either be sure enough to tell the other what to believe?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/dogma+orthodoxy+doctrine",
+     "gloss": "belief treated as beyond question, accepted belief or conformity to it, and belief taught by a group",
+     "parting": "Dogma, orthodoxy and doctrine can concern the same body of belief. Dogma emphasizes principles laid down as authoritative and not open to dispute; it can be a neutral theological term or a critical word for unquestioning belief. Orthodoxy emphasizes what is accepted as correct, or conformity to it. Doctrine names a belief or set of beliefs held and taught by a church, group or school of thought.",
+     "test": "Belief treated as authoritative and beyond dispute? Dogma. Accepted belief, or conformity to it? Orthodoxy. Is the emphasis on what a group teaches its members to believe? Doctrine. The same teaching may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dogma",
+       "met": false
+      },
+      {
+       "word": "orthodoxy",
+       "met": true
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Belief treated as authoritative and beyond dispute?",
+        "answer": "Dogma"
+       },
+       {
+        "question": "Accepted belief, or conformity to it?",
+        "answer": "Orthodoxy"
+       },
+       {
+        "question": "Is the emphasis on what a group teaches its members to believe?",
+        "answer": "Doctrine"
+       }
+      ],
+      "rest": "The same teaching may fit all three."
+     }
+    }
+   ],
    "number": 20,
    "previous": "242cdc0f",
    "next": "744f05c6",
@@ -789,7 +1593,39 @@
     }
    ],
    "explanation": "Composure is the calm of someone perfectly in control. That little bundle floats down as gracefully as the moon goddess going to visit Endymion, the sleeping shepherd she loved. Then a passing lady’s coiffure, the way she wears her hair, cuts off the view.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "composure/r/sangfroid+composure",
+     "gloss": "the more formal word for cool assurance, and calmness of mind or manner",
+     "parting": "Sangfroid and composure both name calm self-control. Sangfroid is more formal than composure, and people often use it admiringly when someone stays cool and assured in a situation that could make them anxious. Composure is broader: calmness of mind or manner that someone keeps, loses or regains. Neither word requires danger; sangfroid can also give an ordinary social difficulty a deliberately grand tone.",
+     "test": "Cool assurance under pressure, in a more formal word? Sangfroid. Calm self-control in general? Composure. Both can describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sangfroid",
+       "met": false
+      },
+      {
+       "word": "composure",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Cool assurance under pressure, in a more formal word?",
+        "answer": "Sangfroid"
+       },
+       {
+        "question": "Calm self-control in general?",
+        "answer": "Composure"
+       }
+      ],
+      "rest": "Both can describe the same response."
+     }
+    }
+   ],
    "number": 21,
    "previous": "b2fc3d1f",
    "next": "4ce7fab5",
@@ -826,7 +1662,51 @@
     }
    ],
    "explanation": "Walpole pretends that More has been flippant, treating her own fine verse with too little respect. How did she ever resist improving the sponge into a scrubbing brush? The extra joke is in the “feet,” the units of rhythm in a line. Even his choice of a cleaning tool makes her verse longer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/flippant+glib+facetious",
+     "gloss": "treating something too lightly to show proper respect, speaking smoothly but with little thought or sincerity, and speaking in jest",
+     "parting": "Flippant, glib and facetious can all describe how a person speaks or responds, and each can express a different criticism. Being flippant means treating something without the seriousness or respect it deserves, with or without a joke—a shrug can be flippant. Glib describes speech that comes smoothly and easily yet seems shallow, unconsidered or insincere. Facetious means joking or not meant seriously, often when seriousness is expected; the word can criticize the timing, but does not always imply that a joke is inappropriate. One remark can be both flippant and facetious.",
+     "test": "An offhand shrug when respect is called for? *Flippant*. Making light of a serious matter by joking about it? *Flippant* or *facetious*. Smooth but shallow or insincere? *Glib*. Joking rather than serious, sometimes at the wrong moment? *Facetious*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flippant",
+       "met": true
+      },
+      {
+       "word": "glib",
+       "met": false
+      },
+      {
+       "word": "facetious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An offhand shrug when respect is called for?",
+        "answer": "Flippant"
+       },
+       {
+        "question": "Making light of a serious matter by joking about it?",
+        "answer": "Flippant or facetious"
+       },
+       {
+        "question": "Smooth but shallow or insincere?",
+        "answer": "Glib"
+       },
+       {
+        "question": "Joking rather than serious, sometimes at the wrong moment?",
+        "answer": "Facetious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "744f05c6",
    "next": "1408d2ac",
@@ -863,7 +1743,55 @@
     }
    ],
    "explanation": "An ostensible triumph is what looks like a victory to the public. Walpole suspects that England will settle for the appearance of having forced Spain to give in, while a secret clause lets Spain keep much of what it had before. He jokes that his own prediction of peace is a stock that has held its value even as real stocks fell. His pleasure in being right has risen even higher. Even the word “consolation” begins with the name of a British government bond, a “consol.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/ostensible+apparent+supposed",
+     "gloss": "stated or appearing to be true, seeming true, believed or claimed, and reputed or assumed",
+     "parting": "Ostensible, apparent, supposed and putative can all qualify a claim by drawing attention to how something is presented, how it seems or what people believe about it. They emphasize appearance, presentation or assumption rather than pointing to separate sources of information. Ostensible means stated or appearing to be so, often suggesting that the reality may differ. In this comparison, apparent describes how something seems, whether the impression is right or wrong. In “apparent to everyone” it means plainly evident. Supposed means believed or claimed to be so, sometimes with doubt, while putative is a formal word for assumed or reputed to be so.",
+     "test": "Is the emphasis on a stated reason that may conceal the real one? Ostensible. Seeming to be the case, whether true or not? Apparent or ostensible. Generally assumed to be true? Supposed or putative. A formal word for something generally assumed or reputed to be true? Putative. All four descriptions can fit the same cause.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ostensible",
+       "met": true
+      },
+      {
+       "word": "apparent",
+       "met": false
+      },
+      {
+       "word": "supposed",
+       "met": false
+      },
+      {
+       "word": "putative",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on a stated reason that may conceal the real one?",
+        "answer": "Ostensible"
+       },
+       {
+        "question": "Seeming to be the case, whether true or not?",
+        "answer": "Apparent or ostensible"
+       },
+       {
+        "question": "Generally assumed to be true?",
+        "answer": "Supposed or putative"
+       },
+       {
+        "question": "A formal word for something generally assumed or reputed to be true?",
+        "answer": "Putative"
+       }
+      ],
+      "rest": "All four descriptions can fit the same cause."
+     }
+    }
+   ],
    "number": 23,
    "previous": "4ce7fab5",
    "next": "f526b0d8",
@@ -900,7 +1828,47 @@
     }
    ],
    "explanation": "Garb is clothing that can tell you a person’s place in life. A farmworker’s clothes might hide a great poet like Milton or a leader like Cromwell. Walpole neatly reverses Gray’s thought. The velvet and fur of a nobleman might hide a first-rate “jack-pudding,” or clown.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dress/k/attire+garb+apparel",
+     "gloss": "clothes someone wears, clothing often distinctive in style, and clothing especially as merchandise",
+     "parting": "Attire, garb and apparel can all name the same outfit in formal language, though each is common in a different setting. Attire means what someone wears. The word is common in invitations and dress codes, in phrases such as evening attire and business attire. Garb often highlights a recognizable style or role: clerical garb, prison garb. Apparel is familiar from retail and manufacturing, as in women’s apparel, and it can also mean whatever a person has on, as it often does in older writing.",
+     "test": "What someone is wearing, in formal language? *Attire*, *garb* or *apparel*. Which word often brings out a distinctive style or role? *Garb*. Which word is common for clothing sold as merchandise? *Apparel*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attire",
+       "met": false
+      },
+      {
+       "word": "garb",
+       "met": true
+      },
+      {
+       "word": "apparel",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What someone is wearing, in formal language?",
+        "answer": "Attire, garb or apparel"
+       },
+       {
+        "question": "Which word often brings out a distinctive style or role?",
+        "answer": "Garb"
+       },
+       {
+        "question": "Which word is common for clothing sold as merchandise?",
+        "answer": "Apparel"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 24,
    "previous": "1408d2ac",
    "next": "f4cd6614",
@@ -937,7 +1905,51 @@
     }
    ],
    "explanation": "Sublime is very high praise indeed. Walpole has just told us how much he admires the pamphlet by wishing he knew all 350 pages by heart. What is surprising is the company he gives the word. Burke can rise to great heights, go deep and still be “gay,” or full of good humor.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/superb+sublime+peerless",
+     "gloss": "excellent, supremely admirable, without equal or of the highest degree",
+     "parting": "Superb, sublime, peerless and superlative all offer strong praise, and they are not fixed ranks: the same performance can receive several of these labels. Superb means excellent or splendid. Sublime praises extraordinary quality, beauty or grandeur, sometimes with a sense of awe. Peerless directly claims that something has no equal, whereas superlative means of the highest quality or degree and can express supremacy or simply emphatic praise.",
+     "test": "Which words can praise an exceptionally good performance without claiming it has no equal? *Superb*, *sublime* or *superlative*. Which word especially suggests admiration or awe at beauty or grandeur? *Sublime*. Unequaled? *Peerless*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "superb",
+       "met": false
+      },
+      {
+       "word": "sublime",
+       "met": true
+      },
+      {
+       "word": "peerless",
+       "met": false
+      },
+      {
+       "word": "superlative",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can praise an exceptionally good performance without claiming it has no equal?",
+        "answer": "Superb, sublime or superlative"
+       },
+       {
+        "question": "Which word especially suggests admiration or awe at beauty or grandeur?",
+        "answer": "Sublime"
+       },
+       {
+        "question": "Unequaled?",
+        "answer": "Peerless"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "f526b0d8",
    "next": "ae3a270a",
@@ -974,7 +1986,39 @@
     }
    ],
    "explanation": "Fickle means quick to change in affection. In “threescore years and ten,” or seventy years, Walpole has seldom changed his mind about a friend. How much time could he have left to start now? Each sister already has a claim on his heart, so he calls it a “double mortgage.” He promises to warn Mary if he ever finds two friends he likes better. He thinks such a pair would have to fall out of the sky.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/faithless+fickle",
+     "gloss": "broken faith and changeable affections or loyalties",
+     "parting": "Faithless and fickle can both describe someone you cannot count on in matters of loyalty or affection, though they point to different faults. Faithless describes being disloyal or betraying someone’s trust. Fickle describes feelings or loyalties that change readily. A lover may be both if a change of affection also betrays trust, yet feelings can shift without a betrayal, and someone can act disloyally while their affections stay the same. Being faithless does not require an explicit promise.",
+     "test": "Acting disloyally or betraying someone’s trust? *Faithless*. Having affections or loyalties that change readily? *Fickle*. Both words can express criticism, and a lover may deserve both descriptions if a change of heart also betrays trust.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "faithless",
+       "met": false
+      },
+      {
+       "word": "fickle",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting disloyally or betraying someone’s trust?",
+        "answer": "Faithless"
+       },
+       {
+        "question": "Having affections or loyalties that change readily?",
+        "answer": "Fickle"
+       }
+      ],
+      "rest": "Both words can express criticism, and a lover may deserve both descriptions if a change of heart also betrays trust."
+     }
+    }
+   ],
    "number": 26,
    "previous": "f4cd6614",
    "next": "35d1efb0",
@@ -1011,7 +2055,51 @@
     }
    ],
    "explanation": "Your contemporaries are people of about your own age. To his young relatives Walpole is Methusalem, the famously long-lived man in the Bible. To him even the news of their friends sounds like talk of toys. He expects the countess to agree that a man with so little news must write dull letters. Yet he has just given her a very funny account of why he has nothing to say.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "eras/k/contemporary+latter-day+modern",
+     "gloss": "of the present or of the same time, recent and often compared with a counterpart from the past, and newer than what came before",
+     "parting": "Contemporary, latter-day and modern can all describe the present or recent times, though each puts the emphasis in a different place. Contemporary means belonging to the present, or to the same time as a particular person or event. Latter-day often compares a recent person or thing with a counterpart from the past. Modern contrasts newer with older, and the time span it covers depends on the subject. A work can be both modern and contemporary; neither word requires a reference to an earlier model.",
+     "test": "Belonging to the present? Contemporary, modern or latter-day. Belonging to the same time as a specified person or event? Contemporary. Emphasizing a later counterpart to something from the past? Latter-day. Using the most up-to-date methods or equipment? Modern.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contemporary",
+       "met": true
+      },
+      {
+       "word": "latter-day",
+       "met": false
+      },
+      {
+       "word": "modern",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Belonging to the present?",
+        "answer": "Contemporary, modern or latter-day"
+       },
+       {
+        "question": "Belonging to the same time as a specified person or event?",
+        "answer": "Contemporary"
+       },
+       {
+        "question": "Emphasizing a later counterpart to something from the past?",
+        "answer": "Latter-day"
+       },
+       {
+        "question": "Using the most up-to-date methods or equipment?",
+        "answer": "Modern"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 27,
    "previous": "ae3a270a",
    "next": null,

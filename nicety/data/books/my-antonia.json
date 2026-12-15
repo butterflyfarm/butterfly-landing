@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "Undulating describes a surface rising and falling in gentle waves. Jim cannot see the country clearly, but feels its shape through the wagon’s movements. The word gives this apparently empty expanse a form before he can recognize any landmarks. Jurisdiction is the reach of a law or an authority, so being outside man’s jurisdiction puts him beyond every human rule, on land not yet made into a country.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/undulate+sway",
+     "gloss": "moving in waves or having a rolling outline, and swinging back and forth or from side to side",
+     "parting": "Undulate and sway can both describe smooth, rhythmic movement. Undulate suggests wave-like rises and falls; it can also describe land with a rolling outline, without any movement. Sway suggests swinging back and forth or from side to side, often slowly or rhythmically. The words emphasize different patterns, not a fixed speed; windblown plants may both sway and form an undulating surface.",
+     "test": "Wave-like rises and falls, or a rolling outline? *Undulate*. A back-and-forth or side-to-side swing? *Sway*. Both may describe aspects of the same scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "undulate",
+       "met": true
+      },
+      {
+       "word": "sway",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wave-like rises and falls, or a rolling outline?",
+        "answer": "Undulate"
+       },
+       {
+        "question": "A back-and-forth or side-to-side swing?",
+        "answer": "Sway"
+       }
+      ],
+      "rest": "Both may describe aspects of the same scene."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "37e3506b",
@@ -85,7 +117,47 @@
     }
    ],
    "explanation": "Solemnly describes the serious, dignified manner Otto gives his explanation. The final word asks Jim to accept an innocent account of the unclothed figures on the boots. Nothing in Otto’s delivery admits a joke. Cather leaves the reader to enjoy the distance between that grave manner and the convenient explanation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/serious+grave+solemn",
+     "gloss": "in earnest or important, weighty and often concerned, and dignified or deeply sincere",
+     "parting": "A face or voice without lightness or joking can be serious, grave or solemn. Serious is the broad word and also describes important matters: a serious talk, a serious illness. Grave suggests weight and often concern, though a grave expression can also convey dignity without worry. Solemn emphasizes earnest dignity and often suggests ceremony or a deeply meant commitment: a solemn vow, a solemn procession, a child’s solemn handshake. These qualities can overlap; none of the three rules out the others.",
+     "test": "Not joking, or treating something as important? *Serious*. Deeply serious, often with concern? *Grave*. Dignified and earnest, often with ceremony? *Solemn*. A face or voice may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": false
+      },
+      {
+       "word": "solemn",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not joking, or treating something as important?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Deeply serious, often with concern?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Dignified and earnest, often with ceremony?",
+        "answer": "Solemn"
+       }
+      ],
+      "rest": "A face or voice may fit all three."
+     }
+    }
+   ],
    "number": 2,
    "previous": "bf1edfdf",
    "next": "68a30a67",
@@ -122,7 +194,55 @@
     }
    ],
    "explanation": "Oracular suggests mysterious authority, as though a speaker possesses knowledge beyond ordinary understanding. Jim feels that authority in his grandfather’s delivery even while doubting that either of them understands Selah, the word in the psalm. The joke depends on the power of a voice to make an unexplained word sound more sacred.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/portentous+pompous+ponderous",
+     "gloss": "inflated significance or a hint of things to come, self-importance, heavy speech, and a mysterious or authoritative tone",
+     "parting": "Weighty speech or behavior can be portentous, pompous, ponderous or oracular. Portentous suggests an exaggerated air of significance; it can also mean ominous. Pompous emphasizes affected grandeur or self-importance. Ponderous can describe speech or behavior that feels heavy, dull and labored. It can also suggest that someone is being overly solemn. Oracular suggests the mysterious or authoritative manner of an oracle. These qualities can combine.",
+     "test": "An exaggerated air of significance? Portentous. Affected grandeur or self-importance? Pompous. Is it the heaviness of the words or the effort of getting through them that stands out? Ponderous. Hard to interpret, or spoken with the authority of an oracle? Oracular. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "portentous",
+       "met": false
+      },
+      {
+       "word": "pompous",
+       "met": false
+      },
+      {
+       "word": "ponderous",
+       "met": false
+      },
+      {
+       "word": "oracular",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An exaggerated air of significance?",
+        "answer": "Portentous"
+       },
+       {
+        "question": "Affected grandeur or self-importance?",
+        "answer": "Pompous"
+       },
+       {
+        "question": "Is it the heaviness of the words or the effort of getting through them that stands out?",
+        "answer": "Ponderous"
+       },
+       {
+        "question": "Hard to interpret, or spoken with the authority of an oracle?",
+        "answer": "Oracular"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 3,
    "previous": "37e3506b",
    "next": "f46ee9a3",
@@ -159,7 +279,47 @@
     }
    ],
    "explanation": "Vermilion is a brilliant red that often leans toward orange, the color of the old pigment made from cinnabar. The polished vermilion backs are what Jim watches while he keeps perfectly still, and their slow squadrons give the small scene an order of its own. From that attention he moves to a larger claim: happiness as being dissolved into something complete, a feeling that comes as naturally as sleep.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/crimson+scarlet+vermilion",
+     "gloss": "deep red, brilliant red and a brilliant red often tinged with orange",
+     "parting": "Crimson, scarlet and vermilion are all strong reds. Crimson usually suggests a deep red with a bluish or purplish cast. Scarlet is a brilliant red, while vermilion often suggests a vivid orange-red and also names a red pigment. Scarlet and vermilion can describe the same bright red, and there is no single color chart that fixes their boundaries for every use.",
+     "test": "Deep red with a bluish or purplish cast? *Crimson*. Brilliant red? *Scarlet* or *vermilion*. Which word also names a traditional red pigment? *Vermilion*. Scarlet and vermilion may both fit the same color.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "crimson",
+       "met": false
+      },
+      {
+       "word": "scarlet",
+       "met": false
+      },
+      {
+       "word": "vermilion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep red with a bluish or purplish cast?",
+        "answer": "Crimson"
+       },
+       {
+        "question": "Brilliant red?",
+        "answer": "Scarlet or vermilion"
+       },
+       {
+        "question": "Which word also names a traditional red pigment?",
+        "answer": "Vermilion"
+       }
+      ],
+      "rest": "Scarlet and vermilion may both fit the same color."
+     }
+    }
+   ],
    "number": 4,
    "previous": "68a30a67",
    "next": "6ce7f85d",
@@ -242,7 +402,47 @@
     }
    ],
    "explanation": "Torpor suggests an almost dormant state, with little energy or response. Jim sees Ántonia as the one person able to draw her father out of it. A flicker is an unsteady movement of light, and by extension a brief sign of feeling. The wintry flicker makes the smile a small, uncertain warmth in that withdrawal.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/languor+lassitude+torpor+stupor",
+     "gloss": "weariness, sluggish inactivity or dulled awareness",
+     "parting": "Lassitude, torpor and stupor all describe states of reduced energy or alertness, though each points to something different: weariness, sluggish inactivity or dulled awareness. Lassitude can mean weariness or a lack of energy. Torpor is sluggish inactivity, physical or mental; in animals it also names a state of reduced bodily activity. Stupor emphasizes greatly dulled awareness or responsiveness. The same sick person may show lassitude and torpor; stupor makes a stronger claim about how little they take in or respond to. Torpor can also extend to a town or institution that seems unable to stir itself.",
+     "test": "Weariness or lack of energy? *Lassitude*. Sluggish inactivity of body or mind? *Torpor*. Greatly reduced awareness or responsiveness? *Stupor*. These conditions can occur together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lassitude",
+       "met": false
+      },
+      {
+       "word": "torpor",
+       "met": true
+      },
+      {
+       "word": "stupor",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Weariness or lack of energy?",
+        "answer": "Lassitude"
+       },
+       {
+        "question": "Sluggish inactivity of body or mind?",
+        "answer": "Torpor"
+       },
+       {
+        "question": "Greatly reduced awareness or responsiveness?",
+        "answer": "Stupor"
+       }
+      ],
+      "rest": "These conditions can occur together."
+     }
+    }
+   ],
    "number": 6,
    "previous": "6ce7f85d",
    "next": "fe79d494",
@@ -279,7 +479,47 @@
     }
    ],
    "explanation": "Supercilious describes a manner of looking down on someone as an inferior. Jim reads Ántonia’s admiration as the end of that unequal treatment. The repeated big turns the snake’s size into a measurement of his own new importance. An adult narrator lets the child’s delighted logic remain visible in the final sentence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/arrogant+haughty+supercilious",
+     "gloss": "exaggerated self-importance, proud aloofness and disdainful superiority",
+     "parting": "Arrogant, haughty and supercilious all criticize a sense of superiority. Arrogant often emphasizes exaggerated claims to importance or dismissive treatment of others. Haughty suggests proud aloofness: a manner that shows you regard others as beneath your notice. Supercilious emphasizes disdain, often apparent in a look, tone or reply. The difference is what the speaker wants to emphasize, and more than one of these words can describe the same behavior. An arrogant person may be cold, a haughty person may speak rudely and superciliousness need not be confined to a raised eyebrow.",
+     "test": "Overbearing claims to superiority? *Arrogant*. Proud, aloof superiority? *Haughty*. Disdainful superiority in manner? *Haughty* or *supercilious*. One person can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "arrogant",
+       "met": false
+      },
+      {
+       "word": "haughty",
+       "met": false
+      },
+      {
+       "word": "supercilious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Overbearing claims to superiority?",
+        "answer": "Arrogant"
+       },
+       {
+        "question": "Proud, aloof superiority?",
+        "answer": "Haughty"
+       },
+       {
+        "question": "Disdainful superiority in manner?",
+        "answer": "Haughty or supercilious"
+       }
+      ],
+      "rest": "One person can be all three."
+     }
+    }
+   ],
    "number": 7,
    "previous": "419a83ff",
    "next": "cebe1956",
@@ -316,7 +556,47 @@
     }
    ],
    "explanation": "Zest is lively enjoyment that gives an activity energy. Jim sees it in the pleasure his grandmother takes in feeding and protecting the household. Calling cold an antagonist makes the weather an opponent; her cheerful work becomes the answer to it. The pleasure is practical, expressed through warmth, comfort and meals.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/unction+gusto+relish",
+     "gloss": "hearty enjoyment or vigor, keen pleasure, and lively enthusiasm",
+     "parting": "You can eat the same meal with gusto, with relish or with zest, depending on whether you want to bring out hearty energy, keen pleasure or lively enthusiasm. Gusto is hearty energy in doing something: eating, singing, telling a story. Relish is keen pleasure, often savored. People can take that pleasure in something others find grim, as when bad news is told with relish. Zest is an eager, lively appetite, whether for one task or for life itself: a zest for life.",
+     "test": "Singing with hearty enthusiasm and energy? *Gusto* or *zest*. Keen pleasure, savored? *Relish*. An eager appetite for something, extending to life itself? *Zest*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gusto",
+       "met": false
+      },
+      {
+       "word": "relish",
+       "met": false
+      },
+      {
+       "word": "zest",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Singing with hearty enthusiasm and energy?",
+        "answer": "Gusto or zest"
+       },
+       {
+        "question": "Keen pleasure, savored?",
+        "answer": "Relish"
+       },
+       {
+        "question": "An eager appetite for something, extending to life itself?",
+        "answer": "Zest"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 8,
    "previous": "fe79d494",
    "next": "4cd7fb9b",
@@ -353,7 +633,47 @@
     }
    ],
    "explanation": "Notoriety, the noun corresponding to notorious, means being widely known, usually for something discreditable. Otto attracts it without earning it: the passengers mistake his responsibility for a fellow traveler for a much closer connection. Their interest, suspicion and indignation turn an act of helpfulness into a public embarrassment. Undeserved keeps his innocence clear throughout the joke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/k/notorious+famous+infamous",
+     "gloss": "being known for something bad, being widely known, and having a bad name or being shameful",
+     "parting": "Notorious, famous and infamous all commonly deal with being widely known, though notorious and infamous usually point to something bad. Famous says that someone or something is known to a great many people, without saying whether that standing is good or bad. Notorious and infamous commonly describe a bad reputation and can apply to the same person or event. Infamous often sounds more condemning than notorious, but either can describe the same wrongdoing. Infamous can also call an act shameful in itself, even if few people know about it. Older writing sometimes uses notorious simply for what is publicly known or evident.",
+     "test": "Widely known for something bad? Notorious or infamous. Widely known, whether for something good or bad? Famous. Calling an act shameful whether or not it is widely known? Infamous. Infamous often sounds more condemning than notorious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "notorious",
+       "met": true
+      },
+      {
+       "word": "famous",
+       "met": false
+      },
+      {
+       "word": "infamous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Widely known for something bad?",
+        "answer": "Notorious or infamous"
+       },
+       {
+        "question": "Widely known, whether for something good or bad?",
+        "answer": "Famous"
+       },
+       {
+        "question": "Calling an act shameful whether or not it is widely known?",
+        "answer": "Infamous"
+       }
+      ],
+      "rest": "Infamous often sounds more condemning than notorious."
+     }
+    }
+   ],
    "number": 9,
    "previous": "cebe1956",
    "next": "34fd2120",
@@ -390,7 +710,51 @@
     }
    ],
    "explanation": "Tentatively means cautiously, as a trial rather than with confidence. Jim tastes what his grandmother refuses to risk. The small experiment leaves a memory that lasts until he can identify the food years later. The final image carries him imaginatively back to the country the gift came from, giving its unfamiliar taste an affectionate history.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/uncertain+tentative+provisional",
+     "gloss": "unknown or unsure, hesitant or open to change, and accepted for now",
+     "parting": "Uncertain, tentative and provisional can all describe something not settled. Uncertain is broad: unknown, unsettled or held with doubt. Tentative can mean not firmly decided and open to change; said of an action or manner, it can mean hesitant. Provisional emphasizes that something is accepted or used for now and may later be changed or replaced. A conclusion can be both tentative and provisional: one stresses that it is not firm, the other that it is temporary.",
+     "test": "Unsure which choice to make? Uncertain. An agreement reached for now but still open to change? Tentative or provisional. A hesitant first step? Tentative. Accepted or used for now, subject to revision? Provisional.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "uncertain",
+       "met": false
+      },
+      {
+       "word": "tentative",
+       "met": true
+      },
+      {
+       "word": "provisional",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unsure which choice to make?",
+        "answer": "Uncertain"
+       },
+       {
+        "question": "An agreement reached for now but still open to change?",
+        "answer": "Tentative or provisional"
+       },
+       {
+        "question": "A hesitant first step?",
+        "answer": "Tentative"
+       },
+       {
+        "question": "Accepted or used for now, subject to revision?",
+        "answer": "Provisional"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "4cd7fb9b",
    "next": "db02692b",
@@ -427,7 +791,47 @@
     }
    ],
    "explanation": "Clemency is mercy or leniency, especially in punishment. An old superstition held that a suicide must be buried where roads cross, and Jim calls its intent propitiatory, meant to appease. It amounts to a sentence on the dead man, and the roads will not carry it out: their error from the surveyed lines becomes an act of clemency. His imagined tired drivers continue the kindness, each wishing well to the sleeper on the way home.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/clemency+pardon+reprieve",
+     "gloss": "mercy, official forgiveness and relief from impending punishment",
+     "parting": "Clemency, pardon and reprieve can all concern mercy or relief from punishment: clemency names lenient treatment, a pardon forgives an offense and a reprieve can delay or cancel a punishment. Clemency means mercy or leniency, especially toward someone facing punishment, and it can take the form of a pardon or reprieve. A pardon is a grant of forgiveness that can release someone from punishment or other consequences of an offense. A reprieve postpones or cancels an impending punishment without necessarily forgiving the offense. Outside punishment, clemency can describe lenient treatment, and a reprieve can mean a welcome escape from something unpleasant.",
+     "test": "Mercy or leniency in general? Clemency. A grant of forgiveness for an offense? Pardon. An impending punishment is put off while the case is reviewed? Reprieve. A pardon or reprieve can be an act of clemency.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "clemency",
+       "met": true
+      },
+      {
+       "word": "pardon",
+       "met": false
+      },
+      {
+       "word": "reprieve",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mercy or leniency in general?",
+        "answer": "Clemency"
+       },
+       {
+        "question": "A grant of forgiveness for an offense?",
+        "answer": "Pardon"
+       },
+       {
+        "question": "An impending punishment is put off while the case is reviewed?",
+        "answer": "Reprieve"
+       }
+      ],
+      "rest": "A pardon or reprieve can be an act of clemency."
+     }
+    }
+   ],
    "number": 11,
    "previous": "34fd2120",
    "next": "3d12c7b4",
@@ -473,7 +877,86 @@
     }
    ],
    "explanation": "Lassitude is a weariness that makes effort difficult. Mrs. Harling seems to drive it out of the room by the force of her footsteps. Perfunctory describes something done with little care or interest. Denying that quality makes her ordinary household tasks sound wholehearted. Cleaning, in turn, acquires the energy of a revolution.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/languor+lassitude+torpor+stupor",
+     "gloss": "weariness, sluggish inactivity or dulled awareness",
+     "parting": "Lassitude, torpor and stupor all describe states of reduced energy or alertness, though each points to something different: weariness, sluggish inactivity or dulled awareness. Lassitude can mean weariness or a lack of energy. Torpor is sluggish inactivity, physical or mental; in animals it also names a state of reduced bodily activity. Stupor emphasizes greatly dulled awareness or responsiveness. The same sick person may show lassitude and torpor; stupor makes a stronger claim about how little they take in or respond to. Torpor can also extend to a town or institution that seems unable to stir itself.",
+     "test": "Weariness or lack of energy? *Lassitude*. Sluggish inactivity of body or mind? *Torpor*. Greatly reduced awareness or responsiveness? *Stupor*. These conditions can occur together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lassitude",
+       "met": true
+      },
+      {
+       "word": "torpor",
+       "met": false
+      },
+      {
+       "word": "stupor",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Weariness or lack of energy?",
+        "answer": "Lassitude"
+       },
+       {
+        "question": "Sluggish inactivity of body or mind?",
+        "answer": "Torpor"
+       },
+       {
+        "question": "Greatly reduced awareness or responsiveness?",
+        "answer": "Stupor"
+       }
+      ],
+      "rest": "These conditions can occur together."
+     }
+    },
+    {
+     "id": "memory-and-attention/k/cursory+perfunctory+superficial",
+     "gloss": "a quick look with little detail, minimal care and limited depth",
+     "parting": "The same examination can be cursory, perfunctory and superficial at once, though each word highlights something different. Cursory emphasizes a quick look without much detail. Perfunctory focuses on how little effort, care or interest goes into an act, often a routine one. The act can be voluntary and the person doing it can still feel something. Superficial stresses a lack of depth or thoroughness, whether the work is quick or prolonged. A cursory overview may be enough for its purpose, while calling something perfunctory usually criticizes the care given.",
+     "test": "Quick and without much detail? Cursory. Minimal effort, care or interest? Perfunctory. Lacking depth or thoroughness? Superficial. An examination can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cursory",
+       "met": false
+      },
+      {
+       "word": "perfunctory",
+       "met": true
+      },
+      {
+       "word": "superficial",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quick and without much detail?",
+        "answer": "Cursory"
+       },
+       {
+        "question": "Minimal effort, care or interest?",
+        "answer": "Perfunctory"
+       },
+       {
+        "question": "Lacking depth or thoroughness?",
+        "answer": "Superficial"
+       }
+      ],
+      "rest": "An examination can be all three."
+     }
+    }
+   ],
    "number": 12,
    "previous": "db02692b",
    "next": "df784fb7",
@@ -510,7 +993,39 @@
     }
    ],
    "explanation": "Reticent describes people reluctant to speak, especially about themselves. Frances understands the older women so readily that they disclose their lives almost without noticing. Placing reticence beside distrust makes her achievement more than ordinary sociability: she wins confidence across a language barrier without appearing to demand it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/c/reticent+reluctant",
+     "gloss": "reluctant to speak freely or sometimes to act, and unwilling or hesitant to do something",
+     "parting": "Reticent and reluctant both express hesitation or holding back, though reticent centers on speech. Reticent most specifically means unwilling to speak freely or reveal thoughts and feelings. Reluctant means unwilling or hesitant to do something more generally. Someone reluctant to discuss a subject may also be reticent about it. People also use reticent more generally, even when the hesitation has nothing to do with speech, so the two words overlap in that use.",
+     "test": "Which word specifically suggests holding back information? Reticent. Hesitant or unwilling to do something? Reluctant or reticent. Reluctant is clearer when the hesitation has nothing to do with speech.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reticent",
+       "met": true
+      },
+      {
+       "word": "reluctant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word specifically suggests holding back information?",
+        "answer": "Reticent"
+       },
+       {
+        "question": "Hesitant or unwilling to do something?",
+        "answer": "Reluctant or reticent"
+       }
+      ],
+      "rest": "Reluctant is clearer when the hesitation has nothing to do with speech."
+     }
+    }
+   ],
    "number": 13,
    "previous": "3d12c7b4",
    "next": "14738da8",
@@ -547,7 +1062,47 @@
     }
    ],
    "explanation": "Gravely gives Chris’s small decision a serious weight. Choosing an initial becomes a question about whether his mother is simply Mother or a person with her own name. Lena answers that concern tenderly. The plain final sentence explains why the personal initial would matter, without making the boy’s seriousness seem foolish.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/serious+grave+solemn",
+     "gloss": "in earnest or important, weighty and often concerned, and dignified or deeply sincere",
+     "parting": "A face or voice without lightness or joking can be serious, grave or solemn. Serious is the broad word and also describes important matters: a serious talk, a serious illness. Grave suggests weight and often concern, though a grave expression can also convey dignity without worry. Solemn emphasizes earnest dignity and often suggests ceremony or a deeply meant commitment: a solemn vow, a solemn procession, a child’s solemn handshake. These qualities can overlap; none of the three rules out the others.",
+     "test": "Not joking, or treating something as important? *Serious*. Deeply serious, often with concern? *Grave*. Dignified and earnest, often with ceremony? *Solemn*. A face or voice may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": true
+      },
+      {
+       "word": "solemn",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not joking, or treating something as important?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Deeply serious, often with concern?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Dignified and earnest, often with ceremony?",
+        "answer": "Solemn"
+       }
+      ],
+      "rest": "A face or voice may fit all three."
+     }
+    }
+   ],
    "number": 14,
    "previous": "df784fb7",
    "next": "1cf483a1",
@@ -584,7 +1139,47 @@
     }
    ],
    "explanation": "Frivolities are light pleasures that can seem to lack seriousness. The imagined wind dismisses summer’s beauty with that word, treating leaves and shadows as distractions from the bare truth. Jim makes winter sound like a severe moral judge. The closing sentence reveals the unfairness he feels in being punished merely for enjoying the earlier season.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/levity+frivolity",
+     "gloss": "humor or lightness of manner, silly fun or lack of serious purpose, and cheerful high spirits",
+     "parting": "Levity, frivolity and gaiety all describe lightness of spirit or manner, though each points to a different quality. Levity emphasizes humor or lightness. It is especially noticeable with a subject people usually take seriously or in a setting where they usually act seriously. Frivolity suggests silly fun or a lack of serious purpose. Gaiety focuses on cheerful high spirits. Any of the three can be welcomed or judged inappropriate in context: a moment of levity may help a tense meeting, while gaiety can jar with someone’s grief. None is always more blameworthy than the others.",
+     "test": "Lightness or humor against a serious background? *Levity*. Silly fun or a lack of serious purpose? *Frivolity*. Cheerful high spirits? *Gaiety*. Any of them can be welcome or out of place, depending on the context.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "levity",
+       "met": false
+      },
+      {
+       "word": "frivolity",
+       "met": true
+      },
+      {
+       "word": "gaiety",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lightness or humor against a serious background?",
+        "answer": "Levity"
+       },
+       {
+        "question": "Silly fun or a lack of serious purpose?",
+        "answer": "Frivolity"
+       },
+       {
+        "question": "Cheerful high spirits?",
+        "answer": "Gaiety"
+       }
+      ],
+      "rest": "Any of them can be welcome or out of place, depending on the context."
+     }
+    }
+   ],
    "number": 15,
    "previous": "14738da8",
    "next": "f42551fd",
@@ -621,7 +1216,39 @@
     }
    ],
    "explanation": "Invigorating means giving fresh energy and life. Jim finds that power in the women’s hearty enjoyment rather than in delicacy or refinement. Their readiness to laugh at conceit and help someone in trouble belongs to the same abundant temper. The word describes what being near them does for him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/invigorating+bracing",
+     "gloss": "giving fresh energy, or giving a lift that often feels fresh or sharp",
+     "parting": "Invigorating and bracing both describe something that gives fresh energy. Invigorating directly names that effect. Bracing often suggests freshness or a sharp stimulus, such as cool air; a challenging experience can also be bracing. The same walk or swim can be both.",
+     "test": "Does the walk give fresh energy? *Invigorating* or *bracing*. Is it a sharp stimulus, such as cool air or a challenging exchange, that wakes you up? *Bracing*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "invigorating",
+       "met": true
+      },
+      {
+       "word": "bracing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the walk give fresh energy?",
+        "answer": "Invigorating or bracing"
+       },
+       {
+        "question": "Is it a sharp stimulus, such as cool air or a challenging exchange, that wakes you up?",
+        "answer": "Bracing"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 16,
    "previous": "1cf483a1",
    "next": "21816581",
@@ -658,7 +1285,39 @@
     }
    ],
    "explanation": "To reprove someone is to show disapproval of what they have done, usually to correct them. Jim gives the town’s silence that power, as though it could answer a laugh with disapproval. Making the silence ooze from the ground turns social restraint into part of the landscape. The new dancing place offers relief from a judgment nobody needs to speak aloud.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/reproach+reprove",
+     "gloss": "expressing disappointment or blame, or expressing disapproval, often to correct a fault",
+     "parting": "Reproach and reprove both express disapproval of someone’s conduct. Reproach often emphasizes the hurt, disappointment or blame felt by the speaker, and people can reproach themselves. Reprove is somewhat more formal and often emphasizes correcting a fault. A look can convey either reproach or reproof.",
+     "test": "Emphasizing hurt, disappointment or blame? *Reproach*. Emphasizing disapproval meant to correct a fault? *Reprove*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reproach",
+       "met": false
+      },
+      {
+       "word": "reprove",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing hurt, disappointment or blame?",
+        "answer": "Reproach"
+       },
+       {
+        "question": "Emphasizing disapproval meant to correct a fault?",
+        "answer": "Reprove"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "f42551fd",
    "next": "b09b603d",
@@ -695,7 +1354,55 @@
     }
    ],
    "explanation": "Mettle is courage or spirit revealed when someone is tested. Jim uses it ironically: the young men’s determination to remain respectable proves stronger than their attraction to the country girls. The repeated respect makes social approval seem almost an object of worship. This is his criticism of the town’s class boundaries, expressed through the mothers’ misplaced alarm.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/mettle+nerve+pluck+fortitude",
+     "gloss": "spirit under trial, steady bravery, spirited resolve and endurance",
+     "parting": "Mettle, nerve, pluck and fortitude can all describe strength in facing difficulty. Mettle emphasizes the spirit and ability a challenge tests. Nerve stresses courage and steadiness under pressure. Pluck is spirited determination, often warmly admired. Fortitude emphasizes courage in bearing pain or adversity. The same ordeal can call for all four.",
+     "test": "Spirit or ability tested by a challenge? *Mettle*. Steadiness under pressure? *Nerve*. Spirited determination? *Pluck*. Endurance of suffering? *Fortitude*. All four can describe the same courage.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mettle",
+       "met": true
+      },
+      {
+       "word": "nerve",
+       "met": false
+      },
+      {
+       "word": "pluck",
+       "met": false
+      },
+      {
+       "word": "fortitude",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirit or ability tested by a challenge?",
+        "answer": "Mettle"
+       },
+       {
+        "question": "Steadiness under pressure?",
+        "answer": "Nerve"
+       },
+       {
+        "question": "Spirited determination?",
+        "answer": "Pluck"
+       },
+       {
+        "question": "Endurance of suffering?",
+        "answer": "Fortitude"
+       }
+      ],
+      "rest": "All four can describe the same courage."
+     }
+    }
+   ],
    "number": 18,
    "previous": "21816581",
    "next": "292faa74",
@@ -732,7 +1439,39 @@
     }
    ],
    "explanation": "Assiduously means with persistent, attentive effort. Mrs. Cutter’s industry has carried her flowers even onto washing vessels and a shaving mug. Her husband’s accident lets her rank these carefully decorated objects above the moral rules he has already broken. The finger-bowls, used for rinsing fingers at table, become the last things she begs him to spare.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/assiduous+sedulous+painstaking",
+     "gloss": "persistent effort or great care with details",
+     "parting": "Assiduous and painstaking both describe careful effort. Assiduous often highlights how someone keeps attending to the work; painstaking highlights how much care and trouble someone takes over details. Assiduous research and painstaking research can describe the same work. Both words can describe people as well as tasks.",
+     "test": "Keeping at the task foremost? Assiduous. Taking great care and going to some trouble to get the details right? Painstaking. Either can praise the same worker or research.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "assiduous",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keeping at the task foremost?",
+        "answer": "Assiduous"
+       },
+       {
+        "question": "Taking great care and going to some trouble to get the details right?",
+        "answer": "Painstaking"
+       }
+      ],
+      "rest": "Either can praise the same worker or research."
+     }
+    }
+   ],
    "number": 19,
    "previous": "b09b603d",
    "next": "7dd2b3e0",
@@ -769,7 +1508,51 @@
     }
    ],
    "explanation": "Soliciting orders means actively asking people to place them. Brocade is a richly patterned woven fabric; she dresses up for her visits. Mrs. Cutter treats the request as a public declaration that her husband has reduced her to earning her living. His delight defeats the intended reproach. The theatrical phrase about living by her brush makes this household quarrel sound like an artist’s struggle for survival.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/petition+solicit+appeal",
+     "gloss": "a formal or humble request to an authority, an attempt to get something from someone by asking, or an earnest call",
+     "parting": "Petition, solicit and appeal all involve seeking a response. Petition often means to make a formal request to an authority, especially in writing; it can also describe a solemn personal plea. Solicit means to ask for or try to obtain something, such as money, support or opinions. Appeal emphasizes an earnest request or a call on someone’s sympathy, fairness or judgment. A petition can also be an appeal, and soliciting support need not involve a group.",
+     "test": "A formal request to an authority foremost? Petition. Asking customers to place orders? Solicit. Making a solemn plea to someone in authority? Petition or appeal. Calling on someone’s sense of fairness? Appeal. More than one can describe the same approach.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "petition",
+       "met": false
+      },
+      {
+       "word": "solicit",
+       "met": true
+      },
+      {
+       "word": "appeal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal request to an authority foremost?",
+        "answer": "Petition"
+       },
+       {
+        "question": "Asking customers to place orders?",
+        "answer": "Solicit"
+       },
+       {
+        "question": "Making a solemn plea to someone in authority?",
+        "answer": "Petition or appeal"
+       },
+       {
+        "question": "Calling on someone’s sense of fairness?",
+        "answer": "Appeal"
+       }
+      ],
+      "rest": "More than one can describe the same approach."
+     }
+    }
+   ],
    "number": 20,
    "previous": "292faa74",
    "next": "4d285b0b",
@@ -806,7 +1589,47 @@
     }
    ],
    "explanation": "Disconsolate suggests unhappiness that finds little comfort. The telegrapher longs for a livelier city while collecting pictures of people who seem to inhabit that other world. His cigarette coupons give the longing an absurdly expensive form: the attempt to possess images of life threatens to consume his own.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/forlorn+bereft+disconsolate",
+     "gloss": "loneliness, loss or lack, and deep unhappiness",
+     "parting": "Forlorn, bereft and disconsolate can all describe an unhappy person, though they tend to emphasize loneliness, loss and lack of comfort respectively. The same widow at a graveside could be called any of the three. Forlorn suggests sadness and loneliness, as if abandoned; it can also be said of a person or thing that looks neglected or pitiful. Bereft can describe sadness after a death or departure; bereft of something can mean deprived of it or simply lacking it, as in bereft of hope or ideas. Disconsolate captures deep unhappiness with little comfort, often seen in a face or a walk, and it suits a disappointment as well as a grief.",
+     "test": "Sad and lonely after someone dear has gone away? *Forlorn* or *bereft*. Feeling a loss, or lacking something? *Bereft*. Deeply unhappy and without comfort? *Disconsolate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forlorn",
+       "met": false
+      },
+      {
+       "word": "bereft",
+       "met": false
+      },
+      {
+       "word": "disconsolate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sad and lonely after someone dear has gone away?",
+        "answer": "Forlorn or bereft"
+       },
+       {
+        "question": "Feeling a loss, or lacking something?",
+        "answer": "Bereft"
+       },
+       {
+        "question": "Deeply unhappy and without comfort?",
+        "answer": "Disconsolate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "7dd2b3e0",
    "next": "497900db",
@@ -843,7 +1666,39 @@
     }
    ],
    "explanation": "Droll describes a quietly odd, amusing expression or manner. Mr. Jensen’s look seems to Jim to contain a private answer to the discomfort around him. Dust and hot wind supply every reason for irritation, yet his calm remains intact. The amusement comes from that small mystery of contentment, rather than from a joke he tells.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/droll+witty",
+     "gloss": "oddly funny and cleverly funny",
+     "parting": "Droll and witty both describe something amusing, though each picks out a different quality and neither implies loud laughter. Droll can describe a person, an appearance, a remark or a situation. The amusement comes from something odd, quaint or unexpectedly out of place. Witty emphasizes inventive cleverness in words or ideas. A droll remark may be witty too, while a droll appearance need not involve skill with words.",
+     "test": "Funny because it is odd or quaint? Droll. Funny because it is clever? Witty. The same remark may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "droll",
+       "met": true
+      },
+      {
+       "word": "witty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Funny because it is odd or quaint?",
+        "answer": "Droll"
+       },
+       {
+        "question": "Funny because it is clever?",
+        "answer": "Witty"
+       }
+      ],
+      "rest": "The same remark may be both."
+     }
+    }
+   ],
    "number": 22,
    "previous": "4d285b0b",
    "next": "2fa985bd",
@@ -880,7 +1735,43 @@
     }
    ],
    "explanation": "Fated makes the return seem decided in advance, something the dancers are drawn into rather than choosing. Jim’s tide image gives it a gentle but irresistible motion. The pleasant sense of coming home gradually becomes oppressive, like summer heat. The word allows comfort and constraint to inhabit the same dance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/preordained+foreordained+fated",
+     "gloss": "decided in advance, determined by fate, or fixed beforehand by divine will or fate",
+     "parting": "Preordained, fated and predestined all present an outcome as settled beforehand, and often more than one could fit. Preordained emphasizes that something was decided in advance; that decision may be divine, human or only imagined. Fated explicitly invokes fate, suggesting that events had to happen as they did. Predestined similarly suggests a future fixed by divine will or fate. All three can express a belief, an impression formed in hindsight or a joke rather than an established fact, and none requires an unhappy outcome.",
+     "test": "An outcome the organizers decided in advance? Preordained. An outcome fixed beforehand by fate? Preordained, fated or predestined. The three words overlap. The choice depends on what the writer wants to emphasize, and there is no firm division between religious and secular uses.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preordained",
+       "met": false
+      },
+      {
+       "word": "fated",
+       "met": true
+      },
+      {
+       "word": "predestined",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An outcome the organizers decided in advance?",
+        "answer": "Preordained"
+       },
+       {
+        "question": "An outcome fixed beforehand by fate?",
+        "answer": "Preordained, fated or predestined"
+       }
+      ],
+      "rest": "The three words overlap. The choice depends on what the writer wants to emphasize, and there is no firm division between religious and secular uses."
+     }
+    }
+   ],
    "number": 23,
    "previous": "497900db",
    "next": "6f18b1d8",
@@ -917,7 +1808,55 @@
     }
    ],
    "explanation": "Credulous means too ready to believe what one is told. The noun credulousness places that vulnerability beside love in Ántonia’s eyes. Jim admires their welcoming openness while the word quietly admits that belief may outrun caution. The “open faces” make both feelings seem as frank and accessible as her expression.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/credulous+gullible+naive",
+     "gloss": "too ready to believe, easily fooled, inexperienced or innocent, or easily swayed by others",
+     "parting": "Credulous, gullible, naive and suggestible often describe someone who is easy to convince or mislead, though each points to something different. Credulous and gullible both describe someone too ready to believe: credulous emphasizes easy belief, while gullible often emphasizes being easy to deceive. Naive is broader: it can describe being inexperienced or unsophisticated, or showing unaffected innocence, even without any false belief. Another person’s suggestions can easily influence what a suggestible person thinks, does or perceives. These qualities can appear together, and none of the words tells you what caused the trait.",
+     "test": "Too ready to believe? Credulous or gullible. Easily deceived? Gullible. Inexperienced or unsophisticated? Naive. Easily swayed by cues from others? Suggestible. Credulous and gullible can both describe someone too ready to believe, though gullible often emphasizes being easy to trick. Other qualities can overlap too.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "credulous",
+       "met": true
+      },
+      {
+       "word": "gullible",
+       "met": false
+      },
+      {
+       "word": "naive",
+       "met": false
+      },
+      {
+       "word": "suggestible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too ready to believe?",
+        "answer": "Credulous or gullible"
+       },
+       {
+        "question": "Easily deceived?",
+        "answer": "Gullible"
+       },
+       {
+        "question": "Inexperienced or unsophisticated?",
+        "answer": "Naive"
+       },
+       {
+        "question": "Easily swayed by cues from others?",
+        "answer": "Suggestible"
+       }
+      ],
+      "rest": "Credulous and gullible can both describe someone too ready to believe, though gullible often emphasizes being easy to trick. Other qualities can overlap too."
+     }
+    }
+   ],
    "number": 24,
    "previous": "2fa985bd",
    "next": "3fb7343f",
@@ -954,7 +1893,47 @@
     }
    ],
    "explanation": "Listless describes people with little energy or inclination to act. The girls’ leaning stillness gives this scene a restful air. The dove’s plaintive, mournful call deepens the quiet that the sudden black figure breaks. An ordinary farm plow, magnified by the low light, becomes for a moment “heroic in size, a picture writing on the sun.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/languid+listless+lethargic",
+     "gloss": "slow and relaxed or weak, low in energy or enthusiasm, or markedly sluggish",
+     "parting": "Languid, listless and lethargic can all describe low energy, and the same person may be all three. Languid often suggests slow, relaxed ease, though it can also mean weakness from tiredness or illness. Listless emphasizes how little energy or enthusiasm someone has. Lethargic suggests being sluggish and slow to respond, physically or mentally. Only languid readily describes graceful ease in an admiring way.",
+     "test": "Slow, relaxed ease, or weakness from tiredness or illness? *Languid*. Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy? *Listless*. Sluggish and slow to respond? *Lethargic*. More than one may describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "languid",
+       "met": false
+      },
+      {
+       "word": "listless",
+       "met": true
+      },
+      {
+       "word": "lethargic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow, relaxed ease, or weakness from tiredness or illness?",
+        "answer": "Languid"
+       },
+       {
+        "question": "Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy?",
+        "answer": "Listless"
+       },
+       {
+        "question": "Sluggish and slow to respond?",
+        "answer": "Lethargic"
+       }
+      ],
+      "rest": "More than one may describe the same person."
+     }
+    }
+   ],
    "number": 25,
    "previous": "6f18b1d8",
    "next": "0a02bfc8",
@@ -991,7 +1970,47 @@
     }
    ],
    "explanation": "To squander is to waste something recklessly or foolishly. Jim imagines Cleric spending his poetic powers in conversation until too little remains for writing. The language treats inspiration as a resource that can be used up through generosity in the moment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "money/k/waste+squander+fritter",
+     "gloss": "using resources badly, recklessly or bit by bit to little purpose",
+     "parting": "Waste, squander and fritter describe poor use of resources. Waste is the broad everyday word for using money, time or effort to little purpose. Squander emphasizes reckless or foolish loss of something valuable, even when the amount is not large. Fritter, usually with away, pictures wasting something in small amounts or on unimportant things. The same money can be wasted, squandered or frittered away; the choice emphasizes how its loss is viewed.",
+     "test": "The broad, everyday word for making poor use of resources? Waste. Is the emphasis on wasting something valuable recklessly or foolishly? Squander. Spending money or time bit by bit to little purpose? Fritter. More than one can describe the same loss.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "waste",
+       "met": false
+      },
+      {
+       "word": "squander",
+       "met": true
+      },
+      {
+       "word": "fritter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad, everyday word for making poor use of resources?",
+        "answer": "Waste"
+       },
+       {
+        "question": "Is the emphasis on wasting something valuable recklessly or foolishly?",
+        "answer": "Squander"
+       },
+       {
+        "question": "Spending money or time bit by bit to little purpose?",
+        "answer": "Fritter"
+       }
+      ],
+      "rest": "More than one can describe the same loss."
+     }
+    }
+   ],
    "number": 26,
    "previous": "3fb7343f",
    "next": "79da8414",
@@ -1028,7 +2047,47 @@
     }
    ],
    "explanation": "To begrudge something is to resent having to give or allow it. Jim treats his memory as limited space and resents the room his early companions occupy. Yet new intellectual excitement revives them instead of displacing them. The word catches a resistance that the rest of the passage quietly overturns.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/k/begrudge+grudging+resentful",
+     "gloss": "minding what others have or what one gives, given, done or felt unwillingly, and hurt or angry because you feel unfairly treated",
+     "parting": "Begrudge, grudging and resentful all involve unwillingness or ill feeling, and more than one can apply to the same situation. To begrudge is to mind someone else having something, or to be unwilling to give or spend it: begrudge her the prize, begrudge the expense. Grudging describes what is given, done or felt unwillingly, such as praise, obedience or respect. Resentful describes hurt or anger at feeling unfairly treated, even when nothing is being given or held back.",
+     "test": "Minding what someone else has, or what you must hand over? *Begrudge*. Praise, thanks or compliance given with bad grace? *Grudging*. Hurt or angry because you feel unfairly treated? *Resentful*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "begrudge",
+       "met": true
+      },
+      {
+       "word": "grudging",
+       "met": false
+      },
+      {
+       "word": "resentful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Minding what someone else has, or what you must hand over?",
+        "answer": "Begrudge"
+       },
+       {
+        "question": "Praise, thanks or compliance given with bad grace?",
+        "answer": "Grudging"
+       },
+       {
+        "question": "Hurt or angry because you feel unfairly treated?",
+        "answer": "Resentful"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 27,
    "previous": "0a02bfc8",
    "next": "c4cd1b96",
@@ -1065,7 +2124,47 @@
     }
    ],
    "explanation": "Fatalistic suggests accepting what will happen as inevitable. Jim applies it playfully to Lena’s surrender of her feelings to actors. Comparing each performance to a fresh religious conversion makes her repeated willingness to believe both funny and appealing. She experiences the story fully each time, though its course is already fixed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/pessimistic+fatalistic+defeatist",
+     "gloss": "thinking things will go badly, treating events as fixed beyond one’s control, and expecting or too readily accepting failure",
+     "parting": "Pessimistic, fatalistic and defeatist describe different attitudes toward an outcome. Being pessimistic means expecting things to go badly without necessarily giving up. Being fatalistic means treating the outcome as fixed beyond one’s control, an attitude that can sit alongside hope or dread. Being defeatist means expecting failure or being too ready to accept it. Calling someone defeatist usually conveys disapproval of that attitude. Someone can be pessimistic while still trying, or fatalistic without expecting things to fail; the same outlook can also fit all three words.",
+     "test": "Expecting an attempt to end in failure? *Pessimistic* or *defeatist*. Treating the outcome as fixed beyond your control? *Fatalistic*. Too readily accepting failure? *Defeatist*. The same outlook may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pessimistic",
+       "met": false
+      },
+      {
+       "word": "fatalistic",
+       "met": true
+      },
+      {
+       "word": "defeatist",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Expecting an attempt to end in failure?",
+        "answer": "Pessimistic or defeatist"
+       },
+       {
+        "question": "Treating the outcome as fixed beyond your control?",
+        "answer": "Fatalistic"
+       },
+       {
+        "question": "Too readily accepting failure?",
+        "answer": "Defeatist"
+       }
+      ],
+      "rest": "The same outlook may fit all three."
+     }
+    }
+   ],
    "number": 28,
    "previous": "79da8414",
    "next": "b3159719",
@@ -1102,7 +2201,47 @@
     }
    ],
    "explanation": "Satiety is the state of having had enough, corresponding to sated. A theatrical party lets Jim taste social excess without having to learn how to behave at one. The final concern about his hands punctures the glamour with a young spectator’s awkwardness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hunger-and-drink/k/sated+full+replete",
+     "gloss": "satisfied, having eaten enough or well filled",
+     "parting": "Sated, full and replete can all describe someone who has had enough to eat. Sated emphasizes that someone’s appetite has been satisfied, sometimes to the point where another bite would give no pleasure. Full is the ordinary word for having eaten enough or feeling filled. Replete is a more formal word for being well filled or satisfied after eating. All three words can describe the same person after a meal, and none tells you exactly how much they ate or whether they feel comfortable.",
+     "test": "Which words can describe a diner who has eaten their fill? *Sated*, *full* or *replete*. The everyday word for having eaten enough or feeling no room for more? *Full*. Well filled after eating, more formally? *Replete*. These choices change the emphasis or tone, not necessarily the degree of fullness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sated",
+       "met": true
+      },
+      {
+       "word": "full",
+       "met": false
+      },
+      {
+       "word": "replete",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can describe a diner who has eaten their fill?",
+        "answer": "Sated, full or replete"
+       },
+       {
+        "question": "The everyday word for having eaten enough or feeling no room for more?",
+        "answer": "Full"
+       },
+       {
+        "question": "Well filled after eating, more formally?",
+        "answer": "Replete"
+       }
+      ],
+      "rest": "These choices change the emphasis or tone, not necessarily the degree of fullness."
+     }
+    }
+   ],
    "number": 29,
    "previous": "c4cd1b96",
    "next": "e3801a8d",
@@ -1148,7 +2287,70 @@
     }
    ],
    "explanation": "Diction concerns the delivery and pronunciation of speech. The actress’s heavily stressed consonants seem to weigh down the character. Uncompromising describes an interpretation that makes no concessions to lightness or ease. The drawn-out name turns a lover’s appeal into a summons to judgment, yet the final short sentences credit the writing with surviving the performance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/elocution+diction+enunciation",
+     "gloss": "word choice or pronunciation, and how words are articulated",
+     "parting": "Diction and enunciation overlap when they refer to how words are spoken, though diction also covers word choice. Diction can mean either the way words are pronounced, as in a singer’s clear diction, or the choice of words themselves, as in formal diction. In speech, enunciation is about forming and sounding the words, especially how distinctly they are spoken. An actor can have clear diction or clear enunciation. When ornate diction means elaborate word choice, those words can still be spoken distinctly.",
+     "test": "Choice of words? *Diction*. How words are articulated? *Enunciation* or *diction*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "diction",
+       "met": true
+      },
+      {
+       "word": "enunciation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Choice of words?",
+        "answer": "Diction"
+       },
+       {
+        "question": "How words are articulated?",
+        "answer": "Enunciation or diction"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "will-and-stubbornness/r/intransigent+uncompromising",
+     "gloss": "a more formal word for refusing to make concessions and a plainer word for such firmness or for a stark style",
+     "parting": "Intransigent and uncompromising both mean refusing to make concessions, and either can describe the same stand in a dispute. Intransigent is more formal and often criticizes an unwillingness to accommodate another position. Uncompromising is plainer and reaches further: it can praise high standards, criticize stubborn opposition or describe a stark style. Neither word settles whether the speaker approves or disapproves.",
+     "test": "A more formal, often critical word for refusing to yield? *Intransigent*. A plainer word for a refusal to compromise, firmly held standards or a stark style? *Uncompromising*. Both can fit the same stand in a dispute, with context showing whether the firmness is admired.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "intransigent",
+       "met": false
+      },
+      {
+       "word": "uncompromising",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal, often critical word for refusing to yield?",
+        "answer": "Intransigent"
+       },
+       {
+        "question": "A plainer word for a refusal to compromise, firmly held standards or a stark style?",
+        "answer": "Uncompromising"
+       }
+      ],
+      "rest": "Both can fit the same stand in a dispute, with context showing whether the firmness is admired."
+     }
+    }
+   ],
    "number": 30,
    "previous": "b3159719",
    "next": "67b2e2b2",
@@ -1185,7 +2387,47 @@
     }
    ],
    "explanation": "Gravity is Prince’s solemn dignity of manner, and it produces exactly the opposite response from Jim and Lena. The military costume and drill borrow their dignity from Jim’s university training, then transfer it to a dog. The more gravely the animal performs, the harder the spectators laugh.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/k/gravity+weight+seriousness",
+     "gloss": "importance: solemn, carrying influence or stated plainly",
+     "parting": "Gravity, weight and seriousness can all describe how much something matters, though one sounds formal and solemn, another stresses influence and the third is the ordinary word. Gravity is a formal word for great seriousness or importance, and also for a dignified, earnest manner. Weight emphasizes importance or influence in a judgment: her opinion carries weight. Seriousness is the broader, everyday word: the gravity and seriousness of a charge may mean much the same.",
+     "test": "A formal word for how serious a matter is or how solemn someone’s manner is? *Gravity*. Importance or influence in a judgment? *Weight*. The everyday word for how much something matters or how earnestly someone takes it? *Seriousness*. Gravity and seriousness can describe the same quality.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gravity",
+       "met": true
+      },
+      {
+       "word": "weight",
+       "met": false
+      },
+      {
+       "word": "seriousness",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for how serious a matter is or how solemn someone’s manner is?",
+        "answer": "Gravity"
+       },
+       {
+        "question": "Importance or influence in a judgment?",
+        "answer": "Weight"
+       },
+       {
+        "question": "The everyday word for how much something matters or how earnestly someone takes it?",
+        "answer": "Seriousness"
+       }
+      ],
+      "rest": "Gravity and seriousness can describe the same quality."
+     }
+    }
+   ],
    "number": 31,
    "previous": "e3801a8d",
    "next": "dd935d03",
@@ -1222,7 +2464,47 @@
     }
    ],
    "explanation": "Proprieties are the rules and conventions of respectable behavior. Jim hears them in phrases that avoid the plain names of things, even when those names are harmless. Lena’s candid manner makes the borrowed delicacy unexpectedly funny. Calling a leg a limb sounds especially elaborate from someone whom he compares to unembarrassed Nature.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/propriety+decorum+etiquette",
+     "gloss": "what is proper: what is right, what fits and the rules of politeness",
+     "parting": "Propriety, decorum and etiquette all deal with fitting conduct, and they overlap. Propriety asks whether something is right or appropriate, in ethics as well as manners: the propriety of accepting a gift. Decorum emphasizes behavior suited to an occasion or setting, often with dignity or restraint: maintaining decorum at a ceremony. Etiquette covers customary forms of polite behavior, such as introductions or table manners. An act can breach both etiquette and decorum; these are different emphases, not separate rulebooks.",
+     "test": "Right or appropriate, in ethics as well as manners? *Propriety*. Dignified conduct that fits the occasion? *Decorum* or *propriety*. The customary code of polite behavior in a profession? *Etiquette*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propriety",
+       "met": true
+      },
+      {
+       "word": "decorum",
+       "met": false
+      },
+      {
+       "word": "etiquette",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Right or appropriate, in ethics as well as manners?",
+        "answer": "Propriety"
+       },
+       {
+        "question": "Dignified conduct that fits the occasion?",
+        "answer": "Decorum or propriety"
+       },
+       {
+        "question": "The customary code of polite behavior in a profession?",
+        "answer": "Etiquette"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 32,
    "previous": "67b2e2b2",
    "next": "ecbe37ac",
@@ -1259,7 +2541,47 @@
     }
    ],
    "explanation": "Persuade means bring someone to accept a belief or course of action. Jim makes himself both advocate and audience, trying to turn his departure into a benefit for Lena. The interruption about needing to be noble exposes the appeal of that explanation. His recollection lets us hear the self-interest underneath a reassuring argument.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/persuade+convince+induce",
+     "gloss": "winning someone’s agreement to act or believe something, making someone sure that something is true, and bringing about an action",
+     "parting": "Persuade, convince and induce all describe influencing what someone believes or does. Their meanings overlap, and the choice depends on what the speaker emphasizes. Persuade often draws attention to winning agreement through reasons or appeals. Convince often emphasizes making someone sure that a claim is true. Both “persuade someone to act” and “convince someone to act” are standard. Induce emphasizes bringing about an action, often through appeals or an incentive, without necessarily changing a belief.",
+     "test": "Making someone believe a claim? Convince or persuade. Getting someone to act by winning their agreement? Persuade, convince or induce. Which word puts the effect of an incentive first, as when a reward gets someone to act? Induce.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "persuade",
+       "met": true
+      },
+      {
+       "word": "convince",
+       "met": false
+      },
+      {
+       "word": "induce",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making someone believe a claim?",
+        "answer": "Convince or persuade"
+       },
+       {
+        "question": "Getting someone to act by winning their agreement?",
+        "answer": "Persuade, convince or induce"
+       },
+       {
+        "question": "Which word puts the effect of an incentive first, as when a reward gets someone to act?",
+        "answer": "Induce"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "dd935d03",
    "next": "69431ade",
@@ -1296,7 +2618,47 @@
     }
    ],
    "explanation": "Elated means lifted into a feeling of great happiness. Denying it separates Tiny’s satisfaction with her fortune from the excitement success might be expected to bring. The image of a worn-out faculty makes her lack of interest sound like exhaustion from use. Having enough money has not preserved her ability to enjoy it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/elated+exultant+triumphant",
+     "gloss": "very high spirits, intense rejoicing and victory or a sense of victory",
+     "parting": "Elated, exultant and triumphant can all describe the high spirits someone feels after a success, though each puts the focus in a different place. Elated means very happy and excited. Exultant describes intense rejoicing, often with a sense of having won. Elated and exultant can both describe a private feeling or an outward expression. Triumphant emphasizes victory or the sense of having succeeded, and it can also describe an actual victory or success rather than a feeling. A winner may feel elated, exultant and triumphant at the same time: the words highlight happiness, rejoicing or success rather than separate states of mind.",
+     "test": "Very happy and excited at good news? *Elated* or *exultant*. Which word puts intense rejoicing foremost, even before a contest begins? *Exultant*. Is the emphasis on victory or the sense of having succeeded? *Triumphant*. The same person may feel all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elated",
+       "met": true
+      },
+      {
+       "word": "exultant",
+       "met": false
+      },
+      {
+       "word": "triumphant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Very happy and excited at good news?",
+        "answer": "Elated or exultant"
+       },
+       {
+        "question": "Which word puts intense rejoicing foremost, even before a contest begins?",
+        "answer": "Exultant"
+       },
+       {
+        "question": "Is the emphasis on victory or the sense of having succeeded?",
+        "answer": "Triumphant"
+       }
+      ],
+      "rest": "The same person may feel all three."
+     }
+    }
+   ],
    "number": 34,
    "previous": "ecbe37ac",
    "next": "d5599eac",
@@ -1333,7 +2695,39 @@
     }
    ],
    "explanation": "Gilt means covered with a thin layer of gold or gold-colored paint. The conspicuous frame gives Ántonia’s pride in her baby a visible form. Jim contrasts that public display with the concealment he expects from another woman in her situation. The bright frame helps him recognize her familiar openness beneath the town’s account of her disgrace.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/gilt+gilded",
+     "gloss": "a thin gold layer or coated with one, and gold-coated or wealthy and privileged",
+     "parting": "Gilt and gilded both describe something covered with a thin layer of gold or a gold-colored finish: a gilt frame, a gilded frame. Gilt can also name the layer itself, as in worn gilt; gilded is the usual past tense and participle of gild. Both can suggest wealth or splendor figuratively. Gilded is especially familiar in gilded cage and the Gilded Age, where an impressive surface can conceal something less desirable.",
+     "test": "The gold layer itself? *Gilt*. Usual past form of gild? *Gilded*. Either word can describe a gold-covered object, though gilded is the usual choice in a gilded cage and the Gilded Age.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gilt",
+       "met": true
+      },
+      {
+       "word": "gilded",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The gold layer itself?",
+        "answer": "Gilt"
+       },
+       {
+        "question": "Usual past form of gild?",
+        "answer": "Gilded"
+       }
+      ],
+      "rest": "Either word can describe a gold-covered object, though gilded is the usual choice in a gilded cage and the Gilded Age."
+     }
+    }
+   ],
    "number": 35,
    "previous": "69431ade",
    "next": "933adf6b",
@@ -1370,7 +2764,47 @@
     }
    ],
    "explanation": "Menial describes work regarded as lowly and fit for a servant. In Jim’s satirical portrait, Larry treats the small task of putting up a car window as a threat to his dignity. Carrying the same aloof manner into a street where there are no windows to open makes his self-importance comic. The imagined request shows how Larry, as Jim sees him, ranks people and their work.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/menial+lowly+plebeian",
+     "gloss": "of work regarded as low in status, low in rank or importance, and of the common people or supposedly unrefined",
+     "parting": "Menial, lowly and plebeian can all concern low social standing, but they are not interchangeable in every use. Menial chiefly describes work regarded as low in status and often as routine or requiring little skill. Lowly is broader, describing low rank or importance, as in a lowly job. Plebeian contrasts ordinary people with an upper class and can also suggest that the speaker looks down on certain tastes as unrefined. A task can be both menial and lowly, whereas plebeian points to social class rather than the nature of the work.",
+     "test": "Is the work looked down on as fit for a servant? Menial. Low rank or importance? Lowly. Ordinary social origins or supposedly unrefined tastes? Plebeian. Menial work can also be described as lowly.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "menial",
+       "met": true
+      },
+      {
+       "word": "lowly",
+       "met": false
+      },
+      {
+       "word": "plebeian",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the work looked down on as fit for a servant?",
+        "answer": "Menial"
+       },
+       {
+        "question": "Low rank or importance?",
+        "answer": "Lowly"
+       },
+       {
+        "question": "Ordinary social origins or supposedly unrefined tastes?",
+        "answer": "Plebeian"
+       }
+      ],
+      "rest": "Menial work can also be described as lowly."
+     }
+    }
+   ],
    "number": 36,
    "previous": "d5599eac",
    "next": "c4e0bdf3",
@@ -1407,7 +2841,47 @@
     }
    ],
    "explanation": "Earnestly, the adverb of earnest, means sincerely and seriously, and Jim means his promise to come back with his whole heart. He makes it through a soft but intrusive darkness, one that pushes in where it is not wanted just as he is trying to fix her face in his memory. Ántonia’s reply allows for doubt without reproach. “Perhaps you will” admits that he may not, and Jim feels rather than sees her smile. Then she makes his absence bearable in advance: like her dead father, he is already part of her, so she will not be lonesome.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/earnest+wholehearted+heartfelt",
+     "gloss": "serious, unreserved and deeply felt",
+     "parting": "Earnest, wholehearted and heartfelt can all describe sincere feeling or commitment, though each highlights something different. Earnest emphasizes seriousness and conviction. Wholehearted points to having no reluctance and holding nothing back. Heartfelt stresses how deep the emotion runs. An apology can be all three: serious, unreserved and deeply felt. Describing a feeling this way does not mean approving of it; even dislike can be wholehearted.",
+     "test": "Serious and full of conviction? Earnest. Felt or done without reservation? Wholehearted. Deeply felt? Heartfelt. More than one may apply. Choose the word that brings out the quality you want to stress.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "earnest",
+       "met": true
+      },
+      {
+       "word": "wholehearted",
+       "met": false
+      },
+      {
+       "word": "heartfelt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and full of conviction?",
+        "answer": "Earnest"
+       },
+       {
+        "question": "Felt or done without reservation?",
+        "answer": "Wholehearted"
+       },
+       {
+        "question": "Deeply felt?",
+        "answer": "Heartfelt"
+       }
+      ],
+      "rest": "More than one may apply. Choose the word that brings out the quality you want to stress."
+     }
+    }
+   ],
    "number": 37,
    "previous": "933adf6b",
    "next": "74b366db",
@@ -1444,7 +2918,55 @@
     }
    ],
    "explanation": "Vigor gives Ántonia’s personality the strength and energy of a living body. Jim initially sees the changes age and work have made; then her familiar presence grows stronger than those differences. Battered acknowledges the cost without making it the whole account. The remembered voice completes his recognition of someone still fully herself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/vigor+force+might+brawn",
+     "gloss": "energy, exerted strength or influence, great power, and muscle",
+     "parting": "Vigor, force, might and brawn all name kinds of strength or energy. Vigor is energy and vitality in bodies, minds or activities: the vigor of youth, the vigor of a debate. Force can be strength put to use, as in the force of a blow. It can also be the power to influence someone or make them act, as in the force of an argument. Might is great strength or power, including military or political power; the phrase with all one’s might means with all one’s strength. Brawn is muscular strength, often contrasted with brains. The same physical effort can show all four: the words emphasize energy, exerted power, strength and muscle.",
+     "test": "Energy and vitality? *Vigor*. Strength being applied, or the power to influence someone or compel action? *Force*. Great physical power, such as the strength gathered in a whale’s tail? *Force* or *might*. Muscular strength? *Brawn*. “With all her might” means with all her strength.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vigor",
+       "met": true
+      },
+      {
+       "word": "force",
+       "met": false
+      },
+      {
+       "word": "might",
+       "met": false
+      },
+      {
+       "word": "brawn",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Energy and vitality?",
+        "answer": "Vigor"
+       },
+       {
+        "question": "Strength being applied, or the power to influence someone or compel action?",
+        "answer": "Force"
+       },
+       {
+        "question": "Great physical power, such as the strength gathered in a whale’s tail?",
+        "answer": "Force or might"
+       },
+       {
+        "question": "Muscular strength?",
+        "answer": "Brawn"
+       }
+      ],
+      "rest": "“With all her might” means with all her strength."
+     }
+    }
+   ],
    "number": 38,
    "previous": "c4e0bdf3",
    "next": "18a974a7",
@@ -1481,7 +3003,47 @@
     }
    ],
    "explanation": "Veritable insists that something deserves the name being given to it. The children are not literally an explosion, but their sudden collective rush seems to Jim to earn that description. The colors, movement and repeated ands crowd the sentence before it bursts into sunlight. His dizziness gives the image a bodily effect on its witness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/k/virtual+nominal",
+     "gloss": "so in effect or nearly so, in name but not in fact, and truly deserving the name",
+     "parting": "Virtual, nominal and veritable each compare a description with the facts. Virtual means having the effect or practical reality of something without its formal status: a virtual leader may exercise real leadership without the title. It can also mean almost complete, as in a virtual standstill. Nominal means in name only: a nominal head has the title while someone else holds the power. It can also describe a tiny sum. Veritable insists that a description fits, often when it is figurative, as in a veritable frenzy.",
+     "test": "In effect but not in name, or all but complete? Virtual. The title without the power? Nominal. Stressing how well a description fits, often as a figure of speech? Veritable.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "virtual",
+       "met": false
+      },
+      {
+       "word": "nominal",
+       "met": false
+      },
+      {
+       "word": "veritable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "In effect but not in name, or all but complete?",
+        "answer": "Virtual"
+       },
+       {
+        "question": "The title without the power?",
+        "answer": "Nominal"
+       },
+       {
+        "question": "Stressing how well a description fits, often as a figure of speech?",
+        "answer": "Veritable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 39,
    "previous": "74b366db",
    "next": "34b5c82d",
@@ -1518,7 +3080,39 @@
     }
    ],
    "explanation": "Iridescent describes colors that change as the light or angle changes. The drakes’ green feathers shift toward blue, and the comparison with a peacock gives that changing surface a familiar form. Their smart appearance reminds Ántonia of soldiers she saw as a child. A small farmyard detail becomes a vivid connection with the country she left.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/iridescent+opalescent+shimmering",
+     "gloss": "shifting colors and trembling light",
+     "parting": "Iridescent and shimmering can describe the same surface, though they draw attention to different effects. Iridescent suggests colors that seem to change with the angle of view or light, as on a duck’s neck or a film of oil. Shimmering suggests soft, wavering or trembling light. Something can shimmer without changing color, and something iridescent can also shimmer. Iridescent emphasizes shifting color; shimmering emphasizes the appearance of light in motion.",
+     "test": "Colors that seem to shift as the viewing angle or the light changes? *Iridescent*. Soft, wavering light? *Shimmering*. A surface can show both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "iridescent",
+       "met": true
+      },
+      {
+       "word": "shimmering",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Colors that seem to shift as the viewing angle or the light changes?",
+        "answer": "Iridescent"
+       },
+       {
+        "question": "Soft, wavering light?",
+        "answer": "Shimmering"
+       }
+      ],
+      "rest": "A surface can show both."
+     }
+    }
+   ],
    "number": 40,
    "previous": "18a974a7",
    "next": "532c6678",
@@ -1555,7 +3149,59 @@
     }
    ],
    "explanation": "Immemorial places something so far in the past that its beginning lies beyond memory. Jim sees that depth in Ántonia’s ordinary gesture toward an apple tree: planting, tending and harvesting connect her present life with generations before her. “Battered” describes the wear of life in this portrait; the passage moves from lost youthful beauty to enduring vitality. The rich-mine image makes her a source of life for her children. The ancient survives here through recognizable human activity, not through a dated monument.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "eras/k/antediluvian+ancient+prehistoric",
+     "gloss": "dating from before the biblical Flood or absurdly outdated, very old or from the distant past, from before written records or jokingly outdated, and older than memory",
+     "parting": "Ancient, prehistoric, immemorial and antediluvian can all point to great age or a remote past. Ancient is the broad word meaning very old or belonging to the distant past. Prehistoric places something before a society kept written records. Immemorial describes something whose beginnings lie beyond memory or record. Antediluvian literally means from before the biblical Flood, and it is also an exaggerated way to call something outdated. An ancient object may also be prehistoric; these are overlapping descriptions, not successive ages.",
+     "test": "Literally from before the biblical Flood? Antediluvian. Joking that an outdated machine belongs to the days before the Flood or before written records? Prehistoric or antediluvian. The broad word for something very old or from the distant past? Ancient. Before a society had written records? Prehistoric. Older than memory or record? Immemorial.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "antediluvian",
+       "met": false
+      },
+      {
+       "word": "ancient",
+       "met": false
+      },
+      {
+       "word": "prehistoric",
+       "met": false
+      },
+      {
+       "word": "immemorial",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Literally from before the biblical Flood?",
+        "answer": "Antediluvian"
+       },
+       {
+        "question": "Joking that an outdated machine belongs to the days before the Flood or before written records?",
+        "answer": "Prehistoric or antediluvian"
+       },
+       {
+        "question": "The broad word for something very old or from the distant past?",
+        "answer": "Ancient"
+       },
+       {
+        "question": "Before a society had written records?",
+        "answer": "Prehistoric"
+       },
+       {
+        "question": "Older than memory or record?",
+        "answer": "Immemorial"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 41,
    "previous": "34b5c82d",
    "next": "ce910bd6",
@@ -1592,7 +3238,47 @@
     }
    ],
    "explanation": "Acquisitive means eager to get money or possessions. Jim sets that impulse against Cuzak’s stronger pleasure in company, music and the movement of city life. The repeated day and night makes enjoyment sound immediate rather than saved up for later. His settled farming life therefore contains an appetite for experiences it cannot readily provide.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/covetous+lustful+greedy",
+     "gloss": "wanting what another has, wanting too much, and being eager to get money or possessions",
+     "parting": "Covetous, greedy and acquisitive all describe a strong desire to have things, though they focus on different sides of it. Covetous emphasizes an intense wish to possess something, especially what another person has. Greedy describes an excessive appetite for food, money or other desirable things. Acquisitive stresses eagerness to get money or possessions, often viewed as excessive. The words can overlap: a greedy collector may be acquisitive and cast covetous looks at a rival’s pieces. None of the three tells you how long the desire lasts or exactly how strongly the speaker disapproves.",
+     "test": "Is the desire fixed on having something that belongs to someone else? *Covetous*. Wanting an excessive amount? *Greedy*. Eager to get money or possessions? *Acquisitive*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "covetous",
+       "met": false
+      },
+      {
+       "word": "greedy",
+       "met": false
+      },
+      {
+       "word": "acquisitive",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the desire fixed on having something that belongs to someone else?",
+        "answer": "Covetous"
+       },
+       {
+        "question": "Wanting an excessive amount?",
+        "answer": "Greedy"
+       },
+       {
+        "question": "Eager to get money or possessions?",
+        "answer": "Acquisitive"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "532c6678",
    "next": "99a04095",
@@ -1629,7 +3315,55 @@
     }
    ],
    "explanation": "Unabashed means showing no embarrassment or shame. Ambrosch blushes as he says he does not know why Jim is so kind to the boys, and Jim’s teasing “Oh, yes you do!” suggests the boy can guess. He answers only with a smile of open pleasure and affection: the warmth no longer needs hiding. His unguarded response makes the farewell feel like the beginning of another shared summer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/brazen+shameless+barefaced",
+     "gloss": "bold where some shame might be expected, showing no shame, unembarrassed or making no attempt to hide something improper",
+     "parting": "Brazen, shameless, unabashed and barefaced all describe feeling or showing no shame or embarrassment. Brazen stresses obvious, shameless boldness. Shameless points to showing no shame where it might be expected, though it can also be teasing or affectionate, as in a shameless flirt. Barefaced highlights how openly and shamelessly something is done: a barefaced lie makes little attempt to disguise its falsehood. The same lie can be brazen, shameless and barefaced, shifting the focus from boldness to the lack of expected shame to undisguised conduct. Unabashed means unembarrassed or unapologetic and need not condemn: you can speak warmly of unabashed delight.",
+     "test": "Obviously bold and shameless? Brazen. Is the lack of expected shame itself the point? Shameless. Simply unembarrassed or unapologetic? Unabashed. Making no attempt to hide something shameful? Barefaced. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brazen",
+       "met": false
+      },
+      {
+       "word": "shameless",
+       "met": false
+      },
+      {
+       "word": "unabashed",
+       "met": true
+      },
+      {
+       "word": "barefaced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Obviously bold and shameless?",
+        "answer": "Brazen"
+       },
+       {
+        "question": "Is the lack of expected shame itself the point?",
+        "answer": "Shameless"
+       },
+       {
+        "question": "Simply unembarrassed or unapologetic?",
+        "answer": "Unabashed"
+       },
+       {
+        "question": "Making no attempt to hide something shameful?",
+        "answer": "Barefaced"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    }
+   ],
    "number": 43,
    "previous": "ce910bd6",
    "next": null,

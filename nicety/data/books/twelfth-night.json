@@ -74,6 +74,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -185,7 +186,55 @@
     }
    ],
    "explanation": "To abjure something is to give it up solemnly, as if by a vow. The captain reports that Olivia, whose father died a twelvemonth, or a year, ago and whose brother died soon after, has “abjur’d the company and sight of men” out of love for that brother. The word makes her withdrawal sound like a formal vow rather than a passing mood of grief.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/renounce+renege+abjure",
+     "gloss": "deliberately giving up a claim or way of life, going back on a promise, solemnly giving something up, or taking back a statement or saying you no longer hold a belief",
+     "parting": "Renounce, renege, abjure and recant can all describe a break with an earlier position or commitment. Renounce, abjure and recant describe giving something up or taking it back. Renounce means deliberately giving up a claim, title, belief or way of life, often through a formal declaration. Abjure adds solemnity to that kind of formal rejection, as in abjuring a faith or cause. Recant means formally or publicly taking back a statement or declaring that one no longer holds a belief; pressure may prompt it but is not required. To renege is to go back on a promise or a deal, most often followed by “on”: renege on the agreement.",
+     "test": "Giving up a habit without making a solemn declaration? *Renounce*. Going back on a promise or agreement? *Renege*. Solemnly rejecting a belief or cause? *Abjure* or *renounce*. Formally or publicly taking back a statement or declared belief? *Recant*. Abjure gives the rejection a more solemn tone.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "renounce",
+       "met": false
+      },
+      {
+       "word": "renege",
+       "met": false
+      },
+      {
+       "word": "abjure",
+       "met": true
+      },
+      {
+       "word": "recant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving up a habit without making a solemn declaration?",
+        "answer": "Renounce"
+       },
+       {
+        "question": "Going back on a promise or agreement?",
+        "answer": "Renege"
+       },
+       {
+        "question": "Solemnly rejecting a belief or cause?",
+        "answer": "Abjure or renounce"
+       },
+       {
+        "question": "Formally or publicly taking back a statement or declared belief?",
+        "answer": "Recant"
+       }
+      ],
+      "rest": "Abjure gives the rejection a more solemn tone."
+     }
+    }
+   ],
    "number": 3,
    "previous": "46f1ac8b",
    "next": "4580ad12",
@@ -256,6 +305,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -349,7 +399,55 @@
     }
    ],
    "explanation": "To accost someone is to approach and address them, commonly in an unwelcome or aggressive way today. Sir Toby uses it as an instruction to approach Maria boldly, but Sir Andrew takes it for her name. Toby’s four explanations—“front her, board her, woo her, assail her”—turn an introduction into an assault. To “front her” is to face her; boarding evokes one ship coming alongside another. Even after this explanation, Sir Andrew’s “undertake her” makes meeting a woman sound like a daunting task.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/approach+address+accost",
+     "gloss": "going up to someone or making first contact, speaking directly to them, coming up to speak boldly or abruptly, and stopping someone on their way",
+     "parting": "These verbs can describe different parts of one encounter, from coming near someone to speaking to them or stopping them on their way. To approach someone is to come up to them or make first contact, often to ask something; nothing need have been said yet. To address someone is to speak to them directly, whether or not you first go up to them. To accost someone is to come up and speak to them at once, boldly or abruptly, often when they are a stranger. Today accosting someone usually sounds unwelcome or aggressive, though older writing can use the word for someone warmly greeting a friend. To waylay is to stop someone on their way somewhere, usually unexpectedly and often so you can talk to them or ask for something.",
+     "test": "Coming up to someone, or making first contact? *Approach*. Speaking to someone directly? *Address*. Coming up and speaking boldly or abruptly, perhaps in an unwelcome way? *Accost*. Stopping someone bound elsewhere? *Waylay*. One encounter can fit all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "approach",
+       "met": false
+      },
+      {
+       "word": "address",
+       "met": false
+      },
+      {
+       "word": "accost",
+       "met": true
+      },
+      {
+       "word": "waylay",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Coming up to someone, or making first contact?",
+        "answer": "Approach"
+       },
+       {
+        "question": "Speaking to someone directly?",
+        "answer": "Address"
+       },
+       {
+        "question": "Coming up and speaking boldly or abruptly, perhaps in an unwelcome way?",
+        "answer": "Accost"
+       },
+       {
+        "question": "Stopping someone bound elsewhere?",
+        "answer": "Waylay"
+       }
+      ],
+      "rest": "One encounter can fit all four."
+     }
+    }
+   ],
    "number": 5,
    "previous": "4580ad12",
    "next": "3824b52f",
@@ -391,7 +489,39 @@
     }
    ],
    "explanation": "Orsino says that anyone who calls the boy a man will belie his years. To belie something is to give a false idea of it, and in Shakespeare’s day the verb could also mean to tell lies about someone, which is close to Orsino’s sense: calling Cesario a man misrepresents someone so young. His proof is a girl’s ruby-red lips and high voice, with the maiden goddess Diana as his measure of beauty. The audience, who know that Cesario is Viola, hear Orsino describing her more truly than he realizes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/c/belie+betray",
+     "gloss": "giving a false impression or showing a claim to be false, and often unintentionally revealing something",
+     "parting": "Belie and betray can both deal with how an appearance or piece of evidence relates to the truth, and they can point in opposite directions when describing a sign of a feeling. Belie means to give a false impression of something or show it to be false: a calm face belies the panic beneath; the figures belie the company’s claims. Betray, in this sense, means to reveal or indicate something, often unintentionally: a trembling hand betrays the panic. When both describe an outward sign of a feeling, belie suggests that the sign misrepresents the feeling, while betray suggests that it reveals it.",
+     "test": "Giving a false impression or contradicting a claim? *Belie*. Revealing something, often unintentionally? *Betray*. An expression that belies anxiety conceals it; one that betrays anxiety reveals it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "belie",
+       "met": true
+      },
+      {
+       "word": "betray",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving a false impression or contradicting a claim?",
+        "answer": "Belie"
+       },
+       {
+        "question": "Revealing something, often unintentionally?",
+        "answer": "Betray"
+       }
+      ],
+      "rest": "An expression that belies anxiety conceals it; one that betrays anxiety reveals it."
+     }
+    }
+   ],
    "number": 6,
    "previous": "b645a1b3",
    "next": "111e4539",
@@ -452,6 +582,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -486,6 +617,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -575,7 +707,39 @@
     }
    ],
    "explanation": "An infirmity is a weakness, especially of age or health. Feste, calling Olivia “madonna,” his teasing form of my lady, has just proved her a fool for mourning a brother whose soul is in heaven. When she asks whether the jester is improving, Malvolio sneers that he will go on improving until he dies, since the infirmity that decays the wise only makes a better fool. Feste promptly wishes him a speedy infirmity, to increase his own folly.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/r/debility+weakness",
+     "gloss": "the everyday word for lack of strength, or a more formal word for weakness of body or mind",
+     "parting": "Weakness and infirmity both name a lack of strength, though weakness is the everyday word and covers far more ground. Weakness applies to a body, a structure or an argument, and can also mean a fault or a fondness: a weakness for sweets. Infirmity is more formal and commonly names bodily frailty or an ailment, especially with age, though it can also name a failing of character. The same physical limitation can be called either one, and an infirmity does not have to last for any set time.",
+     "test": "The general word for lack of strength or a fault? Weakness. A more formal word, commonly for bodily frailty or an ailment, especially in connection with aging? Infirmity. Either can describe a physical limitation or a failing of character.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weakness",
+       "met": false
+      },
+      {
+       "word": "infirmity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for lack of strength or a fault?",
+        "answer": "Weakness"
+       },
+       {
+        "question": "A more formal word, commonly for bodily frailty or an ailment, especially in connection with aging?",
+        "answer": "Infirmity"
+       }
+      ],
+      "rest": "Either can describe a physical limitation or a failing of character."
+     }
+    }
+   ],
    "number": 8,
    "previous": "111e4539",
    "next": "b71dda09",
@@ -640,7 +804,70 @@
     }
    ],
    "explanation": "To rail is to attack or complain in harsh or angry words. Olivia says Malvolio’s self-love gives him a distempered, sick appetite for jokes: what a generous mind takes as bird-bolts, blunt arrows, he treats as cannon fire. Her contrast also depends on who speaks. An “allowed fool,” a jester licensed to mock, can rail without being accused of slander. A man trusted for discreet judgment can reprove someone for a fault, expressing disapproval without being accused of railing. The same criticism can sound like hostile noise or measured correction.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "complaint/k/inveigh+rail+fulminate",
+     "gloss": "bitter complaint or vehement denunciation",
+     "parting": "Rail and fulminate both express angry criticism or protest. Rail emphasizes bitter or abusive complaint: rail at a person’s faults, rail against an injustice. Fulminate suggests vehement denunciation, as if the speaker were thundering against something. A writer can rail or fulminate in print too.",
+     "test": "Bitter or abusive complaint? *Rail*. Denouncing an injustice bitterly and vehemently? *Fulminate* or *rail*. Either can describe the same protest, in speech or writing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rail",
+       "met": true
+      },
+      {
+       "word": "fulminate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Bitter or abusive complaint?",
+        "answer": "Rail"
+       },
+       {
+        "question": "Denouncing an injustice bitterly and vehemently?",
+        "answer": "Fulminate or rail"
+       }
+      ],
+      "rest": "Either can describe the same protest, in speech or writing."
+     }
+    },
+    {
+     "id": "blame/k/reproach+reprove",
+     "gloss": "expressing disappointment or blame, or expressing disapproval, often to correct a fault",
+     "parting": "Reproach and reprove both express disapproval of someone’s conduct. Reproach often emphasizes the hurt, disappointment or blame felt by the speaker, and people can reproach themselves. Reprove is somewhat more formal and often emphasizes correcting a fault. A look can convey either reproach or reproof.",
+     "test": "Emphasizing hurt, disappointment or blame? *Reproach*. Emphasizing disapproval meant to correct a fault? *Reprove*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reproach",
+       "met": false
+      },
+      {
+       "word": "reprove",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing hurt, disappointment or blame?",
+        "answer": "Reproach"
+       },
+       {
+        "question": "Emphasizing disapproval meant to correct a fault?",
+        "answer": "Reprove"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "8f0bec08",
    "next": "3522bef1",
@@ -695,7 +922,39 @@
     }
    ],
    "explanation": "Reverberate hills are hills that throw a sound back so it rolls and lingers; we would now say reverberating hills. Viola’s imagined lover would write loyal cantons, songs, of contemned, or scorned, love, and shout Olivia’s name until the hills answered. Hallow means halloo, to shout; the “babbling gossip of the air” is Echo. The landscape would carry the lover’s appeal wherever Olivia turned.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sound/k/reverberate+echo",
+     "gloss": "sound that lingers as it bounces back, or sound heard again, often after a gap",
+     "parting": "Reverberate and echo both describe sound bouncing back, and a shot can echo or reverberate through a valley. Reverberate emphasizes sound rolling on or resounding through a space. Echo emphasizes sound heard again, often as a distinct repeat after a gap. This is a matter of emphasis rather than a strict rule: repeated echoes can blend into an ongoing reverberation. An event can also reverberate when its effects keep spreading.",
+     "test": "Which word emphasizes sound rolling on and filling a space? *Reverberate*. Which word emphasizes hearing the original sound again as a distinct repeat? *Echo*. A shout in a hall can do either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reverberate",
+       "met": true
+      },
+      {
+       "word": "echo",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes sound rolling on and filling a space?",
+        "answer": "Reverberate"
+       },
+       {
+        "question": "Which word emphasizes hearing the original sound again as a distinct repeat?",
+        "answer": "Echo"
+       }
+      ],
+      "rest": "A shout in a hall can do either."
+     }
+    }
+   ],
    "number": 10,
    "previous": "b71dda09",
    "next": "57f15c12",
@@ -737,7 +996,47 @@
     }
    ],
    "explanation": "To extort something is to get it out of someone by threats, force or other unfair pressure. The word usually concerns money, as in the crime of extortion, but a confession, a promise or a secret can be extorted too, and a secret is what Sebastian has in mind. Antonio is too modest to force the story out of him, and that restraint is exactly why good manners now charge, or oblige, Sebastian to tell it freely.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "menace/k/extort+extract+wring",
+     "gloss": "getting something out of someone: by threat, by effort or by pressure",
+     "parting": "Extort, extract and wring all describe getting something out of a person, often someone who would rather keep it; the choice depends on the method and whether it is wrong. To extort is to take something by threats, force or relentless pressure, and the word carries an accusation; what is taken is often money, though a confession or consent can be extorted too. Extract is the neutral word for getting a promise, a fact or a concession out of someone with effort, and by itself it leaves open whether the means are fair. To wring something from someone is to get it with difficulty, as if squeezing it out. The word makes the strain felt, as in wring a confession or wring concessions from management.",
+     "test": "Coercion or threats? *Extort*. A neutral word for getting something out of someone with effort? *Extract*. Stressing how hard someone was pressed to give something up? *Wring*. A single confession can be described by all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extort",
+       "met": true
+      },
+      {
+       "word": "extract",
+       "met": false
+      },
+      {
+       "word": "wring",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Coercion or threats?",
+        "answer": "Extort"
+       },
+       {
+        "question": "A neutral word for getting something out of someone with effort?",
+        "answer": "Extract"
+       },
+       {
+        "question": "Stressing how hard someone was pressed to give something up?",
+        "answer": "Wring"
+       }
+      ],
+      "rest": "A single confession can be described by all three."
+     }
+    }
+   ],
    "number": 11,
    "previous": "3522bef1",
    "next": "22997658",
@@ -792,7 +1091,39 @@
     }
    ],
    "explanation": "Doting comes from the verb dote: to dote on someone is to be extremely fond of them, often indulgently. Asking how this will fadge, or turn out, Viola sets out the tangle: Orsino loves Olivia, Viola loves Orsino, and Olivia, taking Viola for a young man, “seems to dote” on her. Seems marks the word as Viola’s reading of Olivia, and Olivia’s mistake about who Viola is makes that affection part of the comedy. Viola calls herself “fond,” which could mean foolish in Shakespeare’s English; she is caught in the confusion too, and her closing image turns the three desires into a knot that only time can untie.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/doting+loving",
+     "gloss": "extreme, often indulgent fondness, and love or care more broadly",
+     "parting": "Doting and loving both describe affection. Loving is the broader word for feeling or showing love or great care. Doting describes extreme fondness, often with indulgence or a tendency to overlook faults. A doting partner may be described warmly or with concern. In older writing, doting can carry a sharper accusation of foolish attachment.",
+     "test": "Which word brings out extreme fondness and can suggest indulgence or a tendency to overlook faults? *Doting*. Which is the broader word for feeling or showing love or great care? *Loving*. A grandparent can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "doting",
+       "met": true
+      },
+      {
+       "word": "loving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word brings out extreme fondness and can suggest indulgence or a tendency to overlook faults?",
+        "answer": "Doting"
+       },
+       {
+        "question": "Which is the broader word for feeling or showing love or great care?",
+        "answer": "Loving"
+       }
+      ],
+      "rest": "A grandparent can be both."
+     }
+    }
+   ],
    "number": 12,
    "previous": "57f15c12",
    "next": "2b535f10",
@@ -843,7 +1174,51 @@
     }
    ],
    "explanation": "Mirth is amusement or high spirits, often shown in laughter, and the song pairs mirth and laughter directly: “Present mirth hath present laughter.” Its argument is for pleasure now: the future is still, meaning always, unsure, and “in delay there lies no plenty.” Feste addresses the beloved as “sweet and twenty,” a playful endearment, while youth is a stuff, a fabric, that “will not endure”: waiting wastes what cannot last. Mirth is a little literary today, familiar in a burst of mirth or eyes full of mirth. Its audible, shared gaiety suits a song for a late-night party.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/joy+delight+glee",
+     "gloss": "great happiness, keen enjoyment, excited pleasure and amusement",
+     "parting": "Joy, delight, glee and mirth name pleasurable feelings. Joy and delight are close: either word can express great happiness or pleasure, whether quiet or exuberant. Joy often suggests deeper happiness, while delight often suggests keen pleasure at something welcome. Glee puts the focus on excited pleasure, often with a mischievous or triumphant edge. Mirth is a more literary word for amusement, especially as it shows in laughter or a smile. A mischievous smile can show both glee and mirth; a happy reunion can bring both joy and delight.",
+     "test": "Happiness or great pleasure? *Joy* or *delight*. Excited pleasure, perhaps mischievous or triumphant? *Glee*. Amusement, especially with laughter or a smile, in literary wording? *Mirth*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "delight",
+       "met": false
+      },
+      {
+       "word": "glee",
+       "met": false
+      },
+      {
+       "word": "mirth",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or great pleasure?",
+        "answer": "Joy or delight"
+       },
+       {
+        "question": "Excited pleasure, perhaps mischievous or triumphant?",
+        "answer": "Glee"
+       },
+       {
+        "question": "Amusement, especially with laughter or a smile, in literary wording?",
+        "answer": "Mirth"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "22997658",
    "next": "65fc04ec",
@@ -897,7 +1272,39 @@
     }
    ],
    "explanation": "Mellifluous describes a voice or style that flows sweetly and smoothly. Its Latin image is flowing with honey, a grand compliment that suits Sir Andrew’s taste for fine words. Sir Toby answers with “contagious breath”: singing that catches the ear, but also breath that could carry infection. Sir Andrew repeats it without catching the joke. Toby then mixes hearing and smelling, calling the song “dulcet,” sweet, in its contagion. Mellifluous still praises voices and prose, sometimes admiring sound more than sense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/mellifluous+dulcet+honeyed",
+     "gloss": "sweet-flowing in sound, or soothing, often meant to please or flatter",
+     "parting": "Mellifluous and honeyed both describe sweetness in a voice or in words, one stressing smooth flow and the other a soothing manner. Mellifluous describes a smooth, sweet-flowing sound in a voice or a style of language. Honeyed describes a tone or words that are sweet and soothing, often meant to please or flatter. The same voice may be both: mellifluous praises how it sounds, while honeyed draws attention to its pleasing or flattering manner and can suggest that the sweetness is not quite sincere.",
+     "test": "Smooth and sweet-flowing to the ear? Mellifluous. Which word emphasizes the soothing or flattering manner of someone’s words? Honeyed. Both can describe the same voice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mellifluous",
+       "met": true
+      },
+      {
+       "word": "honeyed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Smooth and sweet-flowing to the ear?",
+        "answer": "Mellifluous"
+       },
+       {
+        "question": "Which word emphasizes the soothing or flattering manner of someone’s words?",
+        "answer": "Honeyed"
+       }
+      ],
+      "rest": "Both can describe the same voice."
+     }
+    }
+   ],
    "number": 14,
    "previous": "2b535f10",
    "next": "b3ed2d24",
@@ -952,7 +1359,39 @@
     }
    ],
    "explanation": "“Without any mitigation” of voice means without making the noise less severe by lowering their voices. Mitigate commonly takes something unwelcome as its object: mitigate harm or mitigate a risk. Malvolio treats the singing as an offense against the household, comparing it to tavern noise. “Remorse of voice” uses remorse in an older sense of pity or restraint, as if the singers ought to spare their listeners.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/c/militate+mitigate",
+     "gloss": "count against, or soften",
+     "parting": "Militate and mitigate look and sound alike, but they have completely different meanings. Militate against means to weigh or work against something: the evidence militates against the theory. Mitigate means to make something less severe, painful or serious: mitigate the damage, mitigating circumstances. When you mean that one thing counts against another, use militate against. The thing made less severe is normally the object of mitigate, as in “mitigate the damage.”",
+     "test": "Used with “against” to say that something weighs against an outcome? *Militate*. Making something less severe? *Mitigate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "militate",
+       "met": false
+      },
+      {
+       "word": "mitigate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Used with “against” to say that something weighs against an outcome?",
+        "answer": "Militate"
+       },
+       {
+        "question": "Making something less severe?",
+        "answer": "Mitigate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 15,
    "previous": "65fc04ec",
    "next": "a9f687ab",
@@ -1012,7 +1451,86 @@
     }
    ],
    "explanation": "A gait is a manner of walking or running, the rhythm and posture that make it a person’s own. Maria’s list of what her letters will describe moves from beard to leg to gait to face, and gait belongs in it because a walk can be as recognizable as a face. “Most feelingly personated” means vividly portrayed, so that Malvolio will find himself in every line. The epistles, or letters, will be obscure in the sense of unclear, open to more than one reading, which is what will let him read himself into them. A hand, in the second half of her plan, is a person’s handwriting. Like a gait, a hand can give its owner away, but Maria’s is so like Olivia’s that on a forgotten matter, a note neither remembers writing, they can hardly tell their letters apart.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/gait+stride+walk",
+     "gloss": "the way someone moves on foot, a long step or way of stepping, and the everyday word for a way of stepping or an outing on foot",
+     "parting": "Gait, stride and walk can all describe how someone moves on foot, though stride and walk have wider uses too. Gait is a characteristic way of walking, including its rhythm and posture. Stride can mean one long step, the length of a step or the manner of taking steps. Walk is the everyday noun for a manner of walking, and it can also mean an outing on foot. An easy gait, an easy stride and an easy walk can therefore describe the same movement: gait points to the overall pattern, stride draws attention to the steps and walk is the broad, familiar word.",
+     "test": "The overall pattern of walking? Gait or walk. A long step, step length or manner of stepping? Stride. A way of walking in everyday words, or an outing on foot? Walk. Several words may fit the same movement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gait",
+       "met": true
+      },
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "walk",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The overall pattern of walking?",
+        "answer": "Gait or walk"
+       },
+       {
+        "question": "A long step, step length or manner of stepping?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A way of walking in everyday words, or an outing on foot?",
+        "answer": "Walk"
+       }
+      ],
+      "rest": "Several words may fit the same movement."
+     }
+    },
+    {
+     "id": "books-and-scholarship/k/hand+handwriting+script",
+     "gloss": "the distinctive shape of one person’s writing, writing by hand or the way it looks, and the form of letters or a writing system",
+     "parting": "Hand, handwriting and script can all describe writing done by hand, though each highlights something different: a writer’s individual style, the writing itself or the form of the letters. A hand is one person’s distinctive way of forming letters. The word often comes up in discussions of letters, wills and archives, in phrases like “the note is in his hand” or “she writes a fine hand.” Handwriting is the everyday word for writing done by hand and the way it looks: her handwriting is hard to read. Script draws attention to the form of the letters, whether in one person’s neat script or in the joined letters a school teaches. Script can also name a writing system shared by many people, in print as well as in handwriting, as in Arabic script.",
+     "test": "Which word for a writer’s individual style fits “she writes a fine …”? *Hand*. The everyday word for writing by hand and how it looks? *Handwriting*. The form of the letters, or a whole writing system such as Arabic? *Script*. The same neat writing can be called a neat hand, neat handwriting or neat script.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hand",
+       "met": true
+      },
+      {
+       "word": "handwriting",
+       "met": false
+      },
+      {
+       "word": "script",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word for a writer’s individual style fits “she writes a fine …”?",
+        "answer": "Hand"
+       },
+       {
+        "question": "The everyday word for writing by hand and how it looks?",
+        "answer": "Handwriting"
+       },
+       {
+        "question": "The form of the letters, or a whole writing system such as Arabic?",
+        "answer": "Script"
+       }
+      ],
+      "rest": "The same neat writing can be called a neat hand, neat handwriting or neat script."
+     }
+    }
+   ],
    "number": 16,
    "previous": "b3ed2d24",
    "next": "3f2ecfe8",
@@ -1088,6 +1606,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1134,6 +1653,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1253,7 +1773,47 @@
     }
    ],
    "explanation": "Overweening pride or ambition has grown far beyond reason, and the word is almost always a criticism. Sir Toby passes that verdict on a steward who has talked himself, on the slightest evidence, into believing that the countess he serves could love him. The evidence is a hint from Maria that her lady “did affect” him, that is, cared for him; a remark that Olivia would choose a man of his complexion, a word that then meant temperament as well as looks; and the “more exalted respect,” the special regard, with which she treats him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/overweening+overbearing",
+     "gloss": "excessive self-regard, dominating manner and taking liberties",
+     "parting": "Overweening, overbearing and presumptuous can all criticize the same person, though they emphasize different faults. Overweening describes excessive pride or confidence. Overbearing points to a domineering manner, as when you try to impose your will on others. Someone who is presumptuous takes liberties or claims a right that others think they have no grounds for. Excessive confidence may lead to either kind of behavior, but a presumptuous request need not come from a generally proud or domineering person.",
+     "test": "Excessive self-regard? Overweening. Dominating others? Overbearing. Taking an unwarranted liberty? Presumptuous. More than one may fit the same conduct.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "overweening",
+       "met": true
+      },
+      {
+       "word": "overbearing",
+       "met": false
+      },
+      {
+       "word": "presumptuous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excessive self-regard?",
+        "answer": "Overweening"
+       },
+       {
+        "question": "Dominating others?",
+        "answer": "Overbearing"
+       },
+       {
+        "question": "Taking an unwarranted liberty?",
+        "answer": "Presumptuous"
+       }
+      ],
+      "rest": "More than one may fit the same conduct."
+     }
+    }
+   ],
    "number": 19,
    "previous": "952d2c70",
    "next": "c28ba702",
@@ -1299,7 +1859,47 @@
     }
    ],
    "explanation": "Austere means severe or stern in this description of a look. Malvolio imagines replacing his familiar smile with an expression of authority as he offers Sir Toby his hand. “Quenching” treats the smile like a light he puts out; “regard” means a look. His fantasy of dignified control meets Toby’s less dignified response: a “blow o’ the lips” is a punch in the mouth. The contrast makes Malvolio’s imagined mastery comic.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/sober+austere+stern",
+     "gloss": "serious and restrained, severe or starkly plain, and strict",
+     "parting": "Sober, austere and stern can describe someone who looks or sounds serious, and more than one can fit the same person. Sober centers on seriousness and restraint. Austere can suggest severity or extreme plainness in someone’s manner, in a style or in how they live. It can also describe a bare room. Stern stresses strictness and firmness, especially when someone exercises authority or discipline. Someone can be stern about what they demand of themselves as well as of others.",
+     "test": "Serious and restrained? *Sober*. Plain to the point of bareness? *Austere*. Strict or severe in manner? *Austere* or *stern*. Several may fit one person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sober",
+       "met": false
+      },
+      {
+       "word": "austere",
+       "met": true
+      },
+      {
+       "word": "stern",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and restrained?",
+        "answer": "Sober"
+       },
+       {
+        "question": "Plain to the point of bareness?",
+        "answer": "Austere"
+       },
+       {
+        "question": "Strict or severe in manner?",
+        "answer": "Austere or stern"
+       }
+      ],
+      "rest": "Several may fit one person."
+     }
+    }
+   ],
    "number": 20,
    "previous": "59a38bff",
    "next": "75643863",
@@ -1358,7 +1958,55 @@
     }
    ],
    "explanation": "Surly means bad-tempered and unfriendly, often in a way that seems rude or unhelpful. The forged letter tells Malvolio to prepare for greatness by shedding his humble manner like a snake’s slough, or old skin. Being “opposite,” contrary, with a kinsman and surly with servants becomes proof of his new importance. To “inure” himself is to grow accustomed to this future, as though greatness were a hardship requiring training. The letter flatters his ambition while prescribing conduct that will make him harder to bear.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/sullen+sulky+morose",
+     "gloss": "resentful withdrawal, withdrawal in annoyance, gloomy ill humor and bad-tempered unfriendliness",
+     "parting": "Sullen, sulky, morose and surly all describe bad temper, and they overlap. Sullen and sulky both suggest resentful withdrawal and can describe the same response, though sulky can sound childish. Morose emphasizes gloomy ill humor and an unsociable manner. Surly emphasizes unfriendliness in how someone deals with others.",
+     "test": "Resentful and withdrawn? Sullen or sulky. Which word for resentful withdrawal can itself sound childish? Sulky. Gloomy and ill-humored? Morose. Bad-tempered and unfriendly in manner? Surly. Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sullen",
+       "met": false
+      },
+      {
+       "word": "sulky",
+       "met": false
+      },
+      {
+       "word": "morose",
+       "met": false
+      },
+      {
+       "word": "surly",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Resentful and withdrawn?",
+        "answer": "Sullen or sulky"
+       },
+       {
+        "question": "Which word for resentful withdrawal can itself sound childish?",
+        "answer": "Sulky"
+       },
+       {
+        "question": "Gloomy and ill-humored?",
+        "answer": "Morose"
+       },
+       {
+        "question": "Bad-tempered and unfriendly in manner?",
+        "answer": "Surly"
+       }
+      ],
+      "rest": "Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response."
+     }
+    }
+   ],
    "number": 21,
    "previous": "c28ba702",
    "next": "a68a157a",
@@ -1480,7 +2128,39 @@
     }
    ],
    "explanation": "To upbraid someone is to scold or reproach them. Olivia turns the striking clock into a scold for wasting time on someone who does not return her love. She recovers her dignity with “I will not have you”—will not take you as a husband—then imagines the fine man a future wife will “reap” when his wit and youth mature. Viola answers with a brisk “westward ho!” ready to be gone. The exchange lets Olivia dismiss the youth while still praising him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/r/upbraid+tell-off",
+     "gloss": "a formal word for scolding someone severely, and an informal expression for scolding someone",
+     "parting": "Upbraid and tell off both describe scolding someone for a fault. Upbraid is a formal or literary word for severe reproach. Tell off is informal and can describe the same forceful scolding: upbraiding someone for neglect or telling them off for it. The main difference is how the account is worded, not whether the scolding was spoken or written.",
+     "test": "Which formal or literary word describes scolding someone severely? Upbraid. Which informal expression describes scolding someone? Tell off. Both can describe the same severe scolding.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "upbraid",
+       "met": true
+      },
+      {
+       "word": "tell off",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which formal or literary word describes scolding someone severely?",
+        "answer": "Upbraid"
+       },
+       {
+        "question": "Which informal expression describes scolding someone?",
+        "answer": "Tell off"
+       }
+      ],
+      "rest": "Both can describe the same severe scolding."
+     }
+    }
+   ],
    "number": 23,
    "previous": "a68a157a",
    "next": "0bf0bbe0",
@@ -1531,7 +2211,47 @@
     }
    ],
    "explanation": "Scorn is contempt for someone or something regarded as unworthy of respect. It can be expressed in words or manner: a curl of the lip, a cold look. Olivia reads it on the lip of the youth she loves and finds it beautiful. Love has changed how she takes the look, not what she takes it to be. Her own feeling is just as exposed: love trying to hide shows itself as quickly as guilt, and its night becomes noon.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/disdain+scorn+contempt",
+     "gloss": "the feeling that something is beneath notice, a low opinion often shown through mockery or flat rejection, and disrespect for what seems unworthy",
+     "parting": "Disdain, scorn and contempt are ways of looking down on someone or something, and an offer can meet any of the three. The choice depends on what the speaker wants to emphasize about that judgment. Contempt is the broad word for regarding something as worthless or despicable, and it can stay a private feeling. Disdain looks down from a height, treating someone or something as beneath notice: a disdainful glance, disdain for small talk. Scorn often brings that low opinion out into the open, in mockery or flat rejection: pour scorn on a plan, scorn an offer.",
+     "test": "Looking down on something as beneath you? *Disdain*. Does mockery or indignant rejection bring a low opinion into the open? *Scorn*. The broad word for feeling that something is unworthy of respect? *Contempt*. An offer can meet any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disdain",
+       "met": false
+      },
+      {
+       "word": "scorn",
+       "met": true
+      },
+      {
+       "word": "contempt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking down on something as beneath you?",
+        "answer": "Disdain"
+       },
+       {
+        "question": "Does mockery or indignant rejection bring a low opinion into the open?",
+        "answer": "Scorn"
+       },
+       {
+        "question": "The broad word for feeling that something is unworthy of respect?",
+        "answer": "Contempt"
+       }
+      ],
+      "rest": "An offer can meet any of the three."
+     }
+    }
+   ],
    "number": 24,
    "previous": "9945685a",
    "next": "3b989281",
@@ -1573,7 +2293,39 @@
     }
    ],
    "explanation": "Laudable means deserving praise. Fabian proposes a brave deed or clever plan as a way for Sir Andrew to recover Olivia’s good opinion. He makes Andrew’s failure absurdly geographical: he has sailed into the cold north of her regard and will hang there like an icicle on a Dutchman’s beard. A “laudable attempt” would redeem him, but the grand language is serving the tricksters’ purpose of keeping a foolish suitor in pursuit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "praise/c/laudable+laudatory",
+     "gloss": "deserving praise, or giving it",
+     "parting": "Laudable and laudatory share a root and a formal air, and stand on opposite sides of praise: one deserves it, the other gives it. Laudable means deserving praise, and goes with deeds, aims and efforts: a laudable aim. Laudatory means expressing praise, and goes with the words said about them: a laudatory review, laudatory remarks. A laudable act may earn a laudatory speech. Calling an aim laudatory by mistake makes it sound as though the aim gives praise, when the writer means it deserves praise.",
+     "test": "Could you say *praiseworthy*? *Laudable*. Could you say *full of praise*? *Laudatory*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laudable",
+       "met": true
+      },
+      {
+       "word": "laudatory",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Could you say *praiseworthy*?",
+        "answer": "Laudable"
+       },
+       {
+        "question": "Could you say *full of praise*?",
+        "answer": "Laudatory"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "0bf0bbe0",
    "next": "64a35bb0",
@@ -1746,6 +2498,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1806,7 +2559,43 @@
     }
    ],
    "explanation": "Headstrong describes determination that resists guidance. Olivia speaks of her love as a fault: something in her reproves it, or rebukes it, but the fault is so headstrong and potent, or powerful, that it only mocks the reproof. The image makes her inner conflict a small struggle between an adviser and someone who refuses to listen.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/willful+headstrong+perverse",
+     "gloss": "insisting on your own way, resisting guidance or being contrary",
+     "parting": "All three words can describe the same stubborn refusal, but each emphasizes something different. The speaker’s judgment matters to the choice. Willful and headstrong both describe people determined to have their own way, often disregarding advice: willful emphasizes following one’s own wishes, while headstrong highlights resistance to guidance. Perverse emphasizes going against what seems reasonable or expected, sometimes simply to be contrary. Said of an act, willful can instead mean deliberate, especially in willful damage or willful neglect.",
+     "test": "Stubbornly determined to have your own way? Willful or headstrong. Going against what seems reasonable or expected? Perverse. When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "willful",
+       "met": false
+      },
+      {
+       "word": "headstrong",
+       "met": true
+      },
+      {
+       "word": "perverse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stubbornly determined to have your own way?",
+        "answer": "Willful or headstrong"
+       },
+       {
+        "question": "Going against what seems reasonable or expected?",
+        "answer": "Perverse"
+       }
+      ],
+      "rest": "When describing an act, as in willful damage or willful neglect, willful can instead mean deliberate."
+     }
+    }
+   ],
    "number": 29,
    "previous": "96ac34d7",
    "next": "ec6968c0",
@@ -1861,7 +2650,51 @@
     }
    ],
    "explanation": "Implacable means impossible to calm or satisfy, and it is the strongest word in Sir Toby’s portrait: the knight’s incensement, or rage, cannot be soothed by anything. Satisfaction has its old dueling sense, the amends a gentleman demanded for an insult, usually by fighting, and Toby says that nothing less than “pangs of death and sepulchre,” death and burial, will do. The comedy lies in the distance between these grand words and the knight they describe. He was dubbed, or knighted, with an unhatched sword, one never used in battle, and on carpet consideration, for reasons of the court rather than the battlefield, yet Toby claims he has divorced three souls from their bodies, killing three men. His final “Hob, nob” promises to give or take blows either way.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/implacable+relentless+inexorable",
+     "gloss": "impossible to appease, persisting with little respite, impossible to stop or sway, and never easing",
+     "parting": "Implacable, relentless, unrelenting and inexorable can all describe someone or something that will not yield. That might be anger that cannot be calmed, continuing pressure, hardship that never eases or a course that no appeal can change. Implacable emphasizes that hostility or anger cannot be appeased, as in an implacable enemy. Relentless describes pressure, pursuit or effort that persists, often with little respite. Unrelenting is very close and often emphasizes not easing or softening, as in unrelenting heat or sadness; heat, pressure or pursuit can be relentless or unrelenting alike. Inexorable suggests that a person, process or outcome will not yield to resistance or appeal, as with an inexorable decline.",
+     "test": "Hostility that cannot be appeased? *Implacable*. Pressure, pursuit or hardship that does not ease? *Relentless* or *unrelenting*. A person or course that will not yield to resistance or appeal? *Inexorable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "implacable",
+       "met": true
+      },
+      {
+       "word": "relentless",
+       "met": false
+      },
+      {
+       "word": "inexorable",
+       "met": false
+      },
+      {
+       "word": "unrelenting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hostility that cannot be appeased?",
+        "answer": "Implacable"
+       },
+       {
+        "question": "Pressure, pursuit or hardship that does not ease?",
+        "answer": "Relentless or unrelenting"
+       },
+       {
+        "question": "A person or course that will not yield to resistance or appeal?",
+        "answer": "Inexorable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "80c0b922",
    "next": "e3c294fd",
@@ -1912,7 +2745,47 @@
     }
    ],
    "explanation": "Valiant describes the youth as brave. Sir Andrew challenged the youth only because he assumed the youth was no fighter. Now he hears of an opponent both brave and skilled at swordplay, and wants to withdraw—even at the price of his horse. The praise exposes how little courage lay behind his own challenge.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/valiant+gallant+heroic",
+     "gloss": "courage or determination, spirited bravery, and exceptional courage or effort",
+     "parting": "Valiant, gallant and heroic can all praise the courage shown in an act or the effort someone makes. Valiant often brings out brave determination; gallant can suggest spirited or honorable courage. Neither valiant nor gallant requires failure or a showy manner. Heroic describes courage or effort that the speaker sees as exceptional, though it need not imply greater bravery than valiant or gallant. In a separate sense, gallant means courteous and attentive, especially toward women.",
+     "test": "Brave determination? *Valiant* or *gallant*. Emphasizing spirited courage? *Gallant*. Courage or effort seen as exceptional? *Heroic*. Valiant and gallant can both praise the same brave effort. None of the three tells you whether it succeeded or where it ranks on a scale of bravery.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "valiant",
+       "met": true
+      },
+      {
+       "word": "gallant",
+       "met": false
+      },
+      {
+       "word": "heroic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Brave determination?",
+        "answer": "Valiant or gallant"
+       },
+       {
+        "question": "Emphasizing spirited courage?",
+        "answer": "Gallant"
+       },
+       {
+        "question": "Courage or effort seen as exceptional?",
+        "answer": "Heroic"
+       }
+      ],
+      "rest": "Valiant and gallant can both praise the same brave effort. None of the three tells you whether it succeeded or where it ranks on a scale of bravery."
+     }
+    }
+   ],
    "number": 31,
    "previous": "ec6968c0",
    "next": "b2ba5029",
@@ -1971,6 +2844,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2027,7 +2901,39 @@
     }
    ],
    "explanation": "Ungracious means lacking the courtesy or warmth that a moment calls for. Olivia makes the charge as large as she can. Her uncle is fit only for the mountains and the barbarous, or uncivilized, caves where no one ever taught manners, and a rudesby is a rude, unruly fellow. In Shakespeare’s time ungracious was a harsher word than it is now, close to graceless or even wicked, so on her lips it is a real rebuke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/churlish+boorish+rude",
+     "gloss": "surly or grudging rudeness, and a lack of warmth or courtesy",
+     "parting": "Churlish and ungracious both fault a lack of ordinary warmth, and a grudging refusal can be either. Churlish suggests surly or mean-spirited behavior: a churlish refusal, it would be churlish not to thank them. Ungracious criticizes a response that lacks the warmth, generosity or good manners expected, as when a gift, a defeat or an apology is met without grace.",
+     "test": "Surly or mean-spirited behavior? *Churlish*. A response lacking the warmth, generosity or good manners expected? *Ungracious*. A grudging refusal can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "churlish",
+       "met": false
+      },
+      {
+       "word": "ungracious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Surly or mean-spirited behavior?",
+        "answer": "Churlish"
+       },
+       {
+        "question": "A response lacking the warmth, generosity or good manners expected?",
+        "answer": "Ungracious"
+       }
+      ],
+      "rest": "A grudging refusal can be both."
+     }
+    }
+   ],
    "number": 33,
    "previous": "b2ba5029",
    "next": "254f6531",
@@ -2070,7 +2976,39 @@
     }
    ],
    "explanation": "Feste uses dissemble in two ways at once. To dissemble himself in the gown is to hide who he really is under a false appearance, an old use that fits a disguise. His wish to be the first who ever dissembled in such a gown is a joke about churchmen: he suspects that plenty of them have already hidden their true selves behind the same robes. Today dissemble usually means hiding your real feelings or aims, or not telling the truth outright, rather than putting on a costume, but the idea of a false outside covering what lies beneath is the same.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/fudge+dissimulate+dissemble",
+     "gloss": "blurring an issue or manipulating figures, or putting on a false front",
+     "parting": "Fudge and dissemble can both describe misleading behavior, though they emphasize different aspects of it. To fudge an answer is to leave it vague or evade the issue; to fudge figures is to manipulate them. To dissemble is to hide real feelings, beliefs or intentions behind a false appearance, in speech or behavior. Someone may do both at once, and neither word rules out an outright lie.",
+     "test": "Blurring an issue or manipulating figures? Fudge. Hiding real feelings or intentions by giving a false impression? Dissemble. One evasive answer may do both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fudge",
+       "met": false
+      },
+      {
+       "word": "dissemble",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Blurring an issue or manipulating figures?",
+        "answer": "Fudge"
+       },
+       {
+        "question": "Hiding real feelings or intentions by giving a false impression?",
+        "answer": "Dissemble"
+       }
+      ],
+      "rest": "One evasive answer may do both."
+     }
+    }
+   ],
    "number": 34,
    "previous": "ff60d1f1",
    "next": "adf56612",
@@ -2120,7 +3058,47 @@
     }
    ],
    "explanation": "Lustrous describes a shine or sheen, often suggesting richness or beauty. Ebony is a black wood that takes a fine polish, so the comparison is plausible in itself. The joke is that Feste offers a black shine as proof that the room is full of light, while his other details also contradict themselves. Barricadoes, or barricades, block a view; there is no such direction as south-north; and clerestories are high windows, often in a church, which Feste says gleam like black wood. He then asks why Malvolio complains of obstruction, of anything blocking the light. A surface can be lustrous without making a room bright.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/shiny+lustrous+burnished",
+     "gloss": "reflecting light, having a rich sheen and appearing polished",
+     "parting": "Shiny, lustrous and burnished describe overlapping kinds of surface brightness. Shiny is the everyday word for a surface that reflects light. Lustrous suggests a rich or attractive sheen, as in silk, pearls or hair. Burnished describes something polished by rubbing, especially metal, or a surface that looks similarly polished. Burnished copper may glow warmly, but burnished steel can shine white; warmth of color is not part of what distinguishes the three words.",
+     "test": "The everyday word for a surface that reflects light? *Shiny*. A rich, attractive sheen? *Lustrous*. Polished by rubbing, or looking as though it were? *Burnished*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shiny",
+       "met": false
+      },
+      {
+       "word": "lustrous",
+       "met": true
+      },
+      {
+       "word": "burnished",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a surface that reflects light?",
+        "answer": "Shiny"
+       },
+       {
+        "question": "A rich, attractive sheen?",
+        "answer": "Lustrous"
+       },
+       {
+        "question": "Polished by rubbing, or looking as though it were?",
+        "answer": "Burnished"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "254f6531",
    "next": "98458c64",
@@ -2171,7 +3149,82 @@
     }
    ],
    "explanation": "A bearing is the way a person carries and conducts herself. Sebastian reads Olivia’s bearing in how she runs her house as much as in how she holds herself, and he takes its smooth, discreet and stable quality as evidence that she, at least, is sane, since he cannot believe that a woman out of her mind could sway, or rule, her household so calmly. To wrangle is to argue contentiously, often stubbornly or at length, and Sebastian turns the argument inward. This “accident,” simply something that has happened, brings good fortune so far beyond any example or reasoning he knows (“all instance, all discourse”) that he is ready to distrust his own eyes and wrangle with his own reason, the part of him that insists he is not mad.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/demeanor+bearing",
+     "gloss": "outward manner and the way someone carries or conducts themselves",
+     "parting": "Demeanor and bearing both describe a person’s outward manner, though bearing often puts more weight on how someone holds or moves their body. Demeanor is shown in expression, voice and behavior. Bearing can describe that same outward manner, especially how someone stands and moves, and can also include how they conduct themselves. A calm demeanor and a calm bearing can describe the same person with little difference. A soldierly bearing draws attention particularly to carriage and presence; a soldierly demeanor can include those qualities too.",
+     "test": "Outward manner or behavior? Demeanor or bearing. Mainly how someone carries themselves? Bearing. Either can describe a calm or dignified presence, and both can cover outward manner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "demeanor",
+       "met": false
+      },
+      {
+       "word": "bearing",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Outward manner or behavior?",
+        "answer": "Demeanor or bearing"
+       },
+       {
+        "question": "Mainly how someone carries themselves?",
+        "answer": "Bearing"
+       }
+      ],
+      "rest": "Either can describe a calm or dignified presence, and both can cover outward manner."
+     }
+    },
+    {
+     "id": "arguments-parts/k/wrangle+squabble+bicker",
+     "gloss": "a contentious dispute, a petty and often noisy quarrel, a back-and-forth over small things, or a more formal word for a heated exchange",
+     "parting": "Wrangle, squabble, bicker and altercation can all describe the same quarrel. They differ in emphasis and formality, with no fixed limits on how long or loud the quarrel is or who takes part. Wrangle emphasizes a contentious, often stubborn or prolonged argument. Squabble and bicker both make the arguing sound petty or undignified; squabble often suggests a noisy quarrel, while bicker often suggests an irritated exchange of small complaints. Either can describe a single exchange or a recurring pattern. Altercation is a more formal word for a heated exchange.",
+     "test": "Contentious argument, often stubborn or prolonged? Wrangle. Petty or undignified quarreling? Squabble or bicker. A formal word for a heated exchange? Altercation. The same quarrel may fit several; squabble often suggests noise, bicker an irritated exchange.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wrangle",
+       "met": true
+      },
+      {
+       "word": "squabble",
+       "met": false
+      },
+      {
+       "word": "bicker",
+       "met": false
+      },
+      {
+       "word": "altercation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Contentious argument, often stubborn or prolonged?",
+        "answer": "Wrangle"
+       },
+       {
+        "question": "Petty or undignified quarreling?",
+        "answer": "Squabble or bicker"
+       },
+       {
+        "question": "A formal word for a heated exchange?",
+        "answer": "Altercation"
+       }
+      ],
+      "rest": "The same quarrel may fit several; squabble often suggests noise, bicker an irritated exchange."
+     }
+    }
+   ],
    "number": 36,
    "previous": "adf56612",
    "next": "851103da",
@@ -2259,7 +3312,39 @@
     }
    ],
    "explanation": "Bounty here means generosity. Orsino promises that bringing Olivia may “awake” his bounty and make him give more. Feste treats the metaphor as real, putting the Duke’s generosity to sleep with a lullaby until he can return to wake it. He calls his wish for another reward “my desire of having,” carefully denying covetousness, excessive eagerness to possess. The denial becomes one more ingenious way of asking for money.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/cornucopia+plenitude+bounty",
+     "gloss": "a horn of plenty or a rich supply, and a generous supply or generosity in giving",
+     "parting": "Cornucopia and bounty both mean plenty of good things and can describe the same supply. Cornucopia often draws attention to variety, while bounty suggests that something has been provided generously. A cornucopia is a rich supply, often of many kinds, named after the horn of plenty that old pictures show overflowing with fruit and grain: a cornucopia of local produce. Bounty is an abundant supply, often with a suggestion of generous provision: the bounty of the harvest. It can also mean generosity in giving.",
+     "test": "A rich supply likened to an overflowing horn? Cornucopia. A plentiful supply seen as generously provided, or generosity in giving? Bounty. The same harvest can be described by either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cornucopia",
+       "met": false
+      },
+      {
+       "word": "bounty",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A rich supply likened to an overflowing horn?",
+        "answer": "Cornucopia"
+       },
+       {
+        "question": "A plentiful supply seen as generously provided, or generosity in giving?",
+        "answer": "Bounty"
+       }
+      ],
+      "rest": "The same harvest can be described by either."
+     }
+    }
+   ],
    "number": 38,
    "previous": "851103da",
    "next": "c41e4067",
@@ -2318,7 +3403,39 @@
     }
    ],
    "explanation": "Fulsome here means cloying or offensive through excess. Olivia hears Orsino’s courtship, the “old tune” of his love, as fat and fulsome to her ear, as welcome as howling after music. In modern praise, fulsome often means excessively flattering, but it can also mean abundant or generous; context matters. Orsino’s “Still so cruel?” and Olivia’s “Still so constant” judge the same refusal from two sides: he calls it cruelty, she calls it steadfastness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/c/fulsome+full",
+     "gloss": "overly flattering or generous; complete or unreserved",
+     "parting": "Fulsome and full can both describe warm praise or apologies, though fulsome can be read two ways. Fulsome can mean excessively flattering, but it also means abundant or generous, so a fulsome apology may sound lavish and wholehearted to one reader and overdone or insincere to another. Full means complete or unreserved: a full apology, full credit. The two can share an approving meaning, but full avoids that ambiguity.",
+     "test": "Excessively flattering? Fulsome. Complete or unreserved? Full. Fulsome can also mean abundant or generous, though readers may hear criticism instead.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fulsome",
+       "met": true
+      },
+      {
+       "word": "full",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Excessively flattering?",
+        "answer": "Fulsome"
+       },
+       {
+        "question": "Complete or unreserved?",
+        "answer": "Full"
+       }
+      ],
+      "rest": "Fulsome can also mean abundant or generous, though readers may hear criticism instead."
+     }
+    }
+   ],
    "number": 39,
    "previous": "4b1aca86",
    "next": "5e9c40a8",
@@ -2369,7 +3486,47 @@
     }
    ],
    "explanation": "Attire means clothing, and Viola’s “masculine usurp’d attire” is the male disguise she has adopted. “Usurp’d” presents it as an identity not rightfully hers. If that disguise is the only thing preventing their happiness, she asks Sebastian to wait before embracing her until the details agree that she is Viola. The captain can confirm her story and has her “maiden weeds,” her women’s clothes. Clothing has hidden her identity throughout the play; recovering it now offers a way to establish who she is.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "dress/k/attire+garb+apparel",
+     "gloss": "clothes someone wears, clothing often distinctive in style, and clothing especially as merchandise",
+     "parting": "Attire, garb and apparel can all name the same outfit in formal language, though each is common in a different setting. Attire means what someone wears. The word is common in invitations and dress codes, in phrases such as evening attire and business attire. Garb often highlights a recognizable style or role: clerical garb, prison garb. Apparel is familiar from retail and manufacturing, as in women’s apparel, and it can also mean whatever a person has on, as it often does in older writing.",
+     "test": "What someone is wearing, in formal language? *Attire*, *garb* or *apparel*. Which word often brings out a distinctive style or role? *Garb*. Which word is common for clothing sold as merchandise? *Apparel*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attire",
+       "met": true
+      },
+      {
+       "word": "garb",
+       "met": false
+      },
+      {
+       "word": "apparel",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What someone is wearing, in formal language?",
+        "answer": "Attire, garb or apparel"
+       },
+       {
+        "question": "Which word often brings out a distinctive style or role?",
+        "answer": "Garb"
+       },
+       {
+        "question": "Which word is common for clothing sold as merchandise?",
+        "answer": "Apparel"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 40,
    "previous": "c41e4067",
    "next": "6819f909",
@@ -2406,7 +3563,47 @@
     }
    ],
    "explanation": "A semblance is an outward appearance, often one that covers or stands in for something else. Malvolio calls his strange behavior “the semblance I put on,” the manner he adopted because the letter told him to, and so insists that it was a performance, not madness. Putting on a semblance treats it almost like a costume. Today semblance usually comes with of and an abstract noun, as in a semblance of order or a semblance of normality, and it often suggests that only the appearance has been achieved. His complaint of being madly-used turns the charge back on the household: he was treated as mad, but their treatment of him was itself outrageous.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/charade+pretense+sham",
+     "gloss": "a deceptive performance, a fake or an outward appearance",
+     "parting": "Charade, sham and semblance all have to do with how something looks from the outside, though in very different ways. Charade and sham can both describe something falsely presented as genuine: a public consultation could be called either. Charade emphasizes an empty or deceptive performance, while sham bluntly calls something fake or merely for show. Semblance names an outward appearance without necessarily accusing anyone of deceit: a semblance of agreement may be only apparent, while some semblance of order can mean a limited degree of real order.",
+     "test": "Emphasizing a deceptive performance? Charade. Calling something fake or merely for show? Sham. An outward appearance, without necessarily implying deceit? Semblance. Charade and sham can describe the same event.",
+     "overlap": "Charade and sham do not establish who is fooled: either may deceive its audience or be obvious to everyone.",
+     "words": [
+      {
+       "word": "charade",
+       "met": false
+      },
+      {
+       "word": "sham",
+       "met": false
+      },
+      {
+       "word": "semblance",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a deceptive performance?",
+        "answer": "Charade"
+       },
+       {
+        "question": "Calling something fake or merely for show?",
+        "answer": "Sham"
+       },
+       {
+        "question": "An outward appearance, without necessarily implying deceit?",
+        "answer": "Semblance"
+       }
+      ],
+      "rest": "Charade and sham can describe the same event."
+     }
+    }
+   ],
    "number": 41,
    "previous": "5e9c40a8",
    "next": "a22b6664",
@@ -2456,7 +3653,47 @@
     }
    ],
    "explanation": "Olivia’s “notoriously abus’d” means plainly or manifestly mistreated. The adverb has the older, broader sense of being evident, rather than the usual modern sense of being known for something bad. Malvolio has been deceived, humiliated and confined, and Olivia finally acknowledges the wrong. Feste’s “whirligig,” a spinning object, pictures time turning Malvolio’s former scorn back upon him. The threat of revenge interrupts the comedy’s reconciliation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reputation/k/notorious+famous+infamous",
+     "gloss": "being known for something bad, being widely known, and having a bad name or being shameful",
+     "parting": "Notorious, famous and infamous all commonly deal with being widely known, though notorious and infamous usually point to something bad. Famous says that someone or something is known to a great many people, without saying whether that standing is good or bad. Notorious and infamous commonly describe a bad reputation and can apply to the same person or event. Infamous often sounds more condemning than notorious, but either can describe the same wrongdoing. Infamous can also call an act shameful in itself, even if few people know about it. Older writing sometimes uses notorious simply for what is publicly known or evident.",
+     "test": "Widely known for something bad? Notorious or infamous. Widely known, whether for something good or bad? Famous. Calling an act shameful whether or not it is widely known? Infamous. Infamous often sounds more condemning than notorious.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "notorious",
+       "met": true
+      },
+      {
+       "word": "famous",
+       "met": false
+      },
+      {
+       "word": "infamous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Widely known for something bad?",
+        "answer": "Notorious or infamous"
+       },
+       {
+        "question": "Widely known, whether for something good or bad?",
+        "answer": "Famous"
+       },
+       {
+        "question": "Calling an act shameful whether or not it is widely known?",
+        "answer": "Infamous"
+       }
+      ],
+      "rest": "Infamous often sounds more condemning than notorious."
+     }
+    }
+   ],
    "number": 42,
    "previous": "6819f909",
    "next": "3076da24",
@@ -2519,7 +3756,59 @@
     }
    ],
    "explanation": "Swaggering here is blustering, boastful behavior, the loud confidence of a bully who picks quarrels. The singer admits that once he came “to wive,” or marry, no amount of it could make him thrive, or prosper. Toss-pots are habitual drinkers, the companions of the next stanza. The refrain meets every stage of his life with the same shrug, that the rain falls every day, and the last stanza steps out of the song to end the play, promising the audience to strive to please them every day.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": false
+      },
+      {
+       "word": "swagger",
+       "met": true
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    }
+   ],
    "number": 43,
    "previous": "a22b6664",
    "next": null,

@@ -478,7 +478,7 @@ details[open] > summary::after { content: "\2212"; }
 .pairs .p { padding-left: 1rem; border-left: 2px solid var(--rule); }
 .pairs .p + .o + .p, .pairs .p + .p { margin-top: 0.9em; }
 .headword { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 1rem; margin: 0.35rem 0 0; }
-.headword dfn { font: italic 400 clamp(2.5rem, 10vw, 3.25rem)/1.1 var(--display); color: var(--accent); }
+.headword dfn { min-width: 0; overflow-wrap: anywhere; font: italic 400 clamp(2.5rem, 10vw, 3.25rem)/1.1 var(--display); color: var(--accent); }
 .pron { font: 400 1.0625rem/1.2 "Lucida Grande", "Segoe UI", "Noto Sans", system-ui, sans-serif; color: var(--soft); white-space: nowrap; }
 .pos { margin: 0.3rem 0 0; font: 400 0.9375rem/1.5 var(--sans); color: var(--faint); }
 .gloss { margin: 0.55rem 0 0; font-size: 1.1875rem; line-height: 1.45; }
@@ -493,6 +493,13 @@ details[open] > summary::after { content: "\2212"; }
 .close-words { font: 400 1.5rem/1.3 var(--display) !important; margin-top: 0.4rem !important; }
 .close-words b { font-weight: 400; font-style: italic; color: var(--accent); }
 .close-words i { font-style: normal; color: var(--faint); }
+details.fine { padding: 0; }
+details.fine > summary { display: flex; flex-wrap: wrap; padding: 1.1rem 3rem 1.1rem 1.5rem; position: relative; gap: 0.3rem; letter-spacing: normal; text-transform: none; color: inherit; }
+details.fine > summary > span { flex: 0 0 100%; }
+details.fine > summary::after { position: absolute; right: 1.4rem; top: 50%; translate: 0 -50%; color: var(--accent); font: 400 1.5rem/1 var(--sans); }
+details.fine > :not(summary) { margin-inline: 1.5rem; }
+details.fine > :last-child { margin-bottom: 1.3rem; }
+details.fine + .fine, .fine + details.fine { margin-top: 1rem; }
 .fgloss, .closing { color: var(--soft); }
 .test { margin: 1rem 0 0; }
 .test div { padding: 0.75rem 0; border-top: 1px solid var(--hairline); }
@@ -901,6 +908,7 @@ body.k-app {
 .account-steps section > :last-child { margin-bottom: 0; }
 .account-steps button { -webkit-appearance: none; appearance: none; margin: 0; border: 0; cursor: pointer; }
 .account-steps [aria-disabled="true"] { cursor: default; }
+.signin [aria-disabled="true"] { opacity: 0.55; }
 .account:not(.ready) [data-go] { display: none; }
 .signin { display: grid; gap: 0.75rem; max-width: 22rem; }
 /* the two sign-ins, alike: white, as Apple and Google each allow on any ground */
@@ -949,6 +957,8 @@ body.k-app {
   .act > .phone { justify-self: center; }
   .act > .tabs { grid-column: 2; grid-row: 1; align-self: end; justify-content: flex-start; margin-top: 0; }
   .act > .tab-panel { grid-column: 2; grid-row: 2 / span 2; align-self: start; }
+  /* without scripting both cards are shown, one under the other */
+  .act:has(> .tabs[hidden]) > .tab-panel ~ .tab-panel { grid-row: 4; }
   .act > .volumes { grid-column: 1; grid-row: 3; align-self: start; margin-top: 2rem; }
   .act:not(.a-ask):not(.a-end):has(> .tabs) { grid-template-rows: auto auto 1fr; align-content: start; }
   .act:has(> .tabs) > .cue { align-self: start; }

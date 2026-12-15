@@ -123,7 +123,39 @@
     }
    ],
    "explanation": "A lull is a brief spell of quiet. The wind goes rushing from one sound to the next, from sniffing and snoring to singing and soughing, a soft sighing sound. Then the two commas around “with a lull” slow the reader down. The sentence pauses just as the wind does.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "silence/k/lull+pause+hiatus",
+     "gloss": "an easing of activity, or a stop in it",
+     "parting": "Lull and pause both name a drop or break in something ongoing, though a pause means something stops for a time and a lull can simply mean it eases. A lull is a temporary easing of noise or activity. A pause is a stop or interruption, often brief, in speech or action. A conversation can grow quieter in a lull without stopping altogether, whereas a speaker pauses by breaking off.",
+     "test": "Noise or activity eases for a while? *Lull*. Is a temporary stop in speech or action what stands out? *Pause*. A quiet break in conversation can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lull",
+       "met": true
+      },
+      {
+       "word": "pause",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Noise or activity eases for a while?",
+        "answer": "Lull"
+       },
+       {
+        "question": "Is a temporary stop in speech or action what stands out?",
+        "answer": "Pause"
+       }
+      ],
+      "rest": "A quiet break in conversation can be both."
+     }
+    }
+   ],
    "number": 3,
    "previous": "e5c9dfe6",
    "next": "8005d214",
@@ -160,7 +192,47 @@
     }
    ],
    "explanation": "A place high in a tree is precarious if you are in danger of falling. A man might feel unsafe there, but what about a monkey? Damp ground gives the man lumbago, or lower back pain, yet an eel lives quite happily in the wet. Why should what suits a man decide the right place for every creature?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "risk/k/precarious+unstable+shaky",
+     "gloss": "insecure, liable to shift or break down, and wobbly or hard to rely on",
+     "parting": "Precarious, unstable and shaky all describe a condition that may not hold. Precarious emphasizes insecurity and the possibility of a fall or loss, as in a precarious perch or livelihood. Something unstable is liable to shift, change or break down, and the cause may be internal or external. Shaky is an everyday word for wobbling, weakness or doubtful reliability. All three can describe the same ladder or agreement.",
+     "test": "Is the insecurity of a perch or livelihood foremost? *Precarious*. Is the emphasis on how readily something may shift or change? *Unstable*. Wobbly or unreliable, in everyday wording? *Shaky*. All three can describe the same ladder or agreement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precarious",
+       "met": true
+      },
+      {
+       "word": "unstable",
+       "met": false
+      },
+      {
+       "word": "shaky",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the insecurity of a perch or livelihood foremost?",
+        "answer": "Precarious"
+       },
+       {
+        "question": "Is the emphasis on how readily something may shift or change?",
+        "answer": "Unstable"
+       },
+       {
+        "question": "Wobbly or unreliable, in everyday wording?",
+        "answer": "Shaky"
+       }
+      ],
+      "rest": "All three can describe the same ladder or agreement."
+     }
+    }
+   ],
    "number": 4,
    "previous": "ae5b7195",
    "next": "68319c9b",
@@ -197,7 +269,47 @@
     }
    ],
    "explanation": "A paradox is a statement that seems to contradict itself and may still hold a truth. Chang Wu Tzŭ says we only know we have been dreaming when we wake up. If he too is a dream, how can he already know that this life is a dream? A wise man may explain it tomorrow, he says, and then he makes us wait ten thousand generations for tomorrow.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/paradox+oxymoron+contradiction",
+     "gloss": "an apparent conflict that may make a point, a pairing of seemingly incompatible terms and an actual inconsistency",
+     "parting": "Paradox, oxymoron and contradiction all deal with ideas, words or claims that seem to collide, though a paradox can turn on an unexpected idea, an oxymoron on the terms put together and a contradiction on an actual conflict. A rhetorical paradox seems at odds with itself or contrary to expectation, yet invites an interpretation that makes a point. An oxymoron brings apparently incompatible terms together, as in a deafening silence, and can produce a paradoxical effect. A contradiction is a real conflict between claims, meanings or actions, such as saying one thing and doing its opposite, and it need not make a revealing or witty point.",
+     "test": "A statement that seems to contradict itself or go against common sense, yet may make a point? Paradox. Apparently incompatible terms brought together? Oxymoron. Conflicting claims, meanings or actions? Contradiction.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "paradox",
+       "met": true
+      },
+      {
+       "word": "oxymoron",
+       "met": false
+      },
+      {
+       "word": "contradiction",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement that seems to contradict itself or go against common sense, yet may make a point?",
+        "answer": "Paradox"
+       },
+       {
+        "question": "Apparently incompatible terms brought together?",
+        "answer": "Oxymoron"
+       },
+       {
+        "question": "Conflicting claims, meanings or actions?",
+        "answer": "Contradiction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 5,
    "previous": "8005d214",
    "next": "2d690aeb",
@@ -234,7 +346,55 @@
     }
    ],
    "explanation": "The butterfly’s fancies are its passing wishes. It goes wherever it pleases, “hither and thither.” The dream gives Chuang Tzŭ a perfect sense of what he wants at each moment and no sense at all of being Chuang Tzŭ. Waking up does not settle the matter. Each life felt completely real while he was living it, and so he cannot be sure which one is the dream.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/whim+caprice+fancy",
+     "gloss": "sudden wishes, unpredictable changes, likings that may pass and marked preferences",
+     "parting": "Whim, caprice, fancy and predilection all describe wishes or likings, running from the sudden to the settled, and a sudden wish can be a whim or a caprice. A whim is a sudden or arbitrary wish, whether or not it is acted on. Caprice can mean such a wish or a pattern of unpredictable changes, often viewed critically by those affected. A fancy is a liking that takes hold, sometimes lightly or temporarily, as in taking a fancy to someone. A predilection is a marked preference or leaning, as in a predilection for long novels. It often seems more settled than a passing fancy.",
+     "test": "A sudden or arbitrary wish? *Whim* or *caprice*. A tendency for wishes, moods or behavior to change without warning? *Caprice*. A liking that takes hold and may soon pass? *Fancy*. A marked preference or leaning? *Predilection*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whim",
+       "met": false
+      },
+      {
+       "word": "caprice",
+       "met": false
+      },
+      {
+       "word": "fancy",
+       "met": true
+      },
+      {
+       "word": "predilection",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden or arbitrary wish?",
+        "answer": "Whim or caprice"
+       },
+       {
+        "question": "A tendency for wishes, moods or behavior to change without warning?",
+        "answer": "Caprice"
+       },
+       {
+        "question": "A liking that takes hold and may soon pass?",
+        "answer": "Fancy"
+       },
+       {
+        "question": "A marked preference or leaning?",
+        "answer": "Predilection"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "68319c9b",
    "next": "e736e04e",
@@ -308,7 +468,47 @@
     }
    ],
    "explanation": "The fruit trees, from the pear to the pumelo, a large citrus fruit, perish prematurely. They die before their time because people break their branches to get at the fruit. The tree says it worked for years to be useless, and that uselessness is its “great use”: no one has cut it down, so it has lived to its great age. The carpenter called the tree good for nothing. Now the tree calls him “good-for-nothing” too. He is still in danger of dying early himself, so what makes him fit to judge the tree?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/premature+early+hasty",
+     "gloss": "too soon, before the usual time or near the beginning, or hurried",
+     "parting": "Premature, early and hasty all have to do with timing or speed, though they measure different things. Premature means before the usual or proper time, often too soon for the circumstances. Early means before the usual time or near the beginning of a period, and it need not imply a mistake. Hasty describes hurried action, often with too little thought. The words can overlap: a decision can be both premature and hasty, yet a hurried decision may also come late.",
+     "test": "Too soon for the circumstances? Premature. Before the usual time or near the beginning of a period? Early. Hurried, often without enough thought? Hasty. More than one may describe the same action.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premature",
+       "met": true
+      },
+      {
+       "word": "early",
+       "met": false
+      },
+      {
+       "word": "hasty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too soon for the circumstances?",
+        "answer": "Premature"
+       },
+       {
+        "question": "Before the usual time or near the beginning of a period?",
+        "answer": "Early"
+       },
+       {
+        "question": "Hurried, often without enough thought?",
+        "answer": "Hasty"
+       }
+      ],
+      "rest": "More than one may describe the same action."
+     }
+    }
+   ],
    "number": 8,
    "previous": "e736e04e",
    "next": "3f5d6f13",
@@ -345,7 +545,47 @@
     }
    ],
    "explanation": "Weighty can mean heavy enough to be hard to lift or serious enough to deserve attention. Chieh Yü puts honors and misfortunes on the same scale. People prize honors that weigh almost nothing, yet they cannot keep clear of troubles that weigh as much as the whole earth.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/k/serious+grave+weighty",
+     "gloss": "deserving attention (the everyday word), solemn and often pointing to harm, and full of substance that calls for careful thought",
+     "parting": "Serious, grave and weighty all mark a matter that should not be taken lightly, and one decision can be all three: serious is the everyday word, grave brings solemnity to what is at stake and weighty points to what needs careful consideration. Serious can describe a matter that deserves careful attention, with or without harm in view. Grave adds solemn emphasis and often, though not always, points to harm: a grave error, grave danger, a grave responsibility. Weighty can describe matters, arguments and opinions that deserve careful thought because they have substance or authority, as in a weighty objection.",
+     "test": "The everyday word for a matter that deserves careful attention? *Serious*. Very important with solemn emphasis, often where harm is at stake? *Grave*. Deserving careful thought because of its substance or authority? *Weighty*. One decision can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "grave",
+       "met": false
+      },
+      {
+       "word": "weighty",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a matter that deserves careful attention?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Very important with solemn emphasis, often where harm is at stake?",
+        "answer": "Grave"
+       },
+       {
+        "question": "Deserving careful thought because of its substance or authority?",
+        "answer": "Weighty"
+       }
+      ],
+      "rest": "One decision can be all three."
+     }
+    }
+   ],
    "number": 9,
    "previous": "93b707c1",
    "next": "5908b290",
@@ -382,7 +622,39 @@
     }
    ],
    "explanation": "To herald something is to announce that it is coming. Tzŭ Yü is ill and bent double, but he accepts whatever nature does with his body next. If his shoulder becomes a rooster, he will crow in the morning; if it becomes a crossbow, he will shoot a duck for dinner. Even as he pictures himself coming apart, he keeps finding things he will be able to do, and so death leaves him nothing to fear.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "beginnings-and-endings/k/herald+harbinger",
+     "gloss": "a messenger or early sign, also a verb for announcing, and an advance sign of what is coming",
+     "parting": "As nouns, herald and harbinger can both mean an early sign of something to come: a herald of spring and a harbinger of spring may name the same sign, with little difference in meaning. Herald also names a messenger bringing news. As a verb, herald means announce or signal an arrival, and can also mean publicly praise. Harbinger is normally a noun. Both words can concern welcome or unwelcome events.",
+     "test": "Naming an early sign? *Herald* or *harbinger*. A verb for announcing, signaling or publicly praising? *Herald*. Neither noun determines whether the news is good or bad.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "herald",
+       "met": true
+      },
+      {
+       "word": "harbinger",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Naming an early sign?",
+        "answer": "Herald or harbinger"
+       },
+       {
+        "question": "A verb for announcing, signaling or publicly praising?",
+        "answer": "Herald"
+       }
+      ],
+      "rest": "Neither noun determines whether the news is good or bad."
+     }
+    }
+   ],
    "number": 10,
    "previous": "3f5d6f13",
    "next": "959bd04a",
@@ -419,7 +691,47 @@
     }
    ],
    "explanation": "Uncanny means so strange that it seems to go against nature. Imagine the surprise of the caster, the man who pours melted metal into a mold, if the metal asked to become an Excalibur, King Arthur’s sword. To us it may seem natural that Tzŭ Lai would want to be a man again. To God, he says, it would be just as strange for him to demand a human body as for the metal to demand the shape of a sword. “God” in this passage means the power that shapes all things, and Tzŭ Lai is content to be melted down and recast as anything at all.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/preternatural+supernatural",
+     "gloss": "beyond the normal, beyond nature or extraordinary in degree, or strange or mysterious in a way that can astonish or unsettle",
+     "parting": "Preternatural, supernatural and uncanny overlap in describing what seems beyond ordinary experience. Preternatural means beyond the normal or natural; it can exaggerate a quality such as calm or suggest something otherworldly. Supernatural usually concerns forces beyond the natural order, such as spirits or miracles, but can also exaggerate extraordinary beauty or strength. Uncanny emphasizes strangeness or mystery, often with unease, though an uncanny resemblance may simply astonish. The three words emphasize different aspects of an experience. They do not run from least to most supernatural.",
+     "test": "Which word usually emphasizes how far a quality goes beyond what is normal? Preternatural. A force beyond the laws of nature? Supernatural or preternatural. A strange or mysterious impression that may astonish or unsettle you? Uncanny. Supernatural points more explicitly to forces outside nature.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preternatural",
+       "met": false
+      },
+      {
+       "word": "supernatural",
+       "met": false
+      },
+      {
+       "word": "uncanny",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word usually emphasizes how far a quality goes beyond what is normal?",
+        "answer": "Preternatural"
+       },
+       {
+        "question": "A force beyond the laws of nature?",
+        "answer": "Supernatural or preternatural"
+       },
+       {
+        "question": "A strange or mysterious impression that may astonish or unsettle you?",
+        "answer": "Uncanny"
+       }
+      ],
+      "rest": "Supernatural points more explicitly to forces outside nature."
+     }
+    }
+   ],
    "number": 11,
    "previous": "5908b290",
    "next": "889da8ea",
@@ -456,7 +768,47 @@
     }
    ],
    "explanation": "To extol someone is to praise that person highly. Generation after generation, people praise Poh Loh, potters and carpenters for their skill. The potter and the carpenter tell us what they want to do with the clay and wood. Who asks what the clay and wood might want? Chuang Tzŭ says rulers make the same mistake when they decide how people should live without asking what the people want.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "praise/k/eulogize+extol+laud",
+     "gloss": "high praise often given as a spoken or written tribute, enthusiastic praise of merits, or a formal way to praise highly",
+     "parting": "Eulogize, extol and laud all mean to praise highly. Eulogize often suggests a spoken or written tribute, especially after a death, but is not limited to funerals or a whole life. Extol brings out enthusiastic praise, often of virtues or benefits. Laud is a formal word common in public praise: a much-lauded achievement. A writer or reform can be eulogized, extolled or lauded; the choice changes the tone and emphasis rather than limiting each word to its own subject or occasion.",
+     "test": "Which verb brings to mind a spoken or written tribute? *Eulogize*. Is the emphasis on how enthusiastically someone praises the merits of something? *Extol*. Looking for a formal verb often used in reports of public praise? *Laud*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "eulogize",
+       "met": false
+      },
+      {
+       "word": "extol",
+       "met": true
+      },
+      {
+       "word": "laud",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verb brings to mind a spoken or written tribute?",
+        "answer": "Eulogize"
+       },
+       {
+        "question": "Is the emphasis on how enthusiastically someone praises the merits of something?",
+        "answer": "Extol"
+       },
+       {
+        "question": "Looking for a formal verb often used in reports of public praise?",
+        "answer": "Laud"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 12,
    "previous": "959bd04a",
    "next": "2280d2df",
@@ -493,7 +845,51 @@
     }
    ],
    "explanation": "Shrewdness is good practical judgment. Robber Chê gives wisdom the job of finding the booty, the goods to be stolen, and shrewdness the job of judging whether the thieves will get away with it. By the time he reaches justice, even dividing stolen goods sounds like a virtue. The joke is aimed at the sages: the virtues they teach serve a robber just as well as an honest man.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/wise+shrewd+canny",
+     "gloss": "sound judgment, sharp practical perception, often cautious good sense and cunning",
+     "parting": "Wise, shrewd, canny and wily all describe clear thinking or mental sharpness, though each picks out a different quality. Wise broadly praises sound judgment and understanding. Shrewd and canny both stress sharp practical judgment, with canny often highlighting caution and avoiding disadvantage; the same negotiator can be both. Wily emphasizes cunning in getting an advantage, and calling someone wily may show admiration for skill or warn of manipulation. Cunning by itself does not add up to the broader wisdom praised by wise.",
+     "test": "Sound judgment across a range of situations? Wise. Sharp practical understanding? Shrewd or canny. Cunning in getting an advantage? Wily. Canny often emphasizes caution.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wise",
+       "met": false
+      },
+      {
+       "word": "shrewd",
+       "met": true
+      },
+      {
+       "word": "canny",
+       "met": false
+      },
+      {
+       "word": "wily",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sound judgment across a range of situations?",
+        "answer": "Wise"
+       },
+       {
+        "question": "Sharp practical understanding?",
+        "answer": "Shrewd or canny"
+       },
+       {
+        "question": "Cunning in getting an advantage?",
+        "answer": "Wily"
+       }
+      ],
+      "rest": "Canny often emphasizes caution."
+     }
+    }
+   ],
    "number": 13,
    "previous": "889da8ea",
    "next": "4e881a04",
@@ -530,7 +926,51 @@
     }
    ],
    "explanation": "Dregs are the bits left at the bottom of a drink. Calling the words of the sages “dregs” suggests that the best part is gone. The wheelwright can tell his son exactly what goes wrong if he works too fast or too slowly. What he cannot pass on is the feel of the right speed. At seventy he is still making the wheels himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/dregs+residue",
+     "gloss": "sediment or last remains, what remains regardless of its worth, or worthless waste",
+     "parting": "Dregs, residue and dross can all describe what is left behind or cast aside, though they differ in whether they judge its value. Dregs are sediment at the bottom of a liquid, or the last remains of something, often regarded as inferior; figuratively, the word often suggests what stays behind after the better part is gone. Residue is the neutral word for material remaining after a process and does not itself judge its worth, so the sediment in a bottle can be its dregs or its residue. Figuratively, dross directly dismisses something as worthless. Literally, it names the impurity that forms on molten metal.",
+     "test": "Sediment left at the bottom of a bottle? Dregs or residue. Worthless remains likened to the last of a drink? Dregs. What remains after a process, with no judgment of its worth? Residue. Waste or worthless material, with an image of impurities in metal? Dross.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dregs",
+       "met": true
+      },
+      {
+       "word": "residue",
+       "met": false
+      },
+      {
+       "word": "dross",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sediment left at the bottom of a bottle?",
+        "answer": "Dregs or residue"
+       },
+       {
+        "question": "Worthless remains likened to the last of a drink?",
+        "answer": "Dregs"
+       },
+       {
+        "question": "What remains after a process, with no judgment of its worth?",
+        "answer": "Residue"
+       },
+       {
+        "question": "Waste or worthless material, with an image of impurities in metal?",
+        "answer": "Dross"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "2280d2df",
    "next": "08ddbbc4",
@@ -567,7 +1007,47 @@
     }
    ],
    "explanation": "A principle is a basic truth that helps us understand how things work. Three times the Spirit of the Ocean says “You cannot speak.” A frog that has never left its well cannot imagine the ocean. An insect that lives only in summer has never seen ice. Even a teacher, the “pedagogue,” may know too little beyond what he teaches to understand TAO, the Way. Now that the River has seen how small it is beside the ocean, the Ocean can finally say “I can speak” and discuss great principles with it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/canon+precept+principle",
+     "gloss": "an authoritative standard to judge by, a rule for conduct, or a basic truth or guiding rule",
+     "parting": "Canon, precept and principle can all name rules or standards, and their meanings overlap. Canon emphasizes an authoritative rule or a standard of judgment. Precept emphasizes a rule meant to guide behavior or thought, often a moral teaching. Principle can name a fundamental truth, a basis for reasoning or a rule guiding conduct. A moral precept may also be a principle.",
+     "test": "An authoritative rule or standard for judging, foremost? Canon. A rule meant to guide conduct or thought? Precept or principle. A fundamental truth on which an argument rests? Principle. A rule for conduct may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "canon",
+       "met": false
+      },
+      {
+       "word": "precept",
+       "met": false
+      },
+      {
+       "word": "principle",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An authoritative rule or standard for judging, foremost?",
+        "answer": "Canon"
+       },
+       {
+        "question": "A rule meant to guide conduct or thought?",
+        "answer": "Precept or principle"
+       },
+       {
+        "question": "A fundamental truth on which an argument rests?",
+        "answer": "Principle"
+       }
+      ],
+      "rest": "A rule for conduct may fit more than one."
+     }
+    }
+   ],
    "number": 15,
    "previous": "4e881a04",
    "next": "acc29619",
@@ -604,7 +1084,55 @@
     }
    ],
    "explanation": "The drops fall promiscuously, all mixed together, large and small. The centipede has no more need to direct each foot than someone spitting has to decide where each drop will land. Its legs move naturally without its having to think about them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/assorted+eclectic+mixed",
+     "gloss": "various kinds together, drawing on varied sources, a combination, and indiscriminate use or a miscellaneous mix",
+     "parting": "All four words can describe a collection of different things. Assorted means of various kinds collected together: assorted chocolates or tools. Eclectic describes selection from varied sources or styles, often reflecting wide-ranging taste: an eclectic collection. Mixed means different kinds combined, deliberately or otherwise; mixed reviews or results include favorable and unfavorable elements. Promiscuous, in the nonsexual sense, describes indiscriminate use or combination, or a miscellaneous mixture. It often criticizes a lack of discrimination, but need not do so. The same collection can be assorted and eclectic, or mixed and promiscuous; these are different emphases, not a fixed scale of care.",
+     "test": "A collection containing things of many different kinds? Assorted, mixed or promiscuous. Selected from varied sources or styles? Eclectic. Reviews that include both praise and criticism? Mixed. Used or grouped indiscriminately? Promiscuous.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "assorted",
+       "met": false
+      },
+      {
+       "word": "eclectic",
+       "met": false
+      },
+      {
+       "word": "mixed",
+       "met": false
+      },
+      {
+       "word": "promiscuous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A collection containing things of many different kinds?",
+        "answer": "Assorted, mixed or promiscuous"
+       },
+       {
+        "question": "Selected from varied sources or styles?",
+        "answer": "Eclectic"
+       },
+       {
+        "question": "Reviews that include both praise and criticism?",
+        "answer": "Mixed"
+       },
+       {
+        "question": "Used or grouped indiscriminately?",
+        "answer": "Promiscuous"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 16,
    "previous": "08ddbbc4",
    "next": "090d9ae4",
@@ -641,7 +1169,39 @@
     }
    ],
    "explanation": "To affect something is to make a difference to it. The turtle first tries to give us the width of the sea in li, a Chinese unit of distance. Then it tries a different measure. Years of floods cannot make the sea any bigger, and years of drought cannot make it any smaller. For the turtle, the sea is happy because nothing that happens around it can disturb it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/c/affect+effect",
+     "gloss": "influencing something; a result or bringing something about",
+     "parting": "Affect and effect are about influence and its result, and they are mixed up because they sound alike and each can be a verb. Affect is usually the verb: to have an influence on something, to make a difference to it. Effect is usually the noun: the result of an influence. As a verb, effect means to bring something about, to make it happen.",
+     "test": "Influencing something? *Affect*. The result, or making it happen? *Effect*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "affect",
+       "met": true
+      },
+      {
+       "word": "effect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Influencing something?",
+        "answer": "Affect"
+       },
+       {
+        "question": "The result, or making it happen?",
+        "answer": "Effect"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "acc29619",
    "next": "71ab9d11",
@@ -678,7 +1238,39 @@
     }
    ],
    "explanation": "An altar is a raised table or structure where people make offerings in worship. The prince keeps the dead tortoise in a chest on the altar of his family temple. Even his own officials agree that the tortoise would be better off alive in the mud. Chuang Tzŭ would rather go on fishing than have the honor of running the state.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/c/altar+alter",
+     "gloss": "a noun for a place used for offerings in worship, or a verb meaning to change",
+     "parting": "Altar and alter sound exactly alike, but one names a thing and the other an action. An altar is the table or raised place where offerings are made in worship, and in a church the table for Communion; it is a noun. To alter is to change something; it is a verb, with forms such as altered and altering. The related noun is alteration.",
+     "test": "A table or raised structure used in worship? *Altar*. To change something, such as a dress or a plan? *Alter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "altar",
+       "met": true
+      },
+      {
+       "word": "alter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A table or raised structure used in worship?",
+        "answer": "Altar"
+       },
+       {
+        "question": "To change something, such as a dress or a plan?",
+        "answer": "Alter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "090d9ae4",
    "next": "46044eae",
@@ -715,7 +1307,39 @@
     }
    ],
    "explanation": "“Retorted” tells us that Chuang Tzŭ answered back sharply. Hui Tzŭ begins with “You not being a fish” and gets back “And you not being I.” Hui Tzŭ means that his friend cannot possibly know what the fish feel. Chuang Tzŭ treats the question as a request for an explanation. He argues that by asking how he knows, Hui Tzŭ has already admitted that he knows. Then he explains how he knows. He judges the fishes’ pleasure by his own pleasure on the bridge.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/c/retort+rejoinder",
+     "gloss": "a sharp or witty answer, or a reply to an earlier remark",
+     "parting": "Retort and rejoinder can both name the same comeback, though retort emphasizes the pushback while rejoinder stresses the reply’s place in an exchange. A retort answers back, typically sharply, wittily or angrily, though a witty one need not be an insult. A rejoinder is a reply to an earlier statement, often pointed but not necessarily hostile.",
+     "test": "Emphasizing a sharp or witty answer back? Retort. Naming a reply in more formal language, whether mild or pointed? Rejoinder. Both may describe the same comeback.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "retort",
+       "met": true
+      },
+      {
+       "word": "rejoinder",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a sharp or witty answer back?",
+        "answer": "Retort"
+       },
+       {
+        "question": "Naming a reply in more formal language, whether mild or pointed?",
+        "answer": "Rejoinder"
+       }
+      ],
+      "rest": "Both may describe the same comeback."
+     }
+    }
+   ],
    "number": 19,
    "previous": "71ab9d11",
    "next": "6bcec1b3",
@@ -752,7 +1376,47 @@
     }
    ],
    "explanation": "To refrain is to hold yourself back from doing something. Chuang Tzŭ refrains from “weeping and wailing.” At first he could not help feeling the loss of his wife. Then he thinks of all the changes that brought her into the world. Once he sees her death as the next change, as natural as winter following autumn, he feels he can stop mourning aloud.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/forbear+refrain+hold-back",
+     "gloss": "a formal word for choosing not to act, keeping from acting, and an everyday phrase for restraining yourself or something else",
+     "parting": "Forbear, refrain and hold back all describe restraint, but they differ in how formal they are and in what you can restrain. Forbear and refrain both mean keeping yourself from an action. Forbear is the more formal word and often suggests patience or courtesy, though cannot forbear can express an irresistible wish to speak or praise. Refrain is familiar in requests and rules, but also describes freely chosen restraint. Hold back is the everyday phrase and is broader: you can hold back anger, information or a crowd as well as hold back from acting.",
+     "test": "Formal wording for choosing not to act? Forbear or refrain. A word for keeping yourself from doing something, common in rules and also used for a personal choice? Refrain. Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing? Hold back. Forbear sounds more formal and often suggests patience or courtesy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forbear",
+       "met": false
+      },
+      {
+       "word": "refrain",
+       "met": true
+      },
+      {
+       "word": "hold back",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formal wording for choosing not to act?",
+        "answer": "Forbear or refrain"
+       },
+       {
+        "question": "A word for keeping yourself from doing something, common in rules and also used for a personal choice?",
+        "answer": "Refrain"
+       },
+       {
+        "question": "Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing?",
+        "answer": "Hold back"
+       }
+      ],
+      "rest": "Forbear sounds more formal and often suggests patience or courtesy."
+     }
+    }
+   ],
    "number": 20,
    "previous": "46044eae",
    "next": "02f6a858",
@@ -826,7 +1490,55 @@
     }
    ],
    "explanation": "To be conscious of something is to be aware of it. From the outside the man looks like a dead tree. We get a very different sense of how alert he is when he tells us what he notices. Out of all creation he picks out just the wings of one insect.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/cognizant+aware+conscious",
+     "gloss": "the formal word for knowing about something, the plain word for knowing or noticing it, awareness or wakefulness or deliberate intent, or the capacity to perceive and feel",
+     "parting": "Cognizant, aware, conscious and sentient all have to do with perceiving or knowing, though sentient usually names a broader capacity. Cognizant, aware and conscious can all mean knowing or noticing something: cognizant of the risk, aware of the risk, conscious of the risk. Aware is the plain, general choice, whereas cognizant is more formal. Conscious can draw attention to what someone registers in the mind; it can also describe being awake, or a deliberate act, as in a conscious choice. Sentient chiefly describes the capacity to perceive and feel, as in sentient creatures; it can also mean knowing or noticing something.",
+     "test": "Knowing or noticing something, in a formal tone? Cognizant. Knowing about a risk? Aware, conscious or cognizant. A person awake or an act done on purpose? Conscious. Chiefly describing the capacity to perceive and feel? Sentient. Someone can be aware of the risk, conscious of the risk or, more formally, cognizant of the risk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cognizant",
+       "met": false
+      },
+      {
+       "word": "aware",
+       "met": false
+      },
+      {
+       "word": "conscious",
+       "met": true
+      },
+      {
+       "word": "sentient",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Knowing or noticing something, in a formal tone?",
+        "answer": "Cognizant"
+       },
+       {
+        "question": "Knowing about a risk?",
+        "answer": "Aware, conscious or cognizant"
+       },
+       {
+        "question": "A person awake or an act done on purpose?",
+        "answer": "Conscious"
+       },
+       {
+        "question": "Chiefly describing the capacity to perceive and feel?",
+        "answer": "Sentient"
+       }
+      ],
+      "rest": "Someone can be aware of the risk, conscious of the risk or, more formally, cognizant of the risk."
+     }
+    }
+   ],
    "number": 22,
    "previous": "02f6a858",
    "next": "67416b5c",
@@ -938,7 +1650,51 @@
     }
    ],
    "explanation": "To accommodate yourself to something is to adjust what you do to suit it. The old man lets the current decide where he goes under and where he comes up, and even his words follow the water, in with the “whirl” and out with the “swirl.” Asked what his three phrases mean, he answers plainly. He learned to move on land where he was born and in water where he grew up. He has followed the current so often that he now does it without thinking. That is what he calls “destiny.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/adapt+adjust+accommodate",
+     "gloss": "fitting new conditions, correcting a fit or getting used to circumstances, or making room for needs",
+     "parting": "Adapt, adjust and accommodate can all describe changes made to suit circumstances. Even when two of these words describe the same change, what the speaker stresses can differ. Adapt emphasizes becoming suitable for new conditions or making something suitable for a purpose. Adjust often describes a smaller correction, but adjusting to a new life can involve substantial change. Accommodate often means making room for someone’s needs or wishes; to accommodate oneself to something means to change one’s own ways to fit circumstances. Adapting to a new job and adjusting to one can describe the same process, with no reliable difference in size or difficulty.",
+     "test": "The two everyday verbs for getting used to a new job? Adapt or adjust. Changing a novel to suit the stage? Adapt. The usual word for correcting a fit or position? Adjust. Making room for someone’s needs or wishes? Accommodate. For getting used to new circumstances, adapt and adjust both fit, while “accommodate oneself to” is a more formal alternative.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "adapt",
+       "met": false
+      },
+      {
+       "word": "adjust",
+       "met": false
+      },
+      {
+       "word": "accommodate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The two everyday verbs for getting used to a new job?",
+        "answer": "Adapt or adjust"
+       },
+       {
+        "question": "Changing a novel to suit the stage?",
+        "answer": "Adapt"
+       },
+       {
+        "question": "The usual word for correcting a fit or position?",
+        "answer": "Adjust"
+       },
+       {
+        "question": "Making room for someone’s needs or wishes?",
+        "answer": "Accommodate"
+       }
+      ],
+      "rest": "For getting used to new circumstances, adapt and adjust both fit, while “accommodate oneself to” is a more formal alternative."
+     }
+    }
+   ],
    "number": 25,
    "previous": "e976a4f5",
    "next": "e2e9ff35",
@@ -975,7 +1731,47 @@
     }
    ],
    "explanation": "When Ch’ing becomes oblivious of a possible reward, the thought of it slips completely out of his mind. To save his “vital power,” the energy he needs for the work, he first brings his mind to “absolute quiescence,” or complete stillness. It takes three days to forget the reward, five to forget fame, and seven to forget even his own body. Only then can he see the shape of the stand in a tree and bring it out of the wood.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivious+heedless+unaware",
+     "gloss": "not noticing, paying too little attention and not knowing",
+     "parting": "Oblivious, heedless and unaware describe someone’s awareness of a situation or the care they give it. The difference is whether you mean what the person notices, takes seriously or knows. Oblivious and unaware can both mean not knowing or noticing something. Oblivious often makes that lapse more striking, especially when your mind is elsewhere, though what you miss does not have to be obvious to everyone. Unaware simply says you do not know something, without explaining why. Heedless emphasizes giving too little attention or care, often to consequences or another person, and does not have to mean knowingly ignoring a warning. Someone can be both unaware of a risk and heedless in failing to consider it.",
+     "test": "Not knowing or noticing? Unaware or oblivious. Giving too little attention or care? Heedless. Simply not knowing, without saying why? Unaware. Oblivious and unaware can overlap, with oblivious often emphasizing the lapse of awareness; context decides the cause and how blameworthy it is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivious",
+       "met": true
+      },
+      {
+       "word": "heedless",
+       "met": false
+      },
+      {
+       "word": "unaware",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not knowing or noticing?",
+        "answer": "Unaware or oblivious"
+       },
+       {
+        "question": "Giving too little attention or care?",
+        "answer": "Heedless"
+       },
+       {
+        "question": "Simply not knowing, without saying why?",
+        "answer": "Unaware"
+       }
+      ],
+      "rest": "Oblivious and unaware can overlap, with oblivious often emphasizing the lapse of awareness; context decides the cause and how blameworthy it is."
+     }
+    }
+   ],
    "number": 26,
    "previous": "ef4dca85",
    "next": "814c7845",
@@ -1012,7 +1808,47 @@
     }
    ],
    "explanation": "An irritable man is easily annoyed. Even he keeps his temper when an empty boat is about to hit his, because there is no one to blame. Put someone in the other boat and the shouting starts. Now I Liao asks the prince to imagine being that empty boat. If he can let go of the need to have his own way, what will anyone find to quarrel with him about?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/fretful+fractious+irritable",
+     "gloss": "quarrelsome temper or unruliness, readiness to be annoyed, and distress or irritation",
+     "parting": "Fractious, irritable and fretful can all describe someone cranky and unsettled. Fractious can draw attention to how hard the person is to manage, irritable to how easily they get annoyed and fretful to how their distress shows. Irritable means easily annoyed. Fractious can mean much the same, often suggesting quarrelsome bad temper; it also means unruly or difficult to manage. Fretful describes distress or irritation, often showing in restless movement or complaining. The same tired child can be irritable, fractious and fretful all at once.",
+     "test": "Quarrelsome or difficult to manage? Fractious. Easily annoyed? Irritable or fractious. Distress or irritation showing in unsettled behavior? Fretful. Several can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fractious",
+       "met": false
+      },
+      {
+       "word": "irritable",
+       "met": true
+      },
+      {
+       "word": "fretful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quarrelsome or difficult to manage?",
+        "answer": "Fractious"
+       },
+       {
+        "question": "Easily annoyed?",
+        "answer": "Irritable or fractious"
+       },
+       {
+        "question": "Distress or irritation showing in unsettled behavior?",
+        "answer": "Fretful"
+       }
+      ],
+      "rest": "Several can describe the same person."
+     }
+    }
+   ],
    "number": 27,
    "previous": "e2e9ff35",
    "next": "2f0251ee",
@@ -1049,7 +1885,47 @@
     }
    ],
    "explanation": "“Anxious to get a shot” means eager for the chance. We can see the eagerness in the way Chuang Tzŭ gathers up his clothes and strides after the bird. The mantis is so intent on the cicada that it fails to see the bird coming. The bird in turn is so intent on the mantis that it forgets to keep clear of a man. Chuang Tzŭ sees himself doing the same thing. All his attention is on the bird, and now he is the one being chased away by the park-keeper.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/anxious+apprehensive+nervous",
+     "gloss": "everyday worry, a more formal word for unease about something unpleasant that may happen, and an on-edge or easily agitated state",
+     "parting": "Anxious, apprehensive and nervous all describe worry or unease, and any of them may fit someone facing an exam. Anxious is the broad everyday word for concern about what may lie ahead; anxious to can also mean eager, sometimes with worry mixed in. Apprehensive is more formal and looks ahead to something unpleasant that may happen. Nervous emphasizes being on edge or easily agitated, either before a particular event or as a general tendency: a nervous laugh.",
+     "test": "Worried about what might go wrong in an exam? *Anxious*, *apprehensive* or *nervous*. Anticipating something unpleasant, in a more formal word? *Apprehensive*. Feeling on edge or easily agitated? *Nervous*. All three can describe the same feeling before an event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "anxious",
+       "met": true
+      },
+      {
+       "word": "apprehensive",
+       "met": false
+      },
+      {
+       "word": "nervous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Worried about what might go wrong in an exam?",
+        "answer": "Anxious, apprehensive or nervous"
+       },
+       {
+        "question": "Anticipating something unpleasant, in a more formal word?",
+        "answer": "Apprehensive"
+       },
+       {
+        "question": "Feeling on edge or easily agitated?",
+        "answer": "Nervous"
+       }
+      ],
+      "rest": "All three can describe the same feeling before an event."
+     }
+    }
+   ],
    "number": 28,
    "previous": "814c7845",
    "next": "8c9405fd",
@@ -1086,7 +1962,47 @@
     }
    ],
    "explanation": "To saunter is to walk slowly, with a casual air. The man is already late, just when we might expect him to hurry. He makes his bow of respect, his “obeisance,” like the others, but while they stand waiting with their brushes ready, he goes home, takes off his clothes and squats down at his ease. The prince takes that ease as the mark of a true artist.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/saunter+amble+stroll+mosey",
+     "gloss": "casual, easy or leisurely walking",
+     "parting": "Saunter, amble and stroll all describe easy, unhurried walking, and often any of them could describe the same walk. Saunter can bring out a casual, unconcerned air; amble draws attention to the easy pace; stroll is an everyday word for leisurely walking, often for pleasure. These are possible emphases, not separate kinds of walk, and none rules out a definite destination.",
+     "test": "A walk that suggests a casual air? Saunter. An easy, unhurried walk? Saunter, amble or stroll. A familiar word for leisurely walking? Stroll. Amble draws attention to the easy pace.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "saunter",
+       "met": true
+      },
+      {
+       "word": "amble",
+       "met": false
+      },
+      {
+       "word": "stroll",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A walk that suggests a casual air?",
+        "answer": "Saunter"
+       },
+       {
+        "question": "An easy, unhurried walk?",
+        "answer": "Saunter, amble or stroll"
+       },
+       {
+        "question": "A familiar word for leisurely walking?",
+        "answer": "Stroll"
+       }
+      ],
+      "rest": "Amble draws attention to the easy pace."
+     }
+    }
+   ],
    "number": 29,
    "previous": "2f0251ee",
    "next": "8da70eae",
@@ -1160,7 +2076,47 @@
     }
    ],
    "explanation": "Dexterity is skill in using the hands. The stone-mason can swing his adze, a tool like an ax, close enough to shave off a scab as thin as a fly’s wing. Only when he speaks of losing his “material” do we see how much his dexterity depended on the man who sat still. Hui Tzŭ was Chuang Tzŭ’s “material.” Just as the stone-mason needed a man who could sit perfectly still, Chuang Tzŭ needed a friend who could argue with him. Now that Hui Tzŭ is dead, he has no one to talk to in quite that way.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/facility+dexterity+knack",
+     "gloss": "ease in doing something, nimble skill and a particular ability",
+     "parting": "Facility, dexterity and knack all name an ability to do something well, though they point to different things: ease, quick, exact handling or one particular skill. Facility suggests ease and readiness that make the work look effortless. The word can also carry a warning that work someone produces too easily may be shallow, as in a writer’s fatal facility. Dexterity is quick, precise skill, especially with the hands, as in manual dexterity. It can also be mental skill, as a good debater shows. Knack is the everyday word for a particular, often unexplained ability to do one thing well: a knack for parallel parking.",
+     "test": "Ease that makes work look effortless? *Facility*. Quick, exact handling? *Dexterity*. A particular ability to do one thing well, often hard to explain? *Knack*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "facility",
+       "met": false
+      },
+      {
+       "word": "dexterity",
+       "met": true
+      },
+      {
+       "word": "knack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ease that makes work look effortless?",
+        "answer": "Facility"
+       },
+       {
+        "question": "Quick, exact handling?",
+        "answer": "Dexterity"
+       },
+       {
+        "question": "A particular ability to do one thing well, often hard to explain?",
+        "answer": "Knack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "8da70eae",
    "next": "55f2b041",
@@ -1197,7 +2153,47 @@
     }
    ],
    "explanation": "To converse is to talk with someone. The “raison d’être” of a thing is its reason for being. Once you have the fish you can forget the trap, and once you have the idea you can forget the words. What would Chuang Tzŭ like to do with a man who can forget words? Have a good talk. The joke is that talking needs words: he wants a friend who looks past them to the ideas.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/talk+chat+converse",
+     "gloss": "speaking in general, a friendly informal exchange or more formal wording for speaking together",
+     "parting": "Talk, chat and converse can all describe people speaking, though talk is the broadest word and the others differ in manner and formality. Talk is the general word for speaking, whether in conversation or at length without a reply. Chat describes friendly, informal conversation, even when the subject is serious. Converse is a more formal word for taking part in a conversation. You can say that people talked, chatted or conversed over lunch to describe the same exchange: chat emphasizes its informal manner, while converse simply makes the wording more formal. None guarantees that the participants listen attentively.",
+     "test": "Speaking in general? Talk. Emphasizing friendly informality? Chat. A more formal way to say people are speaking together? Converse. People can talk, chat or converse over lunch.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "talk",
+       "met": false
+      },
+      {
+       "word": "chat",
+       "met": false
+      },
+      {
+       "word": "converse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Speaking in general?",
+        "answer": "Talk"
+       },
+       {
+        "question": "Emphasizing friendly informality?",
+        "answer": "Chat"
+       },
+       {
+        "question": "A more formal way to say people are speaking together?",
+        "answer": "Converse"
+       }
+      ],
+      "rest": "People can talk, chat or converse over lunch."
+     }
+    }
+   ],
    "number": 32,
    "previous": "4bf12373",
    "next": "6f09b9e5",
@@ -1234,7 +2230,47 @@
     }
    ],
    "explanation": "Tzŭ Kung is abashed, embarrassed by the answer to his own question. When Tzŭ Kung asks what is the matter, he has just seen his friend in worn-out shoes, leaning on a stalk. Yüan Hsien answers as if his visitor had asked what was wrong with his character. He says there would be something the matter with him if he could not live by what he had learned. He is simply poor. And when the smiling host mentions making a show with horses and carriages, we remember the chariot too big for the street.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/mortified+abashed+chastened",
+     "gloss": "intensely embarrassed, flustered or ashamed, and humbled or subdued",
+     "parting": "Mortified, abashed and chastened can all describe how someone feels during or after an uncomfortable experience. Mortified and abashed can both describe embarrassment: mortified emphasizes extreme embarrassment or humiliation, and you can feel it over someone else’s behavior as well as your own. Abashed means embarrassed, disconcerted or ashamed, often with a loss of confidence. Chastened emphasizes being humbled or subdued by experience, a rebuke or a setback. A person can be both mortified and abashed after a mistake, while chastened brings out how the experience humbled them and leaves open whether their behavior will change for good.",
+     "test": "Intensely embarrassed or ashamed? Mortified. Embarrassed enough to lose your composure? Abashed or mortified. Humbled or subdued by experience? Chastened.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mortified",
+       "met": false
+      },
+      {
+       "word": "abashed",
+       "met": true
+      },
+      {
+       "word": "chastened",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intensely embarrassed or ashamed?",
+        "answer": "Mortified"
+       },
+       {
+        "question": "Embarrassed enough to lose your composure?",
+        "answer": "Abashed or mortified"
+       },
+       {
+        "question": "Humbled or subdued by experience?",
+        "answer": "Chastened"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "55f2b041",
    "next": "ff209e68",
@@ -1271,7 +2307,47 @@
     }
    ],
    "explanation": "The ox “fares sumptuously,” which means it eats splendidly. The word makes the ox sound almost enviable even after we have been told it is meant for sacrifice. By the end it is the neglected calf that looks lucky. Chuang Tzŭ leaves the envoy to guess which animal he would rather be. Like the calf, he would rather be left alone, even if it means giving up the comforts the prince could offer him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luxury-and-comfort/k/luxurious+sumptuous+opulent",
+     "gloss": "rich comfort or pleasure, elaborate richness, and wealth or its splendid display",
+     "parting": "Luxurious, sumptuous and opulent all suggest luxury, and any of them may describe the same room or fabric. Luxurious emphasizes rich comfort or pleasure. Sumptuous suggests splendid, elaborate richness, often in food, fabric or decoration. Opulent emphasizes the appearance of great wealth and splendor. When it describes a person or family, it can simply mean wealthy. These are differences of emphasis, not a division between comfort, beauty and expense: a sumptuous room can be comfortable, and a luxurious one can look opulent.",
+     "test": "Rich comfort or pleasure? *Luxurious*. Splendid richness in a gown or its fabric? *Sumptuous* or *opulent*. An appearance of great wealth? *Opulent*. The three words emphasize different qualities; more than one may fit the same thing.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "luxurious",
+       "met": false
+      },
+      {
+       "word": "sumptuous",
+       "met": true
+      },
+      {
+       "word": "opulent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Rich comfort or pleasure?",
+        "answer": "Luxurious"
+       },
+       {
+        "question": "Splendid richness in a gown or its fabric?",
+        "answer": "Sumptuous or opulent"
+       },
+       {
+        "question": "An appearance of great wealth?",
+        "answer": "Opulent"
+       }
+      ],
+      "rest": "The three words emphasize different qualities; more than one may fit the same thing."
+     }
+    }
+   ],
    "number": 34,
    "previous": "6f09b9e5",
    "next": null,

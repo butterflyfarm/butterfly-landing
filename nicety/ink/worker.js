@@ -12,8 +12,9 @@ export default {
     if (request.method !== 'GET' && request.method !== 'HEAD') return notFound()
     // a file that is simply missing (a picture, a font) is not a page
     if (/\.[a-z0-9]{2,5}$/i.test(path)) return notFound()
+    // asked for afresh: what the browser says it already holds is about its own address, not this page
     const page = async (at) => {
-      const found = await env.ASSETS.fetch(new Request(new URL(at, url), { headers: request.headers }))
+      const found = await env.ASSETS.fetch(new Request(new URL(at, url), { method: request.method }))
       if (!found.ok) return null
       const headers = new Headers(found.headers)
       headers.set('cache-control', 'no-store')

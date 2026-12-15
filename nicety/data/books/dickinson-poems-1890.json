@@ -65,7 +65,55 @@
     }
    ],
    "explanation": "To suffuse is to spread through or over something. The poem opens in glee because four have reached land, then counts the forty who went down. When the shipwreck is told on winter nights and the children ask about the forty, a silence suffuses the story, and a softness suffuses the teller’s eye: no one gives an account of grief, yet it fills the telling. Suffuse usually describes light, color or feeling, so applying it to silence makes the silence seem to enter every part of the story. The unanswered question changes the meaning of the survivors’ joy, and only the waves reply.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/suffuse+flood+fill",
+     "gloss": "spreading through or over, arriving or existing in abundance, taking up all or nearly all the space, and being present throughout",
+     "parting": "Suffuse, flood, fill and pervade can all describe light, a smell or a feeling occupying a place. Suffuse emphasizes spreading through or over it, often as color or light does. Flood suggests abundance, whether arriving or already present. Fill is the everyday choice when something takes up all or nearly all of a space. Pervade emphasizes that something, such as a smell, is present in every part of a place. Light can suffuse, flood, fill or pervade the same room: the choice changes emphasis, not necessarily the event.",
+     "test": "Emphasizing a spreading presence? *Suffuse*. Arriving or present in abundance? *Flood*. Taking up all or nearly all the space, said plainly? *Fill*. Emphasizing that a smell or feeling reaches every part of a place? *Pervade*. More than one can describe the same light or feeling.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "suffuse",
+       "met": true
+      },
+      {
+       "word": "flood",
+       "met": false
+      },
+      {
+       "word": "fill",
+       "met": false
+      },
+      {
+       "word": "pervade",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a spreading presence?",
+        "answer": "Suffuse"
+       },
+       {
+        "question": "Arriving or present in abundance?",
+        "answer": "Flood"
+       },
+       {
+        "question": "Taking up all or nearly all the space, said plainly?",
+        "answer": "Fill"
+       },
+       {
+        "question": "Emphasizing that a smell or feeling reaches every part of a place?",
+        "answer": "Pervade"
+       }
+      ],
+      "rest": "More than one can describe the same light or feeling."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "85f77607",
@@ -112,7 +160,47 @@
     }
    ],
    "explanation": "To saunter is to walk slowly and casually, without an air of urgency. The repeated word gives the passing presence a relaxed pace. The speaker pictures how slowly it passed and how easily their paths might have crossed. The violets bring that possibility within a hand’s reach, an hour too late. Saunter makes the loss poignant because nothing hurried past too quickly to be reached.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/saunter+amble+stroll+mosey",
+     "gloss": "casual, easy or leisurely walking",
+     "parting": "Saunter, amble and stroll all describe easy, unhurried walking, and often any of them could describe the same walk. Saunter can bring out a casual, unconcerned air; amble draws attention to the easy pace; stroll is an everyday word for leisurely walking, often for pleasure. These are possible emphases, not separate kinds of walk, and none rules out a definite destination.",
+     "test": "A walk that suggests a casual air? Saunter. An easy, unhurried walk? Saunter, amble or stroll. A familiar word for leisurely walking? Stroll. Amble draws attention to the easy pace.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "saunter",
+       "met": true
+      },
+      {
+       "word": "amble",
+       "met": false
+      },
+      {
+       "word": "stroll",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A walk that suggests a casual air?",
+        "answer": "Saunter"
+       },
+       {
+        "question": "An easy, unhurried walk?",
+        "answer": "Saunter, amble or stroll"
+       },
+       {
+        "question": "A familiar word for leisurely walking?",
+        "answer": "Stroll"
+       }
+      ],
+      "rest": "Amble draws attention to the easy pace."
+     }
+    }
+   ],
    "number": 2,
    "previous": "3c00702a",
    "next": "b41a85ff",
@@ -158,7 +246,55 @@
     }
    ],
    "explanation": "An anodyne is something that relieves pain. The heart’s wishes grow smaller as the poem proceeds, moving from pleasure to relief, then sleep, and finally release from suffering itself. Little anodynes suggests modest comforts rather than a cure. The word also describes bland, inoffensive remarks, but this use keeps its older connection with easing pain. The repeated and then makes each reduced demand feel like another concession.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/remedy+antidote",
+     "gloss": "what treats or relieves, what counteracts, what soothes, and what cures all or is said to do so",
+     "parting": "Remedy, antidote, anodyne and panacea all name real or supposed ways of helping with illness or trouble. Remedy is the broad word for a treatment or a way to relieve or put right a problem. An antidote counteracts a poison, or figuratively a harmful influence: laughter as an antidote to stress. An anodyne relieves pain or distress, with the emphasis on soothing rather than curing. Both an antidote and an anodyne can therefore be remedies. As an adjective, anodyne also means bland and inoffensive. A panacea is a cure-all or something presented as one, often mentioned skeptically: the reform is no panacea.",
+     "test": "The broad word for a treatment or solution? *Remedy*. Which word emphasizes counteracting a poison or another harm? *Antidote*. Which word emphasizes soothing pain or distress? *Anodyne*. A cure-all, or something presented as one? *Panacea*. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remedy",
+       "met": false
+      },
+      {
+       "word": "antidote",
+       "met": false
+      },
+      {
+       "word": "anodyne",
+       "met": true
+      },
+      {
+       "word": "panacea",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad word for a treatment or solution?",
+        "answer": "Remedy"
+       },
+       {
+        "question": "Which word emphasizes counteracting a poison or another harm?",
+        "answer": "Antidote"
+       },
+       {
+        "question": "Which word emphasizes soothing pain or distress?",
+        "answer": "Anodyne"
+       },
+       {
+        "question": "A cure-all, or something presented as one?",
+        "answer": "Panacea"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 3,
    "previous": "85f77607",
    "next": "44d42db3",
@@ -229,7 +365,78 @@
     }
    ],
    "explanation": "Venerable describes something respected for its age and history. Taking the book’s hand turns reading into a courteous meeting with that history, while its pages become passages back in time. The named writers once lived as ordinary people, before becoming subjects of scholarship. Yet the visitor cannot stay or reveal everything. Tantalize captures the resulting desire for more, with the book offering access to a vanished world while keeping much of it out of reach.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/venerable+elderly+aged",
+     "gloss": "deeply respected, old in ordinary use or old in formal use",
+     "parting": "Venerable, elderly and aged can describe the same older person. Venerable emphasizes respect, often associated with age, wisdom or long history. Elderly describes someone old or aging; aged, pronounced with two syllables, means old and is more formal. Elderly can sound gentler than old, but politeness depends on context and neither elderly nor aged necessarily means someone is frail. With one syllable, aged can simply state an age, as in aged forty.",
+     "test": "Emphasizing respect, often associated with age? Venerable. Describing advanced age in ordinary use? Elderly. Describing advanced age more formally? Aged. The same person can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venerable",
+       "met": true
+      },
+      {
+       "word": "elderly",
+       "met": false
+      },
+      {
+       "word": "aged",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing respect, often associated with age?",
+        "answer": "Venerable"
+       },
+       {
+        "question": "Describing advanced age in ordinary use?",
+        "answer": "Elderly"
+       },
+       {
+        "question": "Describing advanced age more formally?",
+        "answer": "Aged"
+       }
+      ],
+      "rest": "The same person can fit all three."
+     }
+    },
+    {
+     "id": "desire-and-love/k/tantalize+tease",
+     "gloss": "arousing desire and provoking someone",
+     "parting": "Both words can describe tempting someone with something they want. To tantalize is to arouse desire, especially by offering a glimpse or promise of something out of reach. To tease is to provoke someone playfully or unkindly, for instance through mockery or a tempting promise. The words overlap when teasing stirs a desire and leaves it unsatisfied; teasing need not involve desire, and tantalizing need not be deliberate.",
+     "test": "Is the emphasis on arousing desire? *Tantalize*. Is the emphasis on provoking someone playfully or unkindly? *Tease*. Dangling a tempting promise can do both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tantalize",
+       "met": true
+      },
+      {
+       "word": "tease",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on arousing desire?",
+        "answer": "Tantalize"
+       },
+       {
+        "question": "Is the emphasis on provoking someone playfully or unkindly?",
+        "answer": "Tease"
+       }
+      ],
+      "rest": "Dangling a tempting promise can do both."
+     }
+    }
+   ],
    "number": 4,
    "previous": "b41a85ff",
    "next": "84596a9f",
@@ -288,7 +495,94 @@
     }
    ],
    "explanation": "To demur is to object or express reluctance. Its restrained tone makes the threatened response startling, as though even a mild disagreement could lead to confinement. “Straightway” means immediately: assent wins the label sane, while objection brings the label dangerous. A discerning eye is one capable of judging well, and the opening gives that observer a view different from the majority’s. The poem questions the power to turn disagreement into a reason for punishment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/demur+object+balk",
+     "gloss": "raise objections or show reluctance, express opposition, or hesitate or refuse to proceed",
+     "parting": "Demur, object and balk can all describe reluctance or opposition to a proposal. Demur is formal and means to raise doubts, voice opposition or show reluctance. Object more plainly means to voice disapproval or disagreement. Balk emphasizes hesitating or refusing to accept or undertake something. Demurring can be firm, objecting can be polite and any of these responses may change later; the words do not fix the speaker’s tone or final decision.",
+     "test": "Using a more formal word for raising doubts, speaking against something or showing reluctance? Demur. Voicing an objection to a proposal? Demur or object. Hesitating to go ahead with a proposal? Demur or balk. Balk can also describe a horse that stops and refuses to go on.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "demur",
+       "met": true
+      },
+      {
+       "word": "object",
+       "met": false
+      },
+      {
+       "word": "balk",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Using a more formal word for raising doubts, speaking against something or showing reluctance?",
+        "answer": "Demur"
+       },
+       {
+        "question": "Voicing an objection to a proposal?",
+        "answer": "Demur or object"
+       },
+       {
+        "question": "Hesitating to go ahead with a proposal?",
+        "answer": "Demur or balk"
+       }
+      ],
+      "rest": "Balk can also describe a horse that stops and refuses to go on."
+     }
+    },
+    {
+     "id": "wisdom-and-folly/k/astute+perspicacious+discerning",
+     "gloss": "shrewd practical sense, keen insight, sensitive judgment and foresight",
+     "parting": "Astute, perspicacious, discerning and prescient can all describe someone who sees what others miss, but prescient singles out the ability to see what is coming. Astute often emphasizes a shrewd grasp of situations and opportunities. Perspicacious is more formal and points to seeing what is not obvious. Discerning often describes someone who notices fine differences or recognizes quality. The first three can all describe the same observer. Prescient means anticipating what will happen, and that foresight may depend on any of those qualities.",
+     "test": "A shrewd reading of a practical situation foremost? Astute. Keen insight, in a more formal word? Perspicacious. Noticing fine differences, especially in quality? Discerning. Anticipating what will happen? Prescient. The first three can be close in meaning.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "astute",
+       "met": false
+      },
+      {
+       "word": "perspicacious",
+       "met": false
+      },
+      {
+       "word": "discerning",
+       "met": true
+      },
+      {
+       "word": "prescient",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shrewd reading of a practical situation foremost?",
+        "answer": "Astute"
+       },
+       {
+        "question": "Keen insight, in a more formal word?",
+        "answer": "Perspicacious"
+       },
+       {
+        "question": "Noticing fine differences, especially in quality?",
+        "answer": "Discerning"
+       },
+       {
+        "question": "Anticipating what will happen?",
+        "answer": "Prescient"
+       }
+      ],
+      "rest": "The first three can be close in meaning."
+     }
+    }
+   ],
    "number": 5,
    "previous": "44d42db3",
    "next": "feebd504",
@@ -338,7 +632,43 @@
     }
    ],
    "explanation": "Unmoved means untouched by feeling, and Dickinson repeats it so that it falls like a closed door: the soul is not stirred when a chariot stops at her gate, or even when an emperor kneels on her doormat. Once she has chosen her company, no one else should obtrude, pushing in where they are not wanted. From a whole nation she can choose one person and then shut her attention like a valve, hard and final as stone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/impassive+unmoved",
+     "gloss": "showing or feeling little emotion, and not emotionally affected or persuaded",
+     "parting": "Impassive and unmoved can both describe a person’s response to an event. Impassive describes a face or manner that shows little or no feeling, whatever may be felt inside. It can also describe someone who feels no emotion. Unmoved describes someone who is not emotionally affected or persuaded by what happens. The same person can be both, but a blank expression does not prove an unchanged mind, and someone who remains unmoved may show plenty of feeling.",
+     "test": "A face or manner that gives little feeling away? *Impassive*. Feeling no emotion in response to an event? *Impassive* or *unmoved*. Still holding to an opinion despite an argument against it? *Unmoved*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impassive",
+       "met": false
+      },
+      {
+       "word": "unmoved",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A face or manner that gives little feeling away?",
+        "answer": "Impassive"
+       },
+       {
+        "question": "Feeling no emotion in response to an event?",
+        "answer": "Impassive or unmoved"
+       },
+       {
+        "question": "Still holding to an opinion despite an argument against it?",
+        "answer": "Unmoved"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "84596a9f",
    "next": "0c9e11f6",
@@ -388,7 +718,47 @@
     }
    ],
    "explanation": "Gallant praises spirited courage in the face of difficulty. The poem gives its higher praise to people whose struggles remain inside them and earn no public recognition. Military images such as cavalry, ranks and uniforms create the ceremony that ordinary life withholds. Calling these unseen efforts gallanter changes the measure of bravery from visible action to what someone quietly endures.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/valiant+gallant+heroic",
+     "gloss": "courage or determination, spirited bravery, and exceptional courage or effort",
+     "parting": "Valiant, gallant and heroic can all praise the courage shown in an act or the effort someone makes. Valiant often brings out brave determination; gallant can suggest spirited or honorable courage. Neither valiant nor gallant requires failure or a showy manner. Heroic describes courage or effort that the speaker sees as exceptional, though it need not imply greater bravery than valiant or gallant. In a separate sense, gallant means courteous and attentive, especially toward women.",
+     "test": "Brave determination? *Valiant* or *gallant*. Emphasizing spirited courage? *Gallant*. Courage or effort seen as exceptional? *Heroic*. Valiant and gallant can both praise the same brave effort. None of the three tells you whether it succeeded or where it ranks on a scale of bravery.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "valiant",
+       "met": false
+      },
+      {
+       "word": "gallant",
+       "met": true
+      },
+      {
+       "word": "heroic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Brave determination?",
+        "answer": "Valiant or gallant"
+       },
+       {
+        "question": "Emphasizing spirited courage?",
+        "answer": "Gallant"
+       },
+       {
+        "question": "Courage or effort seen as exceptional?",
+        "answer": "Heroic"
+       }
+      ],
+      "rest": "Valiant and gallant can both praise the same brave effort. None of the three tells you whether it succeeded or where it ranks on a scale of bravery."
+     }
+    }
+   ],
    "number": 7,
    "previous": "feebd504",
    "next": "b7c054a8",
@@ -434,7 +804,47 @@
     }
    ],
    "explanation": "To recollect is to bring something back to memory. Dickinson makes pain itself unable to remember when it began or whether a painless day ever existed. The difficulty is not simply recalling a date. Suffering seems to erase the evidence that life could be otherwise. Giving pain a past and future of its own conveys how completely it can occupy awareness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/remember+recall+recollect",
+     "gloss": "keeping information in mind, bringing it back or not forgetting to do something; bringing something back to mind; and calling something back to mind, more formally",
+     "parting": "Remember, recall and recollect overlap in bringing the past to mind. Remember is the broad everyday word: it can mean keeping information as well as retrieving it, and “remember to” introduces something you must not forget to do. Recall and recollect commonly focus on bringing something back to mind; recollect is more formal. Either can describe a hard search or a memory that comes easily. The difference is not that recall is effortless and recollect takes work.",
+     "test": "Keeping information in mind, or not forgetting to do something? Remember. Bringing an event or detail back to mind? Remember, recall or recollect. Bringing something back to mind in a more formal tone? Recollect. The word alone does not tell us how much effort was needed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remember",
+       "met": false
+      },
+      {
+       "word": "recall",
+       "met": false
+      },
+      {
+       "word": "recollect",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keeping information in mind, or not forgetting to do something?",
+        "answer": "Remember"
+       },
+       {
+        "question": "Bringing an event or detail back to mind?",
+        "answer": "Remember, recall or recollect"
+       },
+       {
+        "question": "Bringing something back to mind in a more formal tone?",
+        "answer": "Recollect"
+       }
+      ],
+      "rest": "The word alone does not tell us how much effort was needed."
+     }
+    }
+   ],
    "number": 8,
    "previous": "0c9e11f6",
    "next": "1d3506f4",
@@ -488,7 +898,55 @@
     }
    ],
    "explanation": "To renounce something is to give it up deliberately, often with a formal air. The butterflies renounce their drams, or small drinks, as though they had made a solemn promise to stop drinking. The speaker means to drink in even more summer air and dew. The sight of this little tippler, or habitual drinker, leaning against the sun will have the seraphs waving their snowy hats and the saints running to the windows.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/renounce+renege+abjure",
+     "gloss": "deliberately giving up a claim or way of life, going back on a promise, solemnly giving something up, or taking back a statement or saying you no longer hold a belief",
+     "parting": "Renounce, renege, abjure and recant can all describe a break with an earlier position or commitment. Renounce, abjure and recant describe giving something up or taking it back. Renounce means deliberately giving up a claim, title, belief or way of life, often through a formal declaration. Abjure adds solemnity to that kind of formal rejection, as in abjuring a faith or cause. Recant means formally or publicly taking back a statement or declaring that one no longer holds a belief; pressure may prompt it but is not required. To renege is to go back on a promise or a deal, most often followed by “on”: renege on the agreement.",
+     "test": "Giving up a habit without making a solemn declaration? *Renounce*. Going back on a promise or agreement? *Renege*. Solemnly rejecting a belief or cause? *Abjure* or *renounce*. Formally or publicly taking back a statement or declared belief? *Recant*. Abjure gives the rejection a more solemn tone.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "renounce",
+       "met": true
+      },
+      {
+       "word": "renege",
+       "met": false
+      },
+      {
+       "word": "abjure",
+       "met": false
+      },
+      {
+       "word": "recant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving up a habit without making a solemn declaration?",
+        "answer": "Renounce"
+       },
+       {
+        "question": "Going back on a promise or agreement?",
+        "answer": "Renege"
+       },
+       {
+        "question": "Solemnly rejecting a belief or cause?",
+        "answer": "Abjure or renounce"
+       },
+       {
+        "question": "Formally or publicly taking back a statement or declared belief?",
+        "answer": "Recant"
+       }
+      ],
+      "rest": "Abjure gives the rejection a more solemn tone."
+     }
+    }
+   ],
    "number": 9,
    "previous": "b7c054a8",
    "next": "3da54f0e",
@@ -534,7 +992,55 @@
     }
    ],
    "explanation": "Robust means strong, healthy and able to withstand strain. The reader’s spirit gains that strength as though words were food and drink. The poem then changes its image from nourishment to flight, making a book a gift of wings. Robust gives reading a sustaining effect rather than treating it only as an escape.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/robust+sturdy+stalwart",
+     "gloss": "vigorous or resilient, solidly built, loyal and dependable, and thick and strong, heavyset or determined",
+     "parting": "Robust, sturdy, stalwart and stout can all express strength, and their uses overlap. Robust often points to vigorous health or resistance to strain. Sturdy emphasizes a solid build and can also praise firmness of character. Stalwart commonly describes someone loyal and dependable; it can also describe someone strongly built, though that use is more old-fashioned. Stout describes a thick and strong object, a heavy build or firm courage and resistance. A supporter may be stout, sturdy or stalwart, and the same object may be both robust and sturdy.",
+     "test": "Mainly vigorous health? *Robust*. Is a cabinet built solidly enough to stand up to rough treatment? *Robust* or *sturdy*. Dependable loyalty? *Stalwart*. Thickness and strength, or determined resistance? *Stout*. Stalwart can also mean strongly built, an older use.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "robust",
+       "met": true
+      },
+      {
+       "word": "sturdy",
+       "met": false
+      },
+      {
+       "word": "stalwart",
+       "met": false
+      },
+      {
+       "word": "stout",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly vigorous health?",
+        "answer": "Robust"
+       },
+       {
+        "question": "Is a cabinet built solidly enough to stand up to rough treatment?",
+        "answer": "Robust or sturdy"
+       },
+       {
+        "question": "Dependable loyalty?",
+        "answer": "Stalwart"
+       },
+       {
+        "question": "Thickness and strength, or determined resistance?",
+        "answer": "Stout"
+       }
+      ],
+      "rest": "Stalwart can also mean strongly built, an older use."
+     }
+    }
+   ],
    "number": 10,
    "previous": "1d3506f4",
    "next": "6c826980",
@@ -580,7 +1086,39 @@
     }
    ],
    "explanation": "Enmity is deep hostility or the state of being enemies. Treating it as a task that might be finished makes hatred sound like a costly occupation. The speaker finds life too short to complete it and chooses the little toil of love instead. That modest phrase resists a grand declaration of virtue. The poem favors affection through a practical calculation of what a limited life can hold.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/enmity+hostility",
+     "gloss": "deep, often lasting ill will or being enemies, and unfriendliness or opposition",
+     "parting": "Enmity and hostility can both express ill will, though hostility can also mean opposition. Enmity emphasizes deep ill will or the state of being enemies, often between families, rivals or nations with a history of conflict. Hostility is broader, covering unfriendly feeling, opposition or its expression in a glance, a vote or a crowd. It can flare briefly or last for years. Enmity often sounds more settled, but duration alone does not separate the words.",
+     "test": "Deep ill will or a state of being enemies? *Enmity* or *hostility*. The broader word for unfriendliness or opposition, whether brief or lasting? *Hostility*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enmity",
+       "met": true
+      },
+      {
+       "word": "hostility",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep ill will or a state of being enemies?",
+        "answer": "Enmity or hostility"
+       },
+       {
+        "question": "The broader word for unfriendliness or opposition, whether brief or lasting?",
+        "answer": "Hostility"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "3da54f0e",
    "next": "49ec91be",
@@ -672,7 +1210,47 @@
     }
    ],
    "explanation": "To be surfeited is to have so much of something that one grows tired of it. A surfeit is the excess itself. With “Surfeit?” Dickinson asks when she could tire of her friend, and the answer is only when a daffodil tires of dew. The parallel questions make change, hesitation and weariness seem as unlikely as changes in the natural world. Surfeit acknowledges that even good things can become excessive, then playfully refuses that possibility for this attachment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/surfeit+excess+overabundance",
+     "gloss": "a surplus that often suggests overindulgence or weariness, an amount beyond a limit or beyond what is needed, or a supply simply larger than wanted",
+     "parting": "Surfeit, excess and overabundance can all mean more than is wanted, and a table can hold a surfeit, an excess or an overabundance of food. A surfeit is too much, especially of food or pleasure, often until what was welcome grows sickening or tiresome: a surfeit of sweets, a surfeit of advice. An excess is any amount beyond what is needed or allowed. It can often be measured and can also be the difference between a larger figure and a smaller one: an excess of spending over income, excess baggage. Overabundance is the plain, descriptive word for a supply larger than is wanted: an overabundance of deer.",
+     "test": "More food on the table than anyone wants? *Surfeit*, *excess* or *overabundance*. Which word often suggests having so much that it grows tiresome? *Surfeit*. The amount by which spending exceeds income? *Excess*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surfeit",
+       "met": true
+      },
+      {
+       "word": "excess",
+       "met": false
+      },
+      {
+       "word": "overabundance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "More food on the table than anyone wants?",
+        "answer": "Surfeit, excess or overabundance"
+       },
+       {
+        "question": "Which word often suggests having so much that it grows tiresome?",
+        "answer": "Surfeit"
+       },
+       {
+        "question": "The amount by which spending exceeds income?",
+        "answer": "Excess"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "49ec91be",
    "next": "b985059d",
@@ -718,7 +1296,55 @@
     }
    ],
    "explanation": "Fortitude is the strength of mind to bear pain or adversity. The poem locates it in waiting and listening, rather than in taking decisive action. A footstep or a door opening may announce either happiness or disaster. Elysium, a place of blessed happiness in classical tradition, makes the next room seem both close and impossibly distant. Fortitude names the effort required to endure that small physical separation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/mettle+nerve+pluck+fortitude",
+     "gloss": "spirit under trial, steady bravery, spirited resolve and endurance",
+     "parting": "Mettle, nerve, pluck and fortitude can all describe strength in facing difficulty. Mettle emphasizes the spirit and ability a challenge tests. Nerve stresses courage and steadiness under pressure. Pluck is spirited determination, often warmly admired. Fortitude emphasizes courage in bearing pain or adversity. The same ordeal can call for all four.",
+     "test": "Spirit or ability tested by a challenge? *Mettle*. Steadiness under pressure? *Nerve*. Spirited determination? *Pluck*. Endurance of suffering? *Fortitude*. All four can describe the same courage.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mettle",
+       "met": false
+      },
+      {
+       "word": "nerve",
+       "met": false
+      },
+      {
+       "word": "pluck",
+       "met": false
+      },
+      {
+       "word": "fortitude",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirit or ability tested by a challenge?",
+        "answer": "Mettle"
+       },
+       {
+        "question": "Steadiness under pressure?",
+        "answer": "Nerve"
+       },
+       {
+        "question": "Spirited determination?",
+        "answer": "Pluck"
+       },
+       {
+        "question": "Endurance of suffering?",
+        "answer": "Fortitude"
+       }
+      ],
+      "rest": "All four can describe the same courage."
+     }
+    }
+   ],
    "number": 14,
    "previous": "1b5e4427",
    "next": "9b46a8b6",
@@ -781,7 +1407,86 @@
     }
    ],
    "explanation": "Without a stint means without holding back or limiting the amount given. The image of love being poured makes that generosity seem continuous and abundant. Opulence usually means lavish wealth, but the speaker applies it to whatever emotional or spiritual riches might remain after such a gift. She asks what is left to dower her companion with, giving as a bride brings a dowry, and finds she has already surrendered everything. The two words move from unrestricted giving to the search for one last resource.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/stint+skimp",
+     "gloss": "restricting a supply and providing too little",
+     "parting": "Stint and skimp both describe holding back on what is given, spent or used: a hotel can skimp or stint on towels, and either word may criticize providing too little. To stint is to restrict how much is given or used. It can describe a limit someone sets deliberately for themselves, as in stinting oneself of luxuries. Skimp means to provide too little money, effort or material, often to save resources, and commonly suggests that the result suffers. Without stint and unstinting describe giving without holding back.",
+     "test": "Is the emphasis on how much someone is allowed or has available? Stint. Providing too little? Skimp or stint. Both can criticize giving too little; without stint and unstinting mean giving freely.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stint",
+       "met": true
+      },
+      {
+       "word": "skimp",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on how much someone is allowed or has available?",
+        "answer": "Stint"
+       },
+       {
+        "question": "Providing too little?",
+        "answer": "Skimp or stint"
+       }
+      ],
+      "rest": "Both can criticize giving too little; without stint and unstinting mean giving freely."
+     }
+    },
+    {
+     "id": "wealth-and-poverty/k/wealth+riches+affluence",
+     "gloss": "the general word for having plenty of money or property, abundant possessions, a formal word for prosperity, or lavish richness",
+     "parting": "Wealth, riches, affluence and opulence can all describe a family with a fortune, though they differ in tone and emphasis. Wealth is the general word. Riches is plural and can suggest treasure or abundance, no matter where the fortune came from. Affluence is a formal word for prosperity, meaning having plenty of money or resources. Opulence emphasizes great wealth or lavish richness, often evident in surroundings such as rooms or clothes, though it can also name vast resources without describing any display.",
+     "test": "The general word for having a great deal of money or valuable possessions? *Wealth*. A plural word that can suggest abundant possessions or treasure? *Riches*. A formal word for having plenty of money or resources? *Affluence*. Emphasizing great wealth or lavish richness, often visible in the surroundings? *Opulence*. All four words can describe the same family’s prosperity.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wealth",
+       "met": false
+      },
+      {
+       "word": "riches",
+       "met": false
+      },
+      {
+       "word": "affluence",
+       "met": false
+      },
+      {
+       "word": "opulence",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for having a great deal of money or valuable possessions?",
+        "answer": "Wealth"
+       },
+       {
+        "question": "A plural word that can suggest abundant possessions or treasure?",
+        "answer": "Riches"
+       },
+       {
+        "question": "A formal word for having plenty of money or resources?",
+        "answer": "Affluence"
+       },
+       {
+        "question": "Emphasizing great wealth or lavish richness, often visible in the surroundings?",
+        "answer": "Opulence"
+       }
+      ],
+      "rest": "All four words can describe the same family’s prosperity."
+     }
+    }
+   ],
    "number": 15,
    "previous": "b985059d",
    "next": "7a5ec04c",
@@ -839,7 +1544,47 @@
     }
    ],
    "explanation": "To goad is to drive or provoke someone by needling or pressure. The uncertain wait becomes a bee whose threatened sting will not declare itself. Before that image, the speaker can brush aside a summer or store months like balls of thread, as long as the delay has a known end. The counting fingers reach Van Diemen’s Land, now Tasmania, an extravagantly distant endpoint for her arithmetic. Uncertainty defeats those imaginative arrangements. Goad captures the restless pressure of not knowing, rather than the simple duration of waiting.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "persuasion-and-evasion/k/goad+spur+prod",
+     "gloss": "provoking a response, giving someone an incentive or encouragement and pressing someone to act",
+     "parting": "Goad, spur and prod overlap in moving someone to act. Goad often emphasizes irritating provocation or pressure. Spur emphasizes an incentive or encouragement that starts or increases activity. Prod suggests a push or reminder, especially when someone is reluctant or slow; that push need not be mild. The same pressure may goad, spur or prod.",
+     "test": "Irritating pressure or provocation? Goad. An incentive or encouragement? Spur. A nudge or reminder to someone slow to get started? Prod. Several may describe the same prompting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "goad",
+       "met": true
+      },
+      {
+       "word": "spur",
+       "met": false
+      },
+      {
+       "word": "prod",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Irritating pressure or provocation?",
+        "answer": "Goad"
+       },
+       {
+        "question": "An incentive or encouragement?",
+        "answer": "Spur"
+       },
+       {
+        "question": "A nudge or reminder to someone slow to get started?",
+        "answer": "Prod"
+       }
+      ],
+      "rest": "Several may describe the same prompting."
+     }
+    }
+   ],
    "number": 16,
    "previous": "9b46a8b6",
    "next": "ecc60f27",
@@ -885,7 +1630,51 @@
     }
    ],
    "explanation": "An inference is a conclusion drawn from evidence rather than something directly stated. Dickinson supplies the displaced flower’s bewildering surroundings, then leaves the reader to decide what human experience they resemble. Eden suggests a paradise, but the unfamiliar abundance may be overwhelming as well as wonderful. The final invitation makes interpretation part of the poem, while keeping the speaker from spelling out a single authorized meaning.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/inference+corollary+implication",
+     "gloss": "a conclusion someone draws, a direct consequence, and a suggested meaning or a result that follows",
+     "parting": "Inference, corollary and implication all concern what follows from something else. An inference is a conclusion drawn through reasoning. A corollary is a direct consequence of an established statement, or more broadly a natural result of a situation. An implication is something a statement suggests or entails, or a consequence a situation carries. A person may infer an implication or recognize a corollary; the words describe different angles on what follows rather than three separate kinds of outcome.",
+     "test": "A conclusion someone draws? Inference. A further proposition that follows directly from one already proved? Corollary. A meaning that words suggest without stating it? Implication. A practical consequence that follows naturally from a decision? Corollary or implication.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inference",
+       "met": true
+      },
+      {
+       "word": "corollary",
+       "met": false
+      },
+      {
+       "word": "implication",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A conclusion someone draws?",
+        "answer": "Inference"
+       },
+       {
+        "question": "A further proposition that follows directly from one already proved?",
+        "answer": "Corollary"
+       },
+       {
+        "question": "A meaning that words suggest without stating it?",
+        "answer": "Implication"
+       },
+       {
+        "question": "A practical consequence that follows naturally from a decision?",
+        "answer": "Corollary or implication"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "7a5ec04c",
    "next": "85ca02a5",
@@ -922,7 +1711,47 @@
     }
    ],
    "explanation": "Gracious means kind and generous in the way someone receives or treats another. The river asks the much larger sea for a welcoming response and offers smaller brooks to bring with it. The poem gives no answer from the sea. Its final “Take me!” states plainly the wish beneath the courteous appeal: to be received.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/gracious+courteous+kind",
+     "gloss": "pleasant warmth in manner, respectful politeness and care for others",
+     "parting": "Gracious, courteous and kind can all describe the same welcome or reply. Courteous means polite and respectful toward others. Gracious emphasizes being pleasant and warm in one’s manner, sometimes showing generosity toward someone who has made a request, a mistake or a criticism. A courteous reply can have these qualities too; gracious draws particular attention to them. Kind is broader: it describes care for others, whether shown through manners or practical help.",
+     "test": "Are you drawing attention to the kindness or generosity in someone’s pleasant manner? *Gracious*. Are you drawing attention to someone’s polite, respectful manner? *Courteous*. Care for someone, including practical help? *Kind*. The same act can deserve all three words.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gracious",
+       "met": true
+      },
+      {
+       "word": "courteous",
+       "met": false
+      },
+      {
+       "word": "kind",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Are you drawing attention to the kindness or generosity in someone’s pleasant manner?",
+        "answer": "Gracious"
+       },
+       {
+        "question": "Are you drawing attention to someone’s polite, respectful manner?",
+        "answer": "Courteous"
+       },
+       {
+        "question": "Care for someone, including practical help?",
+        "answer": "Kind"
+       }
+      ],
+      "rest": "The same act can deserve all three words."
+     }
+    }
+   ],
    "number": 18,
    "previous": "ecc60f27",
    "next": "62182aab",
@@ -968,7 +1797,55 @@
     }
    ],
    "explanation": "Pensive means quietly thoughtful, usually with a trace of sadness. Giving spring that mood makes its return seem aware of people who are no longer there. The snow, by contrast, is punctual, returning on schedule. A troubadour is a singer, so the bird in the elm briefly breaks the solitude before the poem returns to change and continuity. Pensive makes the season’s renewal feel reflective rather than simply cheerful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/thoughtful+pensive+contemplative+meditative",
+     "gloss": "thinking something over, often wistful musing, sustained reflection or deep, often calm absorption",
+     "parting": "Thoughtful, pensive, contemplative and meditative can all describe reflection, though thoughtful is the broad word and the others suggest a particular mood or depth. Thoughtful can describe someone absorbed in thought. In a different sense, it describes someone who considers other people’s needs. Pensive often suggests quiet musing with a trace of sadness. Contemplative emphasizes sustained reflection and can describe a mood, temperament or religious life. Meditative suggests deep, often calm absorption in thought or something that encourages it. The last three overlap closely, and often more than one will fit.",
+     "test": "Engaged in thought generally? *Thoughtful*. Which word most readily suggests a wistful look as someone muses? *Pensive*. Is the emphasis on how long someone dwells on a thought? *Contemplative*. Which word suits a steady rhythm that draws someone into calm, deep thought? *Meditative*. Several may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "thoughtful",
+       "met": false
+      },
+      {
+       "word": "pensive",
+       "met": true
+      },
+      {
+       "word": "contemplative",
+       "met": false
+      },
+      {
+       "word": "meditative",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Engaged in thought generally?",
+        "answer": "Thoughtful"
+       },
+       {
+        "question": "Which word most readily suggests a wistful look as someone muses?",
+        "answer": "Pensive"
+       },
+       {
+        "question": "Is the emphasis on how long someone dwells on a thought?",
+        "answer": "Contemplative"
+       },
+       {
+        "question": "Which word suits a steady rhythm that draws someone into calm, deep thought?",
+        "answer": "Meditative"
+       }
+      ],
+      "rest": "Several may fit."
+     }
+    }
+   ],
    "number": 19,
    "previous": "85ca02a5",
    "next": "3f27ea8d",
@@ -1005,7 +1882,47 @@
     }
    ],
    "explanation": "A pedigree is a record of descent, especially one used to claim distinction. Clover is a common flowering plant visited by bees; aristocracy is the highest social class, associated with inherited rank. The bee values what the clover offers rather than the honey’s ancestry. Calling ordinary clover aristocracy gives it high status for a practical reason. The reversal makes inherited rank look irrelevant beside usefulness and pleasure. Pedigree also describes a history of achievement, as in a company with a fine engineering pedigree.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/lineage+ancestry+pedigree",
+     "gloss": "family descent, origins, and a family record or a background that lends distinction",
+     "parting": "Lineage, ancestry and pedigree can all describe the same family history, and none requires noble birth, though each highlights something different. Lineage emphasizes descent through generations. Ancestry names family or ethnic origins more generally. Pedigree emphasizes a recorded family line, or a background held up as a mark of distinction; it also applies to the breeding of animals and to the background or history of a person or thing.",
+     "test": "Which word emphasizes the line from one generation to the next? Lineage. Family or ethnic origins? Ancestry. The recorded family line or a background presented as a mark of distinction? Pedigree. More than one can describe the same descent.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lineage",
+       "met": false
+      },
+      {
+       "word": "ancestry",
+       "met": false
+      },
+      {
+       "word": "pedigree",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes the line from one generation to the next?",
+        "answer": "Lineage"
+       },
+       {
+        "question": "Family or ethnic origins?",
+        "answer": "Ancestry"
+       },
+       {
+        "question": "The recorded family line or a background presented as a mark of distinction?",
+        "answer": "Pedigree"
+       }
+      ],
+      "rest": "More than one can describe the same descent."
+     }
+    }
+   ],
    "number": 20,
    "previous": "62182aab",
    "next": "e328aa3a",
@@ -1051,7 +1968,47 @@
     }
    ],
    "explanation": "Cordial means warmly friendly and welcoming. Describing woodland creatures as people who receive her cordially turns a walk into a visit among friends. Their freedom from fear lets her feel accepted without an introduction or invitation. “Wherefore” means why: the final questions ask about her tears but leave them unexplained, so the welcome carries tenderness as well as pleasure. Cordial gives the natural world a recognizable form of human hospitality.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cordial+hearty+effusive",
+     "gloss": "friendly, wholehearted or vigorous, and freely expressive",
+     "parting": "A warm welcome can be cordial, hearty or effusive and the same one can be all three. Cordial means warmly friendly and often sounds formal. Hearty emphasizes wholehearted or vigorous warmth, which need not be loud. Effusive emphasizes how freely and fully someone shows feeling, in words or through other behavior.",
+     "test": "Warmly friendly? *Cordial*. Wholehearted or vigorous warmth? *Hearty*. Showing feeling freely and fully? *Effusive*. More than one can fit the same welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cordial",
+       "met": true
+      },
+      {
+       "word": "hearty",
+       "met": false
+      },
+      {
+       "word": "effusive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Warmly friendly?",
+        "answer": "Cordial"
+       },
+       {
+        "question": "Wholehearted or vigorous warmth?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Showing feeling freely and fully?",
+        "answer": "Effusive"
+       }
+      ],
+      "rest": "More than one can fit the same welcome."
+     }
+    }
+   ],
    "number": 21,
    "previous": "3f27ea8d",
    "next": "1f57aac8",
@@ -1097,7 +2054,47 @@
     }
    ],
    "explanation": "Lethargic means sluggish and short of energy. As the butterflies bestir, or rouse themselves, the pools seem to recover from that condition and resume the whir of “last year’s sundered tune,” a sound broken off by winter. Their apparent drowsiness makes the return of movement and sound more noticeable. The bees then march in a platoon, a small military unit, so the scene moves from slow awakening to organized activity. Lethargic supplies the stillness against which the lively sounds can be heard.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/languid+listless+lethargic",
+     "gloss": "slow and relaxed or weak, low in energy or enthusiasm, or markedly sluggish",
+     "parting": "Languid, listless and lethargic can all describe low energy, and the same person may be all three. Languid often suggests slow, relaxed ease, though it can also mean weakness from tiredness or illness. Listless emphasizes how little energy or enthusiasm someone has. Lethargic suggests being sluggish and slow to respond, physically or mentally. Only languid readily describes graceful ease in an admiring way.",
+     "test": "Slow, relaxed ease, or weakness from tiredness or illness? *Languid*. Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy? *Listless*. Sluggish and slow to respond? *Lethargic*. More than one may describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "languid",
+       "met": false
+      },
+      {
+       "word": "listless",
+       "met": false
+      },
+      {
+       "word": "lethargic",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow, relaxed ease, or weakness from tiredness or illness?",
+        "answer": "Languid"
+       },
+       {
+        "question": "Which word draws attention to someone’s lack of enthusiasm for things they usually enjoy?",
+        "answer": "Listless"
+       },
+       {
+        "question": "Sluggish and slow to respond?",
+        "answer": "Lethargic"
+       }
+      ],
+      "rest": "More than one may describe the same person."
+     }
+    }
+   ],
    "number": 22,
    "previous": "e328aa3a",
    "next": "378f83e0",
@@ -1151,7 +2148,55 @@
     }
    ],
    "explanation": "To conjecture is to form an idea without enough evidence to be certain. The speaker momentarily imagines raindrops as pearls and wonders what necklaces they could make. The word gives that imaginative guess a lightly thoughtful air. Around it, the shower becomes a celebration, with laughing roofs, festive decorations and the sun throwing off its hat. The conjecture joins in the scene’s pleasure rather than trying to explain the weather scientifically.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/theory+hypothesis+conjecture",
+     "gloss": "explanatory ideas, proposed explanations or starting assumptions, claims based on incomplete evidence or broad statements drawn from particular cases",
+     "parting": "Theory, hypothesis, conjecture and generalization all name claims or ideas, though each points to a different role. A theory is an explanation or system of explanatory ideas; in everyday speech it can also be a hunch. A hypothesis is an explanation put forward for testing, or an assumption taken as a starting point for reasoning. A conjecture is an opinion or claim not backed by enough evidence or proof. A generalization draws a broad statement or principle from particular cases. The same claim about why plants grow may be a theory that offers an explanation, a hypothesis under investigation, a conjecture lacking support and a generalization drawn from particular plants. They mark different roles, not fixed stages of certainty.",
+     "test": "A system of ideas that explains how something works? Theory. A proposed explanation or assumption being considered or tested? Hypothesis. Is the point that the claim still lacks enough evidence or proof? Conjecture. Drawing a broad statement from particular cases? Generalization. More than one label may fit; they are not fixed stages of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "hypothesis",
+       "met": false
+      },
+      {
+       "word": "conjecture",
+       "met": true
+      },
+      {
+       "word": "generalization",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A system of ideas that explains how something works?",
+        "answer": "Theory"
+       },
+       {
+        "question": "A proposed explanation or assumption being considered or tested?",
+        "answer": "Hypothesis"
+       },
+       {
+        "question": "Is the point that the claim still lacks enough evidence or proof?",
+        "answer": "Conjecture"
+       },
+       {
+        "question": "Drawing a broad statement from particular cases?",
+        "answer": "Generalization"
+       }
+      ],
+      "rest": "More than one label may fit; they are not fixed stages of certainty."
+     }
+    }
+   ],
    "number": 23,
    "previous": "1f57aac8",
    "next": "f52d612d",
@@ -1188,7 +2233,39 @@
     }
    ],
    "explanation": "A presentiment is an intuitive feeling about what will happen, often something troubling. The long shadow makes such a feeling visible. It arrives before the darkness and gives the startled grass an early warning. Indicative means serving as a sign, linking the physical shadow to the intuition it represents. The image captures a sense of approaching change.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/presentiment+foreboding",
+     "gloss": "an intuitive feeling about the future and a fearful expectation of trouble",
+     "parting": "Presentiment and foreboding both look to the future, though only foreboding necessarily suggests trouble. A presentiment is an intuitive feeling about what will happen, usually something unwelcome. Foreboding is a fearful expectation of trouble. The same feeling can be both: a fearful presentiment of disaster is also a foreboding. Presentiment emphasizes intuition, while foreboding emphasizes the expected trouble.",
+     "test": "An intuitive feeling about the future? Presentiment. An intuitive fear of trouble ahead? Presentiment or foreboding. A presentiment usually concerns something unwelcome. An intuitive feeling that disaster lies ahead can be both a presentiment and a foreboding.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "presentiment",
+       "met": true
+      },
+      {
+       "word": "foreboding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An intuitive feeling about the future?",
+        "answer": "Presentiment"
+       },
+       {
+        "question": "An intuitive fear of trouble ahead?",
+        "answer": "Presentiment or foreboding"
+       }
+      ],
+      "rest": "A presentiment usually concerns something unwelcome. An intuitive feeling that disaster lies ahead can be both a presentiment and a foreboding."
+     }
+    }
+   ],
    "number": 24,
    "previous": "378f83e0",
    "next": "75a48d15",
@@ -1234,7 +2311,39 @@
     }
    ],
    "explanation": "To condescend is to do something one regards as beneath one’s dignity. Dickinson makes the butterfly’s actual descent toward buttercups sound like a social favor. The play between condescending and descend turns its downward flight into a performance of superiority. The butterfly’s assumption-gown is the gown it assumes, or puts on, and chrysoprase, a green gemstone, adds to the imagined luxury. The ordinary New England setting makes that grandeur gently ridiculous.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/c/condescend+condescending",
+     "gloss": "doing what seems beneath you or treating someone as inferior, and showing a patronizing manner",
+     "parting": "Condescend and condescending are related forms that both involve looking down on something or someone, though the verb and the adjective often point to different things. To condescend to do something is to do what you regard as beneath your dignity. Condescend can also mean to treat someone with patronizing superiority, as in condescend to a colleague. Condescending is the usual adjective for that manner and can also be an -ing form of the verb. A person can condescend to explain something and give a condescending explanation: the first expression emphasizes their attitude toward doing it, the second their treatment of the listener.",
+     "test": "Doing something you think is beneath you? Condescend. Which adjective describes a superior, patronizing manner? Condescending. Compare “he condescended to explain” with “he was condescending in his explanation.” The first suggests he thought explaining beneath him. The second criticizes how he treated the listener. Condescend to someone can also mean to talk down to them.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "condescend",
+       "met": true
+      },
+      {
+       "word": "condescending",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Doing something you think is beneath you?",
+        "answer": "Condescend"
+       },
+       {
+        "question": "Which adjective describes a superior, patronizing manner?",
+        "answer": "Condescending"
+       }
+      ],
+      "rest": "Compare “he condescended to explain” with “he was condescending in his explanation.” The first suggests he thought explaining beneath him. The second criticizes how he treated the listener. Condescend to someone can also mean to talk down to them."
+     }
+    }
+   ],
    "number": 25,
    "previous": "f52d612d",
    "next": "96912762",
@@ -1280,7 +2389,43 @@
     }
    ],
    "explanation": "Unmoved means unaffected emotionally or not persuaded to change. The sun continues its daily movement, yet it is unmoved by what has happened below. That contrast separates physical motion from feeling. Calling the frost an assassin gives the destruction an apparent intention, while the calm sunlight offers no corresponding sympathy. The final description of God as approving sharpens the speaker’s uneasy question about nature’s indifference.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/impassive+unmoved",
+     "gloss": "showing or feeling little emotion, and not emotionally affected or persuaded",
+     "parting": "Impassive and unmoved can both describe a person’s response to an event. Impassive describes a face or manner that shows little or no feeling, whatever may be felt inside. It can also describe someone who feels no emotion. Unmoved describes someone who is not emotionally affected or persuaded by what happens. The same person can be both, but a blank expression does not prove an unchanged mind, and someone who remains unmoved may show plenty of feeling.",
+     "test": "A face or manner that gives little feeling away? *Impassive*. Feeling no emotion in response to an event? *Impassive* or *unmoved*. Still holding to an opinion despite an argument against it? *Unmoved*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impassive",
+       "met": false
+      },
+      {
+       "word": "unmoved",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A face or manner that gives little feeling away?",
+        "answer": "Impassive"
+       },
+       {
+        "question": "Feeling no emotion in response to an event?",
+        "answer": "Impassive or unmoved"
+       },
+       {
+        "question": "Still holding to an opinion despite an argument against it?",
+        "answer": "Unmoved"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "75a48d15",
    "next": "48f11dab",
@@ -1334,7 +2479,47 @@
     }
    ],
    "explanation": "Plausibility is the quality that makes something seem true. The sky looks so convincingly like June that the speaker almost believes summer has returned. Its blue and gold are “sophistries,” misleading arguments that sound convincing. Seeds and a hurrying leaf give the season away. Even after seeing through the trick, the speaker asks to share in one last taste of summer, pictured as the bread and wine of communion.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/plausible+credible+believable",
+     "gloss": "seeming reasonable or likely, convincing enough to be taken seriously, or able to be accepted as true (the three meanings overlap considerably)",
+     "parting": "Plausible, credible and believable overlap: the same explanation can be all three. Plausible emphasizes seeming reasonable or likely to be true. It can express genuine approval, though a plausible excuse or liar may invite doubt. Credible and believable both mean capable of being believed; believable is the plainer word. Credible often suits evidence, witnesses and serious claims, but both words also describe convincing fiction. None guarantees truth, and credible does not require stronger evidence than believable.",
+     "test": "Seeming reasonable or likely? Plausible. Emphasizing that an account can be believed? Credible or believable. Something you can accept as true, in plainer words? Believable. Credible and believable can both describe an account you can accept as true. All three words overlap; they are not three grades of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plausible",
+       "met": true
+      },
+      {
+       "word": "credible",
+       "met": false
+      },
+      {
+       "word": "believable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeming reasonable or likely?",
+        "answer": "Plausible"
+       },
+       {
+        "question": "Emphasizing that an account can be believed?",
+        "answer": "Credible or believable"
+       },
+       {
+        "question": "Something you can accept as true, in plainer words?",
+        "answer": "Believable"
+       }
+      ],
+      "rest": "Credible and believable can both describe an account you can accept as true. All three words overlap; they are not three grades of certainty."
+     }
+    }
+   ],
    "number": 27,
    "previous": "96912762",
    "next": "066bc27b",
@@ -1402,7 +2587,125 @@
     }
    ],
    "explanation": "Austerity is severe simplicity, with comfort or decoration stripped away. The tree’s snowy setting suits that quality rather than depriving it of something it needs. Slake usually means satisfy thirst, but the poem applies it to the awe that people must satisfy in wilderness, or cloy, sate to excess, in the desert. The tree itself thrives, growing well because of the cold. Together the words suggest that apparent hardship can be the right nourishment for a particular nature.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luxury-and-comfort/k/hardship+privation+austerity",
+     "gloss": "serious difficulty, lack of necessities or severe restraint",
+     "parting": "All three words can describe life with few comforts. Hardship is serious difficulty or suffering; privation is the lack of necessities or basic comforts that can cause it. Austerity emphasizes severe simplicity or restraint, with little comfort or luxury. A period of austerity can involve both privation and hardship. The choice of word does not say whether someone chose those conditions or circumstances imposed them. Austerity also describes severe plainness in design or manner, and government measures intended to reduce a budget deficit.",
+     "test": "Serious difficulty or suffering? *Hardship*. Is the emphasis on what people have to go without, such as food or warmth? *Privation*. Severe simplicity or restraint? *Austerity*. The same experience can involve all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hardship",
+       "met": false
+      },
+      {
+       "word": "privation",
+       "met": false
+      },
+      {
+       "word": "austerity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious difficulty or suffering?",
+        "answer": "Hardship"
+       },
+       {
+        "question": "Is the emphasis on what people have to go without, such as food or warmth?",
+        "answer": "Privation"
+       },
+       {
+        "question": "Severe simplicity or restraint?",
+        "answer": "Austerity"
+       }
+      ],
+      "rest": "The same experience can involve all three."
+     }
+    },
+    {
+     "id": "hunger-and-drink/k/slake+satisfy",
+     "gloss": "quenching thirst or a craving, meeting a need, or easing distress",
+     "parting": "Slake, satisfy and allay can all describe bringing relief or giving someone what they need. Slake is a literary word for quenching thirst or a craving. Satisfy has a wider range than slake. Someone can satisfy an appetite or desire and can also satisfy a requirement. Allay emphasizes easing or putting to rest something troubling, such as hunger, fear or suspicion. These uses overlap.",
+     "test": "Quenching thirst or a craving, in a literary tone? *Slake*. Meeting a need or requirement more generally? *Satisfy*. Easing hunger, fear or another troubling feeling, perhaps until it is gone? *Allay*. Thirst or hunger can be allayed as well as satisfied.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "slake",
+       "met": true
+      },
+      {
+       "word": "satisfy",
+       "met": false
+      },
+      {
+       "word": "allay",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quenching thirst or a craving, in a literary tone?",
+        "answer": "Slake"
+       },
+       {
+        "question": "Meeting a need or requirement more generally?",
+        "answer": "Satisfy"
+       },
+       {
+        "question": "Easing hunger, fear or another troubling feeling, perhaps until it is gone?",
+        "answer": "Allay"
+       }
+      ],
+      "rest": "Thirst or hunger can be allayed as well as satisfied."
+     }
+    },
+    {
+     "id": "growth-and-decline/k/flourish+thrive+prosper",
+     "gloss": "growing vigorously, doing well and succeeding, especially materially",
+     "parting": "Flourish, thrive and prosper all mean succeeding or growing well, though the first two are especially close. Flourish often evokes vigorous growth or a period of success. Thrive emphasizes doing well and can name what supports it, as in thrive on attention. Prosper often points to material or financial success, though it can also apply more broadly. A business can flourish, thrive and prosper at the same time.",
+     "test": "Which two words are especially close for vigorous growth or successful development? Flourish or thrive. A business doing well? Flourish, thrive or prosper. Material or financial success foremost? Prosper. Flourish and thrive often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flourish",
+       "met": false
+      },
+      {
+       "word": "thrive",
+       "met": true
+      },
+      {
+       "word": "prosper",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which two words are especially close for vigorous growth or successful development?",
+        "answer": "Flourish or thrive"
+       },
+       {
+        "question": "A business doing well?",
+        "answer": "Flourish, thrive or prosper"
+       },
+       {
+        "question": "Material or financial success foremost?",
+        "answer": "Prosper"
+       }
+      ],
+      "rest": "Flourish and thrive often overlap."
+     }
+    }
+   ],
    "number": 28,
    "previous": "48f11dab",
    "next": "666e4580",
@@ -1456,7 +2759,47 @@
     }
    ],
    "explanation": "To oppress can mean to weigh heavily on the mind or spirits. The winter light has no physical weight, but Dickinson makes it feel as heavy as cathedral music. Its effect leaves no scar and cannot be located like an ordinary injury. The listening landscape and breathless shadows extend that pressure into the surroundings. An atmosphere can oppress as well as a person: here the burden comes from winter light.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/oppress+depress+burden",
+     "gloss": "pressing on the mind, lowering the spirits or adding a load to carry",
+     "parting": "Oppress, depress and burden all weigh on a person, each with its own picture: a weight pressing down, spirits pushed lower, a load to carry. Depress is the plain word for lowering someone’s spirits, making them sad or hopeless: the rain depressed me. To oppress is to lie like a weight on the mind or the heart, felt as pressure more than as sadness; silence, heat or the mood in a room can oppress someone. To burden is to lay a load on someone to carry, such as a task, a worry or a duty; it says more about the effort than about the mood.",
+     "test": "Spirits lowered, sad or hopeless? *Depress*. A worry weighing heavily on someone’s mind? *Oppress* or *burden*. Given a load to bear, such as a task or a worry? *Burden*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oppress",
+       "met": true
+      },
+      {
+       "word": "depress",
+       "met": false
+      },
+      {
+       "word": "burden",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirits lowered, sad or hopeless?",
+        "answer": "Depress"
+       },
+       {
+        "question": "A worry weighing heavily on someone’s mind?",
+        "answer": "Oppress or burden"
+       },
+       {
+        "question": "Given a load to bear, such as a task or a worry?",
+        "answer": "Burden"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 29,
    "previous": "066bc27b",
    "next": "6ed23631",
@@ -1502,7 +2845,43 @@
     }
    ],
    "explanation": "When an audience disperses, the people separate and spread out. Dickinson first makes creation an audience, with clouds leaning like ushers; then the two worlds disperse as audiences do when a performance ends. The final line leaves the soul alone. That withdrawal turns a mighty public spectacle into an encounter no crowd can share.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/disperse+scatter",
+     "gloss": "breaking up or thinning out, or spreading in different directions",
+     "parting": "Disperse and scatter both mean spreading apart or making things spread apart, though one focuses on breaking up what was together and the other on spreading in various directions. A crowd can disperse slowly or in a rush. When a crowd scatters, people usually move off quickly in different directions. Disperse often emphasizes a gathered group or mass breaking up or thinning out: an audience disperses after a show, and fog disperses by noon. Scatter draws attention to things moving in different directions or ending up in different places, often irregularly.",
+     "test": "A crowd breaking up and moving off in different directions? *Disperse* or *scatter*. Fog thinning out until it is gone? *Disperse*. Sprinkling shredded coconut over icing? *Scatter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disperse",
+       "met": true
+      },
+      {
+       "word": "scatter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A crowd breaking up and moving off in different directions?",
+        "answer": "Disperse or scatter"
+       },
+       {
+        "question": "Fog thinning out until it is gone?",
+        "answer": "Disperse"
+       },
+       {
+        "question": "Sprinkling shredded coconut over icing?",
+        "answer": "Scatter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "666e4580",
    "next": "72d0d446",
@@ -1548,7 +2927,47 @@
     }
    ],
    "explanation": "Exultation is intense joy, the feeling described by exultant. The poem gives it the movement of someone passing beyond familiar houses and headlands into open sea. A league is an old unit of distance; the first league places the excitement just after leaving land. A sailor might be too accustomed to that departure to feel its full force. The question preserves the beginner’s excitement rather than treating experience as the only valuable perspective. Divine intoxication makes the joy feel expansive enough to overwhelm ordinary limits.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/elated+exultant+triumphant",
+     "gloss": "very high spirits, intense rejoicing and victory or a sense of victory",
+     "parting": "Elated, exultant and triumphant can all describe the high spirits someone feels after a success, though each puts the focus in a different place. Elated means very happy and excited. Exultant describes intense rejoicing, often with a sense of having won. Elated and exultant can both describe a private feeling or an outward expression. Triumphant emphasizes victory or the sense of having succeeded, and it can also describe an actual victory or success rather than a feeling. A winner may feel elated, exultant and triumphant at the same time: the words highlight happiness, rejoicing or success rather than separate states of mind.",
+     "test": "Very happy and excited at good news? *Elated* or *exultant*. Which word puts intense rejoicing foremost, even before a contest begins? *Exultant*. Is the emphasis on victory or the sense of having succeeded? *Triumphant*. The same person may feel all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elated",
+       "met": false
+      },
+      {
+       "word": "exultant",
+       "met": true
+      },
+      {
+       "word": "triumphant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Very happy and excited at good news?",
+        "answer": "Elated or exultant"
+       },
+       {
+        "question": "Which word puts intense rejoicing foremost, even before a contest begins?",
+        "answer": "Exultant"
+       },
+       {
+        "question": "Is the emphasis on victory or the sense of having succeeded?",
+        "answer": "Triumphant"
+       }
+      ],
+      "rest": "The same person may feel all three."
+     }
+    }
+   ],
    "number": 31,
    "previous": "6ed23631",
    "next": "d167d12b",
@@ -1585,7 +3004,47 @@
     }
    ],
    "explanation": "Kindly eyes show warm, gentle goodwill. The poem asks for that attitude toward time, as though the years were a person whose efforts could be judged generously. The setting sun’s trembling softens the image of decline and invites sympathy instead of accusation. Kindly changes how the past is regarded. Its mildness is the force of the appeal.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/benevolent+benign+kindly",
+     "gloss": "well-wishing, gentle or harmless, and kind",
+     "parting": "Benevolent, benign and kindly can all describe kindness, though each brings out a different quality. Benevolent emphasizes goodwill and often generous help, as in a benevolent patron or a benevolent fund set up for people in need. Benign suggests gentleness and a lack of hostility, and it can also describe favorable conditions or something harmless. Kindly often brings out personal warmth in a manner or expression, as in a kindly smile. The same smile could be benevolent, benign or kindly, with a different emphasis.",
+     "test": "A smile that shows goodwill? Benevolent, benign or kindly. Describing a mild climate or a harmless condition? Benign. Personal warmth in someone’s nature, manner or expression? Kindly. These qualities can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "benevolent",
+       "met": false
+      },
+      {
+       "word": "benign",
+       "met": false
+      },
+      {
+       "word": "kindly",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that shows goodwill?",
+        "answer": "Benevolent, benign or kindly"
+       },
+       {
+        "question": "Describing a mild climate or a harmless condition?",
+        "answer": "Benign"
+       },
+       {
+        "question": "Personal warmth in someone’s nature, manner or expression?",
+        "answer": "Kindly"
+       }
+      ],
+      "rest": "These qualities can overlap."
+     }
+    }
+   ],
    "number": 32,
    "previous": "72d0d446",
    "next": "e9d54c76",
@@ -1635,7 +3094,39 @@
     }
    ],
    "explanation": "A tomb is a structure for the dead, and Dickinson makes it sound like a room in a house. The speaker has hardly settled in when a neighbor is laid next door. He died for truth, and when he learns that the speaker died for beauty, he declares the two are one and calls them brothers. Like relatives meeting for a night, they talk between the rooms until the moss reaches their lips and covers their names.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "death-and-mourning/k/grave+tomb+sepulchre",
+     "gloss": "a burial place usually dug in the earth, and a burial chamber or monument, sometimes simply a grave",
+     "parting": "Grave and tomb both name a place where the dead are buried, though they usually point to different kinds of places. A grave is a burial place, usually a hole dug in the earth and filled after burial. A tomb commonly suggests a burial chamber, vault or substantial monument, above or below ground, though the word can also mean a burial place more generally. The two overlap, so how a burial place was made does not settle which word fits.",
+     "test": "The ordinary word for the place where a coffin is lowered into the earth? *Grave*. A burial chamber or substantial monument? *Tomb*. Grave is the ordinary word for a burial place. Tomb is more specific when it suggests a chamber or monument, but it can also mean a grave, so either word may fit the same place.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "grave",
+       "met": false
+      },
+      {
+       "word": "tomb",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The ordinary word for the place where a coffin is lowered into the earth?",
+        "answer": "Grave"
+       },
+       {
+        "question": "A burial chamber or substantial monument?",
+        "answer": "Tomb"
+       }
+      ],
+      "rest": "Grave is the ordinary word for a burial place. Tomb is more specific when it suggests a chamber or monument, but it can also mean a grave, so either word may fit the same place."
+     }
+    }
+   ],
    "number": 33,
    "previous": "d167d12b",
    "next": "b82d60e8",
@@ -1681,7 +3172,47 @@
     }
    ],
    "explanation": "To sham is to pretend to have a condition or feeling. The poem treats visible suffering as reliable evidence because the speaker believes its bodily signs resist imitation. Simulate makes the idea of deliberate imitation explicit beside it: no one fakes a throe, a spasm of pain, or the beads of sweat that homely anguish, plain everyday suffering, strings across the forehead. This is the speaker’s severe test of sincerity, rather than a dependable rule for judging another person’s pain. The verb sham puts the possibility of deception directly inside that search for truth.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/charade+pretense+sham",
+     "gloss": "a deceptive performance, a fake or an outward appearance",
+     "parting": "Charade, sham and semblance all have to do with how something looks from the outside, though in very different ways. Charade and sham can both describe something falsely presented as genuine: a public consultation could be called either. Charade emphasizes an empty or deceptive performance, while sham bluntly calls something fake or merely for show. Semblance names an outward appearance without necessarily accusing anyone of deceit: a semblance of agreement may be only apparent, while some semblance of order can mean a limited degree of real order.",
+     "test": "Emphasizing a deceptive performance? Charade. Calling something fake or merely for show? Sham. An outward appearance, without necessarily implying deceit? Semblance. Charade and sham can describe the same event.",
+     "overlap": "Charade and sham do not establish who is fooled: either may deceive its audience or be obvious to everyone.",
+     "words": [
+      {
+       "word": "charade",
+       "met": false
+      },
+      {
+       "word": "sham",
+       "met": true
+      },
+      {
+       "word": "semblance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a deceptive performance?",
+        "answer": "Charade"
+       },
+       {
+        "question": "Calling something fake or merely for show?",
+        "answer": "Sham"
+       },
+       {
+        "question": "An outward appearance, without necessarily implying deceit?",
+        "answer": "Semblance"
+       }
+      ],
+      "rest": "Charade and sham can describe the same event."
+     }
+    }
+   ],
    "number": 34,
    "previous": "e9d54c76",
    "next": "67e75c10",
@@ -1718,7 +3249,43 @@
     }
    ],
    "explanation": "Certain means sure beyond doubt, and the poem sets the word against everything the speaker has never seen. The speaker has never seen a moor, the open land where heather grows, or the sea, yet knows how heather looks and what a wave must be. In the same way the speaker is certain of heaven without having visited it, as sure of the place as if given a chart, the map a sailor steers by.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/certain+sure+definite",
+     "gloss": "beyond doubt, confident or assured, or free of vagueness",
+     "parting": "Certain and sure often express confidence in an answer, while definite often stresses how clear or settled the answer is. Certain and sure can both express confidence without doubt or describe an outcome as assured; sure is the more everyday word, and certain is slightly more formal. Definite can mean clearly specified or settled, or plain and unmistakable: a definite improvement. A person who is definite about something is sure of it. A definite date has been fixed; being certain that a meeting will happen does not establish its date. These meanings can coincide: a definite answer may be both clear and confident.",
+     "test": "Confident without doubt, or assured of happening? Certain or sure. Clearly specified, settled or unmistakable? Definite. A definite answer can be both clear and confident.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "certain",
+       "met": true
+      },
+      {
+       "word": "sure",
+       "met": false
+      },
+      {
+       "word": "definite",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Confident without doubt, or assured of happening?",
+        "answer": "Certain or sure"
+       },
+       {
+        "question": "Clearly specified, settled or unmistakable?",
+        "answer": "Definite"
+       }
+      ],
+      "rest": "A definite answer can be both clear and confident."
+     }
+    }
+   ],
    "number": 35,
    "previous": "b82d60e8",
    "next": "096327e9",
@@ -1785,7 +3352,82 @@
     }
    ],
    "explanation": "To surmise is to suppose something is true without enough evidence to be sure. Death never announces where the carriage is going; the speaker first surmised from limited signs that the horses’ heads were toward eternity, and centuries later that day still feels longer than any of them. Until then the drive is governed by his civility, the quality of being civil: polite, considerate behavior. His patience makes him seem a well-mannered caller, and she puts away her labor and her leisure in response. That courtesy gives the journey its unsettling ease, and the calm manners remain even as the scale of the trip becomes immeasurable.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/surmise+conjecture+speculate",
+     "gloss": "supposing something without confirmation, forming a view on incomplete evidence and exploring possibilities without a settled answer",
+     "parting": "Surmise, conjecture and speculate all describe thinking about what might be true when the evidence is incomplete. Surmise and conjecture are especially close when someone has formed a view. Surmise often suggests drawing a conclusion from small signs. Both surmise and conjecture also name the resulting opinion, and a conjecture can be a mathematical statement not yet proved. Speculate emphasizes considering possibilities without a settled answer. A reporter can surmise, conjecture or speculate about why a minister resigned.",
+     "test": "A supposition on limited evidence? *Surmise* or *conjecture*. Emphasizing the exploration of possibilities? *Speculate*. These are overlapping choices, not separate levels of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surmise",
+       "met": true
+      },
+      {
+       "word": "conjecture",
+       "met": false
+      },
+      {
+       "word": "speculate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A supposition on limited evidence?",
+        "answer": "Surmise or conjecture"
+       },
+       {
+        "question": "Emphasizing the exploration of possibilities?",
+        "answer": "Speculate"
+       }
+      ],
+      "rest": "These are overlapping choices, not separate levels of certainty."
+     }
+    },
+    {
+     "id": "politeness-and-rudeness/k/polite+courteous+civil",
+     "gloss": "considerate manners, the same manners in a word that often sounds more formal, or basic respect that need not be warm",
+     "parting": "All three words refer to respectful manners, so the same welcome can be polite, courteous or civil. Polite and courteous both describe considerate manners, though courteous often sounds more formal; it does not necessarily mean greater kindness or effort. Civil can emphasize keeping up good manners when warmth or agreement is limited, and it does not by itself mean cold or grudging.",
+     "test": "Respectful good manners? *Polite*, *courteous* or *civil*. A word for respectful manners that often sounds more formal? *Courteous*. Emphasizing maintained courtesy without claiming warmth? *Civil*. Civil behavior can also be warmly meant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "polite",
+       "met": false
+      },
+      {
+       "word": "courteous",
+       "met": false
+      },
+      {
+       "word": "civil",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Respectful good manners?",
+        "answer": "Polite, courteous or civil"
+       },
+       {
+        "question": "A word for respectful manners that often sounds more formal?",
+        "answer": "Courteous"
+       },
+       {
+        "question": "Emphasizing maintained courtesy without claiming warmth?",
+        "answer": "Civil"
+       }
+      ],
+      "rest": "Civil behavior can also be warmly meant."
+     }
+    }
+   ],
    "number": 36,
    "previous": "67e75c10",
    "next": "2eb2a328",
@@ -1831,7 +3473,39 @@
     }
    ],
    "explanation": "Enamored means in love with someone or deeply charmed by something. The daisy first answers the sun with the simple explanation that love is sweet. The speaker then shares its attraction, naming the west’s peace and amethyst color as the day ends. Enamored gives that attention an affectionate intensity. Instead of treating night only as a loss of light, the final line leaves it open as a possibility.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/r/enamored+in-love",
+     "gloss": "love or admiration in a literary or playful voice, and the same feeling in everyday language",
+     "parting": "Enamored and in love can express the same kind of romantic attachment, though they differ in tone rather than reliably showing how deep the feeling is. Enamored can give it a more literary, formal or playful voice, while in love is the everyday phrase. Both also extend to enthusiasm for places, ideas or things: enamored of a city or in love with it.",
+     "test": "Romantic feeling in a literary or playful voice? *Enamored*. The everyday phrase for romantic attachment? *In love*. Compare “enamored of him” with “in love with him.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enamored",
+       "met": true
+      },
+      {
+       "word": "in love",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Romantic feeling in a literary or playful voice?",
+        "answer": "Enamored"
+       },
+       {
+        "question": "The everyday phrase for romantic attachment?",
+        "answer": "In love"
+       }
+      ],
+      "rest": "Compare “enamored of him” with “in love with him.”"
+     }
+    }
+   ],
    "number": 37,
    "previous": "096327e9",
    "next": null,

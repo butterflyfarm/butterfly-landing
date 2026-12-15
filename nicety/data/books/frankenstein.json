@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "Walton’s ardent curiosity is a burning desire to discover, strong enough to make danger seem secondary. He hopes to “satiate,” fully satisfy, that appetite. The comparison with a child’s holiday expedition makes the unknown pole feel as inviting as a familiar river. That shift in scale catches both the delight of discovery and the ease with which excitement can make a dangerous undertaking look harmless.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/avid+keen+ardent",
+     "gloss": "eager interest, enthusiasm and passionate devotion",
+     "parting": "An avid, keen or ardent fan is a devoted one, and one fan can be all three. What sets them apart is the kind of feeling. Avid can suggest hunger, as in a reader who devours books, and its noun avidity can tip into greed. Keen expresses strong interest or liking: a keen gardener, keen on tennis. That interest may be brief or lasting. Ardent suggests burning devotion or desire for a person, a cause or a pursuit: an ardent admirer, an ardent friend.",
+     "test": "An eager appetite, as when a reader devours books? *Avid*. A reader with a strong interest in books? *Avid* or *keen*. Burning devotion or desire? *Ardent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "avid",
+       "met": false
+      },
+      {
+       "word": "keen",
+       "met": false
+      },
+      {
+       "word": "ardent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An eager appetite, as when a reader devours books?",
+        "answer": "Avid"
+       },
+       {
+        "question": "A reader with a strong interest in books?",
+        "answer": "Avid or keen"
+       },
+       {
+        "question": "Burning devotion or desire?",
+        "answer": "Ardent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "8e7a2d67",
@@ -122,7 +162,51 @@
     }
    ],
    "explanation": "To solicit is to ask for something, here the father’s consent to his daughter’s marriage. The shipmaster asks it on behalf of his own rival, on whom he has already “bestowed,” freely given, his farm and money. The final request carries the generosity further. He does not merely step aside but actively tries to secure the marriage the young woman wants.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/petition+solicit+appeal",
+     "gloss": "a formal or humble request to an authority, an attempt to get something from someone by asking, or an earnest call",
+     "parting": "Petition, solicit and appeal all involve seeking a response. Petition often means to make a formal request to an authority, especially in writing; it can also describe a solemn personal plea. Solicit means to ask for or try to obtain something, such as money, support or opinions. Appeal emphasizes an earnest request or a call on someone’s sympathy, fairness or judgment. A petition can also be an appeal, and soliciting support need not involve a group.",
+     "test": "A formal request to an authority foremost? Petition. Asking customers to place orders? Solicit. Making a solemn plea to someone in authority? Petition or appeal. Calling on someone’s sense of fairness? Appeal. More than one can describe the same approach.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "petition",
+       "met": false
+      },
+      {
+       "word": "solicit",
+       "met": true
+      },
+      {
+       "word": "appeal",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal request to an authority foremost?",
+        "answer": "Petition"
+       },
+       {
+        "question": "Asking customers to place orders?",
+        "answer": "Solicit"
+       },
+       {
+        "question": "Making a solemn plea to someone in authority?",
+        "answer": "Petition or appeal"
+       },
+       {
+        "question": "Calling on someone’s sense of fairness?",
+        "answer": "Appeal"
+       }
+      ],
+      "rest": "More than one can describe the same approach."
+     }
+    }
+   ],
    "number": 3,
    "previous": "8e7a2d67",
    "next": "f0b9adb7",
@@ -159,7 +243,55 @@
     }
    ],
    "explanation": "To cull is to select carefully from a larger number. Walton admires words that seem chosen with exceptional care yet arrive without hesitation. The although and yet construction makes those qualities feel unexpectedly compatible. Before Victor begins his story, this description establishes the attraction of his voice and reminds us that we are hearing a speaker already admired by his listener.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/choose+select+pick",
+     "gloss": "the general word for choosing, a more formal word, a more casual word and choosing from a large supply",
+     "parting": "Choose, select, pick and cull can all mean taking one or some from among others. Choose is the general word and can mean simply to decide: chose to stay. Select is more formal and often suggests standards: selected for quality. Pick is the casual word; a pick can be careful, as in picking one’s words, or as random as picking a card. Any of these three can describe a choice made at random. Cull takes from a large supply, gathering what is wanted or removing what is not; because it also means killing animals chosen from a herd or population, it can sound harsh when said of people.",
+     "test": "The general word for making a choice? *Choose*. A more formal word for making a choice, often with standards in view? *Select*. The casual word for making a choice? *Pick*. Gathering from a large supply, or thinning it out? *Cull*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "choose",
+       "met": false
+      },
+      {
+       "word": "select",
+       "met": false
+      },
+      {
+       "word": "pick",
+       "met": false
+      },
+      {
+       "word": "cull",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for making a choice?",
+        "answer": "Choose"
+       },
+       {
+        "question": "A more formal word for making a choice, often with standards in view?",
+        "answer": "Select"
+       },
+       {
+        "question": "The casual word for making a choice?",
+        "answer": "Pick"
+       },
+       {
+        "question": "Gathering from a large supply, or thinning it out?",
+        "answer": "Cull"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 4,
    "previous": "be0a443c",
    "next": "38cf456d",
@@ -196,7 +328,47 @@
     }
    ],
    "explanation": "Application means sustained attention and effort. The children love studying because it gives them something they want, such as access to books in their original languages. Calling their amusements other children’s labors turns the usual opposition between work and play around: effort itself has become a pleasure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/application+diligence+concentration",
+     "gloss": "sustained effort, steady care and focused attention",
+     "parting": "Application, diligence and concentration can all describe putting effort into a task or paying attention to it. Application stresses sustained effort, while diligence often brings out steady care as well as persistence. Concentration emphasizes keeping your attention on one thing, whether briefly or for a long time. Application and diligence can be close in meaning, and the same work may show all three.",
+     "test": "Sustained effort foremost? Application or diligence. Steady care along with persistence? Diligence. Attention focused on a task? Concentration. Application and diligence can be close in meaning, though diligence often highlights careful attention. Focus and sustained effort can also go together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "application",
+       "met": true
+      },
+      {
+       "word": "diligence",
+       "met": false
+      },
+      {
+       "word": "concentration",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sustained effort foremost?",
+        "answer": "Application or diligence"
+       },
+       {
+        "question": "Steady care along with persistence?",
+        "answer": "Diligence"
+       },
+       {
+        "question": "Attention focused on a task?",
+        "answer": "Concentration"
+       }
+      ],
+      "rest": "Application and diligence can be close in meaning, though diligence often highlights careful attention. Focus and sustained effort can also go together."
+     }
+    }
+   ],
    "number": 5,
    "previous": "f0b9adb7",
    "next": "cf128bba",
@@ -233,7 +405,47 @@
     }
    ],
    "explanation": "A cursory glance is quick and gives little attention to detail. Victor’s father dismisses the book from its title-page alone. Looking back, Victor imagines what an explanation would have done: had his father shown that Agrippa’s principles were “exploded,” thoroughly disproved, and that modern science had real powers where the old had only “chimerical,” imaginary, ones, he would have turned to the more rational chemistry of his own day, and his ideas might never have received “the fatal impulse that led to my ruin.” Instead the glance seems to him no evidence that his father knew the book at all, and he reads on with “the greatest avidity,” intense eagerness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/cursory+perfunctory+superficial",
+     "gloss": "a quick look with little detail, minimal care and limited depth",
+     "parting": "The same examination can be cursory, perfunctory and superficial at once, though each word highlights something different. Cursory emphasizes a quick look without much detail. Perfunctory focuses on how little effort, care or interest goes into an act, often a routine one. The act can be voluntary and the person doing it can still feel something. Superficial stresses a lack of depth or thoroughness, whether the work is quick or prolonged. A cursory overview may be enough for its purpose, while calling something perfunctory usually criticizes the care given.",
+     "test": "Quick and without much detail? Cursory. Minimal effort, care or interest? Perfunctory. Lacking depth or thoroughness? Superficial. An examination can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cursory",
+       "met": true
+      },
+      {
+       "word": "perfunctory",
+       "met": false
+      },
+      {
+       "word": "superficial",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Quick and without much detail?",
+        "answer": "Cursory"
+       },
+       {
+        "question": "Minimal effort, care or interest?",
+        "answer": "Perfunctory"
+       },
+       {
+        "question": "Lacking depth or thoroughness?",
+        "answer": "Superficial"
+       }
+      ],
+      "rest": "An examination can be all three."
+     }
+    }
+   ],
    "number": 6,
    "previous": "38cf456d",
    "next": "a504f458",
@@ -270,7 +482,39 @@
     }
    ],
    "explanation": "Invulnerable means unable to be harmed or wounded. Victor imagines protection from disease so complete that only a violent death could break through it. The exception matters because his dream is not quite immortality. Wealth becomes an inferior object beside the glory of protecting humanity, mixing a generous aim with a desire for personal greatness. The exclamation lets the reader hear the excitement before the adult narrator’s experience qualifies it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/invincible+invulnerable",
+     "gloss": "impossible to defeat, or impossible to harm",
+     "parting": "Both words describe someone or something that is safe from a particular danger, whether defeat or harm. Invincible means impossible to defeat or overcome: an army, a will, a lead in the polls. Invulnerable means impossible to harm or wound, and you often name the danger: invulnerable to disease. Something invincible can still be hurt; it is simply never beaten.",
+     "test": "Impossible to beat? *Invincible*. Impossible to hurt? *Invulnerable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "invincible",
+       "met": false
+      },
+      {
+       "word": "invulnerable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Impossible to beat?",
+        "answer": "Invincible"
+       },
+       {
+        "question": "Impossible to hurt?",
+        "answer": "Invulnerable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "cf128bba",
    "next": "01fe26b7",
@@ -307,7 +551,39 @@
     }
    ],
    "explanation": "Frankness is saying what you think openly, honestly and directly, in speech or writing. Waldman’s instructions have that quality without sounding severe or superior. Dogmatism would treat his opinions as beyond question, but Victor instead experiences his authority as friendship. His frankness also dispels any impression of pedantry, an excessive display of learning or fuss over scholarly details. Victor then admits that the man’s amiable character, more than any love of the science itself, drew him to chemistry, the branch Waldman taught.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/candor+frankness",
+     "gloss": "openness and honesty, or plain directness",
+     "parting": "Candor and frankness are very close in meaning: both describe being open and honest. Candor often sounds more formal, while frankness often emphasizes plain directness. Either can describe an admission about yourself or an unwelcome opinion about someone else: both “thank you for your candor” and “thank you for your frankness” work. The choice is largely one of tone, not a rule about the subject or occasion.",
+     "test": "Open, honest expression in a somewhat more formal tone? *Candor*. Emphasizing plain directness? *Frankness*. These are tendencies. Either word can describe open, honest expression or introduce uncomfortable remarks.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "candor",
+       "met": false
+      },
+      {
+       "word": "frankness",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Open, honest expression in a somewhat more formal tone?",
+        "answer": "Candor"
+       },
+       {
+        "question": "Emphasizing plain directness?",
+        "answer": "Frankness"
+       }
+      ],
+      "rest": "These are tendencies. Either word can describe open, honest expression or introduce uncomfortable remarks."
+     }
+    }
+   ],
    "number": 8,
    "previous": "a504f458",
    "next": "62d734c5",
@@ -353,7 +629,94 @@
     }
    ],
    "explanation": "A precept is a rule or principle offered to guide conduct. Victor allows that his advice may fail to persuade, but asks Walton to learn from what happened to him instead. His example supplies evidence where instruction might not. Aspires means aims toward something high or difficult to reach. Greater than his nature will allow is Victor’s own verdict on that ambition, set against the deliberately narrow contentment of a man who believes his native town to be the world.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/creed+tenet+doctrine",
+     "gloss": "a set or statement of beliefs or a principle to live by, a belief someone holds, a teaching or set of teachings, and a rule for conduct",
+     "parting": "Creed, tenet, doctrine and precept all name beliefs or rules that guide thought, teaching or conduct. A creed is a statement or set of beliefs, or a guiding principle someone lives by. A tenet is a belief or principle held to be true, often within a larger system. A doctrine is a principle or body of teaching. A precept is a rule meant to guide conduct. The same principle can fit more than one description: honesty may be someone’s personal creed, a tenet of their philosophy, a doctrine they teach and a precept they follow.",
+     "test": "A set or statement of the beliefs someone lives by? Creed. Is the emphasis on one particular belief someone holds within a larger system? Tenet. A belief or set of beliefs that a group teaches? Doctrine. Is the emphasis on what the rule tells someone to do? Precept. One principle can fit several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "creed",
+       "met": false
+      },
+      {
+       "word": "tenet",
+       "met": false
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      },
+      {
+       "word": "precept",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A set or statement of the beliefs someone lives by?",
+        "answer": "Creed"
+       },
+       {
+        "question": "Is the emphasis on one particular belief someone holds within a larger system?",
+        "answer": "Tenet"
+       },
+       {
+        "question": "A belief or set of beliefs that a group teaches?",
+        "answer": "Doctrine"
+       },
+       {
+        "question": "Is the emphasis on what the rule tells someone to do?",
+        "answer": "Precept"
+       }
+      ],
+      "rest": "One principle can fit several of these descriptions."
+     }
+    },
+    {
+     "id": "ambition/k/aspiring+striving+go-getting",
+     "gloss": "hoped-for achievement, effort and resourcefulness",
+     "parting": "Aspiring, striving and enterprising can all describe the same person, pointing to a goal, effort toward it or resourcefulness in action. Aspiring identifies what someone hopes to become or achieve. Striving stresses the effort to get there. Enterprising emphasizes initiative and resourcefulness in taking things on. One person can show all three at once: an aspiring writer may strive to improve and be enterprising in finding readers.",
+     "test": "The hope of becoming something or reaching a goal foremost? Aspiring. Working very hard to reach a goal? Striving. Showing initiative and resourcefulness in taking things on? Enterprising. More than one can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aspiring",
+       "met": true
+      },
+      {
+       "word": "striving",
+       "met": false
+      },
+      {
+       "word": "enterprising",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The hope of becoming something or reaching a goal foremost?",
+        "answer": "Aspiring"
+       },
+       {
+        "question": "Working very hard to reach a goal?",
+        "answer": "Striving"
+       },
+       {
+        "question": "Showing initiative and resourcefulness in taking things on?",
+        "answer": "Enterprising"
+       }
+      ],
+      "rest": "More than one can describe the same person."
+     }
+    }
+   ],
    "number": 9,
    "previous": "01fe26b7",
    "next": "37e9ae79",
@@ -390,7 +753,55 @@
     }
    ],
    "explanation": "To bestow is to give something as a gift or honor. Victor imagines bestowing animation, life itself, as a god or a father would, and expects a whole species to bless and thank him. His claim to deserve more gratitude than any father exposes the pride within his generous dream. “Devoted” has the older sense of doomed: he hopes eventually to restore even a decaying body.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "giving-and-taking/k/give+grant+bestow",
+     "gloss": "giving in the everyday sense, allowing a request or giving a right, giving formally, or furnishing lasting funds or a quality",
+     "parting": "Give, grant, bestow and endow describe ways of providing something, from an ordinary gift to permission, an honor or lasting support. Give is the everyday verb for letting someone have something. Grant often means allowing what is requested or providing something within one’s power, such as leave, an interview or a right. Bestow is more formal and can lend a ceremonial air to an honor or favor, though with a smile or glance it may sound playful. Endow can mean setting up lasting financial support, as with a fund for a college or prize. Endowed with describes possessing a quality or capacity, often presented as a gift or natural aptitude.",
+     "test": "The everyday word for letting someone have something? Give. Emphasizing the giver’s authority to approve a request? Grant. Presenting an honor, gift or favor with a formal tone? Bestow. Providing lasting funds, or furnishing a person or thing with a quality? Endow. The same honor may be given, granted or bestowed; grant often emphasizes allowing a request.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "give",
+       "met": false
+      },
+      {
+       "word": "grant",
+       "met": false
+      },
+      {
+       "word": "bestow",
+       "met": true
+      },
+      {
+       "word": "endow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for letting someone have something?",
+        "answer": "Give"
+       },
+       {
+        "question": "Emphasizing the giver’s authority to approve a request?",
+        "answer": "Grant"
+       },
+       {
+        "question": "Presenting an honor, gift or favor with a formal tone?",
+        "answer": "Bestow"
+       },
+       {
+        "question": "Providing lasting funds, or furnishing a person or thing with a quality?",
+        "answer": "Endow"
+       }
+      ],
+      "rest": "The same honor may be given, granted or bestowed; grant often emphasizes allowing a request."
+     }
+    }
+   ],
    "number": 10,
    "previous": "62d734c5",
    "next": "8692e581",
@@ -427,7 +838,39 @@
     }
    ],
    "explanation": "To procrastinate is to put off what ought to be done. Today it commonly stands alone, as in stop procrastinating. Victor instead gives it an object, “all that related to my feelings of affection,” naming the part of life he puts off. The neglected task is affection, while apparently serious work provides the excuse. Swallowed up makes the project seem like an appetite consuming the rest of his life. He understands his father’s feelings but treats responding to them as something that can wait until success.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/procrastinate+dawdle+dally",
+     "gloss": "wasting time: putting things off, or going slowly",
+     "parting": "Procrastinate and dawdle can both describe wasting time, though one is about postponing action and the other is about going slowly. Procrastinate emphasizes putting off something that needs doing, including the next step of a task already begun. Dawdle emphasizes moving or acting slowly and taking more time than needed. Someone may dawdle while procrastinating, and neither word says why the delay happens.",
+     "test": "Putting off needed action? Procrastinate. Moving or acting slowly and wasting time? Dawdle. The same behavior can be both, even after a task has begun.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "procrastinate",
+       "met": true
+      },
+      {
+       "word": "dawdle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Putting off needed action?",
+        "answer": "Procrastinate"
+       },
+       {
+        "question": "Moving or acting slowly and wasting time?",
+        "answer": "Dawdle"
+       }
+      ],
+      "rest": "The same behavior can be both, even after a task has begun."
+     }
+    }
+   ],
    "number": 11,
    "previous": "37e9ae79",
    "next": "666cc3cc",
@@ -464,7 +907,47 @@
     }
    ],
    "explanation": "To infuse is to introduce something so that it gives life or a new quality to what receives it. A spark of being makes life seem small enough to transfer, despite the immense ambition behind the experiment. The sentence moves from instruments under Victor’s control to the creature’s eye, breath and movement. Those bodily actions make the result unmistakably alive, but the dreary night, the dismal rain and the dull yellow eye keep the achievement from feeling like a simple triumph.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "knowledge-and-learning/c/imbue+instill",
+     "gloss": "filling someone or something with a quality, gradually developing a quality in someone, and adding a quality with either the recipient or the quality right after the verb",
+     "parting": "Imbue, instill and infuse all put a quality into someone or something, and the trap is which way around the sentence goes. Imbue fills someone or something with a quality, so what you imbue is the person or thing filled: imbue a child with confidence. Instill puts an idea, habit or feeling into someone gradually, so what you instill is the quality: instill confidence in a child. Infuse works either way around and can suggest bringing fresh life to something: infuse hope into a campaign or infuse a campaign with hope.",
+     "test": "Putting the person or thing right after the verb, with the quality after “with”? Imbue or infuse. Building up a quality gradually, with the quality right after the verb and the person after “in” or “into”? Instill. Taking either the quality or the thing filled right after the verb, often suggesting that the quality brings fresh life to something? Infuse.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "imbue",
+       "met": false
+      },
+      {
+       "word": "instill",
+       "met": false
+      },
+      {
+       "word": "infuse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Putting the person or thing right after the verb, with the quality after “with”?",
+        "answer": "Imbue or infuse"
+       },
+       {
+        "question": "Building up a quality gradually, with the quality right after the verb and the person after “in” or “into”?",
+        "answer": "Instill"
+       },
+       {
+        "question": "Taking either the quality or the thing filled right after the verb, often suggesting that the quality brings fresh life to something?",
+        "answer": "Infuse"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "8692e581",
    "next": "75ffa6b5",
@@ -501,7 +984,47 @@
     }
    ],
    "explanation": "Lustrous gives the black hair a rich shine. Victor selected the creature’s features as beautiful, but his exclamation “Beautiful!—Great God!” turns that word into a horrified protest. The shining hair and pearly teeth become “luxuriances,” rich beauties that make their setting more horrible. Each part was chosen with care, yet the whole repels its maker.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/shiny+lustrous+burnished",
+     "gloss": "reflecting light, having a rich sheen and appearing polished",
+     "parting": "Shiny, lustrous and burnished describe overlapping kinds of surface brightness. Shiny is the everyday word for a surface that reflects light. Lustrous suggests a rich or attractive sheen, as in silk, pearls or hair. Burnished describes something polished by rubbing, especially metal, or a surface that looks similarly polished. Burnished copper may glow warmly, but burnished steel can shine white; warmth of color is not part of what distinguishes the three words.",
+     "test": "The everyday word for a surface that reflects light? *Shiny*. A rich, attractive sheen? *Lustrous*. Polished by rubbing, or looking as though it were? *Burnished*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shiny",
+       "met": false
+      },
+      {
+       "word": "lustrous",
+       "met": true
+      },
+      {
+       "word": "burnished",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a surface that reflects light?",
+        "answer": "Shiny"
+       },
+       {
+        "question": "A rich, attractive sheen?",
+        "answer": "Lustrous"
+       },
+       {
+        "question": "Polished by rubbing, or looking as though it were?",
+        "answer": "Burnished"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "666cc3cc",
    "next": "89db108e",
@@ -538,7 +1061,51 @@
     }
    ],
    "explanation": "To mutter is to speak so quietly that the words can be hard to catch. Victor hears enough to say the creature muttered, but the sounds are “inarticulate,” with no clear words he can make out. Even the outstretched hand leaves him guessing. He thinks the creature means to hold him back, and he runs before he can find out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/mutter+mumble+slur",
+     "gloss": "low indistinct speech, unclear articulation or blurred sounds",
+     "parting": "Mutter, mumble and slur all apply to speech that is hard to make out. Mutter and mumble both describe low, indistinct speech: mutter often suggests speaking under one’s breath, to oneself or in complaint, while mumble emphasizes unclear articulation, whatever the mood. Slur emphasizes sounds running together rather than being formed distinctly. A person may mumble or mutter an apology, and the speech may also be slurred. All three describe how the words come out without saying why, and none means that every word is impossible to understand.",
+     "test": "Speaking quietly and indistinctly? *Mutter* or *mumble*. Which word suggests a complaint spoken under one’s breath? *Mutter*. Which word emphasizes unclear articulation in quiet speech? *Mumble*. Sounds running together? *Slur*. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mutter",
+       "met": true
+      },
+      {
+       "word": "mumble",
+       "met": false
+      },
+      {
+       "word": "slur",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Speaking quietly and indistinctly?",
+        "answer": "Mutter or mumble"
+       },
+       {
+        "question": "Which word suggests a complaint spoken under one’s breath?",
+        "answer": "Mutter"
+       },
+       {
+        "question": "Which word emphasizes unclear articulation in quiet speech?",
+        "answer": "Mumble"
+       },
+       {
+        "question": "Sounds running together?",
+        "answer": "Slur"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 14,
    "previous": "75ffa6b5",
    "next": "a518fe3a",
@@ -575,7 +1142,47 @@
     }
    ],
    "explanation": "A cordial welcome is warmly friendly. Victor’s sudden joy makes his welcome heartfelt: meeting his old friend briefly interrupts his terror. Grasping Henry’s hand expresses that warmth before Victor names it. Calm and serene stand beside horror and misfortune, letting friendship change the scene’s emotional tone without solving its underlying danger.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cordial+hearty+effusive",
+     "gloss": "friendly, wholehearted or vigorous, and freely expressive",
+     "parting": "A warm welcome can be cordial, hearty or effusive and the same one can be all three. Cordial means warmly friendly and often sounds formal. Hearty emphasizes wholehearted or vigorous warmth, which need not be loud. Effusive emphasizes how freely and fully someone shows feeling, in words or through other behavior.",
+     "test": "Warmly friendly? *Cordial*. Wholehearted or vigorous warmth? *Hearty*. Showing feeling freely and fully? *Effusive*. More than one can fit the same welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cordial",
+       "met": true
+      },
+      {
+       "word": "hearty",
+       "met": false
+      },
+      {
+       "word": "effusive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Warmly friendly?",
+        "answer": "Cordial"
+       },
+       {
+        "question": "Wholehearted or vigorous warmth?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Showing feeling freely and fully?",
+        "answer": "Effusive"
+       }
+      ],
+      "rest": "More than one can fit the same welcome."
+     }
+    }
+   ],
    "number": 15,
    "previous": "89db108e",
    "next": "f3182bd4",
@@ -612,7 +1219,43 @@
     }
    ],
    "explanation": "Depraved means deeply morally corrupt. Victor applies the judgment with certainty, then ends with a question that sounds like proof but actually asks the listener to accept his conclusion. The phrase turned loose also assigns responsibility to himself as the maker who released this being. His fear of the creature and his guilt about creating it are therefore bound together in the same accusation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/depraved+debauched+dissolute",
+     "gloss": "deep wickedness, excessive sensual indulgence and a lack of moral restraint",
+     "parting": "Depraved, debauched and dissolute all condemn behavior or character seen as morally corrupt, though they differ in kind and emphasis. Depraved condemns deep moral corruption, which may involve cruelty as well as pleasure. Debauched and dissolute commonly condemn excessive indulgence, especially in drink or sex, and can describe the same person or lifestyle. Debauched can also describe the effects of indulgence on someone’s appearance. Dissolute emphasizes a lack of moral restraint; it does not mean the conduct is merely wasteful or less wicked.",
+     "test": "Deeply corrupt and wicked? Depraved. Living for pleasure without moral restraint? Debauched or dissolute. Debauched can also describe how someone looks after living that way.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "depraved",
+       "met": true
+      },
+      {
+       "word": "debauched",
+       "met": false
+      },
+      {
+       "word": "dissolute",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deeply corrupt and wicked?",
+        "answer": "Depraved"
+       },
+       {
+        "question": "Living for pleasure without moral restraint?",
+        "answer": "Debauched or dissolute"
+       }
+      ],
+      "rest": "Debauched can also describe how someone looks after living that way."
+     }
+    }
+   ],
    "number": 16,
    "previous": "a518fe3a",
    "next": "20072c5a",
@@ -649,7 +1292,55 @@
     }
    ],
    "explanation": "Absolution is formal release from guilt; Justine means a priest’s declaration that her sins are forgiven. To receive it she confessed to a murder she did not commit, and that lie now weighs on her more than any other sin. Her “confessor,” the priest who heard her confessions, “besieged” her with threats of “excommunication,” being cut off from the Church, and of hell if she stayed “obdurate,” stubborn, until she almost believed she was “the monster that he said I was.” With everyone treating her as doomed to “ignominy,” public disgrace, and “perdition,” damnation, she “subscribed to,” put her name to, a lie. The repeated confessed keeps the act of confessing apart from the truth of what she confessed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/amnesty+immunity+absolution",
+     "gloss": "a pardon or offer to forgo punishment for specified offenses, protection or exemption, release from guilt, and escape from consequences",
+     "parting": "To choose among these words, ask what someone is free from and whether anyone granted that freedom. An amnesty is an official pardon or a promise of freedom from prosecution or punishment. It applies to a group of people or a class of offenses, may cover political offenses and may set a deadline for coming forward. Immunity is protection from something such as prosecution, a penalty or interference, and it can also exempt someone from a duty. Authorities can grant it, sometimes after the act, or people such as diplomats can hold it by right. Even someone who has done nothing wrong can have immunity. Absolution is release from guilt or blame; in religious use it often means the forgiveness a priest pronounces after confession. Impunity means escaping punishment or, more broadly, the harmful consequences of an action. Immunity is one way to escape punishment. Impunity often suggests disapproval because someone got away with something.",
+     "test": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses? *Amnesty*. Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing? *Immunity*. Release from guilt or blame? *Absolution*. Emphasizing that someone gets away with a harmful act, however they escaped the consequences? *Impunity*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "amnesty",
+       "met": false
+      },
+      {
+       "word": "immunity",
+       "met": false
+      },
+      {
+       "word": "absolution",
+       "met": true
+      },
+      {
+       "word": "impunity",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses?",
+        "answer": "Amnesty"
+       },
+       {
+        "question": "Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing?",
+        "answer": "Immunity"
+       },
+       {
+        "question": "Release from guilt or blame?",
+        "answer": "Absolution"
+       },
+       {
+        "question": "Emphasizing that someone gets away with a harmful act, however they escaped the consequences?",
+        "answer": "Impunity"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "f3182bd4",
    "next": "e17d3028",
@@ -686,7 +1377,39 @@
     }
    ],
    "explanation": "Resignation is accepting something unwelcome without continuing to resist it. Elizabeth has prayed that Justine will have it, then raged against the world and wished herself dead; Justine names that outburst despair, the loss of hope, and refuses to learn it. Refusing the lesson reverses their apparent roles, allowing the condemned woman to guide the friend who came to comfort her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hope-and-despair/k/resignation+despair",
+     "gloss": "accepting an unwelcome situation and losing hope",
+     "parting": "Resignation and despair can both be responses to a difficult situation, though one centers on acceptance and the other on hopelessness. Resignation emphasizes accepting something unwelcome because it seems unchangeable. Despair emphasizes feeling that there is no hope. Faced with the same separation, a person may accept it without being overwhelmed by hopelessness, or despair without accepting it. Both responses can also coexist.",
+     "test": "Accepting something unwelcome because it seems unchangeable? *Resignation*. Feeling there is no hope? *Despair*. Both may describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resignation",
+       "met": true
+      },
+      {
+       "word": "despair",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Accepting something unwelcome because it seems unchangeable?",
+        "answer": "Resignation"
+       },
+       {
+        "question": "Feeling there is no hope?",
+        "answer": "Despair"
+       }
+      ],
+      "rest": "Both may describe the same response."
+     }
+    }
+   ],
    "number": 18,
    "previous": "20072c5a",
    "next": "2d5a6ffb",
@@ -723,7 +1446,39 @@
     }
    ],
    "explanation": "Sublime describes grandeur powerful enough to inspire awe. The mountains change the scale of Victor’s attention, lifting him out of the small circle of his own feelings. The scenes “subdued and tranquillized” his grief, reduced and calmed it, while leaving it present. That careful qualification makes the consolation credible, showing how a landscape can alter the experience of sorrow without removing its cause.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/sublime+numinous+transcendent",
+     "gloss": "awe-inspiring or exceptionally fine, and going beyond ordinary limits",
+     "parting": "Sublime and transcendent can both praise something that seems beyond the ordinary. Sublime emphasizes extraordinary grandeur, beauty or excellence that inspires admiration or awe. Transcendent emphasizes surpassing ordinary limits, whether of experience or achievement; in religion it can describe existence beyond the material world. A sublime or transcendent performance may earn much the same praise. The difference is emphasis, not a fixed ranking of excellence.",
+     "test": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence? Sublime. Mainly about going beyond ordinary limits? Transcendent. Either can express exceptional praise.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sublime",
+       "met": true
+      },
+      {
+       "word": "transcendent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly about overwhelming awe or admiration for extraordinary grandeur, beauty or excellence?",
+        "answer": "Sublime"
+       },
+       {
+        "question": "Mainly about going beyond ordinary limits?",
+        "answer": "Transcendent"
+       }
+      ],
+      "rest": "Either can express exceptional praise."
+     }
+    }
+   ],
    "number": 19,
    "previous": "e17d3028",
    "next": "650e0072",
@@ -760,7 +1515,47 @@
     }
    ],
    "explanation": "Benevolent means wishing others well and disposed to do good. The creature claims that goodness as his first nature and blames misery for its loss: “I was benevolent and good; misery made me a fiend.” He begs Victor not to vent his hatred on his “devoted,” or doomed, head, and reminds him that he is the stronger of the two, yet offers to be “mild and docile” to his “natural lord and king” if his maker does his part. He asks not to be the one being denied the fairness, the “equitable” treatment, that Victor gives everyone else, when he has the first claim on Victor’s justice and “clemency,” or mercy. Adam is the first man in the biblical story of creation; the fallen angel is Satan, driven out of heaven. The creature says he ought to be the first, yet is driven out like the second, though for no misdeed, so his final promise makes his goodness depend on how he is treated.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/benevolent+benign+kindly",
+     "gloss": "well-wishing, gentle or harmless, and kind",
+     "parting": "Benevolent, benign and kindly can all describe kindness, though each brings out a different quality. Benevolent emphasizes goodwill and often generous help, as in a benevolent patron or a benevolent fund set up for people in need. Benign suggests gentleness and a lack of hostility, and it can also describe favorable conditions or something harmless. Kindly often brings out personal warmth in a manner or expression, as in a kindly smile. The same smile could be benevolent, benign or kindly, with a different emphasis.",
+     "test": "A smile that shows goodwill? Benevolent, benign or kindly. Describing a mild climate or a harmless condition? Benign. Personal warmth in someone’s nature, manner or expression? Kindly. These qualities can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "benevolent",
+       "met": true
+      },
+      {
+       "word": "benign",
+       "met": false
+      },
+      {
+       "word": "kindly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that shows goodwill?",
+        "answer": "Benevolent, benign or kindly"
+       },
+       {
+        "question": "Describing a mild climate or a harmless condition?",
+        "answer": "Benign"
+       },
+       {
+        "question": "Personal warmth in someone’s nature, manner or expression?",
+        "answer": "Kindly"
+       }
+      ],
+      "rest": "These qualities can overlap."
+     }
+    }
+   ],
    "number": 20,
    "previous": "2d5a6ffb",
    "next": "63bbd085",
@@ -797,7 +1592,55 @@
     }
    ],
    "explanation": "Inarticulate sounds do not form clear words. The creature has a wish to communicate before he has a voice capable of fulfilling it. His “uncouth,” awkward sounds frighten even the creature himself, showing how strange his own voice is to him. The failed imitation ends in silence, making speech something painfully learned rather than a natural possession.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/halting+stammering+inarticulate",
+     "gloss": "hesitant delivery, interrupted speech, difficulty expressing oneself and a flustered burst",
+     "parting": "Halting, stammering, inarticulate and splutter all describe speech that is hesitant, interrupted or unclear, though each points to a different kind of trouble. Halting speech is slow and hesitant, with pauses. Stammering involves involuntary stops, repeated sounds or broken starts. Inarticulate describes difficulty expressing oneself clearly, or sounds that do not form clear words. Spluttering suggests broken, rapid bursts, often under strong emotion. These can overlap: a person may stammer out halting words or splutter inarticulately. None of them by itself tells you the cause, how long the trouble lasts or anything about the speaker’s intelligence.",
+     "test": "Slow and hesitant? *Halting*. Involuntary stops or repeated sounds? *Stammering*. Trouble putting thoughts into clear words, or sounds without clear words? *Inarticulate*. Broken, rapid bursts? *Splutter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "halting",
+       "met": false
+      },
+      {
+       "word": "stammering",
+       "met": false
+      },
+      {
+       "word": "inarticulate",
+       "met": true
+      },
+      {
+       "word": "splutter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow and hesitant?",
+        "answer": "Halting"
+       },
+       {
+        "question": "Involuntary stops or repeated sounds?",
+        "answer": "Stammering"
+       },
+       {
+        "question": "Trouble putting thoughts into clear words, or sounds without clear words?",
+        "answer": "Inarticulate"
+       },
+       {
+        "question": "Broken, rapid bursts?",
+        "answer": "Splutter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "650e0072",
    "next": "0d1595b2",
@@ -834,7 +1677,39 @@
     }
    ],
    "explanation": "To contrive is to work out a way of doing something, often with limited materials. The creature observes what a breeze does, then turns branches into a tool that can produce the same effect. Roused makes the fading embers seem asleep rather than dead. The sequence of care, observation and invention gives his intelligence a practical form, contrasting with his creator Victor’s horrified response to his appearance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/contrive+invent",
+     "gloss": "working out a clever way, and creating something new",
+     "parting": "Contrive and invent can both describe coming up with something, though they put the focus in different places. Contrive emphasizes the planning or ingenuity used to bring about a result, often despite a difficulty. Invent emphasizes creating something new, such as a device or method; it also means making up a story or excuse. A device may be both contrived and invented. Contrive does not require creating something original, while invent does not necessarily suggest a difficult problem.",
+     "test": "Drawing attention to the cleverness or planning someone uses to bring about a result? *Contrive*. Emphasizing a new creation, or a made-up story or excuse? *Invent*. Both can apply to the same device or plan.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contrive",
+       "met": true
+      },
+      {
+       "word": "invent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Drawing attention to the cleverness or planning someone uses to bring about a result?",
+        "answer": "Contrive"
+       },
+       {
+        "question": "Emphasizing a new creation, or a made-up story or excuse?",
+        "answer": "Invent"
+       }
+      ],
+      "rest": "Both can apply to the same device or plan."
+     }
+    }
+   ],
    "number": 22,
    "previous": "63bbd085",
    "next": "c7a10910",
@@ -871,7 +1746,51 @@
     }
    ],
    "explanation": "Reverence is deep respect, sometimes approaching worship. The creature, who has never seen “aught,” anything, beautiful before, feels it for the old man’s silver hair and “benevolent countenance,” his kindly face, while the girl’s gentleness wins his love. When the old man raises the weeping girl and smiles at her, an ordinary moment of family affection overwhelms someone who has never belonged to a family. His mixed pain and pleasure are not contradictory, since the tenderness delights him while revealing a kind of life he lacks.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/awe+wonder+reverence+veneration",
+     "gloss": "respect mixed with amazement or fear, amazement, deep respect, and a more formal word for deep respect",
+     "parting": "Awe, wonder, reverence and veneration describe responses involving amazement or deep respect. Awe combines deep respect with wonder or fear. Wonder emphasizes amazement and marveling at what seems remarkable, whether unfamiliar or newly appreciated. Reverence and veneration both mean deep respect and can often replace each other; both can describe a feeling or the acts that express it. Veneration has a more formal tone, as in the veneration of saints or ancestors, but neither word requires religious worship.",
+     "test": "Respect mixed with wonder or fear foremost? Awe. Amazement or marveling foremost? Wonder. Deep respect foremost? Reverence or veneration. Veneration is the more formal choice, not a different level of respect.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "awe",
+       "met": false
+      },
+      {
+       "word": "wonder",
+       "met": false
+      },
+      {
+       "word": "reverence",
+       "met": true
+      },
+      {
+       "word": "veneration",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Respect mixed with wonder or fear foremost?",
+        "answer": "Awe"
+       },
+       {
+        "question": "Amazement or marveling foremost?",
+        "answer": "Wonder"
+       },
+       {
+        "question": "Deep respect foremost?",
+        "answer": "Reverence or veneration"
+       }
+      ],
+      "rest": "Veneration is the more formal choice, not a different level of respect."
+     }
+    }
+   ],
    "number": 23,
    "previous": "0d1595b2",
    "next": "3a952040",
@@ -908,7 +1827,55 @@
     }
    ],
    "explanation": "Monotonous sounds keep to one tone, without the rise and fall of a melody. The description records how reading sounds to someone who cannot yet hear its meaning. He can compare them only with the music and birdsong he knows, and they resemble neither. I since found briefly lets the later, educated speaker look back at his earlier bewilderment. The passage makes an ordinary human activity strange by withholding the understanding that normally makes its sounds worth attending to.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/boring+tedious+tiresome",
+     "gloss": "uninteresting, wearyingly dull, wearying or annoying, and unvaried",
+     "parting": "Boring, tedious, tiresome and monotonous can all criticize the same story or task; they differ in what they stress. Boring is the plain word for something uninteresting, and it is said of films and people as much as of tasks. Tedious stresses wearying dullness, often from length, slowness or repetition: a tedious drive, tedious paperwork. Tiresome means wearing or annoying, and it is often said of a person or a habit that tries your patience: a tiresome habit, a tiresome guest. Monotonous stresses a lack of variety: one note, sound or action repeats without change, so even a short task can be monotonous.",
+     "test": "Simply uninteresting? *Boring*. Is the emphasis on how wearying a dull speech is? *Tedious* or *tiresome*. Is the complaint chiefly that someone or something is annoying? *Tiresome*. Without variety? *Monotonous*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "boring",
+       "met": false
+      },
+      {
+       "word": "tedious",
+       "met": false
+      },
+      {
+       "word": "tiresome",
+       "met": false
+      },
+      {
+       "word": "monotonous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply uninteresting?",
+        "answer": "Boring"
+       },
+       {
+        "question": "Is the emphasis on how wearying a dull speech is?",
+        "answer": "Tedious or tiresome"
+       },
+       {
+        "question": "Is the complaint chiefly that someone or something is annoying?",
+        "answer": "Tiresome"
+       },
+       {
+        "question": "Without variety?",
+        "answer": "Monotonous"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 24,
    "previous": "c7a10910",
    "next": "f957f4eb",
@@ -945,7 +1912,47 @@
     }
    ],
    "explanation": "Conciliating words try to win goodwill or soften hostility. The creature expects disgust before anyone has spoken to him, then imagines patient gentleness overcoming it. The movement from favor to love makes acceptance a gradual hope rather than an immediate entitlement. His thousand pictures suggest how much rehearsal can grow around an encounter that the other people do not even know is being planned.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/propitiate+appease",
+     "gloss": "winning favor, calming displeasure and easing hostility",
+     "parting": "A gift might propitiate someone by courting favor, appease them by calming displeasure or conciliate them by easing hostility. Propitiate means winning or regaining favor by doing something pleasing; people make offerings to propitiate gods and spirits, and the word extends to courting anyone whose goodwill one needs. Appease means calming or satisfying, often by meeting a wish or demand. To conciliate someone is to ease hostility or win goodwill with friendly words, gestures or concessions.",
+     "test": "Making an offering to win a god’s favor? *Propitiate*. Calming someone’s hostility by making a friendly concession? *Appease* or *conciliate*. Satisfying hunger or a demand? *Appease*. A gift to an offended neighbor might also be meant to win back favor.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propitiate",
+       "met": false
+      },
+      {
+       "word": "appease",
+       "met": false
+      },
+      {
+       "word": "conciliate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making an offering to win a god’s favor?",
+        "answer": "Propitiate"
+       },
+       {
+        "question": "Calming someone’s hostility by making a friendly concession?",
+        "answer": "Appease or conciliate"
+       },
+       {
+        "question": "Satisfying hunger or a demand?",
+        "answer": "Appease"
+       }
+      ],
+      "rest": "A gift to an offended neighbor might also be meant to win back favor."
+     }
+    }
+   ],
    "number": 25,
    "previous": "3a952040",
    "next": "781c07ce",
@@ -982,7 +1989,43 @@
     }
    ],
    "explanation": "To disown is to refuse to acknowledge someone as one’s own, classically a parent rejecting a child. The creature, who does not yet know who made him, applies the word to all men, and imagines himself as a “blot,” a blemish that spoils the world around it. The question shows him trying on the identity other people’s reactions suggest. Learning human categories has given him language, but also new ways to understand his exclusion.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/repudiate+disavow+disown",
+     "gloss": "rejecting firmly, denying responsibility or refusing to acknowledge a connection",
+     "parting": "Repudiate, disavow and disown can all be used to reject an association, and the kind of relationship involved does not by itself determine which word fits. Repudiate means to reject something firmly—a charge as untrue, a debt one refuses to honor or a connection one refuses to accept. Disavow means to deny responsibility for something or refuse to acknowledge or support it. Disown means to refuse to acknowledge someone or something as one’s own, or to refuse to maintain a connection with them; it is familiar in accounts of family rejection. A party can repudiate, disavow or disown a candidate’s remarks with much the same meaning, while repudiate also readily describes rejecting a claim as false.",
+     "test": "Rejecting a claim as false or refusing to honor a debt? Repudiate. Refusing to stand behind a party member’s remarks? Disavow, disown or repudiate. Disown is especially familiar with refusing to acknowledge a family member.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "repudiate",
+       "met": false
+      },
+      {
+       "word": "disavow",
+       "met": false
+      },
+      {
+       "word": "disown",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Rejecting a claim as false or refusing to honor a debt?",
+        "answer": "Repudiate"
+       },
+       {
+        "question": "Refusing to stand behind a party member’s remarks?",
+        "answer": "Disavow, disown or repudiate"
+       }
+      ],
+      "rest": "Disown is especially familiar with refusing to acknowledge a family member."
+     }
+    }
+   ],
    "number": 26,
    "previous": "f957f4eb",
    "next": "1a2f51c9",
@@ -1020,7 +2063,47 @@
     }
    ],
    "explanation": "Prejudice is a judgment formed before you have given the facts a fair hearing. The creature imagines it as a cloud over the eyes, making the failure to recognize kindness a failure of seeing. His listener’s blindness gives that image particular force. Good dispositions are good inclinations or intentions, which he contrasts with the monster others think they see. The speech asks whether conduct can become visible through conversation when appearance has already decided the verdict.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/preconception+prejudice+bias",
+     "gloss": "an idea or expectation formed beforehand, a judgment without good grounds, or a tendency to favor one side",
+     "parting": "Preconception, prejudice and bias all affect how people judge things, yet they are not the same. A preconception is an idea or expectation formed beforehand, especially before someone has enough knowledge or experience; it may prove right. A prejudice is an opinion or leaning someone forms or holds on to without good reason; it is often unfavorable, though it can be favorable. A bias is a tendency to favor one side or interpretation, whether consciously or not. The same unfair judgment can be both a prejudice and a bias: calling it a prejudice questions the reasons behind it, while calling it a bias draws attention to which side it favors. Bias need not arise before evidence is available.",
+     "test": "An expectation formed beforehand? Preconception. Which word emphasizes that an opinion is held without good reason? Prejudice. A tendency to favor one side? Bias. The same unfair judgment can be both prejudice and bias.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preconception",
+       "met": false
+      },
+      {
+       "word": "prejudice",
+       "met": true
+      },
+      {
+       "word": "bias",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An expectation formed beforehand?",
+        "answer": "Preconception"
+       },
+       {
+        "question": "Which word emphasizes that an opinion is held without good reason?",
+        "answer": "Prejudice"
+       },
+       {
+        "question": "A tendency to favor one side?",
+        "answer": "Bias"
+       }
+      ],
+      "rest": "The same unfair judgment can be both prejudice and bias."
+     }
+    }
+   ],
    "number": 27,
    "previous": "781c07ce",
    "next": "99e5f46e",
@@ -1057,7 +2140,55 @@
     }
    ],
    "explanation": "To confide is to entrust private thoughts or information to someone. Unreservedly asks for a full account without holding anything back. De Lacey cannot judge the visitor’s countenance, or face, so his offer rests on what he hears in the visitor’s words. His own poverty and exile then become reasons to help. Confide makes the conversation a possible relationship of trust, at the very point when the creature expects appearance to prevent one.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/k/reveal+disclose+divulge",
+     "gloss": "showing or making known, a more formal word for showing or making known, making private or secret information known, and sharing in trust",
+     "parting": "Reveal, disclose, divulge and confide are all ways of making something known, with different shades of formality, privacy and trust. Reveal and disclose can both mean to make something known or visible; disclose is generally more formal. Divulge particularly concerns making private or secret information known. Confide adds trust: you share private thoughts or information expecting the listener to keep them private. The same secret can be revealed, disclosed, divulged or confided, with different emphasis. Reveal, disclose and divulge do not by themselves show whether someone meant to tell, had permission or betrayed anyone by telling.",
+     "test": "Making something known or visible, in an everyday word? Reveal. Making something known or visible, in a more formal word? Disclose. Making private or secret information known? Reveal, disclose or divulge. Sharing something private with someone you trust? Confide.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reveal",
+       "met": false
+      },
+      {
+       "word": "disclose",
+       "met": false
+      },
+      {
+       "word": "divulge",
+       "met": false
+      },
+      {
+       "word": "confide",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making something known or visible, in an everyday word?",
+        "answer": "Reveal"
+       },
+       {
+        "question": "Making something known or visible, in a more formal word?",
+        "answer": "Disclose"
+       },
+       {
+        "question": "Making private or secret information known?",
+        "answer": "Reveal, disclose or divulge"
+       },
+       {
+        "question": "Sharing something private with someone you trust?",
+        "answer": "Confide"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "1a2f51c9",
    "next": "1e3fc6c3",
@@ -1094,7 +2225,47 @@
     }
    ],
    "explanation": "To extort is to obtain something through threats or pressure. Victor treats consent as something the creature might try to force out of him, rather than as agreement freely given. He refuses to become “base,” dishonorable, in his own eyes, making consent a test of his moral standing. His refusal rests on two fears at once: becoming contemptible in his own eyes, and releasing a pair whose “joint wickedness might desolate the world.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "menace/k/extort+extract+wring",
+     "gloss": "getting something out of someone: by threat, by effort or by pressure",
+     "parting": "Extort, extract and wring all describe getting something out of a person, often someone who would rather keep it; the choice depends on the method and whether it is wrong. To extort is to take something by threats, force or relentless pressure, and the word carries an accusation; what is taken is often money, though a confession or consent can be extorted too. Extract is the neutral word for getting a promise, a fact or a concession out of someone with effort, and by itself it leaves open whether the means are fair. To wring something from someone is to get it with difficulty, as if squeezing it out. The word makes the strain felt, as in wring a confession or wring concessions from management.",
+     "test": "Coercion or threats? *Extort*. A neutral word for getting something out of someone with effort? *Extract*. Stressing how hard someone was pressed to give something up? *Wring*. A single confession can be described by all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extort",
+       "met": true
+      },
+      {
+       "word": "extract",
+       "met": false
+      },
+      {
+       "word": "wring",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Coercion or threats?",
+        "answer": "Extort"
+       },
+       {
+        "question": "A neutral word for getting something out of someone with effort?",
+        "answer": "Extract"
+       },
+       {
+        "question": "Stressing how hard someone was pressed to give something up?",
+        "answer": "Wring"
+       }
+      ],
+      "rest": "A single confession can be described by all three."
+     }
+    }
+   ],
    "number": 29,
    "previous": "99e5f46e",
    "next": "2fefcc74",
@@ -1131,7 +2302,47 @@
     }
    ],
    "explanation": "A compact is an agreement that binds its parties to a course of action. Victor has negotiated with the existing creature, but the proposed companion has made no promise. The repeated contrast between he and she exposes the missing consent. Thinking and reasoning gives her the capacity to judge the arrangement for herself. Compact makes the flaw precise: two participants cannot simply assume that a third person will accept obligations settled before she exists.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/compact+understanding+arrangement",
+     "gloss": "a formal word for an agreement, an informal agreement and an agreed plan",
+     "parting": "A compact, an understanding and an arrangement can all describe what people agree to do. Compact is a formal word for an agreement or bargain between parties. Understanding often suggests informal or unspoken agreement. Arrangement emphasizes what has been agreed or planned in practice. These overlap: a private bargain may be a compact, and an arrangement may be formal and binding. Trust is not exclusive to an understanding.",
+     "test": "A formal word for an agreement? Compact. An informal or unspoken agreement? Understanding. An agreed practical plan? Arrangement. The same agreement can fit more than one; these words alone do not establish how binding it is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "compact",
+       "met": true
+      },
+      {
+       "word": "understanding",
+       "met": false
+      },
+      {
+       "word": "arrangement",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for an agreement?",
+        "answer": "Compact"
+       },
+       {
+        "question": "An informal or unspoken agreement?",
+        "answer": "Understanding"
+       },
+       {
+        "question": "An agreed practical plan?",
+        "answer": "Arrangement"
+       }
+      ],
+      "rest": "The same agreement can fit more than one; these words alone do not establish how binding it is."
+     }
+    }
+   ],
    "number": 30,
    "previous": "1e3fc6c3",
    "next": "a3596c42",
@@ -1177,7 +2388,39 @@
     }
    ],
    "explanation": "Condescension is behavior that shows a sense of superiority; in an older use it was a superior’s gracious willingness to deal with someone beneath him. The creature applies the word to his own earlier patience: reasoning with Victor, he now says, was such a favor, and Victor has proved unworthy of it. Wretched means intensely miserable, and the threat makes it a condition he claims the power to impose. Calling his creator “Slave” and himself “master” completes the reversal: making a being has not guaranteed authority over it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/pity+condescension",
+     "gloss": "sympathetic sorrow and a superior manner",
+     "parting": "Pity and condescension can go together, yet one is a response to another person’s trouble and the other is a way of looking down on someone. Pity is sorrow or concern for someone’s suffering or misfortune. Condescension is a manner that shows a sense of superiority, often beneath courtesy or kindness. Pity does not necessarily mean seeing the other person as an equal, and it can be shown in a patronizing way.",
+     "test": "Sorrow or concern for someone’s misfortune? *Pity*. A manner that shows that someone feels superior, even beneath courtesy or kindness? *Condescension*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pity",
+       "met": false
+      },
+      {
+       "word": "condescension",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sorrow or concern for someone’s misfortune?",
+        "answer": "Pity"
+       },
+       {
+        "question": "A manner that shows that someone feels superior, even beneath courtesy or kindness?",
+        "answer": "Condescension"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "2fefcc74",
    "next": "17beed41",
@@ -1214,7 +2457,51 @@
     }
    ],
    "explanation": "Inexorable means impossible to move by pleading or pressure. The creature asks why every man and beast may have a mate while he may not, then threatens revenge. Victor answers with a word that refuses to be moved. The calm “It is well” briefly sounds like acceptance, before the creature names the future moment when Victor expects happiness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/implacable+relentless+inexorable",
+     "gloss": "impossible to appease, persisting with little respite, impossible to stop or sway, and never easing",
+     "parting": "Implacable, relentless, unrelenting and inexorable can all describe someone or something that will not yield. That might be anger that cannot be calmed, continuing pressure, hardship that never eases or a course that no appeal can change. Implacable emphasizes that hostility or anger cannot be appeased, as in an implacable enemy. Relentless describes pressure, pursuit or effort that persists, often with little respite. Unrelenting is very close and often emphasizes not easing or softening, as in unrelenting heat or sadness; heat, pressure or pursuit can be relentless or unrelenting alike. Inexorable suggests that a person, process or outcome will not yield to resistance or appeal, as with an inexorable decline.",
+     "test": "Hostility that cannot be appeased? *Implacable*. Pressure, pursuit or hardship that does not ease? *Relentless* or *unrelenting*. A person or course that will not yield to resistance or appeal? *Inexorable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "implacable",
+       "met": false
+      },
+      {
+       "word": "relentless",
+       "met": false
+      },
+      {
+       "word": "inexorable",
+       "met": true
+      },
+      {
+       "word": "unrelenting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hostility that cannot be appeased?",
+        "answer": "Implacable"
+       },
+       {
+        "question": "Pressure, pursuit or hardship that does not ease?",
+        "answer": "Relentless or unrelenting"
+       },
+       {
+        "question": "A person or course that will not yield to resistance or appeal?",
+        "answer": "Inexorable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 32,
    "previous": "a3596c42",
    "next": "9aca92ef",
@@ -1251,7 +2538,47 @@
     }
    ],
    "explanation": "Politic means tactically wise or calculated to achieve a favorable result. Victor tries to control how his body will be read: “physical debility,” weakness from hunger and fatigue, might be mistaken for “apprehension,” anxiety, or conscious guilt. Being innocent does not make him feel free to appear as he actually is. The passage exposes the gap between evidence of guilt and a crowd’s interpretation of visible distress.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/expedient+prudent+convenient",
+     "gloss": "practical usefulness, sensible caution and shrewd judgment",
+     "parting": "Expedient, prudent and politic can all praise the same choice. Expedient emphasizes usefulness for a practical purpose, often an immediate one; it can suggest sacrificing principle, but need not. Prudent stresses sensible care about consequences and risk. Politic highlights what is shrewd or advisable in the circumstances, often in managing other people’s reactions. A tactful compromise may be all three: useful, cautious and shrewd. Expedient and politic can be especially close, and neither necessarily implies dishonesty.",
+     "test": "Is usefulness for a practical purpose foremost? Expedient. Sensible care about consequences and risk? Prudent. Emphasizing how shrewdly a choice takes other people’s likely reactions into account? Politic. Several can fit the same choice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "expedient",
+       "met": false
+      },
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "politic",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is usefulness for a practical purpose foremost?",
+        "answer": "Expedient"
+       },
+       {
+        "question": "Sensible care about consequences and risk?",
+        "answer": "Prudent"
+       },
+       {
+        "question": "Emphasizing how shrewdly a choice takes other people’s likely reactions into account?",
+        "answer": "Politic"
+       }
+      ],
+      "rest": "Several can fit the same choice."
+     }
+    }
+   ],
    "number": 33,
    "previous": "17beed41",
    "next": "a7c45b66",
@@ -1288,7 +2615,47 @@
     }
    ],
    "explanation": "Mutable means liable to change. Victor tells the sailors that the ice is mutable and their hearts need not be: it cannot withstand them if they say that it shall not. He makes the danger the very reason the voyage was “glorious,” mocks the comfort of “warm fire-sides,” and calls the shame of turning back a “stigma,” a mark of disgrace, worn on their brows. This is the eloquence Walton admired when Victor first came aboard, now spent on rousing other men to the kind of fixed purpose that, by his own account, has ruined him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/mutable+changeable+variable",
+     "gloss": "capable of change, liable to shift or able to be changed, and differing from occasion to occasion or adjustable",
+     "parting": "Mutable, changeable and variable all describe what can change, though they carry different levels of formality and point to different kinds of change. Mutable is formal: it can simply mean capable of change, without praise or criticism. Changeable is more everyday and often describes unsettled weather or shifting moods; it can also mean able to be changed. Variable emphasizes differences between occasions, cases, amounts or directions and can describe an adjustable setting. Changeable weather and variable weather can mean much the same thing.",
+     "test": "Simply capable of change, in a formal word? Mutable. Weather that is unsettled or likely to change? Changeable or variable. Differing between occasions or cases, or adjustable? Variable. For shifting conditions, more than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mutable",
+       "met": true
+      },
+      {
+       "word": "changeable",
+       "met": false
+      },
+      {
+       "word": "variable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply capable of change, in a formal word?",
+        "answer": "Mutable"
+       },
+       {
+        "question": "Weather that is unsettled or likely to change?",
+        "answer": "Changeable or variable"
+       },
+       {
+        "question": "Differing between occasions or cases, or adjustable?",
+        "answer": "Variable"
+       }
+      ],
+      "rest": "For shifting conditions, more than one can fit."
+     }
+    }
+   ],
    "number": 34,
    "previous": "9aca92ef",
    "next": "0e0f1ec6",
@@ -1325,7 +2692,47 @@
     }
    ],
    "explanation": "Tumult is loud, confused noise, especially from a crowd. Tumultuous joy gives the sailors’ shouting an emotional cause: they expect to get home safely. The noise wakes Victor, who asks whether Walton really means to return. Walton’s Alas answers the same prospect with regret, but his final must accepts a limit on his authority. The crowd’s tumult makes audible the wishes that an expedition leader can no longer treat as merely his own.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sound/k/tumult+uproar+commotion",
+     "gloss": "confused turmoil or disorder, loud clamor or a public outcry, and noisy activity or disturbance",
+     "parting": "Tumult, uproar and commotion can all describe the same noisy disturbance. Tumult emphasizes confused noise, disorder or agitation, and can also describe intense feeling, as in a tumult of emotions. Uproar emphasizes a loud disturbance or public outcry. Commotion emphasizes noisy or agitated activity. A crowd’s reaction can be all three: none of these words tells you how big the disturbance is or how many people are involved, and none requires anger.",
+     "test": "Which word emphasizes confused noise, disorder or intense emotional agitation? Tumult. Which word emphasizes the loudness of a disturbance or the force of a public outcry? Uproar. Is the emphasis on the noisy or agitated activity itself? Commotion. The same disturbance may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tumult",
+       "met": true
+      },
+      {
+       "word": "uproar",
+       "met": false
+      },
+      {
+       "word": "commotion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes confused noise, disorder or intense emotional agitation?",
+        "answer": "Tumult"
+       },
+       {
+        "question": "Which word emphasizes the loudness of a disturbance or the force of a public outcry?",
+        "answer": "Uproar"
+       },
+       {
+        "question": "Is the emphasis on the noisy or agitated activity itself?",
+        "answer": "Commotion"
+       }
+      ],
+      "rest": "The same disturbance may fit all three."
+     }
+    }
+   ],
    "number": 35,
    "previous": "a7c45b66",
    "next": "4ef79b0d",
@@ -1362,7 +2769,47 @@
     }
    ],
    "explanation": "Untimely means coming too soon, before its proper time, and it is above all the word for an early death. Walton calls Victor’s death the untimely “extinction” of a “glorious spirit,” as if a light had gone out. He admits that anything he could write would be “inadequate and feeble,” then ends on the plainest hope a traveler can have: he is going home, and there he may find consolation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/inopportune+ill-timed+untimely",
+     "gloss": "a formal word for inconveniently timed, a plain one for badly timed, and too soon or wrong for the moment",
+     "parting": "Inopportune, ill-timed and untimely can all describe something happening at an unsuitable moment. Ill-timed is plain wording, while inopportune is more formal. An ill-timed or inopportune proposal may be reasonable in itself, though neither word settles that. Untimely also means happening too soon, before its proper time, especially in phrases such as an untimely death or an untimely end. The same interruption can be inopportune, ill-timed or untimely and context shows whether untimely means badly timed or too early.",
+     "test": "A formal word for an inconvenient moment? Inopportune. A plain word for a visit that comes at the wrong time? Ill-timed. Happening before the proper time, especially when describing a death or an end? Untimely. Untimely can also mean badly timed, so all three can describe an interruption at an unsuitable moment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inopportune",
+       "met": false
+      },
+      {
+       "word": "ill-timed",
+       "met": false
+      },
+      {
+       "word": "untimely",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for an inconvenient moment?",
+        "answer": "Inopportune"
+       },
+       {
+        "question": "A plain word for a visit that comes at the wrong time?",
+        "answer": "Ill-timed"
+       },
+       {
+        "question": "Happening before the proper time, especially when describing a death or an end?",
+        "answer": "Untimely"
+       }
+      ],
+      "rest": "Untimely can also mean badly timed, so all three can describe an interruption at an unsuitable moment."
+     }
+    }
+   ],
    "number": 36,
    "previous": "0e0f1ec6",
    "next": null,

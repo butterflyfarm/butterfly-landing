@@ -278,20 +278,27 @@
       if (kind) note.category = kind.dataset.kind
       if (write.dataset.page) note.page = JSON.parse(write.dataset.page)
       const trap = form.querySelector('.trap input').value; if (trap) note.trap = trap
-      busy = true; tell(''); send.setAttribute('aria-disabled', 'true'); const was = send.textContent; send.textContent = 'Sending…'
+      const hold = (on) => { text.readOnly = email.readOnly = on; for (const k of kinds) k.disabled = on }
+      busy = true; tell(''); hold(true); send.setAttribute('aria-disabled', 'true'); const was = send.textContent; send.textContent = 'Sending…'
+      // With no answer, or the server's own failure, the note may have been kept all the same: the same note sent again
+      // is kept once, and a changed one is another note.
+      const unsure = () => tell('We couldn’t tell whether your note arrived. It’s still here: send it again unchanged, and we’ll keep only one copy.')
+      const failed = () => tell('It didn’t send. Your note is still here: try again.')
+      const away = navigator.onLine === false
       try {
-        const r = await fetch(write.dataset.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ data: note }) })
+        const r = await fetch(write.dataset.endpoint, { method: 'POST', signal: AbortSignal.timeout?.(30000), headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ data: note }) })
         const answer = await r.json().catch(() => null)
         if (r.ok && answer?.result?.ok) {
           const done = write.querySelector('.note-done')
           form.hidden = true; if (open) open.parentElement.hidden = true
-          done.hidden = false; done.focus({ preventScroll: true }); id = null
+          done.hidden = false; done.focus({ preventScroll: true }); id = null; form.reset()
         } else if (r.status === 429 && answer?.error?.message === 'day-full') tell('We have had a great many notes today. Your note is still here: please try again tomorrow.')
         else if (r.status === 429) tell('That is a lot of notes in one hour. Your note is still here: try again later.')
         else if (r.status === 400 && answer?.error?.message === 'email') { tell('That email address doesn’t look right.'); email.focus() }
-        else tell('It didn’t send. Your note is still here: try again.')
-      } catch { tell('It didn’t send. Your note is still here: try again.') }
-      busy = false; send.removeAttribute('aria-disabled'); send.textContent = was
+        else if (r.ok || r.status >= 500) unsure()
+        else failed()
+      } catch { away ? failed() : unsure() }
+      busy = false; hold(false); send.removeAttribute('aria-disabled'); send.textContent = was
     })
   }
   // The size of a passage's text: five steps, kept on this device for the next passage.
@@ -312,7 +319,7 @@
   const find = d.getElementById('find')
   if (find) {
     const rows = [...d.querySelectorAll('.titles li')], none = d.querySelector('.find-none')
-    const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
+    const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().trim()
     const narrow = () => { const q = fold(find.value).split(/\s+/).filter(Boolean); let n = 0; for (const li of rows) { const on = q.every((w) => li.dataset.find.includes(w)); li.hidden = !on; n += on }; none.hidden = n > 0 }
     find.parentElement.hidden = false
     find.addEventListener('input', narrow)
@@ -325,8 +332,9 @@
   const sheetOpen = () => { try { return !!sheet?.matches(':popover-open') } catch { return false } }
   if (sheet) {
     if (!('popover' in sheet)) {
-      const word = d.querySelector('mark button')
-      word?.addEventListener('click', () => {
+      let word = null
+      for (const w of d.querySelectorAll('mark button')) w.addEventListener('click', () => {
+        word = w
         const note = d.getElementById('word-h')
         if (note) return note.scrollIntoView()
         sheet.classList.add('inline'); sheet.tabIndex = -1; sheet.focus({ preventScroll: true }); sheet.scrollIntoView({ block: 'nearest' })
@@ -336,8 +344,12 @@
     else sheet.querySelector('a')?.addEventListener('click', () => sheet.hidePopover())
   }
   // A leaf is not turned from under a note being written: not by a swipe or a key inside the form, and not at all
-  // while the note has words in it.
-  const writing = (el) => !!el.closest?.('.write, input, textarea, select, [contenteditable]') || !!d.querySelector('.note-form:not([hidden]) textarea')?.value.trim()
+  // while the note has words in it, folded away or not.
+  const writing = (el) => !!el.closest?.('.write, input, textarea, select, [contenteditable]') || !!d.querySelector('.note-form textarea')?.value.trim()
+  // A browser that cannot read AVIF is given the JPEG kept beside each picture.
+  const jpeg = (i) => { if (/-360\.avif$/.test(i.src)) i.src = i.src.replace(/-360\.avif$/, '.jpg') }
+  d.addEventListener('error', (e) => { if (e.target.tagName === 'IMG') jpeg(e.target) }, true)
+  for (const i of d.images) if (i.complete && i.currentSrc && !i.naturalWidth) jpeg(i)
   // Leaving a page: a leaf goes the way it is turned, and a Book taken down is the one cover drawn apart, so that
   // it grows into its own page. The page arriving does its half in its own head.
   let touched = null
@@ -376,7 +388,7 @@
   }
   if (next || prev) d.addEventListener('keydown', (e) => {
     if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
-    if (/^(INPUT|TEXTAREA|SELECT|SUMMARY)$/.test(e.target.tagName) || e.target.isContentEditable || writing(e.target)) return
+    if (/^(INPUT|TEXTAREA|SELECT|SUMMARY)$/.test(e.target.tagName) || e.target.isContentEditable || sheetOpen() || writing(e.target)) return
     const a = e.key === 'ArrowRight' ? next : e.key === 'ArrowLeft' ? prev : null
     if (a) a.click()
   })

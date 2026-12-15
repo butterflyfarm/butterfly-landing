@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "Saving describes a quality that prevents something from being wholly bad or unappealing. The hint of humor softens a portrait otherwise governed by rigidity. Something leaves that promise deliberately uncertain, and the repeated qualifications make it sound barely detectable. The narrator sees a possibility Marilla herself may not recognize. A mouth that might smile offers an alternative to the severe moral judgments suggested by the rest of her appearance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/extenuating+mitigating",
+     "gloss": "lessening blame, reducing severity or making up for faults",
+     "parting": "All three words can point to something that makes a difference in a bad situation. It may lessen blame, reduce harm or give someone a reason to see good in the whole. Extenuating circumstances lessen the blame an offense deserves or how serious it seems: provocation, hunger, youth. Mitigating is broader than extenuating, and it can apply to punishment, harm and risk as well as blame. In court, mitigating factors support a lighter sentence, and either word fits circumstances that argue for leniency. Used before a noun, saving names a quality that redeems a person or thing despite its faults, not a circumstance that excuses an act; a saving grace is one example.",
+     "test": "Circumstances that lessen blame? *Extenuating* or *mitigating*. Anything that makes a penalty, harm or risk less severe? *Mitigating*. One good quality that redeems a person or thing despite faults? *Saving*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extenuating",
+       "met": false
+      },
+      {
+       "word": "mitigating",
+       "met": false
+      },
+      {
+       "word": "saving",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Circumstances that lessen blame?",
+        "answer": "Extenuating or mitigating"
+       },
+       {
+        "question": "Anything that makes a penalty, harm or risk less severe?",
+        "answer": "Mitigating"
+       },
+       {
+        "question": "One good quality that redeems a person or thing despite faults?",
+        "answer": "Saving"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "a2a20bbf",
@@ -85,7 +125,55 @@
     }
    ],
    "explanation": "A discerning observer notices qualities that a less attentive person might miss. The narrator invites such a second look at Anne after an unpromising first impression. The lively energy, or vivacity, of Anne’s expressive features suggests a personality that cannot be measured by clothing or bodily appearance alone. The closing contrast makes Matthew’s fear comic. A shy adult finds the little girl alarming, while the narrator finds her full of promise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/astute+perspicacious+discerning",
+     "gloss": "shrewd practical sense, keen insight, sensitive judgment and foresight",
+     "parting": "Astute, perspicacious, discerning and prescient can all describe someone who sees what others miss, but prescient singles out the ability to see what is coming. Astute often emphasizes a shrewd grasp of situations and opportunities. Perspicacious is more formal and points to seeing what is not obvious. Discerning often describes someone who notices fine differences or recognizes quality. The first three can all describe the same observer. Prescient means anticipating what will happen, and that foresight may depend on any of those qualities.",
+     "test": "A shrewd reading of a practical situation foremost? Astute. Keen insight, in a more formal word? Perspicacious. Noticing fine differences, especially in quality? Discerning. Anticipating what will happen? Prescient. The first three can be close in meaning.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "astute",
+       "met": false
+      },
+      {
+       "word": "perspicacious",
+       "met": false
+      },
+      {
+       "word": "discerning",
+       "met": true
+      },
+      {
+       "word": "prescient",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shrewd reading of a practical situation foremost?",
+        "answer": "Astute"
+       },
+       {
+        "question": "Keen insight, in a more formal word?",
+        "answer": "Perspicacious"
+       },
+       {
+        "question": "Noticing fine differences, especially in quality?",
+        "answer": "Discerning"
+       },
+       {
+        "question": "Anticipating what will happen?",
+        "answer": "Prescient"
+       }
+      ],
+      "rest": "The first three can be close in meaning."
+     }
+    }
+   ],
    "number": 2,
    "previous": "bad28b00",
    "next": "07fcccc7",
@@ -122,7 +210,63 @@
     }
    ],
    "explanation": "To reconcile yourself to something is to come to accept a situation you would rather change. Anne offers a condition for accepting her own name, as though its spelling were the settlement of a serious negotiation. She experiences a spoken name as a visible word, so an unheard letter can make it look more distinguished, or impressive, to her. The small compromise preserves some of the imaginative identity she wants.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/accept+acquiesce+submit",
+     "gloss": "receiving, acknowledging or agreeing to something, going along without protest, yielding, allowing, or bringing someone to make peace with something unwelcome",
+     "parting": "Accept, acquiesce, submit, countenance and be reconciled to can all concern a response to something proposed or imposed. Accept is the broad word: it can mean receiving something, acknowledging it or coming to terms with it. Acquiesce emphasizes going along without protest, while submit emphasizes yielding to authority, a demand or discipline. Countenance means regarding something as permissible or tolerable, and as a noun it can mean support. To reconcile someone to something is to help them make peace with it. Someone who is reconciled to a change has come to accept it. A ruling can be accepted, acquiesced in and submitted to without anyone approving of it.",
+     "test": "The broad choice for receiving, acknowledging or coming to terms with something? Accept. Going along without protest, more formally? Acquiesce. Is the emphasis on yielding to authority, a demand or discipline? Submit. Treating something as permissible or tolerable, more formally? Countenance. Bringing yourself or someone else to accept something unwelcome, in formal language? Reconcile.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accept",
+       "met": false
+      },
+      {
+       "word": "acquiesce",
+       "met": false
+      },
+      {
+       "word": "submit",
+       "met": false
+      },
+      {
+       "word": "countenance",
+       "met": false
+      },
+      {
+       "word": "reconcile",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad choice for receiving, acknowledging or coming to terms with something?",
+        "answer": "Accept"
+       },
+       {
+        "question": "Going along without protest, more formally?",
+        "answer": "Acquiesce"
+       },
+       {
+        "question": "Is the emphasis on yielding to authority, a demand or discipline?",
+        "answer": "Submit"
+       },
+       {
+        "question": "Treating something as permissible or tolerable, more formally?",
+        "answer": "Countenance"
+       },
+       {
+        "question": "Bringing yourself or someone else to accept something unwelcome, in formal language?",
+        "answer": "Reconcile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 3,
    "previous": "a2a20bbf",
    "next": "6b15082a",
@@ -159,7 +303,55 @@
     }
    ],
    "explanation": "A predilection is a marked preference or liking. Imagining Matthew with a taste for standing on his head measures how astonishing his wish seems to Marilla. His hesitant speech initially sounds as though he will give way. Then he reverses her question: instead of asking what use the child could be, he asks what they could do for her. The unlikely preference introduces an equally unexpected change in who is supposed to benefit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/whim+caprice+fancy",
+     "gloss": "sudden wishes, unpredictable changes, likings that may pass and marked preferences",
+     "parting": "Whim, caprice, fancy and predilection all describe wishes or likings, running from the sudden to the settled, and a sudden wish can be a whim or a caprice. A whim is a sudden or arbitrary wish, whether or not it is acted on. Caprice can mean such a wish or a pattern of unpredictable changes, often viewed critically by those affected. A fancy is a liking that takes hold, sometimes lightly or temporarily, as in taking a fancy to someone. A predilection is a marked preference or leaning, as in a predilection for long novels. It often seems more settled than a passing fancy.",
+     "test": "A sudden or arbitrary wish? *Whim* or *caprice*. A tendency for wishes, moods or behavior to change without warning? *Caprice*. A liking that takes hold and may soon pass? *Fancy*. A marked preference or leaning? *Predilection*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whim",
+       "met": false
+      },
+      {
+       "word": "caprice",
+       "met": false
+      },
+      {
+       "word": "fancy",
+       "met": false
+      },
+      {
+       "word": "predilection",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden or arbitrary wish?",
+        "answer": "Whim or caprice"
+       },
+       {
+        "question": "A tendency for wishes, moods or behavior to change without warning?",
+        "answer": "Caprice"
+       },
+       {
+        "question": "A liking that takes hold and may soon pass?",
+        "answer": "Fancy"
+       },
+       {
+        "question": "A marked preference or leaning?",
+        "answer": "Predilection"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 4,
    "previous": "07fcccc7",
    "next": "af97f7f6",
@@ -233,7 +425,43 @@
     }
    ],
    "explanation": "A qualm is an uneasy doubt, especially about whether an action is right. Marilla’s conscience interrupts what might otherwise seem a convenient solution. Tender mercies is ironic because the reputation described just before it promises little tenderness. The hesitation matters more than a settled declaration of kindness would. It catches concern beginning to influence a woman who has been trying to make a practical arrangement.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/qualm+scruple+misgiving",
+     "gloss": "uneasy doubt, moral hesitation, and worry about a decision or outcome",
+     "parting": "A qualm, a scruple and a misgiving can all be an uneasy doubt about the same action. Qualm highlights the troubled feeling, often about whether something is right or wise. Scruple more specifically concerns what is morally right or proper. Misgiving stresses worry or apprehension about a decision or its consequences, and that worry can also be about right and wrong. These are differences of emphasis, not separate feelings that rule one another out.",
+     "test": "Hesitating over whether it is right to read someone’s private letter? Qualm or scruple. Worried about how a plan will turn out? Qualm or misgiving. Scruple puts the moral question first, while misgiving draws attention to the outcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "qualm",
+       "met": true
+      },
+      {
+       "word": "scruple",
+       "met": false
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hesitating over whether it is right to read someone’s private letter?",
+        "answer": "Qualm or scruple"
+       },
+       {
+        "question": "Worried about how a plan will turn out?",
+        "answer": "Qualm or misgiving"
+       }
+      ],
+      "rest": "Scruple puts the moral question first, while misgiving draws attention to the outcome."
+     }
+    }
+   ],
    "number": 6,
    "previous": "af97f7f6",
    "next": "ce1010de",
@@ -270,7 +498,47 @@
     }
    ],
    "explanation": "Defiant means openly resistant to someone’s authority or demand. Anne answers a rebuke with a claim about her own rights after being called homely, or unattractive, while evasive suggests that she is avoiding responsibility for her response. Her distinction explains why hearing someone else repeat a criticism can hurt even when she has made it herself. Sharing a harsh judgment of herself does not stop her hoping that others see her differently.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/defiant+insolent+impudent",
+     "gloss": "openly resistant, offensively disrespectful or boldly cheeky",
+     "parting": "A challenging reply may be defiant, insolent or impudent, but each word points to something different. Defiant describes open resistance or refusal to give way; it need not be rude. Insolent emphasizes offensively disrespectful behavior, often toward someone expecting deference. Impudent highlights bold, shameless disrespect or cheek, sometimes treated with amusement. Insolent and impudent overlap, and calling a reply either can show that the speaker expects the other person to know their place.",
+     "test": "Open resistance? *Defiant*. Offensive disrespect? *Insolent* or *impudent*. Bold cheek or shameless disrespect? *Impudent*. The same reply may fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "defiant",
+       "met": true
+      },
+      {
+       "word": "insolent",
+       "met": false
+      },
+      {
+       "word": "impudent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Open resistance?",
+        "answer": "Defiant"
+       },
+       {
+        "question": "Offensive disrespect?",
+        "answer": "Insolent or impudent"
+       },
+       {
+        "question": "Bold cheek or shameless disrespect?",
+        "answer": "Impudent"
+       }
+      ],
+      "rest": "The same reply may fit more than one."
+     }
+    }
+   ],
    "number": 7,
    "previous": "aad07f35",
    "next": "9ea54d29",
@@ -307,7 +575,47 @@
     }
    ],
    "explanation": "Reprehensible means deserving blame or disapproval. Marilla directs that severe judgment at her own urge to laugh, revealing a conflict between the authority she wants to maintain and the pleasure the scene has given her. Her twitching lips make the amusement visible before she can control it. The exaggerated moral weight of most reprehensible keeps the portrait comic. Discipline is already becoming less simple than she expects.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/reprehensible+blameworthy+shameful",
+     "gloss": "deserving stern rebuke, blame or disgrace",
+     "parting": "Blameworthy, shameful and reprehensible pass judgment on an act, and the same fraud can be all three. Blameworthy is the plain word for deserving blame, without specifying how much. Shameful says an act should bring disgrace on whoever did it: shameful neglect. Reprehensible is the formal verdict that an act deserves stern rebuke, usually on moral grounds, and it can be said with strong feeling; applying it to something trivial can sound comic.",
+     "test": "Deserving strong criticism, often on moral grounds, in formal language? Reprehensible. Deserving blame, in plain language? Blameworthy. Worthy of shame or disgrace? Shameful. One act can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reprehensible",
+       "met": true
+      },
+      {
+       "word": "blameworthy",
+       "met": false
+      },
+      {
+       "word": "shameful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving strong criticism, often on moral grounds, in formal language?",
+        "answer": "Reprehensible"
+       },
+       {
+        "question": "Deserving blame, in plain language?",
+        "answer": "Blameworthy"
+       },
+       {
+        "question": "Worthy of shame or disgrace?",
+        "answer": "Shameful"
+       }
+      ],
+      "rest": "One act can be all three."
+     }
+    }
+   ],
    "number": 8,
    "previous": "ce1010de",
    "next": "47ce39bc",
@@ -353,7 +661,70 @@
     }
    ],
    "explanation": "To abet is to encourage or assist an action, usually one thought wrong. Mrs. Barry borrows the language of wrongdoing for Diana’s reading and makes the father an accomplice. Poring over a book means studying or reading it with close attention. The criticism therefore describes absorption rather than careless browsing. Her hope for a playmate turns Anne into a possible remedy for a habit many adults would consider praiseworthy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/r/abet+egg-on",
+     "gloss": "assisting or encouraging wrongdoing, or informally urging someone on",
+     "parting": "Abet and egg on can both describe encouraging someone to do wrong: abet is formal and can include practical help, while egg on is informal and emphasizes urging someone to act. Abet means to help or encourage wrongdoing; it is familiar in legal language, though it also works in serious nonlegal criticism or in jokes that treat a small fault as a crime. Egg on means to urge someone to act, often rashly or unwisely. Egging someone on to wrongdoing may therefore also be abetting it.",
+     "test": "Helping or encouraging wrongdoing, in formal use? *Abet*. Informally urging someone to act, often unwisely? *Egg on*. Abet can include practical assistance, and someone who eggs a person on to wrongdoing may also be abetting it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "abet",
+       "met": true
+      },
+      {
+       "word": "egg on",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Helping or encouraging wrongdoing, in formal use?",
+        "answer": "Abet"
+       },
+       {
+        "question": "Informally urging someone to act, often unwisely?",
+        "answer": "Egg on"
+       }
+      ],
+      "rest": "Abet can include practical assistance, and someone who eggs a person on to wrongdoing may also be abetting it."
+     }
+    },
+    {
+     "id": "memory-and-attention/c/pore+pour",
+     "gloss": "studying closely, or flowing or making something flow",
+     "parting": "Pore and pour sound alike but name different actions. To pore over something is to read or study it closely: pore over a map, pore over old letters. To pour is to make liquid flow, or to move in a stream or send something out in one: pour coffee, pour out your troubles. Which action you mean decides whether pore over or pour over is the right spelling.",
+     "test": "Studying something closely? *Pore*. Making something flow? *Pour*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pore",
+       "met": true
+      },
+      {
+       "word": "pour",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Studying something closely?",
+        "answer": "Pore"
+       },
+       {
+        "question": "Making something flow?",
+        "answer": "Pour"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "9ea54d29",
    "next": "9ed77c1c",
@@ -390,7 +761,47 @@
     }
    ],
    "explanation": "Smitten describes being strongly captivated, and Anne has been smitten with the brooch since she first saw it. The word is often used of love, and her admiration has that force: she cannot see how Marilla attends to the sermon or the prayers while wearing it. Real diamonds disappointed her because they lacked this purple glow, and her closing question, whether amethysts can be the souls of good violets, lets her delight run on into fancy.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/infatuated+besotted+smitten",
+     "gloss": "intense passion, extreme fondness and strong attraction",
+     "parting": "Infatuated, besotted and smitten can all describe strong feelings for someone. Their meanings overlap rather than marking fixed stages of love, and the speaker’s attitude often affects which word fits. Infatuated describes intense, often short-lived attraction or admiration, commonly suggesting uncritical enthusiasm. Besotted means extremely fond; it can suggest foolish or dazed devotion, but it can also be an affectionate exaggeration. Smitten means strongly taken with someone, and is often said warmly.",
+     "test": "Intense attraction that can cloud judgment? *Infatuated* or *besotted*. Extreme fondness, called foolish or exaggerated affectionately? *Besotted*. Which word pictures someone as struck by attraction? *Smitten*. Which word fits often depends on whether the speaker is celebrating the attachment or questioning it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "infatuated",
+       "met": false
+      },
+      {
+       "word": "besotted",
+       "met": false
+      },
+      {
+       "word": "smitten",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intense attraction that can cloud judgment?",
+        "answer": "Infatuated or besotted"
+       },
+       {
+        "question": "Extreme fondness, called foolish or exaggerated affectionately?",
+        "answer": "Besotted"
+       },
+       {
+        "question": "Which word pictures someone as struck by attraction?",
+        "answer": "Smitten"
+       }
+      ],
+      "rest": "Which word fits often depends on whether the speaker is celebrating the attachment or questioning it."
+     }
+    }
+   ],
    "number": 10,
    "previous": "47ce39bc",
    "next": "046751b6",
@@ -427,7 +838,39 @@
     }
    ],
    "explanation": "A rigmarole is a long, rambling account. Marilla uses the word for Anne’s invented confession, and Anne’s weary reply turns it back on her: Marilla said Anne would stay in her room until she confessed, so Anne composed a confession and made it “as interesting as I could.” Marilla’s pricking conscience makes guilt a small sharp pain. She should not have doubted a child she had never known to “tell a story,” an older, gentler way of saying tell a lie, and her apology admits that her own demand produced the nonsense she condemned.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/rigmarole+palaver+yarn",
+     "gloss": "a rambling account or tiresome procedure, and a story that may be long, colorful or doubtful",
+     "parting": "Rigmarole and yarn can both describe elaborate accounts, but rigmarole clearly complains about their length or complication. A rigmarole is a rambling, confusing account; it can also be a tiresome procedure, as in the rigmarole of renewing a license. A yarn is a story, often long, colorful or embroidered. It may be told for entertainment, but calling something a yarn can also question its truth when someone is trying to persuade or deceive.",
+     "test": "Complaining that an account rambles or a procedure is needlessly complicated? *Rigmarole*. A colorful or embroidered story, entertaining or doubtful? *Yarn*. An impatient listener can dismiss a yarn as a rigmarole.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rigmarole",
+       "met": true
+      },
+      {
+       "word": "yarn",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Complaining that an account rambles or a procedure is needlessly complicated?",
+        "answer": "Rigmarole"
+       },
+       {
+        "question": "A colorful or embroidered story, entertaining or doubtful?",
+        "answer": "Yarn"
+       }
+      ],
+      "rest": "An impatient listener can dismiss a yarn as a rigmarole."
+     }
+    }
+   ],
    "number": 11,
    "previous": "9ed77c1c",
    "next": "e6fec80e",
@@ -464,7 +907,39 @@
     }
    ],
    "explanation": "Tantalize often describes desire excited but left unsatisfied. Each girl will taste the tarts, but the small share makes that taste a reminder of what she cannot have. The social rule against keeping the food to oneself creates the difficulty, so generosity and appetite pull in opposite directions. The final sentence gives the problem a child’s exact emotional scale.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "desire-and-love/k/tantalize+tease",
+     "gloss": "arousing desire and provoking someone",
+     "parting": "Both words can describe tempting someone with something they want. To tantalize is to arouse desire, especially by offering a glimpse or promise of something out of reach. To tease is to provoke someone playfully or unkindly, for instance through mockery or a tempting promise. The words overlap when teasing stirs a desire and leaves it unsatisfied; teasing need not involve desire, and tantalizing need not be deliberate.",
+     "test": "Is the emphasis on arousing desire? *Tantalize*. Is the emphasis on provoking someone playfully or unkindly? *Tease*. Dangling a tempting promise can do both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tantalize",
+       "met": true
+      },
+      {
+       "word": "tease",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on arousing desire?",
+        "answer": "Tantalize"
+       },
+       {
+        "question": "Is the emphasis on provoking someone playfully or unkindly?",
+        "answer": "Tease"
+       }
+      ],
+      "rest": "Dangling a tempting promise can do both."
+     }
+    }
+   ],
    "number": 12,
    "previous": "046751b6",
    "next": "4a15e6c1",
@@ -501,7 +976,47 @@
     }
    ],
    "explanation": "To pay heed is to give attention or serious consideration. Gilbert admits responsibility, but the teacher proceeds as though the admission contributes nothing. The solemn speech that follows shifts attention from the particular incident to his own status as an educator. The narrator then gently punctures that authority by imagining that being his pupil should remove every bad impulse. Ignoring evidence becomes part of an inflated view of what teaching can accomplish.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/heed+mark+regard",
+     "gloss": "taking notice, looking steadily at something or judging it, and paying attention",
+     "parting": "Heed and attend can both mean to pay attention, while regard leans toward looking closely or viewing something in a certain way. Heed often emphasizes taking notice of advice, warnings or other information that matters; acting on it may follow, though that is not required. Regard can mean to look at attentively or to consider in a particular way. Attend emphasizes directing your focus, especially when you are listening, and is commonly followed by “to.” The same words can be attended to and heeded; in the senses compared here, regard is about looking or judging.",
+     "test": "Which word stresses taking a warning seriously? Heed. Looking attentively at something or viewing it in a particular way? Regard. Paying attention to what someone says? Heed or attend.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heed",
+       "met": true
+      },
+      {
+       "word": "regard",
+       "met": false
+      },
+      {
+       "word": "attend",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word stresses taking a warning seriously?",
+        "answer": "Heed"
+       },
+       {
+        "question": "Looking attentively at something or viewing it in a particular way?",
+        "answer": "Regard"
+       },
+       {
+        "question": "Paying attention to what someone says?",
+        "answer": "Heed or attend"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "e6fec80e",
    "next": "2d38f846",
@@ -547,7 +1062,86 @@
     }
    ],
    "explanation": "A scapegoat bears blame or punishment that should not fall on that person alone. The teacher wants to preserve his authority without the inconvenience of punishing everyone, so Anne becomes a solution to his problem. Rakish means jauntily or unconventionally stylish in this description. Her crooked wreath looks like a display of carefree disorder, making appearance useful to an accusation already seeking a target. The narrator reveals the selection process before the punishment is announced.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/scapegoat+fall-guy+whipping-boy",
+     "gloss": "someone singled out for misplaced blame, someone left to take the blame for others or a convenient victim who may be blamed or punished repeatedly",
+     "parting": "A scapegoat, fall guy or whipping boy can be singled out for more than a fair share of blame or punishment, and the same unfairly blamed manager can be all three. Scapegoat is the general word; it can also describe a group made the target of misplaced hostility. Fall guy is an informal expression, often suggesting someone left to take the blame while others escape. Whipping boy brings out the role of a convenient target and can suggest repeated blame or punishment. None requires a particular number of incidents or a carefully planned setup.",
+     "test": "The general word for someone unfairly blamed for what others did? Scapegoat. The informal expression for someone left to take the blame while others get away? Fall guy. Which phrase brings out the role of a convenient target, blamed or punished again and again? Whipping boy. All three can describe the same person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "scapegoat",
+       "met": true
+      },
+      {
+       "word": "fall guy",
+       "met": false
+      },
+      {
+       "word": "whipping boy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for someone unfairly blamed for what others did?",
+        "answer": "Scapegoat"
+       },
+       {
+        "question": "The informal expression for someone left to take the blame while others get away?",
+        "answer": "Fall guy"
+       },
+       {
+        "question": "Which phrase brings out the role of a convenient target, blamed or punished again and again?",
+        "answer": "Whipping boy"
+       }
+      ],
+      "rest": "All three can describe the same person."
+     }
+    },
+    {
+     "id": "dress/k/rakish+dashing+dapper",
+     "gloss": "jaunty or a little disreputable, strikingly stylish, or neat and trim",
+     "parting": "A stylish look can be rakish, dashing or dapper, depending on the impression it gives. Rakish suggests a carefree, jaunty or slightly disreputable air, sometimes shown by something worn at an angle. Dashing suggests striking attractiveness or confident style. Dapper typically describes a man and emphasizes his neat, trim dress. A person may look dapper and dashing, or dashing and rakish; these are overlapping impressions, not stages from good to bad behavior.",
+     "test": "A carefree or slightly disreputable air? *Rakish*. Striking attractiveness or confident style? *Dashing*. Mainly neat and trim in style? *Dapper*. More than one can describe the same appearance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rakish",
+       "met": true
+      },
+      {
+       "word": "dashing",
+       "met": false
+      },
+      {
+       "word": "dapper",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A carefree or slightly disreputable air?",
+        "answer": "Rakish"
+       },
+       {
+        "question": "Striking attractiveness or confident style?",
+        "answer": "Dashing"
+       },
+       {
+        "question": "Mainly neat and trim in style?",
+        "answer": "Dapper"
+       }
+      ],
+      "rest": "More than one can describe the same appearance."
+     }
+    }
+   ],
    "number": 14,
    "previous": "4a15e6c1",
    "next": "718756b8",
@@ -584,7 +1178,47 @@
     }
    ],
    "explanation": "Icy describes a manner so cold that it shuts out warmth. The chilly autumn twilights prepare the image, but Anne’s contempt is colder still: Gilbert’s evident wish to appease her, to calm her anger, thaws it “no whit,” not at all. Without another word between them, the temperature image carries the quarrel on.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/frosty+icy+glacial",
+     "gloss": "chilly in manner, cold as ice, cold as a glacier, or hard and unyielding",
+     "parting": "Each word borrows something cold or hard to describe an unfriendly manner, and one stare can be frosty, icy, glacial or stony. They differ in the picture they draw, not in a fixed order of severity. Frosty, icy and glacial all draw on cold. Frosty can suggest a guarded chill, and frosty relations can thaw. Icy points to marked coldness or unfriendliness, as in icy politeness. Glacial gives the image of extreme cold special force. In this sense, it describes the atmosphere of a room or the formality of an interaction as readily as a person. In a separate sense, glacial also means extremely slow. Stony draws on hardness rather than cold, suggesting an unyielding expression that may show little feeling or a grim resistance, as in a stony silence.",
+     "test": "A cold, unfriendly stare? *Frosty*, *icy* or *glacial*. Hard, unresponsive or unyielding? *Stony*. The same stare may fit all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "frosty",
+       "met": false
+      },
+      {
+       "word": "icy",
+       "met": true
+      },
+      {
+       "word": "glacial",
+       "met": false
+      },
+      {
+       "word": "stony",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A cold, unfriendly stare?",
+        "answer": "Frosty, icy or glacial"
+       },
+       {
+        "question": "Hard, unresponsive or unyielding?",
+        "answer": "Stony"
+       }
+      ],
+      "rest": "The same stare may fit all four."
+     }
+    }
+   ],
    "number": 15,
    "previous": "2d38f846",
    "next": "79074cc7",
@@ -621,7 +1255,47 @@
     }
    ],
    "explanation": "A hearty laugh is full, vigorous and unrestrained. Marilla’s attempt to hide it fails so completely that Matthew stops outside in surprise. To borrow trouble is to worry about trouble before it comes, and telling Anne to borrow it “handier home,” nearer home, gently mocks her for grieving over a wedding years away. The outburst reveals amused warmth in a guardian usually known for keeping her feelings under control.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cordial+hearty+effusive",
+     "gloss": "friendly, wholehearted or vigorous, and freely expressive",
+     "parting": "A warm welcome can be cordial, hearty or effusive and the same one can be all three. Cordial means warmly friendly and often sounds formal. Hearty emphasizes wholehearted or vigorous warmth, which need not be loud. Effusive emphasizes how freely and fully someone shows feeling, in words or through other behavior.",
+     "test": "Warmly friendly? *Cordial*. Wholehearted or vigorous warmth? *Hearty*. Showing feeling freely and fully? *Effusive*. More than one can fit the same welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cordial",
+       "met": false
+      },
+      {
+       "word": "hearty",
+       "met": true
+      },
+      {
+       "word": "effusive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Warmly friendly?",
+        "answer": "Cordial"
+       },
+       {
+        "question": "Wholehearted or vigorous warmth?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Showing feeling freely and fully?",
+        "answer": "Effusive"
+       }
+      ],
+      "rest": "More than one can fit the same welcome."
+     }
+    }
+   ],
    "number": 16,
    "previous": "718756b8",
    "next": "7c9bc37f",
@@ -658,7 +1332,39 @@
     }
    ],
    "explanation": "Aesthetic describes a concern with beauty and the pleasure of looking at it. The narrator’s understatement, that Marilla’s aesthetic sense “was not noticeably developed,” lets her answer to the maple boughs, “Messy things,” speak for itself. Anne’s reply keeps the practical rule and adds to it: bedrooms are for dreaming in as well, and pretty things help.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "art-and-music/c/aesthetic+ascetic",
+     "gloss": "beauty and taste, or strict self-denial",
+     "parting": "Aesthetic and ascetic are not opposites, even though they point to very different concerns. Aesthetic has to do with beauty, taste and artistic experience, including how something looks or sounds. Ascetic centers on self-denial and disciplined simplicity, especially doing without comforts or pleasures. A bare white room may be an aesthetic choice because its appearance pleases or an ascetic choice because comfort is given up. Both reasons can shape the same choice.",
+     "test": "Beauty, taste or artistic experience? *Aesthetic*. Self-denial or disciplined simplicity? *Ascetic*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aesthetic",
+       "met": true
+      },
+      {
+       "word": "ascetic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Beauty, taste or artistic experience?",
+        "answer": "Aesthetic"
+       },
+       {
+        "question": "Self-denial or disciplined simplicity?",
+        "answer": "Ascetic"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "79074cc7",
    "next": "452d4cfc",
@@ -695,7 +1401,55 @@
     }
    ],
    "explanation": "Primly means with careful, stiff propriety. Using the front door and knocking turns a familiar visit into a social ceremony. Anne answers in the same manner, and the handshake makes two close friends behave like strangers. As gravely as if exposes the performance without spoiling their enjoyment. Anne’s polite inquiry after Mrs. Barry, whom she saw picking apples that morning, takes the game one step further. The girls are playing at being grown-up callers, and the comedy is how seriously they keep it up.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/punctilious+correct+formal",
+     "gloss": "careful attention to details of etiquette or duty, meeting accepted standards, ceremony or reserve, and stiff self-restraint",
+     "parting": "Punctilious, correct, formal and prim can all describe proper manners. Punctilious emphasizes exact attention to details of etiquette or duty. Correct means meeting accepted standards; it need not imply warmth or coldness. Formal emphasizes ceremony or reserve, sometimes stiffness. Prim is stiffly proper and often suggests disapproval of anything freer. A manner can be both formal and prim, while punctilious care can accompany warmth.",
+     "test": "Exact attention to details of etiquette or duty? Punctilious. Meeting accepted standards? Correct. Ceremony or reserve? Formal. Stiff propriety of manner? Formal or prim. Several may describe the same manner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "punctilious",
+       "met": false
+      },
+      {
+       "word": "correct",
+       "met": false
+      },
+      {
+       "word": "formal",
+       "met": false
+      },
+      {
+       "word": "prim",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exact attention to details of etiquette or duty?",
+        "answer": "Punctilious"
+       },
+       {
+        "question": "Meeting accepted standards?",
+        "answer": "Correct"
+       },
+       {
+        "question": "Ceremony or reserve?",
+        "answer": "Formal"
+       },
+       {
+        "question": "Stiff propriety of manner?",
+        "answer": "Formal or prim"
+       }
+      ],
+      "rest": "Several may describe the same manner."
+     }
+    }
+   ],
    "number": 18,
    "previous": "7c9bc37f",
    "next": "865b39ec",
@@ -732,7 +1486,47 @@
     }
    ],
    "explanation": "Mortified means intensely embarrassed or humiliated, and mortification, the noun Anne uses, is that feeling. Anne’s distress over the pudding sauce gives a small domestic mistake enormous emotional weight. “Coals of fire” recalls the biblical image of kindness making a wrongdoer feel shame: gentle treatment can hurt her conscience more than a scolding.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/mortified+abashed+chastened",
+     "gloss": "intensely embarrassed, flustered or ashamed, and humbled or subdued",
+     "parting": "Mortified, abashed and chastened can all describe how someone feels during or after an uncomfortable experience. Mortified and abashed can both describe embarrassment: mortified emphasizes extreme embarrassment or humiliation, and you can feel it over someone else’s behavior as well as your own. Abashed means embarrassed, disconcerted or ashamed, often with a loss of confidence. Chastened emphasizes being humbled or subdued by experience, a rebuke or a setback. A person can be both mortified and abashed after a mistake, while chastened brings out how the experience humbled them and leaves open whether their behavior will change for good.",
+     "test": "Intensely embarrassed or ashamed? Mortified. Embarrassed enough to lose your composure? Abashed or mortified. Humbled or subdued by experience? Chastened.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mortified",
+       "met": true
+      },
+      {
+       "word": "abashed",
+       "met": false
+      },
+      {
+       "word": "chastened",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intensely embarrassed or ashamed?",
+        "answer": "Mortified"
+       },
+       {
+        "question": "Embarrassed enough to lose your composure?",
+        "answer": "Abashed or mortified"
+       },
+       {
+        "question": "Humbled or subdued by experience?",
+        "answer": "Chastened"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "452d4cfc",
    "next": "626abce9",
@@ -806,7 +1600,47 @@
     }
    ],
    "explanation": "To implore is to beg urgently or desperately. Anne anticipates that her future pleading might defeat her present good intention, so she asks Matthew not to cooperate with it. Bended knees gives the imagined appeal a theatrical seriousness. The locked cupboard makes self-control practical by removing access rather than relying on determination alone. The comedy is that she knows her own weakness so well: she plans in advance for her own begging and arranges for it to be refused. Then, with the temptation dealt with, she turns briskly to offering Matthew some russets, a kind of apple, from the cellar.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/beseech+implore+plead",
+     "gloss": "a literary appeal, an emphatic plea, and an everyday appeal or an argument for a position",
+     "parting": "Beseech, implore and plead can all be used when someone asks for something earnestly or with strong feeling. Beseech is distinctly literary and can make a request sound solemn or courteous. Implore often emphasizes urgency or strong feeling, sometimes desperation. Plead is the broader, more everyday word and also means to argue a case. All three can describe the same urgent request; none requires reasons to be given or a difference in rank between the people involved.",
+     "test": "Describing an earnest request with a distinctly literary word? Beseech. Asking with urgency or strong feeling? Beseech, implore or plead. Asking earnestly in everyday words, or arguing a case? Plead. These are differences of emphasis, not exclusive kinds of appeal.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beseech",
+       "met": false
+      },
+      {
+       "word": "implore",
+       "met": true
+      },
+      {
+       "word": "plead",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Describing an earnest request with a distinctly literary word?",
+        "answer": "Beseech"
+       },
+       {
+        "question": "Asking with urgency or strong feeling?",
+        "answer": "Beseech, implore or plead"
+       },
+       {
+        "question": "Asking earnestly in everyday words, or arguing a case?",
+        "answer": "Plead"
+       }
+      ],
+      "rest": "These are differences of emphasis, not exclusive kinds of appeal."
+     }
+    }
+   ],
    "number": 21,
    "previous": "626abce9",
    "next": "e9866b79",
@@ -843,7 +1677,47 @@
     }
    ],
    "explanation": "Kindred spirits are people alike in outlook or feeling, even when they are not relatives. Anne understands Matthew’s practical response so readily that she calls it reading his thoughts. His silent movement comes first; her abundant words supply its purpose. Their different ways of communicating fit together, making sympathetic understanding visible without literal mind-reading.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/kin+kindred+relations",
+     "gloss": "an old word for family members, a literary one and a plain one",
+     "parting": "Kin, kindred and relations can all name the people you are connected to by blood or marriage, and they differ mainly in tone. Relations is the plain word for the people themselves, the ones at the wedding and on the phone, though Americans more often say relatives. Kin is short and old, and keeps a sense of family ties: next of kin, distant kin. Kindred is the literary word; as a noun it sounds biblical or tribal, and today it is more often used as an adjective, as in a kindred spirit.",
+     "test": "Your family as a group, in a short old word, also used on forms to name your closest relative? *Kin*. A literary noun for your relatives, or the adjective for someone who thinks and feels much as you do? *Kindred*. The plain plural for people connected by blood or marriage? *Relations*. Americans more often say relatives.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "kin",
+       "met": false
+      },
+      {
+       "word": "kindred",
+       "met": true
+      },
+      {
+       "word": "relations",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Your family as a group, in a short old word, also used on forms to name your closest relative?",
+        "answer": "Kin"
+       },
+       {
+        "question": "A literary noun for your relatives, or the adjective for someone who thinks and feels much as you do?",
+        "answer": "Kindred"
+       },
+       {
+        "question": "The plain plural for people connected by blood or marriage?",
+        "answer": "Relations"
+       }
+      ],
+      "rest": "Americans more often say relatives."
+     }
+    }
+   ],
    "number": 22,
    "previous": "81ff9fe2",
    "next": "5a8a924c",
@@ -880,7 +1754,43 @@
     }
    ],
    "explanation": "Traipsing describes walking that seems tiresome or unnecessary, so Marilla’s choice of word judges the trip before Anne can explain it. The half-hour conversation in the snow provides her evidence, and clickety-clack turns the girls’ talk into a continuing mechanical sound. What feels urgent to Anne looks like more of an activity she has already enjoyed in abundance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/gad+roam+wander",
+     "gloss": "ranging about, or walking wearily, reluctantly or casually",
+     "parting": "Roam and traipse can both describe moving about without a fixed route. Roam emphasizes ranging over an area and need not imply pleasure or freedom from danger. Traipse can mean to walk wearily or reluctantly, or to wander casually; it often conveys a complaint about unnecessary walking. The same excursion might be described as roaming or traipsing, depending on the effort and attitude the speaker brings out.",
+     "test": "Ranging about an area? Roam. Walking wearily or reluctantly? Traipse. Wandering casually on foot with no fixed route? Roam or traipse. A complaint is common with traipse, but neither word fixes the walker’s mood.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "roam",
+       "met": false
+      },
+      {
+       "word": "traipse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ranging about an area?",
+        "answer": "Roam"
+       },
+       {
+        "question": "Walking wearily or reluctantly?",
+        "answer": "Traipse"
+       },
+       {
+        "question": "Wandering casually on foot with no fixed route?",
+        "answer": "Roam or traipse"
+       }
+      ],
+      "rest": "A complaint is common with traipse, but neither word fixes the walker’s mood."
+     }
+    }
+   ],
    "number": 23,
    "previous": "e9866b79",
    "next": "2608e651",
@@ -917,7 +1827,43 @@
     }
    ],
    "explanation": "A crescendo is a gradual increase in loudness, used figuratively for a growing intensity of feeling. Anne’s excitement begins before the music does, rising from the moment school ends. The “crash of positive ecstasy” gives overwhelming delight the sound of a musical arrival. The language turns the whole anticipation into a performance, rather than treating excitement as something that starts only when she reaches the hall.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "art-and-music/k/crescendo+diminuendo+swell",
+     "gloss": "a gradual increase in loudness or the peak a buildup reaches, and a gradual increase in sound, amount or intensity",
+     "parting": "Crescendo and swell can both describe sound growing louder or fuller, though crescendo comes from music and swell is a general word for growth or expansion. In music, crescendo means a gradual increase in loudness, and in a score it directs the performer to make the sound gradually louder; outside music, it can name either the buildup or the peak it reaches. When used of sound, swell suggests the sound growing fuller, like a rising wave.",
+     "test": "A sound growing gradually louder? *Crescendo* or *swell*. The peak of a buildup of noise or excitement in everyday speech? *Crescendo*. Which word likens a sound growing fuller to a rising wave? *Swell*. A rising sound may take either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "crescendo",
+       "met": true
+      },
+      {
+       "word": "swell",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sound growing gradually louder?",
+        "answer": "Crescendo or swell"
+       },
+       {
+        "question": "The peak of a buildup of noise or excitement in everyday speech?",
+        "answer": "Crescendo"
+       },
+       {
+        "question": "Which word likens a sound growing fuller to a rising wave?",
+        "answer": "Swell"
+       }
+      ],
+      "rest": "A rising sound may take either."
+     }
+    }
+   ],
    "number": 24,
    "previous": "5a8a924c",
    "next": "958a7797",
@@ -963,7 +1909,78 @@
     }
    ],
    "explanation": "Discreet silence avoids drawing attention to something best left unmentioned. Furtive smiles are exchanged secretly because open amusement would give the game away. The two words describe different parts of the same conduct. Diana manages what is said, while the girls’ faces allow the shared joke to continue. Guilty amusement makes discretion less than perfect without requiring anyone to confess.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/c/discreet+discrete",
+     "gloss": "tactful or unobtrusive, or separate",
+     "parting": "Discreet and discrete sound the same and grew from one Latin word for separating. In writing, their spellings distinguish them. Discreet, ending in -eet, means careful not to draw attention or give away what should be kept quiet: discreet staff, a discreet inquiry, a discreet cough. Discrete, ending in -ete, means separate and distinct, in parts that can be told apart: discrete stages, discrete units.",
+     "test": "Careful about what is revealed or noticed? Discreet. Individually separate? Discrete. A discreet inquiry is cautious; a discrete inquiry is a separate one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discreet",
+       "met": true
+      },
+      {
+       "word": "discrete",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful about what is revealed or noticed?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Individually separate?",
+        "answer": "Discrete"
+       }
+      ],
+      "rest": "A discreet inquiry is cautious; a discrete inquiry is a separate one."
+     }
+    },
+    {
+     "id": "secrecy-and-openness/k/surreptitious+furtive+stealthy",
+     "gloss": "secretly done, secretive in manner and sometimes uneasy, or quiet and cautious to avoid notice",
+     "parting": "Surreptitious, furtive and stealthy can all describe trying to avoid notice. Surreptitious emphasizes acting in secret, often because the act would be disapproved of. Furtive emphasizes a secretive manner and can suggest guilty nervousness, though actual guilt is not required. Stealthy often emphasizes moving quietly and cautiously, though it can also describe other unnoticed acts. A glance or an approach can fit more than one of these words. None guarantees going unnoticed, and considerate acts can be secretive too.",
+     "test": "Mainly done in secret? Surreptitious. Does the secretive manner suggest someone is nervous about being caught? Furtive. Moving or acting quietly and cautiously to avoid notice? Stealthy. These emphases overlap; none proves guilt or guarantees going unnoticed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surreptitious",
+       "met": false
+      },
+      {
+       "word": "furtive",
+       "met": true
+      },
+      {
+       "word": "stealthy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly done in secret?",
+        "answer": "Surreptitious"
+       },
+       {
+        "question": "Does the secretive manner suggest someone is nervous about being caught?",
+        "answer": "Furtive"
+       },
+       {
+        "question": "Moving or acting quietly and cautiously to avoid notice?",
+        "answer": "Stealthy"
+       }
+      ],
+      "rest": "These emphases overlap; none proves guilt or guarantees going unnoticed."
+     }
+    }
+   ],
    "number": 25,
    "previous": "2608e651",
    "next": "284e99bc",
@@ -1000,7 +2017,55 @@
     }
    ],
    "explanation": "An uncharitable remark judges someone ungenerously, without allowing for their feelings or circumstances. Anne declines to make one because she knows the desire for the same clothes. Worldly suggests excessive concern with fashionable appearances rather than religious seriousness. Her understanding comes through an ordinary shared longing, turning the vanity others criticize into a reason for sympathy. The small qualification about a new role adds patience to that judgment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/censorious+judgmental+critical",
+     "gloss": "harsh in finding fault, too quick to condemn, inclined to point out flaws or ungenerous in judging others",
+     "parting": "Censorious, judgmental, critical and uncharitable all describe an unfavorable view of someone or something. Censorious is a formal word for severe fault-finding, often as a habit and often about conduct. Judgmental suggests being too ready to condemn others, especially for how they live, without sufficient understanding. Critical in this sense means being inclined to find fault, whether with a person, a speech or a meal. Uncharitable emphasizes being ungenerous when interpreting others’ conduct or motives. It can describe a single remark or someone’s lasting tendency to view people that way.",
+     "test": "The formal word for harshly finding fault with others? *Censorious*. Too quick to condemn others? *Judgmental*. Inclined to find fault? *Critical*. Ungenerous in interpreting conduct or motives? *Uncharitable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "censorious",
+       "met": false
+      },
+      {
+       "word": "judgmental",
+       "met": false
+      },
+      {
+       "word": "critical",
+       "met": false
+      },
+      {
+       "word": "uncharitable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The formal word for harshly finding fault with others?",
+        "answer": "Censorious"
+       },
+       {
+        "question": "Too quick to condemn others?",
+        "answer": "Judgmental"
+       },
+       {
+        "question": "Inclined to find fault?",
+        "answer": "Critical"
+       },
+       {
+        "question": "Ungenerous in interpreting conduct or motives?",
+        "answer": "Uncharitable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "958a7797",
    "next": "47365c34",
@@ -1037,7 +2102,47 @@
     }
    ],
    "explanation": "To crow over someone is to boast triumphantly at their expense, like a rooster announcing itself. Anne imagines Josie’s victory lasting all her life, giving a brief school rivalry an enormous future. Praising Marilla’s strength of mind also lets her present her own choice as a weakness she understands. The exaggerated duration helps explain why the social risk seemed worse, in the moment, than the physical one.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/preen+gloat+crow",
+     "gloss": "admiring yourself, smug pleasure and expressing triumph",
+     "parting": "Preen, gloat and crow all describe self-satisfied pleasure, though each takes a different shape. Preen emphasizes admiring yourself or your achievements. Someone who gloats dwells smugly on something gratifying, often an advantage or another person’s misfortune. Crow emphasizes triumphant boasting or self-congratulation. Having a rival can make gloating or crowing more intense, but both words also apply when there is no rival.",
+     "test": "Admiring yourself? *Preen*. Dwelling smugly on something that pleases you, such as a rival’s setback? *Gloat*. Boasting or showing triumphant self-satisfaction? *Crow*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preen",
+       "met": false
+      },
+      {
+       "word": "gloat",
+       "met": false
+      },
+      {
+       "word": "crow",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Admiring yourself?",
+        "answer": "Preen"
+       },
+       {
+        "question": "Dwelling smugly on something that pleases you, such as a rival’s setback?",
+        "answer": "Gloat"
+       },
+       {
+        "question": "Boasting or showing triumphant self-satisfaction?",
+        "answer": "Crow"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 27,
    "previous": "284e99bc",
    "next": "1360d1c8",
@@ -1074,7 +2179,55 @@
     }
    ],
    "explanation": "Wholesome describes an influence that supports healthy growth, morally or mentally as well as physically. Anne’s expansion like a flower makes that development seem a response to favorable conditions rather than pressure alone. The teacher wins affection and brings out ability together.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/beneficial+salutary+wholesome",
+     "gloss": "bringing any good effect, often doing good through something unwelcome, good for body or character, or healthful surroundings or a pleasant neighborhood",
+     "parting": "Beneficial, salutary, wholesome and salubrious can all describe something that does good, whether the benefit lies in the result, the influence or the surroundings. The choice depends on what does the good and how it helps. Beneficial is the general word for a good effect of any kind: beneficial rain, a beneficial change. Something salutary does good, often through something unwelcome: a salutary warning, a salutary defeat. Wholesome can mean good for physical health, as plain food is, or good for character, as a good teacher may be. When applied to entertainment, the word can sound faintly mocking. Salubrious means healthful and is said chiefly of air, climate or surroundings, or of a pleasant neighborhood; it is easily mistaken for salutary.",
+     "test": "The general word for a good effect of any kind? *Beneficial*. A defeat that does someone good by teaching a lesson? *Beneficial* or *salutary*. Which word praises food for nourishing the body and an influence for nourishing character? *Wholesome*. Which word for a healthful climate can also describe a pleasant part of town? *Salubrious*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beneficial",
+       "met": false
+      },
+      {
+       "word": "salutary",
+       "met": false
+      },
+      {
+       "word": "wholesome",
+       "met": true
+      },
+      {
+       "word": "salubrious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for a good effect of any kind?",
+        "answer": "Beneficial"
+       },
+       {
+        "question": "A defeat that does someone good by teaching a lesson?",
+        "answer": "Beneficial or salutary"
+       },
+       {
+        "question": "Which word praises food for nourishing the body and an influence for nourishing character?",
+        "answer": "Wholesome"
+       },
+       {
+        "question": "Which word for a healthful climate can also describe a pleasant part of town?",
+        "answer": "Salubrious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "47365c34",
    "next": "4f149d05",
@@ -1111,7 +2264,55 @@
     }
    ],
    "explanation": "Rapturously means with intense, almost overwhelming delight. Breakfast seems too commonplace for such a moment, so Anne would rather “feast my eyes,” moving the appetite from food to looking. Her relief that puffed sleeves are still fashionable shows how long she has waited for this dress. The delight then runs straight into a resolution to be a model little girl, and into her candid admission that irresistible temptations make resolutions hard to keep.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/gung-ho+rapturous+gushing+rhapsodic",
+     "gloss": "eagerness to act, ecstatic delight, an outpouring of feeling or praise, and ecstatic, often lyrical expression",
+     "parting": "Gung-ho, rapturous, gushing and rhapsodic all describe strong enthusiasm from different angles. Gung-ho emphasizes eagerness to act, sometimes with too little caution. Rapturous expresses intense delight or approval: rapturous applause, a rapturous welcome. Gushing suggests feeling or praise poured out so freely that it seems excessive. Rhapsodic suggests ecstatic, often lyrical praise or expression. A review can be rapturous, gushing or rhapsodic; which word you choose reflects how you judge its enthusiasm. The subject alone does not settle the choice.",
+     "test": "Eager enthusiasm for action? Gung-ho. Intense delight or approval? Rapturous. Feeling or praise expressed so freely that it seems excessive? Gushing. A review that pours out ecstatic praise? Rapturous, gushing or rhapsodic. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gung-ho",
+       "met": false
+      },
+      {
+       "word": "rapturous",
+       "met": true
+      },
+      {
+       "word": "gushing",
+       "met": false
+      },
+      {
+       "word": "rhapsodic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Eager enthusiasm for action?",
+        "answer": "Gung-ho"
+       },
+       {
+        "question": "Intense delight or approval?",
+        "answer": "Rapturous"
+       },
+       {
+        "question": "Feeling or praise expressed so freely that it seems excessive?",
+        "answer": "Gushing"
+       },
+       {
+        "question": "A review that pours out ecstatic praise?",
+        "answer": "Rapturous, gushing or rhapsodic"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 29,
    "previous": "1360d1c8",
    "next": "e68c182d",
@@ -1157,7 +2358,78 @@
     }
    ],
    "explanation": "Precedence is priority in rank or position, here who is entitled to the better seat on the concert platform, and a quarrel over it ends a three-year friendship. The narrator then records the concert’s other feuds with mock solemnity: a recitation bow compared to a chicken jerking its head, a family dispute over who had too much to do in the program, a fight in which Moody Spurgeon was “licked,” or beaten. Frictions are clashes between people, borrowing the image of surfaces rubbing together. Calling this whole catalogue “trifling frictions” and then assuring us that work went on “with regularity and smoothness” is the joke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/c/precedent+precedence",
+     "gloss": "an earlier example to follow, or priority in order, rank or importance",
+     "parting": "Precedent and precedence sound almost alike and both come from going before, but one is an example to follow and the other a place in line. A precedent is an earlier case or event used as a guide or a justification: set a precedent, without precedent. Precedence is priority in order, rank or importance: safety takes precedence over speed.",
+     "test": "An earlier example to follow? *Precedent*. Priority in order, rank or importance? *Precedence*. The plural of precedent is precedents.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precedent",
+       "met": false
+      },
+      {
+       "word": "precedence",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An earlier example to follow?",
+        "answer": "Precedent"
+       },
+       {
+        "question": "Priority in order, rank or importance?",
+        "answer": "Precedence"
+       }
+      ],
+      "rest": "The plural of precedent is precedents."
+     }
+    },
+    {
+     "id": "science-in-everyday-use/k/friction+resistance+tension",
+     "gloss": "difficulty between parties: irritation or conflict, opposition and strain",
+     "parting": "In relationships and social situations, friction, resistance and tension can all occur together, describing different aspects of the same difficulty. Friction emphasizes irritation or conflict; it can include an open quarrel, not just a minor annoyance. Resistance highlights opposition to something such as a plan or authority; people can resist with or without confronting anyone openly. Tension emphasizes strain or uneasiness, and it can be felt before, during or after a dispute.",
+     "test": "Irritation or conflict between people? *Friction*. Opposition to a plan, force or authority? *Resistance*. Strain or uneasiness? *Tension*. These are overlapping descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "friction",
+       "met": true
+      },
+      {
+       "word": "resistance",
+       "met": false
+      },
+      {
+       "word": "tension",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Irritation or conflict between people?",
+        "answer": "Friction"
+       },
+       {
+        "question": "Opposition to a plan, force or authority?",
+        "answer": "Resistance"
+       },
+       {
+        "question": "Strain or uneasiness?",
+        "answer": "Tension"
+       }
+      ],
+      "rest": "These are overlapping descriptions."
+     }
+    }
+   ],
    "number": 30,
    "previous": "4f149d05",
    "next": "a8e9b328",
@@ -1194,7 +2466,55 @@
     }
    ],
    "explanation": "Riled means irritated or stirred to anger, with an informal, conversational force. Marilla catches herself making the complaint she resented from Rachel at the Aid, the church women’s aid society. The admission exposes a different rule for criticism from outside the household. She imagines Rachel finding fault even with an angel, Gabriel, pushing her defense into affectionate exaggeration. She can know Anne’s faults and still object to someone else dwelling on them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/nettle+vex+irritate",
+     "gloss": "a sting of annoyance, often to pride, annoying or troubling, getting on someone’s nerves or making skin sore, and informally stirring up annoyance or anger",
+     "parting": "Nettle, vex, irritate and rile all describe making someone annoyed or angry, and the same careless remark can nettle, vex, irritate or rile someone. They differ in tone and in what they stress. Nettle often suggests a sharp sting to pride and is common as nettled. Vex means to annoy or trouble someone and can include worry, as when a doubt refuses to go away. Irritate is the plain verb for getting on someone’s nerves, often through little annoyances that keep happening, and it also means to make skin or eyes sore. Rile is informal and often appears as riled up, emphasizing that someone’s anger has been stirred.",
+     "test": "A sharp sting, often to pride? *Nettle*. Trouble someone with a nagging doubt? *Vex*. Which plain verb can mean either getting on someone’s nerves or making skin sore? *Irritate*. Stir up annoyance or anger, said informally? *Rile*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nettle",
+       "met": false
+      },
+      {
+       "word": "vex",
+       "met": false
+      },
+      {
+       "word": "irritate",
+       "met": false
+      },
+      {
+       "word": "rile",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sharp sting, often to pride?",
+        "answer": "Nettle"
+       },
+       {
+        "question": "Trouble someone with a nagging doubt?",
+        "answer": "Vex"
+       },
+       {
+        "question": "Which plain verb can mean either getting on someone’s nerves or making skin sore?",
+        "answer": "Irritate"
+       },
+       {
+        "question": "Stir up annoyance or anger, said informally?",
+        "answer": "Rile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "e68c182d",
    "next": "bd9e1bc6",
@@ -1231,7 +2551,55 @@
     }
    ],
    "explanation": "To parse is to analyze the grammatical structure of a sentence, identifying the work its words do. Torn it to pieces exaggerates the damage that such close examination might seem to inflict on a poem. Yet the result includes a powerful imaginative attachment to its characters. Camelot is King Arthur’s legendary court, where Anne longs to belong. The passage jokes about mechanical study without denying that a work can survive it and still move its readers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/delineate+construe+interpret",
+     "gloss": "describing precisely, taking words or actions a certain way, understanding or explaining meaning, or analyzing closely",
+     "parting": "Delineate, construe, interpret and parse can all be used when discussing a text, whether someone is describing it, making sense of it or examining its parts. To delineate is to describe or portray something precisely. Construe and interpret both mean understanding words or actions in a particular way: a remark can be construed or interpreted as a threat. Construe is more formal, and neither word implies that the reading is mistaken. Interpret also covers explaining meaning, translating speech and performing music or drama to convey an understanding of it. To parse is to analyze the parts of something, especially the grammatical structure of a sentence, and it can also mean examining something closely. Describing, analyzing and interpreting can be parts of the same work.",
+     "test": "Giving a precise description or portrayal? *Delineate*. The more formal verb for understanding someone’s words or actions in a particular way? *Construe*. Explaining meaning, performing a work in a way that conveys your understanding of it or translating speech? *Interpret*. Analyzing parts or examining something closely? *Parse*. Both construe and interpret can mean understanding words or actions in a particular way.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "delineate",
+       "met": false
+      },
+      {
+       "word": "construe",
+       "met": false
+      },
+      {
+       "word": "interpret",
+       "met": false
+      },
+      {
+       "word": "parse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving a precise description or portrayal?",
+        "answer": "Delineate"
+       },
+       {
+        "question": "The more formal verb for understanding someone’s words or actions in a particular way?",
+        "answer": "Construe"
+       },
+       {
+        "question": "Explaining meaning, performing a work in a way that conveys your understanding of it or translating speech?",
+        "answer": "Interpret"
+       },
+       {
+        "question": "Analyzing parts or examining something closely?",
+        "answer": "Parse"
+       }
+      ],
+      "rest": "Both construe and interpret can mean understanding words or actions in a particular way."
+     }
+    }
+   ],
    "number": 32,
    "previous": "a8e9b328",
    "next": "876a3d23",
@@ -1268,7 +2636,47 @@
     }
    ],
    "explanation": "Self-possession is control of yourself under pressure. Anne’s scream and white lips show fear, so keeping her self-possession does not mean feeling none. Her account to Mrs. Allan, the minister’s wife, shows what it looked like: she prayed with her eyes open, watching for a bridge pile, one of the posts that hold up the bridge, close enough to climb. “Dear God, please take the flat close to a pile and I’ll do the rest” divides the work between heaven and herself, and the stub she scrambles onto becomes “providential,” sent by Providence. The romantic Elaine she meant to play has become a girl clinging to a slippery post, too busy holding on to think about romance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "composure/k/composed+collected+self-possessed",
+     "gloss": "calm, clear-headed and confidently in control",
+     "parting": "Composed, collected and self-possessed all describe calm self-control. Composed emphasizes keeping your feelings or expression under control, while collected often stresses staying calm enough to think clearly. Self-possessed adds confidence and assurance, often noticeable in company. These emphases overlap: composed does not mean merely looking calm, collected does not require a recent shock and self-possessed does not require an audience.",
+     "test": "Which word emphasizes keeping your feelings or expression under control? Composed. Emphasizing calm, clear thinking? Collected. Which word brings out confidence as well as calm? Self-possessed. More than one may describe the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "composed",
+       "met": false
+      },
+      {
+       "word": "collected",
+       "met": false
+      },
+      {
+       "word": "self-possessed",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes keeping your feelings or expression under control?",
+        "answer": "Composed"
+       },
+       {
+        "question": "Emphasizing calm, clear thinking?",
+        "answer": "Collected"
+       },
+       {
+        "question": "Which word brings out confidence as well as calm?",
+        "answer": "Self-possessed"
+       }
+      ],
+      "rest": "More than one may describe the same response."
+     }
+    }
+   ],
    "number": 33,
    "previous": "bd9e1bc6",
    "next": "47acc095",
@@ -1305,7 +2713,39 @@
     }
    ],
    "explanation": "To transfigure is to change an appearance so that it seems wonderfully beautiful or elevated. Moonlight transforms the sea without changing what it is. Ripples, sound and salt air extend the beauty beyond sight, while Anne’s pleasure in going home gives it a personal direction. The landscape glows as she returns to somewhere she belongs.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/transfigure+transform",
+     "gloss": "making someone or something more beautiful or exalted, or changing greatly in form, appearance or character",
+     "parting": "Transfigure and transform both describe marked change. Transform is broad: form, appearance or character may change for better or worse. Transfigure especially suggests that something becomes more beautiful or exalted, often through light or feeling. Both words can describe the change joy brings to a face, though transfigure draws particular attention to the beauty of the change.",
+     "test": "The broad word for a marked change in form, appearance or character? Transform. Emphasizing new beauty or an exalted quality? Transfigure. Transform is the broader word and can describe that kind of change too.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "transfigure",
+       "met": true
+      },
+      {
+       "word": "transform",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The broad word for a marked change in form, appearance or character?",
+        "answer": "Transform"
+       },
+       {
+        "question": "Emphasizing new beauty or an exalted quality?",
+        "answer": "Transfigure"
+       }
+      ],
+      "rest": "Transform is the broader word and can describe that kind of change too."
+     }
+    }
+   ],
    "number": 34,
    "previous": "876a3d23",
    "next": "da21bc3e",
@@ -1342,7 +2782,47 @@
     }
    ],
    "explanation": "To pall is to become less appealing or interesting, often through familiarity or excess. The studies have not become objectively different, but the spring landscape makes their claims on attention harder to accept. Tang and zest give learning a flavor that once seemed sharp and invigorating. Just a wee bit gently understates the distraction, while the long list of inviting outdoor places shows how much now competes with the classroom.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/pall+jaded+wear-thin",
+     "gloss": "pleasure fading, a person dulled by excess, and appeal, patience or credibility wearing away",
+     "parting": "Pall and wear thin can both describe something losing its appeal with time or repetition, while jaded can describe a person who has had too much of it. Pall describes something losing its appeal through familiarity or excess: the novelty palled on her. Wear thin can describe the same fading appeal, as well as weakening patience or an excuse becoming less convincing. Jaded describes a person dulled or wearied by too much experience or activity. Repeated entertainment may pall or wear thin and leave its audience jaded, though patience wearing thin need not involve any former pleasure.",
+     "test": "A pleasure or joke losing its appeal? *Pall* or *wear thin*. A person dulled or wearied by too much experience? *Jaded*. Patience weakening, or an excuse becoming unconvincing? *Wear thin*. A pleasure or joke can either pall or wear thin.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pall",
+       "met": true
+      },
+      {
+       "word": "jaded",
+       "met": false
+      },
+      {
+       "word": "wear thin",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A pleasure or joke losing its appeal?",
+        "answer": "Pall or wear thin"
+       },
+       {
+        "question": "A person dulled or wearied by too much experience?",
+        "answer": "Jaded"
+       },
+       {
+        "question": "Patience weakening, or an excuse becoming unconvincing?",
+        "answer": "Wear thin"
+       }
+      ],
+      "rest": "A pleasure or joke can either pall or wear thin."
+     }
+    }
+   ],
    "number": 35,
    "previous": "47acc095",
    "next": "063ba588",
@@ -1379,7 +2859,47 @@
     }
    ],
    "explanation": "To nag is to keep criticizing or urging someone until the repetition becomes irritating. Marilla separates Mrs. Lynde’s good purpose from the effect of her manner. Imagining a commandment against nagging borrows the language of moral rules to limit the people who continually enforce them. The praise that follows keeps the judgment fair. Someone can be kind, hardworking and well intentioned while making their advice harder to accept.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "complaint/k/grouse+whine+nag",
+     "gloss": "a grumble, a peevish complaint or repeated pressure",
+     "parting": "Grouse, whine and nag can all describe complaining, but each highlights a different manner or degree of persistence. To grouse is to grumble or complain. Whine presents the complaining as peevish or self-pitying, sometimes suggesting a thin, plaintive voice. Nag emphasizes persistent faultfinding or repeated pressure on someone to act. The same complaint about pay can count as grousing or whining, depending on how it sounds to the listener. If the person making it keeps pressing a manager about the pay, nagging may fit too. Grousing need not be cheerful or addressed only to equals, and nagging need not involve the same complaint each time.",
+     "test": "Ordinary grumbling about how things are? Grouse. A self-pitying complaint you think petty? Whine. Persistent faultfinding or repeated pressure on someone? Nag.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "grouse",
+       "met": false
+      },
+      {
+       "word": "whine",
+       "met": false
+      },
+      {
+       "word": "nag",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ordinary grumbling about how things are?",
+        "answer": "Grouse"
+       },
+       {
+        "question": "A self-pitying complaint you think petty?",
+        "answer": "Whine"
+       },
+       {
+        "question": "Persistent faultfinding or repeated pressure on someone?",
+        "answer": "Nag"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "da21bc3e",
    "next": "911036eb",
@@ -1417,7 +2937,39 @@
     }
    ],
    "explanation": "To cram is to study hard in a short time, especially just before an examination. Diana takes it for granted that Anne will cram, but Miss Stacy has forbidden it and prescribed walks and early nights instead. Anne agrees that it is good advice and expects it to be hard to follow, as good advice is apt to be. Her real disappointment shows next: she had meant to sit up at least as long as Prissy Andrews, who crammed “for dear life,” as though the hours of lost sleep were the prize.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "education/k/study+revise+cram",
+     "gloss": "working to learn in general, or working intensively to learn a lot in a short time",
+     "parting": "Both study and cram mean putting in effort to learn, though cram narrows the focus to concentrated work in a short stretch. Study is the general word for working to learn through reading, practice or attention. You can study at any pace, to prepare for an exam or for another purpose. To cram means to study intensively in a short time, especially before an exam. Someone cramming is also studying; cram adds the sense of packing a great deal of preparation into limited time.",
+     "test": "The general word for working to learn a subject or prepare for an exam? *Study*. Studying intensively in a short time, especially before an exam? *Study* or *cram*. Cramming is one way of studying.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "study",
+       "met": false
+      },
+      {
+       "word": "cram",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for working to learn a subject or prepare for an exam?",
+        "answer": "Study"
+       },
+       {
+        "question": "Studying intensively in a short time, especially before an exam?",
+        "answer": "Study or cram"
+       }
+      ],
+      "rest": "Cramming is one way of studying."
+     }
+    }
+   ],
    "number": 37,
    "previous": "063ba588",
    "next": "9e36cc1d",
@@ -1454,7 +3006,47 @@
     }
    ],
    "explanation": "A grind is prolonged, demanding work that can feel wearing or monotonous. Josie turns the teacher-training course into a threat before Anne has even passed its entrance exams. Anne’s own remark in her letter measures her headway, or progress, in a different task: trying to like Josie. The understated admission makes the complaint funny without requiring a direct insult. One person’s supposed concern becomes another person’s test of patience.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/slog+grind+hard-work",
+     "gloss": "a long, tiring stretch of work, dull or wearing tasks, and demanding effort",
+     "parting": "Slog, grind and hard work all name taxing labor, though they differ in what they tell you about the work. Hard work is the broad phrase for demanding effort. A slog emphasizes sustained difficulty, as if you have to work for every step. A grind emphasizes work that feels dull, wearing or repetitive. One task can be all three. Hard work may be praised or condemned, and getting through a slog can earn admiration for perseverance.",
+     "test": "Sustained, tiring effort to push through? *Slog*. Work that feels dull or wearing? *Grind*. Demanding effort in general? *Hard work*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "slog",
+       "met": false
+      },
+      {
+       "word": "grind",
+       "met": true
+      },
+      {
+       "word": "hard work",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sustained, tiring effort to push through?",
+        "answer": "Slog"
+       },
+       {
+        "question": "Work that feels dull or wearing?",
+        "answer": "Grind"
+       },
+       {
+        "question": "Demanding effort in general?",
+        "answer": "Hard work"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 38,
    "previous": "911036eb",
    "next": "65620620",
@@ -1491,7 +3083,39 @@
     }
    ],
    "explanation": "Taunting means intended to provoke or wound through mockery. Anne reads that intention into Gilbert’s smile, but the narrator immediately corrects her. The contrast separates an observed expression from the motive assigned to it. Gilbert’s admiration is hidden from Anne by their history of rivalry. The genuinely taunting face belongs to Josie Pye beside him, completing the narrator’s correction of Anne’s judgment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/c/taunting+baiting",
+     "gloss": "mocking challenges and attempts to provoke a response",
+     "parting": "Taunting and baiting can both provoke someone, though taunting focuses on the mocking insult or challenge and baiting on the reaction someone is trying to get. Taunting emphasizes mocking jibes or challenges, often aimed at a weakness. Someone who baits another person is deliberately trying to draw out a reaction, often one that shows anger or gives something away. A taunt can serve as bait, yet baiting can also work through pointed questions or hints rather than open insults. What separates them is emphasis, not how cruel the behavior is.",
+     "test": "Mocking someone with an insult or challenge to get a rise out of them? *Taunting* or *baiting*. Asking a seemingly innocent question to coax someone into an angry reply? *Baiting*. Both can fit the same remark.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "taunting",
+       "met": true
+      },
+      {
+       "word": "baiting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mocking someone with an insult or challenge to get a rise out of them?",
+        "answer": "Taunting or baiting"
+       },
+       {
+        "question": "Asking a seemingly innocent question to coax someone into an angry reply?",
+        "answer": "Baiting"
+       }
+      ],
+      "rest": "Both can fit the same remark."
+     }
+    }
+   ],
    "number": 39,
    "previous": "9e36cc1d",
    "next": "b1da7c92",
@@ -1574,7 +3198,98 @@
     }
    ],
    "explanation": "To exact something is to demand and obtain it, often at a cost to whoever must provide it. Ambition becomes a collector requiring payment in work and worry. Attendant means accompanying as a consequence, and Montgomery places it after its noun, “the unrest attendant thereon”: Jane escapes the unrest that comes with soaring ambitions. The narrator considers the goals worthwhile while insisting that they have a price.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/ask+request+demand",
+     "gloss": "an everyday word for seeking something from someone, a more formal word for the same act, insisting on receiving something, or requiring and getting it",
+     "parting": "Ask, request, demand and exact all deal with seeking or requiring something from someone. Ask and request are close in meaning. Request sounds more formal, and neither word tells you how much pressure the speaker applies. Demand is openly insistent, often with a claim of entitlement. Exact goes further: it means to insist on and obtain something, frequently through pressure or at a cost to the other person. Someone may refuse a demand, whereas someone who exacts a promise actually gets it. Exact can also mean to require something, as when a task exacts effort and a law exacts obedience.",
+     "test": "Seeking something in everyday words? Ask. Seeking something more formally? Request. Insisting on receiving something? Demand. Obtaining something, such as a promise, by insisting on it? Exact. Requiring a great deal of effort from someone? Demand or exact. The tone and circumstances determine how forceful an ask or request is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ask",
+       "met": false
+      },
+      {
+       "word": "request",
+       "met": false
+      },
+      {
+       "word": "demand",
+       "met": false
+      },
+      {
+       "word": "exact",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeking something in everyday words?",
+        "answer": "Ask"
+       },
+       {
+        "question": "Seeking something more formally?",
+        "answer": "Request"
+       },
+       {
+        "question": "Insisting on receiving something?",
+        "answer": "Demand"
+       },
+       {
+        "question": "Obtaining something, such as a promise, by insisting on it?",
+        "answer": "Exact"
+       },
+       {
+        "question": "Requiring a great deal of effort from someone?",
+        "answer": "Demand or exact"
+       }
+      ],
+      "rest": "The tone and circumstances determine how forceful an ask or request is."
+     }
+    },
+    {
+     "id": "reasoning-and-judgment/k/attendant+accompanying+consequent",
+     "gloss": "a more formal word for going with or resulting from something, going along with something, or following as a result",
+     "parting": "Attendant, accompanying and consequent all describe something tied to an event, action or condition, though they differ in formality and in whether they imply cause. Accompanying is the plain word for going along with something. Attendant is more formal and can describe either a condition that goes along with something or an effect that results from it; it does not require an unwelcome effect, since pleasures as well as risks can be attendant on something. Consequent explicitly means following as a result. The attendant costs of a change can also be called its accompanying costs, whereas calling them consequent costs emphasizes that the change causes them.",
+     "test": "Which more formal word can mean either going along with something or resulting from it? Attendant. Going along with something, as costs may go along with a change? Attendant or accompanying. Explicitly following as a result? Consequent. Calling the costs consequent says that the change causes them.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "attendant",
+       "met": true
+      },
+      {
+       "word": "accompanying",
+       "met": false
+      },
+      {
+       "word": "consequent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which more formal word can mean either going along with something or resulting from it?",
+        "answer": "Attendant"
+       },
+       {
+        "question": "Going along with something, as costs may go along with a change?",
+        "answer": "Attendant or accompanying"
+       },
+       {
+        "question": "Explicitly following as a result?",
+        "answer": "Consequent"
+       }
+      ],
+      "rest": "Calling the costs consequent says that the change causes them."
+     }
+    }
+   ],
    "number": 41,
    "previous": "b1da7c92",
    "next": "b7f56a68",
@@ -1611,7 +3326,39 @@
     }
    ],
    "explanation": "Wistful describes regretful longing. Anne wishes, just for a moment, that she had been the boy the Cuthberts sent for, so that she could spare Matthew. His answer settles the question the novel began with. The repeated “my girl” shows how much the shy man means it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/wistful+nostalgic",
+     "gloss": "sad longing and affectionate longing for the past",
+     "parting": "Wistful and nostalgic both describe longing, though nostalgia is tied to the past while wistfulness can reach beyond it. Wistful means feeling sad or regretful longing, often in a gentle or thoughtful way; a person can be wistful about a life they have imagined but never lived. Nostalgic means looking back with longing or affection for an earlier time.",
+     "test": "Sad or regretful longing, which may be for something never experienced? *Wistful*. Affectionate longing for an earlier time or experience? *Nostalgic*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wistful",
+       "met": true
+      },
+      {
+       "word": "nostalgic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sad or regretful longing, which may be for something never experienced?",
+        "answer": "Wistful"
+       },
+       {
+        "question": "Affectionate longing for an earlier time or experience?",
+        "answer": "Nostalgic"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "e5e28525",
    "next": "2b895804",
@@ -1648,7 +3395,47 @@
     }
    ],
    "explanation": "Remorse is guilt over something one believes one has done wrong. After Matthew’s death, Anne feels something like it because returning pleasure seems disloyal to him. The sentence lets flowers, friendship and laughter accumulate until the world’s continuing attraction becomes impossible to ignore. Remorse gives that gladness the pressure of a supposed betrayal.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/remorse+regret+compunction",
+     "gloss": "pain over wrongdoing, broader sorrow and a qualm of conscience",
+     "parting": "Remorse, regret and compunction all name sorrow or unease over actions or events, though regret is far broader and does not require any wrong. Remorse is painful sorrow over a wrong you believe you have done; it commonly suggests deep moral distress, though duration alone does not distinguish it from regret or compunction. Regret is sorrow or a wish that things had gone differently, and it can apply to a loss or missed opportunity with no fault at all. Compunction is a pang or qualm of conscience about something wrong, felt before or after an act, and often appears in the phrase “without compunction.”",
+     "test": "Looking back on a wrong with a guilty wish to undo it? *Remorse*, *regret* or *compunction*. Sorrow over a loss or missed opportunity with no fault involved? *Regret*. A qualm of conscience that can arise even before acting? *Compunction*. Remorse brings out the depth of the regret.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remorse",
+       "met": true
+      },
+      {
+       "word": "regret",
+       "met": false
+      },
+      {
+       "word": "compunction",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking back on a wrong with a guilty wish to undo it?",
+        "answer": "Remorse, regret or compunction"
+       },
+       {
+        "question": "Sorrow over a loss or missed opportunity with no fault involved?",
+        "answer": "Regret"
+       },
+       {
+        "question": "A qualm of conscience that can arise even before acting?",
+        "answer": "Compunction"
+       }
+      ],
+      "rest": "Remorse brings out the depth of the regret."
+     }
+    }
+   ],
    "number": 43,
    "previous": "b7f56a68",
    "next": "0dad1c28",
@@ -1685,7 +3472,47 @@
     }
    ],
    "explanation": "Ambitious means strongly wanting to achieve something. Anne refuses to treat staying at Green Gables as giving up: she has changed only the object of her ambitions, what they aim at, and teaching, saving Marilla’s eyesight and a college course of her own become goals rather than consolations. The straight road she saw on leaving Queen’s now has a bend, and instead of mourning the lost view she makes the hidden stretch beyond it a pleasure in itself, full of “new landscapes” and “new beauties.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ambition/k/ambitious+driven+pushy",
+     "gloss": "a strong desire to achieve, powerful motivation and too much pressure on others",
+     "parting": "Ambitious, driven and pushy can all describe people pursuing a goal. Ambitious emphasizes a strong desire to achieve; driven stresses powerful, persistent motivation. Either can be admired or criticized depending on the goal and its cost. To call someone pushy is to disapprove of how much pressure that person puts on others. Someone can be ambitious and driven without being pushy, or all three at once.",
+     "test": "Strong desire to achieve? Ambitious. Powerful, persistent motivation? Driven. Pressing too hard on other people? Pushy. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ambitious",
+       "met": true
+      },
+      {
+       "word": "driven",
+       "met": false
+      },
+      {
+       "word": "pushy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Strong desire to achieve?",
+        "answer": "Ambitious"
+       },
+       {
+        "question": "Powerful, persistent motivation?",
+        "answer": "Driven"
+       },
+       {
+        "question": "Pressing too hard on other people?",
+        "answer": "Pushy"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 44,
    "previous": "2b895804",
    "next": "f4b69cf2",
@@ -1759,7 +3586,47 @@
     }
    ],
    "explanation": "Congenial describes company or circumstances suited to a person’s nature and tastes. Anne expects sympathetic friendships, worthwhile work and worthy aspirations—hopes for something worth achieving. Her imagined flowers give quiet happiness room to grow along a narrower path. The bend in the road leaves that fitting life open to surprise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/congenial+favorable+suitable",
+     "gloss": "suited to tastes or nature, helpful or approving, or fit for a purpose",
+     "parting": "Congenial, favorable and suitable can all describe conditions that work well for someone or something, though each stresses something different. Congenial describes something agreeable because it suits a person’s tastes or nature. It can also describe conditions that match the needs of a plant or an activity. Favorable means helpful, advantageous or approving: favorable winds, a favorable review. Suitable means fit for a particular person, purpose or situation. The same climate can be congenial, favorable or suitable for a plant, emphasizing how well it matches the plant’s nature, helps it thrive or meets its needs. With people, congenial company suggests an enjoyable match, while suitable company says the pairing is appropriate without necessarily promising that you will enjoy it.",
+     "test": "A climate that suits a plant and helps it thrive? *Congenial*, *favorable* or *suitable*. Helpful, advantageous or approving? *Favorable*. Fit for a particular person, purpose or situation? *Suitable*. All three words can describe the same climate for a plant: congenial highlights a match with the plant’s nature, favorable points to the help the conditions give it and suitable stresses how well the climate meets its needs. Congenial company also suggests people whose tastes or temperament you enjoy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "congenial",
+       "met": true
+      },
+      {
+       "word": "favorable",
+       "met": false
+      },
+      {
+       "word": "suitable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A climate that suits a plant and helps it thrive?",
+        "answer": "Congenial, favorable or suitable"
+       },
+       {
+        "question": "Helpful, advantageous or approving?",
+        "answer": "Favorable"
+       },
+       {
+        "question": "Fit for a particular person, purpose or situation?",
+        "answer": "Suitable"
+       }
+      ],
+      "rest": "All three words can describe the same climate for a plant: congenial highlights a match with the plant’s nature, favorable points to the help the conditions give it and suitable stresses how well the climate meets its needs. Congenial company also suggests people whose tastes or temperament you enjoy."
+     }
+    }
+   ],
    "number": 46,
    "previous": "f4b69cf2",
    "next": null,

@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "When Sir Walter needs consolation, he opens a list of baronets as another man might turn to a friend. The oldest grants of a title inspire his respect, and any trouble at home turns into pity and contempt for other people. With each “there” he finds another comfort in the book.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/solace+consolation+comfort",
+     "gloss": "a more formal word for relief in sorrow or distress, relief after a loss or disappointment, or broad everyday relief",
+     "parting": "Solace, consolation and comfort all ease sorrow or distress, and a widow might find any of them in her garden, though they vary in how broad the relief is and where it comes from. Comfort is the broad, everyday word for relief from distress, whether someone gives it or you find it for yourself, and it also covers physical ease. Consolation often follows a particular loss or disappointment. People often acknowledge that it offers only partial relief: some consolation, small consolation. Solace is the more formal word for relief in sorrow or distress, often found in something: solace in music, in work, in a garden. It often eases sorrow even while the cause remains.",
+     "test": "A more formal word for relief in sorrow or distress? *Solace*. Relief after loss or disappointment? *Solace*, *consolation* or *comfort*. Everyday relief from distress or bodily discomfort? *Comfort*. A small consolation can be something that partly makes up for a disappointment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "solace",
+       "met": false
+      },
+      {
+       "word": "consolation",
+       "met": true
+      },
+      {
+       "word": "comfort",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for relief in sorrow or distress?",
+        "answer": "Solace"
+       },
+       {
+        "question": "Relief after loss or disappointment?",
+        "answer": "Solace, consolation or comfort"
+       },
+       {
+        "question": "Everyday relief from distress or bodily discomfort?",
+        "answer": "Comfort"
+       }
+      ],
+      "rest": "A small consolation can be something that partly makes up for a disappointment."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "6ef2fe8c",
@@ -86,7 +126,43 @@
     }
    ],
    "explanation": "Vain describes a person too proud of himself, often of his looks or position, and the passage uses its noun for Sir Walter’s two kinds at once: “vanity of person and of situation.” The joke is the ranking at the end, where beauty comes second only to a baronetcy, and the man who has both gets his own “devotion.” Austen delivers the verdict flat first and proves it afterward.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/proud+vain+arrogant",
+     "gloss": "satisfaction or high self-regard, and excessive self-admiration",
+     "parting": "Proud and vain can both criticize thinking too highly of oneself; proud can also express satisfaction in something, such as an achievement or the trust someone places in you. Vain criticizes excessive admiration of one’s own looks or abilities, often with a wish for others to admire them too. Calling someone proud of an achievement can show approval of their pleasure in it; calling them vain about it judges their self-admiration excessive. Both may describe the same person. Pride is not always justified, and vanity does not require seeking applause.",
+     "test": "Taking satisfaction in something, such as being trusted? Proud. Thinking too highly of yourself? Proud or vain. Emphasizing excessive admiration of your own looks or abilities? Vain.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "proud",
+       "met": false
+      },
+      {
+       "word": "vain",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Taking satisfaction in something, such as being trusted?",
+        "answer": "Proud"
+       },
+       {
+        "question": "Thinking too highly of yourself?",
+        "answer": "Proud or vain"
+       },
+       {
+        "question": "Emphasizing excessive admiration of your own looks or abilities?",
+        "answer": "Vain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "961eec1d",
    "next": "108783fd",
@@ -123,7 +199,47 @@
     }
    ],
    "explanation": "To retrench is to cut back on spending. Sir Walter repeats the question and leaves Elizabeth to find something they can give up. Elizabeth will keep the drawing room as it is, but two of her three savings come out of other people’s pockets. Giving Anne nothing for the year strikes her as a “happy thought.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/retrench+cut-back+downsize",
+     "gloss": "cutting costs or activity, reducing an amount, and making an organization smaller or moving to a smaller home",
+     "parting": "Retrench, cut back and downsize all describe a reduction, though they differ in formality and focus. Retrench is a formal word for reducing spending or activity to economize, often in difficult times. Cut back is the everyday phrase for lowering an amount or level: spending, hours or sugar. Downsize means making an organization smaller, often by reducing staff, or moving to a smaller home. A firm that cuts its workforce to save money may be retrenching, cutting back and downsizing at once, and retrenchment need not mean its survival is at stake.",
+     "test": "The formal word for cutting spending or activity to economize? *Retrench*. The everyday phrase for lowering an amount or level? *Cut back*. Making an organization smaller, often by reducing staff, or moving to a smaller home? *Downsize*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "retrench",
+       "met": true
+      },
+      {
+       "word": "cut back",
+       "met": false
+      },
+      {
+       "word": "downsize",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The formal word for cutting spending or activity to economize?",
+        "answer": "Retrench"
+       },
+       {
+        "question": "The everyday phrase for lowering an amount or level?",
+        "answer": "Cut back"
+       },
+       {
+        "question": "Making an organization smaller, often by reducing staff, or moving to a smaller home?",
+        "answer": "Downsize"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 3,
    "previous": "6ef2fe8c",
    "next": "3bf5542a",
@@ -161,7 +277,39 @@
     }
    ],
    "explanation": "Sir Walter can hardly think of raising money without thinking of his rank. To “condescend” to mortgage his land is to do something he considers beneath him. He can bring himself to borrow against Kellynch because he can still pass it on whole. When he imagines selling it, the same word comes back with the force of a family disgrace.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/c/condescend+condescending",
+     "gloss": "doing what seems beneath you or treating someone as inferior, and showing a patronizing manner",
+     "parting": "Condescend and condescending are related forms that both involve looking down on something or someone, though the verb and the adjective often point to different things. To condescend to do something is to do what you regard as beneath your dignity. Condescend can also mean to treat someone with patronizing superiority, as in condescend to a colleague. Condescending is the usual adjective for that manner and can also be an -ing form of the verb. A person can condescend to explain something and give a condescending explanation: the first expression emphasizes their attitude toward doing it, the second their treatment of the listener.",
+     "test": "Doing something you think is beneath you? Condescend. Which adjective describes a superior, patronizing manner? Condescending. Compare “he condescended to explain” with “he was condescending in his explanation.” The first suggests he thought explaining beneath him. The second criticizes how he treated the listener. Condescend to someone can also mean to talk down to them.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "condescend",
+       "met": true
+      },
+      {
+       "word": "condescending",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Doing something you think is beneath you?",
+        "answer": "Condescend"
+       },
+       {
+        "question": "Which adjective describes a superior, patronizing manner?",
+        "answer": "Condescending"
+       }
+      ],
+      "rest": "Compare “he condescended to explain” with “he was condescending in his explanation.” The first suggests he thought explaining beneath him. The second criticizes how he treated the listener. Condescend to someone can also mean to talk down to them."
+     }
+    }
+   ],
    "number": 4,
    "previous": "108783fd",
    "next": "324c3242",
@@ -198,7 +346,55 @@
     }
    ],
    "explanation": "When Mrs. Clay says the lawyer “plods,” she makes his daily work sound like a succession of heavy steps. She can find a care for every profession, though the clergyman makes her stop and think. By the time she has worked through them all, the one man ideally placed to keep his looks is a man who lives on his own property, just like Sir Walter.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/trudge+plod+lumber+tramp",
+     "gloss": "heavy walking with effort, slow and steady steps, slow, heavy, awkward movement, and heavy footsteps or a long walk",
+     "parting": "Trudge, plod, lumber and tramp can all describe heavy walking, though lumber applies beyond walking. Trudge often emphasizes effort or weariness; plod emphasizes slow, heavy, steady steps and can suggest effort too. Lumber emphasizes slow, awkward movement, often suggesting bulk, though it does not require a large body. Tramp can mean to walk with heavy or noisy steps, or to walk a long distance, often over rough ground. The same walk may fit several of these words; they point to different qualities of the movement rather than different causes.",
+     "test": "Effortful, heavy walking foremost? Trudge or plod. Slow, heavy, steady steps? Plod. Slow, heavy, awkward movement? Lumber. Heavy footsteps or a long walk? Tramp. None alone tells us exactly how the walker feels.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "trudge",
+       "met": false
+      },
+      {
+       "word": "plod",
+       "met": true
+      },
+      {
+       "word": "lumber",
+       "met": false
+      },
+      {
+       "word": "tramp",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Effortful, heavy walking foremost?",
+        "answer": "Trudge or plod"
+       },
+       {
+        "question": "Slow, heavy, steady steps?",
+        "answer": "Plod"
+       },
+       {
+        "question": "Slow, heavy, awkward movement?",
+        "answer": "Lumber"
+       },
+       {
+        "question": "Heavy footsteps or a long walk?",
+        "answer": "Tramp"
+       }
+      ],
+      "rest": "None alone tells us exactly how the walker feels."
+     }
+    }
+   ],
    "number": 5,
    "previous": "3bf5542a",
    "next": "bdd2c4d7",
@@ -235,7 +431,47 @@
     }
    ],
    "explanation": "Wentworth’s wit gives him a clever, amusing way of expressing his confidence. Anne feels the charm of it even as he reasons from a run of good luck to the certainty of more. Lady Russell can hear the very same argument and find plenty to worry about.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/wit+whimsy+farce",
+     "gloss": "clever humor, playful invention, and comedy of absurd situations or a ridiculous proceeding",
+     "parting": "Wit, whimsy and farce can each make something funny, through a clever connection, a playful fancy or an absurd situation. Wit can lie in what someone notices or how they express it. A clever, unexpected connection often comes through in speech or writing. Whimsy is playful, fanciful invention, often gentle and odd, without needing a sharp punch line. Farce builds comedy out of absurd situations, often through mistaken identities and mounting complications. People also call a real event a farce when they find it ridiculous or badly handled, or dismiss it as a hollow pretense. One comedy can have all three.",
+     "test": "A clever turn of words or thought? Wit. Playful, fanciful invention? Whimsy. Comedy built on absurd situations, or a real event that seems ridiculous or a sham? Farce.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wit",
+       "met": true
+      },
+      {
+       "word": "whimsy",
+       "met": false
+      },
+      {
+       "word": "farce",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A clever turn of words or thought?",
+        "answer": "Wit"
+       },
+       {
+        "question": "Playful, fanciful invention?",
+        "answer": "Whimsy"
+       },
+       {
+        "question": "Comedy built on absurd situations, or a real event that seems ridiculous or a sham?",
+        "answer": "Farce"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "324c3242",
    "next": "e561a710",
@@ -272,7 +508,55 @@
     }
    ],
    "explanation": "A prudent choice takes future risks into account. Yet Anne was “forced” into the caution she showed at nineteen. Other people had done the looking ahead for her. With the years has come a greater willingness to trust in love. Austen gives each time of life the lesson we might have expected at the other.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": true
+      },
+      {
+       "word": "judicious",
+       "met": false
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 7,
    "previous": "bdd2c4d7",
    "next": "df7825b2",
@@ -346,7 +630,47 @@
     }
    ],
    "explanation": "Austen treats self-importance as something Mary can inherit, like a family nose. When she is ill or alone, her high opinion of what is due to an Elliot gives her a second grievance. Other people ought to be there attending to her, and she can make herself thoroughly unhappy over their absence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/self-aggrandizing+self-important+grandiose",
+     "gloss": "promoting one’s importance, overrating oneself, and imposing grandeur or excessive ambition",
+     "parting": "Self-aggrandizing, self-important and grandiose can all describe a speech, but they draw attention to different things. Self-aggrandizing means trying to increase one’s own power, importance or credit. Self-important means having an inflated sense of one’s significance, which often shows in one’s manner. Grandiose describes imposing scale or excessive ambition, especially when it seems pretentious. A speech can be self-aggrandizing in its bid for credit, self-important in its tone and grandiose in its scale. Each can occur without the others.",
+     "test": "Seeking to increase one’s importance or credit? Self-aggrandizing. An inflated view of one’s own significance? Self-important. Imposing grandeur or excessive ambition? Grandiose.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "self-aggrandizing",
+       "met": false
+      },
+      {
+       "word": "self-important",
+       "met": true
+      },
+      {
+       "word": "grandiose",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeking to increase one’s importance or credit?",
+        "answer": "Self-aggrandizing"
+       },
+       {
+        "question": "An inflated view of one’s own significance?",
+        "answer": "Self-important"
+       },
+       {
+        "question": "Imposing grandeur or excessive ambition?",
+        "answer": "Grandiose"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "df7825b2",
    "next": "430736c8",
@@ -383,7 +707,39 @@
     }
    ],
    "explanation": "Anne envies the Musgrove sisters the easy affection she has seldom enjoyed with her own sisters. It takes her most of the sentence to admit to even that much envy. She is quite sure she would keep her own mind in any exchange, and Austen lets the rest of us share that “comfortable feeling of superiority.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 10,
    "previous": "c0172582",
    "next": "6d14830b",
@@ -420,7 +776,59 @@
     }
    ],
    "explanation": "Charles calls Mary’s part in bringing up the boys “interference.” In his account, he could manage them if she would let him. Mary can explain the same unruly boys by blaming Charles for spoiling them. Anne hears both parents out, but the little “Very true” she never says to Mary tells us which account she finds easier to believe.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/encroachment+interference+invasion",
+     "gloss": "crossing a boundary (often little by little), meddling, entering by force or intruding on someone’s privacy or space, and eating into something or gaining ground",
+     "parting": "All four words can describe an intrusion. Encroachment means crossing a proper or usual boundary, often gradually, as when someone takes over land or cuts into another person’s rights or freedom. Interference is unwelcome or unwarranted involvement in another’s affairs or actions. Invasion is entry into a country by an attacking force or an intrusive entry into someone’s privacy or space. Inroads, usually plural, emphasize an advance: they may eat into savings or peace, win ground from a rival or simply mark progress in a field. One intrusion on privacy can fit the first three words: encroachment highlights the boundary crossed, interference the unwanted involvement and invasion the intrusive entry.",
+     "test": "Advancing past a rightful line, often bit by bit? *Encroachment*. Meddling in another’s affairs? *Interference*. Entry into a country by an attacking force? *Invasion*. An intrusion on someone’s privacy? *Encroachment*, *interference* or *invasion*. Eating into something, or winning ground? *Inroad*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "encroachment",
+       "met": false
+      },
+      {
+       "word": "interference",
+       "met": true
+      },
+      {
+       "word": "invasion",
+       "met": false
+      },
+      {
+       "word": "inroad",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Advancing past a rightful line, often bit by bit?",
+        "answer": "Encroachment"
+       },
+       {
+        "question": "Meddling in another’s affairs?",
+        "answer": "Interference"
+       },
+       {
+        "question": "Entry into a country by an attacking force?",
+        "answer": "Invasion"
+       },
+       {
+        "question": "An intrusion on someone’s privacy?",
+        "answer": "Encroachment, interference or invasion"
+       },
+       {
+        "question": "Eating into something, or winning ground?",
+        "answer": "Inroad"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "430736c8",
    "next": "f4e28f58",
@@ -457,7 +865,55 @@
     }
    ],
    "explanation": "“Dick” is an abbreviation of Richard, the shorter name he went by when he was alive. His sisters now call him “poor Richard,” as if restoring his full name were a kindness they could still do him. The narrator gives him all three cutting adjectives before allowing him even the short name.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "order-and-disorder/k/truncated+abridged+cursory",
+     "gloss": "cut short, condensed, quick and lacking detail, and to shorten",
+     "parting": "All four words can suggest brevity. Truncated, abridged and the verb abbreviate concern shortening something, while cursory suggests giving it little time or attention. Truncated often suggests that a part was cut off or that an expected continuation was cut short. Abridged usually describes a text or recording condensed from a fuller version. Abbreviate means to shorten more generally, including words, texts or periods of time. Cursory describes a quick examination or account without much detail. An abridged account can also be cursory, though shortening a text need not make it superficial.",
+     "test": "A part cut off, or an expected continuation cut short? Truncated. A text or recording condensed from a fuller version? Abridged. A quick examination or account without much detail? Cursory. The general verb for making something shorter, whether a word, a text or a period of time? Abbreviate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "truncated",
+       "met": false
+      },
+      {
+       "word": "abridged",
+       "met": false
+      },
+      {
+       "word": "cursory",
+       "met": false
+      },
+      {
+       "word": "abbreviate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A part cut off, or an expected continuation cut short?",
+        "answer": "Truncated"
+       },
+       {
+        "question": "A text or recording condensed from a fuller version?",
+        "answer": "Abridged"
+       },
+       {
+        "question": "A quick examination or account without much detail?",
+        "answer": "Cursory"
+       },
+       {
+        "question": "The general verb for making something shorter, whether a word, a text or a period of time?",
+        "answer": "Abbreviate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 12,
    "previous": "6d14830b",
    "next": "bd841cbb",
@@ -494,7 +950,47 @@
     }
    ],
    "explanation": "Anne expects oblivion to come with the passing years. She even works out what fraction of her life has gone by, as though the figure could tell her how much she ought to have forgotten. Her feelings keep a different count. To someone who remembers as she does, eight years come to almost nothing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivion+amnesia+blank",
+     "gloss": "being forgotten or unaware, memory loss, and a gap in recall or understanding",
+     "parting": "Oblivion, amnesia and a blank can all have to do with forgetting, though each points to something different. Oblivion can mean being forgotten by others or being unaware of what is happening. Amnesia is partial or total loss of memory, and people also use it figuratively when a whole society seems to forget. A blank is a gap where knowledge or a memory should be; that gap can be brief or extensive, and calling it a blank leaves the cause open.",
+     "test": "Being forgotten or losing awareness? *Oblivion*. Loss of memory itself? *Amnesia*. A gap in what someone can recall or understand? *Blank*. The same missing memories can be described as amnesia or as a blank.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivion",
+       "met": true
+      },
+      {
+       "word": "amnesia",
+       "met": false
+      },
+      {
+       "word": "blank",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Being forgotten or losing awareness?",
+        "answer": "Oblivion"
+       },
+       {
+        "question": "Loss of memory itself?",
+        "answer": "Amnesia"
+       },
+       {
+        "question": "A gap in what someone can recall or understand?",
+        "answer": "Blank"
+       }
+      ],
+      "rest": "The same missing memories can be described as amnesia or as a blank."
+     }
+    }
+   ],
    "number": 13,
    "previous": "f4e28f58",
    "next": "bfa7cf27",
@@ -531,7 +1027,59 @@
     }
    ],
    "explanation": "In Wentworth’s eyes Anne deserted him. He had counted on her to stand by him, and he still feels her change of mind as a betrayal. What seems worse to him is how she came to change it. Each short sentence at the end makes his judgment harder, until taking someone else’s advice amounts to “weakness and timidity.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "loyalty-and-betrayal/k/betray+desert+abandon",
+     "gloss": "breaking someone’s trust, walking away when duty calls for you to stay, leaving someone without support or giving something up, and in literary use renouncing a person, faith or cause",
+     "parting": "To betray, desert, abandon or forsake is to fail or give up someone or something, by working against it or by walking away. To betray is to act against a person who trusted you, often in secret, and you need not leave at all. To desert is to leave a person or a post when duty or loyalty says stay: soldiers desert, and courage can desert someone when they need it most. To abandon is to leave someone without support, or to give something up: a child, a car, a plan; the weight falls on what is left behind. Forsake is the literary word: it means giving up a person, faith or cause, often one you were bound to, and it often suggests that the bond has broken. Two of these words can describe the same act: troops who go over to a rival both betray and desert their commander.",
+     "test": "Acting against someone who trusted you? *Betray*. Walking away from a duty, as when a soldier leaves the army without permission? *Desert*. Leaving a person who depends on you without support? *Desert* or *abandon*. Giving up a plan completely? *Abandon*. Giving up a person, a faith or a cause, in literary language? *Forsake*. Leaving a dependent friend may be described by all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "betray",
+       "met": false
+      },
+      {
+       "word": "desert",
+       "met": true
+      },
+      {
+       "word": "abandon",
+       "met": false
+      },
+      {
+       "word": "forsake",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting against someone who trusted you?",
+        "answer": "Betray"
+       },
+       {
+        "question": "Walking away from a duty, as when a soldier leaves the army without permission?",
+        "answer": "Desert"
+       },
+       {
+        "question": "Leaving a person who depends on you without support?",
+        "answer": "Desert or abandon"
+       },
+       {
+        "question": "Giving up a plan completely?",
+        "answer": "Abandon"
+       },
+       {
+        "question": "Giving up a person, a faith or a cause, in literary language?",
+        "answer": "Forsake"
+       }
+      ],
+      "rest": "Leaving a dependent friend may be described by all four."
+     }
+    }
+   ],
    "number": 14,
    "previous": "bd841cbb",
    "next": "0f10ca2f",
@@ -568,7 +1116,55 @@
     }
    ],
    "explanation": "Estrangement is the distance that has grown between two people who were once close. Anne catches herself in the word “strangers.” Two strangers might get to know each other and grow close. To Anne it seems that she and Wentworth have lost even that chance.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/estrangement+alienation+disaffection",
+     "gloss": "lost closeness, isolation or loss of friendly feeling, weakened loyalty, and a break in relations",
+     "parting": "Estrangement, alienation, disaffection and rupture can all describe damaged connections. Estrangement stresses a loss of closeness or friendly relations. Alienation often emphasizes feeling cut off or no longer belonging, though it can also mean a loss of friendly relations. Disaffection highlights lost loyalty or goodwill, especially toward authority. Rupture points to a break in relations. These conditions can overlap: a rupture may leave people estranged or alienated, and disaffection may involve both conditions.",
+     "test": "Lost closeness or friendly relations? *Estrangement* or *alienation*. Feeling cut off, no longer belonging? *Alienation*. Weakened loyalty, especially toward authority? *Disaffection*. A break in a relationship? *Rupture*. They often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "estrangement",
+       "met": true
+      },
+      {
+       "word": "alienation",
+       "met": false
+      },
+      {
+       "word": "disaffection",
+       "met": false
+      },
+      {
+       "word": "rupture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lost closeness or friendly relations?",
+        "answer": "Estrangement or alienation"
+       },
+       {
+        "question": "Feeling cut off, no longer belonging?",
+        "answer": "Alienation"
+       },
+       {
+        "question": "Weakened loyalty, especially toward authority?",
+        "answer": "Disaffection"
+       },
+       {
+        "question": "A break in a relationship?",
+        "answer": "Rupture"
+       }
+      ],
+      "rest": "They often overlap."
+     }
+    }
+   ],
    "number": 15,
    "previous": "bfa7cf27",
    "next": "3572bce8",
@@ -605,7 +1201,47 @@
     }
    ],
    "explanation": "Wentworth reaches for a nut to exemplify what he means by firmness. It has come through the autumn storms with its shell intact, which makes a fine example as far as strength goes. The joke comes when he tries to give the nut the other reward he promises Louisa. How happy can a nut be?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/embody+represent",
+     "gloss": "giving an idea form, standing for it or showing it in an example",
+     "parting": "Embody, represent and exemplify can all connect a person or thing with an idea or quality, and their meanings overlap. Embody stresses giving that idea or quality concrete expression. Represent is broader: it can mean to stand for, depict, act on behalf of or be an example of something. Exemplify emphasizes serving as an instance of something or illustrating a general point. A person may embody, represent or exemplify an ideal; the choice changes the emphasis rather than marking how close the person comes to that ideal.",
+     "test": "Concrete expression of an idea foremost? Embody. Standing for, depicting or acting on behalf of something? Represent. Which verb emphasizes using a particular case to illustrate a general point? Exemplify. Represent also overlaps with the other two.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "embody",
+       "met": false
+      },
+      {
+       "word": "represent",
+       "met": false
+      },
+      {
+       "word": "exemplify",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Concrete expression of an idea foremost?",
+        "answer": "Embody"
+       },
+       {
+        "question": "Standing for, depicting or acting on behalf of something?",
+        "answer": "Represent"
+       },
+       {
+        "question": "Which verb emphasizes using a particular case to illustrate a general point?",
+        "answer": "Exemplify"
+       }
+      ],
+      "rest": "Represent also overlaps with the other two."
+     }
+    }
+   ],
    "number": 16,
    "previous": "0f10ca2f",
    "next": "c75b4555",
@@ -642,7 +1278,55 @@
     }
    ],
    "explanation": "Anne feels the kindness in what Wentworth’s hands have done for her. To leave her to struggle on would have been unfeeling, and he has seen her fatigue and acted on it. The two things she thinks he cannot do tell her just how far she can trust the gesture. He still feels for her even while she believes he cannot forgive her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/callous+heartless+pitiless",
+     "gloss": "hardened disregard for others’ pain, a lack of compassion, no mercy and too little sympathy",
+     "parting": "Callous, heartless, pitiless and unfeeling can all criticize a lack of concern for someone, though they differ in emphasis. Callous suggests someone has grown hard to others’ suffering: a callous person may notice another’s pain and still disregard it. Heartless is a plain word that criticizes a lack of pity. It applies both to people and to what they do or say, as in a heartless thing to say. Pitiless means showing no pity or mercy; it can also describe conditions that seem to offer no relief, as in a pitiless sun. Unfeeling points to a lack of the sympathy a moment called for, and can fit one thoughtless laugh as readily as a hard nature.",
+     "test": "Not caring about another’s pain, as if feelings had hardened? Callous. Which words emphasize the lack of pity in turning away someone who begs for mercy? Heartless or pitiless. Describing a sun that seems to offer no relief? Pitiless. Emphasizing the insensitivity of a laugh at another person’s suffering? Callous or unfeeling. A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "callous",
+       "met": false
+      },
+      {
+       "word": "heartless",
+       "met": false
+      },
+      {
+       "word": "pitiless",
+       "met": false
+      },
+      {
+       "word": "unfeeling",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not caring about another’s pain, as if feelings had hardened?",
+        "answer": "Callous"
+       },
+       {
+        "question": "Which words emphasize the lack of pity in turning away someone who begs for mercy?",
+        "answer": "Heartless or pitiless"
+       },
+       {
+        "question": "Describing a sun that seems to offer no relief?",
+        "answer": "Pitiless"
+       },
+       {
+        "question": "Emphasizing the insensitivity of a laugh at another person’s suffering?",
+        "answer": "Callous or unfeeling"
+       }
+      ],
+      "rest": "A refusal to help may be callous, heartless, pitiless or unfeeling; callous and unfeeling emphasize insensitivity, and pitiless emphasizes an absence of pity or mercy."
+     }
+    }
+   ],
    "number": 17,
    "previous": "3572bce8",
    "next": "7ebf38cd",
@@ -679,7 +1363,55 @@
     }
    ],
    "explanation": "Mrs. Croft puts out a hand “judiciously.” She knows just when to help steer and how much help to give. Anne is amused by the way the admiral and his wife drive together and imagines how often the same small adjustment keeps their affairs running smoothly.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "judicious",
+       "met": true
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 18,
    "previous": "c75b4555",
    "next": "e56f0873",
@@ -716,7 +1448,47 @@
     }
    ],
    "explanation": "Anne has been eloquent about patience. She has found words that make a strong case for it. The joke occurs to Anne herself, first because she has taken up preaching to a stranger, then because she can hear how well her sermon applies to the preacher.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/articulate+eloquent+fluent",
+     "gloss": "clear expression, expressive power and ease of flow",
+     "parting": "Articulate, eloquent and fluent can all praise how someone speaks. One speech can be all three at once, though the gifts they name are clarity, power and ease. Being articulate means putting one’s thoughts into clear, well-ordered words. Eloquent is about force and feeling, words that move or persuade; a look or a silence can be eloquent too. Fluent describes an easy flow, speech that comes without stumbling, and it is the usual word for command of a foreign language: fluent in French.",
+     "test": "Clarity foremost? *Articulate*. Words that move or persuade? *Eloquent*. Ease of flow, especially in another language? *Fluent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "articulate",
+       "met": false
+      },
+      {
+       "word": "eloquent",
+       "met": true
+      },
+      {
+       "word": "fluent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Clarity foremost?",
+        "answer": "Articulate"
+       },
+       {
+        "question": "Words that move or persuade?",
+        "answer": "Eloquent"
+       },
+       {
+        "question": "Ease of flow, especially in another language?",
+        "answer": "Fluent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "7ebf38cd",
    "next": "909befea",
@@ -790,7 +1562,55 @@
     }
    ],
    "explanation": "Anne tries to assuage Wentworth’s distress, to ease what he is suffering. Austen gives each person a different need. Anne tries to quiet Mary and to animate Charles, or give him fresh courage. With “assuage,” Austen names the feelings Anne hopes to ease. Wentworth says nothing, but the way he looks to Anne for guidance suggests how much he needs her help.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/mollify+placate+appease",
+     "gloss": "softening anger or hurt, quieting hostility, pacifying someone or satisfying a need, and easing a feeling or appetite",
+     "parting": "Mollify, placate and appease can all describe calming an angry person, while assuage usually describes easing the anger itself. An apology could mollify, placate or appease someone who is angry. With assuage, people usually name the feeling the apology eases. Mollify is about softening: it suits hurt feelings as well as anger, and the relief can be partial or complete. To placate someone is to calm their anger. Words, gestures and concessions can all do that. Appease leans toward giving people what they demand, which is why it can sound like giving in; it can also satisfy a need, as in appease hunger. People usually speak of assuaging a feeling or an appetite rather than a person: assuage grief, fears or thirst.",
+     "test": "Which word pictures someone’s anger or hurt feelings softening? *Mollify*. Making someone less angry or hostile? *Mollify*, *placate* or *appease*. Calming someone, with the emphasis on meeting a demand? *Appease*. Satisfying hunger or thirst? *Appease* or *assuage*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mollify",
+       "met": false
+      },
+      {
+       "word": "placate",
+       "met": false
+      },
+      {
+       "word": "appease",
+       "met": false
+      },
+      {
+       "word": "assuage",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word pictures someone’s anger or hurt feelings softening?",
+        "answer": "Mollify"
+       },
+       {
+        "question": "Making someone less angry or hostile?",
+        "answer": "Mollify, placate or appease"
+       },
+       {
+        "question": "Calming someone, with the emphasis on meeting a demand?",
+        "answer": "Appease"
+       },
+       {
+        "question": "Satisfying hunger or thirst?",
+        "answer": "Appease or assuage"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "909befea",
    "next": "9bb31799",
@@ -827,7 +1647,47 @@
     }
    ],
    "explanation": "A resolute person holds to a decision under pressure. What troubles Anne is that the very quality Wentworth admired in Louisa helped bring about her fall. Anne allows herself only “sometimes,” leaving room for occasions when listening to someone else takes better judgment than standing firm.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/resolute+purposeful+single-minded",
+     "gloss": "standing firm, acting with a clear aim or focusing on one goal",
+     "parting": "A campaign can be resolute, purposeful and single-minded at once, since all three can describe how someone pursues a goal, yet each highlights a different quality. Resolute stresses firmness: being determined and not easily turned aside. Purposeful emphasizes acting with a clear aim, often with determination, as in a purposeful stride or a purposeful life. Single-minded describes focusing on one goal rather than dividing attention among several. Single-minded can praise focus or criticize a narrow concern, and none of the three implies that the aim is good.",
+     "test": "Standing firm and not easily turned aside? *Resolute*. Showing a clear aim, as when someone strides straight toward a destination? *Purposeful*. Focusing on one goal rather than dividing attention? *Single-minded*. More than one can describe the same person or effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resolute",
+       "met": true
+      },
+      {
+       "word": "purposeful",
+       "met": false
+      },
+      {
+       "word": "single-minded",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Standing firm and not easily turned aside?",
+        "answer": "Resolute"
+       },
+       {
+        "question": "Showing a clear aim, as when someone strides straight toward a destination?",
+        "answer": "Purposeful"
+       },
+       {
+        "question": "Focusing on one goal rather than dividing attention?",
+        "answer": "Single-minded"
+       }
+      ],
+      "rest": "More than one can describe the same person or effort."
+     }
+    }
+   ],
    "number": 22,
    "previous": "44fcc121",
    "next": "7cfe72e8",
@@ -864,7 +1724,55 @@
     }
    ],
    "explanation": "The sellers are bawling, shouting their wares loudly enough to be heard over the carts and the clink of pattens, the raised overshoes people wore in wet streets. Lady Russell found the children almost unbearable. All this noise in Bath is quite “innoxious,” or harmless, as far as she is concerned.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/bellow+roar+bawl",
+     "gloss": "a deep, loud cry, a full, deep sound, rough shouting or noisy crying, or a harsh cry",
+     "parting": "All four name a loud cry, and a coach can bellow, roar, bawl or squall the same complaint. Bellow and roar can mean nearly the same, and the sound itself usually sets the words apart. Bellow is deep and loud, like a bull’s, and often carries anger, pain or command, though it can be joyous too. Roar is full and deep, like a lion’s. It can express rage or pain or be a burst of laughter, and a crowd, an engine or the sea can also roar. Bawl is rough, loud shouting or noisy crying, especially by a small child. Squall is a harsh, often shrill cry, like a baby’s or a bird’s.",
+     "test": "A deep, powerful shout? Bellow or roar. A full, deep sound like one made by a lion, a crowd or the sea? Roar. A child crying noisily? Bawl or squall. Which word brings out the harsh, shrill sound of a cry? Squall. Someone calling out a name can bawl it or roar it out.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bellow",
+       "met": false
+      },
+      {
+       "word": "roar",
+       "met": false
+      },
+      {
+       "word": "bawl",
+       "met": true
+      },
+      {
+       "word": "squall",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A deep, powerful shout?",
+        "answer": "Bellow or roar"
+       },
+       {
+        "question": "A full, deep sound like one made by a lion, a crowd or the sea?",
+        "answer": "Roar"
+       },
+       {
+        "question": "A child crying noisily?",
+        "answer": "Bawl or squall"
+       },
+       {
+        "question": "Which word brings out the harsh, shrill sound of a cry?",
+        "answer": "Squall"
+       }
+      ],
+      "rest": "Someone calling out a name can bawl it or roar it out."
+     }
+    }
+   ],
    "number": 23,
    "previous": "9bb31799",
    "next": "a24e6026",
@@ -901,7 +1809,47 @@
     }
    ],
    "explanation": "Exultation is triumphant joy, and Austen sets it against a drawing-room thirty feet across, so the joy looks small by what causes it. Elizabeth, who was mistress of a great house, walks from room to room and boasts of the space, and Anne sighs and smiles together. She has to see how far her sister has come down, and how glad she is to be there.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/elated+exultant+triumphant",
+     "gloss": "very high spirits, intense rejoicing and victory or a sense of victory",
+     "parting": "Elated, exultant and triumphant can all describe the high spirits someone feels after a success, though each puts the focus in a different place. Elated means very happy and excited. Exultant describes intense rejoicing, often with a sense of having won. Elated and exultant can both describe a private feeling or an outward expression. Triumphant emphasizes victory or the sense of having succeeded, and it can also describe an actual victory or success rather than a feeling. A winner may feel elated, exultant and triumphant at the same time: the words highlight happiness, rejoicing or success rather than separate states of mind.",
+     "test": "Very happy and excited at good news? *Elated* or *exultant*. Which word puts intense rejoicing foremost, even before a contest begins? *Exultant*. Is the emphasis on victory or the sense of having succeeded? *Triumphant*. The same person may feel all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elated",
+       "met": false
+      },
+      {
+       "word": "exultant",
+       "met": true
+      },
+      {
+       "word": "triumphant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Very happy and excited at good news?",
+        "answer": "Elated or exultant"
+       },
+       {
+        "question": "Which word puts intense rejoicing foremost, even before a contest begins?",
+        "answer": "Exultant"
+       },
+       {
+        "question": "Is the emphasis on victory or the sense of having succeeded?",
+        "answer": "Triumphant"
+       }
+      ],
+      "rest": "The same person may feel all three."
+     }
+    }
+   ],
    "number": 24,
    "previous": "7cfe72e8",
    "next": "ced7a537",
@@ -938,7 +1886,47 @@
     }
    ],
    "explanation": "Civil means polite, often more correct than warm, and Austen uses it to take the shine off rank. Lady Dalrymple is called “a charming woman” for no better reason than a smile and a civil answer for everybody. The word is exactly right, since civility is owed to all and charm is not.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/polite+courteous+civil",
+     "gloss": "considerate manners, the same manners in a word that often sounds more formal, or basic respect that need not be warm",
+     "parting": "All three words refer to respectful manners, so the same welcome can be polite, courteous or civil. Polite and courteous both describe considerate manners, though courteous often sounds more formal; it does not necessarily mean greater kindness or effort. Civil can emphasize keeping up good manners when warmth or agreement is limited, and it does not by itself mean cold or grudging.",
+     "test": "Respectful good manners? *Polite*, *courteous* or *civil*. A word for respectful manners that often sounds more formal? *Courteous*. Emphasizing maintained courtesy without claiming warmth? *Civil*. Civil behavior can also be warmly meant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "polite",
+       "met": false
+      },
+      {
+       "word": "courteous",
+       "met": false
+      },
+      {
+       "word": "civil",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Respectful good manners?",
+        "answer": "Polite, courteous or civil"
+       },
+       {
+        "question": "A word for respectful manners that often sounds more formal?",
+        "answer": "Courteous"
+       },
+       {
+        "question": "Emphasizing maintained courtesy without claiming warmth?",
+        "answer": "Civil"
+       }
+      ],
+      "rest": "Civil behavior can also be warmly meant."
+     }
+    }
+   ],
    "number": 25,
    "previous": "a24e6026",
    "next": "b134dae6",
@@ -975,7 +1963,55 @@
     }
    ],
    "explanation": "Fortitude is strength of mind in bearing pain or trouble, and Anne decides that Mrs Smith’s cheerfulness is more than that. Fortitude and resignation endure; what she sees is “elasticity of mind,” a gift for turning from evil to good, which is a different thing. The paragraph teaches fortitude by showing where it stops.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/mettle+nerve+pluck+fortitude",
+     "gloss": "spirit under trial, steady bravery, spirited resolve and endurance",
+     "parting": "Mettle, nerve, pluck and fortitude can all describe strength in facing difficulty. Mettle emphasizes the spirit and ability a challenge tests. Nerve stresses courage and steadiness under pressure. Pluck is spirited determination, often warmly admired. Fortitude emphasizes courage in bearing pain or adversity. The same ordeal can call for all four.",
+     "test": "Spirit or ability tested by a challenge? *Mettle*. Steadiness under pressure? *Nerve*. Spirited determination? *Pluck*. Endurance of suffering? *Fortitude*. All four can describe the same courage.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mettle",
+       "met": false
+      },
+      {
+       "word": "nerve",
+       "met": false
+      },
+      {
+       "word": "pluck",
+       "met": false
+      },
+      {
+       "word": "fortitude",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirit or ability tested by a challenge?",
+        "answer": "Mettle"
+       },
+       {
+        "question": "Steadiness under pressure?",
+        "answer": "Nerve"
+       },
+       {
+        "question": "Spirited determination?",
+        "answer": "Pluck"
+       },
+       {
+        "question": "Endurance of suffering?",
+        "answer": "Fortitude"
+       }
+      ],
+      "rest": "All four can describe the same courage."
+     }
+    }
+   ],
    "number": 26,
    "previous": "ced7a537",
    "next": "a13272d4",
@@ -1012,7 +2048,47 @@
     }
    ],
    "explanation": "Things that revolt Sir Walter fill him with disgust. He puts people of lower rank in the same list as foul air, as though paying them a visit were unpleasant to the senses. By saying “other people,” he makes his own taste sound like everybody’s and leaves Anne to account for hers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/abominate+loathe+detest",
+     "gloss": "to dislike intensely and often with disgust, to feel intense dislike or hostility, or to cause revulsion or, in older use, to feel it",
+     "parting": "Loathe, detest and revolt all involve strong aversion: the first two overlap in describing how someone feels, while revolt can describe what causes disgust. Loathe and detest both mean to dislike intensely, and a person can loathe or detest a bully with little difference. Even so, loathe often brings a strong sense of disgust, while detest can emphasize firm hostility or aversion, including dislike on principle. Revolt stresses repulsion: something can revolt a person, or, in an older pattern, a person can revolt at it.",
+     "test": "Feeling intense dislike for someone or something? *Loathe* or *detest*. Which word often gives that dislike a sense of disgust? *Loathe*. Causing someone to feel strong disgust, as a foul smell might? *Revolt*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "loathe",
+       "met": false
+      },
+      {
+       "word": "detest",
+       "met": false
+      },
+      {
+       "word": "revolt",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Feeling intense dislike for someone or something?",
+        "answer": "Loathe or detest"
+       },
+       {
+        "question": "Which word often gives that dislike a sense of disgust?",
+        "answer": "Loathe"
+       },
+       {
+        "question": "Causing someone to feel strong disgust, as a foul smell might?",
+        "answer": "Revolt"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 27,
    "previous": "b134dae6",
    "next": "8d81a405",
@@ -1086,7 +2162,47 @@
     }
    ],
    "explanation": "To venture across is to dare to make the crossing. The painted boat looks so unfit for the water that Croft shrinks the voyage to the width of a horsepond and still declines to go.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "courage/k/venture+dare+presume",
+     "gloss": "trying something risky, showing courage or defiance, or assuming a right you may not have",
+     "parting": "Venture, dare and presume can all describe saying or doing something that someone might object to. Venture and dare can also describe taking a risk. Venture often introduces a remark tentatively or politely; dare brings out the courage or defiance involved. “Venture to ask” and “dare to ask” can describe the same question. “Presume to” treats an action as taking a liberty or assuming a right that may not be justified. It can accuse someone of overstepping, or acknowledge that possibility in your own apology. “How dare you” can express a similar objection.",
+     "test": "Risking an unwelcome or uncertain step? Venture or dare. Courage to act, or defiance in acting? Dare. Possibly overstepping? Presume. Venture and dare may fit the same action; “how dare you” and “do not presume to” can both object to a liberty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "venture",
+       "met": true
+      },
+      {
+       "word": "dare",
+       "met": false
+      },
+      {
+       "word": "presume",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Risking an unwelcome or uncertain step?",
+        "answer": "Venture or dare"
+       },
+       {
+        "question": "Courage to act, or defiance in acting?",
+        "answer": "Dare"
+       },
+       {
+        "question": "Possibly overstepping?",
+        "answer": "Presume"
+       }
+      ],
+      "rest": "Venture and dare may fit the same action; “how dare you” and “do not presume to” can both object to a liberty."
+     }
+    }
+   ],
    "number": 29,
    "previous": "8d81a405",
    "next": "3c35f3ce",
@@ -1123,7 +2239,39 @@
     }
    ],
    "explanation": "Mrs. Clay’s civility “rendered her quite as anxious” to walk as Anne was. Rendered means made, so good manners get the credit for her eagerness to go on foot with Mr. Elliot. Both women insist on giving up the seat, until Mr. Elliot settles this contest in generosity by judging the thickness of their boots.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/r/render+make",
+     "gloss": "a formal verb for causing something to become a certain way, and the everyday verb for it",
+     "parting": "Render and make can both say that something causes a change in a person or thing, though render expresses that meaning more formally. Both can take an object followed by an adjective: the changes made the room more comfortable; the changes rendered the room more comfortable. Either can describe a welcome or unwelcome result, whether sudden or gradual.",
+     "test": "Which verbs fit “The rain could … escape impossible” in formal writing? *Render* or *make*. An everyday verb for causing someone or something to become a certain way? *Make*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "render",
+       "met": true
+      },
+      {
+       "word": "make",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verbs fit “The rain could … escape impossible” in formal writing?",
+        "answer": "Render or make"
+       },
+       {
+        "question": "An everyday verb for causing someone or something to become a certain way?",
+        "answer": "Make"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "9938559c",
    "next": "05c95bbb",
@@ -1197,7 +2345,55 @@
     }
    ],
    "explanation": "Elizabeth calls the book tiresome because it tries her patience. The complaint soon spreads from one book to all the new poems and books on public affairs, and finally to Lady Russell herself. Anne is to spare Elizabeth both the trouble of finishing the book and the trouble of admitting it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/boring+tedious+tiresome",
+     "gloss": "uninteresting, wearyingly dull, wearying or annoying, and unvaried",
+     "parting": "Boring, tedious, tiresome and monotonous can all criticize the same story or task; they differ in what they stress. Boring is the plain word for something uninteresting, and it is said of films and people as much as of tasks. Tedious stresses wearying dullness, often from length, slowness or repetition: a tedious drive, tedious paperwork. Tiresome means wearing or annoying, and it is often said of a person or a habit that tries your patience: a tiresome habit, a tiresome guest. Monotonous stresses a lack of variety: one note, sound or action repeats without change, so even a short task can be monotonous.",
+     "test": "Simply uninteresting? *Boring*. Is the emphasis on how wearying a dull speech is? *Tedious* or *tiresome*. Is the complaint chiefly that someone or something is annoying? *Tiresome*. Without variety? *Monotonous*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "boring",
+       "met": false
+      },
+      {
+       "word": "tedious",
+       "met": false
+      },
+      {
+       "word": "tiresome",
+       "met": true
+      },
+      {
+       "word": "monotonous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply uninteresting?",
+        "answer": "Boring"
+       },
+       {
+        "question": "Is the emphasis on how wearying a dull speech is?",
+        "answer": "Tedious or tiresome"
+       },
+       {
+        "question": "Is the complaint chiefly that someone or something is annoying?",
+        "answer": "Tiresome"
+       },
+       {
+        "question": "Without variety?",
+        "answer": "Monotonous"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 32,
    "previous": "05c95bbb",
    "next": "b6693430",
@@ -1234,7 +2430,47 @@
     }
    ],
    "explanation": "Propriety is behavior that good manners require, and Austen stages it as a contest with vanity whose result is never in doubt. The correct thing, inviting Mrs Musgrove to dinner, gives way at once to the wish to hide how far the Elliots have come down. After the “struggle” Elizabeth is happy again, which shows how little it cost her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/propriety+decorum+etiquette",
+     "gloss": "what is proper: what is right, what fits and the rules of politeness",
+     "parting": "Propriety, decorum and etiquette all deal with fitting conduct, and they overlap. Propriety asks whether something is right or appropriate, in ethics as well as manners: the propriety of accepting a gift. Decorum emphasizes behavior suited to an occasion or setting, often with dignity or restraint: maintaining decorum at a ceremony. Etiquette covers customary forms of polite behavior, such as introductions or table manners. An act can breach both etiquette and decorum; these are different emphases, not separate rulebooks.",
+     "test": "Right or appropriate, in ethics as well as manners? *Propriety*. Dignified conduct that fits the occasion? *Decorum* or *propriety*. The customary code of polite behavior in a profession? *Etiquette*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propriety",
+       "met": true
+      },
+      {
+       "word": "decorum",
+       "met": false
+      },
+      {
+       "word": "etiquette",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Right or appropriate, in ethics as well as manners?",
+        "answer": "Propriety"
+       },
+       {
+        "question": "Dignified conduct that fits the occasion?",
+        "answer": "Decorum or propriety"
+       },
+       {
+        "question": "The customary code of polite behavior in a profession?",
+        "answer": "Etiquette"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "c1c33ef1",
    "next": "e6f5ce18",
@@ -1271,7 +2507,39 @@
     }
    ],
    "explanation": "Anne gives a man as much credit for domestic forbearance, the patience to hold back a complaint at home, as for any great effort he makes. Twice she says “so long as.” She is feeling her way toward the one advantage she claims for women, the painful one of going on loving even after all hope is gone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/r/forbearance+patience",
+     "gloss": "a formal word for self-restraint, and a plainer word for bearing difficulty calmly",
+     "parting": "Forbearance and patience both fit a calm response to a partner’s irritating habit. Forbearance sounds more formal and emphasizes restraint, while patience also applies to waiting and sustained effort. Forbearance is calm restraint and tolerance, especially toward another person’s faults or demands; in law, it can also mean holding back from enforcing a right. Patience is the ability to put up with delay, difficulty or demands without easily becoming irritated, and it also readily describes waiting or sustained careful effort.",
+     "test": "A more formal word for showing restraint when someone bothers or interrupts you? *Forbearance*. Calm waiting or sustained careful effort? *Patience*. Both work for handling repeated interruptions calmly, though forbearance is more formal and emphasizes restraint.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forbearance",
+       "met": true
+      },
+      {
+       "word": "patience",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for showing restraint when someone bothers or interrupts you?",
+        "answer": "Forbearance"
+       },
+       {
+        "question": "Calm waiting or sustained careful effort?",
+        "answer": "Patience"
+       }
+      ],
+      "rest": "Both work for handling repeated interruptions calmly, though forbearance is more formal and emphasizes restraint."
+     }
+    }
+   ],
    "number": 34,
    "previous": "b6693430",
    "next": "b0896213",
@@ -1308,7 +2576,47 @@
     }
    ],
    "explanation": "Wentworth calls himself resentful because he held on to his anger at Anne for breaking their engagement. He can still tell her exactly how long ago she almost broke his heart. He allows that he may have been unjust, but he has no doubt about the bitterness he felt. When he adds “never inconstant,” he insists that even while he was angry with her, he went on loving her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/bitter+resentful+rancorous",
+     "gloss": "hurt or angry, aggrieved by a perceived wrong, or marked by deep ill will",
+     "parting": "Bitter, resentful and rancorous overlap in describing hurt or hostile feelings. Bitter is the broad word for hurt anger: bitter about a disappointment, bitter words. Resentful draws attention to a grievance or a sense of unfair treatment, whether expressed aloud or silently. Rancorous suggests bitter ill will, especially in a dispute or relationship; it often has a sense of deep-rooted hostility. A person can be all three.",
+     "test": "Hurt anger? Bitter. Bitterness over a felt grievance? Resentful. Bitter ill will or hostility? Rancorous. These emphases overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bitter",
+       "met": false
+      },
+      {
+       "word": "resentful",
+       "met": true
+      },
+      {
+       "word": "rancorous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hurt anger?",
+        "answer": "Bitter"
+       },
+       {
+        "question": "Bitterness over a felt grievance?",
+        "answer": "Resentful"
+       },
+       {
+        "question": "Bitter ill will or hostility?",
+        "answer": "Rancorous"
+       }
+      ],
+      "rest": "These emphases overlap."
+     }
+    }
+   ],
    "number": 35,
    "previous": "e6f5ce18",
    "next": "db69efcd",

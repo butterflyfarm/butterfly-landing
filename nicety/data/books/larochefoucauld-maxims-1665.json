@@ -48,7 +48,51 @@
     }
    ],
    "explanation": "Someone *cunning* is clever at getting his way by trickery. Even the cleverest trickster can fool himself about his own motives when he wants to think well of himself. The joke is in putting “more cunning” up against “the most cunning,” which ought to leave no room for anyone to do better.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/sly+cunning+crafty+shifty",
+     "gloss": "having a hidden purpose or a knowing look, clever at getting what you want, skillful with indirect or tricky methods, or evasive in a way that seems untrustworthy",
+     "parting": "Sly, cunning, crafty and shifty can all suggest that someone is hiding something, though a word may emphasize a hidden purpose, clever means or simply an evasive look. Sly emphasizes a purpose kept quietly out of sight, though a sly joke may be merely knowing. Cunning and crafty overlap in describing cleverness used to get an advantage; people can use either word to admire the skill or criticize the deceit. Shifty suggests evasiveness and untrustworthiness in a person’s behavior or manner.",
+     "test": "A quiet, hidden purpose or knowing joke? *Sly*. Clever means of gaining an advantage? *Cunning* or *crafty*. An evasive, untrustworthy-seeming manner? *Shifty*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sly",
+       "met": false
+      },
+      {
+       "word": "cunning",
+       "met": true
+      },
+      {
+       "word": "crafty",
+       "met": false
+      },
+      {
+       "word": "shifty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A quiet, hidden purpose or knowing joke?",
+        "answer": "Sly"
+       },
+       {
+        "question": "Clever means of gaining an advantage?",
+        "answer": "Cunning or crafty"
+       },
+       {
+        "question": "An evasive, untrustworthy-seeming manner?",
+        "answer": "Shifty"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "764a310b",
@@ -85,7 +129,55 @@
     }
    ],
    "explanation": "To *recompense* a benefit is to return a favor. La Rochefoucauld puts the duty of repaying kindness alongside the duty of taking revenge. Both feel like slavery. We can escape one by hating the person who helped us and the other by giving up our hatred of the person who hurt us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "money/k/recompense+compensate+reward",
+     "gloss": "a formal word for making up for harm or paying for work, payment for work or loss, recognition of merit, and covering a possible loss or paying someone back for one",
+     "parting": "Recompense and compensate emphasize what someone receives for work or loss, while reward emphasizes recognition and indemnify can describe either repayment for a loss or a promise of protection. Compensate means to make up for a loss, injury or expense, or to pay someone for work. Recompense covers similar returns more formally, as either a verb or a noun: recompense someone for their trouble; receive recompense. Reward emphasizes recognition of merit, effort or service. The same payment for work can compensate, recompense or reward its recipient. Indemnify means to protect someone against loss or liability, or to pay someone back for a loss they have already suffered, especially under a contract or insurance arrangement.",
+     "test": "Paying someone in recognition of their work? *Recompense*, *compensate* or *reward*. Making up for a loss someone has suffered? *Recompense*, *compensate* or *indemnify*. Emphasizing recognition of effort, service or merit? *Reward*. Promising to cover someone against future loss or liability? *Indemnify*. Recompense sounds more formal than compensate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "recompense",
+       "met": true
+      },
+      {
+       "word": "compensate",
+       "met": false
+      },
+      {
+       "word": "reward",
+       "met": false
+      },
+      {
+       "word": "indemnify",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Paying someone in recognition of their work?",
+        "answer": "Recompense, compensate or reward"
+       },
+       {
+        "question": "Making up for a loss someone has suffered?",
+        "answer": "Recompense, compensate or indemnify"
+       },
+       {
+        "question": "Emphasizing recognition of effort, service or merit?",
+        "answer": "Reward"
+       },
+       {
+        "question": "Promising to cover someone against future loss or liability?",
+        "answer": "Indemnify"
+       }
+      ],
+      "rest": "Recompense sounds more formal than compensate."
+     }
+    }
+   ],
    "number": 2,
    "previous": "1b4dafe7",
    "next": "8d53954a",
@@ -122,7 +214,55 @@
     }
    ],
    "explanation": "A *misfortune* is a piece of bad luck, and to “support” it here is to bear it. For almost the whole sentence we seem to be getting a compliment on our courage. The last two words tell us how easy it is to be brave when someone else has all the trouble.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/calamity+mishap+setback",
+     "gloss": "a disaster, an unfortunate accident, a check on progress and bad luck",
+     "parting": "Calamity, mishap, setback and misfortune can describe overlapping kinds of trouble. Calamity emphasizes serious damage or distress. Mishap names an unfortunate accident, often a minor one but not necessarily. Setback emphasizes a check or reversal in progress, without guaranteeing recovery. Misfortune is the broad term for bad luck or an unhappy event. A single accident may be a mishap, a setback and a misfortune; calling it a calamity gives its consequences greater weight.",
+     "test": "Mainly serious damage or distress? Calamity. An unfortunate accident? Mishap or misfortune. Progress interrupted or reversed? Setback. Bad luck, or an unhappy event in the broad sense? Misfortune. More than one may describe the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calamity",
+       "met": false
+      },
+      {
+       "word": "mishap",
+       "met": false
+      },
+      {
+       "word": "setback",
+       "met": false
+      },
+      {
+       "word": "misfortune",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly serious damage or distress?",
+        "answer": "Calamity"
+       },
+       {
+        "question": "An unfortunate accident?",
+        "answer": "Mishap or misfortune"
+       },
+       {
+        "question": "Progress interrupted or reversed?",
+        "answer": "Setback"
+       },
+       {
+        "question": "Bad luck, or an unhappy event in the broad sense?",
+        "answer": "Misfortune"
+       }
+      ],
+      "rest": "More than one may describe the same event."
+     }
+    }
+   ],
    "number": 3,
    "previous": "764a310b",
    "next": "27413c24",
@@ -159,7 +299,55 @@
     }
    ],
    "explanation": "In law and insurance, to *indemnify* someone is to promise to cover a loss, or to repay it. The maxim borrows the bookkeeper’s word for pride: when pride gives up vanity, it has lost nothing, because it pays itself back at once with the credit for being modest. The sentence is short and flat, like a ledger entry, and the dryness is what makes it funny.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "money/k/recompense+compensate+reward",
+     "gloss": "a formal word for making up for harm or paying for work, payment for work or loss, recognition of merit, and covering a possible loss or paying someone back for one",
+     "parting": "Recompense and compensate emphasize what someone receives for work or loss, while reward emphasizes recognition and indemnify can describe either repayment for a loss or a promise of protection. Compensate means to make up for a loss, injury or expense, or to pay someone for work. Recompense covers similar returns more formally, as either a verb or a noun: recompense someone for their trouble; receive recompense. Reward emphasizes recognition of merit, effort or service. The same payment for work can compensate, recompense or reward its recipient. Indemnify means to protect someone against loss or liability, or to pay someone back for a loss they have already suffered, especially under a contract or insurance arrangement.",
+     "test": "Paying someone in recognition of their work? *Recompense*, *compensate* or *reward*. Making up for a loss someone has suffered? *Recompense*, *compensate* or *indemnify*. Emphasizing recognition of effort, service or merit? *Reward*. Promising to cover someone against future loss or liability? *Indemnify*. Recompense sounds more formal than compensate.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "recompense",
+       "met": false
+      },
+      {
+       "word": "compensate",
+       "met": false
+      },
+      {
+       "word": "reward",
+       "met": false
+      },
+      {
+       "word": "indemnify",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Paying someone in recognition of their work?",
+        "answer": "Recompense, compensate or reward"
+       },
+       {
+        "question": "Making up for a loss someone has suffered?",
+        "answer": "Recompense, compensate or indemnify"
+       },
+       {
+        "question": "Emphasizing recognition of effort, service or merit?",
+        "answer": "Reward"
+       },
+       {
+        "question": "Promising to cover someone against future loss or liability?",
+        "answer": "Indemnify"
+       }
+      ],
+      "rest": "Recompense sounds more formal than compensate."
+     }
+    }
+   ],
    "number": 4,
    "previous": "8d53954a",
    "next": "e81f427e",
@@ -196,7 +384,47 @@
     }
    ],
    "explanation": "*Mortification* is the sharp embarrassment we might feel on discovering our own faults. La Rochefoucauld puts pride alongside the organs nature has so “wisely” given us. What a kindness it would be to have something built into us to keep us from ever seeing what is wrong with us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/mortified+abashed+chastened",
+     "gloss": "intensely embarrassed, flustered or ashamed, and humbled or subdued",
+     "parting": "Mortified, abashed and chastened can all describe how someone feels during or after an uncomfortable experience. Mortified and abashed can both describe embarrassment: mortified emphasizes extreme embarrassment or humiliation, and you can feel it over someone else’s behavior as well as your own. Abashed means embarrassed, disconcerted or ashamed, often with a loss of confidence. Chastened emphasizes being humbled or subdued by experience, a rebuke or a setback. A person can be both mortified and abashed after a mistake, while chastened brings out how the experience humbled them and leaves open whether their behavior will change for good.",
+     "test": "Intensely embarrassed or ashamed? Mortified. Embarrassed enough to lose your composure? Abashed or mortified. Humbled or subdued by experience? Chastened.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mortified",
+       "met": true
+      },
+      {
+       "word": "abashed",
+       "met": false
+      },
+      {
+       "word": "chastened",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intensely embarrassed or ashamed?",
+        "answer": "Mortified"
+       },
+       {
+        "question": "Embarrassed enough to lose your composure?",
+        "answer": "Abashed or mortified"
+       },
+       {
+        "question": "Humbled or subdued by experience?",
+        "answer": "Chastened"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 5,
    "previous": "27413c24",
    "next": "e79b0d7f",
@@ -233,7 +461,47 @@
     }
    ],
    "explanation": "A *disinterested* person acts without thought of personal gain. “Interest” means self-interest, and La Rochefoucauld imagines it as an actor who can play any part. Even when we are trying to get something for ourselves, we can make it look as if we have no thought of ourselves at all.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/c/disinterested+uninterested",
+     "gloss": "impartial or sometimes lacking interest, not curious or engaged, or having a personal stake",
+     "parting": "Disinterested, uninterested and interested draw on two meanings of interest: one concerns a personal stake or advantage, and the other concerns curiosity. Disinterested commonly means impartial or free from concern for personal advantage, so someone can take a keen, disinterested interest in a question. Uninterested means not curious or engaged. Disinterested also has an established use for someone who feels no interest. Some readers object to that use, so uninterested expresses it more clearly. Interested, in interested party or interested motives, points to a party’s personal stake or a motive of personal gain rather than to curiosity.",
+     "test": "Impartial or free from self-serving motives? Disinterested. Showing no curiosity or engagement? Uninterested or disinterested. Having a personal stake or acting for personal advantage? Interested. Disinterested can also describe someone who shows no curiosity or engagement, though uninterested is unambiguous.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disinterested",
+       "met": true
+      },
+      {
+       "word": "uninterested",
+       "met": false
+      },
+      {
+       "word": "interested",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Impartial or free from self-serving motives?",
+        "answer": "Disinterested"
+       },
+       {
+        "question": "Showing no curiosity or engagement?",
+        "answer": "Uninterested or disinterested"
+       },
+       {
+        "question": "Having a personal stake or acting for personal advantage?",
+        "answer": "Interested"
+       }
+      ],
+      "rest": "Disinterested can also describe someone who shows no curiosity or engagement, though uninterested is unambiguous."
+     }
+    }
+   ],
    "number": 6,
    "previous": "e81f427e",
    "next": "c17b08d6",
@@ -270,7 +538,55 @@
     }
    ],
    "explanation": "The *caprice* of our temper is the way our mood changes for no apparent reason. We expect Fortune to be unpredictable. La Rochefoucauld thinks we could sooner guess what luck tomorrow will bring than what mood we will be in.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/whim+caprice+fancy",
+     "gloss": "sudden wishes, unpredictable changes, likings that may pass and marked preferences",
+     "parting": "Whim, caprice, fancy and predilection all describe wishes or likings, running from the sudden to the settled, and a sudden wish can be a whim or a caprice. A whim is a sudden or arbitrary wish, whether or not it is acted on. Caprice can mean such a wish or a pattern of unpredictable changes, often viewed critically by those affected. A fancy is a liking that takes hold, sometimes lightly or temporarily, as in taking a fancy to someone. A predilection is a marked preference or leaning, as in a predilection for long novels. It often seems more settled than a passing fancy.",
+     "test": "A sudden or arbitrary wish? *Whim* or *caprice*. A tendency for wishes, moods or behavior to change without warning? *Caprice*. A liking that takes hold and may soon pass? *Fancy*. A marked preference or leaning? *Predilection*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "whim",
+       "met": false
+      },
+      {
+       "word": "caprice",
+       "met": true
+      },
+      {
+       "word": "fancy",
+       "met": false
+      },
+      {
+       "word": "predilection",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden or arbitrary wish?",
+        "answer": "Whim or caprice"
+       },
+       {
+        "question": "A tendency for wishes, moods or behavior to change without warning?",
+        "answer": "Caprice"
+       },
+       {
+        "question": "A liking that takes hold and may soon pass?",
+        "answer": "Fancy"
+       },
+       {
+        "question": "A marked preference or leaning?",
+        "answer": "Predilection"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "e79b0d7f",
    "next": "9c774747",
@@ -307,7 +623,39 @@
     }
    ],
    "explanation": "*Artful* gives the deceiver credit for skill. The trick in “artful dissimulation” is to hide what we really feel so cleverly that we seem to be opening our hearts. The better we hide it, the more readily others trust us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/artful+artless",
+     "gloss": "skillful or cunning, and natural or unskilled",
+     "parting": "Artful and artless contrast calculation with naturalness, but both also have senses tied to skill. An artful reply may be cleverly devised, whether admired for its skill or criticized as deceptive. An artless reply is natural and uncalculated, though the word can instead mean unskilled. Calling a trick artful does not make it harmless, and artless writing is not always clumsy: an artless style can be praised for seeming unaffected.",
+     "test": "Cleverly devised or skillfully made? Artful. Natural and uncalculated? Artless. Check the context: artless can also criticize a lack of skill.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "artful",
+       "met": true
+      },
+      {
+       "word": "artless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Cleverly devised or skillfully made?",
+        "answer": "Artful"
+       },
+       {
+        "question": "Natural and uncalculated?",
+        "answer": "Artless"
+       }
+      ],
+      "rest": "Check the context: artless can also criticize a lack of skill."
+     }
+    }
+   ],
    "number": 8,
    "previous": "c17b08d6",
    "next": "83476c61",
@@ -344,7 +692,39 @@
     }
    ],
    "explanation": "*Credible* means able to be believed. The maxim is suspicious of the person who says he hates lying: perhaps what he really wants is for his words to be believed, to carry weight, even to seem a little sacred. The honesty may be real, but the reward is reputation, and the list of three wishes (credible, weighty, religious in tone) builds a small portrait of vanity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/c/credible+creditable",
+     "gloss": "believable, or deserving praise",
+     "parting": "Credible and creditable look alike and both go back to a Latin word meaning “to believe,” but they judge different things: credible asks whether something can be believed, while creditable asks whether it deserves praise. Credible means believable, or worth taking seriously: a credible witness, a credible threat. A creditable effort or result is respectable and earns praise for the person responsible, even if it is not outstanding: a creditable second place. A credible account may do its teller no credit at all.",
+     "test": "Able to be believed? Credible. Deserving praise or credit? Creditable. Creditable does not require an outstanding result, but does not rule one out.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "credible",
+       "met": true
+      },
+      {
+       "word": "creditable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Able to be believed?",
+        "answer": "Credible"
+       },
+       {
+        "question": "Deserving praise or credit?",
+        "answer": "Creditable"
+       }
+      ],
+      "rest": "Creditable does not require an outstanding result, but does not rule one out."
+     }
+    }
+   ],
    "number": 9,
    "previous": "9c774747",
    "next": "e1fb410f",
@@ -381,7 +761,47 @@
     }
    ],
    "explanation": "A *counterfeit* is an imitation passed off as genuine. Truth stands alone on one side of the sentence, while any number of imitations crowd the other. La Rochefoucauld weighs the good done by the one against the harm done by the many and finds the harm greater.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/bogus+counterfeit+sham",
+     "gloss": "false or not genuine, made or put on to pass for genuine, and lacking the reality it suggests",
+     "parting": "Bogus, counterfeit and sham can all describe something that is not genuine. Bogus is informal and means false or not genuine; it can dismiss a false claim without suggesting that it copies a real original. Counterfeit emphasizes an imitation made to pass for something genuine, whether money, goods or a display of feeling. Sham describes an imitation or pretense lacking the reality it suggests, and it can also describe openly make-believe features, such as sham battlements. All three words could describe the same false document, with counterfeit particularly bringing out the imitation.",
+     "test": "False or not genuine, in informal language? Bogus. Is the emphasis on how something imitates the genuine article in order to deceive? Counterfeit. Something made to look like the real thing even though it is only for show? Sham. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bogus",
+       "met": false
+      },
+      {
+       "word": "counterfeit",
+       "met": true
+      },
+      {
+       "word": "sham",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "False or not genuine, in informal language?",
+        "answer": "Bogus"
+       },
+       {
+        "question": "Is the emphasis on how something imitates the genuine article in order to deceive?",
+        "answer": "Counterfeit"
+       },
+       {
+        "question": "Something made to look like the real thing even though it is only for show?",
+        "answer": "Sham"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 10,
    "previous": "83476c61",
    "next": "e7fb13e1",
@@ -418,7 +838,43 @@
     }
    ],
    "explanation": "To *lavish* something is to give it in great, even extravagant amounts, and the thing given in this sentence is praise. Every compliment has been poured on Prudence, the careful virtue, yet she cannot guarantee (“assure”) even the smallest event. The joke is that the quality most praised for controlling the future is the one that cannot promise anything about it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/generous+liberal+lavish",
+     "gloss": "willing to give or large in amount, giving freely or given in plenty, and richly abundant",
+     "parting": "Generous, liberal and lavish can all describe giving freely or providing plenty. Generous and liberal overlap in both uses, while lavish especially emphasizes how much is given or how rich it is. Generous is the everyday word and commonly praises willingness to give, whether money, help or time; it can also describe an amount, as in a generous helping. Liberal likewise describes both free giving and large amounts, as in a liberal donor or a liberal allowance, and can be interchangeable with generous in the same description. Lavish emphasizes great abundance, sometimes beyond what seems necessary, and can express admiration or criticism.",
+     "test": "Giving freely or providing plenty? *Generous* or *liberal*. Emphasizing profusion, richness or extravagance? *Lavish*. Abundance need not imply waste.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "generous",
+       "met": false
+      },
+      {
+       "word": "liberal",
+       "met": false
+      },
+      {
+       "word": "lavish",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving freely or providing plenty?",
+        "answer": "Generous or liberal"
+       },
+       {
+        "question": "Emphasizing profusion, richness or extravagance?",
+        "answer": "Lavish"
+       }
+      ],
+      "rest": "Abundance need not imply waste."
+     }
+    }
+   ],
    "number": 11,
    "previous": "e1fb410f",
    "next": "ce15d875",
@@ -455,7 +911,47 @@
     }
    ],
    "explanation": "To *feign* love is to make a show of a feeling you do not have. A disguise has two opposite jobs in this sentence, hiding love and making it appear. The word “long” applies to both tricks. Either may work for a while, but neither can last.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/pretend+feign+affect",
+     "gloss": "acting as if something were true, simulating a feeling or condition, or putting on a feeling or manner",
+     "parting": "Pretend, feign and affect can all describe acting as if you have a feeling. Pretend is the broad everyday verb, covering both deception and make-believe. Feign is more formal and often describes simulating a feeling or condition: feign interest or sleep. Affect can also mean putting on an appearance, especially an outward display of feeling or an adopted manner: affect indifference or an accent. Feign indifference and affect indifference can describe the same performance.",
+     "test": "Acting as if something were true, whether to deceive or in play? Pretend. Which more formal verb takes sleep as its direct object when someone pretends to be asleep? Feign. Adopting a manner or style for effect? Affect. Feign and affect can both fit a displayed feeling.",
+     "overlap": "Feign indifference and affect indifference can describe the same show of not caring. Neither establishes how strong the concealed feeling is.",
+     "words": [
+      {
+       "word": "pretend",
+       "met": false
+      },
+      {
+       "word": "feign",
+       "met": true
+      },
+      {
+       "word": "affect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Acting as if something were true, whether to deceive or in play?",
+        "answer": "Pretend"
+       },
+       {
+        "question": "Which more formal verb takes sleep as its direct object when someone pretends to be asleep?",
+        "answer": "Feign"
+       },
+       {
+        "question": "Adopting a manner or style for effect?",
+        "answer": "Affect"
+       }
+      ],
+      "rest": "Feign and affect can both fit a displayed feeling."
+     }
+    }
+   ],
    "number": 12,
    "previous": "e7fb13e1",
    "next": "fe571b6a",
@@ -529,7 +1025,55 @@
     }
    ],
    "explanation": "A *dupe* is someone who has been fooled. The surprise comes in “of each other.” Everyone in this society gets a turn at being fooled and a turn at doing the fooling. La Rochefoucauld wonders how long we could live together if we saw through one another.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/dupe+patsy+mark+sucker",
+     "gloss": "someone deceived, someone set up for blame or easily used, someone easily fooled or targeted by a cheat, or a gullible person",
+     "parting": "A dupe, a patsy, a mark and a sucker may all be victims, or intended victims, of a trick, though each word takes a different view of them. Dupe is the standard word for someone who has been tricked, often into serving the deceiver’s purposes: the dupes of a cleverer man. Patsy is a casual word with a crime-story ring for someone set up to take the blame or simply easy to use. A mark is someone easy to fool or exploit, especially someone a con artist picks out to cheat: an easy mark. Sucker is a casual, often scornful word for anyone easily fooled, used by the cheat, by onlookers or by the victim afterward.",
+     "test": "Deceived, often into serving someone’s plan? *Dupe*. Set up to take the blame for others? *Patsy*. The one a con artist picks out? *Mark*. Someone easy to fool or take advantage of? *Patsy*, *mark* or *sucker*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dupe",
+       "met": true
+      },
+      {
+       "word": "patsy",
+       "met": false
+      },
+      {
+       "word": "mark",
+       "met": false
+      },
+      {
+       "word": "sucker",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deceived, often into serving someone’s plan?",
+        "answer": "Dupe"
+       },
+       {
+        "question": "Set up to take the blame for others?",
+        "answer": "Patsy"
+       },
+       {
+        "question": "The one a con artist picks out?",
+        "answer": "Mark"
+       },
+       {
+        "question": "Someone easy to fool or take advantage of?",
+        "answer": "Patsy, mark or sucker"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "fe571b6a",
    "next": "e7a46952",
@@ -566,7 +1110,39 @@
     }
    ],
    "explanation": "*Zeal* is the energy and enthusiasm someone brings to a task. The friend gives advice so eagerly that his zeal seems “disinterested,” as if he cared only about helping. In fact, La Rochefoucauld says, the adviser usually has his own advantage or reputation in mind. The person asking already knows what he wants to do. He wants his friend to approve the plan and share the blame if it goes wrong.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/zeal+fervor+ardor",
+     "gloss": "energetic devotion and passionate intensity",
+     "parting": "Zeal and fervor both express intense passion or devotion, and religious zeal and religious fervor are both common. Zeal stresses energetic devotion to a pursuit: reforming zeal, missionary zeal, the zeal of the newly converted. Fervor stresses the heat of the feeling itself, in one heart or a whole crowd, and it can spread: religious fervor, patriotic fervor. One cause can call up both: the fervor of a rally, then the zeal of the volunteers knocking on doors the next morning.",
+     "test": "Energetic devotion to a cause or pursuit? *Zeal*. The heat of passionate feeling? *Fervor*. A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "zeal",
+       "met": true
+      },
+      {
+       "word": "fervor",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Energetic devotion to a cause or pursuit?",
+        "answer": "Zeal"
+       },
+       {
+        "question": "The heat of passionate feeling?",
+        "answer": "Fervor"
+       }
+      ],
+      "rest": "A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor."
+     }
+    }
+   ],
    "number": 15,
    "previous": "7e785905",
    "next": "620fcc38",
@@ -604,7 +1180,55 @@
     }
    ],
    "explanation": "*Deceit* is dishonesty meant to give a false impression. A lifetime spent condemning it can give just such an impression of honesty. Twice the word “great” tells us what would make all those years of preparation worthwhile, first the occasion and then the gain.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/deceit+deception+duplicity",
+     "gloss": "misleading by dishonesty, giving a false impression even without ill intent, a formal word for hiding real aims behind a show of honesty or a plain word for two-faced conduct",
+     "parting": "All four words can describe misleading someone, whether through one act or a continuing practice. Deceit emphasizes dishonesty; deception is also used without moral blame, as in a magician’s deception. Duplicity and double-dealing are close synonyms for conduct that hides real intentions behind a false show of honesty or loyalty. Duplicity sounds more formal. Neither requires dealings with two separate people: the doubleness can be between what someone professes and what they do.",
+     "test": "Dishonestly misleading someone? Deceit or deception. Misleading someone, even through a harmless illusion? Deception. False honesty or loyalty hiding real aims, in formal language? Duplicity. Two-faced conduct hiding real aims, in plainer language? Double-dealing. Deceit and deception can overlap when someone misleads another person dishonestly.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deceit",
+       "met": true
+      },
+      {
+       "word": "deception",
+       "met": false
+      },
+      {
+       "word": "duplicity",
+       "met": false
+      },
+      {
+       "word": "double-dealing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dishonestly misleading someone?",
+        "answer": "Deceit or deception"
+       },
+       {
+        "question": "Misleading someone, even through a harmless illusion?",
+        "answer": "Deception"
+       },
+       {
+        "question": "False honesty or loyalty hiding real aims, in formal language?",
+        "answer": "Duplicity"
+       },
+       {
+        "question": "Two-faced conduct hiding real aims, in plainer language?",
+        "answer": "Double-dealing"
+       }
+      ],
+      "rest": "Deceit and deception can overlap when someone misleads another person dishonestly."
+     }
+    }
+   ],
    "number": 16,
    "previous": "e7a46952",
    "next": "c9acd73d",
@@ -679,7 +1303,39 @@
     }
    ],
    "explanation": "A *reproach* is an expression of blame. To reproach someone is to find fault with them. Blaming someone for being too generous can sound like praise for their kindness. Praising someone for being on time for once can remind them how often they are late. The words “praise” and “reproach” trade places just as the two kinds of remarks do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/reproach+reprove",
+     "gloss": "expressing disappointment or blame, or expressing disapproval, often to correct a fault",
+     "parting": "Reproach and reprove both express disapproval of someone’s conduct. Reproach often emphasizes the hurt, disappointment or blame felt by the speaker, and people can reproach themselves. Reprove is somewhat more formal and often emphasizes correcting a fault. A look can convey either reproach or reproof.",
+     "test": "Emphasizing hurt, disappointment or blame? *Reproach*. Emphasizing disapproval meant to correct a fault? *Reprove*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reproach",
+       "met": true
+      },
+      {
+       "word": "reprove",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing hurt, disappointment or blame?",
+        "answer": "Reproach"
+       },
+       {
+        "question": "Emphasizing disapproval meant to correct a fault?",
+        "answer": "Reprove"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "c9acd73d",
    "next": "0f57de3c",
@@ -716,7 +1372,43 @@
     }
    ],
    "explanation": "*Vanity* is too high an opinion of ourselves, often with a wish for others to admire us. La Rochefoucauld compares flattery to a coin made of cheap metal. “Currency” means both money and general acceptance. We accept the praise as genuine because it tells us what we already like to believe about ourselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/proud+vain+arrogant",
+     "gloss": "satisfaction or high self-regard, and excessive self-admiration",
+     "parting": "Proud and vain can both criticize thinking too highly of oneself; proud can also express satisfaction in something, such as an achievement or the trust someone places in you. Vain criticizes excessive admiration of one’s own looks or abilities, often with a wish for others to admire them too. Calling someone proud of an achievement can show approval of their pleasure in it; calling them vain about it judges their self-admiration excessive. Both may describe the same person. Pride is not always justified, and vanity does not require seeking applause.",
+     "test": "Taking satisfaction in something, such as being trusted? Proud. Thinking too highly of yourself? Proud or vain. Emphasizing excessive admiration of your own looks or abilities? Vain.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "proud",
+       "met": false
+      },
+      {
+       "word": "vain",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Taking satisfaction in something, such as being trusted?",
+        "answer": "Proud"
+       },
+       {
+        "question": "Thinking too highly of yourself?",
+        "answer": "Proud or vain"
+       },
+       {
+        "question": "Emphasizing excessive admiration of your own looks or abilities?",
+        "answer": "Vain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "2776bc6d",
    "next": "27383c19",
@@ -753,7 +1445,43 @@
     }
    ],
    "explanation": "*Repentance* is sincere regret for doing wrong. The same word, “ill,” serves twice. We seem to be looking back in sorrow at the harm we have done, but we are already looking ahead in fear at the harm that might come to us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/penitent+repentant+contrite",
+     "gloss": "sorrow for wrongdoing, remorse that may come with a change of heart and often humble remorse",
+     "parting": "Penitent, repentant and contrite are close synonyms for feeling or showing sorrow over wrongdoing. All three can describe humble regret and a wish to do better; neither quality belongs to one word alone. Penitent has religious associations, especially as a noun for someone seeking forgiveness. Repentant can suggest turning away from the wrong, and contrite often suggests that someone humbly admits fault, though none guarantees reform. A penitent, repentant or contrite expression may show the same sorrow.",
+     "test": "Feeling or showing sorrow for wrongdoing? *Penitent*, *repentant* or *contrite*. Which word can also be a noun for someone seeking forgiveness? *Penitent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "penitent",
+       "met": false
+      },
+      {
+       "word": "repentant",
+       "met": true
+      },
+      {
+       "word": "contrite",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Feeling or showing sorrow for wrongdoing?",
+        "answer": "Penitent, repentant or contrite"
+       },
+       {
+        "question": "Which word can also be a noun for someone seeking forgiveness?",
+        "answer": "Penitent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "0f57de3c",
    "next": "057e96a1",
@@ -790,7 +1518,43 @@
     }
    ],
    "explanation": "*Vanity*, the pleasure we take in admiring ourselves and being admired, makes an unlikely companion for virtue. The two walk side by side. La Rochefoucauld allows that we really may do good and still need a little admiration to keep us going.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/proud+vain+arrogant",
+     "gloss": "satisfaction or high self-regard, and excessive self-admiration",
+     "parting": "Proud and vain can both criticize thinking too highly of oneself; proud can also express satisfaction in something, such as an achievement or the trust someone places in you. Vain criticizes excessive admiration of one’s own looks or abilities, often with a wish for others to admire them too. Calling someone proud of an achievement can show approval of their pleasure in it; calling them vain about it judges their self-admiration excessive. Both may describe the same person. Pride is not always justified, and vanity does not require seeking applause.",
+     "test": "Taking satisfaction in something, such as being trusted? Proud. Thinking too highly of yourself? Proud or vain. Emphasizing excessive admiration of your own looks or abilities? Vain.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "proud",
+       "met": false
+      },
+      {
+       "word": "vain",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Taking satisfaction in something, such as being trusted?",
+        "answer": "Proud"
+       },
+       {
+        "question": "Thinking too highly of yourself?",
+        "answer": "Proud or vain"
+       },
+       {
+        "question": "Emphasizing excessive admiration of your own looks or abilities?",
+        "answer": "Vain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "27383c19",
    "next": "8f6b3a9e",
@@ -827,7 +1591,47 @@
     }
    ],
    "explanation": "*Homage* is a way of showing respect. La Rochefoucauld finds a bow to goodness in the very act of pretending to be good. Why would vice take the trouble to dress up as virtue unless it thought virtue worth imitating?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/pastiche+homage+parody",
+     "gloss": "a work imitating a style or combining borrowed pieces, a tribute, and a comic imitation or poor version",
+     "parting": "Pastiche, homage and parody all look back to an existing work, style or model, though each does something different with it. Pastiche imitates a style or mixes borrowed styles. Homage shows respect for a model; a tribute need not imitate. Parody imitates recognizable features for comic effect, and it can show affection for what it imitates. A work may be all three. Parody also has a broader sense of a poor or absurd version, even without deliberate humor.",
+     "test": "Is the emphasis on the style a work borrows or on the way it combines borrowed styles? *Pastiche*. Paying respect to an admired model? *Homage*. Comic imitation, or a poor or absurd version of something? *Parody*. A work may fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pastiche",
+       "met": false
+      },
+      {
+       "word": "homage",
+       "met": true
+      },
+      {
+       "word": "parody",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on the style a work borrows or on the way it combines borrowed styles?",
+        "answer": "Pastiche"
+       },
+       {
+        "question": "Paying respect to an admired model?",
+        "answer": "Homage"
+       },
+       {
+        "question": "Comic imitation, or a poor or absurd version of something?",
+        "answer": "Parody"
+       }
+      ],
+      "rest": "A work may fit all three."
+     }
+    }
+   ],
    "number": 22,
    "previous": "057e96a1",
    "next": "c3da57d1",
@@ -864,7 +1668,55 @@
     }
    ],
    "explanation": "*Self-love* here is concern for our own advantage. Pride makes it hard to admit that we owe someone a favor. Self-love makes it hard to give anything back. The two refusals sound almost alike, though one comes when we receive the favor and the other when it is our turn to give.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/self-love+vanity+self-esteem",
+     "gloss": "satisfaction in an achievement or a sense of dignity or superiority, excessive self-admiration, a sense of your own worth, and self-regard",
+     "parting": "Pride, vanity, self-esteem and self-love can all concern how you view and value yourself, though they point to different feelings and judgments. Pride can be satisfaction in an achievement, a sense of dignity or too high an opinion of yourself. Vanity emphasizes being overly impressed with your own looks, abilities or importance, often with a wish for others’ admiration. Self-esteem is a sense of your own worth and need not involve showing off. Self-love means regard for yourself. Depending on the context, someone using the word may approve of caring for your own well-being or criticize excessive concern with yourself. The words overlap.",
+     "test": "Satisfaction in an achievement? *Pride*. Excessive admiration of yourself? *Pride*, *vanity* or *self-love*. A sense of your own worth? *Self-esteem*. Care or affection for yourself, whether healthy or excessive? *Self-love*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pride",
+       "met": false
+      },
+      {
+       "word": "vanity",
+       "met": false
+      },
+      {
+       "word": "self-esteem",
+       "met": false
+      },
+      {
+       "word": "self-love",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Satisfaction in an achievement?",
+        "answer": "Pride"
+       },
+       {
+        "question": "Excessive admiration of yourself?",
+        "answer": "Pride, vanity or self-love"
+       },
+       {
+        "question": "A sense of your own worth?",
+        "answer": "Self-esteem"
+       },
+       {
+        "question": "Care or affection for yourself, whether healthy or excessive?",
+        "answer": "Self-love"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "8f6b3a9e",
    "next": "8e02915f",
@@ -901,7 +1753,51 @@
     }
    ],
    "explanation": "Something *infectious* spreads from person to person like an illness. La Rochefoucauld thinks we copy both good and bad behavior, but for different reasons. We do good out of “emulation,” the wish to do as well as someone else. We may already want to do something wrong but feel too ashamed to act. Seeing someone else do it first can take away that shame.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-as-metaphor/k/viral+contagious+infectious",
+     "gloss": "shared fast and widely online, easy for others to catch, readily spreading to others; the spreading itself",
+     "parting": "Viral, contagious and infectious, along with the noun contagion, borrow from disease to describe things passing from person to person; how something spreads usually guides the choice. Viral is the newest, describing something shared quickly and widely, mostly online; said of an illness, viral names its cause, a virus, not how it spreads. Contagious and infectious describe a feeling or influence that people catch from someone else, and laughter or enthusiasm can be called either. Contagious is common for panic as well as laughter, while infectious more often describes a welcome feeling such as good humor. Contagion is the noun for the spreading itself, and keeps more of the medical alarm: the contagion of panic.",
+     "test": "Passed around fast and far, mostly online? *Viral*. A mood that others catch, welcome or not? *Contagious* or *infectious*. The spread of a feeling from person to person? *Contagion*. Infectious is especially common for feelings people are glad to catch.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "viral",
+       "met": false
+      },
+      {
+       "word": "contagious",
+       "met": false
+      },
+      {
+       "word": "infectious",
+       "met": true
+      },
+      {
+       "word": "contagion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Passed around fast and far, mostly online?",
+        "answer": "Viral"
+       },
+       {
+        "question": "A mood that others catch, welcome or not?",
+        "answer": "Contagious or infectious"
+       },
+       {
+        "question": "The spread of a feeling from person to person?",
+        "answer": "Contagion"
+       }
+      ],
+      "rest": "Infectious is especially common for feelings people are glad to catch."
+     }
+    }
+   ],
    "number": 24,
    "previous": "c3da57d1",
    "next": "3d90eebf",
@@ -938,7 +1834,47 @@
     }
    ],
    "explanation": "*Eloquence* is fluent, moving expression, and the maxim defines it by restraint. The words that matter are “should” and “could”: anyone can say all that could be said, but the real skill is knowing what ought to be said and stopping there. The sentence follows its own advice by being short.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/rhetoric+oratory+eloquence",
+     "gloss": "persuasive language, public speaking and expressive power",
+     "parting": "Rhetoric, oratory and eloquence overlap when it comes to effective expression. Rhetoric is persuasive language or the art of it, though the word can also criticize impressive language as empty or insincere. Oratory is public speaking and the skill involved, especially in formal speeches. Eloquence praises how fluently, movingly or persuasively someone communicates. Writing, a gesture or even a silence can show eloquence as well as speech. One address can display all three.",
+     "test": "Persuasive language or its techniques, perhaps criticized as empty? Rhetoric. Public speaking or skill in it? Oratory. The power to move or persuade someone through expression? Eloquence. A speech may display all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rhetoric",
+       "met": false
+      },
+      {
+       "word": "oratory",
+       "met": false
+      },
+      {
+       "word": "eloquence",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Persuasive language or its techniques, perhaps criticized as empty?",
+        "answer": "Rhetoric"
+       },
+       {
+        "question": "Public speaking or skill in it?",
+        "answer": "Oratory"
+       },
+       {
+        "question": "The power to move or persuade someone through expression?",
+        "answer": "Eloquence"
+       }
+      ],
+      "rest": "A speech may display all three."
+     }
+    }
+   ],
    "number": 25,
    "previous": "8e02915f",
    "next": "291928cb",
@@ -975,7 +1911,47 @@
     }
    ],
    "explanation": "To *supplant* someone is to take over his place by pushing him out, and the maxim says that humility is sometimes a weapon in that struggle: a pretended submission used to get ahead. Pride is imagined as a trickster who bows low in order to stand higher, and the last clause makes the cleverest disguise the one that looks least like pride.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/supersede+replace",
+     "gloss": "taking over an earlier role, filling another’s place or ousting another",
+     "parting": "Supersede, replace and supplant all describe taking another’s place. Replace is the broad, everyday word. Supersede often describes a new rule, method or product taking over an earlier one’s role or use; it does not guarantee improvement. Supplant emphasizes displacement and can suggest rivalry, especially between people, but need not imply deliberate or unfair action. A new method can replace, supersede or supplant an older one; supersede and supplant draw more attention to the older method losing its place.",
+     "test": "The everyday word for taking another’s place? Replace. A new method taking over an older one’s role? Supersede, replace or supplant. Emphasizing displacement, sometimes by a rival? Supplant. More than one can describe the same replacement; none guarantees that it is an improvement.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "supersede",
+       "met": false
+      },
+      {
+       "word": "replace",
+       "met": false
+      },
+      {
+       "word": "supplant",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for taking another’s place?",
+        "answer": "Replace"
+       },
+       {
+        "question": "A new method taking over an older one’s role?",
+        "answer": "Supersede, replace or supplant"
+       },
+       {
+        "question": "Emphasizing displacement, sometimes by a rival?",
+        "answer": "Supplant"
+       }
+      ],
+      "rest": "More than one can describe the same replacement; none guarantees that it is an improvement."
+     }
+    }
+   ],
    "number": 26,
    "previous": "3d90eebf",
    "next": "360c297f",
@@ -1012,7 +1988,47 @@
     }
    ],
    "explanation": "*Gravity* in this maxim is the solemn, weighty manner of a person who wants to look important, not the seriousness of a situation. La Rochefoucauld calls it a “carriage of the body,” the way one holds oneself, and says it was invented as a trick to hide that there is nothing behind it. “Want of mind” means lack of intelligence, and the sentence treats a grave face as a kind of disguise.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "science-in-everyday-use/k/gravity+weight+seriousness",
+     "gloss": "importance: solemn, carrying influence or stated plainly",
+     "parting": "Gravity, weight and seriousness can all describe how much something matters, though one sounds formal and solemn, another stresses influence and the third is the ordinary word. Gravity is a formal word for great seriousness or importance, and also for a dignified, earnest manner. Weight emphasizes importance or influence in a judgment: her opinion carries weight. Seriousness is the broader, everyday word: the gravity and seriousness of a charge may mean much the same.",
+     "test": "A formal word for how serious a matter is or how solemn someone’s manner is? *Gravity*. Importance or influence in a judgment? *Weight*. The everyday word for how much something matters or how earnestly someone takes it? *Seriousness*. Gravity and seriousness can describe the same quality.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gravity",
+       "met": true
+      },
+      {
+       "word": "weight",
+       "met": false
+      },
+      {
+       "word": "seriousness",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for how serious a matter is or how solemn someone’s manner is?",
+        "answer": "Gravity"
+       },
+       {
+        "question": "Importance or influence in a judgment?",
+        "answer": "Weight"
+       },
+       {
+        "question": "The everyday word for how much something matters or how earnestly someone takes it?",
+        "answer": "Seriousness"
+       }
+      ],
+      "rest": "Gravity and seriousness can describe the same quality."
+     }
+    }
+   ],
    "number": 27,
    "previous": "291928cb",
    "next": "065d2721",
@@ -1086,7 +2102,47 @@
     }
    ],
    "explanation": "To *recollect* is to bring something back to mind. We can retain every little thing that happens to us, yet fail to recollect telling the story. “How often” makes it worse. The same poor listener has heard it several times.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/remember+recall+recollect",
+     "gloss": "keeping information in mind, bringing it back or not forgetting to do something; bringing something back to mind; and calling something back to mind, more formally",
+     "parting": "Remember, recall and recollect overlap in bringing the past to mind. Remember is the broad everyday word: it can mean keeping information as well as retrieving it, and “remember to” introduces something you must not forget to do. Recall and recollect commonly focus on bringing something back to mind; recollect is more formal. Either can describe a hard search or a memory that comes easily. The difference is not that recall is effortless and recollect takes work.",
+     "test": "Keeping information in mind, or not forgetting to do something? Remember. Bringing an event or detail back to mind? Remember, recall or recollect. Bringing something back to mind in a more formal tone? Recollect. The word alone does not tell us how much effort was needed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remember",
+       "met": false
+      },
+      {
+       "word": "recall",
+       "met": false
+      },
+      {
+       "word": "recollect",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Keeping information in mind, or not forgetting to do something?",
+        "answer": "Remember"
+       },
+       {
+        "question": "Bringing an event or detail back to mind?",
+        "answer": "Remember, recall or recollect"
+       },
+       {
+        "question": "Bringing something back to mind in a more formal tone?",
+        "answer": "Recollect"
+       }
+      ],
+      "rest": "The word alone does not tell us how much effort was needed."
+     }
+    }
+   ],
    "number": 29,
    "previous": "065d2721",
    "next": "7f13750f",
@@ -1123,7 +2179,39 @@
     }
    ],
    "explanation": "*Despicable* means deserving contempt. To be despised is simply to be held in contempt, fairly or unfairly. La Rochefoucauld brings the two words so close together that the very fear of being looked down on makes us deserve it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/despicable+detestable",
+     "gloss": "deserving contempt, and deserving hatred",
+     "parting": "Despicable and detestable both condemn: despicable expresses contempt, while detestable expresses intense dislike or hatred. Despicable is often used for meanness, cowardice or cruelty, but it can describe a person or thing without naming a specific act. Detestable conveys intense dislike or loathing and can apply to people, behavior or unpleasant things. The same person can be both detestable and despicable.",
+     "test": "Deserving contempt, often for meanness or cowardice? *Despicable*. Deserving intense dislike or hatred? *Detestable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "despicable",
+       "met": true
+      },
+      {
+       "word": "detestable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving contempt, often for meanness or cowardice?",
+        "answer": "Despicable"
+       },
+       {
+        "question": "Deserving intense dislike or hatred?",
+        "answer": "Detestable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "538f768e",
    "next": "40edbe7a",
@@ -1161,7 +2249,43 @@
     }
    ],
    "explanation": "*Dishonor* is the loss of honor or respect. La Rochefoucauld uses the word first as a verb, for what ridicule does to us, then as a noun, for the disgrace he compares it with. He says people may lose more respect for us when others make fun of us than when we actually do something shameful.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/shame+disgrace+dishonor",
+     "gloss": "felt humiliation or loss of esteem, loss of respect or standing, and loss of honor",
+     "parting": "Shame, disgrace and dishonor overlap, but put different emphasis on feeling and standing. Shame is the painful feeling of humiliation or moral failure, and it can also name the cause of that feeling or a loss of respect. Disgrace is a loss of respect or reputation, or a discreditable act or situation that could bring about that loss, even something still kept secret. Dishonor emphasizes a loss of honor, as when breaking a promise stains a person’s or family’s good name. People may feel dishonored by another person’s conduct even when they did nothing themselves.",
+     "test": "A painful feeling of humiliation or moral failure? *Shame*. A loss of respect that someone’s conduct brings on a family? *Shame*, *disgrace* or *dishonor*. Disgrace draws attention to damaged standing, while dishonor brings the family’s honor to mind.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shame",
+       "met": false
+      },
+      {
+       "word": "disgrace",
+       "met": false
+      },
+      {
+       "word": "dishonor",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A painful feeling of humiliation or moral failure?",
+        "answer": "Shame"
+       },
+       {
+        "question": "A loss of respect that someone’s conduct brings on a family?",
+        "answer": "Shame, disgrace or dishonor"
+       }
+      ],
+      "rest": "Disgrace draws attention to damaged standing, while dishonor brings the family’s honor to mind."
+     }
+    }
+   ],
    "number": 31,
    "previous": "7f13750f",
    "next": "e1b1600b",
@@ -1198,7 +2322,39 @@
     }
    ],
    "explanation": "Two enemies are *irreconcilable* if there is no making peace between them. La Rochefoucauld speaks of envy and hatred as if each could be persuaded to make peace. Of the two, he thinks envy would hold out longer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/irreconcilable+incompatible",
+     "gloss": "unable to be brought into agreement, or unable to work together",
+     "parting": "Irreconcilable and incompatible both describe things that cannot be made to go together, though each puts the stress in a different place. Irreconcilable emphasizes that things cannot be brought into agreement or squared with each other: accounts, demands or enemies can be irreconcilable. Incompatible emphasizes that things cannot coexist or work together: software, values or ways of life can be incompatible. Some things, such as two sets of values, can be called either.",
+     "test": "Is the main difficulty that the claims or the two sides cannot be brought into agreement? Irreconcilable. Is the main difficulty that the two things cannot coexist or work together? Incompatible. Both can describe conflicting demands or values.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "irreconcilable",
+       "met": true
+      },
+      {
+       "word": "incompatible",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main difficulty that the claims or the two sides cannot be brought into agreement?",
+        "answer": "Irreconcilable"
+       },
+       {
+        "question": "Is the main difficulty that the two things cannot coexist or work together?",
+        "answer": "Incompatible"
+       }
+      ],
+      "rest": "Both can describe conflicting demands or values."
+     }
+    }
+   ],
    "number": 32,
    "previous": "40edbe7a",
    "next": "a54de93b",
@@ -1235,7 +2391,39 @@
     }
    ],
    "explanation": "*Jealousy* is the fear or resentment we feel when we think we have a rival for someone’s affection. Love and jealousy begin life together. The little word “always” comes around a second time with a “not” in front of it. We may still feel jealous long after we have stopped loving someone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": false
+      },
+      {
+       "word": "jealousy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 33,
    "previous": "e1b1600b",
    "next": "80de67d6",
@@ -1272,7 +2460,47 @@
     }
    ],
    "explanation": "*Penetration* is the noun for the ability to see deeply into a subject or a person, the quality praised in a penetrating mind. The maxim warns that it can overshoot. A clever observer’s mistake is not to see too little but to go too far, finding hidden motives and plots where none exist. It is a compliment to the mind and a caution about it in one sentence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "criticism/k/incisive+searching+penetrating",
+     "gloss": "sharp and direct, thorough and probing, or able to see beneath the surface",
+     "parting": "An analysis can be incisive, searching and penetrating at once. Incisive praises sharp, clear directness: it goes to the heart of a matter, whether in a short remark or a long study. Searching emphasizes thorough probing, as in searching questions or a searching inquiry. Penetrating emphasizes insight beneath appearances. Calling the same analysis searching brings out how deeply it examines its subject; penetrating brings out what it sees; incisive brings out how sharply it grasps and expresses the point.",
+     "test": "Sharp and to the point, perhaps in a few words? *Incisive*. Thorough, probing every corner? *Searching*. Seeing through to what is hidden? *Penetrating*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incisive",
+       "met": false
+      },
+      {
+       "word": "searching",
+       "met": false
+      },
+      {
+       "word": "penetrating",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sharp and to the point, perhaps in a few words?",
+        "answer": "Incisive"
+       },
+       {
+        "question": "Thorough, probing every corner?",
+        "answer": "Searching"
+       },
+       {
+        "question": "Seeing through to what is hidden?",
+        "answer": "Penetrating"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "a54de93b",
    "next": "d5f12b3c",
@@ -1309,7 +2537,43 @@
     }
    ],
    "explanation": "To be *astonished* is to be greatly surprised. The first “astonished” leaves us waiting to hear what extraordinary thing has happened. The joke is that by now we should be ready for anything. The one surprise left is that anything can still surprise us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "surprise/k/surprised+astonished+amazed",
+     "gloss": "surprise at the unexpected, great surprise and great surprise often mixed with wonder",
+     "parting": "All three words describe how someone feels when something unexpected happens. Surprised is the broadest of the three; the feeling may be mild or strong, welcome or unwelcome. Astonished and amazed both emphasize great surprise and can often replace each other. Either may express admiration, disbelief or dismay: astonished at someone’s skill and amazed at someone’s skill can convey the same response. Amazed often carries a note of wonder.",
+     "test": "A general reaction to something unexpected? Surprised. Emphasizing great surprise? Astonished or amazed. Context tells us whether the response is admiring, doubtful or distressed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surprised",
+       "met": false
+      },
+      {
+       "word": "astonished",
+       "met": true
+      },
+      {
+       "word": "amazed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A general reaction to something unexpected?",
+        "answer": "Surprised"
+       },
+       {
+        "question": "Emphasizing great surprise?",
+        "answer": "Astonished or amazed"
+       }
+      ],
+      "rest": "Context tells us whether the response is admiring, doubtful or distressed."
+     }
+    }
+   ],
    "number": 35,
    "previous": "80de67d6",
    "next": "ac95f997",
@@ -1346,7 +2610,55 @@
     }
    ],
    "explanation": "*Impunity* is freedom from punishment, or from the bad results of what one has done. The maxim notices that a witty remark can be plainly rude and cost the speaker nothing, because the laughter buys forgiveness. The word “sometimes” keeps the claim modest, a tendency and not a law.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/amnesty+immunity+absolution",
+     "gloss": "a pardon or offer to forgo punishment for specified offenses, protection or exemption, release from guilt, and escape from consequences",
+     "parting": "To choose among these words, ask what someone is free from and whether anyone granted that freedom. An amnesty is an official pardon or a promise of freedom from prosecution or punishment. It applies to a group of people or a class of offenses, may cover political offenses and may set a deadline for coming forward. Immunity is protection from something such as prosecution, a penalty or interference, and it can also exempt someone from a duty. Authorities can grant it, sometimes after the act, or people such as diplomats can hold it by right. Even someone who has done nothing wrong can have immunity. Absolution is release from guilt or blame; in religious use it often means the forgiveness a priest pronounces after confession. Impunity means escaping punishment or, more broadly, the harmful consequences of an action. Immunity is one way to escape punishment. Impunity often suggests disapproval because someone got away with something.",
+     "test": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses? *Amnesty*. Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing? *Immunity*. Release from guilt or blame? *Absolution*. Emphasizing that someone gets away with a harmful act, however they escaped the consequences? *Impunity*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "amnesty",
+       "met": false
+      },
+      {
+       "word": "immunity",
+       "met": false
+      },
+      {
+       "word": "absolution",
+       "met": false
+      },
+      {
+       "word": "impunity",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An official pardon or promise not to prosecute that covers a group of people or a class of offenses?",
+        "answer": "Amnesty"
+       },
+       {
+        "question": "Protection from prosecution or a legal duty, whether granted or held by right, even before any wrongdoing?",
+        "answer": "Immunity"
+       },
+       {
+        "question": "Release from guilt or blame?",
+        "answer": "Absolution"
+       },
+       {
+        "question": "Emphasizing that someone gets away with a harmful act, however they escaped the consequences?",
+        "answer": "Impunity"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "d5f12b3c",
    "next": "b3d6a1c4",
@@ -1383,7 +2695,39 @@
     }
    ],
    "explanation": "*Unaffected* means natural and free of put-on airs. The sentence slips from “being” natural to wanting to “seem” so. Once we want others to see how natural we are, we are already thinking about the impression we make.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/unaffected+sincere",
+     "gloss": "natural and free of pretense, or truly meant",
+     "parting": "Unaffected and sincere can both describe genuine feeling. Unaffected often draws attention to a natural manner free of pretense, while sincere emphasizes that a person means their words or genuinely feels the emotion. A natural manner can suggest sincerity without proving it. With affection or pleasure, either word can mean that the feeling is not put on.",
+     "test": "Natural and free of pose? *Unaffected*. Honestly meant? *Sincere*. For feelings such as affection or pleasure, either word can express genuineness.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unaffected",
+       "met": true
+      },
+      {
+       "word": "sincere",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Natural and free of pose?",
+        "answer": "Unaffected"
+       },
+       {
+        "question": "Honestly meant?",
+        "answer": "Sincere"
+       }
+      ],
+      "rest": "For feelings such as affection or pleasure, either word can express genuineness."
+     }
+    }
+   ],
    "number": 37,
    "previous": "ac95f997",
    "next": "f0b7d240",
@@ -1420,7 +2764,39 @@
     }
    ],
    "explanation": "*Envy* is wanting what someone else has, often with some resentment. “Born with” prepares us for a list of gifts. Then “born without” turns the test around. The surest sign of our own gifts is how little we begrudge other people theirs.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 38,
    "previous": "b3d6a1c4",
    "next": "17197a53",
@@ -1457,7 +2833,47 @@
     }
    ],
    "explanation": "*Propriety* means behaving as people consider proper. La Rochefoucauld counts it among the laws and gives it last place. Then he ranks the laws by how faithfully we obey them, and the rules of good manners come first.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/propriety+decorum+etiquette",
+     "gloss": "what is proper: what is right, what fits and the rules of politeness",
+     "parting": "Propriety, decorum and etiquette all deal with fitting conduct, and they overlap. Propriety asks whether something is right or appropriate, in ethics as well as manners: the propriety of accepting a gift. Decorum emphasizes behavior suited to an occasion or setting, often with dignity or restraint: maintaining decorum at a ceremony. Etiquette covers customary forms of polite behavior, such as introductions or table manners. An act can breach both etiquette and decorum; these are different emphases, not separate rulebooks.",
+     "test": "Right or appropriate, in ethics as well as manners? *Propriety*. Dignified conduct that fits the occasion? *Decorum* or *propriety*. The customary code of polite behavior in a profession? *Etiquette*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propriety",
+       "met": true
+      },
+      {
+       "word": "decorum",
+       "met": false
+      },
+      {
+       "word": "etiquette",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Right or appropriate, in ethics as well as manners?",
+        "answer": "Propriety"
+       },
+       {
+        "question": "Dignified conduct that fits the occasion?",
+        "answer": "Decorum or propriety"
+       },
+       {
+        "question": "The customary code of polite behavior in a profession?",
+        "answer": "Etiquette"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 39,
    "previous": "f0b7d240",
    "next": "24ee4b5f",
@@ -1494,7 +2910,55 @@
     }
    ],
    "explanation": "*Discretion* is the good sense to judge what to say and what to hold back. A fool can think of something clever to say. Knowing whether to say it is another matter.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/license+latitude+leeway",
+     "gloss": "permission or excessive liberty, scope, flexibility, and freedom to decide",
+     "parting": "License, latitude, leeway and discretion all deal with freedom to act or decide. License can mean permission to act, freedom to depart from convention or freedom carried beyond proper limits. Latitude is scope for action or thought. Leeway emphasizes room to adjust, including flexibility over time, money or rules. Discretion is freedom to decide by one’s own judgment. An editor given latitude, leeway or discretion may have the same freedom: the words bring out its scope, flexibility or reliance on judgment. Who grants the freedom is not what sets them apart.",
+     "test": "Permission to act? License. Freedom to change an editor’s plan as you see fit? License, latitude, leeway or discretion. Which word especially suggests a margin for error? Leeway. Freedom to decide by your own judgment? Discretion. All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "license",
+       "met": false
+      },
+      {
+       "word": "latitude",
+       "met": false
+      },
+      {
+       "word": "leeway",
+       "met": false
+      },
+      {
+       "word": "discretion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Permission to act?",
+        "answer": "License"
+       },
+       {
+        "question": "Freedom to change an editor’s plan as you see fit?",
+        "answer": "License, latitude, leeway or discretion"
+       },
+       {
+        "question": "Which word especially suggests a margin for error?",
+        "answer": "Leeway"
+       },
+       {
+        "question": "Freedom to decide by your own judgment?",
+        "answer": "Discretion"
+       }
+      ],
+      "rest": "All four can describe the freedom an editor has to alter a text; license can also mean freedom carried beyond proper limits."
+     }
+    }
+   ],
    "number": 40,
    "previous": "17197a53",
    "next": "5e84ff11",
@@ -1531,7 +2995,55 @@
     }
    ],
    "explanation": "*Judicious* means showing good judgment, and *injudicious* is its opposite. How wisely we arrange the little things we do every day matters more to our peace of mind than the things we call important.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "judicious",
+       "met": true
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 41,
    "previous": "24ee4b5f",
    "next": "f4cb5df0",
@@ -1568,7 +3080,47 @@
     }
    ],
    "explanation": "To *cultivate* something is to develop it by steady effort, as a farmer tends a field. The joke is how much care we give our faults. We put on a few odd ways and practice them with such “assiduity,” or steady attention, that at last they come naturally and we cannot give them up.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/cultivate+foster+nurture",
+     "gloss": "helping something grow: by work, by encouragement, by care",
+     "parting": "To cultivate, foster or nurture something is to help it grow, and the three often apply to the same things: talent can be cultivated, fostered or nurtured. Each tends to picture a different kind of help. Cultivate suggests deliberate, sustained work, often on something of one’s own: a talent, a manner, a reputation, a useful acquaintance. Foster means encouraging something or setting up the conditions for it to grow: foster talent, foster trust; a place or a climate can foster growth just as a person can. Nurture means caring for something while it grows, often something young or tender, with a sense of protection.",
+     "test": "Steady effort to develop a skill, quality or relationship? *Cultivate*. Helping a child develop a love of art? *Cultivate*, *foster* or *nurture*. Care and support during development? *Nurture*. The same talent may be cultivated, fostered or nurtured.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cultivate",
+       "met": true
+      },
+      {
+       "word": "foster",
+       "met": false
+      },
+      {
+       "word": "nurture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Steady effort to develop a skill, quality or relationship?",
+        "answer": "Cultivate"
+       },
+       {
+        "question": "Helping a child develop a love of art?",
+        "answer": "Cultivate, foster or nurture"
+       },
+       {
+        "question": "Care and support during development?",
+        "answer": "Nurture"
+       }
+      ],
+      "rest": "The same talent may be cultivated, fostered or nurtured."
+     }
+    }
+   ],
    "number": 42,
    "previous": "5e84ff11",
    "next": "545415d7",
@@ -1605,7 +3157,51 @@
     }
    ],
    "explanation": "*Apprehension* is the uneasy feeling that something bad may happen. Someone enjoying good fortune may dread the shame that comes of acting superior, or simply fear losing what they have. Either way, La Rochefoucauld takes a virtue that looks calm and finds a worry underneath it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fear/k/dread+foreboding+misgiving+apprehension",
+     "gloss": "deep fear, a sense of trouble ahead, uneasy doubt and fearful expectation",
+     "parting": "Dread, foreboding, misgiving and apprehension all describe feeling fearful or uneasy about what lies ahead, and their meanings overlap. Dread emphasizes great fear of what may come. Foreboding stresses a feeling that trouble is on the way, sometimes without a clear reason. A misgiving is an uneasy doubt, often about a plan or its consequences. Apprehension is an anxious or fearful expectation of something unpleasant. Dread often sounds stronger, but these words do not form a fixed scale.",
+     "test": "Great fear of what may come? *Dread*. A fearful sense of trouble ahead? *Foreboding* or *apprehension*. Uneasy doubt about a plan or prospect? *Misgiving*. Several may describe the same experience.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dread",
+       "met": false
+      },
+      {
+       "word": "foreboding",
+       "met": false
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      },
+      {
+       "word": "apprehension",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Great fear of what may come?",
+        "answer": "Dread"
+       },
+       {
+        "question": "A fearful sense of trouble ahead?",
+        "answer": "Foreboding or apprehension"
+       },
+       {
+        "question": "Uneasy doubt about a plan or prospect?",
+        "answer": "Misgiving"
+       }
+      ],
+      "rest": "Several may describe the same experience."
+     }
+    }
+   ],
    "number": 43,
    "previous": "f4cb5df0",
    "next": "462b795f",
@@ -1679,7 +3275,47 @@
     }
    ],
    "explanation": "*Pomp* is splendid ceremonial display. The grander the funeral, the more honor it seems to pay the dead. La Rochefoucauld asks us to consider who else is on display. The show may tell us more about the mourners’ pride than about their respect for the person they mourn.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ceremonies-and-occasions/k/pomp+ceremony+circumstance",
+     "gloss": "an occasion’s splendor, formal observance or manners, and elaborate spectacle",
+     "parting": "Pomp, ceremony and pageantry can all apply to the same public or formal occasion. Ceremony can name the event itself, while pomp and pageantry emphasize its display. Ceremony means a formal event, its set acts or formal manners, and a ceremony can be plain. Pomp and pageantry both describe impressive display, and the same event can have both: pomp emphasizes stately grandeur, while pageantry emphasizes elaborate spectacle, often involving costume, color or procession.",
+     "test": "Stately grandeur above all? *Pomp*. A formal occasion, its rituals or formal manners? *Ceremony*. Which word puts elaborate spectacle first, as in a colorful procession? *Pageantry*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pomp",
+       "met": true
+      },
+      {
+       "word": "ceremony",
+       "met": false
+      },
+      {
+       "word": "pageantry",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stately grandeur above all?",
+        "answer": "Pomp"
+       },
+       {
+        "question": "A formal occasion, its rituals or formal manners?",
+        "answer": "Ceremony"
+       },
+       {
+        "question": "Which word puts elaborate spectacle first, as in a colorful procession?",
+        "answer": "Pageantry"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 45,
    "previous": "462b795f",
    "next": "d8d34b19",
@@ -1716,7 +3352,43 @@
     }
    ],
    "explanation": "*Devout* means deeply committed to one’s faith. The sentence counts how many people wish to be devout, leaving open how many actually are. Many want to be deeply religious, yet no one wants to be humble, even though humility is one of the virtues their faith asks of them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/pious+devout+sanctimonious",
+     "gloss": "religiously devoted or making a show of goodness, and deeply religious or wholeheartedly committed",
+     "parting": "Pious and devout can both describe deep religious commitment, whether felt inwardly or shown in worship and conduct. A pious believer and a devout believer may be equally sincere. Pious also has a critical use for a show of virtue or religious goodness; devout does not ordinarily carry that suggestion. A pious hope has little prospect of fulfillment, while devout can extend to wholehearted commitment outside religion.",
+     "test": "Deep religious commitment? Pious or devout. A show of goodness, or a hope with little prospect of fulfillment? Pious. Wholehearted commitment to a cause outside religion? Devout.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pious",
+       "met": false
+      },
+      {
+       "word": "devout",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep religious commitment?",
+        "answer": "Pious or devout"
+       },
+       {
+        "question": "A show of goodness, or a hope with little prospect of fulfillment?",
+        "answer": "Pious"
+       },
+       {
+        "question": "Wholehearted commitment to a cause outside religion?",
+        "answer": "Devout"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 46,
    "previous": "ef3a831f",
    "next": "b485fdd3",
@@ -1753,7 +3425,39 @@
     }
    ],
    "explanation": "An *opinionated* person states his views so firmly that he leaves little room for disagreement. The man’s confidence is one thing, the weakness of his case another. Good manners, called “Civility” and given a mind of its own, can see the weakness and still spare him the embarrassment of admitting defeat.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/opinionated+dogmatic",
+     "gloss": "firmly attached to opinions, or presenting them as unquestionable",
+     "parting": "Opinionated and dogmatic can both describe someone strongly attached to their views and resistant to disagreement. Opinionated emphasizes firm, often excessive confidence in one’s opinions, which may be forcefully expressed. Dogmatic emphasizes laying down opinions as settled beyond question. The same speaker can be both; dogmatic need not refer to a formal doctrine or system. Opinionated can also praise a writer’s lively, distinctive judgments.",
+     "test": "Firmly attached to one’s views, often expressing them forcefully? Opinionated. Treating opinions as beyond question? Dogmatic. The same speaker can be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "opinionated",
+       "met": true
+      },
+      {
+       "word": "dogmatic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Firmly attached to one’s views, often expressing them forcefully?",
+        "answer": "Opinionated"
+       },
+       {
+        "question": "Treating opinions as beyond question?",
+        "answer": "Dogmatic"
+       }
+      ],
+      "rest": "The same speaker can be both."
+     }
+    }
+   ],
    "number": 47,
    "previous": "d8d34b19",
    "next": "0381eb5d",
@@ -1790,7 +3494,47 @@
     }
    ],
    "explanation": "An *eloquent* silence says something clearly and forcefully without a word. It can even convey opposite judgments. A great deal depends on the “air,” or manner, of the person who keeps quiet. Having warned us how often people break their own rules, La Rochefoucauld risks giving us one more, and most of it consists of saying less.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/articulate+eloquent+fluent",
+     "gloss": "clear expression, expressive power and ease of flow",
+     "parting": "Articulate, eloquent and fluent can all praise how someone speaks. One speech can be all three at once, though the gifts they name are clarity, power and ease. Being articulate means putting one’s thoughts into clear, well-ordered words. Eloquent is about force and feeling, words that move or persuade; a look or a silence can be eloquent too. Fluent describes an easy flow, speech that comes without stumbling, and it is the usual word for command of a foreign language: fluent in French.",
+     "test": "Clarity foremost? *Articulate*. Words that move or persuade? *Eloquent*. Ease of flow, especially in another language? *Fluent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "articulate",
+       "met": false
+      },
+      {
+       "word": "eloquent",
+       "met": true
+      },
+      {
+       "word": "fluent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Clarity foremost?",
+        "answer": "Articulate"
+       },
+       {
+        "question": "Words that move or persuade?",
+        "answer": "Eloquent"
+       },
+       {
+        "question": "Ease of flow, especially in another language?",
+        "answer": "Fluent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 48,
    "previous": "b485fdd3",
    "next": "be9087de",
@@ -1827,7 +3571,47 @@
     }
    ],
    "explanation": "The children become *imitative* when they begin to copy other people’s ways. At first the trouble seems to be that they cannot quite copy what they see. By the last sentence the trouble goes deeper. They put their effort into making others think they have the qualities they admire instead of developing those qualities themselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/derivative+imitative+copycat",
+     "gloss": "borrowing heavily, following a model and copying someone else’s idea or behavior",
+     "parting": "Derivative, imitative and copycat all describe following something that came before. Derivative usually criticizes something for lacking fresh invention. Imitative means following a model and can be neutral or critical, depending on whether that is expected or welcomed. Copycat is informal and often dismissive, drawing attention to copying another’s idea, style or action. The same work can be all three.",
+     "test": "Following another writer’s style so closely that the work seems unoriginal? *Derivative* or *imitative*. Describing a person or work as following a model, whether or not you disapprove? *Imitative*. An informal way to describe someone copying another person’s work or behavior? *Copycat*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "derivative",
+       "met": false
+      },
+      {
+       "word": "imitative",
+       "met": true
+      },
+      {
+       "word": "copycat",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Following another writer’s style so closely that the work seems unoriginal?",
+        "answer": "Derivative or imitative"
+       },
+       {
+        "question": "Describing a person or work as following a model, whether or not you disapprove?",
+        "answer": "Imitative"
+       },
+       {
+        "question": "An informal way to describe someone copying another person’s work or behavior?",
+        "answer": "Copycat"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 49,
    "previous": "0381eb5d",
    "next": "ee9898aa",

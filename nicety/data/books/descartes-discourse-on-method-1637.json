@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "To be *abundantly* provided with good sense is to have plenty of it. Descartes offers an amusing test of the supply. Even the people hardest to please seldom ask for more. Of course, each of us is judging our share with the very good sense we are asked to measure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/copious+abundant+ample",
+     "gloss": "a formal word for plentiful, present in large amounts or enough for a purpose (often with some to spare)",
+     "parting": "Copious, abundant and ample can all describe a plentiful supply. Copious and abundant emphasize how much there is. Copious is more formal than abundant. It often describes things people produce or supply, such as notes, tears and food, but it can also describe things that are simply present. Abundant likewise describes large quantities, whether produced or simply present. Ample emphasizes having enough for a purpose, often with some to spare, though it also means large or spacious. The same evidence can be described as copious, abundant or ample: the first two stress plenty, while ample measures the amount against what is needed.",
+     "test": "A formal word for plentiful, often of things produced? Copious. Evidence described simply as present in large amounts? Copious or abundant. Enough for the purpose, often with some to spare? Ample. The same evidence can merit all three descriptions, though ample emphasizes sufficiency rather than mere plenty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "copious",
+       "met": false
+      },
+      {
+       "word": "abundant",
+       "met": true
+      },
+      {
+       "word": "ample",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for plentiful, often of things produced?",
+        "answer": "Copious"
+       },
+       {
+        "question": "Evidence described simply as present in large amounts?",
+        "answer": "Copious or abundant"
+       },
+       {
+        "question": "Enough for the purpose, often with some to spare?",
+        "answer": "Ample"
+       }
+      ],
+      "rest": "The same evidence can merit all three descriptions, though ample emphasizes sufficiency rather than mere plenty."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "e11df73e",
@@ -94,7 +134,86 @@
     }
    ],
    "explanation": "A *requisite* is something needed for a purpose. The “prime requisite” for making progress is knowing how to use the mind you have. Descartes calls errors in thinking *aberrations*, departures from the path of sound reasoning. Even the quickest thinker can go badly wrong, just as a runner who leaves the road can fall behind a slow walker who stays on it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "importance/r/requisite+necessary",
+     "gloss": "required for a purpose (formal), or needed (the everyday word)",
+     "parting": "Requisite means needed, as necessary does; requisite is the formal word, and necessary the plain one. Requisite usually ties the need to a purpose or a standard: the requisite permits, requisite to success. Necessary is the general word for whatever is needed, and also for what cannot be avoided: a necessary evil.",
+     "test": "Needed for a set purpose, in formal language? *Requisite*. Needed or unavoidable, said plainly? *Necessary*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "requisite",
+       "met": true
+      },
+      {
+       "word": "necessary",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Needed for a set purpose, in formal language?",
+        "answer": "Requisite"
+       },
+       {
+        "question": "Needed or unavoidable, said plainly?",
+        "answer": "Necessary"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "will-and-stubbornness/k/backsliding+relapse+lapse",
+     "gloss": "falling back into bad habits after making progress, getting worse again after improving, slipping up in conduct or judgment, or acting out of character",
+     "parting": "Backsliding, relapse, lapse and aberration all describe some kind of departure: someone may fall below a standard, lose ground after improving or act outside their usual pattern. Backsliding and relapse both describe a return to an earlier, less satisfactory state after improvement. Backsliding commonly involves returning to a bad habit or slipping away from a commitment or standard and often carries moral disapproval. Relapse also describes illness returning after improvement. A lapse is a failure in conduct, attention or judgment; it may be an isolated slip or part of a return to an old habit. An aberration is a departure from what is usual or expected. Calling an act an aberration says it is unusual for that person. It can still have happened before.",
+     "test": "Returning to a bad habit you had given up? Backsliding or relapse. An illness returning after improvement? Relapse. A failure in conduct, attention or judgment? Lapse. A departure from what is usual, or an act presented as uncharacteristic? Aberration. Backsliding often suggests disapproval.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "backsliding",
+       "met": false
+      },
+      {
+       "word": "relapse",
+       "met": false
+      },
+      {
+       "word": "lapse",
+       "met": false
+      },
+      {
+       "word": "aberration",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Returning to a bad habit you had given up?",
+        "answer": "Backsliding or relapse"
+       },
+       {
+        "question": "An illness returning after improvement?",
+        "answer": "Relapse"
+       },
+       {
+        "question": "A failure in conduct, attention or judgment?",
+        "answer": "Lapse"
+       },
+       {
+        "question": "A departure from what is usual, or an act presented as uncharacteristic?",
+        "answer": "Aberration"
+       }
+      ],
+      "rest": "Backsliding often suggests disapproval."
+     }
+    }
+   ],
    "number": 2,
    "previous": "ee96fcd9",
    "next": "54fbc390",
@@ -131,7 +250,39 @@
     }
    ],
    "explanation": "The *delusion* Descartes fears is a false belief about how much he has achieved in his search for truth. Both mistakes go the same way. He takes copper for gold and glass for diamonds. Even a friend’s judgment gives him little protection if it flatters him too.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/c/delusion+illusion",
+     "gloss": "a false belief, or a deceptive appearance or mistaken belief",
+     "parting": "Delusion and illusion can both mean a false belief or impression. Delusion often emphasizes a conviction someone holds; illusion often emphasizes how something misleadingly appears. The phrases under a delusion and under an illusion can both introduce a mistaken belief. Illusion is the usual word for a visual trick, though older writing also uses delusion that way. Delusion has a specific psychiatric use, but its ordinary use does not by itself diagnose an illness.",
+     "test": "A false belief? Delusion or illusion. A misleading appearance? Illusion. Both words can describe a false belief. Delusion often stresses the conviction, and illusion is the usual word for a visual trick. Context matters because belief and appearance can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "delusion",
+       "met": true
+      },
+      {
+       "word": "illusion",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A false belief?",
+        "answer": "Delusion or illusion"
+       },
+       {
+        "question": "A misleading appearance?",
+        "answer": "Illusion"
+       }
+      ],
+      "rest": "Both words can describe a false belief. Delusion often stresses the conviction, and illusion is the usual word for a visual trick. Context matters because belief and appearance can overlap."
+     }
+    }
+   ],
    "number": 3,
    "previous": "e11df73e",
    "next": "6c721b68",
@@ -168,7 +319,47 @@
     }
    ],
    "explanation": "To *laud* is to praise highly. The higher these writers raise virtue above everything else, the more we need a way to tell what deserves the name. That missing test is the sand and mud under the palace. Without it, Descartes says, the writers can even pass off parricide, the killing of a parent, as virtue.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "praise/k/eulogize+extol+laud",
+     "gloss": "high praise often given as a spoken or written tribute, enthusiastic praise of merits, or a formal way to praise highly",
+     "parting": "Eulogize, extol and laud all mean to praise highly. Eulogize often suggests a spoken or written tribute, especially after a death, but is not limited to funerals or a whole life. Extol brings out enthusiastic praise, often of virtues or benefits. Laud is a formal word common in public praise: a much-lauded achievement. A writer or reform can be eulogized, extolled or lauded; the choice changes the tone and emphasis rather than limiting each word to its own subject or occasion.",
+     "test": "Which verb brings to mind a spoken or written tribute? *Eulogize*. Is the emphasis on how enthusiastically someone praises the merits of something? *Extol*. Looking for a formal verb often used in reports of public praise? *Laud*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "eulogize",
+       "met": false
+      },
+      {
+       "word": "extol",
+       "met": false
+      },
+      {
+       "word": "laud",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verb brings to mind a spoken or written tribute?",
+        "answer": "Eulogize"
+       },
+       {
+        "question": "Is the emphasis on how enthusiastically someone praises the merits of something?",
+        "answer": "Extol"
+       },
+       {
+        "question": "Looking for a formal verb often used in reports of public praise?",
+        "answer": "Laud"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 4,
    "previous": "54fbc390",
    "next": "276b5ba9",
@@ -205,7 +396,51 @@
     }
    ],
    "explanation": "A person’s *disposition* is their usual way of thinking and feeling. In “holding intercourse” with people, or spending time in their company, Descartes meets men who differ in temperament as well as in social rank. The long list of ways to read the “great book of the world” ends with the part he values most. He goes back over his own experience to see what he can learn about himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/propensity+proclivity+penchant",
+     "gloss": "a tendency to act, a habitual leaning, a strong liking, and temperament or inclination",
+     "parting": "Propensity, proclivity, penchant and disposition all name tendencies or leanings, and a person might have a propensity, a proclivity or a penchant for hard work, as well as a disposition to work hard. Each word has its own emphasis, however. A propensity is a tendency to act in a particular way, as in a propensity to save or to deceive. A proclivity is a leaning toward an activity or behavior; it often appears with disapproved habits, but the word can be neutral. A penchant is a liking or taste. People usually say “a penchant for” something and often use the phrase lightly, as in a penchant for hats. Disposition can describe someone’s usual temperament, as in a sunny disposition, or a readiness to act, as in a disposition to argue.",
+     "test": "Which words can describe an inclination to wander? Propensity, proclivity, penchant or disposition. An often lighthearted way to describe a liking or taste for something? Penchant. Someone’s usual temperament? Disposition. Proclivity often appears with habits the speaker frowns on.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propensity",
+       "met": false
+      },
+      {
+       "word": "proclivity",
+       "met": false
+      },
+      {
+       "word": "penchant",
+       "met": false
+      },
+      {
+       "word": "disposition",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can describe an inclination to wander?",
+        "answer": "Propensity, proclivity, penchant or disposition"
+       },
+       {
+        "question": "An often lighthearted way to describe a liking or taste for something?",
+        "answer": "Penchant"
+       },
+       {
+        "question": "Someone’s usual temperament?",
+        "answer": "Disposition"
+       }
+      ],
+      "rest": "Proclivity often appears with habits the speaker frowns on."
+     }
+    }
+   ],
    "number": 5,
    "previous": "6c721b68",
    "next": "e76b1da6",
@@ -251,7 +486,94 @@
     }
    ],
    "explanation": "To *entertain* a belief is to hold it in mind. For a moment “I learned to entertain too decided a belief” sounds like a curious boast. Then comes “nothing.” Descartes learned to be less sure of anything he believed on the strength of custom alone. What seems *extravagant*, or beyond all reason, to people at home may have the approval of a whole nation elsewhere.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/entertain+consider+weigh",
+     "gloss": "giving an idea room or holding a hope, thinking something over, and assessing the importance of something",
+     "parting": "Entertain, consider and weigh can all describe thinking about an idea, proposal or possibility. They emphasize different aspects of thinking, not steps you have to go through in order. To entertain an idea is to give it room in the mind; entertain can also mean holding a hope, belief or suspicion. To consider something is to think about it, often carefully before deciding. Weigh emphasizes judging how much something matters or comparing the case for it with the case for other choices. These uses overlap: considering an offer can involve weighing every detail, while entertaining an offer does not itself mean accepting it.",
+     "test": "Hold a hope or suspicion? *Entertain*. Give a proposal some consideration without committing to it? *Entertain* or *consider*. Assess how important something is or balance it against other claims? *Weigh*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "entertain",
+       "met": true
+      },
+      {
+       "word": "consider",
+       "met": false
+      },
+      {
+       "word": "weigh",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hold a hope or suspicion?",
+        "answer": "Entertain"
+       },
+       {
+        "question": "Give a proposal some consideration without committing to it?",
+        "answer": "Entertain or consider"
+       },
+       {
+        "question": "Assess how important something is or balance it against other claims?",
+        "answer": "Weigh"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "generosity-and-meanness/k/extravagant+profligate+prodigal",
+     "gloss": "going beyond sensible limits, a more literary word for squandering resources or giving lavishly, a wasteful spender or the habits of one, and reckless waste or unrestrained living",
+     "parting": "Extravagant, prodigal, spendthrift and profligate all describe spending or giving without ordinary restraint, from exceeding a budget to reckless excess. Extravagant describes going beyond sensible or affordable limits. Prodigal is more literary and can mean either recklessly wasteful or lavishly generous; the returning prodigal recalls someone coming home after going astray. Spendthrift names a wasteful spender or describes their habits; despite its ending, it does not mean thrifty. Profligate strongly condemns reckless waste and can also describe morally unrestrained living. Spending one’s savings on luxuries could be called extravagant, prodigal or profligate, and spendthrift could describe the person or their habits. These words are not fixed degrees of severity.",
+     "test": "A price or claim that goes beyond sensible limits? Extravagant. A literary word for wastefulness or lavish generosity? Prodigal. A noun for someone who squanders money? Prodigal or spendthrift. Morally unrestrained living? Profligate. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "extravagant",
+       "met": true
+      },
+      {
+       "word": "prodigal",
+       "met": false
+      },
+      {
+       "word": "spendthrift",
+       "met": false
+      },
+      {
+       "word": "profligate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A price or claim that goes beyond sensible limits?",
+        "answer": "Extravagant"
+       },
+       {
+        "question": "A literary word for wastefulness or lavish generosity?",
+        "answer": "Prodigal"
+       },
+       {
+        "question": "A noun for someone who squanders money?",
+        "answer": "Prodigal or spendthrift"
+       },
+       {
+        "question": "Morally unrestrained living?",
+        "answer": "Profligate"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 6,
    "previous": "276b5ba9",
    "next": "f58b0cf9",
@@ -288,7 +610,55 @@
     }
    ],
    "explanation": "*Seclusion* is time spent apart from other people. Winter stops Descartes on the way to the army, and no one nearby interests him. What sounds like a run of bad luck leaves him with a whole day for his own thoughts. The little word “fortunately” tells us how welcome the quiet is.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/seclusion+isolation+privacy",
+     "gloss": "shut away, cut off, free from scrutiny or disturbance, and shielded",
+     "parting": "Seclusion, isolation, privacy and insulation can all describe limits on contact, attention or outside influence, though they differ in what they put first: being shut away, being cut off, being left undisturbed or being shielded. Seclusion is being shut away from company and outside life, often in a quiet, out-of-the-way place and often by choice. Isolation means being separated or cut off from others. Compared with seclusion, it more often suggests involuntary separation or loneliness, though a cabin in the woods can offer either seclusion or isolation. Privacy is freedom from being watched or disturbed, which a person can keep in the middle of a city and lose in a crowd. Insulation emphasizes protection from outside contact or influence, without implying loneliness. Wealth or power can provide that protection.",
+     "test": "Living apart from company in a remote cabin? *Seclusion* or *isolation*. In company but cut off from other people’s support? *Isolation*. Free from being watched or disturbed? *Privacy*. Shielded from outside contact or influence? *Insulation*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "seclusion",
+       "met": true
+      },
+      {
+       "word": "isolation",
+       "met": false
+      },
+      {
+       "word": "privacy",
+       "met": false
+      },
+      {
+       "word": "insulation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Living apart from company in a remote cabin?",
+        "answer": "Seclusion or isolation"
+       },
+       {
+        "question": "In company but cut off from other people’s support?",
+        "answer": "Isolation"
+       },
+       {
+        "question": "Free from being watched or disturbed?",
+        "answer": "Privacy"
+       },
+       {
+        "question": "Shielded from outside contact or influence?",
+        "answer": "Insulation"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "e76b1da6",
    "next": "e1f50ce3",
@@ -325,7 +695,47 @@
     }
    ],
    "explanation": "*Juxtaposition* is the placing of things side by side. Descartes lets us see a large building beside a small one. Either might be finer than its counterpart in the planned town. Only when we step back and see the two together do we begin to suspect that nobody planned the street.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/k/juxtaposition+antithesis+contrast",
+     "gloss": "placing things side by side, a pointed opposition or a direct opposite, and a striking difference or the act of bringing it out",
+     "parting": "Juxtaposition, antithesis and contrast all involve putting things together or comparing them: juxtaposition concerns their placement, antithesis the opposition of ideas and contrast the difference that stands out. Juxtaposition means placing things side by side, whether in a sentence, a picture or a room, so that each is seen against the other; that arrangement can reveal a likeness or a difference. Antithesis sets opposed ideas sharply against each other, often in matching phrases: easy to promise, hard to keep. Outside rhetoric it also means a direct opposite. Contrast is a difference that stands out when things are compared, or the act of bringing it out. A single expression can use juxtaposition and antithesis to create contrast.",
+     "test": "Placing things side by side? *Juxtaposition*. Setting opposed ideas sharply against each other, often in matching phrases? *Antithesis*. Which word names the difference that stands out when two things are compared? *Contrast*. “Easy to promise, hard to keep” illustrates all three. Antithesis can also mean a direct opposite.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "juxtaposition",
+       "met": true
+      },
+      {
+       "word": "antithesis",
+       "met": false
+      },
+      {
+       "word": "contrast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Placing things side by side?",
+        "answer": "Juxtaposition"
+       },
+       {
+        "question": "Setting opposed ideas sharply against each other, often in matching phrases?",
+        "answer": "Antithesis"
+       },
+       {
+        "question": "Which word names the difference that stands out when two things are compared?",
+        "answer": "Contrast"
+       }
+      ],
+      "rest": "“Easy to promise, hard to keep” illustrates all three. Antithesis can also mean a direct opposite."
+     }
+    }
+   ],
    "number": 8,
    "previous": "f58b0cf9",
    "next": "bb2f5b12",
@@ -399,7 +809,55 @@
     }
    ],
    "explanation": "To be *circumspect* is to consider what might go wrong before acting. Descartes pictures that care, or *circumspection*, as the slow steps of someone walking alone in the dark. He is willing to make little progress in his search for truth if that helps him avoid accepting a false belief.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": false
+      },
+      {
+       "word": "judicious",
+       "met": false
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 10,
    "previous": "bb2f5b12",
    "next": "46c11159",
@@ -445,7 +903,86 @@
     }
    ],
    "explanation": "A *syllogism* is an argument in which two statements lead to a conclusion. Descartes finds it more useful for explaining what he already knows than for finding out something new. He makes fun of the system of argument he calls the Art of Lully by suggesting that logic shares one of its advantages. It can help you sound like an expert on a subject you know nothing about. Some rules do harm and others are simply *superfluous*, more than anyone needs. Finding the good ones sounds easy until he compares it to carving a goddess out of marble.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/syllogism+deduction+dialectic",
+     "gloss": "reasoning in a fixed form, reasoning from premises to what must follow or the conclusion drawn, and testing views through questions and objections",
+     "parting": "Syllogism, deduction and dialectic all name ways of reasoning, from a strict two-premise pattern to a back-and-forth exchange of views. A syllogism is a deductive argument in a fixed form with two premises and a conclusion. Deduction is broader than syllogism. It can name reasoning in which the conclusion is intended to follow necessarily from the premises, or it can refer to the conclusion reached by that reasoning. Dialectic seeks understanding through questions, objections and opposed arguments. One can appear inside another, since a dialectical exchange can contain deductions and syllogisms. Calling an argument a syllogism does not guarantee that the reasoning is valid.",
+     "test": "What is the specific name for a deduction with two premises linked in a set form? Syllogism. Reasoning whose conclusion is meant to follow necessarily? Deduction. Examining views through questions and opposed arguments? Dialectic. A dialectical exchange can use deductions and syllogisms.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "syllogism",
+       "met": true
+      },
+      {
+       "word": "deduction",
+       "met": false
+      },
+      {
+       "word": "dialectic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "What is the specific name for a deduction with two premises linked in a set form?",
+        "answer": "Syllogism"
+       },
+       {
+        "question": "Reasoning whose conclusion is meant to follow necessarily?",
+        "answer": "Deduction"
+       },
+       {
+        "question": "Examining views through questions and opposed arguments?",
+        "answer": "Dialectic"
+       }
+      ],
+      "rest": "A dialectical exchange can use deductions and syllogisms."
+     }
+    },
+    {
+     "id": "effort-and-efficiency/k/otiose+idle+superfluous",
+     "gloss": "lacking substance, unnecessary or uncalled for",
+     "parting": "Idle, superfluous and gratuitous can all criticize something as empty, unnecessary or unjustified. Idle talk, threats or fears lack useful purpose, serious intent or real grounds. Superfluous means more than is needed or wanted: superfluous words, a superfluous visit. Gratuitous means uncalled for or lacking justification: a gratuitous insult or gratuitous worry. Something gratuitous can still have a motive; the word questions whether it is warranted.",
+     "test": "Lacking serious intent, useful purpose or real grounds? *Idle*. More than is needed or wanted? *Superfluous*. Uncalled for or lacking justification? *Gratuitous*. A threat or remark may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "superfluous",
+       "met": true
+      },
+      {
+       "word": "gratuitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking serious intent, useful purpose or real grounds?",
+        "answer": "Idle"
+       },
+       {
+        "question": "More than is needed or wanted?",
+        "answer": "Superfluous"
+       },
+       {
+        "question": "Uncalled for or lacking justification?",
+        "answer": "Gratuitous"
+       }
+      ],
+      "rest": "A threat or remark may fit more than one description."
+     }
+    }
+   ],
    "number": 11,
    "previous": "3192ea54",
    "next": "94427213",
@@ -491,7 +1028,102 @@
     }
    ],
    "explanation": "To *hamper* something is to get in its way. The surprise is that the very laws meant to serve justice can get in its way by sheer force of numbers. Descartes thinks he can manage with just four *precepts*, or rules to guide his thinking. He gives himself very few rules and then allows himself no exceptions.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/hinder+hamper+impede",
+     "gloss": "a general word for getting in the way, restricting freedom or effectiveness, a more formal word for obstructing movement or progress, or weighing down with a burden",
+     "parting": "Hinder, hamper, impede and encumber all describe making movement, action or progress harder, though they differ in tone and emphasis. The first three can all mean to obstruct: hinder is a broad word. Hamper often emphasizes restricted freedom or effectiveness, and impede is more formal. The same roadworks can hinder, hamper or impede traffic. Encumber suggests burdening someone or something so that action becomes harder, as with luggage, duties or restrictive rules. These are differences of emphasis, not separate kinds of obstacle: the same rules may hinder, hamper, impede or encumber a project.",
+     "test": "Making progress or action harder? *Hinder*, *hamper* or *impede*. Is it the restriction on someone’s freedom or effectiveness that you want to emphasize? *Hamper*. A more formal word for obstructing movement or progress? *Impede*. Presenting the obstacle as a burden? *Encumber*. All four can describe the same obstacle, though hamper often stresses the loss of freedom.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hinder",
+       "met": false
+      },
+      {
+       "word": "hamper",
+       "met": true
+      },
+      {
+       "word": "impede",
+       "met": false
+      },
+      {
+       "word": "encumber",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making progress or action harder?",
+        "answer": "Hinder, hamper or impede"
+       },
+       {
+        "question": "Is it the restriction on someone’s freedom or effectiveness that you want to emphasize?",
+        "answer": "Hamper"
+       },
+       {
+        "question": "A more formal word for obstructing movement or progress?",
+        "answer": "Impede"
+       },
+       {
+        "question": "Presenting the obstacle as a burden?",
+        "answer": "Encumber"
+       }
+      ],
+      "rest": "All four can describe the same obstacle, though hamper often stresses the loss of freedom."
+     }
+    },
+    {
+     "id": "certainty-and-opinion/k/creed+tenet+doctrine",
+     "gloss": "a set or statement of beliefs or a principle to live by, a belief someone holds, a teaching or set of teachings, and a rule for conduct",
+     "parting": "Creed, tenet, doctrine and precept all name beliefs or rules that guide thought, teaching or conduct. A creed is a statement or set of beliefs, or a guiding principle someone lives by. A tenet is a belief or principle held to be true, often within a larger system. A doctrine is a principle or body of teaching. A precept is a rule meant to guide conduct. The same principle can fit more than one description: honesty may be someone’s personal creed, a tenet of their philosophy, a doctrine they teach and a precept they follow.",
+     "test": "A set or statement of the beliefs someone lives by? Creed. Is the emphasis on one particular belief someone holds within a larger system? Tenet. A belief or set of beliefs that a group teaches? Doctrine. Is the emphasis on what the rule tells someone to do? Precept. One principle can fit several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "creed",
+       "met": false
+      },
+      {
+       "word": "tenet",
+       "met": false
+      },
+      {
+       "word": "doctrine",
+       "met": false
+      },
+      {
+       "word": "precept",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A set or statement of the beliefs someone lives by?",
+        "answer": "Creed"
+       },
+       {
+        "question": "Is the emphasis on one particular belief someone holds within a larger system?",
+        "answer": "Tenet"
+       },
+       {
+        "question": "A belief or set of beliefs that a group teaches?",
+        "answer": "Doctrine"
+       },
+       {
+        "question": "Is the emphasis on what the rule tells someone to do?",
+        "answer": "Precept"
+       }
+      ],
+      "rest": "One principle can fit several of these descriptions."
+     }
+    }
+   ],
    "number": 12,
    "previous": "46c11159",
    "next": "7a292196",
@@ -537,7 +1169,78 @@
     }
    ],
    "explanation": "*Prejudice* means having made up your mind before giving the evidence a fair hearing. Descartes pairs it with “precipitancy,” the haste that can lead you to judge too soon. To work through a hard problem, he breaks it into parts and starts with the easiest. Even when no part naturally comes first, he chooses an order so that each step takes him closer to understanding the whole. His last safeguard is to make complete *enumerations*, going through things one by one to check that nothing has slipped by. He has just shown us how, counting off his own rules from first to last.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/preconception+prejudice+bias",
+     "gloss": "an idea or expectation formed beforehand, a judgment without good grounds, or a tendency to favor one side",
+     "parting": "Preconception, prejudice and bias all affect how people judge things, yet they are not the same. A preconception is an idea or expectation formed beforehand, especially before someone has enough knowledge or experience; it may prove right. A prejudice is an opinion or leaning someone forms or holds on to without good reason; it is often unfavorable, though it can be favorable. A bias is a tendency to favor one side or interpretation, whether consciously or not. The same unfair judgment can be both a prejudice and a bias: calling it a prejudice questions the reasons behind it, while calling it a bias draws attention to which side it favors. Bias need not arise before evidence is available.",
+     "test": "An expectation formed beforehand? Preconception. Which word emphasizes that an opinion is held without good reason? Prejudice. A tendency to favor one side? Bias. The same unfair judgment can be both prejudice and bias.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preconception",
+       "met": false
+      },
+      {
+       "word": "prejudice",
+       "met": true
+      },
+      {
+       "word": "bias",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An expectation formed beforehand?",
+        "answer": "Preconception"
+       },
+       {
+        "question": "Which word emphasizes that an opinion is held without good reason?",
+        "answer": "Prejudice"
+       },
+       {
+        "question": "A tendency to favor one side?",
+        "answer": "Bias"
+       }
+      ],
+      "rest": "The same unfair judgment can be both prejudice and bias."
+     }
+    },
+    {
+     "id": "explanation-and-hinting/r/enumerate+list",
+     "gloss": "a formal verb for naming items one by one or the everyday verb for doing so",
+     "parting": "Enumerate is a formal way to list things one by one. Enumerate is the more formal verb for setting items out one at a time, as someone might do in an argument, a speech or a document. List is the plain verb, and it is also the noun for the result, a series of names or items. Despite its root, enumerate need not mean counting; it simply names the items one by one.",
+     "test": "A formal verb for naming items one by one? Enumerate. The everyday verb for naming items one by one, or the noun for that series? List.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "enumerate",
+       "met": true
+      },
+      {
+       "word": "list",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal verb for naming items one by one?",
+        "answer": "Enumerate"
+       },
+       {
+        "question": "The everyday verb for naming items one by one, or the noun for that series?",
+        "answer": "List"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "94427213",
    "next": "e3bdd89e",
@@ -583,7 +1286,94 @@
     }
    ],
    "explanation": "Someone who is *irresolute* hesitates over what to do. Descartes can put off deciding what is true, but he still has to decide how to live today. His *maxims*, short rules to guide his actions, serve the same purpose as a temporary home. They give him a way to live while he rebuilds his beliefs.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/wavering+irresolute+hesitant",
+     "gloss": "unsteadiness, indecision, holding back and weak conviction",
+     "parting": "Wavering, irresolute, hesitant and wishy-washy can all describe a lack of firmness, though they differ in tone and in what they emphasize. Wavering means shifting between positions or beginning to lose firmness. Irresolute is a formal word for being uncertain or lacking firmness in deciding or acting. Hesitant means holding back before speaking or acting, perhaps through doubt, shyness or reluctance. Wishy-washy is an informal criticism of something feeble, vague or lacking conviction. A hesitant answer may be called wishy-washy if its uncertainty seems weak, but hesitation can also be careful or sensible. Wavering and irresolute can describe the same indecision without the informal dismissal of wishy-washy.",
+     "test": "A position shifting or weakening? Wavering. Unsure whether to act? Irresolute or hesitant. Holding back, perhaps through doubt or reluctance? Hesitant. Informally dismissing an answer or attitude as feeble or vague? Wishy-washy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wavering",
+       "met": false
+      },
+      {
+       "word": "irresolute",
+       "met": true
+      },
+      {
+       "word": "hesitant",
+       "met": false
+      },
+      {
+       "word": "wishy-washy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A position shifting or weakening?",
+        "answer": "Wavering"
+       },
+       {
+        "question": "Unsure whether to act?",
+        "answer": "Irresolute or hesitant"
+       },
+       {
+        "question": "Holding back, perhaps through doubt or reluctance?",
+        "answer": "Hesitant"
+       },
+       {
+        "question": "Informally dismissing an answer or attitude as feeble or vague?",
+        "answer": "Wishy-washy"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "rhetoric/k/aphorism+epigram+maxim+adage",
+     "gloss": "a compact observation, a general truth or guiding rule, or a traditional saying",
+     "parting": "Aphorism, maxim and adage are all concise ways of stating a general truth, observation or rule, though each emphasizes something different: memorable phrasing, practical guidance or long use. An aphorism compresses a general observation into a memorable statement. A maxim states a general truth or rule, often offered as a guide to conduct or judgment. An adage is a saying established by long use. The same saying may fit more than one label. People have said “look before you leap” for a long time, which makes it an adage, and its practical advice also makes it a maxim.",
+     "test": "Emphasizing a compact general observation? *Aphorism*. Presenting a general truth as a rule or guide? *Maxim*. Emphasizing long-established use? *Adage*. A saying may fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aphorism",
+       "met": false
+      },
+      {
+       "word": "maxim",
+       "met": true
+      },
+      {
+       "word": "adage",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a compact general observation?",
+        "answer": "Aphorism"
+       },
+       {
+        "question": "Presenting a general truth as a rule or guide?",
+        "answer": "Maxim"
+       },
+       {
+        "question": "Emphasizing long-established use?",
+        "answer": "Adage"
+       }
+      ],
+      "rest": "A saying may fit more than one description."
+     }
+    }
+   ],
    "number": 14,
    "previous": "7a292196",
    "next": "4c1a0b87",
@@ -620,7 +1410,39 @@
     }
    ],
    "explanation": "To *ascertain* what people believe is to find it out for certain. Descartes would give more weight to what they do than to what they say. His first reason is familiar enough. Few people are willing to say exactly what they believe. His second reason goes deeper. A person can believe something without knowing that he believes it. In that case even a perfectly honest answer could mislead Descartes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/r/ascertain+find-out",
+     "gloss": "a formal word for establishing a fact for certain or an everyday phrase for discovering a fact",
+     "parting": "Ascertain and find out can both mean to discover a fact. Ascertain is formal and emphasizes establishing something for certain, often through inquiry or checking. Find out is the everyday phrase and can describe the same deliberate inquiry or an accidental discovery. “Find someone out” has a further use: to discover their deception or wrongdoing.",
+     "test": "A formal way to describe discovering a fact, with emphasis on establishing it for certain? Ascertain. Discovering a fact in everyday language? Find out. Find out works for accidental discoveries as well as inquiry, and “find someone out” means to discover their deception.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ascertain",
+       "met": true
+      },
+      {
+       "word": "find out",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal way to describe discovering a fact, with emphasis on establishing it for certain?",
+        "answer": "Ascertain"
+       },
+       {
+        "question": "Discovering a fact in everyday language?",
+        "answer": "Find out"
+       }
+      ],
+      "rest": "Find out works for accidental discoveries as well as inquiry, and “find someone out” means to discover their deception."
+     }
+    }
+   ],
    "number": 15,
    "previous": "e3bdd89e",
    "next": "58ec41ca",
@@ -666,7 +1488,90 @@
     }
    ],
    "explanation": "To be *resolute* is to be firm in purpose even while doubts remain. To hold *steadfastly* to a choice is to keep to it once made. The travelers may have picked their direction by chance, but walking straight ahead gives them a better chance of getting out of the forest than wandering from side to side. Descartes can likewise doubt that he chose the right course and still follow it until he has a good reason to change direction.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/resolute+purposeful+single-minded",
+     "gloss": "standing firm, acting with a clear aim or focusing on one goal",
+     "parting": "A campaign can be resolute, purposeful and single-minded at once, since all three can describe how someone pursues a goal, yet each highlights a different quality. Resolute stresses firmness: being determined and not easily turned aside. Purposeful emphasizes acting with a clear aim, often with determination, as in a purposeful stride or a purposeful life. Single-minded describes focusing on one goal rather than dividing attention among several. Single-minded can praise focus or criticize a narrow concern, and none of the three implies that the aim is good.",
+     "test": "Standing firm and not easily turned aside? *Resolute*. Showing a clear aim, as when someone strides straight toward a destination? *Purposeful*. Focusing on one goal rather than dividing attention? *Single-minded*. More than one can describe the same person or effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resolute",
+       "met": true
+      },
+      {
+       "word": "purposeful",
+       "met": false
+      },
+      {
+       "word": "single-minded",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Standing firm and not easily turned aside?",
+        "answer": "Resolute"
+       },
+       {
+        "question": "Showing a clear aim, as when someone strides straight toward a destination?",
+        "answer": "Purposeful"
+       },
+       {
+        "question": "Focusing on one goal rather than dividing attention?",
+        "answer": "Single-minded"
+       }
+      ],
+      "rest": "More than one can describe the same person or effort."
+     }
+    },
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": false
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 16,
    "previous": "4c1a0b87",
    "next": "37ab7275",
@@ -703,7 +1608,47 @@
     }
    ],
    "explanation": "A *persuasion* is a settled belief. Descartes has to train himself to hold this one. Once he has done his best, he will count whatever still lies beyond his reach as impossible for him. If we desire only what we think possible, that change of mind should do extraordinary work. A prisoner could come to think of freedom much as the rest of us think of wings.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "certainty-and-opinion/k/conviction+stance+persuasion",
+     "gloss": "a firm belief, a position on an issue, and a belief, outlook or group united by belief",
+     "parting": "Conviction, stance and persuasion can all describe related sides of a person’s views. A conviction is a firmly held belief. A stance is a position on an issue, whether publicly declared or privately held; it may reflect a firmly held belief or a strategic choice. A persuasion is a belief or outlook, especially a religious or political one, and can also name a group sharing it. The words overlap, but emphasize firmness, a particular position or a broader outlook.",
+     "test": "Above all, a firmly held belief? Conviction. A position on an issue? Stance. A religious or political outlook, or a group sharing it? Persuasion. A stance may express a conviction within a wider persuasion.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "conviction",
+       "met": false
+      },
+      {
+       "word": "stance",
+       "met": false
+      },
+      {
+       "word": "persuasion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Above all, a firmly held belief?",
+        "answer": "Conviction"
+       },
+       {
+        "question": "A position on an issue?",
+        "answer": "Stance"
+       },
+       {
+        "question": "A religious or political outlook, or a group sharing it?",
+        "answer": "Persuasion"
+       }
+      ],
+      "rest": "A stance may express a conviction within a wider persuasion."
+     }
+    }
+   ],
    "number": 17,
    "previous": "58ec41ca",
    "next": "a6b6b93f",
@@ -740,7 +1685,39 @@
     }
    ],
    "explanation": "To *envy* someone is to wish you had something they enjoy. The philosophers have so little that it is hard to imagine anyone envying them. Then Descartes names those who might—their own gods. What even a god might want is the happiness these men have learned to enjoy in the midst of poverty and pain.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/c/envy+jealousy",
+     "gloss": "longing for another’s advantage, and either worrying about a rival for affection or feeling that same longing",
+     "parting": "Envy and jealousy overlap when someone longs for an advantage another person has. Jealousy can mean the same thing, but it also covers suspecting unfaithfulness or fearing or resenting a rival for affection. Envy alone does not express that suspicion. Either word can describe wanting the attention a rival gets, and jealousy can also describe doubting a loved one’s faithfulness. The two feelings can coexist.",
+     "test": "Wanting another person’s advantage? *Envy* or *jealousy*. Suspecting unfaithfulness or fearing a rival for affection? *Jealousy*. Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "envy",
+       "met": true
+      },
+      {
+       "word": "jealousy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting another person’s advantage?",
+        "answer": "Envy or jealousy"
+       },
+       {
+        "question": "Suspecting unfaithfulness or fearing a rival for affection?",
+        "answer": "Jealousy"
+       }
+      ],
+      "rest": "Jealousy can also mean wanting another person’s advantage; envy describes wanting an advantage, not the suspicion or fear itself."
+     }
+    }
+   ],
    "number": 18,
    "previous": "37ab7275",
    "next": "4f2d0717",
@@ -777,7 +1754,47 @@
     }
    ],
    "explanation": "To *roam* is to travel about without a fixed route. Descartes makes nine years sound almost idle, as though he had spent them watching a play. Yet the man who had no particular road to follow knew exactly what he was looking for. Each time he found a reason to doubt a belief, he set it aside. The “rock or the clay” would be a belief he could find no reason to doubt.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ships-and-journeys/k/travel+journey+roam",
+     "gloss": "going between places in everyday wording, doing the same in a more formal or literary tone, or moving about without a fixed route",
+     "parting": "Travel, journey and roam can all describe movement between places. Travel is the ordinary general word. Journey as a verb is more formal or literary and often presents the trip as an experience worth following; it does not require a minimum distance. Roam emphasizes moving about an area without a fixed route.",
+     "test": "Going between places in ordinary wording? Travel. Going between places in more formal or literary wording? Journey. Ranging about without a fixed route? Roam. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "travel",
+       "met": false
+      },
+      {
+       "word": "journey",
+       "met": false
+      },
+      {
+       "word": "roam",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Going between places in ordinary wording?",
+        "answer": "Travel"
+       },
+       {
+        "question": "Going between places in more formal or literary wording?",
+        "answer": "Journey"
+       },
+       {
+        "question": "Ranging about without a fixed route?",
+        "answer": "Roam"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 19,
    "previous": "a6b6b93f",
    "next": "cb819071",
@@ -823,7 +1840,82 @@
     }
    ],
    "explanation": "A *scruple* is a hesitation about whether it is right to do something. Descartes has set himself so strict a rule that the question is what he can properly accept as true. Even in geometry people make mistakes in reasoning, or “paralogisms,” so he sets aside the arguments he had *hitherto* taken as proofs. Up to that moment he had trusted them. Yet the very effort to think everything false requires someone to do the thinking. He can accept his own existence “without scruple” because the act of doubting gives him his proof.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/qualm+scruple+misgiving",
+     "gloss": "uneasy doubt, moral hesitation, and worry about a decision or outcome",
+     "parting": "A qualm, a scruple and a misgiving can all be an uneasy doubt about the same action. Qualm highlights the troubled feeling, often about whether something is right or wise. Scruple more specifically concerns what is morally right or proper. Misgiving stresses worry or apprehension about a decision or its consequences, and that worry can also be about right and wrong. These are differences of emphasis, not separate feelings that rule one another out.",
+     "test": "Hesitating over whether it is right to read someone’s private letter? Qualm or scruple. Worried about how a plan will turn out? Qualm or misgiving. Scruple puts the moral question first, while misgiving draws attention to the outcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "qualm",
+       "met": false
+      },
+      {
+       "word": "scruple",
+       "met": true
+      },
+      {
+       "word": "misgiving",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Hesitating over whether it is right to read someone’s private letter?",
+        "answer": "Qualm or scruple"
+       },
+       {
+        "question": "Worried about how a plan will turn out?",
+        "answer": "Qualm or misgiving"
+       }
+      ],
+      "rest": "Scruple puts the moral question first, while misgiving draws attention to the outcome."
+     }
+    },
+    {
+     "id": "eras/k/hitherto+previously+until-now",
+     "gloss": "up to now or then (formal), at an earlier time (neutral), or up to now (plain)",
+     "parting": "Hitherto, previously and until now all look back in time. They differ in how formal they are and in how they relate an earlier time to the present or to a point in the past. Hitherto is formal and typical of writing, and it means up to now or up to a point in the past. It often comes right before an adjective, as in hitherto unknown. Previously is the neutral word meaning at an earlier time; the rest of the sentence, not the word itself, shows whether anything then changed. Until now is the everyday phrase, and it usually looks back from the present.",
+     "test": "Formal writing, up to the time in question? *Hitherto*. Simply at an earlier time? *Previously*. Everyday speech, up to the present? *Until now*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hitherto",
+       "met": true
+      },
+      {
+       "word": "previously",
+       "met": false
+      },
+      {
+       "word": "until now",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formal writing, up to the time in question?",
+        "answer": "Hitherto"
+       },
+       {
+        "question": "Simply at an earlier time?",
+        "answer": "Previously"
+       },
+       {
+        "question": "Everyday speech, up to the present?",
+        "answer": "Until now"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 20,
    "previous": "4f2d0717",
    "next": "2ff74c1b",
@@ -860,7 +1952,39 @@
     }
    ],
    "explanation": "To *avail* yourself of something is to make use of it. The careful formality of “avail themselves of their eyes” makes the absurdity of trying to smell with them all the funnier. Descartes thinks we make the same mistake when we try to picture God or the soul. We can understand an idea even if we have never seen or felt the thing it describes. The comparison goes only so far. Sight is as reliable as hearing, but we need reason to judge what we can believe about anything we see or imagine.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/r/avail+help",
+     "gloss": "being of use in formal or literary language, or being of use in everyday language",
+     "parting": "Avail and help can both mean to be of use, but avail is formal and now mostly literary, while help is the everyday word. Avail often appears in negative statements or ones showing limited results, as in nothing availed or it availed little, though it can also describe success. Help can describe anything that makes things easier or better, and speakers usually say who or what benefits: the pills helped her. Avail has a second use as well, avail yourself of, meaning to make use of an offer or a chance.",
+     "test": "Of use, in a formal or literary sentence (availed little)? *Avail*. Of use, said plainly (helped little)? *Help*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "avail",
+       "met": true
+      },
+      {
+       "word": "help",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Of use, in a formal or literary sentence (availed little)?",
+        "answer": "Avail"
+       },
+       {
+        "question": "Of use, said plainly (helped little)?",
+        "answer": "Help"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "cb819071",
    "next": "1e2f1278",
@@ -897,7 +2021,55 @@
     }
    ],
    "explanation": "To *presuppose* something is to take it for granted at the start of an argument. A dream can be as vivid as waking life. Why bring God into it? Descartes believes that a perfect God gave us our power to reason, so we can trust what we understand clearly and distinctly. A dream can feel real without giving us that kind of understanding.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/premise+assumption+presupposition",
+     "gloss": "a statement people reason from, something accepted without proof, something taken for granted beforehand, or an idea taken as true because it is likely",
+     "parting": "Premise, assumption, presupposition and presumption can all describe a starting point for reasoning. A premise is a statement someone reasons from; it may be spelled out or left implicit. An assumption is something accepted as true without proof for the purpose at hand. A presupposition is something taken for granted beforehand, often in the background of a claim or question. A presumption is a kind of assumption, especially a judgment people start with and accept unless they have reason to think otherwise. A single belief can fit several of these words; they mark its role in the argument, not four separate kinds of belief.",
+     "test": "A statement used to reach a conclusion? Premise. Something accepted as true without proof? Assumption or presumption. Which word emphasizes what a question already takes for granted? Presupposition. An initial judgment for or against something, accepted until there is reason to think otherwise? Presumption. More than one may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premise",
+       "met": false
+      },
+      {
+       "word": "assumption",
+       "met": false
+      },
+      {
+       "word": "presupposition",
+       "met": true
+      },
+      {
+       "word": "presumption",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A statement used to reach a conclusion?",
+        "answer": "Premise"
+       },
+       {
+        "question": "Something accepted as true without proof?",
+        "answer": "Assumption or presumption"
+       },
+       {
+        "question": "Which word emphasizes what a question already takes for granted?",
+        "answer": "Presupposition"
+       },
+       {
+        "question": "An initial judgment for or against something, accepted until there is reason to think otherwise?",
+        "answer": "Presumption"
+       }
+      ],
+      "rest": "More than one may fit."
+     }
+    }
+   ],
    "number": 22,
    "previous": "2ff74c1b",
    "next": "769672b4",
@@ -934,7 +2106,39 @@
     }
    ],
    "explanation": "To reply *appositely* is to give an answer that fits what has just been said. Descartes readily imagines a machine that produces “vocables,” or spoken sounds. It can even cry out when touched. The test comes when it has to put words together to suit a remark it has just heard.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/c/apposite+opposite",
+     "gloss": "fitting the point, or facing something else or contrary to it",
+     "parting": "Apposite looks like a misprint for opposite, but one means fitting the point and the other means contrary or facing something else. Apposite means well suited to the matter at hand, strikingly apt: an apposite example, a remark apposite to the case. Opposite means contrary, or facing across the way: the opposite view, the house opposite. Apposite praises a remark or an example for its fit; opposite passes no judgment.",
+     "test": "Strikingly suited to the point? *Apposite*. Contrary, or across the way? *Opposite*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "apposite",
+       "met": true
+      },
+      {
+       "word": "opposite",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Strikingly suited to the point?",
+        "answer": "Apposite"
+       },
+       {
+        "question": "Contrary, or across the way?",
+        "answer": "Opposite"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "1e2f1278",
    "next": "2a8d9cde",
@@ -980,7 +2184,70 @@
     }
    ],
    "explanation": "*Zeal* is the energy that comes of devotion to a cause. Descartes thinks the task of reforming people’s conduct belongs to rulers appointed by God and to those God has given enough grace and zeal to be *prophets*, people who speak for him. It takes much less to qualify in one’s own eyes. There could be “as many reformers as heads,” and Descartes admits how pleased he is with the ideas in his own head.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/zeal+fervor+ardor",
+     "gloss": "energetic devotion and passionate intensity",
+     "parting": "Zeal and fervor both express intense passion or devotion, and religious zeal and religious fervor are both common. Zeal stresses energetic devotion to a pursuit: reforming zeal, missionary zeal, the zeal of the newly converted. Fervor stresses the heat of the feeling itself, in one heart or a whole crowd, and it can spread: religious fervor, patriotic fervor. One cause can call up both: the fervor of a rally, then the zeal of the volunteers knocking on doors the next morning.",
+     "test": "Energetic devotion to a cause or pursuit? *Zeal*. The heat of passionate feeling? *Fervor*. A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "zeal",
+       "met": true
+      },
+      {
+       "word": "fervor",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Energetic devotion to a cause or pursuit?",
+        "answer": "Zeal"
+       },
+       {
+        "question": "The heat of passionate feeling?",
+        "answer": "Fervor"
+       }
+      ],
+      "rest": "A single speech can show both: energetic commitment to the cause is zeal, and the emotional heat is fervor."
+     }
+    },
+    {
+     "id": "church-and-belief/c/prophet+profit",
+     "gloss": "someone who speaks for God or predicts the future, or a gain or benefit",
+     "parting": "Prophet and profit sound alike but are spelled differently. A prophet is someone who speaks for God or predicts what is coming, as in a prophet of doom. As a noun, profit means money gained or any benefit. As a verb, it means to gain a benefit, as in to profit from a mistake.",
+     "test": "A person who speaks for God or predicts what is coming? *Prophet*. A gain or benefit, or to benefit from something? *Profit*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prophet",
+       "met": true
+      },
+      {
+       "word": "profit",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A person who speaks for God or predicts what is coming?",
+        "answer": "Prophet"
+       },
+       {
+        "question": "A gain or benefit, or to benefit from something?",
+        "answer": "Profit"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 24,
    "previous": "769672b4",
    "next": "d56f952b",
@@ -1017,7 +2284,39 @@
     }
    ],
    "explanation": "*Speculative* describes a philosophy concerned with theory. Descartes imagines replacing it with a practical one. The test of how well we understand fire or water would be what we could do with it. In a few lines he takes us from the familiar skill of an artisan, a worker trained in a craft, to the prospect of mastery over nature.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/hypothetical+speculative",
+     "gloss": "supposing a case, and reasoning beyond established knowledge",
+     "parting": "Hypothetical and speculative both describe ideas not established as fact, and a theory may be both. Hypothetical emphasizes a supposition—something assumed or imagined so you can consider what would follow. Speculative emphasizes guesswork or theoretical thought beyond proven knowledge. Hypothetical reasoning can be rigorous within its assumptions; speculative thinking can suggest fruitful possibilities while still needing evidence. Neither word limits an idea to an imaginary world or guarantees that it describes reality.",
+     "test": "Assumed or imagined as a basis for reasoning? Hypothetical. Based on guesswork or theoretical thought rather than proven knowledge? Speculative. Both may describe the same theory.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hypothetical",
+       "met": false
+      },
+      {
+       "word": "speculative",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Assumed or imagined as a basis for reasoning?",
+        "answer": "Hypothetical"
+       },
+       {
+        "question": "Based on guesswork or theoretical thought rather than proven knowledge?",
+        "answer": "Speculative"
+       }
+      ],
+      "rest": "Both may describe the same theory."
+     }
+    }
+   ],
    "number": 25,
    "previous": "2a8d9cde",
    "next": "3d038f7f",
@@ -1054,7 +2353,55 @@
     }
    ],
    "explanation": "*Prudence* is the care a sensible person takes over what might happen next. Keeping a few troops together after a defeat may call for better judgment than taking whole provinces after a victory. For Descartes, a scientist suffers a defeat by accepting a false idea on which much else depends. It can take more skill to undo that mistake than to make new discoveries once the basic principles are sound.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/prudent+judicious+discreet",
+     "gloss": "care about consequences, sound choice, tact and caution on every side",
+     "parting": "Prudent, judicious, discreet and circumspect can all praise careful judgment, though each focuses on a different concern. Prudent emphasizes sensible attention to consequences and risk. Judicious stresses making a sound choice. Discreet highlights tactful restraint, especially about what becomes known or attracts attention. Circumspect emphasizes wariness and care before acting or speaking. A carefully worded reply can be all four; the words do not rank fixed degrees of caution.",
+     "test": "Looking ahead to consequences and taking care to avoid a risk? Prudent or circumspect. Sound judgment in making a choice? Judicious. Tactful restraint? Discreet. Wary attention to possible risks? Circumspect. The same choice may show several of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prudent",
+       "met": true
+      },
+      {
+       "word": "judicious",
+       "met": false
+      },
+      {
+       "word": "discreet",
+       "met": false
+      },
+      {
+       "word": "circumspect",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking ahead to consequences and taking care to avoid a risk?",
+        "answer": "Prudent or circumspect"
+       },
+       {
+        "question": "Sound judgment in making a choice?",
+        "answer": "Judicious"
+       },
+       {
+        "question": "Tactful restraint?",
+        "answer": "Discreet"
+       },
+       {
+        "question": "Wary attention to possible risks?",
+        "answer": "Circumspect"
+       }
+      ],
+      "rest": "The same choice may show several of these qualities."
+     }
+    }
+   ],
    "number": 26,
    "previous": "d56f952b",
    "next": "300d190d",
@@ -1091,7 +2438,47 @@
     }
    ],
    "explanation": "To *refrain* is to hold back from doing something, and Descartes uses it with a smile: these scholars have an interest in his refraining from publishing. His picture is a blind man who makes a sighted opponent come down into a dark cave to fight on equal terms. Publishing plain principles, he says, would be like opening the windows, and the joke is that the clearer his ideas are, the less welcome they will be to those who rely on obscurity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/forbear+refrain+hold-back",
+     "gloss": "a formal word for choosing not to act, keeping from acting, and an everyday phrase for restraining yourself or something else",
+     "parting": "Forbear, refrain and hold back all describe restraint, but they differ in how formal they are and in what you can restrain. Forbear and refrain both mean keeping yourself from an action. Forbear is the more formal word and often suggests patience or courtesy, though cannot forbear can express an irresistible wish to speak or praise. Refrain is familiar in requests and rules, but also describes freely chosen restraint. Hold back is the everyday phrase and is broader: you can hold back anger, information or a crowd as well as hold back from acting.",
+     "test": "Formal wording for choosing not to act? Forbear or refrain. A word for keeping yourself from doing something, common in rules and also used for a personal choice? Refrain. Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing? Hold back. Forbear sounds more formal and often suggests patience or courtesy.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forbear",
+       "met": false
+      },
+      {
+       "word": "refrain",
+       "met": true
+      },
+      {
+       "word": "hold back",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formal wording for choosing not to act?",
+        "answer": "Forbear or refrain"
+       },
+       {
+        "question": "A word for keeping yourself from doing something, common in rules and also used for a personal choice?",
+        "answer": "Refrain"
+       },
+       {
+        "question": "Everyday wording for stopping yourself from acting, hiding a feeling, withholding information or keeping a crowd from advancing?",
+        "answer": "Hold back"
+       }
+      ],
+      "rest": "Forbear sounds more formal and often suggests patience or courtesy."
+     }
+    }
+   ],
    "number": 27,
    "previous": "3d038f7f",
    "next": "d5724364",
@@ -1128,7 +2515,47 @@
     }
    ],
    "explanation": "*Facility* is ease or skill in doing something. The curious thing about this ease is how much labor it costs. Descartes could have been taught the very same truths in his youth and missed the practice that now makes it easier for him to discover another.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/facility+dexterity+knack",
+     "gloss": "ease in doing something, nimble skill and a particular ability",
+     "parting": "Facility, dexterity and knack all name an ability to do something well, though they point to different things: ease, quick, exact handling or one particular skill. Facility suggests ease and readiness that make the work look effortless. The word can also carry a warning that work someone produces too easily may be shallow, as in a writer’s fatal facility. Dexterity is quick, precise skill, especially with the hands, as in manual dexterity. It can also be mental skill, as a good debater shows. Knack is the everyday word for a particular, often unexplained ability to do one thing well: a knack for parallel parking.",
+     "test": "Ease that makes work look effortless? *Facility*. Quick, exact handling? *Dexterity*. A particular ability to do one thing well, often hard to explain? *Knack*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "facility",
+       "met": true
+      },
+      {
+       "word": "dexterity",
+       "met": false
+      },
+      {
+       "word": "knack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Ease that makes work look effortless?",
+        "answer": "Facility"
+       },
+       {
+        "question": "Quick, exact handling?",
+        "answer": "Dexterity"
+       },
+       {
+        "question": "A particular ability to do one thing well, often hard to explain?",
+        "answer": "Knack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "300d190d",
    "next": "bfc05434",
@@ -1165,7 +2592,47 @@
     }
    ],
    "explanation": "An *accomplished* performer is one who has mastered the instrument. Descartes asks us to allow the people building his machines time to acquire the “address,” or skill, the work requires. His instructions could be perfect and the first attempt still a failure. Even the finest sheet music leaves the guitarist with all the practicing to do.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/accomplished+consummate+masterly",
+     "gloss": "highly skilled, supremely skilled or complete in some respect, and showing an expert’s command",
+     "parting": "Accomplished, consummate and masterly can all praise high skill in a person or performance. Accomplished means highly skilled, often suggesting developed ability. Masterly emphasizes the command of a master; consummate suggests skill at its highest or most complete level. These are differences of emphasis, not fixed grades. Consummate also means complete or supreme in a quality, whether admirable or not: consummate happiness, a consummate fool.",
+     "test": "Showing high skill? *Accomplished*, *consummate* or *masterly*. Suggesting skill at its highest level? *Consummate*. Suggesting an expert’s command? *Masterly*. All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accomplished",
+       "met": true
+      },
+      {
+       "word": "consummate",
+       "met": false
+      },
+      {
+       "word": "masterly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing high skill?",
+        "answer": "Accomplished, consummate or masterly"
+       },
+       {
+        "question": "Suggesting skill at its highest level?",
+        "answer": "Consummate"
+       },
+       {
+        "question": "Suggesting an expert’s command?",
+        "answer": "Masterly"
+       }
+      ],
+      "rest": "All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool."
+     }
+    }
+   ],
    "number": 29,
    "previous": "d5724364",
    "next": "45599699",
@@ -1211,7 +2678,86 @@
     }
    ],
    "explanation": "To *expound* an idea is to explain it in detail. Descartes is doing just that in what he calls the “vulgar Tongue,” the everyday French of his country. His quarrel with readers who “give heed” to the ancients, or pay careful attention to them, comes down to one word, “only.” The very readers he wants are those who combine study with good sense.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/elucidate+expound+explicate",
+     "gloss": "clarifying, setting out in detail or analyzing closely",
+     "parting": "Elucidate, expound and explicate are formal words for explaining, and all three can describe what someone does when explaining the same text. Elucidate emphasizes making something obscure clearer. Expound emphasizes presenting and explaining an idea, theory or text in detail. Explicate emphasizes analyzing meaning closely, especially in a text. These are different emphases, not separate stages; an explanation can do all three, in speech or writing.",
+     "test": "Is the main aim to make something obscure clearer? Elucidate. Is the emphasis on setting out a theory systematically for an audience? Expound. Closely analyzing meaning? Explicate. The same explanation may do all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elucidate",
+       "met": false
+      },
+      {
+       "word": "expound",
+       "met": true
+      },
+      {
+       "word": "explicate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main aim to make something obscure clearer?",
+        "answer": "Elucidate"
+       },
+       {
+        "question": "Is the emphasis on setting out a theory systematically for an audience?",
+        "answer": "Expound"
+       },
+       {
+        "question": "Closely analyzing meaning?",
+        "answer": "Explicate"
+       }
+      ],
+      "rest": "The same explanation may do all three."
+     }
+    },
+    {
+     "id": "memory-and-attention/k/heed+mark+regard",
+     "gloss": "taking notice, looking steadily at something or judging it, and paying attention",
+     "parting": "Heed and attend can both mean to pay attention, while regard leans toward looking closely or viewing something in a certain way. Heed often emphasizes taking notice of advice, warnings or other information that matters; acting on it may follow, though that is not required. Regard can mean to look at attentively or to consider in a particular way. Attend emphasizes directing your focus, especially when you are listening, and is commonly followed by “to.” The same words can be attended to and heeded; in the senses compared here, regard is about looking or judging.",
+     "test": "Which word stresses taking a warning seriously? Heed. Looking attentively at something or viewing it in a particular way? Regard. Paying attention to what someone says? Heed or attend.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heed",
+       "met": true
+      },
+      {
+       "word": "regard",
+       "met": false
+      },
+      {
+       "word": "attend",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word stresses taking a warning seriously?",
+        "answer": "Heed"
+       },
+       {
+        "question": "Looking attentively at something or viewing it in a particular way?",
+        "answer": "Regard"
+       },
+       {
+        "question": "Paying attention to what someone says?",
+        "answer": "Heed or attend"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "bfc05434",
    "next": "011d7f35",
@@ -1248,7 +2794,47 @@
     }
    ],
    "explanation": "To feel *obliged* to someone is to owe that person thanks. Descartes says he does not “affect,” or seek, public esteem. He ends by weighing two favors. He would owe more to someone who let him work in peace than to anyone who offered him the highest posts in the world.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "gratitude-and-resentment/k/beholden+obliged+appreciative",
+     "gloss": "obligation, thanks or indebtedness, and gratitude, recognition or enjoyment",
+     "parting": "Beholden, obliged and appreciative can all describe a response to someone’s help, though each puts the focus in a different place. Beholden emphasizes an obligation arising from help or a favor, whether welcomed or resented. Obliged can express gratitude, especially in courteous phrases such as “much obliged” and “I would be obliged if.” Those phrases can convey sincere thanks or a firm request, and that courteous wording leaves the gratitude or obligation just as serious. Appreciative is broader: it means recognizing value, feeling gratitude or showing enjoyment. The same recipient can be beholden, obliged and appreciative at once, while an appreciative audience need not owe anyone a favor.",
+     "test": "Owing someone for a favor? *Beholden* or *obliged*. Expressing courteous thanks? *Obliged*. Showing enjoyment of a performance? *Appreciative*. After a favor, you can say “beholden to you,” “much obliged to you” or “appreciative of your help.” Appreciative can also describe enjoyment without a favor, as in an appreciative audience.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beholden",
+       "met": false
+      },
+      {
+       "word": "obliged",
+       "met": true
+      },
+      {
+       "word": "appreciative",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Owing someone for a favor?",
+        "answer": "Beholden or obliged"
+       },
+       {
+        "question": "Expressing courteous thanks?",
+        "answer": "Obliged"
+       },
+       {
+        "question": "Showing enjoyment of a performance?",
+        "answer": "Appreciative"
+       }
+      ],
+      "rest": "After a favor, you can say “beholden to you,” “much obliged to you” or “appreciative of your help.” Appreciative can also describe enjoyment without a favor, as in an appreciative audience."
+     }
+    }
+   ],
    "number": 31,
    "previous": "45599699",
    "next": null,

@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "Someone “in want of” something lacks it and needs it. We already know that a single man has no wife. What makes the sentence funny is how sure everyone is that he needs one. We have yet to hear a word from the man himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/dearth+paucity+want",
+     "gloss": "scarcity, small quantity or lack",
+     "parting": "Dearth, paucity and want can all describe having little of something, and a dearth, paucity or want of evidence can point to the same shortage. Dearth means scarcity, usually of something needed or desired. Paucity is a formal word for a small number or amount: a paucity of evidence. It can also note how little there is without suggesting that more would be better. Want means lack or absence and is formal or literary in this sense, though familiar in phrases such as for want of a better word.",
+     "test": "A shortage of evidence? Dearth, paucity or want. Which formal word can simply say how few paintings someone produced? Paucity. Lack or absence, as in for want of evidence? Want.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dearth",
+       "met": false
+      },
+      {
+       "word": "paucity",
+       "met": false
+      },
+      {
+       "word": "want",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shortage of evidence?",
+        "answer": "Dearth, paucity or want"
+       },
+       {
+        "question": "Which formal word can simply say how few paintings someone produced?",
+        "answer": "Paucity"
+       },
+       {
+        "question": "Lack or absence, as in for want of evidence?",
+        "answer": "Want"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "ab013260",
@@ -85,7 +125,55 @@
     }
    ],
    "explanation": "Mrs. Bennet accuses her husband of enjoying the annoyance he causes her. To vex is to annoy or trouble someone; “take delight in vexing me” makes the trouble deliberate and habitual. She also objects to his abusing their children, here speaking harshly of them. Her appeal to her “poor nerves” asks for sympathy as well as an apology.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/nettle+vex+irritate",
+     "gloss": "a sting of annoyance, often to pride, annoying or troubling, getting on someone’s nerves or making skin sore, and informally stirring up annoyance or anger",
+     "parting": "Nettle, vex, irritate and rile all describe making someone annoyed or angry, and the same careless remark can nettle, vex, irritate or rile someone. They differ in tone and in what they stress. Nettle often suggests a sharp sting to pride and is common as nettled. Vex means to annoy or trouble someone and can include worry, as when a doubt refuses to go away. Irritate is the plain verb for getting on someone’s nerves, often through little annoyances that keep happening, and it also means to make skin or eyes sore. Rile is informal and often appears as riled up, emphasizing that someone’s anger has been stirred.",
+     "test": "A sharp sting, often to pride? *Nettle*. Trouble someone with a nagging doubt? *Vex*. Which plain verb can mean either getting on someone’s nerves or making skin sore? *Irritate*. Stir up annoyance or anger, said informally? *Rile*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nettle",
+       "met": false
+      },
+      {
+       "word": "vex",
+       "met": true
+      },
+      {
+       "word": "irritate",
+       "met": false
+      },
+      {
+       "word": "rile",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sharp sting, often to pride?",
+        "answer": "Nettle"
+       },
+       {
+        "question": "Trouble someone with a nagging doubt?",
+        "answer": "Vex"
+       },
+       {
+        "question": "Which plain verb can mean either getting on someone’s nerves or making skin sore?",
+        "answer": "Irritate"
+       },
+       {
+        "question": "Stir up annoyance or anger, said informally?",
+        "answer": "Rile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 2,
    "previous": "a55ad515",
    "next": "a0c95aaa",
@@ -148,6 +236,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -186,6 +275,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -245,7 +335,47 @@
     }
    ],
    "explanation": "Austen gives Mrs. Bennet two sources of solace, paying visits and hearing the news. The sentence is built like a description of a job, with the business of her life, getting her daughters married, on one side and its relief on the other. Solace need not answer a great sorrow. In this sentence it names the everyday comfort, gossip included, that keeps her going in that work, and the grand word for so small a pleasure gives the line its gentle irony.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/solace+consolation+comfort",
+     "gloss": "a more formal word for relief in sorrow or distress, relief after a loss or disappointment, or broad everyday relief",
+     "parting": "Solace, consolation and comfort all ease sorrow or distress, and a widow might find any of them in her garden, though they vary in how broad the relief is and where it comes from. Comfort is the broad, everyday word for relief from distress, whether someone gives it or you find it for yourself, and it also covers physical ease. Consolation often follows a particular loss or disappointment. People often acknowledge that it offers only partial relief: some consolation, small consolation. Solace is the more formal word for relief in sorrow or distress, often found in something: solace in music, in work, in a garden. It often eases sorrow even while the cause remains.",
+     "test": "A more formal word for relief in sorrow or distress? *Solace*. Relief after loss or disappointment? *Solace*, *consolation* or *comfort*. Everyday relief from distress or bodily discomfort? *Comfort*. A small consolation can be something that partly makes up for a disappointment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "solace",
+       "met": true
+      },
+      {
+       "word": "consolation",
+       "met": false
+      },
+      {
+       "word": "comfort",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for relief in sorrow or distress?",
+        "answer": "Solace"
+       },
+       {
+        "question": "Relief after loss or disappointment?",
+        "answer": "Solace, consolation or comfort"
+       },
+       {
+        "question": "Everyday relief from distress or bodily discomfort?",
+        "answer": "Comfort"
+       }
+      ],
+      "rest": "A small consolation can be something that partly makes up for a disappointment."
+     }
+    }
+   ],
    "number": 4,
    "previous": "a0c95aaa",
    "next": "96d50d75",
@@ -291,7 +421,86 @@
     }
    ],
    "explanation": "Austen describes the questioning as an attack in three waves. The barefaced questions ask outright what the family wants to know, with a hint of the shamelessness heard in a barefaced lie. The ingenious suppositions are clever guesses designed to draw an answer from him, and ingenious praises the inventiveness of the method. Distant surmises are the most roundabout approach, vague hints at what he might know. He eludes all of it, and the ladies must settle for “second-hand intelligence,” where intelligence has its older sense of news passed on.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/brazen+shameless+barefaced",
+     "gloss": "bold where some shame might be expected, showing no shame, unembarrassed or making no attempt to hide something improper",
+     "parting": "Brazen, shameless, unabashed and barefaced all describe feeling or showing no shame or embarrassment. Brazen stresses obvious, shameless boldness. Shameless points to showing no shame where it might be expected, though it can also be teasing or affectionate, as in a shameless flirt. Barefaced highlights how openly and shamelessly something is done: a barefaced lie makes little attempt to disguise its falsehood. The same lie can be brazen, shameless and barefaced, shifting the focus from boldness to the lack of expected shame to undisguised conduct. Unabashed means unembarrassed or unapologetic and need not condemn: you can speak warmly of unabashed delight.",
+     "test": "Obviously bold and shameless? Brazen. Is the lack of expected shame itself the point? Shameless. Simply unembarrassed or unapologetic? Unabashed. Making no attempt to hide something shameful? Barefaced. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brazen",
+       "met": false
+      },
+      {
+       "word": "shameless",
+       "met": false
+      },
+      {
+       "word": "unabashed",
+       "met": false
+      },
+      {
+       "word": "barefaced",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Obviously bold and shameless?",
+        "answer": "Brazen"
+       },
+       {
+        "question": "Is the lack of expected shame itself the point?",
+        "answer": "Shameless"
+       },
+       {
+        "question": "Simply unembarrassed or unapologetic?",
+        "answer": "Unabashed"
+       },
+       {
+        "question": "Making no attempt to hide something shameful?",
+        "answer": "Barefaced"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    },
+    {
+     "id": "honesty-and-deceit/c/ingenuous+ingenious",
+     "gloss": "innocent, or inventive",
+     "parting": "Ingenuous and ingenious look alike but mean different things. Ingenuous describes innocent frankness or simplicity, sometimes with a hint of naivety. Ingenious describes cleverness and invention: an ingenious answer offers a resourceful idea; an ingenuous answer is open and unsuspecting. The same answer can be both.",
+     "test": "Innocent and openly sincere? Ingenuous. Clever and inventive? Ingenious. Neither quality rules out the other.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ingenuous",
+       "met": false
+      },
+      {
+       "word": "ingenious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Innocent and openly sincere?",
+        "answer": "Ingenuous"
+       },
+       {
+        "question": "Clever and inventive?",
+        "answer": "Ingenious"
+       }
+      ],
+      "rest": "Neither quality rules out the other."
+     }
+    }
+   ],
    "number": 5,
    "previous": "6122fb81",
    "next": "a36b7ca3",
@@ -328,7 +537,39 @@
     }
    ],
    "explanation": "Ascertain is a formal word for establishing something for certain. Austen gives it to a very small discovery, the color of a coat and a horse, made by peering from an upper window. The weighty verb makes the ladies’ scrap of information sound like the result of an investigation, and the gap between the word and the fact is the joke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/r/ascertain+find-out",
+     "gloss": "a formal word for establishing a fact for certain or an everyday phrase for discovering a fact",
+     "parting": "Ascertain and find out can both mean to discover a fact. Ascertain is formal and emphasizes establishing something for certain, often through inquiry or checking. Find out is the everyday phrase and can describe the same deliberate inquiry or an accidental discovery. “Find someone out” has a further use: to discover their deception or wrongdoing.",
+     "test": "A formal way to describe discovering a fact, with emphasis on establishing it for certain? Ascertain. Discovering a fact in everyday language? Find out. Find out works for accidental discoveries as well as inquiry, and “find someone out” means to discover their deception.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ascertain",
+       "met": true
+      },
+      {
+       "word": "find out",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal way to describe discovering a fact, with emphasis on establishing it for certain?",
+        "answer": "Ascertain"
+       },
+       {
+        "question": "Discovering a fact in everyday language?",
+        "answer": "Find out"
+       }
+      ],
+      "rest": "Find out works for accidental discoveries as well as inquiry, and “find someone out” means to discover their deception."
+     }
+    }
+   ],
    "number": 6,
    "previous": "96d50d75",
    "next": "c5c1f6b3",
@@ -365,7 +606,55 @@
     }
    ],
    "explanation": "To be slighted is to be treated as if you did not matter, and a slight is the insult that results. Elizabeth is sitting out only because gentlemen are scarce, but Darcy treats that as proof that other men have slighted her. He will not “give consequence,” that is, lend importance, to a young lady no one else has chosen. His refusal is itself a slight, and a worse one than the one he imagines. Tolerable, his verdict on her looks, means passable, good enough and no better, and as praise it is colder than open criticism.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/insult+slight+snub+affront",
+     "gloss": "a rude remark or act, dismissive neglect, a cold rejection, or an offense to dignity",
+     "parting": "Insult, slight, snub and affront all name ways of giving offense or showing disrespect. An insult is an offensive remark or act, often intentional, though sometimes unintended. A slight suggests disrespect through neglect or insufficient attention, such as overlooking someone or leaving them out, and it too may be unintended. A snub emphasizes pointed rejection or coldness, as when a greeting is deliberately ignored. An affront emphasizes an offense to dignity or to something valued, such as justice or decency. The words overlap: a deliberate snub is also an insult.",
+     "test": "The general word for an offensive remark or act? *Insult*. Disrespect through neglect or insufficient attention? *Slight*. A pointed rejection or cold response? *Snub*. An offense to dignity or principle? *Affront*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "insult",
+       "met": false
+      },
+      {
+       "word": "slight",
+       "met": true
+      },
+      {
+       "word": "snub",
+       "met": false
+      },
+      {
+       "word": "affront",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for an offensive remark or act?",
+        "answer": "Insult"
+       },
+       {
+        "question": "Disrespect through neglect or insufficient attention?",
+        "answer": "Slight"
+       },
+       {
+        "question": "A pointed rejection or cold response?",
+        "answer": "Snub"
+       },
+       {
+        "question": "An offense to dignity or principle?",
+        "answer": "Affront"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "a36b7ca3",
    "next": "fdbe3d54",
@@ -432,6 +721,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -515,6 +805,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -579,7 +870,47 @@
     }
    ],
    "explanation": "Application is sustained effort, and Austen sets Mary’s hard work apart from talent. She has neither genius, a natural gift, nor taste, a sense of what is fitting and pleasing. Vanity produces both the effort and what spoils it: a pedantic air, showing off learning, and a conceited manner, displaying too high an opinion of her abilities. The sharp point is that her self-admiration makes her work while also impairing the result. Austen adds that the manner would spoil even a greater talent than Mary’s.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/application+diligence+concentration",
+     "gloss": "sustained effort, steady care and focused attention",
+     "parting": "Application, diligence and concentration can all describe putting effort into a task or paying attention to it. Application stresses sustained effort, while diligence often brings out steady care as well as persistence. Concentration emphasizes keeping your attention on one thing, whether briefly or for a long time. Application and diligence can be close in meaning, and the same work may show all three.",
+     "test": "Sustained effort foremost? Application or diligence. Steady care along with persistence? Diligence. Attention focused on a task? Concentration. Application and diligence can be close in meaning, though diligence often highlights careful attention. Focus and sustained effort can also go together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "application",
+       "met": true
+      },
+      {
+       "word": "diligence",
+       "met": false
+      },
+      {
+       "word": "concentration",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sustained effort foremost?",
+        "answer": "Application or diligence"
+       },
+       {
+        "question": "Steady care along with persistence?",
+        "answer": "Diligence"
+       },
+       {
+        "question": "Attention focused on a task?",
+        "answer": "Concentration"
+       }
+      ],
+      "rest": "Application and diligence can be close in meaning, though diligence often highlights careful attention. Focus and sustained effort can also go together."
+     }
+    }
+   ],
    "number": 10,
    "previous": "91a8e3c6",
    "next": "79faf45f",
@@ -616,7 +947,47 @@
     }
    ],
    "explanation": "Mr. Hurst’s whole program of living, to eat, drink and play cards, makes his indolence concrete. Indolent is more formal than lazy. Here it names a settled way of life. A ragout is a rich, seasoned stew, and when Elizabeth prefers a plain dish, Mr. Hurst has nothing more to say to her. Food is the one subject he will take trouble over.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/lazy+idle+indolent",
+     "gloss": "unwilling to make an effort, not working or not busy, or fond of ease",
+     "parting": "Lazy, idle and indolent can all describe someone doing little. Lazy and indolent can both describe being unwilling to make an effort; indolent is the more formal or literary word. Neither is restricted to a permanent trait, and both can describe relaxed inactivity without strong criticism. Idle means not working or not busy, though it can also mean unwilling to work. An idle worker may have no work available; calling the worker lazy or indolent instead suggests reluctance to make an effort.",
+     "test": "Unwilling to work or make an effort? Lazy, idle or indolent. Simply not working or not busy? Idle. Reluctant to make an effort, in a more formal or literary word? Indolent. Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lazy",
+       "met": false
+      },
+      {
+       "word": "idle",
+       "met": false
+      },
+      {
+       "word": "indolent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unwilling to work or make an effort?",
+        "answer": "Lazy, idle or indolent"
+       },
+       {
+        "question": "Simply not working or not busy?",
+        "answer": "Idle"
+       },
+       {
+        "question": "Reluctant to make an effort, in a more formal or literary word?",
+        "answer": "Indolent"
+       }
+      ],
+      "rest": "Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort."
+     }
+    }
+   ],
    "number": 11,
    "previous": "6bba45d7",
    "next": "d21a918f",
@@ -653,7 +1024,47 @@
     }
    ],
    "explanation": "An accomplished young woman in this conversation possesses the polished skills expected of a lady’s education: music, drawing, languages and social grace. Miss Bingley makes the standard almost impossible, and Darcy raises it further. Elizabeth turns their supposed discrimination into a joke: the wonder is that anyone could qualify. Today accomplished commonly describes someone highly skilled, while Austen’s scene shows the social demands once gathered into the word.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "competence/k/accomplished+consummate+masterly",
+     "gloss": "highly skilled, supremely skilled or complete in some respect, and showing an expert’s command",
+     "parting": "Accomplished, consummate and masterly can all praise high skill in a person or performance. Accomplished means highly skilled, often suggesting developed ability. Masterly emphasizes the command of a master; consummate suggests skill at its highest or most complete level. These are differences of emphasis, not fixed grades. Consummate also means complete or supreme in a quality, whether admirable or not: consummate happiness, a consummate fool.",
+     "test": "Showing high skill? *Accomplished*, *consummate* or *masterly*. Suggesting skill at its highest level? *Consummate*. Suggesting an expert’s command? *Masterly*. All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accomplished",
+       "met": true
+      },
+      {
+       "word": "consummate",
+       "met": false
+      },
+      {
+       "word": "masterly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing high skill?",
+        "answer": "Accomplished, consummate or masterly"
+       },
+       {
+        "question": "Suggesting skill at its highest level?",
+        "answer": "Consummate"
+       },
+       {
+        "question": "Suggesting an expert’s command?",
+        "answer": "Masterly"
+       }
+      ],
+      "rest": "All three words can praise the same performance. Consummate can also mean complete or supreme in some respect, including a fault, as in a consummate fool."
+     }
+    }
+   ],
    "number": 12,
    "previous": "79faf45f",
    "next": "6959a8f9",
@@ -715,6 +1126,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -774,7 +1186,47 @@
     }
    ],
    "explanation": "To vouch for something is to stand behind it with your own word, and the phrase is still common in this pattern, as when someone vouches for a friend’s honesty. Darcy will stand behind his understanding, but not his temper, by which he means his settled nature rather than a fit of anger. “Too little yielding” is a quiet way of saying that he does not bend or forgive easily. Refusing to vouch for himself sounds like modesty, yet the phrase about “the convenience of the world” carries less regret than pride, since it is the world, not Darcy, that will have to adjust.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "promises-and-trust/k/swear+vouch+testify",
+     "gloss": "promising or declaring solemnly, offering personal assurance, and giving evidence",
+     "parting": "You can swear to a fact, vouch for it or testify to it. What differs is whether you make a personal oath or claim, put your credibility behind someone or something, or give evidence, often formally. To swear is to make a solemn, personal promise or statement of your own, as if under oath. To vouch is to give personal assurance about someone’s character or the truth of an account, at the risk of sharing the blame if you turn out to be wrong. Testify means giving evidence, usually as a witness in court, where a witness’s words become part of the record.",
+     "test": "Making a solemn promise or claim of your own? *Swear*. Staking your reputation on someone’s good character or the truth of an account? *Vouch*. Giving evidence, usually in court? *Testify*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "swear",
+       "met": false
+      },
+      {
+       "word": "vouch",
+       "met": true
+      },
+      {
+       "word": "testify",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making a solemn promise or claim of your own?",
+        "answer": "Swear"
+       },
+       {
+        "question": "Staking your reputation on someone’s good character or the truth of an account?",
+        "answer": "Vouch"
+       },
+       {
+        "question": "Giving evidence, usually in court?",
+        "answer": "Testify"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "6959a8f9",
    "next": "4bd08664",
@@ -811,7 +1263,51 @@
     }
    ],
    "explanation": "A propensity is a tendency to do something, as in a propensity for gossip or a propensity to exaggerate. Elizabeth takes Darcy’s general remark about human nature, “a tendency to some particular evil,” and hands it back to him in a sharper, more formal word, so his reflection becomes a charge against him. Propensity is more formal than tendency and suits a settled leaning of character rather than a passing mood. “To hate every body” is a deliberate exaggeration. Darcy smiles as he returns the accusation in the same form: her defect is to misunderstand people “wilfully,” on purpose.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/propensity+proclivity+penchant",
+     "gloss": "a tendency to act, a habitual leaning, a strong liking, and temperament or inclination",
+     "parting": "Propensity, proclivity, penchant and disposition all name tendencies or leanings, and a person might have a propensity, a proclivity or a penchant for hard work, as well as a disposition to work hard. Each word has its own emphasis, however. A propensity is a tendency to act in a particular way, as in a propensity to save or to deceive. A proclivity is a leaning toward an activity or behavior; it often appears with disapproved habits, but the word can be neutral. A penchant is a liking or taste. People usually say “a penchant for” something and often use the phrase lightly, as in a penchant for hats. Disposition can describe someone’s usual temperament, as in a sunny disposition, or a readiness to act, as in a disposition to argue.",
+     "test": "Which words can describe an inclination to wander? Propensity, proclivity, penchant or disposition. An often lighthearted way to describe a liking or taste for something? Penchant. Someone’s usual temperament? Disposition. Proclivity often appears with habits the speaker frowns on.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "propensity",
+       "met": true
+      },
+      {
+       "word": "proclivity",
+       "met": false
+      },
+      {
+       "word": "penchant",
+       "met": false
+      },
+      {
+       "word": "disposition",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which words can describe an inclination to wander?",
+        "answer": "Propensity, proclivity, penchant or disposition"
+       },
+       {
+        "question": "An often lighthearted way to describe a liking or taste for something?",
+        "answer": "Penchant"
+       },
+       {
+        "question": "Someone’s usual temperament?",
+        "answer": "Disposition"
+       }
+      ],
+      "rest": "Proclivity often appears with habits the speaker frowns on."
+     }
+    }
+   ],
    "number": 15,
    "previous": "fd77841a",
    "next": "92d6b59f",
@@ -865,6 +1361,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -933,6 +1430,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -984,7 +1482,47 @@
     }
    ],
    "explanation": "Mr. Collins is obsequious toward Lady Catherine, too eager to please someone he regards as his superior. Austen calls that eagerness “obsequiousness.” Lady Catherine’s gift of a living, an income-bearing church post, has raised Mr. Collins’s opinion of both her importance and his own. His veneration, deep reverence, for his patroness coexists with self-importance. Austen’s balanced pairs—“pride and obsequiousness, self-importance and humility”—give a muddled character a tidy verbal pattern.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/unctuous+obsequious+servile",
+     "gloss": "insincere smoothness, excessive eagerness to please or slavish submission",
+     "parting": "Unctuous, obsequious and servile can all criticize a manner that tries too hard to please. Unctuous emphasizes smooth, oily flattery or concern that seems insincere. Obsequious stresses being overly eager to please or obey. Servile closely overlaps with obsequious, often making that submissiveness sound degrading. A fawning manner may fit all three.",
+     "test": "Chiefly oily, seemingly insincere charm? Unctuous. Excessive eagerness to please or obey? Obsequious or servile. Which word often makes submission sound especially degrading? Servile.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unctuous",
+       "met": false
+      },
+      {
+       "word": "obsequious",
+       "met": true
+      },
+      {
+       "word": "servile",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Chiefly oily, seemingly insincere charm?",
+        "answer": "Unctuous"
+       },
+       {
+        "question": "Excessive eagerness to please or obey?",
+        "answer": "Obsequious or servile"
+       },
+       {
+        "question": "Which word often makes submission sound especially degrading?",
+        "answer": "Servile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "5f48f7de",
    "next": "f4a2f706",
@@ -1021,7 +1559,47 @@
     }
    ],
    "explanation": "Attend here means pay attention, not merely be present. Mr. Collins apologizes instead of attending to the dance, so his politeness leaves him making further mistakes. “Mortification” is acute embarrassment; Elizabeth suffers it because of her partner’s performance rather than her own error. The “exstacy,” the printing’s spelling of ecstasy, at being released matches the exaggerated misery of the two dances.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/heed+mark+regard",
+     "gloss": "taking notice, looking steadily at something or judging it, and paying attention",
+     "parting": "Heed and attend can both mean to pay attention, while regard leans toward looking closely or viewing something in a certain way. Heed often emphasizes taking notice of advice, warnings or other information that matters; acting on it may follow, though that is not required. Regard can mean to look at attentively or to consider in a particular way. Attend emphasizes directing your focus, especially when you are listening, and is commonly followed by “to.” The same words can be attended to and heeded; in the senses compared here, regard is about looking or judging.",
+     "test": "Which word stresses taking a warning seriously? Heed. Looking attentively at something or viewing it in a particular way? Regard. Paying attention to what someone says? Heed or attend.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heed",
+       "met": false
+      },
+      {
+       "word": "regard",
+       "met": false
+      },
+      {
+       "word": "attend",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word stresses taking a warning seriously?",
+        "answer": "Heed"
+       },
+       {
+        "question": "Looking attentively at something or viewing it in a particular way?",
+        "answer": "Regard"
+       },
+       {
+        "question": "Paying attention to what someone says?",
+        "answer": "Heed or attend"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "d5da4242",
    "next": "3fbbef1d",
@@ -1058,7 +1636,47 @@
     }
    ],
    "explanation": "Taciturn describes someone who says little, often by habit. Elizabeth jokingly claims that she and Darcy share that disposition, while her own teasing keeps the conversation going. She invents a grand reason for their silence: they wait for a remark worthy of posterity, with a proverb’s éclat, or dazzling success. Archly marks her playful, knowing tone. Taciturn concerns the amount someone says; reticent more often emphasizes what they hold back.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/reserved+reticent+taciturn",
+     "gloss": "restrained in expression, reluctant to speak freely and inclined to say little",
+     "parting": "Reserved, reticent and taciturn overlap in describing people who reveal or say little. Reserved emphasizes restraint in showing feelings or opinions. Reticent emphasizes reluctance to speak freely or disclose information. Taciturn emphasizes saying little, often as a habit. The same quiet person may fit all three, while a talkative person may be reserved about feelings or reticent on one subject. None requires a lifelong trait.",
+     "test": "Slow to reveal personal thoughts or feelings? Reserved or reticent. Which word emphasizes reluctance to disclose information about a particular subject? Reticent. Saying little, often habitually? Taciturn. Someone who talks a great deal can still hold back on one subject.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reserved",
+       "met": false
+      },
+      {
+       "word": "reticent",
+       "met": false
+      },
+      {
+       "word": "taciturn",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Slow to reveal personal thoughts or feelings?",
+        "answer": "Reserved or reticent"
+       },
+       {
+        "question": "Which word emphasizes reluctance to disclose information about a particular subject?",
+        "answer": "Reticent"
+       },
+       {
+        "question": "Saying little, often habitually?",
+        "answer": "Taciturn"
+       }
+      ],
+      "rest": "Someone who talks a great deal can still hold back on one subject."
+     }
+    }
+   ],
    "number": 20,
    "previous": "f4a2f706",
    "next": "6d5ac708",
@@ -1104,7 +1722,86 @@
     }
    ],
    "explanation": "Prejudice is a judgment or bias formed before you have weighed the evidence fairly. Elizabeth asks whether it blinds Darcy, while his cautious “I hope not” is less certain than his earlier “I am.” She has reminded him that his resentment is “unappeasable,” unable to be calmed, which makes a mistaken judgment especially troubling. Incumbent on means required of someone as a duty: she argues that a man who never changes his opinion must take special care to judge fairly at first. The irony is that her searching questions about his fairness leave her own first impressions unexamined.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/preconception+prejudice+bias",
+     "gloss": "an idea or expectation formed beforehand, a judgment without good grounds, or a tendency to favor one side",
+     "parting": "Preconception, prejudice and bias all affect how people judge things, yet they are not the same. A preconception is an idea or expectation formed beforehand, especially before someone has enough knowledge or experience; it may prove right. A prejudice is an opinion or leaning someone forms or holds on to without good reason; it is often unfavorable, though it can be favorable. A bias is a tendency to favor one side or interpretation, whether consciously or not. The same unfair judgment can be both a prejudice and a bias: calling it a prejudice questions the reasons behind it, while calling it a bias draws attention to which side it favors. Bias need not arise before evidence is available.",
+     "test": "An expectation formed beforehand? Preconception. Which word emphasizes that an opinion is held without good reason? Prejudice. A tendency to favor one side? Bias. The same unfair judgment can be both prejudice and bias.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "preconception",
+       "met": false
+      },
+      {
+       "word": "prejudice",
+       "met": true
+      },
+      {
+       "word": "bias",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An expectation formed beforehand?",
+        "answer": "Preconception"
+       },
+       {
+        "question": "Which word emphasizes that an opinion is held without good reason?",
+        "answer": "Prejudice"
+       },
+       {
+        "question": "A tendency to favor one side?",
+        "answer": "Bias"
+       }
+      ],
+      "rest": "The same unfair judgment can be both prejudice and bias."
+     }
+    },
+    {
+     "id": "freedom-and-constraint/k/incumbent+obligatory+bound",
+     "gloss": "a duty that falls to someone, something required or someone obliged to act",
+     "parting": "The same obligation can be stated in different sentence patterns with incumbent, obligatory and bound. Saying that it is incumbent on someone to act names the person who carries the duty; the wording is formal. Obligatory describes the action or requirement: attendance is obligatory. Bound describes someone obliged to act: bound by a promise, bound to help. Any of the three can apply to moral or legal duties; where the obligation comes from does not set them apart. Incumbent also describes a current officeholder, and “bound to” can express certainty in other uses.",
+     "test": "Formally describing a duty that falls to someone? Incumbent. Describing something a person is required to do? Obligatory. Describing the person obliged to act? Bound. All three can express the same duty. Compare “It is incumbent on her to help” with “Helping is obligatory for her” and “She is bound to help.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incumbent",
+       "met": true
+      },
+      {
+       "word": "obligatory",
+       "met": false
+      },
+      {
+       "word": "bound",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formally describing a duty that falls to someone?",
+        "answer": "Incumbent"
+       },
+       {
+        "question": "Describing something a person is required to do?",
+        "answer": "Obligatory"
+       },
+       {
+        "question": "Describing the person obliged to act?",
+        "answer": "Bound"
+       }
+      ],
+      "rest": "All three can express the same duty. Compare “It is incumbent on her to help” with “Helping is obligatory for her” and “She is bound to help.”"
+     }
+    }
+   ],
    "number": 21,
    "previous": "3fbbef1d",
    "next": "2e6e2255",
@@ -1178,7 +1875,59 @@
     }
    ],
    "explanation": "To sanction something is to approve or authorize it. Mr. Collins imagines the express, or explicitly stated, authority of Elizabeth’s parents making his proposal acceptable, as if marriage needed a stamp instead of Elizabeth’s consent. His awkward gallantry answers her claim to be a rational creature with another compliment. The noun has a contrasting use in sanctions, penalties imposed to enforce a rule or policy; here sanctioned plainly means approved.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/endorse+back+underwrite",
+     "gloss": "expressing approval, giving support, providing funds or guaranteeing payment, and authorizing",
+     "parting": "Endorse, back, underwrite and sanction describe support with different emphases. To endorse something is to express approval or support for it, often publicly. Back is broader: support may be moral, practical or financial. Underwrite emphasizes financing or guaranteeing financial support, including taking on an insurance risk. To sanction something is to use one’s authority to approve or allow it. These acts can overlap: endorsing a plan is one way of backing it, and underwriting it can be a way of backing it financially.",
+     "test": "Publicly declaring support for a candidate? Endorse or back. The broad word for supporting someone in words, money or action? Back. Committing the funds to cover a project’s costs? Back or underwrite. Accepting an insurance risk? Underwrite. Having the power to give official permission and granting it? Sanction.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "endorse",
+       "met": false
+      },
+      {
+       "word": "back",
+       "met": false
+      },
+      {
+       "word": "underwrite",
+       "met": false
+      },
+      {
+       "word": "sanction",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Publicly declaring support for a candidate?",
+        "answer": "Endorse or back"
+       },
+       {
+        "question": "The broad word for supporting someone in words, money or action?",
+        "answer": "Back"
+       },
+       {
+        "question": "Committing the funds to cover a project’s costs?",
+        "answer": "Back or underwrite"
+       },
+       {
+        "question": "Accepting an insurance risk?",
+        "answer": "Underwrite"
+       },
+       {
+        "question": "Having the power to give official permission and granting it?",
+        "answer": "Sanction"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 23,
    "previous": "2e6e2255",
    "next": "702a5c7e",
@@ -1236,6 +1985,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1274,6 +2024,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1363,6 +2114,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1443,6 +2195,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1520,6 +2273,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1575,7 +2329,47 @@
     }
    ],
    "explanation": "To jilt someone is to drop a lover, especially one who has been led to expect marriage. The word puts the blame on the person who leaves. Being “crossed in love,” disappointed in it, gives a girl “a sort of distinction among her companions.” Mr. Bennet turns that upside down by recommending Wickham as someone who would jilt Elizabeth creditably, in a way that does him credit. His daughters’ disappointments become accomplishments in a contest where Elizabeth must not let Jane get ahead.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/jilt+spurn+leave",
+     "gloss": "suddenly abandoning a lover, rejecting someone with contempt, and going away or ending a relationship",
+     "parting": "Jilt, spurn and leave can all mean turning away from someone, though they differ in tone and whether a relationship has already begun. To jilt is to abandon a lover abruptly, especially after a promise of marriage. To spurn is to reject someone or something with contempt; a relationship need not have begun. Leave is the plain word for ending a relationship; it does not say how the partners split up or who, if anyone, was to blame.",
+     "test": "Which word emphasizes how abruptly someone abandons a lover? *Jilt*. Rejecting someone with contempt? *Spurn*. A plain word for ending a relationship that tells you nothing about abruptness or contempt? *Leave*. Jilt emphasizes abrupt abandonment and spurn emphasizes contemptuous rejection, while leave states the departure without specifying either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jilt",
+       "met": true
+      },
+      {
+       "word": "spurn",
+       "met": false
+      },
+      {
+       "word": "leave",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes how abruptly someone abandons a lover?",
+        "answer": "Jilt"
+       },
+       {
+        "question": "Rejecting someone with contempt?",
+        "answer": "Spurn"
+       },
+       {
+        "question": "A plain word for ending a relationship that tells you nothing about abruptness or contempt?",
+        "answer": "Leave"
+       }
+      ],
+      "rest": "Jilt emphasizes abrupt abandonment and spurn emphasizes contemptuous rejection, while leave states the departure without specifying either."
+     }
+    }
+   ],
    "number": 28,
    "previous": "c6c47a8f",
    "next": "4a7c361b",
@@ -1637,6 +2431,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1705,7 +2500,86 @@
     }
    ],
    "explanation": "Mercenary describes acting chiefly for financial gain where some better motive is expected, and in “matrimonial affairs” it means marrying for money rather than love. Elizabeth throws her aunt’s word back at her and asks where the line falls. Prudent means sensible about the future, so a prudent marriage is one the couple can afford. Her second question repeats the first with nouns, setting discretion, good judgment, against avarice, greed for wealth seen as a vice. Elizabeth makes it sound as though Wickham cannot win. Without money his choice would be imprudent, yet choosing money makes him look mercenary. Her aunt’s question is how much the money explains.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/miserly+grasping+mercenary+rapacious",
+     "gloss": "extreme reluctance to spend, greedy desire for more, putting money over other concerns and aggressive greed",
+     "parting": "Miserly, grasping, mercenary and rapacious can all criticize the way people handle money, whether they hoard it, grab for more or put financial gain first. Miserly describes extreme reluctance to spend or give money. Grasping condemns greed for more money or possessions. Mercenary criticizes putting financial gain ahead of other considerations, as in a mercenary marriage or career choice. Rapacious emphasizes aggressive greed, often with disregard for those who suffer. These qualities can coexist: a landlord may hoard money, seek more of it and pursue it ruthlessly.",
+     "test": "Extremely reluctant to spend or give? *Miserly*. Aggressively reaching for more money or possessions? *Grasping* or *rapacious*. Putting financial gain ahead of other considerations? *Mercenary*. Is the emphasis on the aggression of someone’s greed? *Rapacious*. The same person may deserve several of these descriptions.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "miserly",
+       "met": false
+      },
+      {
+       "word": "grasping",
+       "met": false
+      },
+      {
+       "word": "mercenary",
+       "met": true
+      },
+      {
+       "word": "rapacious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely reluctant to spend or give?",
+        "answer": "Miserly"
+       },
+       {
+        "question": "Aggressively reaching for more money or possessions?",
+        "answer": "Grasping or rapacious"
+       },
+       {
+        "question": "Putting financial gain ahead of other considerations?",
+        "answer": "Mercenary"
+       },
+       {
+        "question": "Is the emphasis on the aggression of someone’s greed?",
+        "answer": "Rapacious"
+       }
+      ],
+      "rest": "The same person may deserve several of these descriptions."
+     }
+    },
+    {
+     "id": "generosity-and-meanness/k/cupidity+greed",
+     "gloss": "an everyday word for wanting too much and a formal word for the vice of craving wealth",
+     "parting": "Greed is the everyday word for wanting more than one needs, and avarice the formal name for that wanting as a vice fixed on wealth. Greed is the plain, everyday word and can apply to anything: greed for food, money, power, attention or anything else. Avarice is more formal than greed. It refers specifically to craving money or possessions, presents that craving as a vice and is a traditional name for one of the seven deadly sins. Even a single act can show avarice.",
+     "test": "Wanting too much of anything, said plainly? *Greed*. A formal word that treats an extreme desire for wealth as a vice? *Avarice*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "greed",
+       "met": false
+      },
+      {
+       "word": "avarice",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wanting too much of anything, said plainly?",
+        "answer": "Greed"
+       },
+       {
+        "question": "A formal word that treats an extreme desire for wealth as a vice?",
+        "answer": "Avarice"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "4a7c361b",
    "next": "40af4788",
@@ -1788,7 +2662,74 @@
     }
    ],
    "explanation": "Impertinence names disrespectful behavior, including intrusive questions about another person’s affairs. To trifle with someone is to treat them lightly. “Dignified impertinence” joins grand manner to rudeness: Lady Catherine’s rank does not make her question less intrusive. Astonished describes strong surprise; here she is startled by no more than a polite dodge about Elizabeth’s age. The response reveals how seldom anyone refuses her a direct answer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/impertinent+impudent+cheeky",
+     "gloss": "disrespect, often in taking a liberty, or similar disrespect with an emphasis on bold cheek",
+     "parting": "The same rude remark, reply or manner can be called either impertinent or impudent. Impertinent often highlights an unwarranted liberty, such as an intrusive question, while impudent often brings out bold, unembarrassed cheek. Neither quality belongs only to one of them, and neither word is always harsher. Impertinent also means irrelevant in a separate formal sense that impudent does not share.",
+     "test": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question? Impertinent. Do you want to emphasize the bold cheek in a disrespectful reply? Impudent. Either word can often describe the same rudeness, though only impertinent can mean irrelevant.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "impertinent",
+       "met": true
+      },
+      {
+       "word": "impudent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Do you especially want to criticize an unwarranted liberty, such as an intrusive question?",
+        "answer": "Impertinent"
+       },
+       {
+        "question": "Do you want to emphasize the bold cheek in a disrespectful reply?",
+        "answer": "Impudent"
+       }
+      ],
+      "rest": "Either word can often describe the same rudeness, though only impertinent can mean irrelevant."
+     }
+    },
+    {
+     "id": "surprise/k/surprised+astonished+amazed",
+     "gloss": "surprise at the unexpected, great surprise and great surprise often mixed with wonder",
+     "parting": "All three words describe how someone feels when something unexpected happens. Surprised is the broadest of the three; the feeling may be mild or strong, welcome or unwelcome. Astonished and amazed both emphasize great surprise and can often replace each other. Either may express admiration, disbelief or dismay: astonished at someone’s skill and amazed at someone’s skill can convey the same response. Amazed often carries a note of wonder.",
+     "test": "A general reaction to something unexpected? Surprised. Emphasizing great surprise? Astonished or amazed. Context tells us whether the response is admiring, doubtful or distressed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surprised",
+       "met": false
+      },
+      {
+       "word": "astonished",
+       "met": true
+      },
+      {
+       "word": "amazed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A general reaction to something unexpected?",
+        "answer": "Surprised"
+       },
+       {
+        "question": "Emphasizing great surprise?",
+        "answer": "Astonished or amazed"
+       }
+      ],
+      "rest": "Context tells us whether the response is admiring, doubtful or distressed."
+     }
+    }
+   ],
    "number": 32,
    "previous": "40af4788",
    "next": "d8bf0155",
@@ -1825,7 +2766,39 @@
     }
    ],
    "explanation": "A penance is a hardship someone takes on to make up for a wrong, especially as a religious practice, and the word is often used more loosely for any tiresome duty that feels like a punishment. Elizabeth can explain Darcy’s company on her walks only as “wilful ill-nature,” deliberate unkindness, or as “a voluntary penance,” a punishment he has chosen for himself. Either way she assumes he cannot enjoy it. The joke works because she is so sure he dislikes her company that self-punishment seems the likeliest reason.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/penance+remorse",
+     "gloss": "an act of atonement and a feeling of deep regret for a wrong",
+     "parting": "Remorse and penance can both follow a wrong, one in the heart and one in the hands: the first is felt, the second is done. Remorse is the painful regret a person feels over a wrong of their own. Penance can be something a person does to make up for a wrong, such as freely chosen self-denial or prayers a priest assigns after confession. In looser speech, it can also be any tiresome task that feels like a punishment. Remorse may lead to penance, and penance may be done with little remorse.",
+     "test": "Something you do to make up for a wrong, whether you choose it or someone assigns it? *Penance*. Painful regret over a wrong you did? *Remorse*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "penance",
+       "met": true
+      },
+      {
+       "word": "remorse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Something you do to make up for a wrong, whether you choose it or someone assigns it?",
+        "answer": "Penance"
+       },
+       {
+        "question": "Painful regret over a wrong you did?",
+        "answer": "Remorse"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "a5269d5a",
    "next": "79213e00",
@@ -1862,7 +2835,47 @@
     }
    ],
    "explanation": "Ardently is the adverb of ardent: Darcy declares the intensity of his admiration and love. The declaration arrives as a defeat. “In vain have I struggled” puts his resistance first; “my feelings will not be repressed” admits that he can no longer hold them down. Only then does he name the love itself. Elizabeth stares, blushes—“coloured”—and doubts before falling silent. The crowded sequence of reactions answers his forceful speech without yet giving him a reply.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/avid+keen+ardent",
+     "gloss": "eager interest, enthusiasm and passionate devotion",
+     "parting": "An avid, keen or ardent fan is a devoted one, and one fan can be all three. What sets them apart is the kind of feeling. Avid can suggest hunger, as in a reader who devours books, and its noun avidity can tip into greed. Keen expresses strong interest or liking: a keen gardener, keen on tennis. That interest may be brief or lasting. Ardent suggests burning devotion or desire for a person, a cause or a pursuit: an ardent admirer, an ardent friend.",
+     "test": "An eager appetite, as when a reader devours books? *Avid*. A reader with a strong interest in books? *Avid* or *keen*. Burning devotion or desire? *Ardent*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "avid",
+       "met": false
+      },
+      {
+       "word": "keen",
+       "met": false
+      },
+      {
+       "word": "ardent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An eager appetite, as when a reader devours books?",
+        "answer": "Avid"
+       },
+       {
+        "question": "A reader with a strong interest in books?",
+        "answer": "Avid or keen"
+       },
+       {
+        "question": "Burning devotion or desire?",
+        "answer": "Ardent"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "d8bf0155",
    "next": "0ef0403e",
@@ -1899,7 +2912,47 @@
     }
    ],
    "explanation": "Elizabeth’s charge of “selfish disdain” makes Darcy’s treatment of other people a matter of looking down on them. Their feelings have counted for too little because he considers himself above them. Disapproval can reject conduct; disdain adds that sense of superiority. Her speech turns his manners into evidence, building from the first meeting to a dislike strong enough to make marriage unthinkable.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/disdain+scorn+contempt",
+     "gloss": "the feeling that something is beneath notice, a low opinion often shown through mockery or flat rejection, and disrespect for what seems unworthy",
+     "parting": "Disdain, scorn and contempt are ways of looking down on someone or something, and an offer can meet any of the three. The choice depends on what the speaker wants to emphasize about that judgment. Contempt is the broad word for regarding something as worthless or despicable, and it can stay a private feeling. Disdain looks down from a height, treating someone or something as beneath notice: a disdainful glance, disdain for small talk. Scorn often brings that low opinion out into the open, in mockery or flat rejection: pour scorn on a plan, scorn an offer.",
+     "test": "Looking down on something as beneath you? *Disdain*. Does mockery or indignant rejection bring a low opinion into the open? *Scorn*. The broad word for feeling that something is unworthy of respect? *Contempt*. An offer can meet any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disdain",
+       "met": true
+      },
+      {
+       "word": "scorn",
+       "met": false
+      },
+      {
+       "word": "contempt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking down on something as beneath you?",
+        "answer": "Disdain"
+       },
+       {
+        "question": "Does mockery or indignant rejection bring a low opinion into the open?",
+        "answer": "Scorn"
+       },
+       {
+        "question": "The broad word for feeling that something is unworthy of respect?",
+        "answer": "Contempt"
+       }
+      ],
+      "rest": "An offer can meet any of the three."
+     }
+    }
+   ],
    "number": 35,
    "previous": "79213e00",
    "next": "859d1b9a",
@@ -1971,6 +3024,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2005,6 +3059,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2090,6 +3145,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2219,7 +3275,55 @@
     }
    ],
    "explanation": "Nettled means stung into irritation, borrowing the image of a nettle’s stinging hairs. Miss Bingley tries to recommend herself by criticizing Elizabeth, but succeeds only in irritating Darcy. Austen’s “angry people are not always wise” turns anger into an explanation of her bad judgment. Her continued goading draws out the compliment she least wants to hear, so the sting returns to her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/nettle+vex+irritate",
+     "gloss": "a sting of annoyance, often to pride, annoying or troubling, getting on someone’s nerves or making skin sore, and informally stirring up annoyance or anger",
+     "parting": "Nettle, vex, irritate and rile all describe making someone annoyed or angry, and the same careless remark can nettle, vex, irritate or rile someone. They differ in tone and in what they stress. Nettle often suggests a sharp sting to pride and is common as nettled. Vex means to annoy or trouble someone and can include worry, as when a doubt refuses to go away. Irritate is the plain verb for getting on someone’s nerves, often through little annoyances that keep happening, and it also means to make skin or eyes sore. Rile is informal and often appears as riled up, emphasizing that someone’s anger has been stirred.",
+     "test": "A sharp sting, often to pride? *Nettle*. Trouble someone with a nagging doubt? *Vex*. Which plain verb can mean either getting on someone’s nerves or making skin sore? *Irritate*. Stir up annoyance or anger, said informally? *Rile*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nettle",
+       "met": true
+      },
+      {
+       "word": "vex",
+       "met": false
+      },
+      {
+       "word": "irritate",
+       "met": false
+      },
+      {
+       "word": "rile",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sharp sting, often to pride?",
+        "answer": "Nettle"
+       },
+       {
+        "question": "Trouble someone with a nagging doubt?",
+        "answer": "Vex"
+       },
+       {
+        "question": "Which plain verb can mean either getting on someone’s nerves or making skin sore?",
+        "answer": "Irritate"
+       },
+       {
+        "question": "Stir up annoyance or anger, said informally?",
+        "answer": "Rile"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 40,
    "previous": "8f82cddd",
    "next": "4498e92d",
@@ -2277,6 +3381,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2332,7 +3437,51 @@
     }
    ],
    "explanation": "To elope is to run away secretly with a lover, traditionally to marry without the family’s consent. Elizabeth’s broken sentence, with its dashes and the repeated “of,” shows how hard the news is to say aloud. All she can add is that Lydia has “thrown herself into the power of” Mr. Wickham, a phrase that stresses danger rather than romance. Lydia has run away with Wickham, and Elizabeth cannot count on him to marry her. In Austen’s day an elopement could bring scandal on the whole family, not only on the couple. Today the word has softened, and people who elope may simply marry quietly with no guests.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/elope+run-away+abscond",
+     "gloss": "romantic escape or a private wedding, flight in general, and a secret departure",
+     "parting": "Elope, run away and abscond can all describe running off, though they differ in purpose and tone. To elope is to run off to get married or to run away with a lover, traditionally against a family’s wishes; today it can also mean simply marrying privately, with few or no guests. To run away is the general phrase for fleeing—from home, from school, from danger or to sea. To abscond is to leave secretly, especially to escape arrest, custody or an obligation. It is formal and often carries an accusing tone; someone who absconds may take money or property, though that is not required.",
+     "test": "Running off with a lover? *Elope* or *run away*. Which word can also mean marrying privately, even without running off? *Elope*. Fleeing in general? *Run away*. The formal word for slipping away to evade arrest, custody or an obligation? *Abscond*. Taking money or property is not required.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elope",
+       "met": true
+      },
+      {
+       "word": "run away",
+       "met": false
+      },
+      {
+       "word": "abscond",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Running off with a lover?",
+        "answer": "Elope or run away"
+       },
+       {
+        "question": "Which word can also mean marrying privately, even without running off?",
+        "answer": "Elope"
+       },
+       {
+        "question": "Fleeing in general?",
+        "answer": "Run away"
+       },
+       {
+        "question": "The formal word for slipping away to evade arrest, custody or an obligation?",
+        "answer": "Abscond"
+       }
+      ],
+      "rest": "Taking money or property is not required."
+     }
+    }
+   ],
    "number": 42,
    "previous": "4498e92d",
    "next": "3a817342",
@@ -2369,7 +3518,47 @@
     }
    ],
    "explanation": "Insufferable means too unpleasant to put up with. Elizabeth applies it to condolence, expressions of sympathy for the family’s misfortune. She suspects that sympathy may hide enjoyment, which is why she pictures the neighbors triumphing “at a distance.” The middle sentence is balanced and clipped: “Assistance is impossible; condolence, insufferable.” The comma stands in for a second “is,” making the refusal brisk and final. “One cannot see too little of one’s neighbours” means the fewer visits the better.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/insufferable+unbearable+intolerable",
+     "gloss": "too much to bear (often said of irritating company), too hard to endure, and too much to endure or accept",
+     "parting": "Insufferable, unbearable and intolerable all mean too much to put up with. Unbearable often emphasizes the strain of enduring something; intolerable can emphasize that it is unacceptable and should not continue. Insufferable is familiar in complaints about irritating people or behavior, such as insufferable arrogance. These are tendencies, not separate kinds of suffering: heat, noise or company can be described by any of the three. Each can also exaggerate ordinary irritation.",
+     "test": "Which word is especially familiar in complaints about someone’s arrogance? Insufferable. Heat or noise too hard to endure? Insufferable, unbearable or intolerable. Which word often stresses that a state of affairs should not be allowed to continue? Intolerable.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "insufferable",
+       "met": true
+      },
+      {
+       "word": "unbearable",
+       "met": false
+      },
+      {
+       "word": "intolerable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word is especially familiar in complaints about someone’s arrogance?",
+        "answer": "Insufferable"
+       },
+       {
+        "question": "Heat or noise too hard to endure?",
+        "answer": "Insufferable, unbearable or intolerable"
+       },
+       {
+        "question": "Which word often stresses that a state of affairs should not be allowed to continue?",
+        "answer": "Intolerable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "82e8ad91",
    "next": "ae0bd9ad",
@@ -2436,6 +3625,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2496,7 +3686,86 @@
     }
    ],
    "explanation": "Heinous means exceptionally wicked or abhorrent, and it is usually said of serious crimes. Mr. Collins applies it to a girl’s running away, and advises her father to cast her off forever, in a letter that is supposed to console him. Augmented means increased, made greater by adding to what was there. The family’s trouble adds to his satisfaction that “a certain event of last November,” Elizabeth’s refusal, turned out as it did, since it spares him a share in the disgrace. “Reap the fruits” is the old image of harvest, of suffering what one’s own actions have grown. His letter of comfort turns into a letter of congratulation, addressed chiefly to himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/heinous+serious+wicked",
+     "gloss": "shockingly evil, grave, morally bad and grossly unjust",
+     "parting": "Serious, wicked, heinous and iniquitous can all describe the same wrong, depending on what a speaker wants to stress. Serious is the plain word for how much an offense matters, and in law a serious offense is one treated as grave. Wicked is an everyday word for someone or something judged morally bad; even a small act can be wicked, and the word can also be playful, as in a wicked sense of humor. Heinous describes something exceptionally evil or abhorrent, and usually applies to an act, especially a crime. Iniquitous describes something grossly unjust, often drawing attention to the unfairness of a law, tax or system.",
+     "test": "Exceptionally evil or abhorrent? *Heinous*. Grave in importance or consequences? *Serious*. Morally bad? *Wicked*. Condemning a rule or decision for its gross unfairness? *Iniquitous*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heinous",
+       "met": true
+      },
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "wicked",
+       "met": false
+      },
+      {
+       "word": "iniquitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exceptionally evil or abhorrent?",
+        "answer": "Heinous"
+       },
+       {
+        "question": "Grave in importance or consequences?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Morally bad?",
+        "answer": "Wicked"
+       },
+       {
+        "question": "Condemning a rule or decision for its gross unfairness?",
+        "answer": "Iniquitous"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "growth-and-decline/r/augment+increase",
+     "gloss": "adding to what is already there, in the formal word, and making or becoming greater, in the plain one",
+     "parting": "Augment and increase can both mean to make something greater in size, number or degree. They differ mainly in how formal they sound and what they emphasize. Augment is the more formal word and often emphasizes adding to an existing amount: extra musicians augment an orchestra; tutoring augments an income. Increase is also the everyday word for something becoming greater, as when the noise increases.",
+     "test": "Want the more formal word for making an existing amount greater, often by adding to it? Augment. Making or becoming greater, in the everyday word? Increase. Their meanings overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "augment",
+       "met": true
+      },
+      {
+       "word": "increase",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Want the more formal word for making an existing amount greater, often by adding to it?",
+        "answer": "Augment"
+       },
+       {
+        "question": "Making or becoming greater, in the everyday word?",
+        "answer": "Increase"
+       }
+      ],
+      "rest": "Their meanings overlap."
+     }
+    }
+   ],
    "number": 45,
    "previous": "ae0bd9ad",
    "next": "d0ceca3b",
@@ -2533,7 +3802,43 @@
     }
    ],
    "explanation": "Spiteful describes a wish to hurt or annoy, often from petty or personal ill will. Austen makes the supposed wishes for Lydia’s well-being come from spiteful old ladies, so their kindness is plainly a pose. Their wishes lose little of their force after her marriage because they still expect her to be miserable. For Lydia to “come upon the town,” be cast out to live on the streets, often as a prostitute, would have been better “for the advantage of conversation.” Even confinement on a distant farm becomes “the happiest alternative”: the happiness belongs to the gossipers. Spiteful often suggests petty or personal ill will; malicious emphasizes the intention to harm. Neither limits the damage to something small.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/vindictive+vengeful+spiteful",
+     "gloss": "retaliating or hurting deliberately, wanting revenge, and wishing to harm or annoy",
+     "parting": "Vindictive, vengeful and spiteful all describe wanting to hurt someone or get back at them, though they differ in how strongly they suggest revenge. Vindictive can mean seeking revenge, with a critical emphasis on retaliation or a grudge, and it can also describe deliberate hurtfulness; the retaliation need not go further than the original wrong. Vengeful describes wanting to pay someone back for a real or imagined wrong. Spiteful describes a wish to hurt or annoy, often from petty ill will, though the harm need not be small. A retaliatory remark may be vindictive, vengeful and spiteful.",
+     "test": "Seeking revenge? Vengeful or vindictive. Deliberately trying to hurt someone out of ill will? Vindictive or spiteful. A retaliatory remark can be all three; vindictive is critical and can mean either seeking revenge or being deliberately hurtful.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vindictive",
+       "met": false
+      },
+      {
+       "word": "vengeful",
+       "met": false
+      },
+      {
+       "word": "spiteful",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeking revenge?",
+        "answer": "Vengeful or vindictive"
+       },
+       {
+        "question": "Deliberately trying to hurt someone out of ill will?",
+        "answer": "Vindictive or spiteful"
+       }
+      ],
+      "rest": "A retaliatory remark can be all three; vindictive is critical and can mean either seeking revenge or being deliberately hurtful."
+     }
+    }
+   ],
    "number": 46,
    "previous": "ea6bc385",
    "next": "35258ab2",
@@ -2595,6 +3900,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2679,6 +3985,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2738,7 +4045,47 @@
     }
    ],
    "explanation": "To be affronted is to feel insulted, especially in one’s dignity. Charlotte’s “situation” and the expected “young olive-branch” refer to her pregnancy and the baby Mr. Collins expects, not to a peace offering. Mr. Bennet’s “pretend to be affronted” assumes that any offense Elizabeth shows will be put on, the reaction a well-behaved young lady is expected to perform when gossip touches her. “Missish” names the prim, easily shocked manner he asks her to avoid. His final question treats neighbors as a source of mutual amusement, exposing how little he understands her present feelings.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "gratitude-and-resentment/k/resentful+aggrieved+affronted",
+     "gloss": "bitterness, perceived unfairness and perceived insult",
+     "parting": "Resentful, aggrieved and affronted can all describe a reaction to a perceived wrong, and someone passed over for promotion may feel all three at once. Resentful suggests bitterness or ill will over a real or perceived wrong. The feeling often lasts, whether the person expresses it or keeps it to themselves. Aggrieved emphasizes the belief that one has been treated unfairly and has grounds for complaint. Affronted emphasizes taking personal offense, especially at an insult to one’s dignity or standing.",
+     "test": "Bitter because you feel unfairly treated? *Resentful* or *aggrieved*. Emphasizing that you have grounds for complaint? *Aggrieved*. Taking personal offense, especially at an insult to dignity? *Affronted*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resentful",
+       "met": false
+      },
+      {
+       "word": "aggrieved",
+       "met": false
+      },
+      {
+       "word": "affronted",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Bitter because you feel unfairly treated?",
+        "answer": "Resentful or aggrieved"
+       },
+       {
+        "question": "Emphasizing that you have grounds for complaint?",
+        "answer": "Aggrieved"
+       },
+       {
+        "question": "Taking personal offense, especially at an insult to dignity?",
+        "answer": "Affronted"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 49,
    "previous": "3585320f",
    "next": "d75d4146",
@@ -2812,7 +4159,47 @@
     }
    ],
    "explanation": "To relish something is to enjoy it keenly. The narrator suggests that Mr. Bennet might not have relished “domestic felicity,” happiness at home, if it had come in the strange shape of a sensible wife. The verb fits a man who has long enjoyed his wife’s foolishness as a private entertainment, so her improvement would have spoiled his fun. The last sentence works by delay. It begins as a wish that her daughters’ marriages had made her “sensible, amiable, well-informed,” and turns at “though perhaps” into the joke that her failure to change was lucky for him. It ends on a neat pair, “occasionally nervous and invariably silly.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/unction+gusto+relish",
+     "gloss": "hearty enjoyment or vigor, keen pleasure, and lively enthusiasm",
+     "parting": "You can eat the same meal with gusto, with relish or with zest, depending on whether you want to bring out hearty energy, keen pleasure or lively enthusiasm. Gusto is hearty energy in doing something: eating, singing, telling a story. Relish is keen pleasure, often savored. People can take that pleasure in something others find grim, as when bad news is told with relish. Zest is an eager, lively appetite, whether for one task or for life itself: a zest for life.",
+     "test": "Singing with hearty enthusiasm and energy? *Gusto* or *zest*. Keen pleasure, savored? *Relish*. An eager appetite for something, extending to life itself? *Zest*. More than one can fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gusto",
+       "met": false
+      },
+      {
+       "word": "relish",
+       "met": true
+      },
+      {
+       "word": "zest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Singing with hearty enthusiasm and energy?",
+        "answer": "Gusto or zest"
+       },
+       {
+        "question": "Keen pleasure, savored?",
+        "answer": "Relish"
+       },
+       {
+        "question": "An eager appetite for something, extending to life itself?",
+        "answer": "Zest"
+       }
+      ],
+      "rest": "More than one can fit."
+     }
+    }
+   ],
    "number": 51,
    "previous": "d75d4146",
    "next": "06a6b0a6",
@@ -2849,7 +4236,39 @@
     }
    ],
    "explanation": "To condescend to do something is to agree to what one regards as beneath one’s dignity. Lady Catherine sent the abusive letter, yet her eventual visit sounds like a favor granted from on high. To “wait on” someone is to pay a formal call. In “such a mistress” the narrator borrows Lady Catherine’s dismissive view of Elizabeth, now the lady of Pemberley. The imagined “pollution” belongs to her snobbery: Elizabeth and her relatives from “the city,” London’s business district, have entered its grounds. Austen lets Lady Catherine’s supposed graciousness expose the prejudice that survives her reconciliation.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/c/condescend+condescending",
+     "gloss": "doing what seems beneath you or treating someone as inferior, and showing a patronizing manner",
+     "parting": "Condescend and condescending are related forms that both involve looking down on something or someone, though the verb and the adjective often point to different things. To condescend to do something is to do what you regard as beneath your dignity. Condescend can also mean to treat someone with patronizing superiority, as in condescend to a colleague. Condescending is the usual adjective for that manner and can also be an -ing form of the verb. A person can condescend to explain something and give a condescending explanation: the first expression emphasizes their attitude toward doing it, the second their treatment of the listener.",
+     "test": "Doing something you think is beneath you? Condescend. Which adjective describes a superior, patronizing manner? Condescending. Compare “he condescended to explain” with “he was condescending in his explanation.” The first suggests he thought explaining beneath him. The second criticizes how he treated the listener. Condescend to someone can also mean to talk down to them.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "condescend",
+       "met": true
+      },
+      {
+       "word": "condescending",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Doing something you think is beneath you?",
+        "answer": "Condescend"
+       },
+       {
+        "question": "Which adjective describes a superior, patronizing manner?",
+        "answer": "Condescending"
+       }
+      ],
+      "rest": "Compare “he condescended to explain” with “he was condescending in his explanation.” The first suggests he thought explaining beneath him. The second criticizes how he treated the listener. Condescend to someone can also mean to talk down to them."
+     }
+    }
+   ],
    "number": 52,
    "previous": "06a04872",
    "next": null,

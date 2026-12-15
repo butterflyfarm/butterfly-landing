@@ -48,7 +48,55 @@
     }
    ],
    "explanation": "Prim describes a stiff, careful propriety, with everything buttoned and in its place, and Jo makes it vivid by comparing the grown-up lady she dreads to a China-aster, a neat, formal garden flower. Her speech is the opposite of the word: it tumbles out in one breathless run of exclamations, ending with her knitting needles rattling like castanets.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/punctilious+correct+formal",
+     "gloss": "careful attention to details of etiquette or duty, meeting accepted standards, ceremony or reserve, and stiff self-restraint",
+     "parting": "Punctilious, correct, formal and prim can all describe proper manners. Punctilious emphasizes exact attention to details of etiquette or duty. Correct means meeting accepted standards; it need not imply warmth or coldness. Formal emphasizes ceremony or reserve, sometimes stiffness. Prim is stiffly proper and often suggests disapproval of anything freer. A manner can be both formal and prim, while punctilious care can accompany warmth.",
+     "test": "Exact attention to details of etiquette or duty? Punctilious. Meeting accepted standards? Correct. Ceremony or reserve? Formal. Stiff propriety of manner? Formal or prim. Several may describe the same manner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "punctilious",
+       "met": false
+      },
+      {
+       "word": "correct",
+       "met": false
+      },
+      {
+       "word": "formal",
+       "met": false
+      },
+      {
+       "word": "prim",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exact attention to details of etiquette or duty?",
+        "answer": "Punctilious"
+       },
+       {
+        "question": "Meeting accepted standards?",
+        "answer": "Correct"
+       },
+       {
+        "question": "Ceremony or reserve?",
+        "answer": "Formal"
+       },
+       {
+        "question": "Stiff propriety of manner?",
+        "answer": "Formal or prim"
+       }
+      ],
+      "rest": "Several may describe the same manner."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "04aeb8cf",
@@ -85,7 +133,47 @@
     }
    ],
    "explanation": "To do something “in earnest” is to mean it. Mrs. March gives the girls the same road to travel and the same burdens to carry as in their game. But now the Celestial City, the pilgrims’ heavenly goal in Bunyan’s story, is the peace they can find by trying to be good. She even sets a date to see how far they get.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sincerity-and-flattery/k/earnest+wholehearted+heartfelt",
+     "gloss": "serious, unreserved and deeply felt",
+     "parting": "Earnest, wholehearted and heartfelt can all describe sincere feeling or commitment, though each highlights something different. Earnest emphasizes seriousness and conviction. Wholehearted points to having no reluctance and holding nothing back. Heartfelt stresses how deep the emotion runs. An apology can be all three: serious, unreserved and deeply felt. Describing a feeling this way does not mean approving of it; even dislike can be wholehearted.",
+     "test": "Serious and full of conviction? Earnest. Felt or done without reservation? Wholehearted. Deeply felt? Heartfelt. More than one may apply. Choose the word that brings out the quality you want to stress.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "earnest",
+       "met": true
+      },
+      {
+       "word": "wholehearted",
+       "met": false
+      },
+      {
+       "word": "heartfelt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and full of conviction?",
+        "answer": "Earnest"
+       },
+       {
+        "question": "Felt or done without reservation?",
+        "answer": "Wholehearted"
+       },
+       {
+        "question": "Deeply felt?",
+        "answer": "Heartfelt"
+       }
+      ],
+      "rest": "More than one may apply. Choose the word that brings out the quality you want to stress."
+     }
+    }
+   ],
    "number": 2,
    "previous": "d4f22c90",
    "next": "2b444da6",
@@ -122,7 +210,59 @@
     }
    ],
    "explanation": "To banish someone is to order them away from a place. Don Pedro, the cruel father, has to get Roderigo up out of the wreckage before he can order him out of the kingdom. Just before the two orders we hear the actor trying to save the play with a hurried “Don’t laugh!”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/k/ostracize+banish+exile",
+     "gloss": "social shunning, forced departure from a place, forced departure or life away from home, and exclusion from a group or occupation",
+     "parting": "Ostracize, banish, exile and blackball all describe ways of keeping someone out of a group or a place, or making them leave. To ostracize is to exclude someone socially, by shunning them or refusing to include or deal with them. To blackball is to vote against admitting someone to a club or group; more broadly, it can mean barring someone from a circle or occupation, and it can describe the same exclusion as ostracize. To banish is to send or drive someone away from a place, often by an order. To exile is to send someone away from their country or home, so a ruler may banish or exile the same person. Exile also names the condition of living away from home, whether forced or chosen, and a person living that way.",
+     "test": "Shun someone by pointedly refusing their company? *Ostracize*. Vote against admitting someone to a club? *Blackball*. Bar someone from a social circle by getting others to shun them? *Ostracize* or *blackball*. Order someone out of a room? *Banish*. Force someone to leave their country? *Banish* or *exile*. Someone can also choose to live in exile.",
+     "overlap": "Banish and exile can both describe sending someone away from their homeland. Ostracize and blackball can both describe social exclusion, while blackball also has the specific membership-vote sense.",
+     "words": [
+      {
+       "word": "ostracize",
+       "met": false
+      },
+      {
+       "word": "banish",
+       "met": true
+      },
+      {
+       "word": "exile",
+       "met": false
+      },
+      {
+       "word": "blackball",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Shun someone by pointedly refusing their company?",
+        "answer": "Ostracize"
+       },
+       {
+        "question": "Vote against admitting someone to a club?",
+        "answer": "Blackball"
+       },
+       {
+        "question": "Bar someone from a social circle by getting others to shun them?",
+        "answer": "Ostracize or blackball"
+       },
+       {
+        "question": "Order someone out of a room?",
+        "answer": "Banish"
+       },
+       {
+        "question": "Force someone to leave their country?",
+        "answer": "Banish or exile"
+       }
+      ],
+      "rest": "Someone can also choose to live in exile."
+     }
+    }
+   ],
    "number": 3,
    "previous": "04aeb8cf",
    "next": "b10f39bb",
@@ -159,7 +299,39 @@
     }
    ],
    "explanation": "To scorch something is to damage its surface with heat. Jo promised a cloud of little curls and delivers a row of “little scorched bundles.” The hair has come away with the papers. By the end of the sentence Meg has become the hairdresser’s “victim.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fire/k/scorch+burn",
+     "gloss": "marking or withering by heat, and any damage by fire or heat, or simply being on fire",
+     "parting": "“The iron scorched the shirt” and “the iron burned the shirt” can describe the same damage, with scorch drawing attention to the heat-marked surface. Burn is the general word when heat or fire causes damage, and it can also describe a fire while it is alight. Scorch usually emphasizes surface damage, such as browning or marking cloth, and it can also mean to dry or wither something with intense heat. Scorch does not mean the damage has to be slight.",
+     "test": "Leaving a brown mark on a shirt with a hot iron? *Scorch* or *burn*. Damage from fire or heat in general, or a fire being alight? *Burn*. Scorch emphasizes surface marking or withering, while burn can describe the same heat damage and much more.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "scorch",
+       "met": true
+      },
+      {
+       "word": "burn",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Leaving a brown mark on a shirt with a hot iron?",
+        "answer": "Scorch or burn"
+       },
+       {
+        "question": "Damage from fire or heat in general, or a fire being alight?",
+        "answer": "Burn"
+       }
+      ],
+      "rest": "Scorch emphasizes surface marking or withering, while burn can describe the same heat damage and much more."
+     }
+    }
+   ],
    "number": 4,
    "previous": "2b444da6",
    "next": "fb17d16e",
@@ -233,7 +405,47 @@
     }
    ],
    "explanation": "Aristocratic means belonging to the nobility or looking as if one did. Amy thinks even the tip of a nose can give its owner an air of high birth. The narrator takes the poor nose’s side for a moment. It is “doing its best to grow,” while Amy has to settle for drawing the straight profiles she admires.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "status-and-class/k/patrician+aristocratic+gentry",
+     "gloss": "established privilege, upper-class origin or style, and people of high social standing",
+     "parting": "Patrician, aristocratic and gentry all have to do with high social standing. Patrician and aristocratic overlap: either can describe an upper-class family or its manners. Patrician often suggests a long-established privileged family, especially in American use, while aristocratic points more directly to the aristocracy. Gentry is a collective noun for people of high social position, especially the traditional British class below the nobility; landed gentry refers specifically to landowners.",
+     "test": "An upper-class family or the bearing associated with it? Patrician or aristocratic. A noun for one member of a long-established wealthy American family? Patrician. People of high social position, especially the British class below the nobility? Gentry.",
+     "overlap": "A patrician face or an aristocratic manner need not establish the person’s ancestry.",
+     "words": [
+      {
+       "word": "patrician",
+       "met": false
+      },
+      {
+       "word": "aristocratic",
+       "met": true
+      },
+      {
+       "word": "gentry",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An upper-class family or the bearing associated with it?",
+        "answer": "Patrician or aristocratic"
+       },
+       {
+        "question": "A noun for one member of a long-established wealthy American family?",
+        "answer": "Patrician"
+       },
+       {
+        "question": "People of high social position, especially the British class below the nobility?",
+        "answer": "Gentry"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "fb17d16e",
    "next": "abb88fab",
@@ -271,7 +483,47 @@
     }
    ],
    "explanation": "A gruff voice sounds rough and abrupt. Mr. Laurence’s voice gets “gruffer than ever” just as Jo begins to feel less afraid. She has seen the twinkle in his eyes, and she is nearly as frank to his face as she was in front of his portrait.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/gruff+brusque+curt",
+     "gloss": "rough in voice or manner, abrupt with people, or brief in an unfriendly way",
+     "parting": "An abrupt reply can be gruff, brusque or curt; each emphasizes a different quality. Gruff suggests a rough, often low voice or a rough manner, which can still be friendly. Brusque highlights how abruptly or offhandedly someone deals with people, giving little time to courtesies. Curt stresses unfriendly brevity: a curt reply can make even a good-night sound dismissive. These qualities can occur together. There is no word count that makes a reply curt.",
+     "test": "A rough voice or manner? Gruff. Which word emphasizes an offhand way of dealing with people? Brusque. Unfriendly brevity? Curt. A single response can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gruff",
+       "met": true
+      },
+      {
+       "word": "brusque",
+       "met": false
+      },
+      {
+       "word": "curt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A rough voice or manner?",
+        "answer": "Gruff"
+       },
+       {
+        "question": "Which word emphasizes an offhand way of dealing with people?",
+        "answer": "Brusque"
+       },
+       {
+        "question": "Unfriendly brevity?",
+        "answer": "Curt"
+       }
+      ],
+      "rest": "A single response can be all three."
+     }
+    }
+   ],
    "number": 7,
    "previous": "0f6df799",
    "next": "5f6a9ca7",
@@ -308,7 +560,47 @@
     }
    ],
    "explanation": "A quaver is a tremble in the voice. Beth walks right up to Mr. Laurence, and only that small tremble betrays how much courage it takes. When she breaks off, the surprise is that she has forgotten her fears and is thinking of his loss.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/quaver+tremble+crack",
+     "gloss": "a wavering voice, a shaking voice or body, or a sudden break in the voice",
+     "parting": "Quaver, tremble and crack all describe a voice that does not hold steady. Quaver and tremble mean much the same thing for a shaking voice. Quaver draws attention to the wavering sound, and tremble can also describe shaking hands, lips or other parts of the body. A voice cracks when it breaks or changes pitch abruptly. The same voice can quaver or tremble and then crack, but a crack is a sudden change rather than ongoing unsteadiness.",
+     "test": "An unsteady, shaking voice? Quaver or tremble. Shaking in the hands or body? Tremble. An abrupt break or change of pitch in the voice? Crack.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "quaver",
+       "met": true
+      },
+      {
+       "word": "tremble",
+       "met": false
+      },
+      {
+       "word": "crack",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An unsteady, shaking voice?",
+        "answer": "Quaver or tremble"
+       },
+       {
+        "question": "Shaking in the hands or body?",
+        "answer": "Tremble"
+       },
+       {
+        "question": "An abrupt break or change of pitch in the voice?",
+        "answer": "Crack"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "abb88fab",
    "next": "9c4659d6",
@@ -345,7 +637,47 @@
     }
    ],
    "explanation": "Hearty describes warmth that holds nothing back, in this passage a kiss that settles a quarrel without a word. Jo’s first sentence echoes an old saying, from the Bible, that a quarrel should be settled before night, and the lines that follow show the reconciliation by what is left unsaid: neither sister speaks, and one “hearty kiss” carries the apology, the forgiveness and the forgetting.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cordial+hearty+effusive",
+     "gloss": "friendly, wholehearted or vigorous, and freely expressive",
+     "parting": "A warm welcome can be cordial, hearty or effusive and the same one can be all three. Cordial means warmly friendly and often sounds formal. Hearty emphasizes wholehearted or vigorous warmth, which need not be loud. Effusive emphasizes how freely and fully someone shows feeling, in words or through other behavior.",
+     "test": "Warmly friendly? *Cordial*. Wholehearted or vigorous warmth? *Hearty*. Showing feeling freely and fully? *Effusive*. More than one can fit the same welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cordial",
+       "met": false
+      },
+      {
+       "word": "hearty",
+       "met": true
+      },
+      {
+       "word": "effusive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Warmly friendly?",
+        "answer": "Cordial"
+       },
+       {
+        "question": "Wholehearted or vigorous warmth?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Showing feeling freely and fully?",
+        "answer": "Effusive"
+       }
+      ],
+      "rest": "More than one can fit the same welcome."
+     }
+    }
+   ],
    "number": 9,
    "previous": "5f6a9ca7",
    "next": "8664972c",
@@ -382,7 +714,47 @@
     }
    ],
    "explanation": "To be ambitious for someone is to want them to succeed. Mrs. March lets her daughters hear how much she wants for them before she tells them what counts as success. Money can be a fine thing, yet even a splendid house can fall short of being a home. What is “wanting” there is love.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ambition/k/ambitious+driven+pushy",
+     "gloss": "a strong desire to achieve, powerful motivation and too much pressure on others",
+     "parting": "Ambitious, driven and pushy can all describe people pursuing a goal. Ambitious emphasizes a strong desire to achieve; driven stresses powerful, persistent motivation. Either can be admired or criticized depending on the goal and its cost. To call someone pushy is to disapprove of how much pressure that person puts on others. Someone can be ambitious and driven without being pushy, or all three at once.",
+     "test": "Strong desire to achieve? Ambitious. Powerful, persistent motivation? Driven. Pressing too hard on other people? Pushy. The descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ambitious",
+       "met": true
+      },
+      {
+       "word": "driven",
+       "met": false
+      },
+      {
+       "word": "pushy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Strong desire to achieve?",
+        "answer": "Ambitious"
+       },
+       {
+        "question": "Powerful, persistent motivation?",
+        "answer": "Driven"
+       },
+       {
+        "question": "Pressing too hard on other people?",
+        "answer": "Pushy"
+       }
+      ],
+      "rest": "The descriptions can overlap."
+     }
+    }
+   ],
    "number": 10,
    "previous": "9c4659d6",
    "next": "c19912f8",
@@ -419,7 +791,59 @@
     }
    ],
    "explanation": "To relinquish something is to give it up, often with reluctance, and the formal word suits the mock-solemn tone of a newspaper notice. A missing cat becomes a “painful duty to record,” the thief is a villain who “basely” stole her, and the household gives up hope as it would for a person. The humor depends on every large word keeping a straight face about a cat.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "negotiation-and-agreement/k/waive+forgo+relinquish",
+     "gloss": "setting aside a right or rule, going without, giving up possession or control, and canceling what is owed",
+     "parting": "Waive, forgo, relinquish and remit all have to do with letting something go. Waive emphasizes not insisting on a right, claim or requirement. Forgo stresses going without something or refraining from taking it. Relinquish emphasizes giving up possession or control, willingly or unwillingly. Remit means to cancel a debt, tax or penalty. These words overlap: a claim may be forgone or relinquished, and a fee may be waived or remitted.",
+     "test": "Setting aside a requirement, as when a school excuses an applicant from the usual interview? Waive. Going without or refraining from taking something? Forgo. Giving up possession or control? Relinquish. Giving up a claim to property? Waive, forgo or relinquish. Canceling a fee that would otherwise be collected? Waive or remit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "waive",
+       "met": false
+      },
+      {
+       "word": "forgo",
+       "met": false
+      },
+      {
+       "word": "relinquish",
+       "met": true
+      },
+      {
+       "word": "remit",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Setting aside a requirement, as when a school excuses an applicant from the usual interview?",
+        "answer": "Waive"
+       },
+       {
+        "question": "Going without or refraining from taking something?",
+        "answer": "Forgo"
+       },
+       {
+        "question": "Giving up possession or control?",
+        "answer": "Relinquish"
+       },
+       {
+        "question": "Giving up a claim to property?",
+        "answer": "Waive, forgo or relinquish"
+       },
+       {
+        "question": "Canceling a fee that would otherwise be collected?",
+        "answer": "Waive or remit"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "8664972c",
    "next": "a2807e24",
@@ -456,7 +880,39 @@
     }
    ],
    "explanation": "Amy leaves “precipitately,” so suddenly and in such a hurry that we can almost see her bolt. Miss Crocker manages a swallow of water and Laurie keeps eating. Amy has taken a heaping spoonful, and the quick succession of verbs takes her from the spoon to the door before Jo can ask what is wrong.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/c/precipitate+precipitous",
+     "gloss": "rash or sudden, and very steep or rashly hasty",
+     "parting": "Precipitate and precipitous overlap when describing sudden or rash action, while precipitous also describes physical steepness. Precipitate commonly stresses acting in haste without enough thought, though it can simply mean abrupt. Precipitous means very steep, like a sheer cliff, and it also describes sharp, sudden changes such as a fall in prices. A decision can be precipitate or precipitous, whereas only precipitous describes a cliff’s steepness; that contrast reflects common use, not a rule against using precipitous for rash action.",
+     "test": "Sudden action or action taken without enough thought? Precipitate or precipitous. A very steep slope or a sharp, dramatic fall? Precipitous. Precipitous is the usual choice for steepness or a sharp fall, and it can also describe sudden or rash action.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "precipitate",
+       "met": true
+      },
+      {
+       "word": "precipitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sudden action or action taken without enough thought?",
+        "answer": "Precipitate or precipitous"
+       },
+       {
+        "question": "A very steep slope or a sharp, dramatic fall?",
+        "answer": "Precipitous"
+       }
+      ],
+      "rest": "Precipitous is the usual choice for steepness or a sharp fall, and it can also describe sudden or rash action."
+     }
+    }
+   ],
    "number": 12,
    "previous": "c19912f8",
    "next": "14de3990",
@@ -493,7 +949,55 @@
     }
    ],
    "explanation": "Meditative means deep in quiet thought. Laurie is wondering about the future of five people, and all we can see him doing is chewing grass. Alcott gives the calf the thoughtful look and leaves us to decide how wise Laurie looks.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/thoughtful+pensive+contemplative+meditative",
+     "gloss": "thinking something over, often wistful musing, sustained reflection or deep, often calm absorption",
+     "parting": "Thoughtful, pensive, contemplative and meditative can all describe reflection, though thoughtful is the broad word and the others suggest a particular mood or depth. Thoughtful can describe someone absorbed in thought. In a different sense, it describes someone who considers other people’s needs. Pensive often suggests quiet musing with a trace of sadness. Contemplative emphasizes sustained reflection and can describe a mood, temperament or religious life. Meditative suggests deep, often calm absorption in thought or something that encourages it. The last three overlap closely, and often more than one will fit.",
+     "test": "Engaged in thought generally? *Thoughtful*. Which word most readily suggests a wistful look as someone muses? *Pensive*. Is the emphasis on how long someone dwells on a thought? *Contemplative*. Which word suits a steady rhythm that draws someone into calm, deep thought? *Meditative*. Several may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "thoughtful",
+       "met": false
+      },
+      {
+       "word": "pensive",
+       "met": false
+      },
+      {
+       "word": "contemplative",
+       "met": false
+      },
+      {
+       "word": "meditative",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Engaged in thought generally?",
+        "answer": "Thoughtful"
+       },
+       {
+        "question": "Which word most readily suggests a wistful look as someone muses?",
+        "answer": "Pensive"
+       },
+       {
+        "question": "Is the emphasis on how long someone dwells on a thought?",
+        "answer": "Contemplative"
+       },
+       {
+        "question": "Which word suits a steady rhythm that draws someone into calm, deep thought?",
+        "answer": "Meditative"
+       }
+      ],
+      "rest": "Several may fit."
+     }
+    }
+   ],
    "number": 13,
    "previous": "a2807e24",
    "next": "2d23b7b6",
@@ -530,7 +1034,43 @@
     }
    ],
    "explanation": "Vain in this use means too proud of one’s looks, and Jo uses the word as a stern judgment against herself, to explain tears she is ashamed of. She calls the hair her “one beauty,” and the half-joking phrase shows how much she minded. Her scolding tone is the way a proud, brave girl hides that she is hurt.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/proud+vain+arrogant",
+     "gloss": "satisfaction or high self-regard, and excessive self-admiration",
+     "parting": "Proud and vain can both criticize thinking too highly of oneself; proud can also express satisfaction in something, such as an achievement or the trust someone places in you. Vain criticizes excessive admiration of one’s own looks or abilities, often with a wish for others to admire them too. Calling someone proud of an achievement can show approval of their pleasure in it; calling them vain about it judges their self-admiration excessive. Both may describe the same person. Pride is not always justified, and vanity does not require seeking applause.",
+     "test": "Taking satisfaction in something, such as being trusted? Proud. Thinking too highly of yourself? Proud or vain. Emphasizing excessive admiration of your own looks or abilities? Vain.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "proud",
+       "met": false
+      },
+      {
+       "word": "vain",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Taking satisfaction in something, such as being trusted?",
+        "answer": "Proud"
+       },
+       {
+        "question": "Thinking too highly of yourself?",
+        "answer": "Proud or vain"
+       },
+       {
+        "question": "Emphasizing excessive admiration of your own looks or abilities?",
+        "answer": "Vain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "14de3990",
    "next": "34a2be27",
@@ -604,7 +1144,55 @@
     }
    ],
    "explanation": "To mince is to walk with short, quick steps that look a little too dainty. Amy has to step carefully in those heels, but the toss of her head is all her own. Polly copies both, stepping sideways and drawing himself up proudly, and “Ain’t we fine?” says aloud what Amy’s manner is saying without words.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/mince+pace+stalk",
+     "gloss": "dainty steps, measured walking, a stiff walk or abrupt, exaggerated movement",
+     "parting": "Mince, pace, stalk and flounce all describe how someone moves, though flouncing need not involve walking. The difference can lie in the steps themselves or in the attitude the movement suggests. Mince describes short, quick steps that give the impression of someone trying to look dainty. Pace means to walk at a steady rate, often back and forth; worry may prompt it, though it does not have to. Stalk, in this sense, describes a stiff, proud or angry walk. Flounce describes abrupt, exaggerated movement, commonly showing impatience or annoyance; it can be an exit or a movement in a chair or bed. Someone may pace with mincing steps or stalk out with a flounce: the words pick out different features of movement, so each need not point to a different mood.",
+     "test": "Short steps that look deliberately dainty? Mince. Steady walking, often back and forth? Pace. A stiff, proud or angry walk? Stalk. Abrupt, exaggerated movement, often showing annoyance? Flounce. The descriptions can combine.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mince",
+       "met": true
+      },
+      {
+       "word": "pace",
+       "met": false
+      },
+      {
+       "word": "stalk",
+       "met": false
+      },
+      {
+       "word": "flounce",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Short steps that look deliberately dainty?",
+        "answer": "Mince"
+       },
+       {
+        "question": "Steady walking, often back and forth?",
+        "answer": "Pace"
+       },
+       {
+        "question": "A stiff, proud or angry walk?",
+        "answer": "Stalk"
+       },
+       {
+        "question": "Abrupt, exaggerated movement, often showing annoyance?",
+        "answer": "Flounce"
+       }
+      ],
+      "rest": "The descriptions can combine."
+     }
+    }
+   ],
    "number": 16,
    "previous": "34a2be27",
    "next": "2df8e699",
@@ -641,7 +1229,47 @@
     }
    ],
    "explanation": "To sober someone is to make them more serious and steady. Mr. March rather misses the wildness he sees Jo losing. He can tease the girl who used to get into trouble by calling her the family’s “black sheep” now that she has been shorn. By the end of the sentence she is “my good girl,” and nothing he could buy is worth as much to him as her gift.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "solemnity-and-lightness/k/sober+austere+stern",
+     "gloss": "serious and restrained, severe or starkly plain, and strict",
+     "parting": "Sober, austere and stern can describe someone who looks or sounds serious, and more than one can fit the same person. Sober centers on seriousness and restraint. Austere can suggest severity or extreme plainness in someone’s manner, in a style or in how they live. It can also describe a bare room. Stern stresses strictness and firmness, especially when someone exercises authority or discipline. Someone can be stern about what they demand of themselves as well as of others.",
+     "test": "Serious and restrained? *Sober*. Plain to the point of bareness? *Austere*. Strict or severe in manner? *Austere* or *stern*. Several may fit one person.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sober",
+       "met": true
+      },
+      {
+       "word": "austere",
+       "met": false
+      },
+      {
+       "word": "stern",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Serious and restrained?",
+        "answer": "Sober"
+       },
+       {
+        "question": "Plain to the point of bareness?",
+        "answer": "Austere"
+       },
+       {
+        "question": "Strict or severe in manner?",
+        "answer": "Austere or stern"
+       }
+      ],
+      "rest": "Several may fit one person."
+     }
+    }
+   ],
    "number": 17,
    "previous": "309c0b5a",
    "next": "afc05bdc",
@@ -678,7 +1306,47 @@
     }
    ],
    "explanation": "Aunt March thinks it takes worldly wisdom to see the advantage of marrying money. She means to shame Meg by comparing her parents to babies. Meg accepts the comparison with delight. She would be sorry to have parents wise enough to count John’s poverty against him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sacred-and-secular/k/worldly+secular+materialistic",
+     "gloss": "concerned with earthly affairs or experienced in society’s ways, nonreligious, or excessively attached to possessions",
+     "parting": "Worldly, secular and materialistic can all describe a person’s outlook, though they focus on different things and do not all imply criticism. Worldly sets earthly affairs against spiritual ones, as in worldly goods; it can criticize caring too much about status, wealth or success, or it can simply describe someone experienced in society’s ways. Secular describes what is nonreligious in purpose or character, and expresses neither approval nor disapproval. Materialistic criticizes putting too much value on possessions, wealth or material comfort. The same ambition can be both worldly and materialistic, while being secular does not imply either attitude.",
+     "test": "Concerned with earthly affairs or experienced in society’s ways? *Worldly*. Nonreligious in purpose or character? *Secular*. Putting too much value on possessions or material comfort? *Materialistic*. Worldly ambition can also be materialistic.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "worldly",
+       "met": true
+      },
+      {
+       "word": "secular",
+       "met": false
+      },
+      {
+       "word": "materialistic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Concerned with earthly affairs or experienced in society’s ways?",
+        "answer": "Worldly"
+       },
+       {
+        "question": "Nonreligious in purpose or character?",
+        "answer": "Secular"
+       },
+       {
+        "question": "Putting too much value on possessions or material comfort?",
+        "answer": "Materialistic"
+       }
+      ],
+      "rest": "Worldly ambition can also be materialistic."
+     }
+    }
+   ],
    "number": 18,
    "previous": "2df8e699",
    "next": "97ed1e2a",
@@ -752,7 +1420,47 @@
     }
    ],
    "explanation": "A graphic account gives such vivid detail that the listener can picture the scene. We get only a taste of Laurie’s way of telling a story, but it is enough. By the time he tells the girls about a narrow escape, it has become a great victory, complete with a list of the enemies he has beaten.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/vivid+graphic+lurid",
+     "gloss": "strong impressions, explicit detail and sensational treatment",
+     "parting": "Vivid, graphic and lurid can all describe strikingly detailed accounts. Vivid makes a scene easy to imagine, through sight, sound or other impressions. Graphic emphasizes clear, explicit detail; it often warns of disturbing content, though it can also simply mean that a description gives a clear picture. Lurid emphasizes shocking or sensational detail, often judged excessive or tasteless. A description can be vivid and graphic without being lurid; a lurid account may be all three.",
+     "test": "Does an account give you a clear picture of a scene? *Vivid* or *graphic*. Clear, explicit detail, perhaps disturbing? *Graphic*. Does the account present something in a shocking or sensational way? *Lurid*. A vivid or graphic account may also be lurid if it plays up the shock.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vivid",
+       "met": false
+      },
+      {
+       "word": "graphic",
+       "met": true
+      },
+      {
+       "word": "lurid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does an account give you a clear picture of a scene?",
+        "answer": "Vivid or graphic"
+       },
+       {
+        "question": "Clear, explicit detail, perhaps disturbing?",
+        "answer": "Graphic"
+       },
+       {
+        "question": "Does the account present something in a shocking or sensational way?",
+        "answer": "Lurid"
+       }
+      ],
+      "rest": "A vivid or graphic account may also be lurid if it plays up the shock."
+     }
+    }
+   ],
    "number": 20,
    "previous": "97ed1e2a",
    "next": "f0107e73",
@@ -789,7 +1497,47 @@
     }
    ],
    "explanation": "To cultivate a taste is to develop it by steady effort, much as a gardener tends a crop. Amy believes she was born to a place in the best society, yet she works hard to get ready for it. The trouble is that she has begun cultivating her tastes before she can quite tell what is worth admiring.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/cultivate+foster+nurture",
+     "gloss": "helping something grow: by work, by encouragement, by care",
+     "parting": "To cultivate, foster or nurture something is to help it grow, and the three often apply to the same things: talent can be cultivated, fostered or nurtured. Each tends to picture a different kind of help. Cultivate suggests deliberate, sustained work, often on something of one’s own: a talent, a manner, a reputation, a useful acquaintance. Foster means encouraging something or setting up the conditions for it to grow: foster talent, foster trust; a place or a climate can foster growth just as a person can. Nurture means caring for something while it grows, often something young or tender, with a sense of protection.",
+     "test": "Steady effort to develop a skill, quality or relationship? *Cultivate*. Helping a child develop a love of art? *Cultivate*, *foster* or *nurture*. Care and support during development? *Nurture*. The same talent may be cultivated, fostered or nurtured.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cultivate",
+       "met": true
+      },
+      {
+       "word": "foster",
+       "met": false
+      },
+      {
+       "word": "nurture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Steady effort to develop a skill, quality or relationship?",
+        "answer": "Cultivate"
+       },
+       {
+        "question": "Helping a child develop a love of art?",
+        "answer": "Cultivate, foster or nurture"
+       },
+       {
+        "question": "Care and support during development?",
+        "answer": "Nurture"
+       }
+      ],
+      "rest": "The same talent may be cultivated, fostered or nurtured."
+     }
+    }
+   ],
    "number": 21,
    "previous": "d338825d",
    "next": "026f36dd",
@@ -826,7 +1574,47 @@
     }
    ],
    "explanation": "A denouement is the part of a story where the complications are finally sorted out. The French word suggests untying a knot. Jo’s way of untying a knot is to shake the ground under everybody’s feet. “Striking and appropriate” sounds almost like a prize judge’s comment on her ingenuity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "forms-and-genres/k/denouement+climax+resolution",
+     "gloss": "the untangling of a plot, its high point, and the settling of a conflict or problem",
+     "parting": "Denouement, climax and resolution describe different sides of how a story unfolds, not three stages that must always occur separately. Denouement is the close of the story, where plot complications are explained or cleared up. Climax is the most intense or decisive point. Resolution emphasizes the settling of a conflict or problem. A denouement may contain the resolution, and a climax may itself settle the central conflict. The terms can overlap.",
+     "test": "The end of a story, when complications are untangled? Denouement. The most intense or decisive point? Climax. The settling of a conflict or problem? Resolution. These may occur together; no fixed three-stage order is required.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "denouement",
+       "met": true
+      },
+      {
+       "word": "climax",
+       "met": false
+      },
+      {
+       "word": "resolution",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The end of a story, when complications are untangled?",
+        "answer": "Denouement"
+       },
+       {
+        "question": "The most intense or decisive point?",
+        "answer": "Climax"
+       },
+       {
+        "question": "The settling of a conflict or problem?",
+        "answer": "Resolution"
+       }
+      ],
+      "rest": "These may occur together; no fixed three-stage order is required."
+     }
+    }
+   ],
    "number": 22,
    "previous": "f0107e73",
    "next": "b1e00d0c",
@@ -900,7 +1688,39 @@
     }
    ],
    "explanation": "A demure answer sounds modest and proper. Jo can give just such an answer and still be thoroughly naughty. She takes each of Amy’s wishes in turn, down to being as quiet as a sphinx. Soon the very sister who asked for quiet is secretly poking her with a foot to make her talk.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/coy+arch+demure",
+     "gloss": "a show of shyness or a reluctance to give details, and a quiet, modest appearance",
+     "parting": "Coy and demure can both describe a shy or modest manner, though coy often carries a teasing edge while demure suggests a restrained manner. Coy often describes shyness or reluctance shown in a teasing, flirtatious way: a coy smile can invite pursuit while seeming to resist it. The word can also mean being unwilling to give details. Demure describes a quiet, modest or proper appearance, whether sincere or performed. By itself, the word describes how reserved someone appears and gives no reason to think that person is inviting pursuit.",
+     "test": "Teasing reluctance, or holding back details? *Coy*. A quiet, modest or proper appearance? *Demure*. Either appearance may be performed, so neither proves sincerity.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "coy",
+       "met": false
+      },
+      {
+       "word": "demure",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Teasing reluctance, or holding back details?",
+        "answer": "Coy"
+       },
+       {
+        "question": "A quiet, modest or proper appearance?",
+        "answer": "Demure"
+       }
+      ],
+      "rest": "Either appearance may be performed, so neither proves sincerity."
+     }
+    }
+   ],
    "number": 24,
    "previous": "b1e00d0c",
    "next": "173bb06e",
@@ -937,7 +1757,47 @@
     }
    ],
    "explanation": "To speak sentimentally is to let tender feeling into one’s voice. Flo has just mistaken a coal mine, or colliery, for a gallows. Now it is Amy’s turn to spot something and Flo’s to fall in love with it. Her father lets her finish admiring the pretty lambs before he names the birds.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "theatricality-and-understatement/k/mawkish+sentimental",
+     "gloss": "sickly-sweet emotion, tender or nostalgic warmth, and foolishly excessive feeling, often tearful or self-pitying",
+     "parting": "Mawkish, sentimental and maudlin all deal with soft or heightened emotion, though they differ in how they judge it. Sentimental can describe affectionate or nostalgic feeling without condemning it, though it can also suggest excess. Mawkish describes a display of feeling as sickly-sweet or childishly exaggerated. Maudlin criticizes emotional foolishness, often suggesting tears, self-pity or drink. Mawkish and maudlin overlap: a song or speech may be both.",
+     "test": "Tender or nostalgic feeling, perhaps excessive? Sentimental. Emphasizing sickly sweetness? Mawkish. Emphasizing foolish emotional indulgence, perhaps tearful or drunken? Maudlin. Mawkish and maudlin can fit the same display.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mawkish",
+       "met": false
+      },
+      {
+       "word": "sentimental",
+       "met": true
+      },
+      {
+       "word": "maudlin",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Tender or nostalgic feeling, perhaps excessive?",
+        "answer": "Sentimental"
+       },
+       {
+        "question": "Emphasizing sickly sweetness?",
+        "answer": "Mawkish"
+       },
+       {
+        "question": "Emphasizing foolish emotional indulgence, perhaps tearful or drunken?",
+        "answer": "Maudlin"
+       }
+      ],
+      "rest": "Mawkish and maudlin can fit the same display."
+     }
+    }
+   ],
    "number": 25,
    "previous": "d92aeafd",
    "next": "a5de8317",
@@ -974,7 +1834,47 @@
     }
    ],
    "explanation": "A “parti” is a possible marriage partner, and “eligible” tells us how desirable a husband the mothers think Laurie would make. Jo sees a danger in his very success. With so many women smiling on him, he might turn into a coxcomb, a young man quite as taken with himself as they are.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "family-and-marriage/k/eligible+unattached+marriageable",
+     "gloss": "considered a desirable match, having no partner and suitable to marry",
+     "parting": "Eligible, unattached and marriageable all come up when talking about marriage, though they ask different questions: is the person a good match, free just now or fit to marry at all? Calling someone eligible often reflects a judgment about family background, money or future prospects, and the speaker often sounds amused about matchmaking, as in an eligible bachelor. Unattached tells us only that someone has no partner at present; it says nothing about whether others find them attractive or desirable. Marriageable means suitable or old enough to marry, especially in the phrase marriageable age. It need not suggest someone is an especially desirable match, though a marriageable person may also be eligible and unattached.",
+     "test": "Considered a desirable marriage partner? *Eligible* or *marriageable*. Simply not with anyone at present? *Unattached*. Which word commonly describes being of an age to marry? *Marriageable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "eligible",
+       "met": true
+      },
+      {
+       "word": "unattached",
+       "met": false
+      },
+      {
+       "word": "marriageable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Considered a desirable marriage partner?",
+        "answer": "Eligible or marriageable"
+       },
+       {
+        "question": "Simply not with anyone at present?",
+        "answer": "Unattached"
+       },
+       {
+        "question": "Which word commonly describes being of an age to marry?",
+        "answer": "Marriageable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "173bb06e",
    "next": "2ab21022",
@@ -1011,7 +1911,47 @@
     }
    ],
    "explanation": "Didactic writing sets out to teach. Jo has laid the lesson on so thick that it is hard to tell her story from a sermon. The stiff, heavy clothes tell us how the new style feels to Jo, and “gem” is Alcott’s little joke at its expense. She gives the tale a precious name just as we learn that nobody will pay a penny for it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/sententious+moralizing+preachy",
+     "gloss": "commenting on right and wrong, giving tiresome or self-righteous moral advice or trying to teach",
+     "parting": "Moralizing, preachy and didactic can all describe a person, remark or story that conveys a lesson, especially about right and wrong. The words differ in how critically they describe that teaching. Moralizing describes comments or lessons about right and wrong, often suggesting tiresome superiority. Preachy is the informal, clearly critical word for moral advice that feels overbearing or self-righteous. Didactic means intended to teach, often a moral lesson. A speaker may use the word neutrally or to criticize heavy-handed teaching. A story can be didactic without being preachy.",
+     "test": "Commenting on what is right or wrong, often with an air of superiority? *Moralizing*. Giving moral advice in a tiresome or self-righteous way? *Preachy* or *moralizing*. Meant to teach, perhaps in a heavy-handed way? *Didactic*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "moralizing",
+       "met": false
+      },
+      {
+       "word": "preachy",
+       "met": false
+      },
+      {
+       "word": "didactic",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Commenting on what is right or wrong, often with an air of superiority?",
+        "answer": "Moralizing"
+       },
+       {
+        "question": "Giving moral advice in a tiresome or self-righteous way?",
+        "answer": "Preachy or moralizing"
+       },
+       {
+        "question": "Meant to teach, perhaps in a heavy-handed way?",
+        "answer": "Didactic"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 27,
    "previous": "a5de8317",
    "next": "8f09a1cf",
@@ -1048,7 +1988,43 @@
     }
    ],
    "explanation": "Wrath is great anger. The “wrathful spark” in Laurie’s eyes makes his threat look serious. Jo has just been wondering what his grandfather has to do with any of this. Once Laurie names the Professor, the spark and the clenched hands tell her how fiercely jealous he is.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "anger/k/rage+fury+wrath",
+     "gloss": "intense and often violent anger, equally intense anger, and great anger in solemn or literary language",
+     "parting": "Rage, fury and wrath all name great anger, differing mainly in tone rather than in intensity or self-control. Rage and fury are close synonyms for intense, often violent anger; either can describe an outburst or anger that lasts, and both also extend to violent natural forces. Wrath is a solemn or literary word for great anger. It is familiar in religious and heroic writing, and using it for everyday anger can sound deliberately grand or humorous.",
+     "test": "Intense anger in ordinary language? Rage or fury. Great anger in solemn, literary or deliberately grand language? Wrath. Rage and fury are close synonyms and do not require different kinds of angry behavior.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rage",
+       "met": false
+      },
+      {
+       "word": "fury",
+       "met": false
+      },
+      {
+       "word": "wrath",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intense anger in ordinary language?",
+        "answer": "Rage or fury"
+       },
+       {
+        "question": "Great anger in solemn, literary or deliberately grand language?",
+        "answer": "Wrath"
+       }
+      ],
+      "rest": "Rage and fury are close synonyms and do not require different kinds of angry behavior."
+     }
+    }
+   ],
    "number": 28,
    "previous": "2ab21022",
    "next": "3f581b2b",
@@ -1085,7 +2061,51 @@
     }
    ],
    "explanation": "Obstinate means refusing to change one’s mind or give way despite persuasion, and Alcott introduces it by denial: “we won’t call it obstinacy,” which is a polite way of calling it exactly that. The baby’s firmness is said to come from his father, who is gently teased, and “pertinacious,” stubbornly persistent, adds a formal flourish. The nursery rhyme about the king’s horses and men makes the child’s will sound like an unmovable wall.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 29,
    "previous": "8f09a1cf",
    "next": "17e4c2d7",
@@ -1196,7 +2216,47 @@
     }
    ],
    "explanation": "Humdrum cares are the dull, ordinary tasks that come round again and again. The two beats of “humdrum” sound much alike. What brings Jo close to despair is imagining that sameness stretching over “all her life.” It takes just four short words for her voice to break in on that long, weary sentence. “I can’t do it.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "boredom-and-restlessness/k/humdrum+monotonous+routine",
+     "gloss": "dull in its ordinariness, dull in its sameness or simply regular",
+     "parting": "Humdrum, monotonous and routine can all describe an ordinary, repeating pattern of work or life, though routine need not be dull. Humdrum suggests dull ordinariness, with little variety or excitement. Monotonous emphasizes dull sameness or lack of variation, in a sound as well as an activity. Routine describes what is regularly done or expected, without necessarily criticizing it. All three words can describe the same job. Someone can also welcome a routine and find it neither humdrum nor monotonous. While monotonous tends to stress sameness and humdrum tends to stress ordinary life with little excitement, the two overlap. Either can describe a dull stretch in which little changes or happens.",
+     "test": "Dull ordinariness or lack of excitement? Humdrum. A dull stretch of work with little variety? Humdrum or monotonous. Regular or expected, whether welcome or dull? Routine. Humdrum and monotonous often overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "humdrum",
+       "met": true
+      },
+      {
+       "word": "monotonous",
+       "met": false
+      },
+      {
+       "word": "routine",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dull ordinariness or lack of excitement?",
+        "answer": "Humdrum"
+       },
+       {
+        "question": "A dull stretch of work with little variety?",
+        "answer": "Humdrum or monotonous"
+       },
+       {
+        "question": "Regular or expected, whether welcome or dull?",
+        "answer": "Routine"
+       }
+      ],
+      "rest": "Humdrum and monotonous often overlap."
+     }
+    }
+   ],
    "number": 32,
    "previous": "1702192a",
    "next": "1fa1dc5c",
@@ -1233,7 +2293,55 @@
     }
    ],
    "explanation": "Salubrious means good for the health, as fresh air or a mild climate might be. Laurie starts out as a weathercock, pointing whichever way Amy makes the wind blow. By the end he has become the weather itself and wants his wife to agree that living with him is good for her.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/beneficial+salutary+wholesome",
+     "gloss": "bringing any good effect, often doing good through something unwelcome, good for body or character, or healthful surroundings or a pleasant neighborhood",
+     "parting": "Beneficial, salutary, wholesome and salubrious can all describe something that does good, whether the benefit lies in the result, the influence or the surroundings. The choice depends on what does the good and how it helps. Beneficial is the general word for a good effect of any kind: beneficial rain, a beneficial change. Something salutary does good, often through something unwelcome: a salutary warning, a salutary defeat. Wholesome can mean good for physical health, as plain food is, or good for character, as a good teacher may be. When applied to entertainment, the word can sound faintly mocking. Salubrious means healthful and is said chiefly of air, climate or surroundings, or of a pleasant neighborhood; it is easily mistaken for salutary.",
+     "test": "The general word for a good effect of any kind? *Beneficial*. A defeat that does someone good by teaching a lesson? *Beneficial* or *salutary*. Which word praises food for nourishing the body and an influence for nourishing character? *Wholesome*. Which word for a healthful climate can also describe a pleasant part of town? *Salubrious*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "beneficial",
+       "met": false
+      },
+      {
+       "word": "salutary",
+       "met": false
+      },
+      {
+       "word": "wholesome",
+       "met": false
+      },
+      {
+       "word": "salubrious",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general word for a good effect of any kind?",
+        "answer": "Beneficial"
+       },
+       {
+        "question": "A defeat that does someone good by teaching a lesson?",
+        "answer": "Beneficial or salutary"
+       },
+       {
+        "question": "Which word praises food for nourishing the body and an influence for nourishing character?",
+        "answer": "Wholesome"
+       },
+       {
+        "question": "Which word for a healthful climate can also describe a pleasant part of town?",
+        "answer": "Salubrious"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "6d22c48f",
    "next": "fc36d6e4",
@@ -1270,7 +2378,47 @@
     }
    ],
    "explanation": "An inveterate bachelor is a man so long used to being single that he seems likely to stay that way. Alcott picks him as the hardest case for Daisy to win over. All he has to give up is a little of his reserve when she offers him a kiss.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/inveterate+incorrigible+habitual",
+     "gloss": "a deeply established habit, being beyond correction, and a persistent trouble or fault",
+     "parting": "Inveterate, incorrigible and besetting all describe habits, tendencies or problems that persist. Inveterate refers to a deeply established habit or interest, or someone strongly given to it, as in an inveterate traveler. Incorrigible presents a person or habit as impossible to correct, either seriously or humorously. A liar can be both inveterate and incorrigible, because something deeply rooted is often hard to break. Besetting describes a persistent trouble or characteristic failing, as in a besetting weakness; it does not describe the person directly.",
+     "test": "An entrenched habit, or someone given to it? *Inveterate*. Beyond correction? *Incorrigible*. A persistently troubling problem or characteristic weakness? *Besetting*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inveterate",
+       "met": true
+      },
+      {
+       "word": "incorrigible",
+       "met": false
+      },
+      {
+       "word": "besetting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An entrenched habit, or someone given to it?",
+        "answer": "Inveterate"
+       },
+       {
+        "question": "Beyond correction?",
+        "answer": "Incorrigible"
+       },
+       {
+        "question": "A persistently troubling problem or characteristic weakness?",
+        "answer": "Besetting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "1fa1dc5c",
    "next": "d35363d2",
@@ -1307,7 +2455,43 @@
     }
    ],
    "explanation": "Rapture is delight so great it can carry a person away. The Professor has very little room to show his. The mud rules out kneeling, his hands are full, and anyone might see him kiss Jo. All that joy goes into one look, and even the rain that made the mud now gives him little rainbows in his beard.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/ecstasy+joy+rapture",
+     "gloss": "overwhelming delight, happiness and intense pleasure",
+     "parting": "Joy is happiness or pleasure; ecstasy and rapture heighten it into intense delight. Either can suggest being carried away by love, music, beauty or another experience. Neither consistently describes a more intense or absorbing feeling than the other does. Both also appear in the plural phrases in ecstasies and in raptures, letting a speaker praise something extravagantly or playfully without claiming an overwhelming experience.",
+     "test": "Happiness or pleasure without emphasizing its intensity? *Joy*. Intense, absorbing delight—or an extravagant way to praise something? *Ecstasy* or *rapture*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ecstasy",
+       "met": false
+      },
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "rapture",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or pleasure without emphasizing its intensity?",
+        "answer": "Joy"
+       },
+       {
+        "question": "Intense, absorbing delight—or an extravagant way to praise something?",
+        "answer": "Ecstasy or rapture"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "fc36d6e4",
    "next": "3f0c35d0",
@@ -1344,7 +2528,47 @@
     }
    ],
    "explanation": "Incorrigible means beyond correction. Jo makes a good case for the word. If setting himself on fire three times has taught Tommy nothing, what hope has a teacher? Yet by the end of her speech it is the boys who have taught Jo something. She has picked up their way of talking.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/inveterate+incorrigible+habitual",
+     "gloss": "a deeply established habit, being beyond correction, and a persistent trouble or fault",
+     "parting": "Inveterate, incorrigible and besetting all describe habits, tendencies or problems that persist. Inveterate refers to a deeply established habit or interest, or someone strongly given to it, as in an inveterate traveler. Incorrigible presents a person or habit as impossible to correct, either seriously or humorously. A liar can be both inveterate and incorrigible, because something deeply rooted is often hard to break. Besetting describes a persistent trouble or characteristic failing, as in a besetting weakness; it does not describe the person directly.",
+     "test": "An entrenched habit, or someone given to it? *Inveterate*. Beyond correction? *Incorrigible*. A persistently troubling problem or characteristic weakness? *Besetting*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inveterate",
+       "met": false
+      },
+      {
+       "word": "incorrigible",
+       "met": true
+      },
+      {
+       "word": "besetting",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An entrenched habit, or someone given to it?",
+        "answer": "Inveterate"
+       },
+       {
+        "question": "Beyond correction?",
+        "answer": "Incorrigible"
+       },
+       {
+        "question": "A persistently troubling problem or characteristic weakness?",
+        "answer": "Besetting"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "d35363d2",
    "next": "cfbeef8a",
@@ -1381,7 +2605,47 @@
     }
    ],
    "explanation": "To be touched is to be moved by something that stirs affection or gratitude. Mrs. March feels it so deeply that she reaches out as if to hold two generations at once. Her open arms show us how much she means by the last word of her blessing, “this.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "gratitude-and-resentment/k/touched+moved+affected",
+     "gloss": "tender feeling, stirred feeling, and emotional impact or upset",
+     "parting": "Touched, moved and affected can describe the same emotional response. Touched often suggests tenderness or gratitude, especially for a kindness. Moved describes feelings stirred by something, including music, courage or grief. Affected is the more general word. It can mean that something influenced how someone felt or that it upset them. The same gift can leave someone deeply touched, moved or affected. Touched suggests tenderness more strongly, while moved and affected say less about which emotion the person felt. None of them fixes how strong the feeling is or requires outward signs.",
+     "test": "Tenderness or gratitude foremost? *Touched*. Feelings stirred by a kindness? *Touched*, *moved* or *affected*. Looking for the broadest word for an emotional influence, including upset? *Affected*. All three can describe the same strong response; context supplies the particular emotion and its intensity.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "touched",
+       "met": true
+      },
+      {
+       "word": "moved",
+       "met": false
+      },
+      {
+       "word": "affected",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Tenderness or gratitude foremost?",
+        "answer": "Touched"
+       },
+       {
+        "question": "Feelings stirred by a kindness?",
+        "answer": "Touched, moved or affected"
+       },
+       {
+        "question": "Looking for the broadest word for an emotional influence, including upset?",
+        "answer": "Affected"
+       }
+      ],
+      "rest": "All three can describe the same strong response; context supplies the particular emotion and its intensity."
+     }
+    }
+   ],
    "number": 37,
    "previous": "3f0c35d0",
    "next": null,

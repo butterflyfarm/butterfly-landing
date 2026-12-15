@@ -48,7 +48,47 @@
     }
    ],
    "explanation": "Ineffable describes something too great or intense to put into words. The poet’s heart is full of joy, but the surprising thing is what he calls ineffable. It is the very “utterance,” the sound his heart gives birth to. Like the little reed flute, he can make music beyond anything he could say.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "awe-and-pity/k/ineffable+unspeakable+indescribable",
+     "gloss": "beyond words: elevated in tone, often suggesting horror, or a plainer word for something hard to convey",
+     "parting": "Ineffable, unspeakable and indescribable all suggest that words cannot adequately express something. Ineffable has an elevated tone and is often used for joy, beauty or the sacred, but it can also intensify disdain or grief. Unspeakable often suggests horror, though unspeakable tenderness is possible too. Indescribable is less elevated and can apply to anything exceptionally hard to convey, from beauty to hardship. Their associations differ, but none is confined to one emotional tone.",
+     "test": "Beyond words, in an elevated or reverent tone? Ineffable. Which word often suggests that something is too horrible to put into words? Unspeakable. Hard to convey adequately, in a less elevated tone? Indescribable. Check the context: all three can express intense experiences of different kinds.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ineffable",
+       "met": true
+      },
+      {
+       "word": "unspeakable",
+       "met": false
+      },
+      {
+       "word": "indescribable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Beyond words, in an elevated or reverent tone?",
+        "answer": "Ineffable"
+       },
+       {
+        "question": "Which word often suggests that something is too horrible to put into words?",
+        "answer": "Unspeakable"
+       },
+       {
+        "question": "Hard to convey adequately, in a less elevated tone?",
+        "answer": "Indescribable"
+       }
+      ],
+      "rest": "Check the context: all three can express intense experiences of different kinds."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "a233d656",
@@ -122,7 +162,39 @@
     }
    ],
    "explanation": "To mar something is to spoil it or damage its quality. The song takes off her jewelry because even the little noise it makes would mar the closeness between the poet and God. Its jingling would drown out a whisper. The plain reed flute can make music too, but only when the master poet breathes into it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/mar+spoil",
+     "gloss": "blemishing an appearance or impairing a quality, or diminishing or ruining value or enjoyment",
+     "parting": "Mar and spoil can both describe damage to an appearance, experience or result. Mar often emphasizes a blemish or impairment: an argument marred the evening. Spoil is broader and more everyday: it can diminish enjoyment or ruin something altogether. The same argument could mar or spoil the evening; the choice of verb does not tell you how much people still enjoyed it.",
+     "test": "A blemish in how something looks, or damage that takes away from a quality or an occasion? *Mar* or *spoil*. The broader everyday verb for reducing or destroying something’s value or the pleasure someone gets from it? *Spoil*. Both may describe the same harm.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mar",
+       "met": true
+      },
+      {
+       "word": "spoil",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A blemish in how something looks, or damage that takes away from a quality or an occasion?",
+        "answer": "Mar or spoil"
+       },
+       {
+        "question": "The broader everyday verb for reducing or destroying something’s value or the pleasure someone gets from it?",
+        "answer": "Spoil"
+       }
+      ],
+      "rest": "Both may describe the same harm."
+     }
+    }
+   ],
    "number": 3,
    "previous": "a233d656",
    "next": "2f27bea4",
@@ -168,7 +240,102 @@
     }
    ],
    "explanation": "To hamper someone is to get in the way of what that person wants to do. The robes hamper the child at every step, and soon he hardly dares to take a step. He fears the cloth may get frayed, worn into loose threads at the edges, or stained with dust. By the end the dust itself sounds precious. It is where he could be playing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "help-and-harm/k/hinder+hamper+impede",
+     "gloss": "a general word for getting in the way, restricting freedom or effectiveness, a more formal word for obstructing movement or progress, or weighing down with a burden",
+     "parting": "Hinder, hamper, impede and encumber all describe making movement, action or progress harder, though they differ in tone and emphasis. The first three can all mean to obstruct: hinder is a broad word. Hamper often emphasizes restricted freedom or effectiveness, and impede is more formal. The same roadworks can hinder, hamper or impede traffic. Encumber suggests burdening someone or something so that action becomes harder, as with luggage, duties or restrictive rules. These are differences of emphasis, not separate kinds of obstacle: the same rules may hinder, hamper, impede or encumber a project.",
+     "test": "Making progress or action harder? *Hinder*, *hamper* or *impede*. Is it the restriction on someone’s freedom or effectiveness that you want to emphasize? *Hamper*. A more formal word for obstructing movement or progress? *Impede*. Presenting the obstacle as a burden? *Encumber*. All four can describe the same obstacle, though hamper often stresses the loss of freedom.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hinder",
+       "met": false
+      },
+      {
+       "word": "hamper",
+       "met": true
+      },
+      {
+       "word": "impede",
+       "met": false
+      },
+      {
+       "word": "encumber",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Making progress or action harder?",
+        "answer": "Hinder, hamper or impede"
+       },
+       {
+        "question": "Is it the restriction on someone’s freedom or effectiveness that you want to emphasize?",
+        "answer": "Hamper"
+       },
+       {
+        "question": "A more formal word for obstructing movement or progress?",
+        "answer": "Impede"
+       },
+       {
+        "question": "Presenting the obstacle as a burden?",
+        "answer": "Encumber"
+       }
+      ],
+      "rest": "All four can describe the same obstacle, though hamper often stresses the loss of freedom."
+     }
+    },
+    {
+     "id": "wear-and-neglect/k/shabby+threadbare+worn",
+     "gloss": "past its best, so thin the weave shows, showing use, unraveling",
+     "parting": "Worn, shabby, threadbare and frayed can all describe the same coat. The difference is what you notice about its condition. Worn is the plain word for something marked by use, whether it is a coat, a step or a stone trough. Shabby suggests that something looks past its best through wear or too little care. It can describe a cuff, a whole coat, a room or a piece of furniture, and also a person dressed in worn clothes. Threadbare describes cloth worn so thin that the threads of the weave show through. Frayed describes cloth, rope or cord coming apart at the edges. The same shabby cuff can be threadbare in patches and frayed along the edge.",
+     "test": "Does wear or poor care make all or part of something look past its best? *Shabby*. Cloth worn thin enough to show the weave? *Threadbare*. Simply showing signs of use? *Worn*. Threads coming loose at an edge? *Frayed*. One coat can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shabby",
+       "met": false
+      },
+      {
+       "word": "threadbare",
+       "met": false
+      },
+      {
+       "word": "worn",
+       "met": false
+      },
+      {
+       "word": "frayed",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does wear or poor care make all or part of something look past its best?",
+        "answer": "Shabby"
+       },
+       {
+        "question": "Cloth worn thin enough to show the weave?",
+        "answer": "Threadbare"
+       },
+       {
+        "question": "Simply showing signs of use?",
+        "answer": "Worn"
+       },
+       {
+        "question": "Threads coming loose at an edge?",
+        "answer": "Frayed"
+       }
+      ],
+      "rest": "One coat can be all four."
+     }
+    }
+   ],
    "number": 4,
    "previous": "3940540c",
    "next": "a2841288",
@@ -205,7 +372,39 @@
     }
    ],
    "explanation": "An obeisance is a gesture of deep respect, especially a bow. The lower the speaker bows, the closer he might expect to come to God’s feet. Yet he cannot bow low enough. At the foot of every paragraph we find the people among whom God has chosen to live.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/obeisance+bow",
+     "gloss": "a formal word for a gesture or attitude of deep respect or submission, and a bend of the head or body",
+     "parting": "Bow and obeisance can name the same gesture of respect or submission. Bow is the everyday word for bending the head or body. People do it to greet someone, thank them or acknowledge applause. Obeisance is more formal and emphasizes deep respect or submission; it can also name that attitude without any physical gesture. Neither word requires a difference in rank, and a bow can express profound homage too.",
+     "test": "Emphasizing deep respect or submission in a more formal word? Obeisance. An everyday word for bending the head or body? Bow. The same bow may be an obeisance.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "obeisance",
+       "met": true
+      },
+      {
+       "word": "bow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing deep respect or submission in a more formal word?",
+        "answer": "Obeisance"
+       },
+       {
+        "question": "An everyday word for bending the head or body?",
+        "answer": "Bow"
+       }
+      ],
+      "rest": "The same bow may be an obeisance."
+     }
+    }
+   ],
    "number": 5,
    "previous": "2f27bea4",
    "next": "5d91d8e7",
@@ -242,7 +441,47 @@
     }
    ],
    "explanation": "To be bound is to be tied. The worshiper wants deliverance, a way to be set free, while God has gladly tied himself to everyone. The dust on his clothes shows how close the tie is. He has been out with the people breaking stones.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/incumbent+obligatory+bound",
+     "gloss": "a duty that falls to someone, something required or someone obliged to act",
+     "parting": "The same obligation can be stated in different sentence patterns with incumbent, obligatory and bound. Saying that it is incumbent on someone to act names the person who carries the duty; the wording is formal. Obligatory describes the action or requirement: attendance is obligatory. Bound describes someone obliged to act: bound by a promise, bound to help. Any of the three can apply to moral or legal duties; where the obligation comes from does not set them apart. Incumbent also describes a current officeholder, and “bound to” can express certainty in other uses.",
+     "test": "Formally describing a duty that falls to someone? Incumbent. Describing something a person is required to do? Obligatory. Describing the person obliged to act? Bound. All three can express the same duty. Compare “It is incumbent on her to help” with “Helping is obligatory for her” and “She is bound to help.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incumbent",
+       "met": false
+      },
+      {
+       "word": "obligatory",
+       "met": false
+      },
+      {
+       "word": "bound",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Formally describing a duty that falls to someone?",
+        "answer": "Incumbent"
+       },
+       {
+        "question": "Describing something a person is required to do?",
+        "answer": "Obligatory"
+       },
+       {
+        "question": "Describing the person obliged to act?",
+        "answer": "Bound"
+       }
+      ],
+      "rest": "All three can express the same duty. Compare “It is incumbent on her to help” with “Helping is obligatory for her” and “She is bound to help.”"
+     }
+    }
+   ],
    "number": 6,
    "previous": "a2841288",
    "next": "5b21f718",
@@ -279,7 +518,47 @@
     }
    ],
    "explanation": "A gleam is a brief or faint light. The first glint of dawn is enough to carry the traveler like a chariot. He goes on to see whole worlds, yet the moment he finds the one he seeks is the moment he shuts his eyes.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/gleam+glint+glimmer",
+     "gloss": "a shine, a small flash and a faint light",
+     "parting": "Gleam, glint and glimmer all describe ways light appears, though each draws attention to a different feature. A gleam is a shine or beam, often reflected; it can be bright, brief or faint. A glint is a small flash, especially from a shiny surface. A glimmer is a faint or wavering light. Gleam and glimmer can describe the same faint light, with glimmer emphasizing faintness or wavering. Gleam and glint can describe the same reflection, with glint emphasizing a small flash.",
+     "test": "A shine or beam? *Gleam*. Emphasizing a small flash? *Glint*. Emphasizing faint or wavering light? *Glimmer*. A faint gleam can also be a glimmer; a small reflected gleam can be a glint.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gleam",
+       "met": true
+      },
+      {
+       "word": "glint",
+       "met": false
+      },
+      {
+       "word": "glimmer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shine or beam?",
+        "answer": "Gleam"
+       },
+       {
+        "question": "Emphasizing a small flash?",
+        "answer": "Glint"
+       },
+       {
+        "question": "Emphasizing faint or wavering light?",
+        "answer": "Glimmer"
+       }
+      ],
+      "rest": "A faint gleam can also be a glimmer; a small reflected gleam can be a glint."
+     }
+    }
+   ],
    "number": 7,
    "previous": "5d91d8e7",
    "next": "46ed3036",
@@ -316,7 +595,47 @@
     }
    ],
    "explanation": "Heedless means paying too little attention or care, usually to danger or to what others expect, and it is the charge made against the speaker. He does not argue back: “I doubt not they are right in their blame.” The poem accepts the accusation on its own terms and answers it with the refrain, “I am only waiting for love to give myself up at last into his hands,” which suggests the carelessness is single-minded attention to something else.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivious+heedless+unaware",
+     "gloss": "not noticing, paying too little attention and not knowing",
+     "parting": "Oblivious, heedless and unaware describe someone’s awareness of a situation or the care they give it. The difference is whether you mean what the person notices, takes seriously or knows. Oblivious and unaware can both mean not knowing or noticing something. Oblivious often makes that lapse more striking, especially when your mind is elsewhere, though what you miss does not have to be obvious to everyone. Unaware simply says you do not know something, without explaining why. Heedless emphasizes giving too little attention or care, often to consequences or another person, and does not have to mean knowingly ignoring a warning. Someone can be both unaware of a risk and heedless in failing to consider it.",
+     "test": "Not knowing or noticing? Unaware or oblivious. Giving too little attention or care? Heedless. Simply not knowing, without saying why? Unaware. Oblivious and unaware can overlap, with oblivious often emphasizing the lapse of awareness; context decides the cause and how blameworthy it is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivious",
+       "met": false
+      },
+      {
+       "word": "heedless",
+       "met": true
+      },
+      {
+       "word": "unaware",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not knowing or noticing?",
+        "answer": "Unaware or oblivious"
+       },
+       {
+        "question": "Giving too little attention or care?",
+        "answer": "Heedless"
+       },
+       {
+        "question": "Simply not knowing, without saying why?",
+        "answer": "Unaware"
+       }
+      ],
+      "rest": "Oblivious and unaware can overlap, with oblivious often emphasizing the lapse of awareness; context decides the cause and how blameworthy it is."
+     }
+    }
+   ],
    "number": 8,
    "previous": "5b21f718",
    "next": "d9471a6c",
@@ -353,7 +672,47 @@
     }
    ],
    "explanation": "A vigil is a period of staying awake to keep watch, often at night and for a reason such as prayer or waiting for someone. The speaker imagines the night itself keeping a vigil, “starry” and with its head bowed in patience, and decides to be like it: to meet silence with silence until morning. The word makes waiting a form of devotion, not idleness, and the poem’s second half, in which the voice pours down in “golden streams,” rewards the watch.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "death-and-mourning/k/wake+vigil+lying-in-state",
+     "gloss": "a gathering to remember the dead, a long watch and the ceremonial display of a body",
+     "parting": "Wake, vigil and lying in state can all accompany a death, though they name different observances: a gathering, a sustained watch or a ceremonial display. A wake gathers people to remember the dead or pay respects, often with the body present, and sometimes with food, drink and stories; it can also follow the funeral. A vigil is a sustained watch, often quiet or overnight, and can be kept beside someone still alive. Lying in state, now especially associated with public figures, is a ceremonial display of a body before burial or cremation so that people can pay their respects.",
+     "test": "Family and friends gathering to remember someone after the funeral? *Wake*. A watch kept through the night beside someone who is ill? *Vigil*. A public figure’s body ceremonially displayed for public tribute? *Lying in state*. A watch beside the dead can be both a wake and a vigil.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wake",
+       "met": false
+      },
+      {
+       "word": "vigil",
+       "met": true
+      },
+      {
+       "word": "lying in state",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Family and friends gathering to remember someone after the funeral?",
+        "answer": "Wake"
+       },
+       {
+        "question": "A watch kept through the night beside someone who is ill?",
+        "answer": "Vigil"
+       },
+       {
+        "question": "A public figure’s body ceremonially displayed for public tribute?",
+        "answer": "Lying in state"
+       }
+      ],
+      "rest": "A watch beside the dead can be both a wake and a vigil."
+     }
+    }
+   ],
    "number": 9,
    "previous": "46ed3036",
    "next": "dae0eafc",
@@ -390,7 +749,39 @@
     }
    ],
    "explanation": "To elude someone is to escape that person’s notice or grasp. The traveler slips past even those who are watching for him. The speaker has left the gates open, yet the last few words betray a fear that the beloved could slip by as easily as a dream.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/k/elude+evade",
+     "gloss": "slipping out of reach or avoiding something",
+     "parting": "Elude and evade both mean to escape or avoid, and both can describe deliberate action. Elude often emphasizes staying beyond someone’s reach or grasp, while evade often has to do with avoiding a question, obligation or capture. An idea or name can elude the mind with no intention of its own, and evade can also be used figuratively, as when sleep evades someone. The difference is a tendency in how the words are used, not a line between purposeful and accidental escape.",
+     "test": "Which word usually fits a name or idea that stays beyond the mind’s grasp? *Elude*. Which word usually fits avoiding a question, a duty or a tax? *Evade*. Either word can describe escaping pursuit or capture.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "elude",
+       "met": true
+      },
+      {
+       "word": "evade",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word usually fits a name or idea that stays beyond the mind’s grasp?",
+        "answer": "Elude"
+       },
+       {
+        "question": "Which word usually fits avoiding a question, a duty or a tax?",
+        "answer": "Evade"
+       }
+      ],
+      "rest": "Either word can describe escaping pursuit or capture."
+     }
+    }
+   ],
    "number": 10,
    "previous": "d9471a6c",
    "next": "82e5a082",
@@ -427,7 +818,39 @@
     }
    ],
    "explanation": "To thread a course is to pick one’s way through a narrow or winding space. The speaker sees nothing when he opens the door, yet he can imagine every difficulty of the journey. As the last question winds from shore to forest and into darkness like a maze, we have to follow all those twists before we reach the word “threading.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/meander+wander+roam",
+     "gloss": "following bends or wandering casually, or finding a passage through gaps",
+     "parting": "Meander and thread one’s way can both describe an indirect route. Meander suggests a winding course or casual wandering. Thread one’s way emphasizes finding a passage through gaps, obstacles or a complicated space. A walker can meander while picking a path between obstacles. Thread draws attention to finding that way through, whereas meander does not require obstacles or careful steering.",
+     "test": "A winding course or casual wandering? Meander. Picking a passage through gaps or obstacles? Thread. The same walk can involve both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "meander",
+       "met": false
+      },
+      {
+       "word": "thread",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A winding course or casual wandering?",
+        "answer": "Meander"
+       },
+       {
+        "question": "Picking a passage through gaps or obstacles?",
+        "answer": "Thread"
+       }
+      ],
+      "rest": "The same walk can involve both."
+     }
+    }
+   ],
    "number": 11,
    "previous": "dae0eafc",
    "next": "d30a933b",
@@ -464,7 +887,47 @@
     }
    ],
    "explanation": "To flag is to lose strength. The wind could simply have died down, but in “flagged tired” it sounds as worn out as the traveler. The speaker asks for darkness as tenderly as someone might ask for a blanket. A coverlet is just such a covering for a bed, and here it is big enough for the whole earth.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/k/flag+drained+languid",
+     "gloss": "losing energy, emptied of strength, or slow and lacking vigor",
+     "parting": "All three have to do with energy, but flag describes a change while drained and languid describe how someone feels or seems. To flag is to lose energy, force or interest, as when attention or a conversation begins to fade. Drained emphasizes feeling emptied of strength after effort or strain. Languid describes slow, relaxed movement or a lack of vigor, and may suggest weakness, indifference or graceful leisure. Someone whose energy is flagging may also feel drained or move languidly.",
+     "test": "Energy or interest dropping off? Flag. Emptied of strength? Drained. An unhurried manner that suggests ease, or movements that show a lack of vigor? Languid. These descriptions can apply together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "flag",
+       "met": true
+      },
+      {
+       "word": "drained",
+       "met": false
+      },
+      {
+       "word": "languid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Energy or interest dropping off?",
+        "answer": "Flag"
+       },
+       {
+        "question": "Emptied of strength?",
+        "answer": "Drained"
+       },
+       {
+        "question": "An unhurried manner that suggests ease, or movements that show a lack of vigor?",
+        "answer": "Languid"
+       }
+      ],
+      "rest": "These descriptions can apply together."
+     }
+    }
+   ],
    "number": 12,
    "previous": "82e5a082",
    "next": "5d139a64",
@@ -501,7 +964,43 @@
     }
    ],
    "explanation": "Resonant describes a sound that is full and ringing, so that it seems to echo. The speaker’s dreams became “resonant” with the melodies of the harp his visitor carried, so the music was sounding inside the sleep while the sleeper could not wake to meet the player. The word is the poem’s sorrow: the music was vivid, and the dreamer still missed the one who made it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "voice/k/sonorous+resonant+booming",
+     "gloss": "rich and full in sound, full and ringing, or deep, loud and forceful",
+     "parting": "Sonorous, resonant and booming all describe voices and sounds with fullness or power, though booming stands apart in sheer loudness and force. Sonorous and resonant are close in descriptions of voices: both can mean full, rich and ringing. Sonorous often suggests impressive richness. Resonant draws attention to a full, ringing sound or to how well it carries. In practice, either word may suit the same sound. Depth, loudness and force are more central to booming than to sonorous or resonant. A booming voice may also be sonorous and resonant, while a gently spoken voice can still have a rich, resonant quality.",
+     "test": "Full, rich, ringing sound? *Sonorous* or *resonant*. Deep, loud and forceful? *Booming*. The same voice can be booming when raised.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sonorous",
+       "met": false
+      },
+      {
+       "word": "resonant",
+       "met": true
+      },
+      {
+       "word": "booming",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Full, rich, ringing sound?",
+        "answer": "Sonorous or resonant"
+       },
+       {
+        "question": "Deep, loud and forceful?",
+        "answer": "Booming"
+       }
+      ],
+      "rest": "The same voice can be booming when raised."
+     }
+    }
+   ],
    "number": 13,
    "previous": "d30a933b",
    "next": "ed2b6eb3",
@@ -547,7 +1046,90 @@
     }
    ],
    "explanation": "To kindle a lamp is to set it burning. Lightning leaves the speaker seeing even less than before, and his heart gropes for the path, feeling its way like a hand in the dark. Where can the light come from? The last command asks the heart to give its own life to light the lamp.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "fire/k/kindle+ignite+inflame",
+     "gloss": "light a fire or stir a feeling, catch fire or spark a fire or feeling, and stir up strong feelings or cause inflammation",
+     "parting": "Kindle, ignite and inflame can all apply to feelings, while kindle and ignite are the ones commonly used for literal fire. Both kindle and ignite mean to set something burning or begin to burn, and neither requires a particular method or a small fire. Kindle is a familiar word for lighting a fire, whereas ignite often has a more technical tone, especially with fuel or equipment; both also describe arousing feelings, as when a remark kindles or ignites interest or anger. Inflame means to provoke or intensify strong feeling, especially anger, and it also means to make part of the body sore or swollen; its literal fire sense is less common.",
+     "test": "Setting dry wood alight? Kindle or ignite. A word that often sounds technical, as when fuel catches fire? Ignite. Arousing anger in someone? Kindle, ignite or inflame. Making existing anger more intense or causing inflammation in a joint? Inflame. Kindle and ignite can both describe arousing feelings such as interest or anger.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "kindle",
+       "met": true
+      },
+      {
+       "word": "ignite",
+       "met": false
+      },
+      {
+       "word": "inflame",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Setting dry wood alight?",
+        "answer": "Kindle or ignite"
+       },
+       {
+        "question": "A word that often sounds technical, as when fuel catches fire?",
+        "answer": "Ignite"
+       },
+       {
+        "question": "Arousing anger in someone?",
+        "answer": "Kindle, ignite or inflame"
+       },
+       {
+        "question": "Making existing anger more intense or causing inflammation in a joint?",
+        "answer": "Inflame"
+       }
+      ],
+      "rest": "Kindle and ignite can both describe arousing feelings such as interest or anger."
+     }
+    },
+    {
+     "id": "movement/k/fumble+grope+feel",
+     "gloss": "handling or searching clumsily, searching uncertainly, or simply searching by touch",
+     "parting": "Fumble, grope and feel for all describe handling or searching by touch, though with different emphases. Fumble draws attention to clumsy handling or awkward searching: fumble with a button, fumble for a key. Grope stresses an uncertain search, often when you cannot see clearly, and extends to thought: grope for an answer. Feel for is the plain phrase for trying to find something by touch, without suggesting whether the task is easy or hard.",
+     "test": "Awkward handling or searching? *Fumble*. Searching by touch, with uncertainty foremost? *Grope*. Simply searching by touch? *Feel*. Someone trying to find a key in the dark might feel, grope or fumble for it.",
+     "overlap": "Fumble and grope both extend to speech and thought (fumble for words, grope for an answer), and there the difference narrows to awkwardness against uncertainty.",
+     "words": [
+      {
+       "word": "fumble",
+       "met": false
+      },
+      {
+       "word": "grope",
+       "met": true
+      },
+      {
+       "word": "feel",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Awkward handling or searching?",
+        "answer": "Fumble"
+       },
+       {
+        "question": "Searching by touch, with uncertainty foremost?",
+        "answer": "Grope"
+       },
+       {
+        "question": "Simply searching by touch?",
+        "answer": "Feel"
+       }
+      ],
+      "rest": "Someone trying to find a key in the dark might feel, grope or fumble for it."
+     }
+    }
+   ],
    "number": 14,
    "previous": "5d139a64",
    "next": "9a5dc7c1",
@@ -584,7 +1166,51 @@
     }
    ],
    "explanation": "Obstinate means stubbornly refusing to give way, and it is usually said of a person. Tagore gives the word to the “trammels,” an old word for the shackles that hold a free-moving thing back, so the speaker’s habits and attachments seem to have a will of their own. The poem’s honesty is that the same speaker is half unwilling to be freed: he is ashamed to hope for freedom, hugs the shroud of dust, and quakes “lest my prayer be granted.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "will-and-stubbornness/k/stubborn+obstinate+steadfast",
+     "gloss": "refusing to give way, resisting persuasion, taking an uncompromising position, or staying firm in loyalty, belief or purpose",
+     "parting": "All four words can describe someone who stands firm. Stubborn and obstinate are close synonyms for refusing to change or give way, often despite persuasion. Both commonly criticize unreasonable persistence, though either can also show admiration for determination. Stubborn is the more everyday word. Adamant emphasizes refusing to be swayed from a position. Steadfast usually praises firmness in loyalty, belief or purpose. The same refusal can look steadfast to a supporter and stubborn or obstinate to a critic; the words do not settle whether it is wise.",
+     "test": "The more everyday word for refusing to change or give way? Stubborn. Refusing to be swayed from a position? Stubborn, obstinate or adamant. Praising firmness in loyalty, belief or purpose? Steadfast. Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stubborn",
+       "met": false
+      },
+      {
+       "word": "obstinate",
+       "met": true
+      },
+      {
+       "word": "adamant",
+       "met": false
+      },
+      {
+       "word": "steadfast",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The more everyday word for refusing to change or give way?",
+        "answer": "Stubborn"
+       },
+       {
+        "question": "Refusing to be swayed from a position?",
+        "answer": "Stubborn, obstinate or adamant"
+       },
+       {
+        "question": "Praising firmness in loyalty, belief or purpose?",
+        "answer": "Steadfast"
+       }
+      ],
+      "rest": "Obstinate often suggests that someone ought to reconsider. Adamant emphasizes how settled the position is."
+     }
+    }
+   ],
    "number": 15,
    "previous": "ed2b6eb3",
    "next": "a50b0e1f",
@@ -621,7 +1247,59 @@
     }
    ],
    "explanation": "A swagger is a walk that shows how very sure of yourself you are. This stranger’s stride raises dust, and even his voice crowds in on the poet’s own. By the time the poet introduces him as “my own little self,” we know how much room that little self takes up.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/stride+strut+swagger+prance",
+     "gloss": "long steps, a walk with proud posture, confident display or springy steps",
+     "parting": "Stride, strut, swagger and prance describe different features of a walk. Stride means to walk with long steps, often purposefully. Strut emphasizes a stiff, proud carriage—a walk that asks to be admired, though the word often pokes fun at the display. Swagger conveys conspicuous confidence or self-importance, often with a loose, rolling gait; it can describe a person’s whole manner too. Prance means to move with high, springy steps, often playfully or for show. A walker may both stride and swagger: stride describes the length of the steps and swagger suggests an attitude.",
+     "test": "Long steps? Stride. A stiff, proud walk that seems to invite admiration? Strut. A walk that makes a show of confidence or self-importance? Strut or swagger. A show of confidence in the way someone speaks? Swagger. High, springy steps? Prance. More than one can describe the same walk.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "stride",
+       "met": false
+      },
+      {
+       "word": "strut",
+       "met": false
+      },
+      {
+       "word": "swagger",
+       "met": true
+      },
+      {
+       "word": "prance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Long steps?",
+        "answer": "Stride"
+       },
+       {
+        "question": "A stiff, proud walk that seems to invite admiration?",
+        "answer": "Strut"
+       },
+       {
+        "question": "A walk that makes a show of confidence or self-importance?",
+        "answer": "Strut or swagger"
+       },
+       {
+        "question": "A show of confidence in the way someone speaks?",
+        "answer": "Swagger"
+       },
+       {
+        "question": "High, springy steps?",
+        "answer": "Prance"
+       }
+      ],
+      "rest": "More than one can describe the same walk."
+     }
+    }
+   ],
    "number": 16,
    "previous": "9a5dc7c1",
    "next": "74d55676",
@@ -667,7 +1345,82 @@
     }
    ],
    "explanation": "The prisoner thought his power invincible, too great for anyone to defeat. He amassed a fortune, gathering up money that belonged to his king, and woke up locked in his own treasury. Then he tells how he made the chain. His skill lived up to his boast in one terrible way. Even he cannot break it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/invincible+invulnerable",
+     "gloss": "impossible to defeat, or impossible to harm",
+     "parting": "Both words describe someone or something that is safe from a particular danger, whether defeat or harm. Invincible means impossible to defeat or overcome: an army, a will, a lead in the polls. Invulnerable means impossible to harm or wound, and you often name the danger: invulnerable to disease. Something invincible can still be hurt; it is simply never beaten.",
+     "test": "Impossible to beat? *Invincible*. Impossible to hurt? *Invulnerable*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "invincible",
+       "met": true
+      },
+      {
+       "word": "invulnerable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Impossible to beat?",
+        "answer": "Invincible"
+       },
+       {
+        "question": "Impossible to hurt?",
+        "answer": "Invulnerable"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "money/k/accumulate+amass",
+     "gloss": "gathering more or building up, gathering a large amount, and interest or benefits building up or coming to someone",
+     "parting": "Accumulate, amass and accrue can all describe wealth building up. Accumulate is the broad word for gathering more or increasing over time. Amass draws attention to a large quantity: a fortune, a collection or a body of evidence. Accrue commonly describes interest, payments or benefits building up or coming to someone; a person can also be the subject, as when an employee accrues vacation time. A fortune may be both accumulated and amassed, and interest may both accumulate and accrue. When you choose among these verbs, the amount gathered or the kind of gain matters more than how much effort it took.",
+     "test": "A buildup or collection generally? *Accumulate*. Is the emphasis on the large amount someone has gathered? *Amass*. Interest building up over time? *Accumulate* or *accrue*. Benefits coming to someone as a result of their work? *Accrue*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "accumulate",
+       "met": false
+      },
+      {
+       "word": "amass",
+       "met": true
+      },
+      {
+       "word": "accrue",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A buildup or collection generally?",
+        "answer": "Accumulate"
+       },
+       {
+        "question": "Is the emphasis on the large amount someone has gathered?",
+        "answer": "Amass"
+       },
+       {
+        "question": "Interest building up over time?",
+        "answer": "Accumulate or accrue"
+       },
+       {
+        "question": "Benefits coming to someone as a result of their work?",
+        "answer": "Accrue"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "a50b0e1f",
    "next": "17716210",
@@ -741,7 +1494,55 @@
     }
    ],
    "explanation": "Penury is extreme poverty. The speaker finds it in his own heart, and one sign of it would be the ease with which he might turn his back on the poor. Again and again he asks for strength. In the last line he asks for enough strength to surrender it to God.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wealth-and-poverty/k/poverty+want+destitution",
+     "gloss": "the general state of having too little money, lack of necessities, extreme deprivation or grinding hardship",
+     "parting": "Poverty, want, destitution and penury name the condition of having too little, from the general state to the extreme. Poverty is the general word for lacking enough money or resources, whether for a person or a country. Want names a lack of food or other things needed to live. That sense is heard today in phrases like freedom from want and to live in want. Destitution is the extreme: lacking basic necessities such as food, fuel or shelter and having no means to get what is missing, often after a fall. Penury is severe financial hardship, pinching every part of life; it is a heavier word than poverty, more often written than said.",
+     "test": "The general term for having too little money or too few resources? *Poverty*. Which word for a lack of necessities also fits the phrase “for … of fuel”? *Want*. Which two words name poverty so extreme that even food or shelter is out of reach? *Destitution* or *penury*. A weighty word for grinding financial hardship? *Penury*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "poverty",
+       "met": false
+      },
+      {
+       "word": "want",
+       "met": false
+      },
+      {
+       "word": "destitution",
+       "met": false
+      },
+      {
+       "word": "penury",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general term for having too little money or too few resources?",
+        "answer": "Poverty"
+       },
+       {
+        "question": "Which word for a lack of necessities also fits the phrase “for … of fuel”?",
+        "answer": "Want"
+       },
+       {
+        "question": "Which two words name poverty so extreme that even food or shelter is out of reach?",
+        "answer": "Destitution or penury"
+       },
+       {
+        "question": "A weighty word for grinding financial hardship?",
+        "answer": "Penury"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "17716210",
    "next": "e808fa18",
@@ -815,7 +1616,51 @@
     }
    ],
    "explanation": "Parched means dried out by heat or lack of water, and the speaker applies it to his own heart: “hard and parched up.” The poem is a series of “when” clauses naming bad states in turn, dryness, lost grace, noise, a shrunken heart and blinding desire, and each is followed by a different arrival: a shower, a song, silence, a king’s ceremony, thunder. The parched heart wants rain, and the poem keeps asking for the visit that suits each trouble.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wet-and-dry/k/parched+thirsty+dehydrated",
+     "gloss": "being extremely dry or badly needing a drink, wanting a drink, and having too little water in the body",
+     "parting": "Parched, thirsty and dehydrated all have to do with wanting or lacking water. Thirsty means wanting a drink, whether mildly or strongly. Parched describes something extremely dry, such as lips, a throat or land; informally, I am parched also means I am very thirsty. Dehydrated describes a body short of the water it needs, rather than the feeling of thirst alone. Someone may be thirsty, parched and dehydrated at once, though being thirsty or parched does not by itself prove that the body lacks the water it needs. Dehydrated also describes food that has had its water removed to preserve it.",
+     "test": "Extremely dry, as lips or fields can be? *Parched*. The ordinary word for wanting a drink, even a little? *Thirsty*. What might someone who badly wants a drink say they are? *Thirsty* or *parched*. Someone whose body has too little water? *Dehydrated*. Feeling thirsty alone does not mean someone is dehydrated.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "parched",
+       "met": true
+      },
+      {
+       "word": "thirsty",
+       "met": false
+      },
+      {
+       "word": "dehydrated",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Extremely dry, as lips or fields can be?",
+        "answer": "Parched"
+       },
+       {
+        "question": "The ordinary word for wanting a drink, even a little?",
+        "answer": "Thirsty"
+       },
+       {
+        "question": "What might someone who badly wants a drink say they are?",
+        "answer": "Thirsty or parched"
+       },
+       {
+        "question": "Someone whose body has too little water?",
+        "answer": "Dehydrated"
+       }
+      ],
+      "rest": "Feeling thirsty alone does not mean someone is dehydrated."
+     }
+    }
+   ],
    "number": 21,
    "previous": "e808fa18",
    "next": "38fd9f4e",
@@ -852,7 +1697,47 @@
     }
    ],
    "explanation": "Arid describes land so dry that little can grow, and “my arid heart” takes the weather as the poem’s whole picture: days without rain, a naked horizon, a heat that is “still and keen and cruel.” The speaker would rather have God’s angry storm than this silent heat, and the last image asks for mercy as a child would hope for it, a cloud bending low like the mother’s tearful look on the day of the father’s anger.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wet-and-dry/k/dry+arid+barren",
+     "gloss": "little moisture, an extreme lack of moisture or little growth",
+     "parting": "Dry, arid and barren can all describe the same landscape, though they point to different things. Dry means having little or no moisture: dry ground, a dry towel, a dry summer. Arid means extremely short of moisture. It especially describes land or a climate where too little rain falls for much to grow. Barren focuses on how little grows or is produced, whatever the cause: rock, salt, poor soil, cold or drought can leave land barren. The same landscape may be dry, arid and barren, but wet land can be barren too.",
+     "test": "The plain word for a towel with no moisture left in it? *Dry*. What can you call a climate that gets almost no rain? *Dry* or *arid*. Producing little or no vegetation, whatever the cause? *Barren*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dry",
+       "met": false
+      },
+      {
+       "word": "arid",
+       "met": true
+      },
+      {
+       "word": "barren",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The plain word for a towel with no moisture left in it?",
+        "answer": "Dry"
+       },
+       {
+        "question": "What can you call a climate that gets almost no rain?",
+        "answer": "Dry or arid"
+       },
+       {
+        "question": "Producing little or no vegetation, whatever the cause?",
+        "answer": "Barren"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 22,
    "previous": "3e809c14",
    "next": "3f4b4fb2",
@@ -926,7 +1811,47 @@
     }
    ],
    "explanation": "A glimmer is a faint light. The last glimmer of sunset gives the speaker a way to picture the secret departure he longs for. Anyone watching from shore would have as much trouble saying just when the boat disappeared as when the last light went out.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/gleam+glint+glimmer",
+     "gloss": "a shine, a small flash and a faint light",
+     "parting": "Gleam, glint and glimmer all describe ways light appears, though each draws attention to a different feature. A gleam is a shine or beam, often reflected; it can be bright, brief or faint. A glint is a small flash, especially from a shiny surface. A glimmer is a faint or wavering light. Gleam and glimmer can describe the same faint light, with glimmer emphasizing faintness or wavering. Gleam and glint can describe the same reflection, with glint emphasizing a small flash.",
+     "test": "A shine or beam? *Gleam*. Emphasizing a small flash? *Glint*. Emphasizing faint or wavering light? *Glimmer*. A faint gleam can also be a glimmer; a small reflected gleam can be a glint.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gleam",
+       "met": false
+      },
+      {
+       "word": "glint",
+       "met": false
+      },
+      {
+       "word": "glimmer",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A shine or beam?",
+        "answer": "Gleam"
+       },
+       {
+        "question": "Emphasizing a small flash?",
+        "answer": "Glint"
+       },
+       {
+        "question": "Emphasizing faint or wavering light?",
+        "answer": "Glimmer"
+       }
+      ],
+      "rest": "A faint gleam can also be a glimmer; a small reflected gleam can be a glint."
+     }
+    }
+   ],
    "number": 24,
    "previous": "3f4b4fb2",
    "next": "9d1f7b37",
@@ -972,7 +1897,90 @@
     }
    ],
    "explanation": "An unbidden guest comes without an invitation. The king slips in as quietly as anyone in a crowd, but he leaves a royal mark. A signet is a seal used to stamp that mark. The moments he stamps are fleeting, gone almost as soon as they come. Only much later does the speaker discover that they bear the mark of eternity.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "politeness-and-rudeness/k/unbidden+uninvited+unsolicited",
+     "gloss": "coming of its own accord or unasked, coming without an invitation, or being offered without a request",
+     "parting": "Unbidden, uninvited and unsolicited describe what comes without being asked for, and the choice depends on what comes and how literary the sentence is. Unbidden often sounds more literary than uninvited. It is particularly natural for what rises involuntarily, such as unbidden tears or an unbidden thought, and it can also describe a guest who comes without an invitation. Uninvited is the plain word for a guest, visitor or comment nobody asked for, and it often implies an intrusion. Unsolicited describes things offered or sent when nobody asked for them: unsolicited advice, an unsolicited manuscript.",
+     "test": "A word especially suited to tears that well up of their own accord? *Unbidden*. A guest who came without an invitation? *Uninvited* or *unbidden*. Corrections to someone’s writing that nobody asked for? *Uninvited* or *unsolicited*. Goods sent without a request? *Unsolicited*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unbidden",
+       "met": true
+      },
+      {
+       "word": "uninvited",
+       "met": false
+      },
+      {
+       "word": "unsolicited",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A word especially suited to tears that well up of their own accord?",
+        "answer": "Unbidden"
+       },
+       {
+        "question": "A guest who came without an invitation?",
+        "answer": "Uninvited or unbidden"
+       },
+       {
+        "question": "Corrections to someone’s writing that nobody asked for?",
+        "answer": "Uninvited or unsolicited"
+       },
+       {
+        "question": "Goods sent without a request?",
+        "answer": "Unsolicited"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "duration/k/fleeting+ephemeral+transient",
+     "gloss": "quickly passing, very short-lived or temporary",
+     "parting": "Something that lasts only a short time can be fleeting, ephemeral or transient and the three words often overlap. Fleeting focuses on how quickly something passes, and is often said of a sight, thought or feeling. Ephemeral is more formal and emphasizes a brief existence or appeal. Transient emphasizes that a presence or state is temporary. When it describes a person, it can suggest someone who is only passing through.",
+     "test": "Which word emphasizes how quickly a glimpse or feeling passes? Fleeting. A brief existence or appeal, in more formal language? Ephemeral. A temporary presence or a short stay? Transient. These are typical emphases; more than one word can fit the same brief experience.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fleeting",
+       "met": true
+      },
+      {
+       "word": "ephemeral",
+       "met": false
+      },
+      {
+       "word": "transient",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word emphasizes how quickly a glimpse or feeling passes?",
+        "answer": "Fleeting"
+       },
+       {
+        "question": "A brief existence or appeal, in more formal language?",
+        "answer": "Ephemeral"
+       },
+       {
+        "question": "A temporary presence or a short stay?",
+        "answer": "Transient"
+       }
+      ],
+      "rest": "These are typical emphases; more than one word can fit the same brief experience."
+     }
+    }
+   ],
    "number": 25,
    "previous": "40e5783b",
    "next": "e3a673b6",
@@ -1009,7 +2017,47 @@
     }
    ],
    "explanation": "Tremulous means trembling slightly. The speaker knows that even the sun and stars cannot hide God “for aye,” or forever. What puzzles him is why he should feel so stirred up today. The prospect of meeting God brings a little quiver of joy, as hard to pin down as the faint scent in the air.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/tremulous+trembling+shaky",
+     "gloss": "quivering in the more literary description, shaking in the plainer one, or unsteady or unreliable",
+     "parting": "Tremulous, trembling and shaky can all describe the same unsteady voice. Trembling names the shaking directly; tremulous is a more literary word for shaking or quivering and can also suggest timidity. Shaky means shaking or unsteady and extends to things that are insecure or unreliable, such as a ladder or an argument. Tremulous often suggests slight shaking. None of the three tells you for sure whether emotion caused it.",
+     "test": "A more literary word for quivering? Tremulous. A voice shaking as someone reads a letter aloud? Tremulous, trembling or shaky. Unsteady like a loose ladder or unreliable like a weak argument? Shaky.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "tremulous",
+       "met": true
+      },
+      {
+       "word": "trembling",
+       "met": false
+      },
+      {
+       "word": "shaky",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more literary word for quivering?",
+        "answer": "Tremulous"
+       },
+       {
+        "question": "A voice shaking as someone reads a letter aloud?",
+        "answer": "Tremulous, trembling or shaky"
+       },
+       {
+        "question": "Unsteady like a loose ladder or unreliable like a weak argument?",
+        "answer": "Shaky"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "9d1f7b37",
    "next": "3824ed1c",
@@ -1046,7 +2094,39 @@
     }
    ],
    "explanation": "Repose is rest or stillness. At first it belongs to the place, the deep green shade stitched with sunlight. Then it spreads over the traveler’s heart until he forgets the very purpose of his journey. Only when he has come to a complete stop does he find himself face to face with the one he set out to reach.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sleep-and-weariness/r/repose+rest",
+     "gloss": "a formal word and a plain one for relaxation or stillness",
+     "parting": "Repose and rest can both mean bodily relaxation, sleep or calm. Rest is the everyday word; repose is more formal or literary and often brings quiet stillness to mind. A face at rest and a face in repose can describe the same relaxed expression. Neither word requires sleep.",
+     "test": "A formal or literary word, often suggesting quiet stillness? *Repose*. The everyday word for relaxation, stillness or sleep? *Rest*. Both can describe the same state, awake or asleep.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "repose",
+       "met": true
+      },
+      {
+       "word": "rest",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal or literary word, often suggesting quiet stillness?",
+        "answer": "Repose"
+       },
+       {
+        "question": "The everyday word for relaxation, stillness or sleep?",
+        "answer": "Rest"
+       }
+      ],
+      "rest": "Both can describe the same state, awake or asleep."
+     }
+    }
+   ],
    "number": 27,
    "previous": "e3a673b6",
    "next": "4eff0416",
@@ -1120,7 +2200,39 @@
     }
    ],
    "explanation": "A jest is a joke. The beggar thinks he sees the joke in the king holding out his hand “to a beggar to beg!” Only when he empties his bag does he see what his own part in the jest has been. The very words he used to measure out his gift, “least little grain,” come back to measure what he has received.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/r/jest+joke",
+     "gloss": "a literary or old-fashioned word for a playful act or remark, or an everyday word for something said or done for fun",
+     "parting": "Jest and joke both name something said or done for fun, with jest as the older, literary word and joke as the everyday one. A jest does not have to be witty. Joke covers a funny story with a payoff, a prank and a running gag, and in everyday language it also means something too poor to take seriously: the inquiry was a joke.",
+     "test": "An older, literary word for something said or done in fun? *Jest*. The everyday word for a funny story, prank or remark? *Joke*. The familiar phrase “in jest” means “jokingly.”",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jest",
+       "met": true
+      },
+      {
+       "word": "joke",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An older, literary word for something said or done in fun?",
+        "answer": "Jest"
+       },
+       {
+        "question": "The everyday word for a funny story, prank or remark?",
+        "answer": "Joke"
+       }
+      ],
+      "rest": "The familiar phrase “in jest” means “jokingly.”"
+     }
+    }
+   ],
    "number": 29,
    "previous": "4eff0416",
    "next": "2916aa72",
@@ -1157,7 +2269,39 @@
     }
    ],
    "explanation": "Demeanor is the way a person looks and behaves in front of others. The woman gives up “sweetness of demeanour” in the same breath as her little ornaments. The shy, pleasing manner she used to wear has become one more decoration she means to take off.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/demeanor+bearing",
+     "gloss": "outward manner and the way someone carries or conducts themselves",
+     "parting": "Demeanor and bearing both describe a person’s outward manner, though bearing often puts more weight on how someone holds or moves their body. Demeanor is shown in expression, voice and behavior. Bearing can describe that same outward manner, especially how someone stands and moves, and can also include how they conduct themselves. A calm demeanor and a calm bearing can describe the same person with little difference. A soldierly bearing draws attention particularly to carriage and presence; a soldierly demeanor can include those qualities too.",
+     "test": "Outward manner or behavior? Demeanor or bearing. Mainly how someone carries themselves? Bearing. Either can describe a calm or dignified presence, and both can cover outward manner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "demeanor",
+       "met": true
+      },
+      {
+       "word": "bearing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Outward manner or behavior?",
+        "answer": "Demeanor or bearing"
+       },
+       {
+        "question": "Mainly how someone carries themselves?",
+        "answer": "Bearing"
+       }
+      ],
+      "rest": "Either can describe a calm or dignified presence, and both can cover outward manner."
+     }
+    }
+   ],
    "number": 30,
    "previous": "700d14a5",
    "next": "6663f839",
@@ -1231,7 +2375,43 @@
     }
    ],
    "explanation": "Profusion is a lavish abundance, more than enough, and the poem pours it out: the light scatters “gems in profusion” as it breaks into gold on every cloud. The rest of the poem works in the same way, with butterflies sailing on a “sea of light,” lilies surging on its waves and gladness “without measure,” so the word is the poem’s method as much as its subject.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/plethora+profusion+glut",
+     "gloss": "a large or excessive quantity, abundance, or excess supply",
+     "parting": "Plethora, profusion and glut all describe large quantities. Plethora can mean either a great many or too many; the excessive sense is well established, but the neutral sense is standard too. Profusion emphasizes abundance, often with a sense of lavishness, without deciding whether it is welcome. Glut specifically means an excessive supply, more than is wanted or can be absorbed. A profusion of offerings can also be a plethora; calling it a glut makes the excess explicit.",
+     "test": "A large quantity of flowers, with no complaint that there are too many? *Plethora* or *profusion*. Which word makes an oversupply explicit? *Glut*. Plethora and profusion need context to show whether the abundance is welcome.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "plethora",
+       "met": false
+      },
+      {
+       "word": "profusion",
+       "met": true
+      },
+      {
+       "word": "glut",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A large quantity of flowers, with no complaint that there are too many?",
+        "answer": "Plethora or profusion"
+       },
+       {
+        "question": "Which word makes an oversupply explicit?",
+        "answer": "Glut"
+       }
+      ],
+      "rest": "Plethora and profusion need context to show whether the abundance is welcome."
+     }
+    }
+   ],
    "number": 32,
    "previous": "6663f839",
    "next": "a5983720",
@@ -1305,7 +2485,47 @@
     }
    ],
    "explanation": "A tempest is a violent storm. The waves that could kill the children have just been singing to them like a mother. Tagore leaves out even the little word “a” before “Tempest,” as if the storm had a name of its own. In the space of one sentence a tempest roams, ships go down and death is abroad. The children go right on playing.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wind/k/gale+storm+tempest",
+     "gloss": "very strong wind, a spell of violent weather or a violent windstorm in literary language",
+     "parting": "Gale, storm and tempest all name fierce wind or weather, though they differ in scope and tone. A gale is a very strong wind, and it can blow under a clear sky. On wind scales, gale refers to a defined range of strengths. A storm is a spell of violent weather that may include strong wind, rain, snow, thunder or other severe conditions. Tempest is a more literary, dramatic name for a violent storm, especially one with high winds.",
+     "test": "A very strong wind, with or without rain? *Gale*. The everyday word for a whole episode of violent weather? *Storm*. Describing a violent windstorm in a literary, dramatic tone? *Tempest*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gale",
+       "met": false
+      },
+      {
+       "word": "storm",
+       "met": false
+      },
+      {
+       "word": "tempest",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A very strong wind, with or without rain?",
+        "answer": "Gale"
+       },
+       {
+        "question": "The everyday word for a whole episode of violent weather?",
+        "answer": "Storm"
+       },
+       {
+        "question": "Describing a violent windstorm in a literary, dramatic tone?",
+        "answer": "Tempest"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 34,
    "previous": "a5983720",
    "next": "53287ce4",
@@ -1342,7 +2562,55 @@
     }
    ],
    "explanation": "A tint is a shade of color. Saying the flowers are “painted in tints” makes them sound like the toys a parent picks out for a child. The parent knows what a pleasure it is to give those toys and suddenly understands why someone took such trouble over the flowers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/hue+shade+tint+tone",
+     "gloss": "a color itself, a variation of a color, a shade or slight coloring, and overall color quality",
+     "parting": "Hue, shade, tint and tone can all name a color or an aspect of its appearance. Hue names the color itself, such as red or blue. Shade picks out a particular variation; tint often suggests a slight coloring. Tone can describe lightness, darkness or the overall quality of a color. A blue hue, shade, tint or tone may therefore describe the same appearance with different emphasis. A paint-mixing convention gives shade, tint and tone narrower meanings, but those meanings do not govern every use.",
+     "test": "Naming the color itself? *Hue*. Picking out a variation of a color? *Shade* or *tint*. Emphasizing a slight coloring? *Tint*. Describing the overall effect of light and dark in a painting? *Tone*. More than one may fit; check whether a paint-mixing convention is intended.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "hue",
+       "met": false
+      },
+      {
+       "word": "shade",
+       "met": false
+      },
+      {
+       "word": "tint",
+       "met": true
+      },
+      {
+       "word": "tone",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Naming the color itself?",
+        "answer": "Hue"
+       },
+       {
+        "question": "Picking out a variation of a color?",
+        "answer": "Shade or tint"
+       },
+       {
+        "question": "Emphasizing a slight coloring?",
+        "answer": "Tint"
+       },
+       {
+        "question": "Describing the overall effect of light and dark in a painting?",
+        "answer": "Tone"
+       }
+      ],
+      "rest": "More than one may fit; check whether a paint-mixing convention is intended."
+     }
+    }
+   ],
    "number": 35,
    "previous": "05014c8e",
    "next": "3008b940",
@@ -1379,7 +2647,39 @@
     }
    ],
    "explanation": "A maiden is a young unmarried woman, a word that now belongs to poetry, ballads and old stories. Calling the girl “Maiden,” the speaker sounds like a traveler out of an old song, and she answers with a dignity of her own, refusing his request for a light three times without saying no. Each answer is odder than the last: to float her lamp on the stream, to give it to the sky, to join the carnival of lamps. His own house stays dark, and the poem leaves him watching her light go to waste, as it seems to him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "youth-and-age/k/girl+lass+maiden",
+     "gloss": "a young female: everyday or old-fashioned",
+     "parting": "Girl and maiden can both name a young female, one in ordinary speech and the other chiefly in older or literary writing. Girl is the everyday word for a female child or teenager and extends informally to young women or familiar groups of adult women. Maiden traditionally means a young unmarried woman and now sounds old-fashioned, literary or historical. It appears in novels, poetry and historical descriptions as well as ballads and fairy tales; in ordinary present-day conversation it may sound deliberately quaint.",
+     "test": "The everyday word for a female child or teenager? *Girl*. A young unmarried woman in literary, historical or deliberately old-fashioned language? *Maiden*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "girl",
+       "met": false
+      },
+      {
+       "word": "maiden",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a female child or teenager?",
+        "answer": "Girl"
+       },
+       {
+        "question": "A young unmarried woman in literary, historical or deliberately old-fashioned language?",
+        "answer": "Maiden"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "53287ce4",
    "next": "243691cb",
@@ -1416,7 +2716,47 @@
     }
    ],
    "explanation": "Serene means calm and untroubled. The poet calls God “spotless and serene” just as God wraps himself in a cloud made partly of the poet’s tears. The cloud keeps changing shape and color. What delights God about it is how little it resembles him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/calm+serene+placid",
+     "gloss": "free from agitation, peaceful and untroubled, and undisturbed or not easily stirred",
+     "parting": "Calm, serene and placid can all describe a peaceful person or scene. Calm is the broad word for being free from agitation. Serene often suggests a particularly peaceful, untroubled quality. Placid emphasizes being undisturbed or not easily stirred. A calm expression can also be serene or placid: these words do not say whether that appearance comes naturally or takes effort, and they do not guarantee what the person feels underneath.",
+     "test": "Freedom from agitation, broadly described? *Calm*. Emphasizing a peaceful, untroubled quality? *Serene*. Emphasizing being undisturbed or not easily stirred? *Placid*. Several may fit the same expression or scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calm",
+       "met": false
+      },
+      {
+       "word": "serene",
+       "met": true
+      },
+      {
+       "word": "placid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Freedom from agitation, broadly described?",
+        "answer": "Calm"
+       },
+       {
+        "question": "Emphasizing a peaceful, untroubled quality?",
+        "answer": "Serene"
+       },
+       {
+        "question": "Emphasizing being undisturbed or not easily stirred?",
+        "answer": "Placid"
+       }
+      ],
+      "rest": "Several may fit the same expression or scene."
+     }
+    }
+   ],
    "number": 37,
    "previous": "3008b940",
    "next": "c78b96e5",
@@ -1453,7 +2793,59 @@
     }
    ],
    "explanation": "The ebb is the tide going out, and the flow is the tide coming back in. Tagore pictures one life rocking in both, through birth and death alike, the way the sea rocks a cradle. The same life runs in his veins, pushes up through the dust as grass and breaks into leaves and flowers, so his pride is not in anything he has done but in feeling the pulse of all the ages beating in his own blood.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/wane+dwindle+ebb",
+     "gloss": "fading strength, a gradual decrease, a tide or feeling receding, and a force easing",
+     "parting": "Wane, dwindle, ebb and abate overlap in describing something growing smaller or weaker. Wane commonly suggests fading power, intensity or extent. Dwindle emphasizes a gradual decrease in amount, size or strength. Ebb borrows the image of an outgoing tide for something draining away. Abate commonly describes a force or feeling becoming less intense, especially something unwelcome. Enthusiasm can wane, dwindle, ebb or abate.",
+     "test": "Less of the moon’s bright face visible night after night? Wane. The number of evenings left falling one by one? Dwindle. Draining away, like a tide? Ebb. A storm easing in force? Abate. Enthusiasm gradually growing weaker? Wane, dwindle, ebb or abate. Several may fit the same change.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wane",
+       "met": false
+      },
+      {
+       "word": "dwindle",
+       "met": false
+      },
+      {
+       "word": "ebb",
+       "met": true
+      },
+      {
+       "word": "abate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Less of the moon’s bright face visible night after night?",
+        "answer": "Wane"
+       },
+       {
+        "question": "The number of evenings left falling one by one?",
+        "answer": "Dwindle"
+       },
+       {
+        "question": "Draining away, like a tide?",
+        "answer": "Ebb"
+       },
+       {
+        "question": "A storm easing in force?",
+        "answer": "Abate"
+       },
+       {
+        "question": "Enthusiasm gradually growing weaker?",
+        "answer": "Wane, dwindle, ebb or abate"
+       }
+      ],
+      "rest": "Several may fit the same change."
+     }
+    }
+   ],
    "number": 38,
    "previous": "243691cb",
    "next": "13034e4b",
@@ -1490,7 +2882,47 @@
     }
    ],
    "explanation": "Evanescent colors fade quickly. The poet pictures maya, the world of appearances, as a cloth woven in just such colors. Through its folds he catches a glimpse of the weaver’s feet. The colors come and go, but even as whole ages pass, it is “ever he” who moves the poet’s heart.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/evanescent+passing+momentary",
+     "gloss": "fading away, temporary or very brief",
+     "parting": "Evanescent, passing and momentary all describe something that does not last. Evanescent is literary and emphasizes fading or vanishing. Passing is the ordinary word for something temporary, such as an interest or phase. Momentary emphasizes a very brief duration, as in a pause or glimpse. A feeling can be both passing and evanescent, or momentary and evanescent; these are differences of emphasis, not precise units of time.",
+     "test": "Fading or vanishing, in literary language? *Evanescent*. An everyday word for a temporary interest or phase? *Passing*. Which word stresses that a pause or glimpse lasts only a moment? *Momentary*. More than one word can describe the same brief impression.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "evanescent",
+       "met": true
+      },
+      {
+       "word": "passing",
+       "met": false
+      },
+      {
+       "word": "momentary",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Fading or vanishing, in literary language?",
+        "answer": "Evanescent"
+       },
+       {
+        "question": "An everyday word for a temporary interest or phase?",
+        "answer": "Passing"
+       },
+       {
+        "question": "Which word stresses that a pause or glimpse lasts only a moment?",
+        "answer": "Momentary"
+       }
+      ],
+      "rest": "More than one word can describe the same brief impression."
+     }
+    }
+   ],
    "number": 39,
    "previous": "c78b96e5",
    "next": "fe99d5e9",
@@ -1527,7 +2959,47 @@
     }
    ],
    "explanation": "In this poem, illumination means understanding or spiritual insight as well as light, and the last line plays on the two: all the speaker’s “illusions will burn into illumination of joy,” as if mistakes were the fuel for a lamp. This fits the lines before, where his world lights a hundred lamps at God’s flame and sets them before the altar of the temple, the raised place where offerings are made. Tagore refuses renunciation and says the senses themselves “will bear thy delight.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/epiphany+revelation+illumination",
+     "gloss": "sudden insight, something made known and understanding pictured as light",
+     "parting": "Epiphany, revelation and illumination can all describe something becoming clear. An epiphany is a sudden insight or realization, whether about oneself or something else. Revelation can mean making something known or the surprising thing discovered, so a sudden insight can be both an epiphany and a revelation. Illumination emphasizes understanding or clarification, pictured as light; it may be a brief insight or sustained clarity. These words do not draw a line between insights from within and disclosures from outside.",
+     "test": "A sudden insight? Epiphany or revelation. Information disclosed or something surprising made known? Revelation. Understanding or clarification pictured as light? Illumination. More than one may describe the same experience, and a sudden insight can also be called a revelation when the speaker wants to stress the discovery.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "epiphany",
+       "met": false
+      },
+      {
+       "word": "revelation",
+       "met": false
+      },
+      {
+       "word": "illumination",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden insight?",
+        "answer": "Epiphany or revelation"
+       },
+       {
+        "question": "Information disclosed or something surprising made known?",
+        "answer": "Revelation"
+       },
+       {
+        "question": "Understanding or clarification pictured as light?",
+        "answer": "Illumination"
+       }
+      ],
+      "rest": "More than one may describe the same experience, and a sudden insight can also be called a revelation when the speaker wants to stress the discovery."
+     }
+    }
+   ],
    "number": 40,
    "previous": "13034e4b",
    "next": "e3b38937",
@@ -1564,7 +3036,47 @@
     }
    ],
    "explanation": "Laborious means requiring a great deal of effort. The poet lets us hear the effort in his “laborious world” as he piles up “tumultuous with toil and with struggle.” Then comes the very question he asked under the open sky in silence. Can he stand face to face with God in a hurrying crowd too?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/laborious+painstaking+plodding",
+     "gloss": "requiring or showing a lot of effort, taking great care or making slow progress",
+     "parting": "Laborious, painstaking and plodding can all describe the same work from different angles. A laborious task takes considerable effort, often sustained. Laborious speech or writing can sound awkward because the effort shows. Painstaking emphasizes great care and thoroughness, though the work does not have to be slow. Plodding points to slow, steady progress and often suggests it lacks imagination or excitement. Careful work may also be laborious or plodding, but none of these words guarantees the others.",
+     "test": "Requiring much effort, or showing effort and lacking fluency? *Laborious*. Taking great care over details? *Painstaking*. Making slow, steady and perhaps uninspired progress? *Plodding*. The same work can fit more than one.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "laborious",
+       "met": true
+      },
+      {
+       "word": "painstaking",
+       "met": false
+      },
+      {
+       "word": "plodding",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Requiring much effort, or showing effort and lacking fluency?",
+        "answer": "Laborious"
+       },
+       {
+        "question": "Taking great care over details?",
+        "answer": "Painstaking"
+       },
+       {
+        "question": "Making slow, steady and perhaps uninspired progress?",
+        "answer": "Plodding"
+       }
+      ],
+      "rest": "The same work can fit more than one."
+     }
+    }
+   ],
    "number": 41,
    "previous": "fe99d5e9",
    "next": "52060c8b",
@@ -1610,7 +3122,98 @@
     }
    ],
    "explanation": "Unalloyed joy is pure joy, like metal with nothing else mixed in. All it takes to spoil the gods’ joy is one voice saying “It seems” a star is missing. Their song stops in dismay, the shock of hearing bad news. By the time the stars get a word in, the gods have gone from thinking everything perfect to thinking their one joy gone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/unalloyed+pure+sheer",
+     "gloss": "unqualified, simply unmixed, emphatic in degree or amount, or undiluted",
+     "parting": "Pure, sheer, unalloyed and unadulterated can all mean “nothing but,” and nonsense can be pure, sheer or unadulterated with little to choose between them. Still, they can differ in what they suggest has been left out, how strongly they emphasize completeness and what things they usually describe. Pure is the plain word for something unmixed, good or bad: pure joy, pure nonsense, pure compassion. Sheer stresses that nothing else was involved, often with overwhelming force: sheer luck, sheer terror. Unalloyed means unmixed or unqualified, from the image of unblended metal; it often describes feelings, as in unalloyed joy, but is not limited to them. Unadulterated literally means unmixed, as with food or drink that has had nothing added; used for emphasis, it describes bad things at least as readily as good ones: unadulterated nonsense.",
+     "test": "Nothing qualifying a feeling, as if it were a metal with nothing mixed in? *Unalloyed*. The plain word for an unmixed feeling? *Pure*. Stress on the full degree or amount? *Sheer*. Nothing added to a feeling, as with food that has not been diluted? *Unadulterated*. All four can describe the same joy. Unalloyed and unadulterated are more elaborate words than pure. The four words have no fixed order of intensity.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unalloyed",
+       "met": true
+      },
+      {
+       "word": "pure",
+       "met": false
+      },
+      {
+       "word": "sheer",
+       "met": false
+      },
+      {
+       "word": "unadulterated",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Nothing qualifying a feeling, as if it were a metal with nothing mixed in?",
+        "answer": "Unalloyed"
+       },
+       {
+        "question": "The plain word for an unmixed feeling?",
+        "answer": "Pure"
+       },
+       {
+        "question": "Stress on the full degree or amount?",
+        "answer": "Sheer"
+       },
+       {
+        "question": "Nothing added to a feeling, as with food that has not been diluted?",
+        "answer": "Unadulterated"
+       }
+      ],
+      "rest": "All four can describe the same joy. Unalloyed and unadulterated are more elaborate words than pure. The four words have no fixed order of intensity."
+     }
+    },
+    {
+     "id": "fear/k/dismay+consternation+alarm",
+     "gloss": "distress often paired with discouragement, anxiety often mixed with bewilderment and fear of danger",
+     "parting": "Dismay, consternation and alarm can all describe feeling upset at unwelcome news or events. Dismay often brings out discouragement. Consternation suggests anxious distress, often with bewilderment at something unexpected. Alarm emphasizes fear or anxiety about danger or trouble. Consternation and dismay can be close in meaning, and alarm may accompany either.",
+     "test": "Upset, and discouraged most of all? *Dismay*. Anxious distress at unwelcome news? *Dismay* or *consternation*. Does the speaker especially bring out bewilderment at a surprise? *Consternation*. Fear or anxiety about danger or trouble? *Alarm*. More than one may describe the same reaction.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dismay",
+       "met": true
+      },
+      {
+       "word": "consternation",
+       "met": false
+      },
+      {
+       "word": "alarm",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Upset, and discouraged most of all?",
+        "answer": "Dismay"
+       },
+       {
+        "question": "Anxious distress at unwelcome news?",
+        "answer": "Dismay or consternation"
+       },
+       {
+        "question": "Does the speaker especially bring out bewilderment at a surprise?",
+        "answer": "Consternation"
+       },
+       {
+        "question": "Fear or anxiety about danger or trouble?",
+        "answer": "Alarm"
+       }
+      ],
+      "rest": "More than one may describe the same reaction."
+     }
+    }
+   ],
    "number": 42,
    "previous": "e3b38937",
    "next": "eea490c0",
@@ -1656,7 +3259,47 @@
     }
    ],
    "explanation": "A remnant is a small part left over from something larger, like a scrap of cloth. At first the poet sees little use for his scrap of cloud. Then he thinks of all the things the sun could do with it, even gild it, or coat it with gold. The very thing that keeps him apart from the sun gives the sun a surface to paint.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/remnant+remainder+residue",
+     "gloss": "what is left: a small surviving part, the rest, or what remains after something is used or removed",
+     "parting": "Remnant, remainder and residue all name what is left over; the same material may be any of the three, depending on the emphasis. A remnant is a small surviving part of something larger, sometimes suggesting loss: the remnants of an army. A remainder is simply what is left after another part is taken or accounted for, whatever its size: the remainder of the year. Residue often names material left after something is removed or treated, such as a deposit or film. Used figuratively, as in a residue of resentment, it describes a trace or feeling that lingers. It can also mean a remaining portion more generally.",
+     "test": "A small surviving scrap, like cloth left at the end of a roll? Remnant. Simply what is left after the other portions have been taken? Remainder or residue. A film left on a pan after liquid boils away? Residue.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remnant",
+       "met": true
+      },
+      {
+       "word": "remainder",
+       "met": false
+      },
+      {
+       "word": "residue",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A small surviving scrap, like cloth left at the end of a roll?",
+        "answer": "Remnant"
+       },
+       {
+        "question": "Simply what is left after the other portions have been taken?",
+        "answer": "Remainder or residue"
+       },
+       {
+        "question": "A film left on a pan after liquid boils away?",
+        "answer": "Residue"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "52060c8b",
    "next": "36a0ce3c",
@@ -1693,7 +3336,55 @@
     }
    ],
    "explanation": "Querulous means given to complaining in a whiny or irritated way. The poet has time for every “querulous man” who demands it. The one who can wait centuries for a wildflower gets nothing all day. We can almost hear why the poet gives his time away in that order.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "patience-and-temper/k/querulous+peevish+petulant",
+     "gloss": "aggrieved complaining, childish sulking or bad temper, sharp replies, and irritability",
+     "parting": "Querulous, petulant, snappish and peevish all describe irritable or bad-tempered behavior. Querulous emphasizes aggrieved complaining. Calling behavior petulant shows disapproval because the impatience or bad temper seems childish. Snappish emphasizes sharp, irritable replies. Peevish means irritable or bad-tempered, often over small things, and need not involve a complaint. One peevish reply can also sound querulous because it complains, petulant because it is childishly impatient and snappish because of its sharp delivery. All four words can describe a single occasion or a recurring way of behaving.",
+     "test": "Aggrieved complaining? Querulous. Childishly sulky, impatient or bad-tempered? Petulant. Sharp, irritable replies? Snappish. Which word stresses how easily little things annoy someone? Peevish. Several may fit the same response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "querulous",
+       "met": true
+      },
+      {
+       "word": "petulant",
+       "met": false
+      },
+      {
+       "word": "snappish",
+       "met": false
+      },
+      {
+       "word": "peevish",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Aggrieved complaining?",
+        "answer": "Querulous"
+       },
+       {
+        "question": "Childishly sulky, impatient or bad-tempered?",
+        "answer": "Petulant"
+       },
+       {
+        "question": "Sharp, irritable replies?",
+        "answer": "Snappish"
+       },
+       {
+        "question": "Which word stresses how easily little things annoy someone?",
+        "answer": "Peevish"
+       }
+      ],
+      "rest": "Several may fit the same response."
+     }
+    }
+   ],
    "number": 44,
    "previous": "eea490c0",
    "next": "ae049cca",
@@ -1730,7 +3421,47 @@
     }
    ],
    "explanation": "A pang is a sudden sharp pain, like a stab of regret. The poet begins with a feeling so sharp that it seems to belong to a single instant. By the time he calls it “this overspreading pain,” it has lasted all night among the stars and found its way into human homes, even into their joys.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "illness-and-health/k/pang+sting+smart",
+     "gloss": "a sudden stab of pain, a sharp burning hurt or a verb for feeling that burning soreness",
+     "parting": "Pang, sting and smart all describe sharp pain, physical or emotional: pang emphasizes suddenness, while sting and smart often suggest a burning feeling. Pang emphasizes a sudden sharp pain or painful feeling: a pang of regret. Sting suggests a sharp, burning hurt, whether from a bee or a remark. Smart is especially useful as a verb for feeling that burning pain: her eyes smarted; he smarted from the insult. Sting and smart overlap closely, and still smarting emphasizes that the hurt continues.",
+     "test": "A sudden stab of pain or painful emotion? *Pang*. What does a bee do when it pierces the skin? *Sting*. Feeling a sharp, burning hurt, physical or emotional? *Sting* or *smart*. The last two overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pang",
+       "met": true
+      },
+      {
+       "word": "sting",
+       "met": false
+      },
+      {
+       "word": "smart",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A sudden stab of pain or painful emotion?",
+        "answer": "Pang"
+       },
+       {
+        "question": "What does a bee do when it pierces the skin?",
+        "answer": "Sting"
+       },
+       {
+        "question": "Feeling a sharp, burning hurt, physical or emotional?",
+        "answer": "Sting or smart"
+       }
+      ],
+      "rest": "The last two overlap."
+     }
+    }
+   ],
    "number": 45,
    "previous": "36a0ce3c",
    "next": "ea7e4af8",
@@ -1767,7 +3498,47 @@
     }
    ],
    "explanation": "Forlorn means sad and lonely, as if abandoned. The speaker welcomes Death with a lamp, with worship and with “the treasure of my heart,” and what is left once the visitor has gone is only his “forlorn self,” which he offers to God. The word turns a bleak last line into a gift, the one thing left to give, and it does so without self-pity, since all the earlier gifts were made willingly.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/forlorn+bereft+disconsolate",
+     "gloss": "loneliness, loss or lack, and deep unhappiness",
+     "parting": "Forlorn, bereft and disconsolate can all describe an unhappy person, though they tend to emphasize loneliness, loss and lack of comfort respectively. The same widow at a graveside could be called any of the three. Forlorn suggests sadness and loneliness, as if abandoned; it can also be said of a person or thing that looks neglected or pitiful. Bereft can describe sadness after a death or departure; bereft of something can mean deprived of it or simply lacking it, as in bereft of hope or ideas. Disconsolate captures deep unhappiness with little comfort, often seen in a face or a walk, and it suits a disappointment as well as a grief.",
+     "test": "Sad and lonely after someone dear has gone away? *Forlorn* or *bereft*. Feeling a loss, or lacking something? *Bereft*. Deeply unhappy and without comfort? *Disconsolate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forlorn",
+       "met": true
+      },
+      {
+       "word": "bereft",
+       "met": false
+      },
+      {
+       "word": "disconsolate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sad and lonely after someone dear has gone away?",
+        "answer": "Forlorn or bereft"
+       },
+       {
+        "question": "Feeling a loss, or lacking something?",
+        "answer": "Bereft"
+       },
+       {
+        "question": "Deeply unhappy and without comfort?",
+        "answer": "Disconsolate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 46,
    "previous": "ae049cca",
    "next": "66a141d4",
@@ -1804,7 +3575,47 @@
     }
    ],
    "explanation": "Oblivion is the state of being forgotten. The poet imagines it as a holy stream to which the new images are carried when their time comes. Even being forgotten has its ceremony. The god of the ruined temple has no such farewell, only festival after festival in silence.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivion+amnesia+blank",
+     "gloss": "being forgotten or unaware, memory loss, and a gap in recall or understanding",
+     "parting": "Oblivion, amnesia and a blank can all have to do with forgetting, though each points to something different. Oblivion can mean being forgotten by others or being unaware of what is happening. Amnesia is partial or total loss of memory, and people also use it figuratively when a whole society seems to forget. A blank is a gap where knowledge or a memory should be; that gap can be brief or extensive, and calling it a blank leaves the cause open.",
+     "test": "Being forgotten or losing awareness? *Oblivion*. Loss of memory itself? *Amnesia*. A gap in what someone can recall or understand? *Blank*. The same missing memories can be described as amnesia or as a blank.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivion",
+       "met": true
+      },
+      {
+       "word": "amnesia",
+       "met": false
+      },
+      {
+       "word": "blank",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Being forgotten or losing awareness?",
+        "answer": "Oblivion"
+       },
+       {
+        "question": "Loss of memory itself?",
+        "answer": "Amnesia"
+       },
+       {
+        "question": "A gap in what someone can recall or understand?",
+        "answer": "Blank"
+       }
+      ],
+      "rest": "The same missing memories can be described as amnesia or as a blank."
+     }
+    }
+   ],
    "number": 47,
    "previous": "ea7e4af8",
    "next": "af6dc0ce",
@@ -1841,7 +3652,39 @@
     }
    ],
    "explanation": "A garland is a ring or rope of flowers or leaves, hung or worn, and in many cultures it is part of a wedding. The speaker’s language is a bride’s: “the garland is ready for the bridegroom,” and after the wedding the bride leaves her home and meets her lord alone. The bridegroom is Death, and the poem turns the feared figure into a lover who is asked to “whisper” in the private way a lover would.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "trees-and-flowers/k/garland+wreath+chaplet",
+     "gloss": "a strand or loop of flowers or leaves often woven to wear or hang, or a ring made of them",
+     "parting": "Garlands and wreaths can both be made of flowers and leaves. Shape often guides the choice. A long strand draped along a rail or worn around the neck is a garland. A ring worn on the head can be called either. A ring hung on a door is usually called a wreath, though garland can also describe it. Wreath is the usual word for a ring laid at a grave.",
+     "test": "A long strand along a rail or around a neck? *Garland*. The usual word for a ring on a door or at a grave? *Wreath*. A ring worn on the head can take either name. Garland can also describe a ring on a door.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "garland",
+       "met": true
+      },
+      {
+       "word": "wreath",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A long strand along a rail or around a neck?",
+        "answer": "Garland"
+       },
+       {
+        "question": "The usual word for a ring on a door or at a grave?",
+        "answer": "Wreath"
+       }
+      ],
+      "rest": "A ring worn on the head can take either name. Garland can also describe a ring on a door."
+     }
+    }
+   ],
    "number": 48,
    "previous": "66a141d4",
    "next": "cc25a941",
@@ -1878,7 +3721,51 @@
     }
    ],
    "explanation": "To spurn is to reject with contempt. At the thought of his sight ending, the speaker sees the world as it really is, with “careless treasures,” where even the “lowliest seat” and the “meanest of lives” are rare. His last wish is not for the things he longed for or got, but for those he spurned and overlooked, so the word makes a quiet confession that he treated some of life’s best things with disdain.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "refusal-and-request/k/rebuff+spurn+snub",
+     "gloss": "curtly turning down an approach, rejecting someone or something with scorn, treating someone with pointed coldness or firmly fending off an approach",
+     "parting": "Rebuff, spurn, snub and repulse can describe rejecting or coldly treating someone. Rebuff emphasizes a sharp or unkind rejection of an approach: rebuff an offer of help. Spurn emphasizes contempt: spurn an offer as beneath consideration. Snub emphasizes pointed coldness or disregard, whether or not the person has made an approach. Repulse brings out how firmly someone rejects an approach, drawing on the word’s sense of driving back an attack. The same refusal can be described in several of these ways.",
+     "test": "Firmly and abruptly turning away an approach? *Rebuff* or *repulse*. Emphasizing contempt for what you are rejecting? *Spurn*. Treating someone with pointed coldness or disregard? *Snub*. Repulse suggests pushing the approach back.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rebuff",
+       "met": false
+      },
+      {
+       "word": "spurn",
+       "met": true
+      },
+      {
+       "word": "snub",
+       "met": false
+      },
+      {
+       "word": "repulse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Firmly and abruptly turning away an approach?",
+        "answer": "Rebuff or repulse"
+       },
+       {
+        "question": "Emphasizing contempt for what you are rejecting?",
+        "answer": "Spurn"
+       },
+       {
+        "question": "Treating someone with pointed coldness or disregard?",
+        "answer": "Snub"
+       }
+      ],
+      "rest": "Repulse suggests pushing the approach back."
+     }
+    }
+   ],
    "number": 49,
    "previous": "af6dc0ce",
    "next": "9d985668",
@@ -1961,7 +3848,86 @@
     }
    ],
    "explanation": "Consolation is comfort after a loss. The baby cries at losing one breast and finds comfort at the other, still in the arms of the same mother. At birth the “inscrutable,” the power the poet could not understand, took the familiar shape of his mother. He trusts that in death he will recognize that same power again.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/solace+consolation+comfort",
+     "gloss": "a more formal word for relief in sorrow or distress, relief after a loss or disappointment, or broad everyday relief",
+     "parting": "Solace, consolation and comfort all ease sorrow or distress, and a widow might find any of them in her garden, though they vary in how broad the relief is and where it comes from. Comfort is the broad, everyday word for relief from distress, whether someone gives it or you find it for yourself, and it also covers physical ease. Consolation often follows a particular loss or disappointment. People often acknowledge that it offers only partial relief: some consolation, small consolation. Solace is the more formal word for relief in sorrow or distress, often found in something: solace in music, in work, in a garden. It often eases sorrow even while the cause remains.",
+     "test": "A more formal word for relief in sorrow or distress? *Solace*. Relief after loss or disappointment? *Solace*, *consolation* or *comfort*. Everyday relief from distress or bodily discomfort? *Comfort*. A small consolation can be something that partly makes up for a disappointment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "solace",
+       "met": false
+      },
+      {
+       "word": "consolation",
+       "met": true
+      },
+      {
+       "word": "comfort",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for relief in sorrow or distress?",
+        "answer": "Solace"
+       },
+       {
+        "question": "Relief after loss or disappointment?",
+        "answer": "Solace, consolation or comfort"
+       },
+       {
+        "question": "Everyday relief from distress or bodily discomfort?",
+        "answer": "Comfort"
+       }
+      ],
+      "rest": "A small consolation can be something that partly makes up for a disappointment."
+     }
+    },
+    {
+     "id": "clarity-of-thought/k/inexplicable+unfathomable",
+     "gloss": "beyond explanation, understanding or interpretation",
+     "parting": "Inexplicable, unfathomable and inscrutable can describe the same difficulty in understanding, though each emphasizes something different. Inexplicable means beyond explanation, or seemingly so. Unfathomable pictures a depth one cannot get to the bottom of. Inscrutable emphasizes that something is hard to read or interpret, especially a face, motive or person.",
+     "test": "No apparent explanation? Inexplicable. Too deep to understand or get to the bottom of? Unfathomable. Hard to read or interpret? Inscrutable. Several may fit the same person or problem.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inexplicable",
+       "met": false
+      },
+      {
+       "word": "unfathomable",
+       "met": false
+      },
+      {
+       "word": "inscrutable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "No apparent explanation?",
+        "answer": "Inexplicable"
+       },
+       {
+        "question": "Too deep to understand or get to the bottom of?",
+        "answer": "Unfathomable"
+       },
+       {
+        "question": "Hard to read or interpret?",
+        "answer": "Inscrutable"
+       }
+      ],
+      "rest": "Several may fit the same person or problem."
+     }
+    }
+   ],
    "number": 51,
    "previous": "9d985668",
    "next": "c972ade5",
@@ -1998,7 +3964,39 @@
     }
    ],
    "explanation": "A glade is an open space among trees. The repeated word in “from glade to glade” sends the child running on as soon as he reaches each clearing. By the end of the poem the whole world stands still in awe of the very playmate who led him on that run.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "trees-and-flowers/k/glade+clearing+dell",
+     "gloss": "an often picturesque name for a woodland opening and a plainer name for the same opening",
+     "parting": "Glade and clearing can name the same open space among trees, but the choice can give the description a different feel. Glade often gives a woodland opening a picturesque tone, as in a moonlit glade. Clearing is the plainer word and can also emphasize land opened by removing vegetation. Neither word by itself tells you how the opening was made, whether grass grows there or whether the place is beautiful.",
+     "test": "Looking for a word that often gives a woodland opening a picturesque feel? *Glade*. The plainer word for an opening among trees, especially where growth was removed? *Clearing*. Either can describe the same place.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "glade",
+       "met": true
+      },
+      {
+       "word": "clearing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking for a word that often gives a woodland opening a picturesque feel?",
+        "answer": "Glade"
+       },
+       {
+        "question": "The plainer word for an opening among trees, especially where growth was removed?",
+        "answer": "Clearing"
+       }
+      ],
+      "rest": "Either can describe the same place."
+     }
+    }
+   ],
    "number": 52,
    "previous": "fe866a64",
    "next": "2e352115",
@@ -2035,7 +4033,47 @@
     }
    ],
    "explanation": "Scorn is contempt. The people who question the poet go away first “in scorn” and then “in utter scorn.” The second time they smile as they leave. That gives us two smiles to compare. We know just what the listeners think of the poet, but what does the smile of the one who stays mean?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/disdain+scorn+contempt",
+     "gloss": "the feeling that something is beneath notice, a low opinion often shown through mockery or flat rejection, and disrespect for what seems unworthy",
+     "parting": "Disdain, scorn and contempt are ways of looking down on someone or something, and an offer can meet any of the three. The choice depends on what the speaker wants to emphasize about that judgment. Contempt is the broad word for regarding something as worthless or despicable, and it can stay a private feeling. Disdain looks down from a height, treating someone or something as beneath notice: a disdainful glance, disdain for small talk. Scorn often brings that low opinion out into the open, in mockery or flat rejection: pour scorn on a plan, scorn an offer.",
+     "test": "Looking down on something as beneath you? *Disdain*. Does mockery or indignant rejection bring a low opinion into the open? *Scorn*. The broad word for feeling that something is unworthy of respect? *Contempt*. An offer can meet any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disdain",
+       "met": false
+      },
+      {
+       "word": "scorn",
+       "met": true
+      },
+      {
+       "word": "contempt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking down on something as beneath you?",
+        "answer": "Disdain"
+       },
+       {
+        "question": "Does mockery or indignant rejection bring a low opinion into the open?",
+        "answer": "Scorn"
+       },
+       {
+        "question": "The broad word for feeling that something is unworthy of respect?",
+        "answer": "Contempt"
+       }
+      ],
+      "rest": "An offer can meet any of the three."
+     }
+    }
+   ],
    "number": 53,
    "previous": "c972ade5",
    "next": "e328df02",

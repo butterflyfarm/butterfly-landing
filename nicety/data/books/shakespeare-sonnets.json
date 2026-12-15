@@ -74,7 +74,70 @@
     }
    ],
    "explanation": "A glutton eats greedily and far too much, and the poet turns the word on a young man who will not marry. By keeping his beauty to himself and leaving no child, he eats up what he owes the world, and he and the grave share the feast. A herald is a messenger who announces what is coming: the young man is the first sign of spring, so it seems all the more wasteful that he buries his promise in its own bud.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hunger-and-drink/k/glutton+gourmand+gourmet+epicure",
+     "gloss": "excessive eating, and hearty enjoyment or knowledgeable appreciation of food",
+     "parting": "Both words describe eaters, but they can convey different judgments about appetite. A glutton is someone who eats excessively; the word condemns greed or lack of restraint. A gourmand enjoys eating, often heartily, and can also be a knowledgeable lover of good food. The same hearty eater might be called either, but glutton treats the excess as a fault, while gourmand can express enjoyment or an appreciation of fine food based on experience. Gourmand can criticize greed too, so the tone depends on the words around it.",
+     "test": "Someone whose excessive eating draws criticism? Glutton or gourmand. Someone who enjoys eating heartily, or someone who knows and appreciates good food? Gourmand. Look to the surrounding words for the tone.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "glutton",
+       "met": true
+      },
+      {
+       "word": "gourmand",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Someone whose excessive eating draws criticism?",
+        "answer": "Glutton or gourmand"
+       },
+       {
+        "question": "Someone who enjoys eating heartily, or someone who knows and appreciates good food?",
+        "answer": "Gourmand"
+       }
+      ],
+      "rest": "Look to the surrounding words for the tone."
+     }
+    },
+    {
+     "id": "beginnings-and-endings/k/herald+harbinger",
+     "gloss": "a messenger or early sign, also a verb for announcing, and an advance sign of what is coming",
+     "parting": "As nouns, herald and harbinger can both mean an early sign of something to come: a herald of spring and a harbinger of spring may name the same sign, with little difference in meaning. Herald also names a messenger bringing news. As a verb, herald means announce or signal an arrival, and can also mean publicly praise. Harbinger is normally a noun. Both words can concern welcome or unwelcome events.",
+     "test": "Naming an early sign? *Herald* or *harbinger*. A verb for announcing, signaling or publicly praising? *Herald*. Neither noun determines whether the news is good or bad.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "herald",
+       "met": true
+      },
+      {
+       "word": "harbinger",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Naming an early sign?",
+        "answer": "Herald or harbinger"
+       },
+       {
+        "question": "A verb for announcing, signaling or publicly praising?",
+        "answer": "Herald"
+       }
+      ],
+      "rest": "Neither noun determines whether the news is good or bad."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "1604c8ae",
@@ -128,7 +191,43 @@
     }
    ],
    "explanation": "The brow is the forehead. The poet imagines forty winters laying siege to it like an army. The deep trenches they dig are wrinkles. If anyone asks the older man where his beauty went, he could point to a child who looks like him. Even as he feels his blood grow cold with age, he could see it running warm in his child.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "body/k/temple+brow+forehead",
+     "gloss": "the flat spot between the eye and ear, the forehead or an eyebrow, or the plain word for the part above the eyes",
+     "parting": "Temple, brow and forehead all name areas of the upper head or face: the temples are at the sides, and forehead and brow name the same area at the front. Forehead is the everyday word, while brow is a little more literary and is often used when that part of the face shows feeling. The temples are the flat places on each side of the head between the eye and the ear, where a pulse can be felt. The forehead is the plain word for the part above the eyes, the one felt for a fever. Brow is that same part, often named for what it shows: it creases with worry or clouds over with anger, though a broad or high brow can also simply describe its shape. In the plural, brows are usually the eyebrows.",
+     "test": "At the side of the head between eye and ear? *Temple*. Above the eyes at the front? *Forehead* or *brow*. Brow is the more literary word, and can also mean an eyebrow.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "temple",
+       "met": false
+      },
+      {
+       "word": "brow",
+       "met": true
+      },
+      {
+       "word": "forehead",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "At the side of the head between eye and ear?",
+        "answer": "Temple"
+       },
+       {
+        "question": "Above the eyes at the front?",
+        "answer": "Forehead or brow"
+       }
+      ],
+      "rest": "Brow is the more literary word, and can also mean an eyebrow."
+     }
+    }
+   ],
    "number": 2,
    "previous": "2020de0f",
    "next": "51a77d3e",
@@ -212,6 +311,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -288,7 +388,47 @@
     }
    ],
    "explanation": "Conspiring normally takes more than one person: people conspire together, in secret, to do harm. The sonnet bends that. The young man has no partner in his plot. He is so “possess’d with murderous hate” that he conspires against himself, seeking to ruin the “beauteous roof,” the house of his beauty and his family, that he should most want to repair. Plotter and victim are the same man, which turns a refusal to have children into a secret crime against himself. “Stick’st not to conspire” means does not hesitate to conspire.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "honesty-and-deceit/k/collude+conspire+connive",
+     "gloss": "cooperating behind others’ backs to deceive them or gain an unfair advantage, plotting together, or scheming in secret or knowingly allowing wrongdoing",
+     "parting": "Collude, conspire and connive can all describe people joining in a secret plan to deceive someone. Collude means to cooperate secretly to deceive others or gain an unfair advantage. Conspire emphasizes planning or acting together, typically for a wrongful purpose; it can also be playful, as in conspiring to arrange a surprise, or figurative, as when circumstances conspire against someone. Connive can also mean to scheme or work together in secret, whereas connive at wrongdoing has a different emphasis: knowingly allowing it or looking away, without necessarily helping to plan it.",
+     "test": "Joining in a secret plan to deceive someone? Collude, conspire or connive. Which verb emphasizes making a secret plan together? Conspire. Knowingly allowing wrongdoing without necessarily planning it? Connive. In the same secret scheme, collude, conspire and connive can all fit: collude emphasizes cooperation, conspire emphasizes the shared plan and connive can also mean to scheme.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "collude",
+       "met": false
+      },
+      {
+       "word": "conspire",
+       "met": true
+      },
+      {
+       "word": "connive",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Joining in a secret plan to deceive someone?",
+        "answer": "Collude, conspire or connive"
+       },
+       {
+        "question": "Which verb emphasizes making a secret plan together?",
+        "answer": "Conspire"
+       },
+       {
+        "question": "Knowingly allowing wrongdoing without necessarily planning it?",
+        "answer": "Connive"
+       }
+      ],
+      "rest": "In the same secret scheme, collude, conspire and connive can all fit: collude emphasizes cooperation, conspire emphasizes the shared plan and connive can also mean to scheme."
+     }
+    }
+   ],
    "number": 4,
    "previous": "51a77d3e",
    "next": "6a0452ad",
@@ -343,7 +483,63 @@
     }
    ],
    "explanation": "To bear something is to carry it. The cut grain is tied in bundles and “Borne on the bier,” carried on a frame used to take a dead body to the grave. The stiff ends of the grain look like an old man’s white beard. By the time the poet pictures Time with a scythe, the long blade used to cut grain, we have already seen a harvest become a funeral. Only “breed,” the children the young man might leave behind, can face Time when he is gone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/carry+bear+lug",
+     "gloss": "moving a load: the general word, the formal word, a word for carrying or dragging with effort, or a word for great force",
+     "parting": "Moving or lifting a load is the common ground, and the words split on how formal they sound and how much effort shows. Carry is the general word for holding something while moving it. For carrying something, bear is the formal or literary word, and it fits coffins, torches, banners and news especially well. With groceries, bear sounds solemn and a speaker can use that solemnity for a joke. Bear also means to support a weight, as a beam bears a load. Lug means to carry or drag something heavy or bulky, with effort and often a note of complaint. Heave emphasizes a forceful lift, pull or throw, whether a single effort or sustained hauling.",
+     "test": "The everyday word for holding something while moving it? Carry. A formal or literary word for holding and moving something? Bear. Supporting the weight of a load, as a beam does? Carry or bear. Carrying something heavy or bulky, with the effort foremost? Lug. Dragging a heavy load into place with effort? Lug or heave. A forceful lift, pull or throw? Heave. Lug emphasizes effort, while heave stresses force.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "carry",
+       "met": false
+      },
+      {
+       "word": "bear",
+       "met": true
+      },
+      {
+       "word": "lug",
+       "met": false
+      },
+      {
+       "word": "heave",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for holding something while moving it?",
+        "answer": "Carry"
+       },
+       {
+        "question": "A formal or literary word for holding and moving something?",
+        "answer": "Bear"
+       },
+       {
+        "question": "Supporting the weight of a load, as a beam does?",
+        "answer": "Carry or bear"
+       },
+       {
+        "question": "Carrying something heavy or bulky, with the effort foremost?",
+        "answer": "Lug"
+       },
+       {
+        "question": "Dragging a heavy load into place with effort?",
+        "answer": "Lug or heave"
+       },
+       {
+        "question": "A forceful lift, pull or throw?",
+        "answer": "Heave"
+       }
+      ],
+      "rest": "Lug emphasizes effort, while heave stresses force."
+     }
+    }
+   ],
    "number": 5,
    "previous": "e9430323",
    "next": "0f6cf5d0",
@@ -389,7 +585,39 @@
     }
    ],
    "explanation": "Sullied means dirtied, and the word implies that something was clean or bright before. Time and Decay debate how to change the young man’s “day of youth to sullied night,” so the coming night is not simply dark but a stain spread over brightness, the way age spoils a fresh face. The word has a literary ring, and today it is used most often of something moral rather than physical: a sullied name, a sullied reputation, honor sullied by scandal. In “the conceit of this inconstant stay,” conceit means a thought or idea, not vanity. The thought of how briefly things last makes the young man look all the richer in youth. Against Time the speaker sets his own remedy, “I engraft you new,” borrowing the gardener’s word for joining a cutting onto a living plant so that it grows again.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clean-and-dirty/r/sullied+dirtied",
+     "gloss": "made dirty: the literary word or the everyday word",
+     "parting": "Sullied and dirtied both mean made dirty, literally or figuratively. Sullied is the more literary word and often concerns reputation, honor or ideals. Dirtied is the everyday word, especially for physical mess, but gossip can dirty a name too. A page may be sullied or dirtied: the first gives the description a more literary tone without changing the physical fact.",
+     "test": "Made dirty or dishonored, with a literary tone? *Sullied*. Made dirty, in ordinary language? *Dirtied*. Either can describe physical or figurative dirt.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sullied",
+       "met": true
+      },
+      {
+       "word": "dirtied",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Made dirty or dishonored, with a literary tone?",
+        "answer": "Sullied"
+       },
+       {
+        "question": "Made dirty, in ordinary language?",
+        "answer": "Dirtied"
+       }
+      ],
+      "rest": "Either can describe physical or figurative dirt."
+     }
+    }
+   ],
    "number": 6,
    "previous": "6a0452ad",
    "next": "4bf6f8e1",
@@ -447,7 +675,39 @@
     }
    ],
    "explanation": "Shakespeare uses deserts in an older sense. The young man’s “most high deserts” are the qualities that make him worthy of praise. The speaker fears that if he filled his verse with an account of those qualities, readers in time to come would refuse to believe it. Even if he could “in fresh numbers,” new verses, “number all your graces,” they would say “This poet lies.” He pictures his papers “yellowed with their age” and scorned like old men with more talk than truth, his praise dismissed as “a poet’s rage,” a poet’s frenzy. Only a child would prove the poem right, letting the young man “live twice,” in the child and in the rhyme. The word survives today mostly in “just deserts,” which usually means a deserved punishment. It is often misspelled “just desserts,” because the two words sound alike, both stressed on the second syllable. The word for merit has one s, like deserve, the verb it comes from.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "punishment-and-mercy/c/deserts+desserts",
+     "gloss": "what you deserve or sweet food after a meal",
+     "parting": "Deserts and desserts sound alike, with stress on the second syllable, but have different meanings. Deserts, with a single s after de, can mean what someone deserves as reward or punishment, especially in just deserts. In older or literary use it can also mean the merits or qualities behind what someone deserves: considering someone’s deserts means looking at the qualities or actions that make them worthy of reward or punishment. Desserts, with a double s after de, are the sweet courses at the end of a meal. Just desserts is usually a spelling mistake unless it is a deliberate food pun.",
+     "test": "Someone’s merits or what they deserve? *Deserts*. Sweet food after a meal? *Desserts*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deserts",
+       "met": true
+      },
+      {
+       "word": "desserts",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Someone’s merits or what they deserve?",
+        "answer": "Deserts"
+       },
+       {
+        "question": "Sweet food after a meal?",
+        "answer": "Desserts"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "0f6cf5d0",
    "next": "65b89d27",
@@ -501,7 +761,47 @@
     }
    ],
    "explanation": "Temperate means moderate, free of extremes. It describes a mild climate and can also praise restraint in a person’s conduct; the sonnet may play on both. Summer has rough winds, excessive heat, and a “lease” that ends too soon. The beloved seems milder and steadier than that changeable season. The poem then promises a lasting summer in its own lines, turning weather’s temporary beauty into an image of what verse can preserve.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "heat/k/balmy+mild+temperate",
+     "gloss": "pleasant warmth, weather without harsh heat or cold, and moderate climate",
+     "parting": "These words describe weather or climate without harsh temperature extremes. Balmy emphasizes pleasantly warm, gentle air. Mild means not severely hot or cold, often less cold than expected for the season. Temperate commonly describes a region’s moderate climate, rather than the comfort of a particular moment. A mild evening may also be balmy if its warmth feels pleasant; mild and temperate can both describe a climate.",
+     "test": "Is it the air’s pleasant, gentle warmth that stands out? *Balmy*. Is it the lack of harsh heat or cold that stands out? *Mild*. A generally moderate climate? *Mild* or *temperate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "balmy",
+       "met": false
+      },
+      {
+       "word": "mild",
+       "met": false
+      },
+      {
+       "word": "temperate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is it the air’s pleasant, gentle warmth that stands out?",
+        "answer": "Balmy"
+       },
+       {
+        "question": "Is it the lack of harsh heat or cold that stands out?",
+        "answer": "Mild"
+       },
+       {
+        "question": "A generally moderate climate?",
+        "answer": "Mild or temperate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 8,
    "previous": "4bf6f8e1",
    "next": "3e3c518c",
@@ -564,7 +864,86 @@
     }
    ],
    "explanation": "To blunt is to take the edge off, and the speaker lets Time do it in the most literal way, dulling the lion’s claws as it pulls the tiger’s teeth. The command “blunt thou” hands Time the power to wear down even the fiercest creatures. After granting all this, the speaker forbids “one most heinous crime,” drawing the lines of age on his love’s brow. Heinous means exceptionally wicked or abhorrent. It is usually kept for the worst acts, such as murder or cruelty to a child. Calling ordinary aging a heinous crime is deliberate exaggeration. Next to the destruction he allows, a few wrinkles look small, and that gap shows how much this one face matters to him. Then the speaker abandons the bargain: let Time do its worst, his verse will keep the beloved young.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "hard-soft-and-sharp/k/blunt+dull",
+     "gloss": "not sharp or having a flat or rounded end, and unable to cut or mark well",
+     "parting": "An edge that will not cut is dull or blunt, and the choice turns partly on country and partly on shape. For a knife or a razor that will not cut, Americans tend to say dull and British speakers blunt, though both words are understood everywhere. Blunt also covers a shape dull seldom does—an end that is flat or rounded, made so on purpose or worn down: the blunt end of a stick, blunt-ended scissors for children. Dull is said mostly of edges and points that do not cut or mark well: a dull blade, a dull pencil.",
+     "test": "A flat or rounded end, whether made that way or worn down? *Blunt*. The usual American word for an edge or point that will not cut or mark well? *Dull*. For a blade that will not cut, either works; Americans more often say dull and British speakers blunt.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "blunt",
+       "met": true
+      },
+      {
+       "word": "dull",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A flat or rounded end, whether made that way or worn down?",
+        "answer": "Blunt"
+       },
+       {
+        "question": "The usual American word for an edge or point that will not cut or mark well?",
+        "answer": "Dull"
+       }
+      ],
+      "rest": "For a blade that will not cut, either works; Americans more often say dull and British speakers blunt."
+     }
+    },
+    {
+     "id": "law-and-crime/k/heinous+serious+wicked",
+     "gloss": "shockingly evil, grave, morally bad and grossly unjust",
+     "parting": "Serious, wicked, heinous and iniquitous can all describe the same wrong, depending on what a speaker wants to stress. Serious is the plain word for how much an offense matters, and in law a serious offense is one treated as grave. Wicked is an everyday word for someone or something judged morally bad; even a small act can be wicked, and the word can also be playful, as in a wicked sense of humor. Heinous describes something exceptionally evil or abhorrent, and usually applies to an act, especially a crime. Iniquitous describes something grossly unjust, often drawing attention to the unfairness of a law, tax or system.",
+     "test": "Exceptionally evil or abhorrent? *Heinous*. Grave in importance or consequences? *Serious*. Morally bad? *Wicked*. Condemning a rule or decision for its gross unfairness? *Iniquitous*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "heinous",
+       "met": true
+      },
+      {
+       "word": "serious",
+       "met": false
+      },
+      {
+       "word": "wicked",
+       "met": false
+      },
+      {
+       "word": "iniquitous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Exceptionally evil or abhorrent?",
+        "answer": "Heinous"
+       },
+       {
+        "question": "Grave in importance or consequences?",
+        "answer": "Serious"
+       },
+       {
+        "question": "Morally bad?",
+        "answer": "Wicked"
+       },
+       {
+        "question": "Condemning a rule or decision for its gross unfairness?",
+        "answer": "Iniquitous"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 9,
    "previous": "65b89d27",
    "next": "588dfe44",
@@ -635,6 +1014,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -707,7 +1087,47 @@
     }
    ],
    "explanation": "Zealous means eager and devoted. Though worn out from travel, the speaker’s thoughts undertake a “pilgrimage,” a journey of religious devotion, to the person he loves. The comparison makes the beloved the destination of that devotion. Zealous gives the imagined journey its energy: distance has not quieted his attachment. The beloved’s imagined likeness shines like a jewel, making the dark night beautiful, but it brings no rest. The closing couplet returns to the cost of longing: his body labors by day and his mind by night.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "energy-and-zeal/k/zealous+fanatical+evangelical",
+     "gloss": "energetic devotion, excessive devotion and eagerness to win others over",
+     "parting": "A zealous, fanatical or evangelical person can show strong enthusiasm for something, but each word emphasizes something different. Zealous devotion is eager and energetic. It can be admired or criticized; overzealous explicitly calls the enthusiasm excessive. Fanatical presents devotion as extreme or excessive, often uncritical. It can be playful exaggeration, especially about a hobby, but the context determines the tone. Evangelical, in its figurative sense, emphasizes eagerness to win others over to a belief, activity or cause.",
+     "test": "Eager, energetic devotion? *Zealous*. Devotion presented as extreme or excessive? *Fanatical*. Eager to win others over? *Evangelical*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "zealous",
+       "met": true
+      },
+      {
+       "word": "fanatical",
+       "met": false
+      },
+      {
+       "word": "evangelical",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Eager, energetic devotion?",
+        "answer": "Zealous"
+       },
+       {
+        "question": "Devotion presented as extreme or excessive?",
+        "answer": "Fanatical"
+       },
+       {
+        "question": "Eager to win others over?",
+        "answer": "Evangelical"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 11,
    "previous": "588dfe44",
    "next": "c3446fad",
@@ -761,7 +1181,47 @@
     }
    ],
    "explanation": "To scorn something is to reject it with contempt, as beneath consideration. The speaker begins by envying other people’s gifts, then remembers love and scorns even an exchange with kings. The verb makes the reversal emphatic: royal wealth is now too poor a bargain. “State” carries both his condition and his standing, allowing remembered affection to outweigh the highest social rank.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/disdain+scorn+contempt",
+     "gloss": "the feeling that something is beneath notice, a low opinion often shown through mockery or flat rejection, and disrespect for what seems unworthy",
+     "parting": "Disdain, scorn and contempt are ways of looking down on someone or something, and an offer can meet any of the three. The choice depends on what the speaker wants to emphasize about that judgment. Contempt is the broad word for regarding something as worthless or despicable, and it can stay a private feeling. Disdain looks down from a height, treating someone or something as beneath notice: a disdainful glance, disdain for small talk. Scorn often brings that low opinion out into the open, in mockery or flat rejection: pour scorn on a plan, scorn an offer.",
+     "test": "Looking down on something as beneath you? *Disdain*. Does mockery or indignant rejection bring a low opinion into the open? *Scorn*. The broad word for feeling that something is unworthy of respect? *Contempt*. An offer can meet any of the three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "disdain",
+       "met": false
+      },
+      {
+       "word": "scorn",
+       "met": true
+      },
+      {
+       "word": "contempt",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking down on something as beneath you?",
+        "answer": "Disdain"
+       },
+       {
+        "question": "Does mockery or indignant rejection bring a low opinion into the open?",
+        "answer": "Scorn"
+       },
+       {
+        "question": "The broad word for feeling that something is unworthy of respect?",
+        "answer": "Contempt"
+       }
+      ],
+      "rest": "An offer can meet any of the three."
+     }
+    }
+   ],
    "number": 12,
    "previous": "b53ac9ab",
    "next": "7d9bc8b9",
@@ -836,6 +1296,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -874,6 +1335,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -946,7 +1408,47 @@
     }
    ],
    "explanation": "Forlorn describes a lonely, abandoned or desolate condition. The sun leaves the world “forlorn” by hiding its face behind the “basest clouds,” the lowest or meanest; the speaker then compares this abandonment to losing the beloved’s light. Yet the poem ends by allowing that even heavenly suns can be stained, turning grievance toward forgiveness. A forlorn figure looks bereft; a forlorn hope is one with little prospect of success. The feeling here is loss, not a permanent verdict on the relationship.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/forlorn+bereft+disconsolate",
+     "gloss": "loneliness, loss or lack, and deep unhappiness",
+     "parting": "Forlorn, bereft and disconsolate can all describe an unhappy person, though they tend to emphasize loneliness, loss and lack of comfort respectively. The same widow at a graveside could be called any of the three. Forlorn suggests sadness and loneliness, as if abandoned; it can also be said of a person or thing that looks neglected or pitiful. Bereft can describe sadness after a death or departure; bereft of something can mean deprived of it or simply lacking it, as in bereft of hope or ideas. Disconsolate captures deep unhappiness with little comfort, often seen in a face or a walk, and it suits a disappointment as well as a grief.",
+     "test": "Sad and lonely after someone dear has gone away? *Forlorn* or *bereft*. Feeling a loss, or lacking something? *Bereft*. Deeply unhappy and without comfort? *Disconsolate*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forlorn",
+       "met": true
+      },
+      {
+       "word": "bereft",
+       "met": false
+      },
+      {
+       "word": "disconsolate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sad and lonely after someone dear has gone away?",
+        "answer": "Forlorn or bereft"
+       },
+       {
+        "question": "Feeling a loss, or lacking something?",
+        "answer": "Bereft"
+       },
+       {
+        "question": "Deeply unhappy and without comfort?",
+        "answer": "Disconsolate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "7d9bc8b9",
    "next": "c00161cb",
@@ -1009,7 +1511,47 @@
     }
    ],
    "explanation": "Melancholy is a quiet sadness, and the sonnet uses the word with its old medical meaning still inside it. The name comes from the Greek for “black bile,” the bodily fluid that old medicine blamed for gloom and linked with earth, the heaviest element. Left with only earth and water while his thought and desire are away, the speaker’s life “Sinks down to death, oppress’d with melancholy.” To oppress the spirits is to weigh them down, and the verb makes the sadness a weight pressing on him, as oppressive heat presses on the body. “Recured” means cured or restored: he recovers only when his messengers come back with news of his friend’s health.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/oppress+depress+burden",
+     "gloss": "pressing on the mind, lowering the spirits or adding a load to carry",
+     "parting": "Oppress, depress and burden all weigh on a person, each with its own picture: a weight pressing down, spirits pushed lower, a load to carry. Depress is the plain word for lowering someone’s spirits, making them sad or hopeless: the rain depressed me. To oppress is to lie like a weight on the mind or the heart, felt as pressure more than as sadness; silence, heat or the mood in a room can oppress someone. To burden is to lay a load on someone to carry, such as a task, a worry or a duty; it says more about the effort than about the mood.",
+     "test": "Spirits lowered, sad or hopeless? *Depress*. A worry weighing heavily on someone’s mind? *Oppress* or *burden*. Given a load to bear, such as a task or a worry? *Burden*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oppress",
+       "met": true
+      },
+      {
+       "word": "depress",
+       "met": false
+      },
+      {
+       "word": "burden",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Spirits lowered, sad or hopeless?",
+        "answer": "Depress"
+       },
+       {
+        "question": "A worry weighing heavily on someone’s mind?",
+        "answer": "Oppress or burden"
+       },
+       {
+        "question": "Given a load to bear, such as a task or a worry?",
+        "answer": "Burden"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 15,
    "previous": "9fc25e04",
    "next": "9255d1b6",
@@ -1138,6 +1680,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1219,6 +1762,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1349,7 +1893,47 @@
     }
    ],
    "explanation": "Contend is used in its older sense of striving toward a goal. The minutes, like waves, take each other’s place, and “in sequent toil,” one following another, “all forwards do contend,” as if a crowd were struggling in one direction. That sense lives on when someone contends with a difficulty, such as bad weather; the commoner modern contend, to argue for a view, carries the same struggle into words. The later movement follows a life into maturity before Time destroys its own gift, so the forward struggle carries people toward loss as well as growth.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/k/contend+maintain+argue",
+     "gloss": "taking a side in a dispute: stating a position, holding to it, giving reasons for it",
+     "parting": "A person taking a side in a dispute may argue, contend or maintain, and a report may use any of the three for the same claim; each verb catches a different part of the work. Argue is the plain word for making a case: to argue that a plan will fail usually suggests giving reasons why. Contend presents a claim as one side’s position in a dispute and need not imply that reasons are given. It is common in legal argument, criticism and reporting: the defense contends that the letter was forged. Maintain affirms a position as one’s own, especially when it is questioned: he maintained his innocence for twenty years.",
+     "test": "Which verb presents a claim as one side’s position in a dispute? *Contend*. Which verb emphasizes how firmly a speaker holds a position? *Maintain*. Which verb draws attention to the reasons for a view? *Argue*. All three verbs can report the same claim.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "contend",
+       "met": true
+      },
+      {
+       "word": "maintain",
+       "met": false
+      },
+      {
+       "word": "argue",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verb presents a claim as one side’s position in a dispute?",
+        "answer": "Contend"
+       },
+       {
+        "question": "Which verb emphasizes how firmly a speaker holds a position?",
+        "answer": "Maintain"
+       },
+       {
+        "question": "Which verb draws attention to the reasons for a view?",
+        "answer": "Argue"
+       }
+      ],
+      "rest": "All three verbs can report the same claim."
+     }
+    }
+   ],
    "number": 20,
    "previous": "679cb73a",
    "next": "a3367c28",
@@ -1399,7 +1983,47 @@
     }
    ],
    "explanation": "To pry is to inquire intrusively into someone’s private affairs. The speaker imagines the beloved’s spirit investigating his conduct for shameful acts and wasted time. That suspicion reverses: it is his own love keeping watch, while the beloved wakes elsewhere “with others all too near.” Pry makes attention unwelcome surveillance rather than care. The same objection survives in prying eyes and the apology “I don’t mean to pry.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/k/snoop+pry+eavesdrop",
+     "gloss": "looking into someone’s private affairs without invitation, asking questions or watching in a way that intrudes on someone’s privacy, and secretly listening to a conversation",
+     "parting": "Snoop, pry and eavesdrop are all ways of trying to find out what others are doing or saying without being invited. Snoop and pry both criticize meddling in private matters, and they can apply to the same conduct. Snoop is informal and often suggests looking around or investigating while trying not to be noticed. Pry can describe intrusive questions or observation. Eavesdrop is more specific: it means to listen secretly to a conversation you are not part of, and it can be a way of snooping or prying.",
+     "test": "Intrusive looking or searching, in an informal word? Snoop. Intruding on someone’s privacy by asking questions or watching closely? Snoop or pry. Secretly listening to someone else’s conversation? Eavesdrop. Snoop often suggests furtive behavior.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "snoop",
+       "met": false
+      },
+      {
+       "word": "pry",
+       "met": true
+      },
+      {
+       "word": "eavesdrop",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intrusive looking or searching, in an informal word?",
+        "answer": "Snoop"
+       },
+       {
+        "question": "Intruding on someone’s privacy by asking questions or watching closely?",
+        "answer": "Snoop or pry"
+       },
+       {
+        "question": "Secretly listening to someone else’s conversation?",
+        "answer": "Eavesdrop"
+       }
+      ],
+      "rest": "Snoop often suggests furtive behavior."
+     }
+    }
+   ],
    "number": 21,
    "previous": "a4b98b54",
    "next": "814059cc",
@@ -1479,6 +2103,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1568,6 +2193,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1636,7 +2262,47 @@
     }
    ],
    "explanation": "Impregnable means so strongly defended that it cannot be captured or broken into; it has nothing to do with pregnant, and at root means not able to be taken. It is a fortress word, and Shakespeare uses it as one. Time lays a “wreckful siege,” a destructive one, of “battering days,” and even “rocks impregnable” are not “stout,” strong and firm, enough to resist it, nor “gates of steel.” Against that army stands “summer’s honey breath,” the sweetest and frailest thing he can name. The couplet answers the siege with the one defense left, a miracle: that the young man’s beauty may “shine bright” in black ink.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/unassailable+watertight",
+     "gloss": "too strong to challenge successfully or overtake, free of gaps or loopholes, or too strongly defended to breach",
+     "parting": "Unassailable, watertight and impregnable can all praise the same argument, though their images emphasize different qualities: resistance to challenge, freedom from gaps or fortress-like strength. Unassailable describes a position too strong to challenge successfully or overtake, such as a lead, a reputation or an argument. Watertight literally means built so that water cannot pass through; figuratively, it applies to an argument, plan or contract with no gap or loophole. Impregnable means too strongly defended to capture or breach, whether describing a fortress literally or a position figuratively.",
+     "test": "An argument too strong to challenge successfully? Unassailable, watertight or impregnable. With no gap for objections? Watertight. Like a fortress that no attack can breach? Impregnable. All three can praise the same defense; literally, watertight means water cannot pass through, and impregnable means too strongly defended to capture.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unassailable",
+       "met": false
+      },
+      {
+       "word": "watertight",
+       "met": false
+      },
+      {
+       "word": "impregnable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An argument too strong to challenge successfully?",
+        "answer": "Unassailable, watertight or impregnable"
+       },
+       {
+        "question": "With no gap for objections?",
+        "answer": "Watertight"
+       },
+       {
+        "question": "Like a fortress that no attack can breach?",
+        "answer": "Impregnable"
+       }
+      ],
+      "rest": "All three can praise the same defense; literally, watertight means water cannot pass through, and impregnable means too strongly defended to capture."
+     }
+    }
+   ],
    "number": 24,
    "previous": "94a12d6b",
    "next": "3d3bd669",
@@ -1732,7 +2398,55 @@
     }
    ],
    "explanation": "Slander is a false report that damages someone’s good name. The poem uses the ordinary sense of slander, without distinguishing spoken from written accusations. The comfort the speaker offers is that the fairest people have always been slander’s target, and suspicion follows beauty like a crow flying through the sweetest air. Then comes the condition, “So thou be good.” Here “approve” means prove: if the friend really is good, slander only proves his worth is greater, just as the “canker,” a grub that eats flower buds, goes for the sweetest ones. The whole comfort rests on that small “so,” and it leaves the question of his goodness open.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rumor-and-gossip/k/calumny+libel+slander+defamation",
+     "gloss": "a malicious lie about someone, a damaging falsehood usually published in writing, a damaging falsehood usually spoken and the general term for harming a reputation with false claims",
+     "parting": "Calumny, libel, slander and defamation all concern false statements that harm a reputation. The choice depends on whether the speaker means the legal wrong in general, the way the statement was made or the malice behind it. Defamation is damage to someone’s reputation through false statements. Libel and slander are more specific terms in traditional legal usage: libel is associated with writing or print, slander with speech, though the legal categories vary and go beyond that simple contrast. In ordinary use, people can use either word to accuse someone of spreading a damaging falsehood without saying exactly what form it took. Calumny is formal or literary and stresses a malicious false claim meant to damage a reputation. The same malicious printed allegation can therefore be described as libel, defamation or calumny.",
+     "test": "A formal or literary word that stresses the malice behind a damaging falsehood? *Calumny*. Traditionally, a written or printed falsehood harming a reputation? *Libel*. Traditionally, a spoken falsehood harming a reputation? *Slander*. The general term for harming someone’s reputation by making false statements? *Defamation*. Legal categories vary, and in ordinary use the same damaging lie may be called a libel, slander or calumny.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calumny",
+       "met": false
+      },
+      {
+       "word": "libel",
+       "met": false
+      },
+      {
+       "word": "slander",
+       "met": true
+      },
+      {
+       "word": "defamation",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal or literary word that stresses the malice behind a damaging falsehood?",
+        "answer": "Calumny"
+       },
+       {
+        "question": "Traditionally, a written or printed falsehood harming a reputation?",
+        "answer": "Libel"
+       },
+       {
+        "question": "Traditionally, a spoken falsehood harming a reputation?",
+        "answer": "Slander"
+       },
+       {
+        "question": "The general term for harming someone’s reputation by making false statements?",
+        "answer": "Defamation"
+       }
+      ],
+      "rest": "Legal categories vary, and in ordinary use the same damaging lie may be called a libel, slander or calumny."
+     }
+    }
+   ],
    "number": 26,
    "previous": "3d3bd669",
    "next": "15651fd7",
@@ -1787,7 +2501,55 @@
     }
    ],
    "explanation": "Sullen can describe resentful withdrawal and, by extension, a dark or gloomy appearance or sound. Surly means bad-tempered and unfriendly. Calling the funeral bell “surly sullen” gives its tolling a grudging, gloomy voice, as though the bell disliked announcing the death. The speaker asks to be forgotten if remembering him would hurt the person he loves; the harsh sound belongs to that imagined departure.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/sullen+sulky+morose",
+     "gloss": "resentful withdrawal, withdrawal in annoyance, gloomy ill humor and bad-tempered unfriendliness",
+     "parting": "Sullen, sulky, morose and surly all describe bad temper, and they overlap. Sullen and sulky both suggest resentful withdrawal and can describe the same response, though sulky can sound childish. Morose emphasizes gloomy ill humor and an unsociable manner. Surly emphasizes unfriendliness in how someone deals with others.",
+     "test": "Resentful and withdrawn? Sullen or sulky. Which word for resentful withdrawal can itself sound childish? Sulky. Gloomy and ill-humored? Morose. Bad-tempered and unfriendly in manner? Surly. Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "sullen",
+       "met": true
+      },
+      {
+       "word": "sulky",
+       "met": false
+      },
+      {
+       "word": "morose",
+       "met": false
+      },
+      {
+       "word": "surly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Resentful and withdrawn?",
+        "answer": "Sullen or sulky"
+       },
+       {
+        "question": "Which word for resentful withdrawal can itself sound childish?",
+        "answer": "Sulky"
+       },
+       {
+        "question": "Gloomy and ill-humored?",
+        "answer": "Morose"
+       },
+       {
+        "question": "Bad-tempered and unfriendly in manner?",
+        "answer": "Surly"
+       }
+      ],
+      "rest": "Sullen and sulky overlap, though sulky can suggest childish displeasure, and more than one of these words can fit the same person or response."
+     }
+    }
+   ],
    "number": 27,
    "previous": "d814e6c2",
    "next": "2343fe4c",
@@ -1858,6 +2620,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -1956,6 +2719,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2036,7 +2800,47 @@
     }
    ],
    "explanation": "A surfeit is too much of something, especially food or pleasure, and Shakespeare uses the verb in its older sense of indulging to excess. The speaker treats the young man as a miser treats his gold, proud of the treasure one moment and afraid the “filching age” will steal it the next, and his hunger swings the same way, from “feasting on your sight” to being “clean starved for a look.” “Pine and surfeit” sums up that swing between starving and gorging, and the closing “gluttoning on all, or all away” makes the extremes explicit.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/surfeit+excess+overabundance",
+     "gloss": "a surplus that often suggests overindulgence or weariness, an amount beyond a limit or beyond what is needed, or a supply simply larger than wanted",
+     "parting": "Surfeit, excess and overabundance can all mean more than is wanted, and a table can hold a surfeit, an excess or an overabundance of food. A surfeit is too much, especially of food or pleasure, often until what was welcome grows sickening or tiresome: a surfeit of sweets, a surfeit of advice. An excess is any amount beyond what is needed or allowed. It can often be measured and can also be the difference between a larger figure and a smaller one: an excess of spending over income, excess baggage. Overabundance is the plain, descriptive word for a supply larger than is wanted: an overabundance of deer.",
+     "test": "More food on the table than anyone wants? *Surfeit*, *excess* or *overabundance*. Which word often suggests having so much that it grows tiresome? *Surfeit*. The amount by which spending exceeds income? *Excess*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surfeit",
+       "met": true
+      },
+      {
+       "word": "excess",
+       "met": false
+      },
+      {
+       "word": "overabundance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "More food on the table than anyone wants?",
+        "answer": "Surfeit, excess or overabundance"
+       },
+       {
+        "question": "Which word often suggests having so much that it grows tiresome?",
+        "answer": "Surfeit"
+       },
+       {
+        "question": "The amount by which spending exceeds income?",
+        "answer": "Excess"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "92f066e5",
    "next": "5a80a8db",
@@ -2086,7 +2890,55 @@
     }
    ],
    "explanation": "To rehearse can mean to recount or relate in detail. “Tongues to be” are future people who will tell of the young man’s life, while the speaker expects only “a common grave.” The familiar theatrical sense concerns practice before a performance; here the point is speaking of someone again. The poem will be the young man’s monument, read by “eyes not yet created.” “Such virtue hath my pen” uses virtue in its older sense of power. The closing rhyme on pen and men binds the writer’s present act to those future readers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ways-of-speaking/k/reiterate+repeat+restate",
+     "gloss": "repeating a point (often for emphasis), saying something once more, expressing an idea again (often in different or clearer words), and going through an account",
+     "parting": "All four verbs can describe a speaker going back over a point or an account, though each brings out something different about the telling. Repeat is the broad word for saying something once more. Reiterate usually emphasizes making a point again to stress it or reaffirm a position. Restate often suggests putting an idea in different or clearer words. Rehearse, in its recounting sense, means to go through an account or argument, often in detail; it can suggest repetition without requiring that the listener has heard it before. A speaker can repeat, reiterate or restate the same position, with a different emphasis.",
+     "test": "Stating the same point again? Repeat, reiterate or restate. Which verb often suggests that the speaker wants to reaffirm a point? Reiterate. Which verb often draws attention to a change in wording? Restate. Going through an account or argument? Rehearse.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reiterate",
+       "met": false
+      },
+      {
+       "word": "repeat",
+       "met": false
+      },
+      {
+       "word": "restate",
+       "met": false
+      },
+      {
+       "word": "rehearse",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Stating the same point again?",
+        "answer": "Repeat, reiterate or restate"
+       },
+       {
+        "question": "Which verb often suggests that the speaker wants to reaffirm a point?",
+        "answer": "Reiterate"
+       },
+       {
+        "question": "Which verb often draws attention to a change in wording?",
+        "answer": "Restate"
+       },
+       {
+        "question": "Going through an account or argument?",
+        "answer": "Rehearse"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 31,
    "previous": "66cd9fd3",
    "next": "673ec684",
@@ -2136,7 +2988,47 @@
     }
    ],
    "explanation": "Rhetoric is the art of persuasive language, but it can also suggest impressive display with little sincerity. The speaker attacks the rival poets’ “strained touches” as artificial flourishes. His own repeated true and truly insists that a genuinely beautiful subject was “truly sympathised,” faithfully matched, in plain words. In the couplet, inflated praise becomes heavy makeup applied where no added color is needed.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "rhetoric/k/rhetoric+oratory+eloquence",
+     "gloss": "persuasive language, public speaking and expressive power",
+     "parting": "Rhetoric, oratory and eloquence overlap when it comes to effective expression. Rhetoric is persuasive language or the art of it, though the word can also criticize impressive language as empty or insincere. Oratory is public speaking and the skill involved, especially in formal speeches. Eloquence praises how fluently, movingly or persuasively someone communicates. Writing, a gesture or even a silence can show eloquence as well as speech. One address can display all three.",
+     "test": "Persuasive language or its techniques, perhaps criticized as empty? Rhetoric. Public speaking or skill in it? Oratory. The power to move or persuade someone through expression? Eloquence. A speech may display all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rhetoric",
+       "met": true
+      },
+      {
+       "word": "oratory",
+       "met": false
+      },
+      {
+       "word": "eloquence",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Persuasive language or its techniques, perhaps criticized as empty?",
+        "answer": "Rhetoric"
+       },
+       {
+        "question": "Public speaking or skill in it?",
+        "answer": "Oratory"
+       },
+       {
+        "question": "The power to move or persuade someone through expression?",
+        "answer": "Eloquence"
+       }
+      ],
+      "rest": "A speech may display all three."
+     }
+    }
+   ],
    "number": 32,
    "previous": "5a80a8db",
    "next": "3c962080",
@@ -2186,7 +3078,55 @@
     }
    ],
    "explanation": "Penury means extreme poverty, the kind that pinches every part of life, and it is a more formal and literary word than poverty. “Lean penury,” thin and hungry, lives in any pen that cannot lend its subject even “some small glory,” so the poverty is one of ideas and skill rather than money. The two words sound alike, pen and penury, though they are unrelated in origin. Then comes the compliment. Writing about this young man needs no decoration: simply telling the truth, “That you are you,” gives the story dignity, and a writer who will only copy what nature has written in him, without spoiling it, will find that the likeness, the “counterpart,” makes his wit famous and his style admired.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wealth-and-poverty/k/poverty+want+destitution",
+     "gloss": "the general state of having too little money, lack of necessities, extreme deprivation or grinding hardship",
+     "parting": "Poverty, want, destitution and penury name the condition of having too little, from the general state to the extreme. Poverty is the general word for lacking enough money or resources, whether for a person or a country. Want names a lack of food or other things needed to live. That sense is heard today in phrases like freedom from want and to live in want. Destitution is the extreme: lacking basic necessities such as food, fuel or shelter and having no means to get what is missing, often after a fall. Penury is severe financial hardship, pinching every part of life; it is a heavier word than poverty, more often written than said.",
+     "test": "The general term for having too little money or too few resources? *Poverty*. Which word for a lack of necessities also fits the phrase “for … of fuel”? *Want*. Which two words name poverty so extreme that even food or shelter is out of reach? *Destitution* or *penury*. A weighty word for grinding financial hardship? *Penury*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "poverty",
+       "met": false
+      },
+      {
+       "word": "want",
+       "met": false
+      },
+      {
+       "word": "destitution",
+       "met": false
+      },
+      {
+       "word": "penury",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The general term for having too little money or too few resources?",
+        "answer": "Poverty"
+       },
+       {
+        "question": "Which word for a lack of necessities also fits the phrase “for … of fuel”?",
+        "answer": "Want"
+       },
+       {
+        "question": "Which two words name poverty so extreme that even food or shelter is out of reach?",
+        "answer": "Destitution or penury"
+       },
+       {
+        "question": "A weighty word for grinding financial hardship?",
+        "answer": "Penury"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "673ec684",
    "next": "3ccf03a8",
@@ -2244,7 +3184,47 @@
     }
    ],
    "explanation": "Affable means friendly and easy to talk to, with a manner that puts people at ease. Giving it to a ghost makes the rival poet’s supposed inspiration faintly ridiculous. A familiar was a spirit that served a magician; this one nightly gulls, or tricks, the rival with intelligence, information. The friendly manner makes the cheating spirit sound like a helpful acquaintance. Yet the speaker says this did not silence him. The final couplet blames the beloved’s favor for the rival: that attention, rather than an impressive supernatural helper, left him without words.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/warm+friendly+affable",
+     "gloss": "showing affection, kindness or enthusiasm, pleasant, and approachable",
+     "parting": "Warm, friendly and affable can all describe a welcoming person or manner, and the same greeting can be all three. Warm often emphasizes affection, kindness or enthusiasm. Friendly is the broad word for kind, pleasant treatment or good relations. Affable often emphasizes being easy to approach and talk to, and it can describe good nature as well as outward manner.",
+     "test": "Emphasizing affection or enthusiasm? *Warm*. Emphasizing pleasant goodwill? *Friendly*. Emphasizing how easy someone is to approach and talk to? *Affable*. More than one can describe the same greeting.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "warm",
+       "met": false
+      },
+      {
+       "word": "friendly",
+       "met": false
+      },
+      {
+       "word": "affable",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing affection or enthusiasm?",
+        "answer": "Warm"
+       },
+       {
+        "question": "Emphasizing pleasant goodwill?",
+        "answer": "Friendly"
+       },
+       {
+        "question": "Emphasizing how easy someone is to approach and talk to?",
+        "answer": "Affable"
+       }
+      ],
+      "rest": "More than one can describe the same greeting."
+     }
+    }
+   ],
    "number": 34,
    "previous": "3c962080",
    "next": "a6d4b667",
@@ -2315,6 +3295,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2413,6 +3394,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2481,7 +3463,47 @@
     }
    ],
    "explanation": "Vermilion is a bright red that often has a strong touch of orange. Shakespeare uses it as a noun for the color itself: he did not “praise the deep vermilion in the rose.” The spring around him is so lively that even “heavy Saturn,” the planet blamed for gloom, laughs and leaps, yet he will not be cheered. Set beside “the lily’s white,” vermilion gives the two colors that love poetry gave to beauty, white skin and red cheeks and lips, and the speaker refuses to admire either, because both are only copies, “figures of delight” drawn after the young man as their model, or “pattern.” Without him it still seems winter.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "color/k/crimson+scarlet+vermilion",
+     "gloss": "deep red, brilliant red and a brilliant red often tinged with orange",
+     "parting": "Crimson, scarlet and vermilion are all strong reds. Crimson usually suggests a deep red with a bluish or purplish cast. Scarlet is a brilliant red, while vermilion often suggests a vivid orange-red and also names a red pigment. Scarlet and vermilion can describe the same bright red, and there is no single color chart that fixes their boundaries for every use.",
+     "test": "Deep red with a bluish or purplish cast? *Crimson*. Brilliant red? *Scarlet* or *vermilion*. Which word also names a traditional red pigment? *Vermilion*. Scarlet and vermilion may both fit the same color.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "crimson",
+       "met": false
+      },
+      {
+       "word": "scarlet",
+       "met": false
+      },
+      {
+       "word": "vermilion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deep red with a bluish or purplish cast?",
+        "answer": "Crimson"
+       },
+       {
+        "question": "Brilliant red?",
+        "answer": "Scarlet or vermilion"
+       },
+       {
+        "question": "Which word also names a traditional red pigment?",
+        "answer": "Vermilion"
+       }
+      ],
+      "rest": "Scarlet and vermilion may both fit the same color."
+     }
+    }
+   ],
    "number": 37,
    "previous": "4620aa86",
    "next": "f4955246",
@@ -2535,7 +3557,43 @@
     }
    ],
    "explanation": "Vengeful means set on revenge, full of the wish to pay someone back for a wrong. The lily is condemned for stealing the whiteness of the friend’s hand, the marjoram his hair, and one rose took both red and white and “annex’d,” added on, his breath besides. For that theft a “vengeful canker,” the grub that eats a rose from inside, devoured it. Giving a garden pest the motive of an avenger is the joke. The couplet widens the charge to every flower the speaker has inspected: none has a scent or color it did not steal from the friend.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/vindictive+vengeful+spiteful",
+     "gloss": "retaliating or hurting deliberately, wanting revenge, and wishing to harm or annoy",
+     "parting": "Vindictive, vengeful and spiteful all describe wanting to hurt someone or get back at them, though they differ in how strongly they suggest revenge. Vindictive can mean seeking revenge, with a critical emphasis on retaliation or a grudge, and it can also describe deliberate hurtfulness; the retaliation need not go further than the original wrong. Vengeful describes wanting to pay someone back for a real or imagined wrong. Spiteful describes a wish to hurt or annoy, often from petty ill will, though the harm need not be small. A retaliatory remark may be vindictive, vengeful and spiteful.",
+     "test": "Seeking revenge? Vengeful or vindictive. Deliberately trying to hurt someone out of ill will? Vindictive or spiteful. A retaliatory remark can be all three; vindictive is critical and can mean either seeking revenge or being deliberately hurtful.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vindictive",
+       "met": false
+      },
+      {
+       "word": "vengeful",
+       "met": true
+      },
+      {
+       "word": "spiteful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Seeking revenge?",
+        "answer": "Vengeful or vindictive"
+       },
+       {
+        "question": "Deliberately trying to hurt someone out of ill will?",
+        "answer": "Vindictive or spiteful"
+       }
+      ],
+      "rest": "A retaliatory remark can be all three; vindictive is critical and can mean either seeking revenge or being deliberately hurtful."
+     }
+    }
+   ],
    "number": 38,
    "previous": "9d01c649",
    "next": "84064774",
@@ -2648,6 +3706,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2717,7 +3776,43 @@
     }
    ],
    "explanation": "To prefigure is to be an early form or likeness of something that comes later. The speaker claims that the old poets were “all you prefiguring”: their descriptions were early likenesses, “prophecies” of a beauty they had not yet seen. The word began in religion, where figures in the Old Testament were read as prefiguring Christ, and the sonnet borrows that weight for a compliment. To divine is to sense something hidden by intuition rather than by being told, and in older use it also meant to foretell, as a diviner claimed to read the future in signs. The old poets looked only “with divining eyes,” glimpsing a beauty to come without seeing it plainly, so they lacked the skill to praise it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "explanation-and-hinting/k/prefigure+foreshadow",
+     "gloss": "to be an early sign, likeness or version of something, or to hint at or warn of a later event",
+     "parting": "Prefigure and foreshadow can both mean to give an early indication of something later. Prefigure can also emphasize an early likeness or form: an early design prefiguring a later building. Foreshadow often emphasizes a hint or warning, especially in a story. These emphases overlap, and a likeness may also foreshadow a development.",
+     "test": "An early indication of something later? Foreshadow or prefigure. An early likeness or form foremost? Prefigure. A narrative hint foremost? Foreshadow. Both can mark an early sign of something later, though prefigure often highlights that likeness and foreshadow is the usual choice when a story hints at what will happen.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prefigure",
+       "met": true
+      },
+      {
+       "word": "foreshadow",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An early indication of something later?",
+        "answer": "Foreshadow or prefigure"
+       },
+       {
+        "question": "An early likeness or form foremost?",
+        "answer": "Prefigure"
+       },
+       {
+        "question": "A narrative hint foremost?",
+        "answer": "Foreshadow"
+       }
+      ],
+      "rest": "Both can mark an early sign of something later, though prefigure often highlights that likeness and foreshadow is the usual choice when a story hints at what will happen."
+     }
+    }
+   ],
    "number": 41,
    "previous": "8b60a05d",
    "next": "9c284fc1",
@@ -2763,7 +3858,47 @@
     }
    ],
    "explanation": "To look askance at something is to regard it with suspicion or disapproval; the older sideways glance remains visible in the word. The speaker confesses that he has wandered “here and there,” making himself “a motley,” a fool in a jester’s patchwork, and that he has looked at faithfulness “askance and strangely,” as though it were an unwelcome stranger. His confession then tries to make those swerves useful: other attachments supposedly proved this love best.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faces-and-looks/k/glance+sideways+askance",
+     "gloss": "a quick look, to one side, and with suspicion or disapproval",
+     "parting": "Glance, sideways and askance can all describe a look, highlighting its brevity, its direction or the attitude behind it. A glance is a brief look, saying nothing on its own about direction or attitude. Sideways describes direction, meaning to one side, and applies to movement or position as well as looking. Askance commonly expresses suspicion or disapproval: people can look askance at a proposal as well as a person. Less commonly, it describes a glance out of the corner of the eye. One look can fit all three words at once, depending on whether you want to point to how brief it was, which way it went or what attitude it showed.",
+     "test": "A brief look? Glance. A head turned to one side? Sideways. Looking at or regarding something with suspicion or disapproval? Askance. People can look askance at a proposal as well as at a person. Less commonly, askance describes a sidelong glance. Context shows whether the look conveys suspicion or disapproval.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "glance",
+       "met": false
+      },
+      {
+       "word": "sideways",
+       "met": false
+      },
+      {
+       "word": "askance",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A brief look?",
+        "answer": "Glance"
+       },
+       {
+        "question": "A head turned to one side?",
+        "answer": "Sideways"
+       },
+       {
+        "question": "Looking at or regarding something with suspicion or disapproval?",
+        "answer": "Askance"
+       }
+      ],
+      "rest": "People can look askance at a proposal as well as at a person. Less commonly, askance describes a sidelong glance. Context shows whether the look conveys suspicion or disapproval."
+     }
+    }
+   ],
    "number": 42,
    "previous": "ec7a683a",
    "next": "6036236d",
@@ -2842,6 +3977,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -2910,7 +4046,51 @@
     }
    ],
    "explanation": "To scant something is to give it less than it should have. The speaker admits he has “scanted all” he owed in return for his friend’s “great deserts,” his merits: he has forgotten to call on him, kept company with “unknown minds,” strangers, and set sail on every wind that would carry him farthest away. “Bonds” carries a double weight, ties of affection and the legal bonds of a debt, which fits the language of repayment.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/scant+meager+sparse",
+     "gloss": "little available, inadequate or thinly distributed",
+     "parting": "Scant, meager and sparse can describe the same evidence, but they emphasize different things. Scant means little, often barely enough or less than expected: scant attention, scant evidence. Meager judges the amount or quality as disappointing: meager evidence, a meager income. Sparse emphasizes that something is thinly spread, with gaps in between, even when the total is large: sparse hair, a sparse population. Applied to evidence, they stress how little there is, how inadequate it is or how thinly it is spread.",
+     "test": "Little available and the amount judged inadequate? *Scant* or *meager*. Barely reaching a stated amount, as with two pounds? *Scant*. Which word can describe rations that disappoint in quality even when there is enough to eat? *Meager*. Thinly distributed, with gaps? *Sparse*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "scant",
+       "met": true
+      },
+      {
+       "word": "meager",
+       "met": false
+      },
+      {
+       "word": "sparse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Little available and the amount judged inadequate?",
+        "answer": "Scant or meager"
+       },
+       {
+        "question": "Barely reaching a stated amount, as with two pounds?",
+        "answer": "Scant"
+       },
+       {
+        "question": "Which word can describe rations that disappoint in quality even when there is enough to eat?",
+        "answer": "Meager"
+       },
+       {
+        "question": "Thinly distributed, with gaps?",
+        "answer": "Sparse"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 44,
    "previous": "6036236d",
    "next": "7f9eeead",
@@ -2977,6 +4157,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3075,6 +4256,7 @@
        "met": false
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3168,6 +4350,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3232,7 +4415,39 @@
     }
    ],
    "explanation": "To suborn is to induce someone to do something unlawful, especially to lie under oath. The sonnet’s last lines turn suddenly on a “suborn’d informer,” an accuser induced to make a false accusation about the speaker, and “Hence” orders him away. The word belongs to the law courts, like “impeach’d,” accused, in the last line, and the couplet answers the charge: a true soul is least in an informer’s power when it is most accused. The preceding quatrain offers an “oblation,” a religious offering, of plain devotion, “only me for thee,” with obsequious carrying its older sense of dutiful rather than fawning. That unmixed offering prepares the contrast with an informer whose testimony has been corrupted.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "law-and-crime/k/suborn+bribe",
+     "gloss": "inducing someone to commit an unlawful act, or offering or giving money or favors to sway someone improperly",
+     "parting": "To suborn and to bribe are both ways of corrupting a person, though suborning centers on the unlawful act the person is led into and bribing on the payment or favor. To suborn is to induce someone to commit an unlawful act, above all to lie under oath, by any means: money, threats or promises. To bribe is to offer or give money or a favor to sway someone’s conduct dishonestly, whatever the act. A bribe is often the means of suborning, but someone can also suborn a witness by threatening them.",
+     "test": "Inducing someone, by any means, to lie under oath or commit another unlawful act? *Suborn*. Offering or giving money or a favor to sway someone’s conduct improperly? *Bribe*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "suborn",
+       "met": true
+      },
+      {
+       "word": "bribe",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Inducing someone, by any means, to lie under oath or commit another unlawful act?",
+        "answer": "Suborn"
+       },
+       {
+        "question": "Offering or giving money or a favor to sway someone’s conduct improperly?",
+        "answer": "Bribe"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 48,
    "previous": "cfe0bf2f",
    "next": "b89c4fc7",
@@ -3340,7 +4555,39 @@
     }
    ],
    "explanation": "To belie is to give a false idea of something. The couplet says the speaker’s love is as rare as any woman “belied with false compare,” misrepresented by flattering comparisons, so the long list of what she is not becomes a defense of honest praise. Today belie most often means to disguise or contradict: a calm face can belie panic, and the figures can belie a company’s claims. It does not mean reveal, though it is sometimes misused that way. Even the apparently rude claim about her breath resists a stock comparison with perfume. Reeks could mean simply breathes out, so the line need not carry the full modern accusation of a bad smell.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/c/belie+betray",
+     "gloss": "giving a false impression or showing a claim to be false, and often unintentionally revealing something",
+     "parting": "Belie and betray can both deal with how an appearance or piece of evidence relates to the truth, and they can point in opposite directions when describing a sign of a feeling. Belie means to give a false impression of something or show it to be false: a calm face belies the panic beneath; the figures belie the company’s claims. Betray, in this sense, means to reveal or indicate something, often unintentionally: a trembling hand betrays the panic. When both describe an outward sign of a feeling, belie suggests that the sign misrepresents the feeling, while betray suggests that it reveals it.",
+     "test": "Giving a false impression or contradicting a claim? *Belie*. Revealing something, often unintentionally? *Betray*. An expression that belies anxiety conceals it; one that betrays anxiety reveals it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "belie",
+       "met": true
+      },
+      {
+       "word": "betray",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Giving a false impression or contradicting a claim?",
+        "answer": "Belie"
+       },
+       {
+        "question": "Revealing something, often unintentionally?",
+        "answer": "Betray"
+       }
+      ],
+      "rest": "An expression that belies anxiety conceals it; one that betrays anxiety reveals it."
+     }
+    }
+   ],
    "number": 50,
    "previous": "b89c4fc7",
    "next": "465062e1",
@@ -3394,7 +4641,39 @@
     }
    ],
    "explanation": "Covetous means eager to possess, especially what belongs to someone else. The woman becomes a greedy creditor who will release neither the speaker nor his friend. A surety guarantees another person’s debt; the friend’s attempt to stand in for the speaker traps him under the same bond. The closing account gives her both men and leaves the original debt unsettled. Covetous emphasizes possession, turning love into a demand for ownership.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "envy/r/covetous+envious",
+     "gloss": "a more formal word for strongly wanting to possess something and a plainer word for wanting what another has",
+     "parting": "Covetous and envious can both describe wanting things, opportunities or advantages, though covetous is generally the more formal word. Covetous emphasizes a strong wish to possess something, often another person’s property or advantage. Envious describes wanting what another person has or enjoys, sometimes with resentment that they have it. A look at a neighbor’s new car can be both covetous and envious: covetous points to wanting to possess the car, while envious points to comparing yourself with the neighbor.",
+     "test": "Emphasizing a strong wish to possess something? *Covetous*. Wanting another person’s possession or advantage? *Covetous* or *envious*. The same desire may be both; covetous has the more formal tone.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "covetous",
+       "met": true
+      },
+      {
+       "word": "envious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing a strong wish to possess something?",
+        "answer": "Covetous"
+       },
+       {
+        "question": "Wanting another person’s possession or advantage?",
+        "answer": "Covetous or envious"
+       }
+      ],
+      "rest": "The same desire may be both; covetous has the more formal tone."
+     }
+    }
+   ],
    "number": 51,
    "previous": "4b860465",
    "next": "f9a4a109",
@@ -3477,6 +4756,7 @@
        "met": true
       }
      ],
+     "own": true,
      "test_read": {
       "rungs": [
        {
@@ -3541,7 +4821,51 @@
     }
    ],
    "explanation": "Dross was first the scum skimmed from molten metal, and so means anything worthless set against something precious. The speaker tells his soul to stop starving to pay for the body’s finery and to trade the other way: “Buy terms divine in selling hours of dross,” giving up hours spent on worthless things to buy terms, spans of time, in eternity. Let the body, the soul’s “servant,” pine, or waste away, “to aggravate thy store,” where aggravate keeps its old sense of increase. The couplet turns the old picture of death feeding on men around: a soul that feeds on death leaves death itself dead, and “there’s no more dying then.”",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quality/k/dregs+residue",
+     "gloss": "sediment or last remains, what remains regardless of its worth, or worthless waste",
+     "parting": "Dregs, residue and dross can all describe what is left behind or cast aside, though they differ in whether they judge its value. Dregs are sediment at the bottom of a liquid, or the last remains of something, often regarded as inferior; figuratively, the word often suggests what stays behind after the better part is gone. Residue is the neutral word for material remaining after a process and does not itself judge its worth, so the sediment in a bottle can be its dregs or its residue. Figuratively, dross directly dismisses something as worthless. Literally, it names the impurity that forms on molten metal.",
+     "test": "Sediment left at the bottom of a bottle? Dregs or residue. Worthless remains likened to the last of a drink? Dregs. What remains after a process, with no judgment of its worth? Residue. Waste or worthless material, with an image of impurities in metal? Dross.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dregs",
+       "met": false
+      },
+      {
+       "word": "residue",
+       "met": false
+      },
+      {
+       "word": "dross",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sediment left at the bottom of a bottle?",
+        "answer": "Dregs or residue"
+       },
+       {
+        "question": "Worthless remains likened to the last of a drink?",
+        "answer": "Dregs"
+       },
+       {
+        "question": "What remains after a process, with no judgment of its worth?",
+        "answer": "Residue"
+       },
+       {
+        "question": "Waste or worthless material, with an image of impurities in metal?",
+        "answer": "Dross"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 53,
    "previous": "f9a4a109",
    "next": null,

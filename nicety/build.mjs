@@ -568,7 +568,7 @@ ${open ? `<h2 class="label">A note to us</h2>
 <input id="note-email" type="email" maxlength="254" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Optional">
 <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
 <p class="sent-with">${page ? 'Your note is sent with the name of this page. ' : ''}<span data-reply="Your email is used only to reply to this note.">With no email, we cannot reply.</span></p>
-<p class="note-say" role="alert" hidden></p>
+<div role="alert"><p class="note-say" hidden></p></div>
 <p><button type="submit" class="pill">Send</button></p>
 </form>
 <p class="note-done" role="status" tabindex="-1" hidden>${print('thanks', ' small', '7em', true)}Sent. Thank you: we read every note.</p>
@@ -588,18 +588,26 @@ ${w.definition ? `<details class="full"><summary>The word in full</summary><p>${
 </div>`
   const fine = p.fine_points.map((f) => {
     const test = f.test_read
-    return `<section class="fine" aria-label="A fine point: ${esc(f.words.map((w) => w.word).join(', '))}">
+    const close = f.words.map((w) => w.met ? `<b>${esc(w.word)}</b>` : `<span>${esc(w.word)}</span>`).join(' <i aria-hidden="true">·</i> ')
+    const name = `aria-label="A fine point: ${esc(f.words.map((w) => w.word).join(', '))}"`
+    // the passage's own fine point stands open; one that comes with its word waits to be opened, as the app's card does
+    const open = f.own !== false
+    return `${open ? `<section class="fine" ${name}>
 <h2 class="label">A fine point</h2>
-<p class="close-words">${f.words.map((w) => w.met ? `<b>${esc(w.word)}</b>` : `<span>${esc(w.word)}</span>`).join(' <i aria-hidden="true">·</i> ')}</p>
+<p class="close-words">${close}</p>` : `<details class="fine">
+<summary><span class="label">A fine point</span> <span class="close-words">${close}</span></summary>`}
 ${f.gloss ? `<p class="fgloss">${rich(f.gloss[0].toUpperCase() + f.gloss.slice(1))}.</p>` : ''}
 ${test ? `<dl class="test">${test.rungs.map((t) => `<div><dt>${rich(t.question)}</dt><dd>${rich(t.answer)}</dd></div>`).join('')}</dl>${test.rest ? `<p class="closing">${rich(test.rest)}</p>` : ''}` : f.test ? `<p>${rich(f.test)}</p>` : ''}
 ${f.parting ? paragraphs(f.parting) : ''}
 ${f.overlap ? paragraphs(f.overlap) : ''}
-</section>`
+${open ? '</section>' : '</details>'}`
   }).join('\n')
+  // beside its paraphrase an original goes without the speaker's name, and only that: "This above all:" is Polonius's
+  const said = (p.turns ?? []).map((t) => t.speaker).filter(Boolean)
+  const speaks = said.length ? new RegExp(`^(?:${said.map(escRe).join('|')}): `) : /(?!)/
   const pe = p.plain_english && `<details class="plain">
 <summary>Plain English</summary>
-${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.map((g) => `<div class="o" aria-hidden="true">${body(g.original.replace(/^\n+|\s+$/g, '').replace(/^[\p{Lu}][\p{L} .’'-]{0,30}: /u, ''), true)}</div><div class="p">${paraphrase(g.paraphrase)}</div>`).join('\n')}</div>` : `<div class="p">${paraphrase(p.plain_english)}</div>`}
+${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.map((g) => `<div class="o" aria-hidden="true">${body(g.original.replace(/^\n+|\s+$/g, '').replace(speaks, ''), true)}</div><div class="p">${paraphrase(g.paraphrase)}</div>`).join('\n')}</div>` : `<div class="p">${paraphrase(p.plain_english)}</div>`}
 </details>`
   const credit = [esc(p.credit.writer), `<cite>${esc(p.credit.work)}</cite>`, p.part && !/^[^a-z]+$/.test(p.part) ? esc(p.part) : null, p.credit.translator ? `tr. ${esc(p.credit.translator)}` : null].filter(Boolean).join(', ')
   const size = hasVerse(p.text) || p.turns?.length ? '' : p.text.length <= 150 ? ' short' : p.text.length <= 330 ? ' middling' : ''
@@ -754,7 +762,7 @@ function appPage() {
 <blockquote><p>${hang(rich(said))}</p></blockquote>
 <h2 id="ask-h">${esc(o.question)}</h2>
 <div class="two" role="group" aria-label="${esc(o.question)}" hidden>${o.choices.map((w) => `<button type="button">${esc(w)}</button>`).join('')}</div>
-<div class="told" role="status" hidden><div class="right">${answer(o.why)}</div><div class="wrong">${answer(o.why_after_irony)}</div></div>
+<div role="status"><div class="told" hidden><div class="right">${answer(o.why)}</div><div class="wrong">${answer(o.why_after_irony)}</div></div></div>
 <details class="unscripted"><summary>The answer</summary>${answer(o.why)}</details>
 <script>(function(a){a.hidden=true;a.previousElementSibling.previousElementSibling.hidden=false})(document.currentScript.previousElementSibling)</script>
 </div>
@@ -813,7 +821,7 @@ ${app.road.map(volume).join('\n')}
 <div class="quiz" data-answer="${esc(q.answer)}">
 <p class="stem">${esc(q.gap.before)}<span class="blank"><span class="sr">blank</span></span>${esc(q.gap.after)}</p>
 <div class="choices" role="group" aria-label="Which word fits?" hidden>${list.map((x) => `<button type="button">${esc(x)}</button>`).join('')}</div>
-<p class="why" role="status" hidden>${rich(q.why)}</p>
+<div role="status"><p class="why" hidden>${rich(q.why)}</p></div>
 <p class="after right" hidden><button type="button" class="pill quiet" data-know>I know this now</button></p>
 <p class="after miss" hidden>Questions you miss come back until you get them right.</p>
 <div class="unscripted"><p>${esc(cap(or))}?</p><details><summary>The answer</summary><p>${rich(q.why)}</p></details></div>
@@ -943,6 +951,8 @@ function posterLines(p) {
     }
     if (!ends.test(s)) s = s.replace(/[,;:—…\s]+$/, '') + '…'
   } else if (!verse) s = blocks.map((b) => b.replace(/\s*\n\s*/g, ' ')).join('\n')
+  // a sentence cut short inside its italics closes them
+  if ((s.match(/\*/g)?.length ?? 0) % 2) s += '*'
   if ((s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0)) s += '”'
   return { html: rich(s, { forms: p.marked, stage: !!p.turns?.length }).replace(/\n+/g, '<br>'), verse }
 }
@@ -1033,7 +1043,7 @@ ${print('delete-account', ' beside', '7em')}
 <h2 tabindex="-1">Sign in to the account you want to delete</h2>
 <p>Apple and Google keep separate notebooks in Nicety, so choose the one you use in the app.</p>
 <p class="signin"><button type="button" data-with="apple">${APPLE}Sign in with Apple</button><button type="button" data-with="google">${GOOGLE}Sign in with Google</button></p>
-<p class="aside">Nothing is deleted until you confirm it.</p>
+<p class="aside">No notebook is deleted until you confirm it. A sign-in with no notebook is removed.</p>
 </section>
 <section data-step="confirm" hidden>
 <h2 tabindex="-1">Delete this account?</h2>
@@ -1053,7 +1063,7 @@ ${print('delete-account', ' beside', '7em')}
 <h2 tabindex="-1">Your account has been deleted.</h2>
 <p><a href="/nicety/">Back to the Books</a></p>
 </section>
-<p class="account-note" role="status" hidden></p>
+<div role="status"><p class="account-note" hidden></p></div>
 </div>
 </article>`
 }
@@ -1078,7 +1088,7 @@ for (const [name, title, description] of [
 
 // Every Book by its title, for a reader who came for one: a plain list, and a box that narrows it.
 {
-  const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+  const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase()
   const key = (b) => fold(b.title).replace(/^(the|an|a) /, '')
   const list = [...shelf.books].sort((a, b) => key(a).localeCompare(key(b)))
   const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}"><img class="tcov" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span>${b.published ? `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></span></li>`
@@ -1088,7 +1098,7 @@ for (const [name, title, description] of [
     main: `<article class="index">
 <h1>Find a Book</h1>
 <p class="find-box" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false"></p>
-<p class="find-none" role="status" hidden>No Book or writer by that name.</p>
+<div role="status"><p class="find-none" hidden>No Book or writer by that name.</p></div>
 <ul class="titles">
 ${list.map(row).join('\n')}
 </ul>

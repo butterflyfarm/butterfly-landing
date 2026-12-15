@@ -48,7 +48,39 @@
     }
    ],
    "explanation": "A pertinent question bears directly on the subject under discussion. The Autocrat will allow the student to ask one, or even to agree with him. The student’s observation that someone else had the idea first bears very directly on the subject. His mistake was to put it in the form of a statement.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "arguments-parts/r/pertinent+relevant",
+     "gloss": "a more formal word suggesting a direct connection to the point, or the usual everyday word for something that bears on the matter",
+     "parting": "Pertinent and relevant both mean bearing on the matter being considered. Relevant is the more usual everyday word. Pertinent often sounds more formal and emphasizes a direct or well-chosen connection, especially in a question or remark. Their meanings overlap closely, so a pertinent answer can also be called relevant.",
+     "test": "Suggesting a direct connection to the point, in a word that often sounds more formal and can commend a well-chosen question or remark? *Pertinent*. Bearing on the matter, in the usual everyday word? *Relevant*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pertinent",
+       "met": true
+      },
+      {
+       "word": "relevant",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Suggesting a direct connection to the point, in a word that often sounds more formal and can commend a well-chosen question or remark?",
+        "answer": "Pertinent"
+       },
+       {
+        "question": "Bearing on the matter, in the usual everyday word?",
+        "answer": "Relevant"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "8508b53c",
@@ -85,7 +117,55 @@
     }
    ],
    "explanation": "Detestable means deserving intense dislike. The Autocrat saves his strongest word for the weakest flavor. He likes plain water and admires genius, but the little bit of wine left in a dirty glass is enough to spoil a whole drink.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/detestable+hateful",
+     "gloss": "deserving hatred, deserving or showing hatred, extremely bad or deserving strong condemnation, and extremely unpleasant or repulsive",
+     "parting": "Detestable, hateful, execrable and odious can all express strong disapproval, though they differ in how much they suggest hatred, disgust or a judgment of poor quality. Detestable is a straightforward verdict that something deserves hatred: a detestable act, a detestable face. Hateful can mean the same, but it also describes what expresses hatred: hateful comments, a hateful look. Detestable does not work that way: hateful can describe the hatred someone shows in a look, while someone else can call that same look detestable to say how strongly they dislike it. Execrable comes from a verb meaning to curse. In formal language it can strongly condemn conduct, while today it often describes extremely poor quality, as in execrable coffee. Odious suggests something extremely unpleasant or repulsive and readily describes people, behavior and unwelcome duties: an odious task.",
+     "test": "Deserving hatred, as a verdict? *Detestable* or *hateful*. Full of hatred, as a look or a remark? *Hateful*. Extremely bad in quality, or, in formal use, deserving fierce condemnation for wrongdoing? *Execrable*. Extremely unpleasant or repulsive, as a task or a person? *Odious*. Hateful can also mean deserving hatred.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "detestable",
+       "met": true
+      },
+      {
+       "word": "hateful",
+       "met": false
+      },
+      {
+       "word": "execrable",
+       "met": false
+      },
+      {
+       "word": "odious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Deserving hatred, as a verdict?",
+        "answer": "Detestable or hateful"
+       },
+       {
+        "question": "Full of hatred, as a look or a remark?",
+        "answer": "Hateful"
+       },
+       {
+        "question": "Extremely bad in quality, or, in formal use, deserving fierce condemnation for wrongdoing?",
+        "answer": "Execrable"
+       },
+       {
+        "question": "Extremely unpleasant or repulsive, as a task or a person?",
+        "answer": "Odious"
+       }
+      ],
+      "rest": "Hateful can also mean deserving hatred."
+     }
+    }
+   ],
    "number": 2,
    "previous": "a33d1b5c",
    "next": "714482eb",
@@ -122,7 +202,55 @@
     }
    ],
    "explanation": "A generalization is a broad statement that covers many cases. The Autocrat has just made one himself in speaking for “all generous minds.” No wonder he calls a generalization convenient. One awkward fact could spoil his, and he can almost hear it growling at the end of its leash.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/theory+hypothesis+conjecture",
+     "gloss": "explanatory ideas, proposed explanations or starting assumptions, claims based on incomplete evidence or broad statements drawn from particular cases",
+     "parting": "Theory, hypothesis, conjecture and generalization all name claims or ideas, though each points to a different role. A theory is an explanation or system of explanatory ideas; in everyday speech it can also be a hunch. A hypothesis is an explanation put forward for testing, or an assumption taken as a starting point for reasoning. A conjecture is an opinion or claim not backed by enough evidence or proof. A generalization draws a broad statement or principle from particular cases. The same claim about why plants grow may be a theory that offers an explanation, a hypothesis under investigation, a conjecture lacking support and a generalization drawn from particular plants. They mark different roles, not fixed stages of certainty.",
+     "test": "A system of ideas that explains how something works? Theory. A proposed explanation or assumption being considered or tested? Hypothesis. Is the point that the claim still lacks enough evidence or proof? Conjecture. Drawing a broad statement from particular cases? Generalization. More than one label may fit; they are not fixed stages of certainty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "theory",
+       "met": false
+      },
+      {
+       "word": "hypothesis",
+       "met": false
+      },
+      {
+       "word": "conjecture",
+       "met": false
+      },
+      {
+       "word": "generalization",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A system of ideas that explains how something works?",
+        "answer": "Theory"
+       },
+       {
+        "question": "A proposed explanation or assumption being considered or tested?",
+        "answer": "Hypothesis"
+       },
+       {
+        "question": "Is the point that the claim still lacks enough evidence or proof?",
+        "answer": "Conjecture"
+       },
+       {
+        "question": "Drawing a broad statement from particular cases?",
+        "answer": "Generalization"
+       }
+      ],
+      "rest": "More than one label may fit; they are not fixed stages of certainty."
+     }
+    }
+   ],
    "number": 3,
    "previous": "8508b53c",
    "next": "12a7ef9c",
@@ -159,7 +287,47 @@
     }
    ],
    "explanation": "Solace is comfort in trouble. After half an hour of clever talk, the Autocrat needs it quite as badly as someone in distress. A shade of frosted glass softens the glare of a gas lamp. It is a lovely compliment to the dull friend that his kindness has just that effect on a tired mind.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "scolding-and-reassurance/k/solace+consolation+comfort",
+     "gloss": "a more formal word for relief in sorrow or distress, relief after a loss or disappointment, or broad everyday relief",
+     "parting": "Solace, consolation and comfort all ease sorrow or distress, and a widow might find any of them in her garden, though they vary in how broad the relief is and where it comes from. Comfort is the broad, everyday word for relief from distress, whether someone gives it or you find it for yourself, and it also covers physical ease. Consolation often follows a particular loss or disappointment. People often acknowledge that it offers only partial relief: some consolation, small consolation. Solace is the more formal word for relief in sorrow or distress, often found in something: solace in music, in work, in a garden. It often eases sorrow even while the cause remains.",
+     "test": "A more formal word for relief in sorrow or distress? *Solace*. Relief after loss or disappointment? *Solace*, *consolation* or *comfort*. Everyday relief from distress or bodily discomfort? *Comfort*. A small consolation can be something that partly makes up for a disappointment.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "solace",
+       "met": true
+      },
+      {
+       "word": "consolation",
+       "met": false
+      },
+      {
+       "word": "comfort",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more formal word for relief in sorrow or distress?",
+        "answer": "Solace"
+       },
+       {
+        "question": "Relief after loss or disappointment?",
+        "answer": "Solace, consolation or comfort"
+       },
+       {
+        "question": "Everyday relief from distress or bodily discomfort?",
+        "answer": "Comfort"
+       }
+      ],
+      "rest": "A small consolation can be something that partly makes up for a disappointment."
+     }
+    }
+   ],
    "number": 4,
    "previous": "714482eb",
    "next": "e9e33c63",
@@ -196,7 +364,55 @@
     }
    ],
    "explanation": "An original thought is one you arrive at for yourself. The surprise is that you can do it a hundred times. Each time, one idea leads to another by a different route, and the familiar “train of associations” becomes an express train taking you there.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/original+novel+innovative",
+     "gloss": "independently conceived, unfamiliar, inventive or new in a way that often invites skepticism or amusement",
+     "parting": "Original, novel, innovative and newfangled can all describe a new idea or design. The first three can express admiration, while newfangled often signals doubt. Original emphasizes that someone came up with an idea independently or gave it a distinctive character. Other people may still have influenced it. Novel emphasizes unfamiliarity or newness in its setting. Innovative emphasizes using or introducing new ideas or methods. The same design can be all three, even before it is put into practice. Newfangled singles out what is new or unfamiliar and often suggests that the speaker distrusts it or finds it a little amusing rather than admirable.",
+     "test": "Thought of independently, or given a character of its own? *Original*. New or unfamiliar in a particular setting? *Novel*. Using or introducing new ideas or methods? *Innovative*. Calling something new-fashioned with a hint of distrust or amusement? *Newfangled*. The same design can fit more than one description.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "original",
+       "met": true
+      },
+      {
+       "word": "novel",
+       "met": false
+      },
+      {
+       "word": "innovative",
+       "met": false
+      },
+      {
+       "word": "newfangled",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Thought of independently, or given a character of its own?",
+        "answer": "Original"
+       },
+       {
+        "question": "New or unfamiliar in a particular setting?",
+        "answer": "Novel"
+       },
+       {
+        "question": "Using or introducing new ideas or methods?",
+        "answer": "Innovative"
+       },
+       {
+        "question": "Calling something new-fashioned with a hint of distrust or amusement?",
+        "answer": "Newfangled"
+       }
+      ],
+      "rest": "The same design can fit more than one description."
+     }
+    }
+   ],
    "number": 5,
    "previous": "12a7ef9c",
    "next": "b07f5149",
@@ -233,7 +449,39 @@
     }
    ],
    "explanation": "“Renders it endurable” is a formal way of saying “makes it bearable.” The Autocrat thinks a little conceit makes a person easier to live with. Then he thinks of the oil that keeps a seabird’s feathers dry. Now it is the proud person who benefits. If we think a little too highly of our talents, we may keep trying even after a disappointment that would otherwise make us give up.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/r/render+make",
+     "gloss": "a formal verb for causing something to become a certain way, and the everyday verb for it",
+     "parting": "Render and make can both say that something causes a change in a person or thing, though render expresses that meaning more formally. Both can take an object followed by an adjective: the changes made the room more comfortable; the changes rendered the room more comfortable. Either can describe a welcome or unwelcome result, whether sudden or gradual.",
+     "test": "Which verbs fit “The rain could … escape impossible” in formal writing? *Render* or *make*. An everyday verb for causing someone or something to become a certain way? *Make*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "render",
+       "met": true
+      },
+      {
+       "word": "make",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which verbs fit “The rain could … escape impossible” in formal writing?",
+        "answer": "Render or make"
+       },
+       {
+        "question": "An everyday verb for causing someone or something to become a certain way?",
+        "answer": "Make"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 6,
    "previous": "e9e33c63",
    "next": "c91bcce5",
@@ -307,7 +555,47 @@
     }
    ],
    "explanation": "Wanton describes the boys’ reckless disregard for the harm their fun might do. They put pennies on the rails, and the punster risks a whole train of conversation for one little joke. By the time we get to “battered witticism,” the joke itself looks like a penny that has been under the wheels.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/wanton+senseless+malicious",
+     "gloss": "unjustified harm or reckless disregard for harm, pointlessness, and intent to hurt",
+     "parting": "Wanton, senseless and malicious can condemn the same harmful act for different reasons. Wanton can condemn either unjustified harm or reckless disregard for the risk of causing it, as in wanton destruction. Wanton behavior need not be completely unprovoked, and reckless disregard does not by itself mean someone specifically intended the harm that followed. Senseless presents an act as foolish, pointless or without a reasonable purpose, though the person responsible may still have a motive. Malicious emphasizes ill will or an intention to hurt.",
+     "test": "Harm without justification, or recklessness about causing it? *Wanton*. Pointless, foolish or without a reasonable purpose? *Senseless*. Expressing ill will or an intent to hurt someone or damage something? *Malicious*. The same act of vandalism can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wanton",
+       "met": true
+      },
+      {
+       "word": "senseless",
+       "met": false
+      },
+      {
+       "word": "malicious",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Harm without justification, or recklessness about causing it?",
+        "answer": "Wanton"
+       },
+       {
+        "question": "Pointless, foolish or without a reasonable purpose?",
+        "answer": "Senseless"
+       },
+       {
+        "question": "Expressing ill will or an intent to hurt someone or damage something?",
+        "answer": "Malicious"
+       }
+      ],
+      "rest": "The same act of vandalism can be all three."
+     }
+    }
+   ],
    "number": 8,
    "previous": "c91bcce5",
    "next": "43e12783",
@@ -381,7 +669,39 @@
     }
    ],
    "explanation": "A labyrinth is a maze of paths in which it would be easy to lose your way. The crow in its black feathers flies straight ahead. The king-bird draws a whole labyrinth in the air and never loses sight of the crow. That is the lively listener’s private triumph. His mind has been everywhere and he is still following the sermon.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "difficulty-and-ease/k/labyrinth+maze",
+     "gloss": "confusing networks, in a literary word and a plainer one",
+     "parting": "Labyrinth and maze both name a confusing network of paths, passages or turns. Maze is the plainer word and commonly names a puzzle built with branching routes and dead ends. Labyrinth is more literary, but can describe the same puzzle or any bewildering network. A maze of streets and a labyrinth of streets may describe the same place.",
+     "test": "The everyday word for a confusing network of paths, often laid out as a puzzle with hedges or other barriers? *Maze*. The more literary word, for any bewildering network? *Labyrinth*. Both can describe the same place.",
+     "overlap": "In a particular design tradition, labyrinth means a single winding path to a center, without branching choices, while maze offers choices and dead ends. That specialized distinction does not govern every ordinary use.",
+     "words": [
+      {
+       "word": "labyrinth",
+       "met": true
+      },
+      {
+       "word": "maze",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The everyday word for a confusing network of paths, often laid out as a puzzle with hedges or other barriers?",
+        "answer": "Maze"
+       },
+       {
+        "question": "The more literary word, for any bewildering network?",
+        "answer": "Labyrinth"
+       }
+      ],
+      "rest": "Both can describe the same place."
+     }
+    }
+   ],
    "number": 10,
    "previous": "43e12783",
    "next": "21fd0f30",
@@ -418,7 +738,55 @@
     }
    ],
    "explanation": "A calamity is a disaster that brings great suffering. Within an hour it feels as ancient as the trilobites, creatures we know only from fossils. The blot of tears or blood seeps backward through pages already turned. Suddenly even our old dreams seem to have foretold the disaster. Even the shock of waking to the news all over again lasts only moments.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/calamity+mishap+setback",
+     "gloss": "a disaster, an unfortunate accident, a check on progress and bad luck",
+     "parting": "Calamity, mishap, setback and misfortune can describe overlapping kinds of trouble. Calamity emphasizes serious damage or distress. Mishap names an unfortunate accident, often a minor one but not necessarily. Setback emphasizes a check or reversal in progress, without guaranteeing recovery. Misfortune is the broad term for bad luck or an unhappy event. A single accident may be a mishap, a setback and a misfortune; calling it a calamity gives its consequences greater weight.",
+     "test": "Mainly serious damage or distress? Calamity. An unfortunate accident? Mishap or misfortune. Progress interrupted or reversed? Setback. Bad luck, or an unhappy event in the broad sense? Misfortune. More than one may describe the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calamity",
+       "met": true
+      },
+      {
+       "word": "mishap",
+       "met": false
+      },
+      {
+       "word": "setback",
+       "met": false
+      },
+      {
+       "word": "misfortune",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly serious damage or distress?",
+        "answer": "Calamity"
+       },
+       {
+        "question": "An unfortunate accident?",
+        "answer": "Mishap or misfortune"
+       },
+       {
+        "question": "Progress interrupted or reversed?",
+        "answer": "Setback"
+       },
+       {
+        "question": "Bad luck, or an unhappy event in the broad sense?",
+        "answer": "Misfortune"
+       }
+      ],
+      "rest": "More than one may describe the same event."
+     }
+    }
+   ],
    "number": 11,
    "previous": "e90eb8ea",
    "next": "b40e79a3",
@@ -455,7 +823,39 @@
     }
    ],
    "explanation": "Droll means amusing in an odd way. The author who purrs like a cat at praise may take offense at that particular compliment. He wants to hear that his writing moved you to tears. Tell him you cried and he will even send you a copy. The Autocrat saves a small consolation for the reader who really did find the book funny. You can laugh all you like once the author is out of earshot.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/droll+witty",
+     "gloss": "oddly funny and cleverly funny",
+     "parting": "Droll and witty both describe something amusing, though each picks out a different quality and neither implies loud laughter. Droll can describe a person, an appearance, a remark or a situation. The amusement comes from something odd, quaint or unexpectedly out of place. Witty emphasizes inventive cleverness in words or ideas. A droll remark may be witty too, while a droll appearance need not involve skill with words.",
+     "test": "Funny because it is odd or quaint? Droll. Funny because it is clever? Witty. The same remark may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "droll",
+       "met": true
+      },
+      {
+       "word": "witty",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Funny because it is odd or quaint?",
+        "answer": "Droll"
+       },
+       {
+        "question": "Funny because it is clever?",
+        "answer": "Witty"
+       }
+      ],
+      "rest": "The same remark may be both."
+     }
+    }
+   ],
    "number": 12,
    "previous": "21fd0f30",
    "next": "ad2c2934",
@@ -492,7 +892,47 @@
     }
    ],
    "explanation": "A wit is someone known for clever humor. The clown gets the laughs, but the women fall in love with the actor playing Hamlet, Shakespeare’s tragic prince. For the Autocrat, making people laugh is a poor way to win their hearts. If people marched in order of how much they were loved, the wit would come last.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "humor/k/wit+whimsy+farce",
+     "gloss": "clever humor, playful invention, and comedy of absurd situations or a ridiculous proceeding",
+     "parting": "Wit, whimsy and farce can each make something funny, through a clever connection, a playful fancy or an absurd situation. Wit can lie in what someone notices or how they express it. A clever, unexpected connection often comes through in speech or writing. Whimsy is playful, fanciful invention, often gentle and odd, without needing a sharp punch line. Farce builds comedy out of absurd situations, often through mistaken identities and mounting complications. People also call a real event a farce when they find it ridiculous or badly handled, or dismiss it as a hollow pretense. One comedy can have all three.",
+     "test": "A clever turn of words or thought? Wit. Playful, fanciful invention? Whimsy. Comedy built on absurd situations, or a real event that seems ridiculous or a sham? Farce.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wit",
+       "met": true
+      },
+      {
+       "word": "whimsy",
+       "met": false
+      },
+      {
+       "word": "farce",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A clever turn of words or thought?",
+        "answer": "Wit"
+       },
+       {
+        "question": "Playful, fanciful invention?",
+        "answer": "Whimsy"
+       },
+       {
+        "question": "Comedy built on absurd situations, or a real event that seems ridiculous or a sham?",
+        "answer": "Farce"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "b40e79a3",
    "next": "6971684a",
@@ -529,7 +969,47 @@
     }
    ],
    "explanation": "Your intimates are the friends who know you best. Those are the very people, the Autocrat says, with whom you should take the most care. He even finds a use for your friend’s enemies. You can count on them to supply any frankness you spare him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/companion+confidant+intimate",
+     "gloss": "someone you spend time with, someone you trust with secrets and a very close friend",
+     "parting": "Companion, confidant and intimate all describe someone in relation to another person, but each points to something different: spending time together, being trusted with private matters or being very close friends. A companion spends time or travels with someone and need know nothing private. A confidant is trusted with secrets or personal concerns, whether or not the relationship is close in other ways. An intimate is a very close friend and need not know every secret. Intimate as a noun often appears in the plural, as in his intimates.",
+     "test": "Someone who spends time or travels with you? *Companion*. Trusted with your secrets? *Confidant*. A very close friend? *Intimate*.",
+     "overlap": "One person can provide company, receive confidences and also be a very close friend.",
+     "words": [
+      {
+       "word": "companion",
+       "met": false
+      },
+      {
+       "word": "confidant",
+       "met": false
+      },
+      {
+       "word": "intimate",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Someone who spends time or travels with you?",
+        "answer": "Companion"
+       },
+       {
+        "question": "Trusted with your secrets?",
+        "answer": "Confidant"
+       },
+       {
+        "question": "A very close friend?",
+        "answer": "Intimate"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "ad2c2934",
    "next": "be6f9a16",
@@ -566,7 +1046,47 @@
     }
    ],
    "explanation": "An embellished story has extra touches that make it more interesting. The Autocrat gives those touches a place of their own between leaving something out and making too much of it. His musician would miss the pleasure of a flourish, a little run of extra notes, if every tune had to be kept perfectly simple.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "style/k/rococo+flowery+embellished",
+     "gloss": "fanciful ornament, elaborate language and added details",
+     "parting": "Rococo, flowery and embellished can describe the same passage, with the emphasis falling on intricate ornament, fancy language or added details. Rococo recalls the light, curling ornament of an eighteenth-century style; applied to prose, it suggests intricate decoration. Flowery describes language rich in fancy or elaborate expressions, often as a criticism. Embellished means enhanced with added details or ornament, and an embellished account may contain invented ones.",
+     "test": "Intricate, curling ornament reminiscent of eighteenth-century decoration? *Rococo*. Elaborate, fancy language? *Flowery*. Added detail or ornament, factual or invented? *Embellished*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "rococo",
+       "met": false
+      },
+      {
+       "word": "flowery",
+       "met": false
+      },
+      {
+       "word": "embellished",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Intricate, curling ornament reminiscent of eighteenth-century decoration?",
+        "answer": "Rococo"
+       },
+       {
+        "question": "Elaborate, fancy language?",
+        "answer": "Flowery"
+       },
+       {
+        "question": "Added detail or ornament, factual or invented?",
+        "answer": "Embellished"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 15,
    "previous": "6971684a",
    "next": "35236a89",
@@ -603,7 +1123,55 @@
     }
    ],
    "explanation": "A peremptory order leaves no room for argument. The Autocrat makes a fact sound as if it could give orders. Someone used to dealing with such facts may come to expect everyone to give in to him, too. He can be perfectly polite about it. Think of the friendly smile on the champion boxer’s “mug,” or face. He already knows who would win a fight.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "leadership-and-tyranny/k/peremptory+imperious+high-handed",
+     "gloss": "insisting on compliance, expecting obedience, disregarding others and taking control",
+     "parting": "Peremptory, imperious, high-handed and masterful can all describe a forceful way of dealing with others, though each points to something different. Peremptory suggests that refusal or discussion will not be accepted. Imperious suggests arrogantly expecting to be obeyed. High-handed criticizes someone for disregarding other people’s wishes or rights. Masterful emphasizes taking control and imposing one’s will, which may be admired or resented. Several may fit the same person or action.",
+     "test": "No refusal or discussion accepted? Peremptory. Arrogantly expecting obedience? Imperious. Disregarding others’ wishes or rights? High-handed. Forcefully taking control? Masterful. Choose the feature being emphasized; more than one can apply.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "peremptory",
+       "met": true
+      },
+      {
+       "word": "imperious",
+       "met": false
+      },
+      {
+       "word": "high-handed",
+       "met": false
+      },
+      {
+       "word": "masterful",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "No refusal or discussion accepted?",
+        "answer": "Peremptory"
+       },
+       {
+        "question": "Arrogantly expecting obedience?",
+        "answer": "Imperious"
+       },
+       {
+        "question": "Disregarding others’ wishes or rights?",
+        "answer": "High-handed"
+       },
+       {
+        "question": "Forcefully taking control?",
+        "answer": "Masterful"
+       }
+      ],
+      "rest": "Choose the feature being emphasized; more than one can apply."
+     }
+    }
+   ],
    "number": 16,
    "previous": "be6f9a16",
    "next": "927f401c",
@@ -640,7 +1208,47 @@
     }
    ],
    "explanation": "Dull means lacking quickness of mind. The Autocrat includes himself among the candidates with “one of us.” If God withheld the gift of intelligence, we can hardly blame ourselves for failing to shine. The failures drop from our shoulders like the heavy pack Christian carries in The Pilgrim’s Progress. What a relief to be dull!",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wisdom-and-folly/k/obtuse+dense+dull",
+     "gloss": "missing the point, slow to understand or lacking mental spark",
+     "parting": "Obtuse, dense and dull all criticize slow understanding, and the same person can be called any of them. Obtuse is fairly formal and often suggests failing to grasp a point, hint or feeling that should be obvious; the failure may even seem deliberate. Dense is a more casual word for being slow to understand, whether on one occasion or generally. Dull suggests not being mentally quick or lively, which may be a lasting quality or a temporary state.",
+     "test": "A fairly formal word for failing to grasp an obvious point or hint? *Obtuse*. Slow to understand, said casually? *Dense*. Lacking mental quickness or liveliness? *Dull*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "obtuse",
+       "met": false
+      },
+      {
+       "word": "dense",
+       "met": false
+      },
+      {
+       "word": "dull",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A fairly formal word for failing to grasp an obvious point or hint?",
+        "answer": "Obtuse"
+       },
+       {
+        "question": "Slow to understand, said casually?",
+        "answer": "Dense"
+       },
+       {
+        "question": "Lacking mental quickness or liveliness?",
+        "answer": "Dull"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 17,
    "previous": "35236a89",
    "next": "acf4e633",
@@ -677,7 +1285,47 @@
     }
    ],
    "explanation": "An incisive critic goes straight to the heart of a matter. Give this one an octavo, a whole printed volume, and he can sum it up in a single telling word and a wink. The Autocrat would trust that judgment. A man who can see through the grandest reputation can also recognize real genius and treat it as tenderly as a nun handles her prayer book.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "criticism/k/incisive+searching+penetrating",
+     "gloss": "sharp and direct, thorough and probing, or able to see beneath the surface",
+     "parting": "An analysis can be incisive, searching and penetrating at once. Incisive praises sharp, clear directness: it goes to the heart of a matter, whether in a short remark or a long study. Searching emphasizes thorough probing, as in searching questions or a searching inquiry. Penetrating emphasizes insight beneath appearances. Calling the same analysis searching brings out how deeply it examines its subject; penetrating brings out what it sees; incisive brings out how sharply it grasps and expresses the point.",
+     "test": "Sharp and to the point, perhaps in a few words? *Incisive*. Thorough, probing every corner? *Searching*. Seeing through to what is hidden? *Penetrating*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "incisive",
+       "met": true
+      },
+      {
+       "word": "searching",
+       "met": false
+      },
+      {
+       "word": "penetrating",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Sharp and to the point, perhaps in a few words?",
+        "answer": "Incisive"
+       },
+       {
+        "question": "Thorough, probing every corner?",
+        "answer": "Searching"
+       },
+       {
+        "question": "Seeing through to what is hidden?",
+        "answer": "Penetrating"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 18,
    "previous": "927f401c",
    "next": "9fdf8daf",
@@ -751,7 +1399,43 @@
     }
    ],
    "explanation": "A smell lingers when it is slow to disappear. The Autocrat can still catch the scent of a score of summers, twenty of them, in one closet. He calls it an echo, as if the last of those summers could still reach him the way a voice goes on sounding after the speaker has fallen silent.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/linger+tarry+loiter",
+     "gloss": "remaining longer, or hanging about or moving with idle pauses",
+     "parting": "Linger and loiter can both describe staying longer or moving slowly. Linger emphasizes remaining or being slow to leave or disappear; people, scents and doubts can linger. Loiter emphasizes waiting around with no obvious immediate purpose or moving along with idle pauses, and it can also suggest suspicion, as on a No Loitering sign. A person may both linger and loiter.",
+     "test": "Staying on idly when you might be expected to leave? Linger or loiter. A scent that is slow to disappear? Linger. Moving along with idle pauses? Loiter. Both can describe someone who stays instead of moving on.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "linger",
+       "met": true
+      },
+      {
+       "word": "loiter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Staying on idly when you might be expected to leave?",
+        "answer": "Linger or loiter"
+       },
+       {
+        "question": "A scent that is slow to disappear?",
+        "answer": "Linger"
+       },
+       {
+        "question": "Moving along with idle pauses?",
+        "answer": "Loiter"
+       }
+      ],
+      "rest": "Both can describe someone who stays instead of moving on."
+     }
+    }
+   ],
    "number": 20,
    "previous": "9fdf8daf",
    "next": "48d4b487",
@@ -825,7 +1509,47 @@
     }
    ],
    "explanation": "To drift is to move wherever the wind or current takes you. A sailor at anchor stays put, but a drifting sailor might cover quite a distance. That is why the Autocrat needs both warnings. You can be moving all the time and still have no say in where you are going.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/shift+drift+swing",
+     "gloss": "a change of position, gradual movement that may have no set course or movement between positions",
+     "parting": "Shift, drift and swing can all describe changes in position, opinion or feeling, though they point to different kinds of movement. Shift is broad and does not by itself say how big the change is or what caused it. Drift suggests gradual movement without firm direction or a settled plan. Swing suggests movement toward a different position or back and forth between positions; it need not mean a complete reversal. Opinion may shift, drift or swing, with each word putting a different emphasis on how it changes.",
+     "test": "Simply a change in position or emphasis? *Shift*. Gradual movement without firm direction? *Drift*. Emphasizing the back-and-forth movement between hope and dejection? *Swing*. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shift",
+       "met": false
+      },
+      {
+       "word": "drift",
+       "met": true
+      },
+      {
+       "word": "swing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply a change in position or emphasis?",
+        "answer": "Shift"
+       },
+       {
+        "question": "Gradual movement without firm direction?",
+        "answer": "Drift"
+       },
+       {
+        "question": "Emphasizing the back-and-forth movement between hope and dejection?",
+        "answer": "Swing"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 22,
    "previous": "48d4b487",
    "next": "070057e3",
@@ -875,7 +1599,47 @@
     }
    ],
    "explanation": "Stately means grand and dignified. The nautilus moves into a larger room each year, but when the poet asks his soul to build “more stately mansions,” he wants something more than room. The next name he gives each new home is a temple, and each must be nobler than the last. The empty shell speaks to him more clearly than the horn of Triton, the sea god. He hopes his soul will keep growing throughout his life and at death leave the body behind as the nautilus has left its shell.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "modesty-and-pride/k/dignified+stately+pompous",
+     "gloss": "respectable composure, self-importance and impressive grandeur",
+     "parting": "Dignified, pompous and stately can all describe a formal manner or bearing: dignified and stately present it favorably, while pompous judges it overblown. Dignified suggests a composed or serious manner worthy of respect. Pompous criticizes an exaggerated display of importance or solemnity. Stately describes impressive grandeur in appearance, bearing or movement. The same procession can be dignified and stately: dignified praises its bearing, stately its grandeur. Calling it pompous would criticize its show of grandeur as excessive. Observers can disagree about the same formal manner, and none of these words proves a person’s moral character.",
+     "test": "Composed or serious in a way worthy of respect? Dignified. Putting on an excessively grand or self-important display? Pompous. Impressively grand in appearance or movement? Stately. The same display may invite different judgments.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dignified",
+       "met": false
+      },
+      {
+       "word": "pompous",
+       "met": false
+      },
+      {
+       "word": "stately",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Composed or serious in a way worthy of respect?",
+        "answer": "Dignified"
+       },
+       {
+        "question": "Putting on an excessively grand or self-important display?",
+        "answer": "Pompous"
+       },
+       {
+        "question": "Impressively grand in appearance or movement?",
+        "answer": "Stately"
+       }
+      ],
+      "rest": "The same display may invite different judgments."
+     }
+    }
+   ],
    "number": 23,
    "previous": "356d2542",
    "next": "31dbf68f",
@@ -949,7 +1713,55 @@
     }
    ],
    "explanation": "A falsehood is an untrue statement. The Autocrat pictures an old falsehood as a stone with a whole population living under it. Some people benefit from keeping the truth hidden, while others have been kept helpless by the lie. Exposing it disturbs them all.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "lying-and-truth/k/lie+fib+falsehood+whopper",
+     "gloss": "the plain word for a deliberate untruth, one treated as small, a formal word for a false statement or for the state of being untrue, and one treated as huge or blatant",
+     "parting": "Lie, fib, falsehood and whopper can name the same untrue statement while carrying different tones or judgments. A lie is deliberately told to deceive. Calling a statement a fib presents it as small or unimportant; calling it a whopper stresses how large or blatant it is. Falsehood is more formal than lie and can mean either an untrue statement or the state of being untrue, without deciding whether anyone intended deception. Depending on context, whopper can describe an amusing tall tale or carry a serious accusation; fib expresses a lighter judgment without proving that no harm was done.",
+     "test": "A deliberate untruth, named directly? Lie. A lie presented as small or unimportant? Fib. A formal word for an untrue statement or the fact of being untrue, leaving open whether anyone meant to deceive? Falsehood. A lie presented as large or blatant? Whopper.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lie",
+       "met": false
+      },
+      {
+       "word": "fib",
+       "met": false
+      },
+      {
+       "word": "falsehood",
+       "met": true
+      },
+      {
+       "word": "whopper",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A deliberate untruth, named directly?",
+        "answer": "Lie"
+       },
+       {
+        "question": "A lie presented as small or unimportant?",
+        "answer": "Fib"
+       },
+       {
+        "question": "A formal word for an untrue statement or the fact of being untrue, leaving open whether anyone meant to deceive?",
+        "answer": "Falsehood"
+       },
+       {
+        "question": "A lie presented as large or blatant?",
+        "answer": "Whopper"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 25,
    "previous": "31dbf68f",
    "next": "3303ff98",
@@ -986,7 +1798,55 @@
     }
    ],
    "explanation": "To expend something is to spend it or use it up. The man gets his breath back only to spend it on scolding the person who took it away. The harder he scolds, the more reason he gives the other man to be glad he spoke.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "money/k/spend+expend+disburse",
+     "gloss": "using money or time, a formal word for using resources, paying money out of a fund, and covering costs",
+     "parting": "Spend, expend, disburse and defray can all describe money going out, with differences in formality and emphasis. Spend is the everyday verb for money or time: spend the weekend. Expend is formal and means using a resource on a task: effort, energy, a store of money. To disburse is to pay money out of a fund or account, as a bank or treasurer might. Disburse is easily confused with disperse, which means to scatter. To defray costs is to cover them, often for someone else and frequently only in part, as when a grant helps defray travel expenses. Defray typically takes a cost or expense as its object, rather than the thing bought.",
+     "test": "Using money or time, in everyday words? *Spend*. Using effort, energy or money on a task, in formal language? *Expend*. Paying money out of a fund? *Disburse*. Covering a cost, often for someone else? *Defray*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "spend",
+       "met": false
+      },
+      {
+       "word": "expend",
+       "met": true
+      },
+      {
+       "word": "disburse",
+       "met": false
+      },
+      {
+       "word": "defray",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Using money or time, in everyday words?",
+        "answer": "Spend"
+       },
+       {
+        "question": "Using effort, energy or money on a task, in formal language?",
+        "answer": "Expend"
+       },
+       {
+        "question": "Paying money out of a fund?",
+        "answer": "Disburse"
+       },
+       {
+        "question": "Covering a cost, often for someone else?",
+        "answer": "Defray"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 26,
    "previous": "3e92058a",
    "next": "e6c9847e",
@@ -1023,7 +1883,39 @@
     }
    ],
    "explanation": "An epithet is a word or phrase that describes someone or something. These epithets are compliments, and the reviewer has a supply of them on hand, just as his host has oysters. The host lays out a “spread,” a generous meal, on a tablecloth. The critic spreads his praise across the page. The little hesitation in “isn’t exactly bribery” lets us judge how much difference there is between paying for praise and feeding a critic.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "figures-of-speech/c/epithet+epitaph",
+     "gloss": "a word or phrase describing someone or something, or words serving as a final memorial",
+     "parting": "Epithet and epitaph look and sound alike, yet they serve very different purposes. An epithet is a word or phrase used to characterize a person or thing: “the Great” in Alexander the Great, or “wine-dark” in the wine-dark sea. It can also be a term of abuse, as in hurling epithets. An epitaph commemorates someone who has died, especially in an inscription on a grave. It can also serve as a final remembrance of something that has ended. An epitaph can include an epithet that describes the person commemorated. One term identifies a description and the other a memorial, so whether the person is alive does not settle the choice.",
+     "test": "A word or phrase characterizing someone or something, sometimes insultingly? *Epithet*. A commemorative inscription on a grave, or words serving as a final memorial to someone or something? *Epitaph*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "epithet",
+       "met": true
+      },
+      {
+       "word": "epitaph",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A word or phrase characterizing someone or something, sometimes insultingly?",
+        "answer": "Epithet"
+       },
+       {
+        "question": "A commemorative inscription on a grave, or words serving as a final memorial to someone or something?",
+        "answer": "Epitaph"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 27,
    "previous": "3303ff98",
    "next": "6fe1efb9",
@@ -1060,7 +1952,39 @@
     }
    ],
    "explanation": "Dingy describes the dull, dirty look the white blocks take on with use. Fear can make us soften the truth, and so can a wish to spare someone’s feelings or simply to be polite. Each time we make the truth easier to say, we rub off another corner. Once the blocks can roll and have lost their whiteness, how can anyone tell them from lies?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "light/k/murky+dingy+dusky",
+     "gloss": "dark or hard to see through, and dull or shabby-looking",
+     "parting": "Murky and dingy can both describe a dim room, depending on whether you notice poor visibility or a drab appearance. Murky describes darkness, gloom or cloudiness that makes seeing difficult. Dingy describes a dull, drab or shabby appearance, often associated with dirt, wear or poor light. In such a room, murky emphasizes how little can be seen, while dingy suggests an unattractive, neglected-looking setting. A room need not be dirty to be dingy.",
+     "test": "Is the main point that something is dark, cloudy or hard to see through? *Murky*. Dull, drab or shabby-looking? *Dingy*. A gloomy room may be both.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "murky",
+       "met": false
+      },
+      {
+       "word": "dingy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the main point that something is dark, cloudy or hard to see through?",
+        "answer": "Murky"
+       },
+       {
+        "question": "Dull, drab or shabby-looking?",
+        "answer": "Dingy"
+       }
+      ],
+      "rest": "A gloomy room may be both."
+     }
+    }
+   ],
    "number": 28,
    "previous": "e6c9847e",
    "next": "f95a09f5",
@@ -1097,7 +2021,55 @@
     }
    ],
    "explanation": "An involuntary action happens without your deciding to do it. You can choose to keep the conversation going, but you cannot choose the moment when the name will come back. By the end of the sentence the name seems to be doing all the work, rising to your lips by itself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "luck-and-fate/k/inadvertent+unwitting+accidental",
+     "gloss": "unintended, unknowing or unintentional, happening by chance or without intent, and beyond conscious control or against one’s will",
+     "parting": "Inadvertent, unwitting, accidental and involuntary overlap: an action or event may happen without someone intending it, knowing all the facts or having control over it. Inadvertent often describes an unintended act or oversight. Unwitting describes someone unaware of relevant facts, or an act done without realizing it. Accidental broadly describes something unintended or happening by chance. Involuntary emphasizes the lack of conscious choice or control, as with an involuntary shudder; it can also mean imposed against someone’s will. Both accidental and involuntary can describe an unplanned laugh, with involuntary emphasizing the lack of control. An unwitting mistake can also be inadvertent or accidental.",
+     "test": "An unintended mistake, perhaps through oversight? Inadvertent, unwitting or accidental. Unaware of relevant facts? Unwitting. A chance event, such as two stones falling together? Accidental. Without conscious choice or control, or against someone’s will? Involuntary. Several may fit the same event.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "inadvertent",
+       "met": false
+      },
+      {
+       "word": "unwitting",
+       "met": false
+      },
+      {
+       "word": "accidental",
+       "met": false
+      },
+      {
+       "word": "involuntary",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An unintended mistake, perhaps through oversight?",
+        "answer": "Inadvertent, unwitting or accidental"
+       },
+       {
+        "question": "Unaware of relevant facts?",
+        "answer": "Unwitting"
+       },
+       {
+        "question": "A chance event, such as two stones falling together?",
+        "answer": "Accidental"
+       },
+       {
+        "question": "Without conscious choice or control, or against someone’s will?",
+        "answer": "Involuntary"
+       }
+      ],
+      "rest": "Several may fit the same event."
+     }
+    }
+   ],
    "number": 29,
    "previous": "6fe1efb9",
    "next": "e00605d7",
@@ -1134,7 +2106,47 @@
     }
    ],
    "explanation": "“Evidently” tells us what the Professor can plainly see from the way people act. Everyone he watches takes Old Age for a stranger. He is a good deal less observant about his own face. The three wrinkles between his eyebrows are the calling card Old Age left years ago. Courts that deal with wills would recognize the joke in “his mark.” Old Age has signed with three lines in place of a name.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "subtlety-and-obviousness/k/palpable+tangible+evident",
+     "gloss": "readily felt or plainly obvious, touchable or concrete, and plain to see",
+     "parting": "Palpable, tangible and evident can all say that something is plainly there, though each brings a different image. Palpable and tangible can both mean able to be felt by touch. Figuratively, palpable often makes a feeling seem almost physically present: palpable tension. Tangible often emphasizes concrete, identifiable results or evidence: tangible progress. Evident means plain to see or understand, often from signs. Tension can be palpable, tangible or evident; the choice shifts the image or emphasis rather than marking a fixed degree of certainty.",
+     "test": "Does the tension in a room seem almost physical? *Palpable* or *tangible*. Concrete or definite enough to identify? *Tangible*. Is an error plain to see or understand? *Palpable* or *evident*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "palpable",
+       "met": false
+      },
+      {
+       "word": "tangible",
+       "met": false
+      },
+      {
+       "word": "evident",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does the tension in a room seem almost physical?",
+        "answer": "Palpable or tangible"
+       },
+       {
+        "question": "Concrete or definite enough to identify?",
+        "answer": "Tangible"
+       },
+       {
+        "question": "Is an error plain to see or understand?",
+        "answer": "Palpable or evident"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "f95a09f5",
    "next": "c182035b",
@@ -1180,7 +2192,94 @@
     }
    ],
    "explanation": "Shabby gentility is the air of respectability someone tries to keep up when the clothes have begun to look worn. The castor, or hat, is dilapidated, in such poor shape that its owner has brushed the fine hairs on its surface flat. The very shine gives the effort away. The hat is the “ultimum moriens,” the last part of respectability to die.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wear-and-neglect/k/shabby+threadbare+worn",
+     "gloss": "past its best, so thin the weave shows, showing use, unraveling",
+     "parting": "Worn, shabby, threadbare and frayed can all describe the same coat. The difference is what you notice about its condition. Worn is the plain word for something marked by use, whether it is a coat, a step or a stone trough. Shabby suggests that something looks past its best through wear or too little care. It can describe a cuff, a whole coat, a room or a piece of furniture, and also a person dressed in worn clothes. Threadbare describes cloth worn so thin that the threads of the weave show through. Frayed describes cloth, rope or cord coming apart at the edges. The same shabby cuff can be threadbare in patches and frayed along the edge.",
+     "test": "Does wear or poor care make all or part of something look past its best? *Shabby*. Cloth worn thin enough to show the weave? *Threadbare*. Simply showing signs of use? *Worn*. Threads coming loose at an edge? *Frayed*. One coat can be all four.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shabby",
+       "met": true
+      },
+      {
+       "word": "threadbare",
+       "met": false
+      },
+      {
+       "word": "worn",
+       "met": false
+      },
+      {
+       "word": "frayed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does wear or poor care make all or part of something look past its best?",
+        "answer": "Shabby"
+       },
+       {
+        "question": "Cloth worn thin enough to show the weave?",
+        "answer": "Threadbare"
+       },
+       {
+        "question": "Simply showing signs of use?",
+        "answer": "Worn"
+       },
+       {
+        "question": "Threads coming loose at an edge?",
+        "answer": "Frayed"
+       }
+      ],
+      "rest": "One coat can be all four."
+     }
+    },
+    {
+     "id": "wear-and-neglect/k/derelict+dilapidated+tumbledown",
+     "gloss": "disused and neglected or abandoned, in disrepair, or falling into ruin",
+     "parting": "An abandoned cottage can be derelict, dilapidated and tumbledown all at once, yet each word points to something different. Derelict emphasizes disuse and neglect, or abandonment. Dilapidated emphasizes poor repair, often caused by age or neglect, though a dilapidated house may still be occupied. Tumbledown describes a structure falling into ruin, and even a tumbledown fence may be under repair. Said of a ship, derelict can mean simply that it was abandoned, without saying how sound the vessel is.",
+     "test": "Disused and neglected, or abandoned? *Derelict*. Worn or damaged and in poor repair? *Dilapidated*. A structure falling into ruin? *Dilapidated* or *tumbledown*. An abandoned cottage can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "derelict",
+       "met": false
+      },
+      {
+       "word": "dilapidated",
+       "met": true
+      },
+      {
+       "word": "tumbledown",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Disused and neglected, or abandoned?",
+        "answer": "Derelict"
+       },
+       {
+        "question": "Worn or damaged and in poor repair?",
+        "answer": "Dilapidated"
+       },
+       {
+        "question": "A structure falling into ruin?",
+        "answer": "Dilapidated or tumbledown"
+       }
+      ],
+      "rest": "An abandoned cottage can be all three."
+     }
+    }
+   ],
    "number": 31,
    "previous": "e00605d7",
    "next": "b18c5998",
@@ -1226,7 +2325,82 @@
     }
    ],
    "explanation": "Inchoate tendencies are leanings so little formed that even the person who has them may struggle to put them into words. The Autocrat wants to catch the germs of ideas, the beginnings from which whole books may grow. Talk often with the people who have these ideas, he says, and you can hear them taking shape. By the time a truth reaches print it is already old. A listener jokes that books are full of brand-new lies.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "beginnings-and-endings/k/nascent+incipient+embryonic",
+     "gloss": "just emerging, just beginning to show, unfinished or unclear in form, and still undeveloped",
+     "parting": "Nascent, incipient, inchoate and embryonic can all describe an early stage, with differences in how much they emphasize emergence or unfinished form. Nascent highlights something just coming into being. Incipient points to what is just starting to appear or happen. Inchoate can mean newly begun, though it often emphasizes an unfinished or unclear form, and it can also mean confused or incoherent. Embryonic borrows the image of an embryo to describe a very early, undeveloped stage. The same early plan may fit all four: embryonic highlights how little it has developed, while inchoate can criticize its lack of clear shape. None of the four guarantees success, and incipient is not limited to unwelcome developments.",
+     "test": "Beginning to exist or develop? Nascent or incipient. At a very early, undeveloped stage? Embryonic. Unfinished, unclear or incoherent in form? Inchoate. More than one may fit the same development.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nascent",
+       "met": false
+      },
+      {
+       "word": "incipient",
+       "met": false
+      },
+      {
+       "word": "inchoate",
+       "met": true
+      },
+      {
+       "word": "embryonic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Beginning to exist or develop?",
+        "answer": "Nascent or incipient"
+       },
+       {
+        "question": "At a very early, undeveloped stage?",
+        "answer": "Embryonic"
+       },
+       {
+        "question": "Unfinished, unclear or incoherent in form?",
+        "answer": "Inchoate"
+       }
+      ],
+      "rest": "More than one may fit the same development."
+     }
+    },
+    {
+     "id": "beginnings-and-endings/k/germ+seed",
+     "gloss": "a first trace of something that may develop further, and a beginning that can grow or be sown",
+     "parting": "Germ and seed both use the image of growth for a small beginning that may develop into something larger. Germ often focuses on an early form or first trace, as in the germ of an idea or story. Seed often suggests a beginning that can grow under the right conditions, such as the seed of greatness or the seeds of doubt. Unlike germs, seeds are commonly sown, as in sowing the seeds of doubt, yet the two overlap in phrases like the germ or the seed of an idea.",
+     "test": "An early trace or beginning with potential? Germ or seed. A beginning pictured as planted or sown, as in the seeds of doubt? Seed. Germ often emphasizes the first form, and both work in the germ or seed of an idea.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "germ",
+       "met": true
+      },
+      {
+       "word": "seed",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An early trace or beginning with potential?",
+        "answer": "Germ or seed"
+       },
+       {
+        "question": "A beginning pictured as planted or sown, as in the seeds of doubt?",
+        "answer": "Seed"
+       }
+      ],
+      "rest": "Germ often emphasizes the first form, and both work in the germ or seed of an idea."
+     }
+    }
+   ],
    "number": 32,
    "previous": "c182035b",
    "next": "5eeff4a9",
@@ -1263,7 +2437,43 @@
     }
    ],
    "explanation": "The boy thought the sound belonged to Saturday evenings alone. That is what “peculiar to” means. The crickets purred and the frogs in the swamp sang their “batrachian hymns.” What changed on Saturdays was how quiet the people were.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "originality/k/singular+peculiar",
+     "gloss": "remarkable individuality versus oddness or a characteristic feature",
+     "parting": "Singular and peculiar can both describe someone or something noticeably unusual. Singular is more formal and often stresses a remarkable or striking individuality; it need not mean literally unique. Peculiar can mean odd, but peculiar to means characteristic of a particular person or thing and need not suggest strangeness. A singular manner may also be peculiar. A peculiar manner may be strange; a manner peculiar to someone is characteristic of them.",
+     "test": "Remarkably unusual, in a more formal description? *Singular*. Describing a manner as odd or unusual? *Singular* or *peculiar*. Used with “to” to mean characteristic of a particular person or thing? *Peculiar*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "singular",
+       "met": false
+      },
+      {
+       "word": "peculiar",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Remarkably unusual, in a more formal description?",
+        "answer": "Singular"
+       },
+       {
+        "question": "Describing a manner as odd or unusual?",
+        "answer": "Singular or peculiar"
+       },
+       {
+        "question": "Used with “to” to mean characteristic of a particular person or thing?",
+        "answer": "Peculiar"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 33,
    "previous": "b18c5998",
    "next": "a67ec7b9",
@@ -1300,7 +2510,39 @@
     }
    ],
    "explanation": "Gallantry is the special courtesy a man shows a woman. The Autocrat laughs at himself for making a walk to look at trees sound like a grand romantic gesture. Yet he has watched her face closely enough to tell us just how she took it. He gives us the blush he thinks the story calls for, then the pale face and bright smile he actually saw.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "manners/k/courtly+gallant+chivalrous",
+     "gloss": "attentive courtesy, or a courteous manner that can suggest honor or protection",
+     "parting": "Gallant and chivalrous can both describe considerate or protective courtesy. Traditionally they have been used especially of men showing it toward women. Gallant often highlights attentive, gracious behavior; chivalrous more readily evokes an ideal of honor, generosity and protection associated with knights. Either can describe the same gesture. Gallant also has a separate sense meaning brave.",
+     "test": "Is the emphasis on attentive courtesy? Gallant. Courtesy or protection tied to an ideal of honor? Chivalrous. Both may fit.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gallant",
+       "met": true
+      },
+      {
+       "word": "chivalrous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Is the emphasis on attentive courtesy?",
+        "answer": "Gallant"
+       },
+       {
+        "question": "Courtesy or protection tied to an ideal of honor?",
+        "answer": "Chivalrous"
+       }
+      ],
+      "rest": "Both may fit."
+     }
+    }
+   ],
    "number": 34,
    "previous": "5eeff4a9",
    "next": "5352600c",
@@ -1337,7 +2579,47 @@
     }
    ],
    "explanation": "An expansive talker speaks freely about himself. The Autocrat says he gets that way when his spirits are low. The lower they sink, the more he reveals, just as the falling tide uncovers the inscription on Dighton Rock. The footprint tells us what worries him. Someone else has been close enough to read it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sociability/k/convivial+hearty+expansive",
+     "gloss": "enjoyable company, wholehearted warmth or vigor, and talking freely and openly",
+     "parting": "Convivial, hearty and expansive can all describe someone in company, with the emphasis on shared enjoyment, warmth or open expression. Convivial emphasizes enjoyable company, often with food, drink and conversation. Hearty suggests warm, wholehearted or vigorous friendliness: a hearty welcome need not be loud. Expansive describes someone who opens up and talks freely, often in a relaxed or enthusiastic way. A host can be all three, but a convivial occasion can also be quiet, and an expansive speaker may monopolize the conversation.",
+     "test": "Enjoyable company, often around a table? *Convivial*. Warm, wholehearted or vigorous friendliness? *Hearty*. Opening up and speaking freely or enthusiastically? *Expansive*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "convivial",
+       "met": false
+      },
+      {
+       "word": "hearty",
+       "met": false
+      },
+      {
+       "word": "expansive",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Enjoyable company, often around a table?",
+        "answer": "Convivial"
+       },
+       {
+        "question": "Warm, wholehearted or vigorous friendliness?",
+        "answer": "Hearty"
+       },
+       {
+        "question": "Opening up and speaking freely or enthusiastically?",
+        "answer": "Expansive"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "a67ec7b9",
    "next": "c1769154",
@@ -1395,7 +2677,39 @@
     }
    ],
    "explanation": "The parson stops perplexed, at a loss for what comes after the fifth point of his sermon. The horse stops too. In the time it takes the parson to wonder what comes next, the poem answers him with a shiver, a spill and a seat on a rock. The deacon made every part equally strong, so the whole carriage wears out at once.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "clarity-of-thought/k/perplex+puzzle",
+     "gloss": "leaving someone unable to understand, or confusing someone or thinking hard to find an answer",
+     "parting": "Perplex and puzzle both mean to leave someone unable to understand or explain something. Perplex can suggest worried uncertainty, though puzzle can describe equally serious confusion, and neither word by itself tells you how distressed someone feels. A puzzling question can also be a perplexing one. Puzzle is also used for trying to find an answer, as in puzzle over a problem or puzzle out a solution; perplex is not used that way.",
+     "test": "Leaving someone unable to understand? Perplex or puzzle. Trying to work out an answer? Puzzle. Either can fit when someone is simply unable to understand, though perplex may suggest worried uncertainty. You puzzle over a problem when trying to solve it and puzzle out the answer when you find it by thinking.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "perplex",
+       "met": true
+      },
+      {
+       "word": "puzzle",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Leaving someone unable to understand?",
+        "answer": "Perplex or puzzle"
+       },
+       {
+        "question": "Trying to work out an answer?",
+        "answer": "Puzzle"
+       }
+      ],
+      "rest": "Either can fit when someone is simply unable to understand, though perplex may suggest worried uncertainty. You puzzle over a problem when trying to solve it and puzzle out the answer when you find it by thinking."
+     }
+    }
+   ],
    "number": 36,
    "previous": "5352600c",
    "next": "242fe42f",
@@ -1432,7 +2746,47 @@
     }
    ],
    "explanation": "To discriminate here is to tell things apart. A speaker who uses the same few expressions for everything spares himself the trouble of deciding how one thing differs from another. He can fill in the blank check for any amount he likes. What makes it worthless is that he has put no thought in the bank.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/discriminate+distinguish+discern",
+     "gloss": "recognizing differences, telling things apart or making them out, or perceiving through the senses or understanding",
+     "parting": "Discriminate, distinguish and discern overlap in describing perception. Distinguish is the general word for telling things apart or making something out. Discriminate means to recognize differences, often with careful judgment; those differences need not be fine or concern quality. Discern means to notice something with the senses or recognize it with the mind. What someone discerns is often hard to make out. One can distinguish or discern a shape and distinguish or discriminate between two wines. Discriminate also has a separate meaning of treating people unfairly because of the group they belong to, so context matters.",
+     "test": "Telling things apart? Distinguish or discriminate. What is the general word for telling things apart or making something out? Distinguish. Making out a shape in the distance? Discern or distinguish. Difficulty and fine differences are common settings, not requirements.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "discriminate",
+       "met": true
+      },
+      {
+       "word": "distinguish",
+       "met": false
+      },
+      {
+       "word": "discern",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Telling things apart?",
+        "answer": "Distinguish or discriminate"
+       },
+       {
+        "question": "What is the general word for telling things apart or making something out?",
+        "answer": "Distinguish"
+       },
+       {
+        "question": "Making out a shape in the distance?",
+        "answer": "Discern or distinguish"
+       }
+      ],
+      "rest": "Difficulty and fine differences are common settings, not requirements."
+     }
+    }
+   ],
    "number": 37,
    "previous": "c1769154",
    "next": "70529386",
@@ -1469,7 +2823,47 @@
     }
    ],
    "explanation": "Benevolence is goodwill toward others. The Autocrat wants it to be active, so that people do some good as well as keep out of mischief. He says a steady diet of avoiding wrong makes the character thin. To him, the woman’s sharp reply shows how little kindness she has to spare, and even her thin, angular figure suits his joke. His own whispered remark at her expense hardly sets an example of kindness.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "kindness-and-cruelty/k/benevolent+benign+kindly",
+     "gloss": "well-wishing, gentle or harmless, and kind",
+     "parting": "Benevolent, benign and kindly can all describe kindness, though each brings out a different quality. Benevolent emphasizes goodwill and often generous help, as in a benevolent patron or a benevolent fund set up for people in need. Benign suggests gentleness and a lack of hostility, and it can also describe favorable conditions or something harmless. Kindly often brings out personal warmth in a manner or expression, as in a kindly smile. The same smile could be benevolent, benign or kindly, with a different emphasis.",
+     "test": "A smile that shows goodwill? Benevolent, benign or kindly. Describing a mild climate or a harmless condition? Benign. Personal warmth in someone’s nature, manner or expression? Kindly. These qualities can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "benevolent",
+       "met": true
+      },
+      {
+       "word": "benign",
+       "met": false
+      },
+      {
+       "word": "kindly",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A smile that shows goodwill?",
+        "answer": "Benevolent, benign or kindly"
+       },
+       {
+        "question": "Describing a mild climate or a harmless condition?",
+        "answer": "Benign"
+       },
+       {
+        "question": "Personal warmth in someone’s nature, manner or expression?",
+        "answer": "Kindly"
+       }
+      ],
+      "rest": "These qualities can overlap."
+     }
+    }
+   ],
    "number": 38,
    "previous": "242fe42f",
    "next": "9bcd5256",
@@ -1543,7 +2937,39 @@
     }
    ],
    "explanation": "Someone imperturbable stays calm whatever happens. Nature sends an army of trees into the city, yet by the time she takes the State-House, the conquest looks like an embrace. The old oak has had time to grow its roots around the cornerstone.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "composure/r/imperturbable+unflappable",
+     "gloss": "a formal word for calm under pressure and a more conversational one",
+     "parting": "Imperturbable and unflappable both describe someone who remains calm under pressure. Their main difference is tone: imperturbable is formal, while unflappable is more conversational. Either can describe a person’s manner or their response to a crisis. Neither is reserved for a particular profession, and neither proves that the person feels no anxiety.",
+     "test": "Calm under pressure, in a formal word? Imperturbable. Steady under pressure, in a more conversational word? Unflappable.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "imperturbable",
+       "met": true
+      },
+      {
+       "word": "unflappable",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Calm under pressure, in a formal word?",
+        "answer": "Imperturbable"
+       },
+       {
+        "question": "Steady under pressure, in a more conversational word?",
+        "answer": "Unflappable"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 40,
    "previous": "9bcd5256",
    "next": "559ddaa9",
@@ -1580,7 +3006,55 @@
     }
    ],
    "explanation": "A “robust habit” means a strong, healthy constitution. The Autocrat can barely make himself heard, but even now he slips in a word in defense of his health. The man who can hold a whole table in conversation can hardly manage the eight words of his invitation. The first time she says yes, she agrees to a walk. Once he explains what the long path means to him, she answers again, this time agreeing to marry him.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/robust+sturdy+stalwart",
+     "gloss": "vigorous or resilient, solidly built, loyal and dependable, and thick and strong, heavyset or determined",
+     "parting": "Robust, sturdy, stalwart and stout can all express strength, and their uses overlap. Robust often points to vigorous health or resistance to strain. Sturdy emphasizes a solid build and can also praise firmness of character. Stalwart commonly describes someone loyal and dependable; it can also describe someone strongly built, though that use is more old-fashioned. Stout describes a thick and strong object, a heavy build or firm courage and resistance. A supporter may be stout, sturdy or stalwart, and the same object may be both robust and sturdy.",
+     "test": "Mainly vigorous health? *Robust*. Is a cabinet built solidly enough to stand up to rough treatment? *Robust* or *sturdy*. Dependable loyalty? *Stalwart*. Thickness and strength, or determined resistance? *Stout*. Stalwart can also mean strongly built, an older use.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "robust",
+       "met": true
+      },
+      {
+       "word": "sturdy",
+       "met": false
+      },
+      {
+       "word": "stalwart",
+       "met": false
+      },
+      {
+       "word": "stout",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly vigorous health?",
+        "answer": "Robust"
+       },
+       {
+        "question": "Is a cabinet built solidly enough to stand up to rough treatment?",
+        "answer": "Robust or sturdy"
+       },
+       {
+        "question": "Dependable loyalty?",
+        "answer": "Stalwart"
+       },
+       {
+        "question": "Thickness and strength, or determined resistance?",
+        "answer": "Stout"
+       }
+      ],
+      "rest": "Stalwart can also mean strongly built, an older use."
+     }
+    }
+   ],
    "number": 41,
    "previous": "763f93ed",
    "next": "546652e4",
@@ -1617,7 +3091,39 @@
     }
    ],
    "explanation": "Her eyes fall meekly, as if she were ready to accept whatever he decides. Then she looks up and nearly smiles. By borrowing the words of Queen Esther asking a favor, the schoolmistress playfully treats him as a king. He hints that he kisses her before she can finish. For all his royal power, he has to compromise on the wedding date.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/self-effacing+meek+submissive",
+     "gloss": "avoiding prominence or responding gently without resistance",
+     "parting": "A quiet, unassertive manner can be self-effacing or meek, depending on what stands out. Self-effacing emphasizes avoiding attention or playing down one’s own part, while meek points to accepting things gently without much resistance. Someone who steps aside may be both, but avoiding prominence does not necessarily mean being willing to give way.",
+     "test": "Avoiding attention or playing down one’s part? Self-effacing. Gentle and inclined to yield? Meek. Both may describe the same manner.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "self-effacing",
+       "met": false
+      },
+      {
+       "word": "meek",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Avoiding attention or playing down one’s part?",
+        "answer": "Self-effacing"
+       },
+       {
+        "question": "Gentle and inclined to yield?",
+        "answer": "Meek"
+       }
+      ],
+      "rest": "Both may describe the same manner."
+     }
+    }
+   ],
    "number": 42,
    "previous": "559ddaa9",
    "next": "da5f192e",
@@ -1654,7 +3160,39 @@
     }
    ],
    "explanation": "Drudgery is the dull, burdensome work that wears a person down. He can barely get the news out for trying to make his fortune hers. She turns it straight back into a gift to him, glad to think of the work it will spare him. Her voice has already fallen to a whisper over what makes her feel rich.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "effort-and-efficiency/k/labor+drudgery",
+     "gloss": "work or workers collectively, or work felt as tedious and burdensome",
+     "parting": "Labor and drudgery can both apply to the same task, though labor is a plain name for it while drudgery describes it as wearing. Labor is physical or mental work, especially the kind that takes effort, and it can also mean workers as a group, as in labor and management. Drudgery paints work as tedious and burdensome, often because it is repetitive. The same labor can be drudgery to one person and satisfying to another; calling it drudgery does not mean it is unpaid, useless or literally endless.",
+     "test": "Work, effort or workers as a group? *Labor*. Describing work as tedious and burdensome? *Drudgery*. Necessary or rewarding work can still involve drudgery.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "labor",
+       "met": false
+      },
+      {
+       "word": "drudgery",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Work, effort or workers as a group?",
+        "answer": "Labor"
+       },
+       {
+        "question": "Describing work as tedious and burdensome?",
+        "answer": "Drudgery"
+       }
+      ],
+      "rest": "Necessary or rewarding work can still involve drudgery."
+     }
+    }
+   ],
    "number": 43,
    "previous": "546652e4",
    "next": "c6dbd6b2",
@@ -1691,7 +3229,39 @@
     }
    ],
    "explanation": "The altar is the table used in church worship. The Autocrat tells us almost nothing about the wedding service, but he finds room in the sentence for the old gentleman’s insistence on giving the schoolmistress away. Even at the altar we know him by his place at the breakfast table. The long path where he proposed now stands for their life together. When he says the schoolmistress can find “little scholars” without leaving home, he hints that they have children of their own.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/c/altar+alter",
+     "gloss": "a noun for a place used for offerings in worship, or a verb meaning to change",
+     "parting": "Altar and alter sound exactly alike, but one names a thing and the other an action. An altar is the table or raised place where offerings are made in worship, and in a church the table for Communion; it is a noun. To alter is to change something; it is a verb, with forms such as altered and altering. The related noun is alteration.",
+     "test": "A table or raised structure used in worship? *Altar*. To change something, such as a dress or a plan? *Alter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "altar",
+       "met": true
+      },
+      {
+       "word": "alter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A table or raised structure used in worship?",
+        "answer": "Altar"
+       },
+       {
+        "question": "To change something, such as a dress or a plan?",
+        "answer": "Alter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 44,
    "previous": "da5f192e",
    "next": null,

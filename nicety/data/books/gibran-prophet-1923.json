@@ -57,7 +57,78 @@
     }
    ],
    "explanation": "To embark is to go aboard a ship. After all the reasons he has to stay, the Prophet gives just one for going. The sea calls him. Depart means to leave, and the surprise is what he will miss. Even the pain and loneliness have become as much a part of him as his skin.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "ships-and-journeys/r/embark+board",
+     "gloss": "a formal word for getting onto a ship or plane, and an everyday word for getting onto a ship, plane, train or bus",
+     "parting": "Embark and board can both mean getting onto a ship or aircraft. Embark is more formal and is especially associated with sea and air travel; board is the ordinary word and readily applies to trains and buses too. Both can describe the same act of getting on. Embark on also means to begin an undertaking.",
+     "test": "Getting onto a ship or aircraft in formal wording? Embark. The everyday word for getting onto a train, bus, ship or plane? Board. Both fit a ship or plane, though board is the usual choice for trains and buses; embark on also means to begin a project.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "embark",
+       "met": true
+      },
+      {
+       "word": "board",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Getting onto a ship or aircraft in formal wording?",
+        "answer": "Embark"
+       },
+       {
+        "question": "The everyday word for getting onto a train, bus, ship or plane?",
+        "answer": "Board"
+       }
+      ],
+      "rest": "Both fit a ship or plane, though board is the usual choice for trains and buses; embark on also means to begin a project."
+     }
+    },
+    {
+     "id": "ships-and-journeys/k/depart+leave+set-off",
+     "gloss": "a formal word for going away, the everyday word and a phrase for starting a journey",
+     "parting": "Depart, leave and set off can all describe the start of a journey. Depart is more formal than leave and occurs in narrative as well as announcements. Leave is the ordinary word for going away; it need not imply a trip. Set off specifically marks the beginning of a trip. All three can describe the same moment of setting out, with a difference in wording or emphasis.",
+     "test": "Going away in more formal wording? Depart. Going away in ordinary wording? Leave. Emphasizing the start of a trip? Set off. Leave and depart can also name that start.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "depart",
+       "met": true
+      },
+      {
+       "word": "leave",
+       "met": false
+      },
+      {
+       "word": "set off",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Going away in more formal wording?",
+        "answer": "Depart"
+       },
+       {
+        "question": "Going away in ordinary wording?",
+        "answer": "Leave"
+       },
+       {
+        "question": "Emphasizing the start of a trip?",
+        "answer": "Set off"
+       }
+      ],
+      "rest": "Leave and depart can also name that start."
+     }
+    }
+   ],
    "number": 1,
    "previous": null,
    "next": "e1f4fea3",
@@ -94,7 +165,43 @@
     }
    ],
    "explanation": "Boundless means having or seeming to have no limit. An ocean that stretches beyond sight can easily seem boundless. The surprise is that the Prophet gives the word to the drop first. Even before he reaches the sea, he claims its vastness for himself.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/boundless+infinite+limitless",
+     "gloss": "with no apparent edge, endless or immense, or unrestricted",
+     "parting": "Boundless, infinite and limitless can all describe something that has or seems to have no limits, and they often overlap. Boundless often pictures a quality or expanse with no apparent edge; it can intensify praise or criticism. Infinite can mean literally endless and has technical mathematical uses, but in everyday language infinite care means very great care. Limitless emphasizes that no limit or restriction applies. Energy can be boundless, infinite or limitless without a fixed difference in amount.",
+     "test": "An exact mathematical term? *Infinite*. Which words can describe energy that seems to have no limit? *Boundless*, *infinite* or *limitless*. Boundless often suggests an expanse with no apparent edge, and infinite can also mean immensely great.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "boundless",
+       "met": true
+      },
+      {
+       "word": "infinite",
+       "met": false
+      },
+      {
+       "word": "limitless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An exact mathematical term?",
+        "answer": "Infinite"
+       },
+       {
+        "question": "Which words can describe energy that seems to have no limit?",
+        "answer": "Boundless, infinite or limitless"
+       }
+      ],
+      "rest": "Boundless often suggests an expanse with no apparent edge, and infinite can also mean immensely great."
+     }
+    }
+   ],
    "number": 2,
    "previous": "cd2313c1",
    "next": "f358ba0e",
@@ -131,7 +238,39 @@
     }
    ],
    "explanation": "A prophet is someone believed to speak for God. Almitra gives Almustafa that title and asks him to show the people who they are. She has a reason for choosing him. While they slept, he stayed awake and heard them both laugh and weep.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/c/prophet+profit",
+     "gloss": "someone who speaks for God or predicts the future, or a gain or benefit",
+     "parting": "Prophet and profit sound alike but are spelled differently. A prophet is someone who speaks for God or predicts what is coming, as in a prophet of doom. As a noun, profit means money gained or any benefit. As a verb, it means to gain a benefit, as in to profit from a mistake.",
+     "test": "A person who speaks for God or predicts what is coming? *Prophet*. A gain or benefit, or to benefit from something? *Profit*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prophet",
+       "met": true
+      },
+      {
+       "word": "profit",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A person who speaks for God or predicts what is coming?",
+        "answer": "Prophet"
+       },
+       {
+        "question": "A gain or benefit, or to benefit from something?",
+        "answer": "Profit"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 3,
    "previous": "e1f4fea3",
    "next": "fbdc4da4",
@@ -205,7 +344,39 @@
     }
    ],
    "explanation": "Pliant describes what bends easily without breaking. By the time love kneads you, you have gone from grain in the field to dough soft enough to shape. The little word “until” gives all that handling a purpose. Love needs to be able to shape you into bread.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "texture/k/pliant+supple",
+     "gloss": "easily bent or shaped, or flexible with easy movement",
+     "parting": "Pliant and supple both describe things that bend easily, and they overlap: a branch may be both. Pliant describes material that bends or can be shaped readily without breaking. Supple can describe leather or a slender branch that bends readily, and it often suggests ease of movement. Pliant draws attention to how readily something bends or can be shaped, while supple often makes the movement seem smooth and easy.",
+     "test": "A branch that bends easily? Pliant or supple. Moving easily without stiffness? Supple. Pliant often emphasizes how easily something bends, while supple often suggests smooth, easy movement; both can describe the same material.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "pliant",
+       "met": true
+      },
+      {
+       "word": "supple",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A branch that bends easily?",
+        "answer": "Pliant or supple"
+       },
+       {
+        "question": "Moving easily without stiffness?",
+        "answer": "Supple"
+       }
+      ],
+      "rest": "Pliant often emphasizes how easily something bends, while supple often suggests smooth, easy movement; both can describe the same material."
+     }
+    }
+   ],
    "number": 5,
    "previous": "fbdc4da4",
    "next": "a458e6d9",
@@ -242,7 +413,47 @@
     }
    ],
    "explanation": "To quiver is to shake with a slight, rapid motion, as a plucked string does. Each string on a lute has room to move on its own. That little space is what lets it take part in the music.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "movement/k/shake+tremble+quiver",
+     "gloss": "back-and-forth movement, slight shaking or fine vibration",
+     "parting": "Shake is the broad word for movement back and forth. It can describe a deliberate action, such as shaking the head, or an involuntary response. Tremble describes slight shaking, commonly from cold, weakness or strong feeling. Quiver emphasizes a slight, rapid vibration or flutter. Lips, hands or a voice may tremble or quiver with little difference; quiver can make the fine, quick quality more noticeable, though it does not always mean a smaller movement. Things as well as people can tremble or quiver.",
+     "test": "Movement back and forth, deliberate or involuntary? Shake. Slight shaking? Tremble or quiver. A fine, rapid vibration or flutter? Quiver. Tremble and quiver can both describe the same lips, hands or voice.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shake",
+       "met": false
+      },
+      {
+       "word": "tremble",
+       "met": false
+      },
+      {
+       "word": "quiver",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Movement back and forth, deliberate or involuntary?",
+        "answer": "Shake"
+       },
+       {
+        "question": "Slight shaking?",
+        "answer": "Tremble or quiver"
+       },
+       {
+        "question": "A fine, rapid vibration or flutter?",
+        "answer": "Quiver"
+       }
+      ],
+      "rest": "Tremble and quiver can both describe the same lips, hands or voice."
+     }
+    }
+   ],
    "number": 6,
    "previous": "62060e39",
    "next": "2d323425",
@@ -279,7 +490,39 @@
     }
    ],
    "explanation": "Swift means moving quickly, and it comes with “far” to describe the flight of the arrows. The Prophet tells parents that their children’s souls already live in a tomorrow no parent can visit. Life does not tarry, or linger, with yesterday. What can parents do for children going where they cannot follow? The parents are the bows, and the bend of the bow gives the arrow its speed. The last line pairs the swift flight of the children with the steadiness of the parents, and the archer loves them both.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "speed/k/swift+fleet+nimble",
+     "gloss": "speed itself, or quick and agile movement",
+     "parting": "Both words can suggest quickness, but swift is about the speed and nimble is about the lightness and ease that let a body or a mind change course. Swift is the general word for fast, whether in movement or in events, and can describe how fast something moves or how soon something happens: a swift current, a swift reply, a swift decision. Nimble need not mean high speed in a straight line; it suggests quick, light, sure movement of the feet or fingers and the ability to turn without losing balance. A nimble mind adapts with that same ease.",
+     "test": "Moving fast, or happening promptly? *Swift*. Light and quick enough to turn, dodge or adapt? *Nimble*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "swift",
+       "met": true
+      },
+      {
+       "word": "nimble",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Moving fast, or happening promptly?",
+        "answer": "Swift"
+       },
+       {
+        "question": "Light and quick enough to turn, dodge or adapt?",
+        "answer": "Nimble"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 7,
    "previous": "a458e6d9",
    "next": "e4feea74",
@@ -325,7 +568,39 @@
     }
    ],
    "explanation": "The bounty of life is all that life gives so generously. The people who trust in it give away the little they have, yet their coffer, the chest where they keep their wealth, is never empty. The open-handed give freely, and their pleasure begins even before they open their hands. Finding someone to give to brings them even more joy than giving.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/cornucopia+plenitude+bounty",
+     "gloss": "a horn of plenty or a rich supply, and a generous supply or generosity in giving",
+     "parting": "Cornucopia and bounty both mean plenty of good things and can describe the same supply. Cornucopia often draws attention to variety, while bounty suggests that something has been provided generously. A cornucopia is a rich supply, often of many kinds, named after the horn of plenty that old pictures show overflowing with fruit and grain: a cornucopia of local produce. Bounty is an abundant supply, often with a suggestion of generous provision: the bounty of the harvest. It can also mean generosity in giving.",
+     "test": "A rich supply likened to an overflowing horn? Cornucopia. A plentiful supply seen as generously provided, or generosity in giving? Bounty. The same harvest can be described by either.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cornucopia",
+       "met": false
+      },
+      {
+       "word": "bounty",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A rich supply likened to an overflowing horn?",
+        "answer": "Cornucopia"
+       },
+       {
+        "question": "A plentiful supply seen as generously provided, or generosity in giving?",
+        "answer": "Bounty"
+       }
+      ],
+      "rest": "The same harvest can be described by either."
+     }
+    }
+   ],
    "number": 8,
    "previous": "2d323425",
    "next": "6a7bd23b",
@@ -362,7 +637,55 @@
     }
    ],
    "explanation": "Unabashed means showing no embarrassment or shame. The giver expects people to lay bare their worth and still hold their heads high. Once the Prophet has shown how much that demands of them, he turns the test around. Does the giver deserve to give?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/brazen+shameless+barefaced",
+     "gloss": "bold where some shame might be expected, showing no shame, unembarrassed or making no attempt to hide something improper",
+     "parting": "Brazen, shameless, unabashed and barefaced all describe feeling or showing no shame or embarrassment. Brazen stresses obvious, shameless boldness. Shameless points to showing no shame where it might be expected, though it can also be teasing or affectionate, as in a shameless flirt. Barefaced highlights how openly and shamelessly something is done: a barefaced lie makes little attempt to disguise its falsehood. The same lie can be brazen, shameless and barefaced, shifting the focus from boldness to the lack of expected shame to undisguised conduct. Unabashed means unembarrassed or unapologetic and need not condemn: you can speak warmly of unabashed delight.",
+     "test": "Obviously bold and shameless? Brazen. Is the lack of expected shame itself the point? Shameless. Simply unembarrassed or unapologetic? Unabashed. Making no attempt to hide something shameful? Barefaced. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brazen",
+       "met": false
+      },
+      {
+       "word": "shameless",
+       "met": false
+      },
+      {
+       "word": "unabashed",
+       "met": true
+      },
+      {
+       "word": "barefaced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Obviously bold and shameless?",
+        "answer": "Brazen"
+       },
+       {
+        "question": "Is the lack of expected shame itself the point?",
+        "answer": "Shameless"
+       },
+       {
+        "question": "Simply unembarrassed or unapologetic?",
+        "answer": "Unabashed"
+       },
+       {
+        "question": "Making no attempt to hide something shameful?",
+        "answer": "Barefaced"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    }
+   ],
    "number": 9,
    "previous": "e4feea74",
    "next": "b12656af",
@@ -399,7 +722,39 @@
     }
    ],
    "explanation": "An altar is a raised table or other place where people make offerings in worship. Your “board” is the table where you eat. By making one table serve both purposes, the Prophet asks you to see what the meal cost the creatures that provided it, even down to the milk.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "church-and-belief/c/altar+alter",
+     "gloss": "a noun for a place used for offerings in worship, or a verb meaning to change",
+     "parting": "Altar and alter sound exactly alike, but one names a thing and the other an action. An altar is the table or raised place where offerings are made in worship, and in a church the table for Communion; it is a noun. To alter is to change something; it is a verb, with forms such as altered and altering. The related noun is alteration.",
+     "test": "A table or raised structure used in worship? *Altar*. To change something, such as a dress or a plan? *Alter*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "altar",
+       "met": true
+      },
+      {
+       "word": "alter",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A table or raised structure used in worship?",
+        "answer": "Altar"
+       },
+       {
+        "question": "To change something, such as a dress or a plan?",
+        "answer": "Alter"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 10,
    "previous": "6a7bd23b",
    "next": "679ac9b0",
@@ -436,7 +791,47 @@
     }
    ],
    "explanation": "Idle means not working or not busy, and the Prophet treats it as a kind of exile: the idle person becomes a stranger to the seasons and steps out of a procession that marches on without him. The sentence gives work a place in the order of things, and the flute through whose heart the hours turn to music then makes work the way a person joins what is already sounding.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "diligence-and-laziness/k/lazy+idle+indolent",
+     "gloss": "unwilling to make an effort, not working or not busy, or fond of ease",
+     "parting": "Lazy, idle and indolent can all describe someone doing little. Lazy and indolent can both describe being unwilling to make an effort; indolent is the more formal or literary word. Neither is restricted to a permanent trait, and both can describe relaxed inactivity without strong criticism. Idle means not working or not busy, though it can also mean unwilling to work. An idle worker may have no work available; calling the worker lazy or indolent instead suggests reluctance to make an effort.",
+     "test": "Unwilling to work or make an effort? Lazy, idle or indolent. Simply not working or not busy? Idle. Reluctant to make an effort, in a more formal or literary word? Indolent. Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "lazy",
+       "met": false
+      },
+      {
+       "word": "idle",
+       "met": true
+      },
+      {
+       "word": "indolent",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unwilling to work or make an effort?",
+        "answer": "Lazy, idle or indolent"
+       },
+       {
+        "question": "Simply not working or not busy?",
+        "answer": "Idle"
+       },
+       {
+        "question": "Reluctant to make an effort, in a more formal or literary word?",
+        "answer": "Indolent"
+       }
+      ],
+      "rest": "Idle can describe inactivity without blame, or it can criticize someone for avoiding work; lazy and indolent suggest a reluctance to exert effort."
+     }
+    }
+   ],
    "number": 11,
    "previous": "b12656af",
    "next": "24d0c02e",
@@ -510,7 +905,55 @@
     }
    ],
    "explanation": "Distaste is the dislike you feel for the work itself. If that is all you feel, the Prophet says it would be better to accept alms, gifts to the poor. Then he goes a step further. Even a baker who feels only indifference, who simply does not care, makes bitter bread. We can almost taste the lack of love in it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "bitterness/k/aversion+antipathy+distaste",
+     "gloss": "dislike that makes you want to avoid something, deep-seated dislike, personal or disapproving dislike, and strong disgust",
+     "parting": "Aversion, antipathy, distaste and repugnance all name dislike, and someone may have an aversion or a distaste for crowds with little to choose between them. Each has its own coloring: a wish to avoid, deep hostility, disapproval or disgust. Aversion suggests turning away or wanting to avoid something. Antipathy often describes a deep-seated or instinctive hostility, particularly between people. Distaste can sound milder and may suggest disapproval, but it also applies to personal preferences without a moral judgment. Repugnance emphasizes strong repulsion or disgust.",
+     "test": "Dislike that makes someone want to avoid something? *Aversion*. A deep-seated dislike? *Aversion* or *antipathy*. A mild dislike, as for a food that does not appeal to you? *Distaste*. Strong repulsion or disgust? *Repugnance*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "aversion",
+       "met": false
+      },
+      {
+       "word": "antipathy",
+       "met": false
+      },
+      {
+       "word": "distaste",
+       "met": true
+      },
+      {
+       "word": "repugnance",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Dislike that makes someone want to avoid something?",
+        "answer": "Aversion"
+       },
+       {
+        "question": "A deep-seated dislike?",
+        "answer": "Aversion or antipathy"
+       },
+       {
+        "question": "A mild dislike, as for a food that does not appeal to you?",
+        "answer": "Distaste"
+       },
+       {
+        "question": "Strong repulsion or disgust?",
+        "answer": "Repugnance"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 13,
    "previous": "24d0c02e",
    "next": "c748ddef",
@@ -547,7 +990,47 @@
     }
    ],
    "explanation": "To unmask something is to show what it really is beneath a disguise. When sorrow takes off its mask, the face we see is joy. The lute gives us a way to understand that surprise. The cuts that hollowed out the wood made room for the sound that soothes us.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/k/leak+expose+unmask",
+     "gloss": "private information getting out, wrongdoing brought to light and a false appearance uncovered",
+     "parting": "Leak, expose and unmask can all describe something secret becoming known. Leak emphasizes private information escaping or being passed to people outside its intended circle, and when something leaks out, you do not have to say who released it. Expose, in this sense, brings hidden wrongdoing or the person responsible into the open. Unmask emphasizes revealing a true identity or nature behind a false appearance. Expose and unmask can both apply to uncovering a fraud; a leak may supply the information that does it.",
+     "test": "Private information getting beyond its intended circle? Leak. Hidden wrongdoing brought to light? Expose. Revealing that someone posing as an expert is a fraud? Expose or unmask.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "leak",
+       "met": false
+      },
+      {
+       "word": "expose",
+       "met": false
+      },
+      {
+       "word": "unmask",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Private information getting beyond its intended circle?",
+        "answer": "Leak"
+       },
+       {
+        "question": "Hidden wrongdoing brought to light?",
+        "answer": "Expose"
+       },
+       {
+        "question": "Revealing that someone posing as an expert is a fraud?",
+        "answer": "Expose or unmask"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 14,
    "previous": "2d2e513f",
    "next": "4d80c437",
@@ -593,7 +1076,86 @@
     }
    ],
    "explanation": "Someone stealthy takes care to escape notice. The craving for comfort comes in quite openly as a guest. What slips past the people of the house is the change in who is in charge. By the bedside the new master dares to jeer at them, mocking the very body it has soothed to sleep.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "secrecy-and-openness/k/surreptitious+furtive+stealthy",
+     "gloss": "secretly done, secretive in manner and sometimes uneasy, or quiet and cautious to avoid notice",
+     "parting": "Surreptitious, furtive and stealthy can all describe trying to avoid notice. Surreptitious emphasizes acting in secret, often because the act would be disapproved of. Furtive emphasizes a secretive manner and can suggest guilty nervousness, though actual guilt is not required. Stealthy often emphasizes moving quietly and cautiously, though it can also describe other unnoticed acts. A glance or an approach can fit more than one of these words. None guarantees going unnoticed, and considerate acts can be secretive too.",
+     "test": "Mainly done in secret? Surreptitious. Does the secretive manner suggest someone is nervous about being caught? Furtive. Moving or acting quietly and cautiously to avoid notice? Stealthy. These emphases overlap; none proves guilt or guarantees going unnoticed.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "surreptitious",
+       "met": false
+      },
+      {
+       "word": "furtive",
+       "met": false
+      },
+      {
+       "word": "stealthy",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mainly done in secret?",
+        "answer": "Surreptitious"
+       },
+       {
+        "question": "Does the secretive manner suggest someone is nervous about being caught?",
+        "answer": "Furtive"
+       },
+       {
+        "question": "Moving or acting quietly and cautiously to avoid notice?",
+        "answer": "Stealthy"
+       }
+      ],
+      "rest": "These emphases overlap; none proves guilt or guarantees going unnoticed."
+     }
+    },
+    {
+     "id": "blame/k/jeer+scoff+sneer",
+     "gloss": "mock aloud, dismiss or mock scornfully, or show contempt through a look, a tone of voice or a remark",
+     "parting": "Jeer, scoff and sneer are all ways of showing scorn or making fun of someone or something. Jeer emphasizes open mockery through taunting remarks, laughter or shouts; a crowd can jeer, but so can one person. Scoff emphasizes scornful dismissal or mockery: someone can scoff at a claim, an ambition or a person’s taste, and scoff is often followed by at. Sneer emphasizes contempt shown in a curled lip, a tone or a remark. One speaker can both jeer and sneer in the same remark: jeer brings out the open mockery, while sneer brings out the contempt. The number of speakers does not decide the choice.",
+     "test": "Mocking remarks, laughter or shouts? Jeer. Scornfully dismissing or mocking someone or something? Scoff. Contempt conveyed by a look, tone or remark? Sneer. The same mocking reply can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "jeer",
+       "met": true
+      },
+      {
+       "word": "scoff",
+       "met": false
+      },
+      {
+       "word": "sneer",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Mocking remarks, laughter or shouts?",
+        "answer": "Jeer"
+       },
+       {
+        "question": "Scornfully dismissing or mocking someone or something?",
+        "answer": "Scoff"
+       },
+       {
+        "question": "Contempt conveyed by a look, tone or remark?",
+        "answer": "Sneer"
+       }
+      ],
+      "rest": "The same mocking reply can fit all three."
+     }
+    }
+   ],
    "number": 15,
    "previous": "c748ddef",
    "next": "a8121f2f",
@@ -630,7 +1192,39 @@
     }
    ],
    "explanation": "A fetter is a chain that holds a prisoner, often by the ankle. The Prophet imagines a time when modesty has no prying eyes left to protect us from. The shield has become a chain. Then he lets us feel how good it would be to have our feet free.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "freedom-and-constraint/r/fetter+chain",
+     "gloss": "a shackle or a literary word for a restraint, and a line of metal links or an everyday word for a restraint",
+     "parting": "Fetter and chain both name physical restraints and can stand for things that limit freedom. Fetter is the more literary word. Fetters are shackles, especially those secured around the ankles, and figurative fetters may be imposed by others or created by one’s own actions. A chain is a line of linked metal rings that can hold a person, an animal or a ship. Its figurative uses are familiar in everyday speech, as in chained to a desk.",
+     "test": "A more literary word for restraints on freedom? *Fetter*. The plain word for linked metal or a binding restraint? *Chain*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "fetter",
+       "met": true
+      },
+      {
+       "word": "chain",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A more literary word for restraints on freedom?",
+        "answer": "Fetter"
+       },
+       {
+        "question": "The plain word for linked metal or a binding restraint?",
+        "answer": "Chain"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 16,
    "previous": "4d80c437",
    "next": "cc29613a",
@@ -667,7 +1261,47 @@
     }
    ],
    "explanation": "Bountiful means giving generously. The Prophet tells the workers to turn away people who bring only words to market, then gives them an invitation to offer those very people. The promise is in “even as to us.” The land and sea will be just as generous to the newcomers.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "generosity-and-meanness/k/bountiful+munificent+philanthropic",
+     "gloss": "abundance, great generosity and charitable purpose",
+     "parting": "Bountiful, munificent and philanthropic can all describe generosity, stressing abundance, scale or the aim of helping people. Bountiful suggests plenty, whether in how freely someone gives or in how much of something there is: a bountiful host, a bountiful harvest. Munificent is a formal word for exceptional generosity, especially in a large gift or bequest. Philanthropic concerns helping people and promoting their welfare. It often describes organized charitable work, but the help may be local or personal and need not pass through a charity or foundation.",
+     "test": "Abundance, in giving or in what is available? *Bountiful*. Exceptional generosity? *Munificent*. Aimed at helping others? *Philanthropic*. The same gift can have more than one of these qualities.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "bountiful",
+       "met": true
+      },
+      {
+       "word": "munificent",
+       "met": false
+      },
+      {
+       "word": "philanthropic",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Abundance, in giving or in what is available?",
+        "answer": "Bountiful"
+       },
+       {
+        "question": "Exceptional generosity?",
+        "answer": "Munificent"
+       },
+       {
+        "question": "Aimed at helping others?",
+        "answer": "Philanthropic"
+       }
+      ],
+      "rest": "The same gift can have more than one of these qualities."
+     }
+    }
+   ],
    "number": 17,
    "previous": "a8121f2f",
    "next": "a1bc1120",
@@ -704,7 +1338,47 @@
     }
    ],
    "explanation": "An intruder comes in where someone else feels he has no right to be. Calling a wrongdoer an intruder lets the speakers imagine a world of their own with all the wickedness safely outside it. A yellow leaf makes that hard to believe. It grew on the very tree that would have to disown it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "friendship-and-enmity/k/interloper+intruder+gatecrasher",
+     "gloss": "an unwelcome outsider, someone whose entry or involvement is unauthorized or unwelcome, and someone attending without a required invitation or ticket",
+     "parting": "Interloper, intruder and gatecrasher can all describe the same uninvited dinner guest. Interloper stresses being seen as an outsider, intruder stresses unwanted entry or involvement and gatecrasher stresses attending uninvited. An interloper is regarded as an unwelcome outsider in a group, place or affair, though the label does not prove that the person has no right to be there. An intruder enters a place or gets involved without permission or without being welcome. A gatecrasher attends a party or event without an invitation or required ticket. None of the three settles whether the person is dangerous.",
+     "test": "Emphasizing that the people in a group see you as an outsider? Interloper. Emphasizing the unauthorized or unwelcome entry or involvement itself? Intruder. Attending a party or event without an invitation or required ticket? Gatecrasher. The same uninvited dinner guest can be all three. Interloper stresses not belonging and intruder stresses unwanted entry or involvement. None of these words tells you how dangerous the guest is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "interloper",
+       "met": false
+      },
+      {
+       "word": "intruder",
+       "met": true
+      },
+      {
+       "word": "gatecrasher",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Emphasizing that the people in a group see you as an outsider?",
+        "answer": "Interloper"
+       },
+       {
+        "question": "Emphasizing the unauthorized or unwelcome entry or involvement itself?",
+        "answer": "Intruder"
+       },
+       {
+        "question": "Attending a party or event without an invitation or required ticket?",
+        "answer": "Gatecrasher"
+       }
+      ],
+      "rest": "The same uninvited dinner guest can be all three. Interloper stresses not belonging and intruder stresses unwanted entry or involvement. None of these words tells you how dangerous the guest is."
+     }
+    }
+   ],
    "number": 18,
    "previous": "cc29613a",
    "next": "4a24d74e",
@@ -750,7 +1424,90 @@
     }
    ],
    "explanation": "Remorse is deep regret or guilt over a wrong one has done, and the Prophet gives it the standing of a judge: the law’s own justice working inside the person. That is why no court can add it to the innocent or take it from the guilty. Unbidden, meaning not invited and coming of its own accord, finishes the thought, since remorse arrives in the night without being called, so that people wake and look at themselves.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "shame-and-guilt/k/remorse+regret+compunction",
+     "gloss": "pain over wrongdoing, broader sorrow and a qualm of conscience",
+     "parting": "Remorse, regret and compunction all name sorrow or unease over actions or events, though regret is far broader and does not require any wrong. Remorse is painful sorrow over a wrong you believe you have done; it commonly suggests deep moral distress, though duration alone does not distinguish it from regret or compunction. Regret is sorrow or a wish that things had gone differently, and it can apply to a loss or missed opportunity with no fault at all. Compunction is a pang or qualm of conscience about something wrong, felt before or after an act, and often appears in the phrase “without compunction.”",
+     "test": "Looking back on a wrong with a guilty wish to undo it? *Remorse*, *regret* or *compunction*. Sorrow over a loss or missed opportunity with no fault involved? *Regret*. A qualm of conscience that can arise even before acting? *Compunction*. Remorse brings out the depth of the regret.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "remorse",
+       "met": true
+      },
+      {
+       "word": "regret",
+       "met": false
+      },
+      {
+       "word": "compunction",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Looking back on a wrong with a guilty wish to undo it?",
+        "answer": "Remorse, regret or compunction"
+       },
+       {
+        "question": "Sorrow over a loss or missed opportunity with no fault involved?",
+        "answer": "Regret"
+       },
+       {
+        "question": "A qualm of conscience that can arise even before acting?",
+        "answer": "Compunction"
+       }
+      ],
+      "rest": "Remorse brings out the depth of the regret."
+     }
+    },
+    {
+     "id": "politeness-and-rudeness/k/unbidden+uninvited+unsolicited",
+     "gloss": "coming of its own accord or unasked, coming without an invitation, or being offered without a request",
+     "parting": "Unbidden, uninvited and unsolicited describe what comes without being asked for, and the choice depends on what comes and how literary the sentence is. Unbidden often sounds more literary than uninvited. It is particularly natural for what rises involuntarily, such as unbidden tears or an unbidden thought, and it can also describe a guest who comes without an invitation. Uninvited is the plain word for a guest, visitor or comment nobody asked for, and it often implies an intrusion. Unsolicited describes things offered or sent when nobody asked for them: unsolicited advice, an unsolicited manuscript.",
+     "test": "A word especially suited to tears that well up of their own accord? *Unbidden*. A guest who came without an invitation? *Uninvited* or *unbidden*. Corrections to someone’s writing that nobody asked for? *Uninvited* or *unsolicited*. Goods sent without a request? *Unsolicited*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "unbidden",
+       "met": true
+      },
+      {
+       "word": "uninvited",
+       "met": false
+      },
+      {
+       "word": "unsolicited",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A word especially suited to tears that well up of their own accord?",
+        "answer": "Unbidden"
+       },
+       {
+        "question": "A guest who came without an invitation?",
+        "answer": "Uninvited or unbidden"
+       },
+       {
+        "question": "Corrections to someone’s writing that nobody asked for?",
+        "answer": "Uninvited or unsolicited"
+       },
+       {
+        "question": "Goods sent without a request?",
+        "answer": "Unsolicited"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "a1bc1120",
    "next": "5e7c8ab4",
@@ -833,7 +1590,86 @@
     }
    ],
    "explanation": "The old serpent calls the others shameless, accusing them of feeling no shame at being naked. What he thinks they should be ashamed of is the very thing he cannot do himself, shedding a skin. The ox loves his yoke so much that the elk and deer look vagrant to him, wandering about with no settled home even in their own forest.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "deference-and-defiance/k/brazen+shameless+barefaced",
+     "gloss": "bold where some shame might be expected, showing no shame, unembarrassed or making no attempt to hide something improper",
+     "parting": "Brazen, shameless, unabashed and barefaced all describe feeling or showing no shame or embarrassment. Brazen stresses obvious, shameless boldness. Shameless points to showing no shame where it might be expected, though it can also be teasing or affectionate, as in a shameless flirt. Barefaced highlights how openly and shamelessly something is done: a barefaced lie makes little attempt to disguise its falsehood. The same lie can be brazen, shameless and barefaced, shifting the focus from boldness to the lack of expected shame to undisguised conduct. Unabashed means unembarrassed or unapologetic and need not condemn: you can speak warmly of unabashed delight.",
+     "test": "Obviously bold and shameless? Brazen. Is the lack of expected shame itself the point? Shameless. Simply unembarrassed or unapologetic? Unabashed. Making no attempt to hide something shameful? Barefaced. Several may fit the same act.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "brazen",
+       "met": false
+      },
+      {
+       "word": "shameless",
+       "met": true
+      },
+      {
+       "word": "unabashed",
+       "met": false
+      },
+      {
+       "word": "barefaced",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Obviously bold and shameless?",
+        "answer": "Brazen"
+       },
+       {
+        "question": "Is the lack of expected shame itself the point?",
+        "answer": "Shameless"
+       },
+       {
+        "question": "Simply unembarrassed or unapologetic?",
+        "answer": "Unabashed"
+       },
+       {
+        "question": "Making no attempt to hide something shameful?",
+        "answer": "Barefaced"
+       }
+      ],
+      "rest": "Several may fit the same act."
+     }
+    },
+    {
+     "id": "wealth-and-poverty/k/vagrant+homeless",
+     "gloss": "without a settled home: one word suggests wandering and often sounds disapproving, and the other states the fact plainly",
+     "parting": "Vagrant and homeless can describe the same person without a settled home, though vagrant suggests wandering and often sounds disapproving. Vagrant names someone who wanders with no settled home or work, and it can recall the disapproval of old laws under which being a vagrant was itself an offense. Homeless is the usual word today: it states the plain fact of having no settled home, whether or not the person moves about, and carries no judgment about them.",
+     "test": "Wandering without a settled home or work, often said with disapproval? *Vagrant*. Without a home, stated plainly? *Homeless*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "vagrant",
+       "met": true
+      },
+      {
+       "word": "homeless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Wandering without a settled home or work, often said with disapproval?",
+        "answer": "Vagrant"
+       },
+       {
+        "question": "Without a home, stated plainly?",
+        "answer": "Homeless"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 21,
    "previous": "5e7c8ab4",
    "next": "264a317e",
@@ -907,7 +1743,43 @@
     }
    ],
    "explanation": "To prostrate yourself is to lie down, often face down, in worship or submission. The Prophet says that people do it before their own freedom, which makes the freedom an idol and the worshiper a slave, and the next line makes the comparison plain: slaves who humble themselves before a tyrant and praise him though he kills them. The passage ends with the freest among them wearing freedom like a yoke and a handcuff, so that the thing they praise is the thing that holds them.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "body/k/prostrate+prone",
+     "gloss": "lying stretched out or completely overcome, or lying face down",
+     "parting": "Prostrate and prone can both describe someone lying flat, but prostrate points to a body stretched out, while prone tells you which way it is facing. Prostrate means lying stretched out, often face down in worship, submission or exhaustion, but it can also mean simply lying flat. Prone means lying face down. Both words can describe the same person lying stretched out face down. Neither word by itself tells you why the person is lying that way. Prostrate with grief means completely overwhelmed and need not involve lying down. Prone to, meaning likely to, is a separate sense; lying face up is supine.",
+     "test": "Lying stretched out, often face down, or completely overcome by grief, illness or exhaustion? *Prostrate*. Lying stretched out face down? *Prone* or *prostrate*. Which word specifies that the person is face down? *Prone*. A person may lie prostrate in worship or submission, though the word alone does not tell you why they are lying down.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "prostrate",
+       "met": true
+      },
+      {
+       "word": "prone",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lying stretched out, often face down, or completely overcome by grief, illness or exhaustion?",
+        "answer": "Prostrate"
+       },
+       {
+        "question": "Lying stretched out face down?",
+        "answer": "Prone or prostrate"
+       },
+       {
+        "question": "Which word specifies that the person is face down?",
+        "answer": "Prone"
+       }
+      ],
+      "rest": "A person may lie prostrate in worship or submission, though the word alone does not tell you why they are lying down."
+     }
+    }
+   ],
    "number": 23,
    "previous": "264a317e",
    "next": "6025f962",
@@ -944,7 +1816,39 @@
     }
    ],
    "explanation": "To dispel a fear is to make it go away. The Prophet asks us to find its seat, the place where it lives. The hand belongs to whoever frightens you. The heart belongs to you, and that is where he thinks the work of driving out fear must begin.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "doubt-and-belief/k/dispel+disabuse",
+     "gloss": "clearing away a doubt or belief, and freeing someone from an error",
+     "parting": "Dispel and disabuse can both describe removing a mistaken belief, but you use them differently in a sentence. You dispel the thing cleared away: dispel an illusion, fear or doubt. You disabuse the person being corrected, using “of” to introduce the mistaken belief: disabuse someone of an illusion. The same correction may do both. Dispel also applies to feelings and to things such as mist; disabuse concerns a mistaken understanding.",
+     "test": "Naming the doubt, fear or belief being cleared away? Dispel. Naming the person freed from a mistaken belief? Disabuse. Use “of” to introduce the mistaken belief when you state it.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dispel",
+       "met": true
+      },
+      {
+       "word": "disabuse",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Naming the doubt, fear or belief being cleared away?",
+        "answer": "Dispel"
+       },
+       {
+        "question": "Naming the person freed from a mistaken belief?",
+        "answer": "Disabuse"
+       }
+      ],
+      "rest": "Use “of” to introduce the mistaken belief when you state it."
+     }
+    }
+   ],
    "number": 24,
    "previous": "7f04ffbc",
    "next": "b6489d8a",
@@ -981,7 +1885,47 @@
     }
    ],
    "explanation": "Mighty means very powerful. We can measure the wind’s strength by the whole forest it shakes. A moment ago we were sitting in the shelter of the trees. By the last line we are a single leaf in that wind.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/strong+powerful+mighty",
+     "gloss": "having strength, having great force or influence, and having great strength, said emphatically",
+     "parting": "Strong, powerful and mighty can all describe strength, and the choice depends on which aspect of it the speaker wants to emphasize. Strong is the general word for having strength, whether to exert force or withstand strain: strong arms, a strong rope, a strong case. Powerful emphasizes great power, force or effect: a powerful engine, powerful friends. Mighty expresses great strength or power emphatically, often with a grander sound: a mighty river, a mighty army. A blow or a current can be strong, powerful or mighty; the choice changes the emphasis, not necessarily what happened.",
+     "test": "Does a rope have the strength to withstand strain? *Strong*. Is the emphasis on the influence someone has over events? *Powerful*. Emphasizing great strength or power, often with a grand sound? *Mighty*. The same current or blow can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "strong",
+       "met": false
+      },
+      {
+       "word": "powerful",
+       "met": false
+      },
+      {
+       "word": "mighty",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Does a rope have the strength to withstand strain?",
+        "answer": "Strong"
+       },
+       {
+        "question": "Is the emphasis on the influence someone has over events?",
+        "answer": "Powerful"
+       },
+       {
+        "question": "Emphasizing great strength or power, often with a grand sound?",
+        "answer": "Mighty"
+       }
+      ],
+      "rest": "The same current or blow can be all three."
+     }
+    }
+   ],
    "number": 25,
    "previous": "6025f962",
    "next": "06d064a9",
@@ -1018,7 +1962,47 @@
     }
    ],
    "explanation": "To be serene is to be calm and untroubled. The surprise is that you can watch with serenity while you are still grieving. You have seen winter come and go over your fields often enough to know that it is a season. The Prophet asks you to look at sorrow with the same patience.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "calm/k/calm+serene+placid",
+     "gloss": "free from agitation, peaceful and untroubled, and undisturbed or not easily stirred",
+     "parting": "Calm, serene and placid can all describe a peaceful person or scene. Calm is the broad word for being free from agitation. Serene often suggests a particularly peaceful, untroubled quality. Placid emphasizes being undisturbed or not easily stirred. A calm expression can also be serene or placid: these words do not say whether that appearance comes naturally or takes effort, and they do not guarantee what the person feels underneath.",
+     "test": "Freedom from agitation, broadly described? *Calm*. Emphasizing a peaceful, untroubled quality? *Serene*. Emphasizing being undisturbed or not easily stirred? *Placid*. Several may fit the same expression or scene.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "calm",
+       "met": false
+      },
+      {
+       "word": "serene",
+       "met": true
+      },
+      {
+       "word": "placid",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Freedom from agitation, broadly described?",
+        "answer": "Calm"
+       },
+       {
+        "question": "Emphasizing a peaceful, untroubled quality?",
+        "answer": "Serene"
+       },
+       {
+        "question": "Emphasizing being undisturbed or not easily stirred?",
+        "answer": "Placid"
+       }
+      ],
+      "rest": "Several may fit the same expression or scene."
+     }
+    }
+   ],
    "number": 26,
    "previous": "b6489d8a",
    "next": "5c8f8994",
@@ -1055,7 +2039,43 @@
     }
    ],
    "explanation": "Boundless means without limit. A sounding line is a weighted cord for measuring the depth of water. What use could it be in a boundless sea? The Prophet allows you a discovery just the same. You can find “a truth” about yourself without claiming to have found the whole truth.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/boundless+infinite+limitless",
+     "gloss": "with no apparent edge, endless or immense, or unrestricted",
+     "parting": "Boundless, infinite and limitless can all describe something that has or seems to have no limits, and they often overlap. Boundless often pictures a quality or expanse with no apparent edge; it can intensify praise or criticism. Infinite can mean literally endless and has technical mathematical uses, but in everyday language infinite care means very great care. Limitless emphasizes that no limit or restriction applies. Energy can be boundless, infinite or limitless without a fixed difference in amount.",
+     "test": "An exact mathematical term? *Infinite*. Which words can describe energy that seems to have no limit? *Boundless*, *infinite* or *limitless*. Boundless often suggests an expanse with no apparent edge, and infinite can also mean immensely great.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "boundless",
+       "met": true
+      },
+      {
+       "word": "infinite",
+       "met": false
+      },
+      {
+       "word": "limitless",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An exact mathematical term?",
+        "answer": "Infinite"
+       },
+       {
+        "question": "Which words can describe energy that seems to have no limit?",
+        "answer": "Boundless, infinite or limitless"
+       }
+      ],
+      "rest": "Boundless often suggests an expanse with no apparent edge, and infinite can also mean immensely great."
+     }
+    }
+   ],
    "number": 27,
    "previous": "06d064a9",
    "next": "58e9939d",
@@ -1092,7 +2112,59 @@
     }
    ],
    "explanation": "The ebb is the tide going out, the flood the tide coming in. A friend may know you well when your spirits are low. How much does he see of you when they rise again? The change from hours to kill to hours to live makes the same demand on your time. Give him some of your best hours.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "growth-and-decline/k/wane+dwindle+ebb",
+     "gloss": "fading strength, a gradual decrease, a tide or feeling receding, and a force easing",
+     "parting": "Wane, dwindle, ebb and abate overlap in describing something growing smaller or weaker. Wane commonly suggests fading power, intensity or extent. Dwindle emphasizes a gradual decrease in amount, size or strength. Ebb borrows the image of an outgoing tide for something draining away. Abate commonly describes a force or feeling becoming less intense, especially something unwelcome. Enthusiasm can wane, dwindle, ebb or abate.",
+     "test": "Less of the moon’s bright face visible night after night? Wane. The number of evenings left falling one by one? Dwindle. Draining away, like a tide? Ebb. A storm easing in force? Abate. Enthusiasm gradually growing weaker? Wane, dwindle, ebb or abate. Several may fit the same change.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "wane",
+       "met": false
+      },
+      {
+       "word": "dwindle",
+       "met": false
+      },
+      {
+       "word": "ebb",
+       "met": true
+      },
+      {
+       "word": "abate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Less of the moon’s bright face visible night after night?",
+        "answer": "Wane"
+       },
+       {
+        "question": "The number of evenings left falling one by one?",
+        "answer": "Dwindle"
+       },
+       {
+        "question": "Draining away, like a tide?",
+        "answer": "Ebb"
+       },
+       {
+        "question": "A storm easing in force?",
+        "answer": "Abate"
+       },
+       {
+        "question": "Enthusiasm gradually growing weaker?",
+        "answer": "Wane, dwindle, ebb or abate"
+       }
+      ],
+      "rest": "Several may fit the same change."
+     }
+    }
+   ],
    "number": 28,
    "previous": "5c8f8994",
    "next": "9f9d4860",
@@ -1138,7 +2210,90 @@
     }
    ],
    "explanation": "A diversion can be an amusement, as “pastime” suggests. It can also draw your attention away from something. When you talk to escape your own thoughts, the very words that amuse you can cage a thought before it has had room to fly. Other speakers let a truth slip out without forethought, without thinking beforehand about what they are going to say.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "faulty-argument/k/red-herring+distraction+diversion",
+     "gloss": "a misleading trail, something that draws attention away, and a shift of attention or activity elsewhere",
+     "parting": "Red herring, distraction and diversion can all describe something that pulls attention away from what someone was considering. A distraction draws attention away from what someone is focused on. A diversion turns attention or activity elsewhere and can also mean an amusement or a changed route. Either can be deliberate: a speaker may create a distraction or diversion by changing the subject. A red herring is more specific: a clue or point that leads an inquiry or argument away from the real issue. The same irrelevant claim can be all three; intention alone does not distinguish them, and a red herring need not be false in itself.",
+     "test": "A misleading trail away from the real issue? *Red herring*. Something that pulls attention away from what someone is focused on? *Distraction* or *diversion*. A shift of effort from one activity to another? *Diversion*. The same remark can be all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "red herring",
+       "met": false
+      },
+      {
+       "word": "distraction",
+       "met": false
+      },
+      {
+       "word": "diversion",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A misleading trail away from the real issue?",
+        "answer": "Red herring"
+       },
+       {
+        "question": "Something that pulls attention away from what someone is focused on?",
+        "answer": "Distraction or diversion"
+       },
+       {
+        "question": "A shift of effort from one activity to another?",
+        "answer": "Diversion"
+       }
+      ],
+      "rest": "The same remark can be all three."
+     }
+    },
+    {
+     "id": "wisdom-and-folly/k/forethought+foresight+planning",
+     "gloss": "thinking carefully before acting, anticipating what may happen or deciding what to do",
+     "parting": "Forethought, foresight and planning are related ways of thinking ahead, not separate kinds of preparation. Forethought is careful thought before acting, especially about needs or consequences. Foresight emphasizes anticipating what may happen or be needed. Planning is deciding what to do or how to do it. Bringing water on a journey can show both forethought and foresight, and planning the journey can involve both.",
+     "test": "Careful thought beforehand? *Forethought*. Thinking ahead to what you will need on a trip? *Forethought* or *foresight*. Emphasizing the ability to foresee what will happen? *Foresight*. Deciding what to do or how to do it? *Planning*. Preparing for a journey can involve all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "forethought",
+       "met": true
+      },
+      {
+       "word": "foresight",
+       "met": false
+      },
+      {
+       "word": "planning",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Careful thought beforehand?",
+        "answer": "Forethought"
+       },
+       {
+        "question": "Thinking ahead to what you will need on a trip?",
+        "answer": "Forethought or foresight"
+       },
+       {
+        "question": "Emphasizing the ability to foresee what will happen?",
+        "answer": "Foresight"
+       },
+       {
+        "question": "Deciding what to do or how to do it?",
+        "answer": "Planning"
+       }
+      ],
+      "rest": "Preparing for a journey can involve all three."
+     }
+    }
+   ],
    "number": 29,
    "previous": "58e9939d",
    "next": "a9e16c67",
@@ -1176,7 +2331,47 @@
     }
    ],
    "explanation": "The timeless part of you lives outside ordinary time. You might picture yourself on a bank watching time flow past. But the part of you that sings and thinks is still there at the very first moment, when the stars scattered. For that part of you, even the beginning of the world is still present.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "duration/k/immutable+perpetual+timeless",
+     "gloss": "unchanging, continuing without end or seeming to do so, or unaffected by time or seeming outside it",
+     "parting": "Immutable, perpetual and timeless all deal with time and change, but each makes a different point. Immutable means unchanging or unable to be changed. Perpetual means continuing indefinitely, or recurring so often that it seems never to stop. Timeless means unaffected by age or fashion, or seeming outside ordinary time. Something can keep going while still changing, and an old design can seem fresh. These are different emphases, though more than one word may fit the same thing.",
+     "test": "Unchanging or unable to be changed? Immutable. Continuing indefinitely or seeming never to stop? Perpetual. Unaffected by time, or seeming outside it? Timeless.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "immutable",
+       "met": false
+      },
+      {
+       "word": "perpetual",
+       "met": false
+      },
+      {
+       "word": "timeless",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Unchanging or unable to be changed?",
+        "answer": "Immutable"
+       },
+       {
+        "question": "Continuing indefinitely or seeming never to stop?",
+        "answer": "Perpetual"
+       },
+       {
+        "question": "Unaffected by time, or seeming outside it?",
+        "answer": "Timeless"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 30,
    "previous": "9f9d4860",
    "next": "a28f8168",
@@ -1250,7 +2445,47 @@
     }
    ],
    "explanation": "Perilous means full of danger. Without a rudder to steer by, the ship could easily come to grief among those islands. The force of “yet” depends on how real the danger is. Even there the ship may stay afloat, just as being divided against yourself need never make you evil.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "risk/k/dangerous+risky+perilous",
+     "gloss": "able or likely to cause harm, involving a chance of harm or failure, and posing a serious threat",
+     "parting": "Dangerous, risky and perilous overlap in describing the possibility of harm, with differences in how much weight they give to the chance of harm or its seriousness. Dangerous is the broad everyday word for something able or likely to cause harm. Risky stresses the chance of an unwanted outcome, including loss or failure, and it can describe circumstances as well as a choice someone makes. Perilous is more formal and often emphasizes how serious the threat is. The same crossing may be dangerous, risky and perilous; they do not form a fixed scale of severity.",
+     "test": "Possible or likely harm, in everyday wording? Dangerous. Mainly the chance of harm, loss or failure? Risky. Serious hazard, in more formal wording? Perilous. More than one can describe the same situation.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dangerous",
+       "met": false
+      },
+      {
+       "word": "risky",
+       "met": false
+      },
+      {
+       "word": "perilous",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Possible or likely harm, in everyday wording?",
+        "answer": "Dangerous"
+       },
+       {
+        "question": "Mainly the chance of harm, loss or failure?",
+        "answer": "Risky"
+       },
+       {
+        "question": "Serious hazard, in more formal wording?",
+        "answer": "Perilous"
+       }
+      ],
+      "rest": "More than one can describe the same situation."
+     }
+    }
+   ],
    "number": 32,
    "previous": "a28f8168",
    "next": "70abd75c",
@@ -1287,7 +2522,39 @@
     }
    ],
    "explanation": "A torrent is a stream of water rushing along with great force. You can hear how fast this one travels. It sweeps secrets and songs along in a single breath. The other stream takes its time over every bend, yet it too reaches the shore.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "water-and-land/k/eddy+torrent",
+     "gloss": "circling flow and forceful flow",
+     "parting": "Both words describe moving water. An eddy is a circular or returning current that differs from the main flow. A torrent is a strong, rapid stream or outpouring of water. An eddy may occur within or beside a torrent: one names a pattern, the other force and abundance.",
+     "test": "Circular or returning current? *Eddy*. Strong rushing stream? *Torrent*. They can occur together.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "eddy",
+       "met": false
+      },
+      {
+       "word": "torrent",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Circular or returning current?",
+        "answer": "Eddy"
+       },
+       {
+        "question": "Strong rushing stream?",
+        "answer": "Torrent"
+       }
+      ],
+      "rest": "They can occur together."
+     }
+    }
+   ],
    "number": 33,
    "previous": "c8429fe2",
    "next": "17557181",
@@ -1324,7 +2591,47 @@
     }
    ],
    "explanation": "When something is abundant, there is plenty of it. In “days of abundance” you have all you need and more. The Prophet pairs those days with joy just as he pairs need with distress. If grief can bring you to prayer in tears, why should plenty not bring you there laughing?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "quantity/k/copious+abundant+ample",
+     "gloss": "a formal word for plentiful, present in large amounts or enough for a purpose (often with some to spare)",
+     "parting": "Copious, abundant and ample can all describe a plentiful supply. Copious and abundant emphasize how much there is. Copious is more formal than abundant. It often describes things people produce or supply, such as notes, tears and food, but it can also describe things that are simply present. Abundant likewise describes large quantities, whether produced or simply present. Ample emphasizes having enough for a purpose, often with some to spare, though it also means large or spacious. The same evidence can be described as copious, abundant or ample: the first two stress plenty, while ample measures the amount against what is needed.",
+     "test": "A formal word for plentiful, often of things produced? Copious. Evidence described simply as present in large amounts? Copious or abundant. Enough for the purpose, often with some to spare? Ample. The same evidence can merit all three descriptions, though ample emphasizes sufficiency rather than mere plenty.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "copious",
+       "met": false
+      },
+      {
+       "word": "abundant",
+       "met": true
+      },
+      {
+       "word": "ample",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A formal word for plentiful, often of things produced?",
+        "answer": "Copious"
+       },
+       {
+        "question": "Evidence described simply as present in large amounts?",
+        "answer": "Copious or abundant"
+       },
+       {
+        "question": "Enough for the purpose, often with some to spare?",
+        "answer": "Ample"
+       }
+      ],
+      "rest": "The same evidence can merit all three descriptions, though ample emphasizes sufficiency rather than mere plenty."
+     }
+    }
+   ],
    "number": 34,
    "previous": "70abd75c",
    "next": "0c9a3bd6",
@@ -1362,7 +2669,47 @@
     }
    ],
    "explanation": "To rebuke is to express sharp disapproval of someone’s conduct, and the Prophet will not do it to young people who chase pleasure as if it were all. He would rather they seek, because pleasure has seven sisters and the least of them is lovelier than she is, and a seeker may find them as the man digging for roots found a treasure. The passage pairs judge with rebuke and refuses both, a gentle way of saying that curiosity does more good than correction.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/scold+rebuke+reprimand",
+     "gloss": "irritated fault-finding, sharp disapproval or firm correction",
+     "parting": "Scold, rebuke and reprimand all express disapproval of a fault: scolding often conveys irritation, a rebuke is pointed and a reprimand often carries formal authority. Scold commonly suggests irritated or repeated fault-finding, familiar in family life but not confined to it. Rebuke emphasizes a sharp or pointed expression of disapproval, spoken, written or conveyed by a look or event. Reprimand often suggests a more formal correction by someone in authority, such as a teacher or employer.",
+     "test": "Irritated or repeated fault-finding? *Scold*. Pointed disapproval? *Rebuke*. A correction with the flavor of authority or formality? *Reprimand*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "scold",
+       "met": false
+      },
+      {
+       "word": "rebuke",
+       "met": true
+      },
+      {
+       "word": "reprimand",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Irritated or repeated fault-finding?",
+        "answer": "Scold"
+       },
+       {
+        "question": "Pointed disapproval?",
+        "answer": "Rebuke"
+       },
+       {
+        "question": "A correction with the flavor of authority or formality?",
+        "answer": "Reprimand"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 35,
    "previous": "17557181",
    "next": "946d7ffc",
@@ -1399,7 +2746,43 @@
     }
    ],
    "explanation": "Ecstasy is overwhelming delight. At first it is easy to see the pleasure of the bee gathering honey. Gibran then gives the flower just as much pleasure in yielding it. By the time he reaches “a need and an ecstasy,” it would be hard to say which of the two has given the other more.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "happiness/k/ecstasy+joy+rapture",
+     "gloss": "overwhelming delight, happiness and intense pleasure",
+     "parting": "Joy is happiness or pleasure; ecstasy and rapture heighten it into intense delight. Either can suggest being carried away by love, music, beauty or another experience. Neither consistently describes a more intense or absorbing feeling than the other does. Both also appear in the plural phrases in ecstasies and in raptures, letting a speaker praise something extravagantly or playfully without claiming an overwhelming experience.",
+     "test": "Happiness or pleasure without emphasizing its intensity? *Joy*. Intense, absorbing delight—or an extravagant way to praise something? *Ecstasy* or *rapture*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "ecstasy",
+       "met": true
+      },
+      {
+       "word": "joy",
+       "met": false
+      },
+      {
+       "word": "rapture",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Happiness or pleasure without emphasizing its intensity?",
+        "answer": "Joy"
+       },
+       {
+        "question": "Intense, absorbing delight—or an extravagant way to praise something?",
+        "answer": "Ecstasy or rapture"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 36,
    "previous": "0c9a3bd6",
    "next": "871467dd",
@@ -1445,7 +2828,86 @@
     }
    ],
    "explanation": "A tempest is a violent storm. The passionate make beauty as frightening as one. She shakes the very ground they stand on. How quietly she walked over it a moment earlier, when the aggrieved, people who feel they have been wronged, saw her as a young mother.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "wind/k/gale+storm+tempest",
+     "gloss": "very strong wind, a spell of violent weather or a violent windstorm in literary language",
+     "parting": "Gale, storm and tempest all name fierce wind or weather, though they differ in scope and tone. A gale is a very strong wind, and it can blow under a clear sky. On wind scales, gale refers to a defined range of strengths. A storm is a spell of violent weather that may include strong wind, rain, snow, thunder or other severe conditions. Tempest is a more literary, dramatic name for a violent storm, especially one with high winds.",
+     "test": "A very strong wind, with or without rain? *Gale*. The everyday word for a whole episode of violent weather? *Storm*. Describing a violent windstorm in a literary, dramatic tone? *Tempest*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "gale",
+       "met": false
+      },
+      {
+       "word": "storm",
+       "met": false
+      },
+      {
+       "word": "tempest",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A very strong wind, with or without rain?",
+        "answer": "Gale"
+       },
+       {
+        "question": "The everyday word for a whole episode of violent weather?",
+        "answer": "Storm"
+       },
+       {
+        "question": "Describing a violent windstorm in a literary, dramatic tone?",
+        "answer": "Tempest"
+       }
+      ],
+      "rest": ""
+     }
+    },
+    {
+     "id": "gratitude-and-resentment/k/resentful+aggrieved+affronted",
+     "gloss": "bitterness, perceived unfairness and perceived insult",
+     "parting": "Resentful, aggrieved and affronted can all describe a reaction to a perceived wrong, and someone passed over for promotion may feel all three at once. Resentful suggests bitterness or ill will over a real or perceived wrong. The feeling often lasts, whether the person expresses it or keeps it to themselves. Aggrieved emphasizes the belief that one has been treated unfairly and has grounds for complaint. Affronted emphasizes taking personal offense, especially at an insult to one’s dignity or standing.",
+     "test": "Bitter because you feel unfairly treated? *Resentful* or *aggrieved*. Emphasizing that you have grounds for complaint? *Aggrieved*. Taking personal offense, especially at an insult to dignity? *Affronted*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "resentful",
+       "met": false
+      },
+      {
+       "word": "aggrieved",
+       "met": true
+      },
+      {
+       "word": "affronted",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Bitter because you feel unfairly treated?",
+        "answer": "Resentful or aggrieved"
+       },
+       {
+        "question": "Emphasizing that you have grounds for complaint?",
+        "answer": "Aggrieved"
+       },
+       {
+        "question": "Taking personal offense, especially at an insult to dignity?",
+        "answer": "Affronted"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 37,
    "previous": "946d7ffc",
    "next": "1423601b",
@@ -1519,7 +2981,47 @@
     }
    ],
    "explanation": "The wind is in a hurry to be off. By calling himself less hasty than the wind, the Prophet tells the people how gladly he would stay a little longer. Yet the wind has the last word. Once the seeds are ripe, it carries them away.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "delay-and-haste/k/premature+early+hasty",
+     "gloss": "too soon, before the usual time or near the beginning, or hurried",
+     "parting": "Premature, early and hasty all have to do with timing or speed, though they measure different things. Premature means before the usual or proper time, often too soon for the circumstances. Early means before the usual time or near the beginning of a period, and it need not imply a mistake. Hasty describes hurried action, often with too little thought. The words can overlap: a decision can be both premature and hasty, yet a hurried decision may also come late.",
+     "test": "Too soon for the circumstances? Premature. Before the usual time or near the beginning of a period? Early. Hurried, often without enough thought? Hasty. More than one may describe the same action.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "premature",
+       "met": false
+      },
+      {
+       "word": "early",
+       "met": false
+      },
+      {
+       "word": "hasty",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too soon for the circumstances?",
+        "answer": "Premature"
+       },
+       {
+        "question": "Before the usual time or near the beginning of a period?",
+        "answer": "Early"
+       },
+       {
+        "question": "Hurried, often without enough thought?",
+        "answer": "Hasty"
+       }
+      ],
+      "rest": "More than one may describe the same action."
+     }
+    }
+   ],
    "number": 39,
    "previous": "1423601b",
    "next": "ecc666a7",
@@ -1556,7 +3058,47 @@
     }
    ],
    "explanation": "To drift is to move gradually along with little control over where you go. The mist drifts away so quietly that by morning there is only dew to show it was there. Yet the Prophet can promise a return. What disappears as mist will come back as rain.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "change/k/shift+drift+swing",
+     "gloss": "a change of position, gradual movement that may have no set course or movement between positions",
+     "parting": "Shift, drift and swing can all describe changes in position, opinion or feeling, though they point to different kinds of movement. Shift is broad and does not by itself say how big the change is or what caused it. Drift suggests gradual movement without firm direction or a settled plan. Swing suggests movement toward a different position or back and forth between positions; it need not mean a complete reversal. Opinion may shift, drift or swing, with each word putting a different emphasis on how it changes.",
+     "test": "Simply a change in position or emphasis? *Shift*. Gradual movement without firm direction? *Drift*. Emphasizing the back-and-forth movement between hope and dejection? *Swing*. These descriptions can overlap.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "shift",
+       "met": false
+      },
+      {
+       "word": "drift",
+       "met": true
+      },
+      {
+       "word": "swing",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Simply a change in position or emphasis?",
+        "answer": "Shift"
+       },
+       {
+        "question": "Gradual movement without firm direction?",
+        "answer": "Drift"
+       },
+       {
+        "question": "Emphasizing the back-and-forth movement between hope and dejection?",
+        "answer": "Swing"
+       }
+      ],
+      "rest": "These descriptions can overlap."
+     }
+    }
+   ],
    "number": 40,
    "previous": "072cdf74",
    "next": "eeabc02d",
@@ -1593,7 +3135,47 @@
     }
    ],
    "explanation": "To reckon the power of the ocean is to try to calculate how strong it is. The word “measure” tells us how to read “reckon.” The mistake lies in the choice of a measure. What could be easier to break than a bubble of foam, or harder to resist than the sea that made it?",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "reasoning-and-judgment/k/reckon+guess+estimate",
+     "gloss": "supposing or calculating, offering an uncertain answer, or making an approximate judgment",
+     "parting": "Reckon, guess and estimate can all express a judgment when the answer is uncertain, and a crowd can be guessed, estimated or reckoned at a thousand. Reckon is the casual word for think or suppose, as in I reckon so, and it keeps an older sense, still current, of counting or calculating: reckon up the cost. Guess offers an answer without any assurance that it is right, whether it is a shot in the dark or an educated guess. Estimate presents an answer as an approximate judgment, usually of a size, cost or number, and an estimate may be careful or rough: the builder’s estimate, a rough estimate.",
+     "test": "Counting up the items in a bill to find the exact total? *Reckon*. Offering an answer when all you can do is take a shot in the dark? *Guess*. Is the point to give an approximate size, cost or number? *Estimate*. The same figure can be guessed, estimated or reckoned.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "reckon",
+       "met": true
+      },
+      {
+       "word": "guess",
+       "met": false
+      },
+      {
+       "word": "estimate",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Counting up the items in a bill to find the exact total?",
+        "answer": "Reckon"
+       },
+       {
+        "question": "Offering an answer when all you can do is take a shot in the dark?",
+        "answer": "Guess"
+       },
+       {
+        "question": "Is the point to give an approximate size, cost or number?",
+        "answer": "Estimate"
+       }
+      ],
+      "rest": "The same figure can be guessed, estimated or reckoned."
+     }
+    }
+   ],
    "number": 41,
    "previous": "ecc666a7",
    "next": "0185d72e",
@@ -1639,7 +3221,90 @@
     }
    ],
    "explanation": "To be heedless of something is to pay it little or no attention. The people are watching their days wither, losing their freshness like leaves on a plant. They are so taken up with mourning what is shrinking that they miss what is growing in them all the while, the flame the Prophet sees.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "memory-and-attention/k/oblivious+heedless+unaware",
+     "gloss": "not noticing, paying too little attention and not knowing",
+     "parting": "Oblivious, heedless and unaware describe someone’s awareness of a situation or the care they give it. The difference is whether you mean what the person notices, takes seriously or knows. Oblivious and unaware can both mean not knowing or noticing something. Oblivious often makes that lapse more striking, especially when your mind is elsewhere, though what you miss does not have to be obvious to everyone. Unaware simply says you do not know something, without explaining why. Heedless emphasizes giving too little attention or care, often to consequences or another person, and does not have to mean knowingly ignoring a warning. Someone can be both unaware of a risk and heedless in failing to consider it.",
+     "test": "Not knowing or noticing? Unaware or oblivious. Giving too little attention or care? Heedless. Simply not knowing, without saying why? Unaware. Oblivious and unaware can overlap, with oblivious often emphasizing the lapse of awareness; context decides the cause and how blameworthy it is.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "oblivious",
+       "met": false
+      },
+      {
+       "word": "heedless",
+       "met": true
+      },
+      {
+       "word": "unaware",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Not knowing or noticing?",
+        "answer": "Unaware or oblivious"
+       },
+       {
+        "question": "Giving too little attention or care?",
+        "answer": "Heedless"
+       },
+       {
+        "question": "Simply not knowing, without saying why?",
+        "answer": "Unaware"
+       }
+      ],
+      "rest": "Oblivious and unaware can overlap, with oblivious often emphasizing the lapse of awareness; context decides the cause and how blameworthy it is."
+     }
+    },
+    {
+     "id": "growth-and-decline/k/languish+wither+atrophy",
+     "gloss": "lacking or losing strength, shriveling or wasting away",
+     "parting": "Languish, wither and atrophy can all suggest a lack or loss of vitality, though each draws a different picture. An interest can languish, wither or atrophy: languish stresses its weakness, wither evokes a fading plant and atrophy suggests a capacity wasting away. To languish is to lose vigor, fail to progress or stay stuck in an unhappy state. To wither is to shrivel or lose freshness, literally as a plant does or figuratively as hopes and confidence can. To atrophy is to waste away or decline in strength, often through disuse, neglect or disease.",
+     "test": "An interest gradually losing its vigor? *Languish*, *wither* or *atrophy*. Stuck in an unhappy situation, as a prisoner might be? *Languish*. Shriveling or losing vitality, like a plant? *Wither*. The usual term for a muscle wasting away from lack of use? *Atrophy*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "languish",
+       "met": false
+      },
+      {
+       "word": "wither",
+       "met": true
+      },
+      {
+       "word": "atrophy",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "An interest gradually losing its vigor?",
+        "answer": "Languish, wither or atrophy"
+       },
+       {
+        "question": "Stuck in an unhappy situation, as a prisoner might be?",
+        "answer": "Languish"
+       },
+       {
+        "question": "Shriveling or losing vitality, like a plant?",
+        "answer": "Wither"
+       },
+       {
+        "question": "The usual term for a muscle wasting away from lack of use?",
+        "answer": "Atrophy"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 42,
    "previous": "eeabc02d",
    "next": "23310465",
@@ -1676,7 +3341,47 @@
     }
    ],
    "explanation": "A portico is a roofed porch supported by columns. Sleeping in the temple portico, the Prophet had a roof over his head but was still outdoors. He had turned down a place in someone’s house just as he had turned down a seat at their board, or table. Yet he had accepted a gift each time. The thought that someone cared for him sweetened his berries and filled his sleep with visions.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "art-and-music/k/colonnade+portico+arcade",
+     "gloss": "columns in a row, a roofed porch or walk held up by columns, and a row of arches or the walk beneath them",
+     "parting": "Colonnade, portico and arcade all name architectural features built with columns, pillars or arches, and more than one of these names can apply to the same structure. A colonnade is a row of columns, usually supporting a roof or beam along a building, street or courtyard. A portico is a roofed porch or walkway held up by columns, often at a building’s entrance. An arcade is a row of arches resting on columns or pillars, and the covered walk beneath them can be called an arcade too. Where the terms overlap, colonnade draws attention to the columns, portico to the covered porch or walkway and arcade to the arches.",
+     "test": "A row of columns? *Colonnade*. A roofed porch or walkway supported by columns, often at an entrance? *Portico*. A row of arches? *Arcade*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "colonnade",
+       "met": false
+      },
+      {
+       "word": "portico",
+       "met": true
+      },
+      {
+       "word": "arcade",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A row of columns?",
+        "answer": "Colonnade"
+       },
+       {
+        "question": "A roofed porch or walkway supported by columns, often at an entrance?",
+        "answer": "Portico"
+       },
+       {
+        "question": "A row of arches?",
+        "answer": "Arcade"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 43,
    "previous": "0185d72e",
    "next": "b8507455",
@@ -1713,7 +3418,55 @@
     }
    ],
    "explanation": "Someone aloof keeps apart from others and can seem to feel above them. From his hilltop the Prophet really does look down on the city. The people take that height as a sign of pride. He asks them how else he could have seen them so well.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "warmth-and-coldness/k/cold+cool+aloof",
+     "gloss": "unfriendly, lacking warmth or enthusiasm, distant, or merely reserved",
+     "parting": "People who are cold, cool, aloof or undemonstrative can all seem distant, for different reasons. They may lack sympathy, show little enthusiasm, keep their distance or simply show little of what they feel. A reception can also be cold or cool, and a manner can be cool or aloof. Cold suggests a lack of warmth or sympathy: cold looks, a cold heart. Cool means showing little warmth or enthusiasm—a cool reception, for instance, may express polite reserve or deliberate unfriendliness. Yet calling someone cool under pressure can praise their calm. Aloof is about distance, keeping apart from others, often as if above them. Undemonstrative describes the outward display rather than the feeling inside: it says only that feeling, especially affection, is not openly shown, so an undemonstrative person can seem cold without being so.",
+     "test": "A reception that shows little friendliness or warmth? *Cold* or *cool*. Showing little enthusiasm for a proposal? *Cool*. Keeping apart from others? *Aloof*. Showing little of what one feels? *Undemonstrative*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "cold",
+       "met": false
+      },
+      {
+       "word": "cool",
+       "met": false
+      },
+      {
+       "word": "aloof",
+       "met": true
+      },
+      {
+       "word": "undemonstrative",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "A reception that shows little friendliness or warmth?",
+        "answer": "Cold or cool"
+       },
+       {
+        "question": "Showing little enthusiasm for a proposal?",
+        "answer": "Cool"
+       },
+       {
+        "question": "Keeping apart from others?",
+        "answer": "Aloof"
+       },
+       {
+        "question": "Showing little of what one feels?",
+        "answer": "Undemonstrative"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 44,
    "previous": "23310465",
    "next": "26a8355b",
@@ -1750,7 +3503,39 @@
     }
    ],
    "explanation": "Something nebulous has no clear shape or limits. The Prophet gives us mist to look at, then a sharply outlined crystal. Which would you rather be? He would gladly be remembered as a beginning, still taking shape. He even wonders whether the crystal might be mist already past its best.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "precision-and-vagueness/k/nebulous+amorphous",
+     "gloss": "hazy or indistinct, and lacking definite form",
+     "parting": "Nebulous and amorphous can both describe ideas or physical things that are hard to pin down, though nebulous points to haziness and amorphous to having no clear form. Nebulous means hazy or indistinct, borrowing the image of cloud or mist. Amorphous means without definite shape, structure or organization. The same undeveloped plan can be both: nebulous emphasizes how unclear it is, while amorphous emphasizes its lack of shape or structure.",
+     "test": "Too hazy to grasp, like a half-formed idea? *Nebulous*. Without definite shape or structure, like a plan with no clear structure or a group with no clear organization? *Amorphous*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "nebulous",
+       "met": true
+      },
+      {
+       "word": "amorphous",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Too hazy to grasp, like a half-formed idea?",
+        "answer": "Nebulous"
+       },
+       {
+        "question": "Without definite shape or structure, like a plan with no clear structure or a group with no clear organization?",
+        "answer": "Amorphous"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 45,
    "previous": "b8507455",
    "next": "19d688e9",
@@ -1787,7 +3572,47 @@
     }
    ],
    "explanation": "Feeble means weak or lacking in force. Much depends on “seems.” A breath seems a frail thing beside a bone, and a dream no one remembers beside a city. Yet the Prophet makes the breath and the dream the builders. By the end even the whisper of the dream can drown out every other sound.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "strength-and-weakness/k/weak+feeble+frail",
+     "gloss": "lacking strength, having little force or effect, and lacking strength and easily hurt or damaged",
+     "parting": "Weak, feeble and frail can all describe a lack of physical strength, though they differ in how broadly they apply and what they bring out. Weak is the broadest, covering signals, flavors, arguments and many other things as well as the body. Feeble emphasizes how little strength or force there is and can criticize something unconvincing or ineffective. Frail brings out delicacy or vulnerability. A voice or a person may be all three.",
+     "test": "Lacking strength in general? *Weak*. Does an attempt have very little force or effect? *Weak* or *feeble*. Mainly delicate or vulnerable? *Frail*. The same person or voice can fit all three.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "weak",
+       "met": false
+      },
+      {
+       "word": "feeble",
+       "met": true
+      },
+      {
+       "word": "frail",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Lacking strength in general?",
+        "answer": "Weak"
+       },
+       {
+        "question": "Does an attempt have very little force or effect?",
+        "answer": "Weak or feeble"
+       },
+       {
+        "question": "Mainly delicate or vulnerable?",
+        "answer": "Frail"
+       }
+      ],
+      "rest": "The same person or voice can fit all three."
+     }
+    }
+   ],
    "number": 46,
    "previous": "26a8355b",
    "next": "c939fc5f",
@@ -1824,7 +3649,51 @@
     }
    ],
    "explanation": "To deplore something can be to regret it deeply. The Prophet pairs “deplore” with “regret” just as he pairs seeing with hearing. Then his promise goes further. Once the people understand what the darkness was for, they will even bless it.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "blame/k/deplore+decry+denounce",
+     "gloss": "strongly regret or disapprove, criticize openly, or condemn forcefully or inform against someone",
+     "parting": "Deplore, decry and denounce can all express disapproval, and how strongly someone disapproves need not settle which word fits. Deplore commonly combines disapproval with regret and also has an older sense of grieving over a loss. Decry emphasizes openly criticizing someone or something as bad or worthless. Denounce emphasizes forceful, often public condemnation; denouncing someone to the authorities means informing against them.",
+     "test": "Strong regret or disapproval? Deplore. Which word stresses running someone or something down in public? Decry. Publicly condemning a wrong? Decry or denounce. Informing against someone? Denounce.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "deplore",
+       "met": true
+      },
+      {
+       "word": "decry",
+       "met": false
+      },
+      {
+       "word": "denounce",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Strong regret or disapproval?",
+        "answer": "Deplore"
+       },
+       {
+        "question": "Which word stresses running someone or something down in public?",
+        "answer": "Decry"
+       },
+       {
+        "question": "Publicly condemning a wrong?",
+        "answer": "Decry or denounce"
+       },
+       {
+        "question": "Informing against someone?",
+        "answer": "Denounce"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 47,
    "previous": "19d688e9",
    "next": "08356e42",
@@ -1861,7 +3730,39 @@
     }
    ],
    "explanation": "Dusk is the last dim light of evening, when it grows hard to make things out. The people’s cry rises into that fading light as loud as a trumpet. Then the sound drops away and we watch with the one silent person until there is nothing left to see.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "seasons-and-times-of-day/k/dusk+twilight+gloaming",
+     "gloss": "the darker end of evening, and the full span of indirect light after sunset or before sunrise",
+     "parting": "Dusk and twilight can both name the fading light after sunset; what separates the words is how much of it each takes in. Twilight is the whole span of indirect light while the sun is below the horizon, from the first fading to full dark, and it comes before sunrise too. Dusk is the evening’s darker end, when shapes lose their edges. In everyday speech, the two often name the same half hour, with dusk suggesting a time closer to darkness.",
+     "test": "Which word singles out the darker end of evening twilight, when outlines blur? *Dusk*. The full span of indirect light after sunset or before sunrise, or a time of decline? *Twilight*. In everyday speech, both often name the same time in the evening.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "dusk",
+       "met": true
+      },
+      {
+       "word": "twilight",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Which word singles out the darker end of evening twilight, when outlines blur?",
+        "answer": "Dusk"
+       },
+       {
+        "question": "The full span of indirect light after sunset or before sunrise, or a time of decline?",
+        "answer": "Twilight"
+       }
+      ],
+      "rest": "In everyday speech, both often name the same time in the evening."
+     }
+    }
+   ],
    "number": 48,
    "previous": "c939fc5f",
    "next": null,
