@@ -261,16 +261,19 @@
     })
     for (const k of kinds) k.addEventListener('click', () => kinds.forEach((x) => x.setAttribute('aria-pressed', String(x === k && k.getAttribute('aria-pressed') !== 'true'))))
     email.addEventListener('input', () => { reply.textContent = email.value.trim() ? reply.dataset.reply : none })
-    // One id for a draft, kept while it is sent again, so a note whose answer was lost is kept once.
+    // One id for a note, kept while it is sent again unchanged, so a note whose answer was lost is kept once; a new one
+    // once it has been changed, since the first may have arrived and the changed note would be taken for it and lost.
     const fresh = () => crypto.randomUUID?.().replaceAll('-', '') ?? Array.from(crypto.getRandomValues(new Uint8Array(16)), (v) => v.toString(16).padStart(2, '0')).join('')
-    let busy = false, id = null
+    let busy = false, id = null, tried = null
     form.addEventListener('submit', async (e) => {
       e.preventDefault()
       if (busy) return
       const note = { text: text.value.trim(), source: 'web', platform: 'web' }, to = email.value.trim(), kind = kinds.find((k) => k.getAttribute('aria-pressed') === 'true')
       if (!note.text) { tell('Write your note first.'); return text.focus() }
       if (to && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) { tell('That email address doesn’t look right.'); return email.focus() }
-      note.id = id ??= fresh()
+      const now = JSON.stringify([note.text, kind?.dataset.kind ?? null, to])
+      if (!id || tried !== now) id = fresh()
+      tried = now; note.id = id
       if (to) note.email = to
       if (kind) note.category = kind.dataset.kind
       if (write.dataset.page) note.page = JSON.parse(write.dataset.page)
