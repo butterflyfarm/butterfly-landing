@@ -4,7 +4,7 @@
 //
 //   node nicety/build.mjs
 import { createHash } from 'node:crypto'
-import { existsSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -193,7 +193,7 @@ function portrait(id, name, opts, cls = '') {
   return `<span class="frame${cls}">${inside}</span>`
 }
 
-function page({ path, title, description, world, kind, head = '', main, image, noindex = false, canonical = path, stage, imageAlt }) {
+function page({ path, title, description, world, kind, head = '', early = '', main, image, noindex = false, canonical = path, stage, imageAlt }) {
   const url = SITE + canonical
   const paper = stage ? { light: { paper: stage }, dark: { paper: stage } } : world ?? ROOM
   return `<!doctype html>
@@ -217,7 +217,7 @@ ${kind === 'leaf' ? `<script>try{var z=+localStorage.getItem('nicety-text');if(z
 <meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
-${[...FACES.all, ...(FACES[kind] ?? [])].map((f) => `<link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/${f}.woff2" crossorigin>`).join('\n')}
+${early}${[...FACES.all, ...(FACES[kind] ?? [])].map((f) => `<link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/${f}.woff2" crossorigin>`).join('\n')}
 <link rel="stylesheet" href="${CSS}">
 ${world ? world.css : ''}${head}
 ${REVEAL}
@@ -279,6 +279,8 @@ const kOf = (id) => `k${shelf.books.findIndex((b) => b.id === id)}`
 
 /** Today's Book, on its cloth: its line, its cover and the way in. Written as a function that stands alone, because
  *  the shelf's page carries it too, to set out the Book of the day (the page as built shows the first). */
+/** The day's number, the same for every reader: it turns at midnight in Vancouver. */
+const VANCOUVER_DAY = "(function(){var p={};new Intl.DateTimeFormat('en-CA',{timeZone:'America/Vancouver',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).forEach(function(x){p[x.type]=+x.value});return Date.UTC(p.year,p.month-1,p.day)/864e5})()"
 const TODAY = (t) => `<h2 id="today-h" class="label">Today’s Book</h2>
 <blockquote><a href="/nicety/${t[0]}/${t[3]}/">${t[4]}</a></blockquote>
 <div class="today-book">
@@ -327,19 +329,34 @@ const shelves = (() => {
     const b = strong.find((x) => !taken.has(x.id) && near.has(x.id)) ?? strong.find((x) => !taken.has(x.id))
     if (b) { bands.set(r.id, b); taken.add(b.id) }
   })
-  const days = shelf.books.filter((b) => lines.has(b.id) && !taken.has(b.id))
-  return { rows, lines, bands, days }
+  // every Book has its day; one whose line is on a band is shown that day by another, chosen by hand in today.json,
+  // so that no line is on the page twice
+  const other = new Map(), chosen = JSON.parse(readFileSync(join(HERE, 'today.json'), 'utf8')).lines
+  for (const id of taken) {
+    const c = chosen[id], p = c && books.get(id).passages.find((x) => x.code === c.code)
+    const html = p && p.code !== lines.get(id).code && p.text.includes(c.text) ? rich(c.text, { forms: p.marked }) : ''
+    if (html.includes('<mark>')) other.set(id, { code: p.code, html })
+    else console.log(`Nicety: today.json has no sound second line for ${id}; it has no day.`)
+  }
+  const days = shelf.books.filter((b) => lines.has(b.id) && (!taken.has(b.id) || other.has(b.id)))
+  return { rows, lines, bands, days, other }
 })()
+
+/** Today's Book's cover is asked for before the stylesheet: the page learns which Book it is only from the day,
+ *  and a script further down would wait for the stylesheet before asking. */
+function todayFirst() {
+  const ids = shelves.days.map((b) => b.id)
+  return ids.length ? `<script>(function(){var D=${JSON.stringify(ids)},b='/nicety/img/covers/'+D[${VANCOUVER_DAY}%D.length],l=document.createElement('link');l.rel='preload';l.as='image';l.type='image/avif';l.imageSrcset=b+'-360.avif 360w, '+b+'-720.avif 720w';l.imageSizes='9em';l.fetchPriority='high';document.head.appendChild(l)})()</script>\n` : ''
+}
 
 function shelfPage(notice = '') {
   const open = shelf.books.filter((b) => b.published)
   const list = (ids) => { const t = ids.map((b) => `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>`); return t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0] }
-  const { rows, lines, bands, days } = shelves
-  const day = (b) => [b.id, esc(b.title), esc(b.writer), lines.get(b.id).code, lines.get(b.id).html, kOf(b.id)]
+  const { rows, lines, bands, days, other } = shelves
+  const day = (b) => { const l = other.get(b.id) ?? lines.get(b.id); return [b.id, esc(b.title), esc(b.writer), l.code, l.html, kOf(b.id)] }
   const today = days.length ? `<section class="today ${kOf(days[0].id)}" aria-labelledby="today-h">
-${TODAY(day(days[0]))}
-</section>
-<script>(function(){var T=${JSON.stringify(days.map(day)).replace(/</g, '\\u003c')},i=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)%T.length,s=document.currentScript.previousElementSibling;if(i){s.className='today '+T[i][5];s.innerHTML=(${TODAY.toString()})(T[i])}})()</script>` : ''
+<noscript>${TODAY(day(days[0]))}</noscript></section>
+<script>(function(){var T=${JSON.stringify(days.map(day)).replace(/</g, '\\u003c')},i=${VANCOUVER_DAY}%T.length,s=document.currentScript.previousElementSibling;s.className='today '+T[i][5];s.innerHTML=(${TODAY.toString()})(T[i])})()</script>` : ''
   const band = (b) => { const l = lines.get(b.id); return `<figure class="band ${kOf(b.id)}"><blockquote><a href="/nicety/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
   const rank = (sorted) => new Map(sorted.map((b, i) => [b.id, i]))
   const byColor = hueOrder(shelf.books), color = rank(byColor), date = rank([...shelf.books].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title)))
@@ -351,7 +368,7 @@ ${TODAY(day(days[0]))}
 <h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
 <p>Each passage teaches a word worth knowing. Fine points show how close words differ.</p>
 <p class="find"><a href="/nicety/books/">Find a Book</a></p>
-<div class="fan" aria-hidden="true">${[7, 27, 47, 67, 87].map((k) => byColor[Math.min(k, byColor.length - 1)]).map((b) => `<img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" decoding="async">`).join('')}</div>
+<div class="fan" aria-hidden="true">${[7, 27, 47, 67, 87].map((k) => byColor[Math.min(k, byColor.length - 1)]).map((b) => `<img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async">`).join('')}</div>
 </div>
 ${today}
 </div>
@@ -654,7 +671,7 @@ function appPage() {
   return `<article class="lesson">
 <h1 class="eyebrow">Nicety for iPhone and Android</h1>
 <p class="thesis">The app has the ${T.books === 100 ? 'hundred' : num(T.books)} Books you can read here, and far more: ${T.lessons === 100 ? 'a hundred' : num(T.lessons)} lessons, a notebook, and over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions. Try a little of it.</p>
-<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(8)}</ol>
+<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(8)}</ol><script>if('IntersectionObserver' in window)document.currentScript.previousElementSibling.hidden=false</script>
 
 <section class="act a-ask" id="ask" aria-labelledby="ask-h">
 <div class="slip" data-answer="${esc(o.answer)}">
@@ -665,6 +682,7 @@ function appPage() {
 <div class="two" role="group" aria-label="${esc(o.question)}" hidden>${o.choices.map((w) => `<button type="button">${esc(w)}</button>`).join('')}</div>
 <div class="told" role="status" hidden><div class="right">${answer(o.why)}</div><div class="wrong">${answer(o.why_after_irony)}</div></div>
 <details class="unscripted"><summary>The answer</summary>${answer(o.why)}</details>
+<script>(function(a){a.hidden=true;a.previousElementSibling.previousElementSibling.hidden=false})(document.currentScript.previousElementSibling)</script>
 </div>
 </section>
 
@@ -783,12 +801,12 @@ const add = (path, html, listed = true) => pages.push({ path, html, listed })
 const describe = 'Read a hundred classic Books through their most memorable passages and learn the words in them: what each means, and how close words differ. Free to read, from Nicety, the vocabulary app for iPhone and Android.'
 
 add('/nicety/', page({
-  path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(),
+  path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(), early: todayFirst(),
   head: shelfCss() + ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Nicety', url: `${SITE}/nicety/`, publisher: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` } }),
 }))
 add('/nicety/gone/', page({
   path: '/nicety/gone/', canonical: '/nicety/', noindex: true, kind: 'shelf', title: 'Nicety: the shelf', description: describe,
-  main: shelfPage('That page is no longer here. These are the Books on the shelf.'), head: shelfCss(),
+  main: shelfPage('That page is no longer here. These are the Books on the shelf.'), head: shelfCss(), early: todayFirst(),
 }), false)
 add('/nicety/app/', page({
   path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone and Android',
