@@ -11,13 +11,22 @@
 @font-face { font-family: "Newsreader Poster"; src: url(fonts/Newsreader-N72-380.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Nicety Sans"; src: url(fonts/NicetySans-400.woff2) format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: "Nicety Sans"; src: url(fonts/NicetySans-600.woff2) format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
+/* The fonts a phone has, cut to the width of ours, so that the words keep their size and place when ours arrive. */
+@font-face { font-family: "Newsreader Fallback"; src: local("Georgia"), local("Noto Serif"); font-weight: 400; font-style: normal; size-adjust: 95.4%; }
+@font-face { font-family: "Newsreader Fallback"; src: local("Georgia Italic"), local("Georgia-Italic"), local("Noto Serif Italic"); font-weight: 400; font-style: italic; size-adjust: 87.2%; }
+@font-face { font-family: "Newsreader Fallback"; src: local("Georgia Bold"), local("Georgia-Bold"), local("Noto Serif Bold"); font-weight: 600; font-style: normal; size-adjust: 85.2%; }
+@font-face { font-family: "Newsreader Display Fallback"; src: local("Georgia"), local("Noto Serif"); font-weight: 400; font-style: normal; size-adjust: 96.1%; }
+@font-face { font-family: "Newsreader Display Fallback"; src: local("Georgia Italic"), local("Georgia-Italic"), local("Noto Serif Italic"); font-weight: 400; font-style: italic; size-adjust: 83.0%; }
+@font-face { font-family: "Newsreader Poster Fallback"; src: local("Georgia"), local("Noto Serif"); font-weight: 400; font-style: normal; size-adjust: 99.6%; }
+@font-face { font-family: "Nicety Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"); font-weight: 400; font-style: normal; size-adjust: 93.5%; }
+@font-face { font-family: "Nicety Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"); font-weight: 600; font-style: normal; size-adjust: 85.8%; }
 
 :root {
   color-scheme: light dark;
-  --serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --display: "Newsreader Display", var(--serif);
-  --poster: "Newsreader Poster", var(--display);
-  --sans: "Nicety Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: "Newsreader", "Newsreader Fallback", Georgia, "Times New Roman", serif;
+  --display: "Newsreader Display", "Newsreader Display Fallback", var(--serif);
+  --poster: "Newsreader Poster", "Newsreader Poster Fallback", var(--display);
+  --sans: "Nicety Sans", "Nicety Sans Fallback", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --measure: 38rem;
   --side: clamp(1.25rem, 5vw, 2.5rem);
   --shade: 62 40 16; /* every shadow is brown, never black */
