@@ -204,7 +204,8 @@ function page({ path, title, description, world, kind, head = '', main, image, n
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
-<meta name="theme-color" content="${(kind !== 'leaf' && paper.light.hall) || paper.light.paper}" media="(prefers-color-scheme: light)">
+${kind === 'leaf' ? `<script>try{var z=+localStorage.getItem('nicety-text');if(z>=0.8&&z<=1.6)document.documentElement.style.setProperty('--z',z)}catch(e){}</script>
+` : ''}<meta name="theme-color" content="${(kind !== 'leaf' && paper.light.hall) || paper.light.paper}" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="${(kind !== 'leaf' && paper.dark.hall) || paper.dark.paper}" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <meta property="og:type" content="${kind === 'leaf' ? 'article' : 'website'}">
@@ -233,6 +234,7 @@ ${REVEAL}
 ${main}
 </main>
 <footer class="foot">
+<div class="strip" aria-hidden="true"></div>
 ${FLOWER}
 <nav aria-label="More">
 <a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
@@ -338,7 +340,7 @@ function shelfPage(notice = '') {
 ${TODAY(day(days[0]))}
 </section>
 <script>(function(){var T=${JSON.stringify(days.map(day)).replace(/</g, '\\u003c')},i=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)%T.length,s=document.currentScript.previousElementSibling;if(i){s.className='today '+T[i][5];s.innerHTML=(${TODAY.toString()})(T[i])}})()</script>` : ''
-  const band = (b) => { const l = lines.get(b.id); return `<figure class="band ${kOf(b.id)}"><blockquote><a href="/nicety/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption></figure>` }
+  const band = (b) => { const l = lines.get(b.id); return `<figure class="band ${kOf(b.id)}"><blockquote><a href="/nicety/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
   const rank = (sorted) => new Map(sorted.map((b, i) => [b.id, i]))
   const byColor = hueOrder(shelf.books), color = rank(byColor), date = rank([...shelf.books].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title)))
   const writer = rank([...shelf.books].sort((a, b) => a.writer_sort.localeCompare(b.writer_sort) || a.year - b.year))
@@ -349,6 +351,7 @@ ${TODAY(day(days[0]))}
 <h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
 <p>Each passage teaches a word worth knowing. Fine points show how close words differ.</p>
 <p class="find"><a href="/nicety/books/">Find a Book</a></p>
+<div class="fan" aria-hidden="true">${[7, 27, 47, 67, 87].map((k) => byColor[Math.min(k, byColor.length - 1)]).map((b) => `<img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" decoding="async">`).join('')}</div>
 </div>
 ${today}
 </div>
@@ -518,9 +521,10 @@ ${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.
   const after = p.next && b.passages.find((q) => q.code === p.next)
   const word = after && (after.words.find((w) => w.lead) ?? after.words[0])
   const mine = writers.get(b.writer.id), more = !p.next && mine?.published?.length > 1 ? mine : null
-  const onward = after && `<a class="next-card" rel="next" href="${at}${p.next}/"><span class="nl">Next passage <span aria-hidden="true">·</span> ${after.number} of ${b.passages.length}</span>${word ? ` <span class="nw">${esc(word.word)}</span> <span class="ng">${rich(word.meaning)}</span>` : ''}<span class="go" aria-hidden="true">›</span></a>`
+  const onward = after && `<a class="next-card" rel="next" href="${at}${p.next}/"><img class="nc" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span class="nl">Next passage <span aria-hidden="true">·</span> ${after.number} of ${b.passages.length}</span>${word ? ` <span class="nw">${esc(word.word)}</span> <span class="ng">${rich(word.meaning)}</span>` : ''}<span class="go" aria-hidden="true">›</span></a>`
   return `<article class="leaf">
 <h1 class="running"><a class="in" href="${at}">${esc(b.title)}</a> <a class="where" href="${at}#p-${p.code}">Passage ${p.number} of ${b.passages.length}</a></h1>
+<div class="size" role="group" aria-label="Text size" hidden><button type="button" data-size="-1" aria-label="Smaller text"><span aria-hidden="true">A</span></button><button type="button" data-size="1" aria-label="Larger text"><span aria-hidden="true">A</span></button></div>
 <div class="sheet page">
 ${p.context ? `<p class="context">${rich(p.context)}</p>` : ''}
 <blockquote class="quotation${hasVerse(p.text) ? ' verse' : ''}${size}">
@@ -552,6 +556,8 @@ ${noteForm({ kind: 'passage', id: p.id, title: `${b.title}: ${p.title}` }, `Abou
 
 function writerPage(w) {
   const theirs = w.books.map((id) => shelf.books.find((b) => b.id === id)).filter(Boolean).sort((a, b) => a.year - b.year)
+  const first = theirs.find((b) => b.published && shelves.lines.get(b.id)?.worded)
+  const said = first && { b: first, l: shelves.lines.get(first.id), look: worldStyle(first.id) }
   return `<article class="writer">
 <header>
 ${portrait(w.id, w.name, { alt: `${w.name}, a relief print after a portrait`, sizes: '(min-width: 37em) 15em, 11em', eager: true }, ' large')}
@@ -561,10 +567,11 @@ ${w.dates ? `<p class="dates">${esc(w.dates)}</p>` : ''}
 <div class="intro">
 ${paragraphs(w.intro)}
 </div>
+${said ? `<figure class="band wband"><blockquote><a href="/nicety/${said.b.id}/${said.l.code}/">${said.l.html}</a></blockquote><figcaption><cite>${esc(said.b.title)}</cite></figcaption><img class="band-cover" src="/nicety/img/covers/${said.b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>
+<style>.wband{--hall:${said.look.light.hall};--on:${said.look.light.on};--onsoft:${said.look.light.onsoft}}@media (prefers-color-scheme:dark){.wband{--hall:${said.look.dark.hall};--on:${said.look.dark.on};--onsoft:${said.look.dark.onsoft}}}</style>` : ''}
 <section aria-labelledby="books-h">
 <h2 id="books-h" class="label">Books</h2>
-<div class="case small">${theirs.map((b) => `<div>${standing(b, { sizes: '9em' })}</div>`).join('\n')}</div>
-<ul class="their">${theirs.map((b) => `<li>${b.published ? `<a href="/nicety/${b.id}/">${esc(b.title)}</a>` : `<span class="t">${esc(b.title)}</span>`} <span class="meta">${esc(b.date ?? b.year)}${b.translator ? ` · translated by ${esc(b.translator)}` : ''} · ${count(b.passages, 'passage')}${b.published ? '' : ' · soon'}</span>${books.has(b.id) ? `<p>${esc(firstSentence(books.get(b.id).about))}</p>` : ''}</li>`).join('\n')}</ul>
+<ul class="their">${theirs.map((b) => `<li>${b.published ? `<a class="tc" href="/nicety/${b.id}/" tabindex="-1" aria-hidden="true">${picture('covers', b.id, { sizes: '8em' })}</a>` : `<span class="tc">${picture('covers', b.id, { sizes: '8em' })}</span>`}<div>${b.published ? `<a href="/nicety/${b.id}/">${esc(b.title)}</a>` : `<span class="t">${esc(b.title)}</span>`} <span class="meta">${esc(b.date ?? b.year)}${b.translator ? ` · translated by ${esc(b.translator)}` : ''} · ${count(b.passages, 'passage')}${b.published ? '' : ' · soon'}</span>${books.has(b.id) ? `<p>${esc(firstSentence(books.get(b.id).about))}</p>` : ''}</div></li>`).join('\n')}</ul>
 </section>
 </article>`
 }
@@ -585,6 +592,8 @@ ${w.part_of_speech || w.register ? `<p class="pos">${[w.part_of_speech, w.regist
 
 /** A topic of the app's, by name only (app.json `topics`): some of its distinctions and some of its words, and how
  *  many more of each the app holds. Meanings stay in the app. */
+/** The colors a topic's words are set in: ten of the Books' own, taken evenly from around the wheel. */
+const HUES = (() => { const all = hueOrder(shelf.books.filter((b) => colors[b.id])); return Array.from({ length: 10 }, (_, i) => all[Math.floor(i * all.length / 10)].id) })()
 function topicSample(t) {
   // up to ten of *Close, but not the same*, in the topic's order, two from a heading at most; four *Easily mixed up*
   const close = [], from = new Map()
@@ -596,7 +605,9 @@ function topicSample(t) {
   const mixed = t.distinctions.filter((x) => x.section === 'Easily mixed up').slice(0, 4)
   // twenty words, spread from A to Z
   const n = Math.min(20, t.words.length), words = Array.from({ length: n }, (_, i) => t.words[Math.round(i * (t.words.length - 1) / Math.max(1, n - 1))])
-  const pairs = (list) => `<ul class="pairs-list">${list.map((x) => `<li>${x.words.map(esc).join(' <i aria-hidden="true">/</i> ')}</li>`).join('')}</ul>`
+  let k = 0
+  const hue = () => `c${(k++ * 7) % HUES.length}`
+  const pairs = (list) => `<ul class="pairs-list">${list.map((x) => `<li class="${hue()}">${x.words.map(esc).join(' <i aria-hidden="true">/</i> ')}</li>`).join('')}</ul>`
   const more = [[t.distinctions.length - close.length - mixed.length, 'distinction'], [t.words.length - words.length, 'word']].filter(([k]) => k > 0).map(([k, what]) => `${k} more ${what}${k === 1 ? '' : 's'}`)
   return `<h3>${esc(t.name)}</h3>
 <p class="count">${count(t.words.length, 'word')} · ${count(t.distinctions.length, 'distinction')}</p>
@@ -604,7 +615,7 @@ function topicSample(t) {
 ${pairs(close)}
 ${mixed.length ? `<p class="label">Easily mixed up</p>\n${pairs(mixed)}` : ''}
 <p class="label">Words</p>
-<p class="wordrun">${words.map((w) => `<span>${esc(w)}</span>`).join(' ')}</p>
+<p class="wordrun">${words.map((w) => `<span class="${hue()}">${esc(w)}</span>`).join(' ')}</p>
 ${more.length ? `<p class="rest">${more.join(' and ')}, with what each means, in the app.</p>` : ''}`
 }
 
@@ -623,8 +634,8 @@ function appPage() {
   const T = app.totals, num = (k) => k.toLocaleString('en')
   if (app.road.reduce((k, v) => k + v.lessons, 0) !== T.lessons) throw new Error('The road: its volumes do not add up to the lessons')
   // a lesson's readings by name, as its contents list them: a distinction's words, or a passage's word and its Book
-  const reading = (it) => it.kind === 'distinction' ? `<li><b>${it.words.map(esc).join(' <i aria-hidden="true">/</i> ')}</b></li>`
-    : `<li><b>${esc(it.words[0])}</b>${it.work ? ` <span><cite>${esc(it.work)}</cite></span>` : ''}</li>`
+  const reading = (it, i) => it.kind === 'distinction' ? `<li><b class="c${(i * 7) % HUES.length}">${it.words.map(esc).join(' <i aria-hidden="true">/</i> ')}</b></li>`
+    : `<li><b class="c${(i * 7) % HUES.length}">${esc(it.words[0])}</b>${it.work ? ` <span><cite>${esc(it.work)}</cite></span>` : ''}</li>`
   const lessonCard = (l, i) => `<div class="tab-panel lesson-card" data-tab="${i}">
 <p class="label">Lesson ${l.number} · ${esc(l.volume)}</p>
 <h3>${esc(l.title)}</h3>
@@ -632,14 +643,17 @@ function appPage() {
 <ol class="readings">${l.items.map(reading).join('')}</ol>
 <p class="then">${count(l.items.length, 'reading')} and a quiz</p>
 </div>`
+  // two of each, which is what a phone's width holds in a row
+  const someLessons = app.lessons.slice(0, 2), someTopics = app.topics.slice(0, 2)
   let stop = 0
-  const volume = (v) => `<li><span class="vn">${esc(v.name)}</span><span class="dots" aria-hidden="true">${Array.from({ length: v.lessons }, () => `<i${++stop <= app.lessons.length ? ' class="on"' : ''}></i>`).join('')}</span><span class="sr">, ${count(v.lessons, 'lesson')}</span></li>`
+  const volume = (v) => `<li><span class="vn">${esc(v.name)}</span><span class="dots" aria-hidden="true">${Array.from({ length: v.lessons }, () => `<i${++stop <= someLessons.length ? ' class="on"' : ''}></i>`).join('')}</span><span class="sr">, ${count(v.lessons, 'lesson')}</span></li>`
   const tabs = (label, names) => `<div class="tabs" role="group" aria-label="${label}" hidden>${names.map((n, i) => `<button type="button" aria-pressed="${i === 0}">${esc(n)}</button>`).join('')}</div>`
   // the notebook's rows: what the visitor has just read, as the app would file them
   const savedLine = plain(leaf.opening ?? leaf.text)
   const few = shelf.books.filter((b) => b.published).slice(0, 5)
   return `<article class="lesson">
 <h1 class="eyebrow">Nicety for iPhone and Android</h1>
+<p class="thesis">The app has the ${T.books === 100 ? 'hundred' : num(T.books)} Books you can read here, and far more: ${T.lessons === 100 ? 'a hundred' : num(T.lessons)} lessons, a notebook, and over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions. Try a little of it.</p>
 <ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(8)}</ol>
 
 <section class="act a-ask" id="ask" aria-labelledby="ask-h">
@@ -681,14 +695,14 @@ ${quotation(leaf, true)}
 <p class="credit">${esc(leaf.credit.writer)}, <cite>${esc(leaf.credit.work)}</cite></p>
 ${shown.explanation ? `<details><summary>Why it is ${esc(other)}</summary>${paragraphs(shown.explanation)}</details>` : ''}
 </div>
-${wordSheet(lead, `<a href="/nicety/${leafBook.id}/${leaf.code}/">Open this passage</a>`)}
+${wordSheet(lead, '')}
 </section>
 
 <section class="act a-lessons" id="lessons" aria-labelledby="lessons-h">
 <h2 id="lessons-h" class="cue">${num(T.lessons)} lessons</h2>
-<p class="say">Each is twelve readings like those two, then a quiz. These are the first three.</p>
-${tabs('Lessons', app.lessons.map((l) => l.title))}
-${app.lessons.map(lessonCard).join('\n')}
+<p class="say">Each is twelve readings like those two, then a quiz. These are the first two.</p>
+${tabs('Lessons', someLessons.map((l) => l.title))}
+${someLessons.map(lessonCard).join('\n')}
 <ol class="volumes" aria-label="The road: ${num(T.lessons)} lessons in ${app.road.length} volumes">
 ${app.road.map(volume).join('\n')}
 </ol>
@@ -717,11 +731,10 @@ ${app.road.map(volume).join('\n')}
 
 <section class="act a-books" id="books" aria-labelledby="books-h">
 <h2 id="books-h" class="cue">${num(T.books)} Books</h2>
-<p class="say">Read in their best passages, ${num(T.passages)} of them. You can read them here too.</p>
+<p class="say">Read in their best passages, ${num(T.passages)} of them.</p>
 <ul class="few">
-${few.map((b) => `<li>${standing(b, { sizes: '(min-width: 40em) 7em, 18vw', bare: true })}</li>`).join('\n')}
+${few.map((b) => `<li><div class="bk"><span class="stand">${picture('covers', b.id, { alt: `${b.title}, by ${b.writer}`, sizes: '(min-width: 40em) 7em, 18vw' })}</span></div></li>`).join('\n')}
 </ul>
-<p class="to-shelf"><a class="pill" href="/nicety/">Open the shelf</a></p>
 </section>
 
 <section class="act a-tomorrow" id="tomorrow" aria-labelledby="tomorrow-h">
@@ -729,16 +742,16 @@ ${few.map((b) => `<li>${standing(b, { sizes: '(min-width: 40em) 7em, 18vw', bare
 <div class="phone">
 <p class="day" aria-hidden="true" data-tomorrow>Tomorrow</p>
 <p class="clock" aria-hidden="true">9:41</p>
-<a class="note" href="/nicety/${note.book}/${note.code}/"><img src="/nicety/img/icon-book.png" width="40" height="40" alt="Nicety:"><span><b>${esc(note.title)}</b><span class="b">${esc(bookLine)}<br>${esc(quoted.join(' '))}</span></span></a>
+<p class="note"><img src="/nicety/img/icon-book.png" width="40" height="40" alt="Nicety:"><span><b>${esc(note.title)}</b><span class="b">${esc(bookLine)}<br>${esc(quoted.join(' '))}</span></span></p>
 </div>
 <p class="say">Up to four passages a day, if you choose.</p>
 </section>
 
 <section class="act a-topics" id="words" aria-labelledby="words-h">
-<h2 id="words-h" class="cue">${num(T.words)} words</h2>
-<p class="say">And ${num(T.distinctions)} distinctions between them, in ${num(T.topics)} topics. Here are three.</p>
-${tabs('Topics', app.topics.map((t) => t.name))}
-${app.topics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${topicSample(t)}\n</div>`).join('\n')}
+<h2 id="words-h" class="cue">Over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions</h2>
+<p class="say">In ${num(T.topics)} topics. Here are two.</p>
+${tabs('Topics', someTopics.map((t) => t.name))}
+${someTopics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${topicSample(t)}\n</div>`).join('\n')}
 </section>
 
 <section class="act a-end" aria-label="Nicety for iPhone and Android">
@@ -754,7 +767,12 @@ ${app.topics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${top
 function appCss() {
   const slip = worldStyle(app.opening.passage.book).light
   const shown = app.distinction.in_the_books.find((g) => g.word !== app.opening.answer).passages[0]
-  return `<style>.card{${vars(cardLook(false))}}.slip{--hall:${slip.hall};--on:${slip.on};--onsoft:${slip.onsoft}}.a-leaf .page{${vars(bookLook(false, colors[shown.book]))}}</style>`
+  const hues = HUES.map((id, i) => {
+    const a = bookLook(true, colors[id]).accent
+    for (const ground of [DUSK, '#231B15']) if (contrast(a, ground) < 4.5) throw new Error(`Contrast: ${id}'s color reads ${contrast(a, ground).toFixed(2)} on the app page`)
+    return `.c${i}{color:${a}}`
+  }).join('')
+  return `<style>.card{${vars(cardLook(false))}}.slip{--hall:${slip.hall};--on:${slip.on};--onsoft:${slip.onsoft}}.a-leaf .page{${vars(bookLook(false, colors[shown.book]))}}${hues}</style>`
 }
 const DUSK = '#17110D'
 
@@ -940,7 +958,7 @@ for (const [name, title, description] of [
     if (!panel.test(words)) throw new Error('Support: the panel with the address is not where the note form expects it')
     words = words.replace(panel, (m) => `${noteForm(null, '', null)}\n<noscript>\n${m}</noscript>\n`)
   }
-  add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${words}</article>` }))
+  add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n<img class="text-icon" src="/nicety/img/icon-book.png" width="120" height="120" alt="">\n${words}</article>` }))
 }
 
 // Every Book by its title, for a reader who came for one: a plain list, and a box that narrows it.
@@ -948,7 +966,7 @@ for (const [name, title, description] of [
   const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
   const key = (b) => fold(b.title).replace(/^(the|an|a) /, '')
   const list = [...shelf.books].sort((a, b) => key(a).localeCompare(key(b)))
-  const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}">${b.published ? `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></li>`
+  const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}"><img class="tcov" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span>${b.published ? `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></span></li>`
   add('/nicety/books/', page({
     path: '/nicety/books/', kind: 'index', title: 'Find a Book | Nicety',
     description: `All ${shelf.books.length} Books on Nicety by title, from ${list[0].title} to ${list.at(-1).title}, each with its writer.`,
@@ -985,6 +1003,7 @@ const written = []
 const put = async (rel, text) => { await mkdir(dirname(join(OUT, rel)), { recursive: true }); await writeFile(join(OUT, rel), text); written.push(rel) }
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
 for (const [rel, text] of accountFiles) await put(rel, text)
+await put('img/strip.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${shelf.books.length * 10} 60" preserveAspectRatio="none">${hueOrder(shelf.books).map((b, i) => { const h = 34 + [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7) % 24; return `<rect x="${i * 10 + 0.6}" y="${60 - h}" width="8.8" height="${h}" rx="1" fill="${b.color}"/>` }).join('')}</svg>`)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
   ...pages.filter((p) => p.listed).map((p) => p.path),
 ].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join('\n')}\n</urlset>\n`)

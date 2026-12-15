@@ -24,7 +24,7 @@
       out = li; li.classList.add('out'); face.hidden = false
       // the cover stays on the page, however near the edge its spine stands
       const at = li.getBoundingClientRect(), half = face.offsetWidth / 2, mid = at.left + at.width / 2, edge = 8
-      face.style.setProperty('--shift', `${Math.max(edge + half - mid, Math.min(0, innerWidth - edge - half - mid))}px`)
+      li.style.setProperty('--shift', `${Math.max(edge + half - mid, Math.min(0, innerWidth - edge - half - mid))}px`)
     }
     wall.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' }, true)
     wall.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li && finger && e.detail && li !== out && li.querySelector('.face')) { e.preventDefault(); tip(li) } })
@@ -278,6 +278,20 @@
       busy = false; send.removeAttribute('aria-disabled'); send.textContent = was
     })
   }
+  // The size of a passage's text: five steps, kept on this device for the next passage.
+  const size = d.querySelector('.size')
+  if (size && CSS.supports('zoom', '1.2')) {
+    const steps = [0.9, 1, 1.15, 1.3, 1.5], root = d.documentElement
+    let at = steps.indexOf(+getComputedStyle(root).getPropertyValue('--z')); if (at < 0) at = 1
+    const [less, more] = size.querySelectorAll('button')
+    const set = () => { for (const [b, off] of [[less, at === 0], [more, at === steps.length - 1]]) off ? b.setAttribute('aria-disabled', 'true') : b.removeAttribute('aria-disabled') }
+    size.hidden = false; set()
+    size.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b || b.hasAttribute('aria-disabled')) return
+      at += +b.dataset.size; root.style.setProperty('--z', steps[at]); set()
+      try { at === 1 ? localStorage.removeItem('nicety-text') : localStorage.setItem('nicety-text', steps[at]) } catch { /* the size holds for this page */ }
+    })
+  }
   // Find a Book: the list narrows to the titles and writers that hold what is typed.
   const find = d.getElementById('find')
   if (find) {
@@ -303,7 +317,7 @@
       })
       sheet.querySelector('button')?.addEventListener('click', () => { sheet.classList.remove('inline'); word?.focus() })
     }
-    else sheet.querySelector('a').addEventListener('click', () => sheet.hidePopover())
+    else sheet.querySelector('a')?.addEventListener('click', () => sheet.hidePopover())
   }
   // A leaf is not turned from under a note being written: not by a swipe or a key inside the form, and not at all
   // while the note has words in it.
