@@ -7,7 +7,7 @@
     "enabled": true
   },
   // Files are served first; worker/index.js answers only what no file does (it serves the farm for an unknown
-  // address, as "single-page-application" did, but never for /.well-known/ or under /nicety/).
+  // address, as "single-page-application" did, but never for /.well-known/).
   "assets": {
     "binding": "ASSETS"
   },
