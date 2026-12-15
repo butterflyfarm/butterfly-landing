@@ -22,19 +22,21 @@ import './farm.css'
  * What is planted in the garden bed, left to right. The farm grows apps:
  * a plot with a name is sprouting, a plot without one is resting soil.
  * A seedling says nothing until it is touched; then its tag shows `kind`,
- * `name` and `note`, and a name with an `href` leads to the app's own page.
+ * `name` and `note`, and with an `href` its name, and a button reading `go`,
+ * lead to the app's own page.
  * When an app is grown, its story goes here.
  */
-type Plot = { name?: string; kind?: string; note?: string; thanks?: string; href?: string }
+type Plot = { name?: string; kind?: string; note?: string; thanks?: string; href?: string; go?: string }
 const PLOTS: readonly Plot[] = [
   {},
   {
     name: 'Nicety',
     href: '/nicety/',
     kind: 'First seedling',
-    note: 'Still growing. More when it blooms.',
+    note: 'A hundred classic books, one passage at a time.',
     // shown once a visitor has brought it rain and light
-    thanks: 'Thank you for the rain and the light. More when it blooms.',
+    thanks: 'Thank you for the rain and the light.',
+    go: 'Start reading',
   },
   {},
 ]
@@ -1188,6 +1190,11 @@ export default function Farm() {
                   )}
                 </p>
                 <p className="tag__note">{(stage === 3 && growing.thanks) || growing.note}</p>
+                {growing.href && growing.go && (
+                  <a className="tag__go" href={growing.href} tabIndex={open ? undefined : -1}>
+                    {growing.go}
+                  </a>
+                )}
               </div>
             </div>
           </>
