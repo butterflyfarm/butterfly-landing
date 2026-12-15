@@ -219,6 +219,17 @@
         ;[...tabs.children].forEach((x, i) => { x.setAttribute('aria-pressed', String(x === b)); if (x === b) show(i) })
       })
     }
+    // the pictures the app makes to send: one is shown large, and the small ones choose it
+    for (const s of d.querySelectorAll('.shared')) {
+      const img = s.querySelector('.shown img'), src = s.querySelector('.shown source'), picks = s.querySelector('.picks')
+      picks.hidden = false
+      picks.addEventListener('click', (e) => {
+        const b = e.target.closest('button'); if (!b) return
+        const at = '/nicety/img/share/' + b.dataset.pic
+        src.srcset = `${at}-360.avif 360w, ${at}-720.avif 720w`; img.src = at + '.jpg'; img.alt = b.dataset.alt
+        for (const x of picks.children) x.setAttribute('aria-pressed', String(x === b))
+      })
+    }
     // the notebook: its quiz is asked for, and a word answered right can be filed as known
     const book = d.querySelector('.notebook')
     if (book && quiz) {
@@ -242,6 +253,8 @@
     const tell = (t) => { say.textContent = t; say.hidden = !t }
     const none = reply.textContent
     write.hidden = false
+    // reached by "Write to us": the form was not on the page when the browser looked for it
+    if (location.hash === '#note-form' && !write.querySelector('.write-open')) form.scrollIntoView()
     open?.addEventListener('click', () => {
       const shut = form.hidden; form.hidden = !shut; open.setAttribute('aria-expanded', String(shut))
       if (shut) text.focus()

@@ -20,7 +20,7 @@ const SITE = 'https://butterfly.farm'
  *  the link stands), which count installs from the site and track nobody on it. `play`: the Google Play address. */
 const STORE = { url: null, pt: null, play: null }
 /** Names under /nicety/ that are not Books. */
-const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'gone', 'search', 'sitemap.xml', 'words', 'books']
+const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'why', 'gone', 'search', 'sitemap.xml', 'words', 'books']
 /** The Books shown in hand at the top of the shelf, where they are published. */
 
 const json = async (path) => JSON.parse(await readFile(join(DATA, path), 'utf8'))
@@ -80,10 +80,8 @@ function opening(p) {
 const NOT_SHORT = String.raw`(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|Capt|Rev|Hon|vs|etc|i\.e|e\.g))`
 /** Close a quotation left open, so the line reads as a line. */
 const closed = (s) => (s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0) ? s + '”' : s
-const ROMAN = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 'XC'], [50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']]
-const roman = (n) => ROMAN.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v } return s }, '')
-/** A Book's date as its title page gives it: a plain year in Roman numerals, anything else as written. */
-const titleDate = (b) => /^\d{3,4}$/.test(b.date ?? '') ? roman(+b.date) : (b.date ?? (b.year ? roman(b.year) : ''))
+
+const titleDate = (b) => b.date ?? (b.year ? String(b.year) : '')
 const clip = (s, n) => s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:—]$/, '') + '…'
 const firstSentence = (s) => plain(s).match(new RegExp(`^.+?${NOT_SHORT}[.!?]["”’)]?(?=\\s|$)`))?.[0] ?? plain(s)
 const count = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`
@@ -187,6 +185,8 @@ function picture(kind, id, { alt = '', sizes, eager = false, cls = '' }) {
     + `${eager ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}></picture>`
 }
 /** A writer's portrait in its frame; where none is cleared, a plain plate with their initial. */
+/** A print from Nicety's own hand, on its card: decoration, so a screen reader passes it by. */
+const print = (name, cls = '', sizes = '(min-width: 37em) 13em, 9em', lazy = false) => `<span class="print${cls}" aria-hidden="true"><picture><source type="image/avif" srcset="/nicety/img/prints/${name}-240.avif 240w, /nicety/img/prints/${name}-480.avif 480w" sizes="${sizes}"><img src="/nicety/img/prints/${name}.jpg" width="480" height="480" alt=""${lazy ? ' loading="lazy" decoding="async"' : ''}></picture></span>`
 function portrait(id, name, opts, cls = '') {
   const inside = existsSync(join(OUT, 'img/writers', `${id}.jpg`)) ? picture('writers', id, opts)
     : `<span class="plate-initial"${opts.alt ? ` role="img" aria-label="${esc(opts.alt)}"` : ' aria-hidden="true"'}>${esc(name[0])}</span>`
@@ -237,7 +237,7 @@ ${main}
 <div class="strip" aria-hidden="true"></div>
 ${FLOWER}
 <nav aria-label="More">
-<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
+<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/why/">Why Nicety is free</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>${NOTES ? '<a href="/nicety/why/#note-form">Suggestions</a>' : ''}
 </nav>
 <p>© 2026 <a href="/">Butterfly Farm Studio</a> Limited</p>
 </footer>
@@ -362,7 +362,7 @@ function shelfPage(notice = '') {
   const byColor = hueOrder(shelf.books), color = rank(byColor), date = rank([...shelf.books].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title)))
   const writer = rank([...shelf.books].sort((a, b) => a.writer_sort.localeCompare(b.writer_sort) || a.year - b.year))
   let eager = 3
-  return `${notice ? `<p class="notice" role="status">${notice}</p>` : ''}
+  return `${notice ? `<p class="notice" role="status">${print('gone', ' small', '6em')}<span>${notice}</span></p>` : ''}
 <div class="front">
 <div class="hero">
 <h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
@@ -396,7 +396,8 @@ ${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), wr
 <p>The app adds ${ADDS}.</p>
 <p class="app-ways"><a class="pill" href="/nicety/app/">Try a lesson</a> ${stores('shelf') ?? `<span>${SOON}</span>`}</p>
 </div>
-</aside>`
+</aside>
+<p class="why-line">Nicety is free to read and free to use. <a href="/nicety/why/">Why Nicety is free</a></p>`
 }
 /** Each Book's cloth, by its place in the shelf's list: for today's Book, the bands and the spines. At night the
  *  cloths laid out large (today's Book, the bands) are deepened, as a Book's own page is; a spine, like a cover,
@@ -417,7 +418,6 @@ function byline(b) {
 
 function bookPage(b, notice = '') {
   const P = b.passages
-  const words = new Set(P.flatMap((p) => p.words.map((w) => w.word))).size
   const parts = []
   for (const p of P) { if (parts.at(-1)?.part !== p.part) parts.push({ part: p.part, items: [] }); parts.at(-1).items.push(p) }
   const eachItsOwn = parts.length === P.length // a Book of sonnets: every passage is its own part
@@ -427,13 +427,13 @@ function bookPage(b, notice = '') {
   const date = titleDate(b)
   return `<article class="book">
 <header class="hall">
-${notice ? `<p class="notice" role="status">${notice}</p>` : ''}
+${notice ? `<p class="notice" role="status">${print('gone', ' small', '6em')}<span>${notice}</span></p>` : ''}
 <div class="cover">${picture('covers', b.id, { alt: `The cover of ${b.title}`, sizes: '(min-width: 52em) 24em, 72vw', eager: true })}</div>
 <div class="title-page">
 <h1>${esc(b.title)}</h1>
 ${byline(b)}
 <p><a class="pill" href="/nicety/${b.id}/${P[0].code}/">Begin reading</a></p>
-<p class="counts">${date ? `<span class="date${/^[MDCLXVI]+$/.test(date) ? ' roman' : ''}">${esc(date)}</span> <span aria-hidden="true">·</span> ` : ''}<a href="#thread-h">${count(P.length, 'passage')}</a> <span aria-hidden="true">·</span> ${count(words, 'word')}</p>
+<p class="counts">${date ? `<span class="date">${esc(date)}</span> <span aria-hidden="true">·</span> ` : ''}<a href="#thread-h">${count(P.length, 'passage')}</a></p>
 </div>
 </header>
 <div class="sheet">
@@ -489,20 +489,20 @@ function noteForm(page, about, open = 'Write to us about this page') {
   if (!NOTES) return ''
   return `<section class="write" data-endpoint="${esc(notes.endpoint)}"${page ? ` data-page="${esc(JSON.stringify(page))}"` : ''} hidden>
 ${open ? `<p class="write-open"><button type="button" aria-expanded="false" aria-controls="note-form">${open}</button></p>` : ''}
-<form id="note-form" class="note-form" novalidate${open ? ' hidden' : ''}>
-<h2 class="label">A note to us</h2>
-<p class="write-about">${about ? `${about} ` : ''}We read every note and are grateful for each one.</p>
+<form id="note-form" class="note-form${open ? '' : ' plain'}" novalidate${open ? ' hidden' : ' aria-label="A note to us"'}>
+${open ? `<h2 class="label">A note to us</h2>
+<p class="write-about">${about ? `${about} ` : ''}We read every note and are grateful for each one.</p>` : ''}
 <label class="sr" for="note-text">Your note</label>
 <textarea id="note-text" rows="5" maxlength="4000" required placeholder="Anything at all: something you liked, a mistake, an idea"></textarea>
 <div class="kinds" role="group" aria-label="What kind of note it is, if you like">${[['note', 'A note'], ['mistake', 'A mistake'], ['idea', 'An idea']].map(([k, t]) => `<button type="button" aria-pressed="false" data-kind="${k}">${t}</button>`).join('')}</div>
 <label for="note-email">Your email, if you would like a reply</label>
 <input id="note-email" type="email" maxlength="254" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="Optional">
 <div class="trap" aria-hidden="true"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-<p class="sent-with">${page ? 'Sent with your note: which page this is. Nothing else.' : 'Only your note is sent.'} <span data-reply="Your email is used only to reply to this note.">With no email, we cannot reply.</span></p>
+<p class="sent-with">${page ? 'Your note is sent with the name of this page. ' : ''}<span data-reply="Your email is used only to reply to this note.">With no email, we cannot reply.</span></p>
 <p class="note-say" role="alert" hidden></p>
 <p><button type="submit" class="pill">Send</button></p>
 </form>
-<p class="note-done" role="status" tabindex="-1" hidden>Sent. Thank you: we read every note.</p>
+<p class="note-done" role="status" tabindex="-1" hidden>${print('thanks', ' small', '7em', true)}Sent. Thank you: we read every note.</p>
 </section>`
 }
 
@@ -669,9 +669,9 @@ function appPage() {
   const savedLine = plain(leaf.opening ?? leaf.text)
   const few = shelf.books.filter((b) => b.published).slice(0, 5)
   return `<article class="lesson">
-<h1 class="eyebrow">Nicety for iPhone and Android</h1>
+<h1 class="eyebrow">Nicety for iPhone and Android${LIVE ? '' : ' <span>· Coming soon</span>'}</h1>
 <p class="thesis">The app has the ${T.books === 100 ? 'hundred' : num(T.books)} Books you can read here, and far more: ${T.lessons === 100 ? 'a hundred' : num(T.lessons)} lessons, a notebook, and over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions. Try a little of it.</p>
-<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(8)}</ol><script>if('IntersectionObserver' in window)document.currentScript.previousElementSibling.hidden=false</script>
+<ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(9)}</ol><script>if('IntersectionObserver' in window)document.currentScript.previousElementSibling.hidden=false</script>
 
 <section class="act a-ask" id="ask" aria-labelledby="ask-h">
 <div class="slip" data-answer="${esc(o.answer)}">
@@ -718,7 +718,7 @@ ${wordSheet(lead, '')}
 
 <section class="act a-lessons" id="lessons" aria-labelledby="lessons-h">
 <h2 id="lessons-h" class="cue">${num(T.lessons)} lessons</h2>
-<p class="say">Each is twelve readings like those two, then a quiz. These are the first two.</p>
+<p class="say">Each lesson has twelve readings, then a quiz. Here are the first two.</p>
 ${tabs('Lessons', someLessons.map((l) => l.title))}
 ${someLessons.map(lessonCard).join('\n')}
 <ol class="volumes" aria-label="The road: ${num(T.lessons)} lessons in ${app.road.length} volumes">
@@ -755,6 +755,12 @@ ${few.map((b) => `<li><div class="bk"><span class="stand">${picture('covers', b.
 </ul>
 </section>
 
+<section class="act a-share" id="share" aria-labelledby="share-h">
+<h2 id="share-h" class="cue">Share a passage</h2>
+<p class="say">Turn any passage in a Book into a picture to send. Choose the paper, lettering and frame, and add a few words of your own.</p>
+<div class="shared">${((pics) => `<p class="shown"><picture><source type="image/avif" srcset="/nicety/img/share/${pics[0][0]}-360.avif 360w, /nicety/img/share/${pics[0][0]}-720.avif 720w" sizes="(min-width: 60em) 23em, 76vw"><img src="/nicety/img/share/${pics[0][0]}.jpg" width="720" height="900" alt="A picture made in the app: ${pics[0][1]}" loading="lazy" decoding="async"></picture></p>
+<div class="picks" role="group" aria-label="More pictures" hidden>${pics.map(([n, alt], i) => `<button type="button" aria-pressed="${i === 0}" data-pic="${n}" data-alt="A picture made in the app: ${alt}"><img src="/nicety/img/share/${n}-360.avif" width="360" height="450" alt="${alt[0].toUpperCase()}${alt.slice(1)}" loading="lazy" decoding="async"></button>`).join('')}</div>`)([['dickinson', 'four lines by Emily Dickinson in a handwritten face on sage paper, under the note “Happy birthday, dear friend”'], ['jane-eyre', 'a line from Jane Eyre in italic, on sky paper with a ruled frame'], ['twelfth-night', 'three lines from Twelfth Night in copperplate, on dark paper'], ['stray-birds', 'a line from Stray Birds in a fine script, on rose paper with a frame of flowers']])}</div>
+</section>
 <section class="act a-tomorrow" id="tomorrow" aria-labelledby="tomorrow-h">
 <h2 id="tomorrow-h" class="cue">Tomorrow</h2>
 <div class="phone">
@@ -776,6 +782,7 @@ ${someTopics.map((t, i) => `<div class="tab-panel topic" data-tab="${i}">\n${top
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="The Nicety app icon: a small red leather book">
 <p class="name">Nicety</p>
 <p class="store">${stores('app', ' class="pill"') ?? SOON}</p>
+<p class="free"><a href="/nicety/why/">Why Nicety is free</a></p>
 <p class="small">The quotations are in the public domain. The notes, covers and portraits are © 2026 Butterfly Farm Studio Limited.</p>
 </section>
 </article>`
@@ -805,7 +812,7 @@ add('/nicety/', page({
   head: shelfCss() + ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Nicety', url: `${SITE}/nicety/`, publisher: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` } }),
 }))
 add('/nicety/gone/', page({
-  path: '/nicety/gone/', canonical: '/nicety/', noindex: true, kind: 'shelf', title: 'Nicety: the shelf', description: describe,
+  path: '/nicety/gone/', canonical: '/nicety/', noindex: true, kind: 'shelf', title: 'Page not found | Nicety', description: describe,
   main: shelfPage('That page is no longer here. These are the Books on the shelf.'), head: shelfCss(), early: todayFirst(),
 }), false)
 add('/nicety/app/', page({
@@ -923,9 +930,11 @@ const GOOGLE = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335"
 const account = JSON.parse(await readFile(join(HERE, 'account.config.json'), 'utf8'))
 function accountPage(backend) {
   return `<article class="account" data-backend="${backend}" data-config="${esc(JSON.stringify({ firebase: account.firebase, deleteAccount: account.deleteAccount }))}">
+${print('delete-account', ' beside', '7em')}
 <h1>Delete your Nicety account</h1>
 <div class="account-about">
-<p>Deleting your account removes the notebook kept in it at once: your saved words, the words you marked as known, your quiz results, your places in the Books and your progress through the lessons.</p>
+<p>Deleting your account removes the notebook kept in it at once: what you saved, the words you marked as known, your quiz results, your places in the Books and the lessons, and your choice of American or British English.</p>
+<p>We keep only the account’s random ID and the date it was deleted, so that it stays deleted.</p>
 <p>Google, which runs the sign-in, clears its own record of the account from its systems and backups within 180 days.</p>
 <p>A notebook that is on a phone stays on that phone until you remove it there or delete the app.</p>
 <p>Reading here and in the app needs no account.</p>
@@ -952,7 +961,7 @@ function accountPage(backend) {
 </section>
 <section data-step="pending" hidden>
 <h2 tabindex="-1">Your account is being deleted.</h2>
-<p>It will be gone within a day.</p>
+<p>This is taking longer than usual. It will be gone within a day.</p>
 <p><a href="/nicety/">Back to the Books</a></p>
 </section>
 <section data-step="done" hidden>
@@ -967,6 +976,7 @@ function accountPage(backend) {
 for (const [name, title, description] of [
   ['privacy', 'Nicety Privacy Policy', 'Nicety keeps what you do in the app on your phone. An account is optional, and you can delete it at any time.'],
   ['support', 'Nicety Support', 'Help with Nicety, the vocabulary app for iPhone and Android. Write to us from this page.'],
+  ['why', 'Why Nicety is free', 'Why Butterfly Farm Studio makes Nicety free, and how to suggest a Book, a word, a distinction or a feature.'],
 ]) {
   let words = (await readFile(join(HERE, 'pages', `${name}.html`), 'utf8')).replace(/<!--[\s\S]*?-->\n?/, '')
   // Support, once notes are live: the note form, already open, stands where the address was. (The wording around it
@@ -976,7 +986,12 @@ for (const [name, title, description] of [
     if (!panel.test(words)) throw new Error('Support: the panel with the address is not where the note form expects it')
     words = words.replace(panel, (m) => `${noteForm(null, '', null)}\n<noscript>\n${m}</noscript>\n`)
   }
-  add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n<img class="text-icon" src="/nicety/img/icon-book.png" width="120" height="120" alt="">\n${words}</article>` }))
+  // Why: the page ends in the note form, open; where notes are not live, in the address
+  if (name === 'why') words = words.replace('<h2>Suggestions', `${print('letter', ' small', '7em', true)}\n<h2>Suggestions`)
+  if (name === 'why') words += NOTES ? `${noteForm(null, '', null)}\n<noscript><p><a href="mailto:hello@butterfly.farm?subject=Nicety">hello@butterfly.farm</a></p></noscript>\n`
+    : `<p><a href="mailto:hello@butterfly.farm?subject=Nicety">hello@butterfly.farm</a></p>\n`
+  const head = existsSync(join(OUT, 'img/prints', `${name}.jpg`)) ? `${print(name, name === 'why' ? ' lead' : ' beside', name === 'why' ? undefined : '7em')}\n` : ''
+  add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${head}${words}</article>` }))
 }
 
 // Every Book by its title, for a reader who came for one: a plain list, and a box that narrows it.
