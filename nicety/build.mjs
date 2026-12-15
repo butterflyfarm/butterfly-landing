@@ -5,7 +5,7 @@
 //   node nicety/build.mjs
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
-import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
+import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -13,6 +13,13 @@ const HERE = dirname(fileURLToPath(import.meta.url))
 const DATA = join(HERE, 'data')
 const OUT = resolve(HERE, '../public/nicety')
 const SITE = 'https://butterfly.farm'
+// The same pages at two addresses. As written here they stand under butterfly.farm/nicety/; with NICETY_AT=ink they are
+// written for the root of nicety.ink instead, whole, into dist-nicety/ (served by nicety/ink/): every address in what
+// is written loses its /nicety, and nothing else differs but the link to the studio and the default share picture.
+const INK = process.env.NICETY_AT === 'ink'
+const DEST = INK ? resolve(HERE, '../dist-nicety') : OUT
+const STUDIO = INK ? `${SITE}/` : '/'
+const addressed = (text) => !INK ? text : text.replaceAll('butterfly.farm/nicety/', 'nicety.ink/').replace(/(?<![\w.-])\/nicety\//g, '/')
 
 /** The app's two stores: the App Store (iPhone) and Google Play (Android). Until the app is in a store, its address
  *  here is null; with neither, every invitation says the app is coming and opens /nicety/app/.
@@ -201,7 +208,7 @@ const ROOM = { light: { paper: '#F3ECDD' }, dark: { paper: '#19130F' } }
 
 // ---------------------------------------------------------------- the frame of every page
 
-const assetHash = async (name) => createHash('sha1').update(await readFile(join(OUT, name))).digest('hex').slice(0, 8)
+const assetHash = async (name) => createHash('sha1').update(addressed(await readFile(join(OUT, name), 'utf8'))).digest('hex').slice(0, 8)
 const CSS = `/nicety/books.css?v=${await assetHash('books.css')}`
 const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
 /** The arriving page's half of a change of page, in the head since it must be heard before the page is first drawn:
@@ -260,7 +267,7 @@ ${kind === 'leaf' ? `<script>try{var z=+localStorage.getItem('nicety-text');if(z
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}${image ?? '/nicety/img/link-preview.jpg'}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt)}">` : ''}${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta property="og:image" content="${SITE}${image ?? `/nicety/img/link-preview${INK ? '-ink' : ''}.jpg`}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt)}">` : ''}${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
 <meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
@@ -285,7 +292,7 @@ ${main}
 <nav aria-label="More">
 <a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
 </nav>
-<p>© 2026 <a href="/">Butterfly Farm Studio</a> Limited</p>
+<p>© 2026 <a href="${STUDIO}">Butterfly Farm Studio</a> Limited</p>
 </footer>
 </body>
 </html>
@@ -1105,16 +1112,29 @@ if (process.env.NICETY_REHEARSE === '1' || account.deployed || process.env.NICET
 }
 
 // take away what the last run wrote, then write
-const manifest = join(OUT, '.generated.json')
-if (existsSync(manifest)) for (const f of JSON.parse(await readFile(manifest, 'utf8'))) await rm(join(OUT, f), { force: true })
+const manifest = join(DEST, '.generated.json')
+if (INK) {
+  // the whole site, made afresh: the pictures, fonts, stylesheet and scripts, then its own rules for Cloudflare
+  await rm(DEST, { recursive: true, force: true })
+  const made = /(^|\/)(index\.html|sitemap\.xml|\.generated\.json|\.DS_Store|delete-account-(firebase|rehearsal)\.js)$/
+  await cp(OUT, DEST, { recursive: true, filter: (f) => !made.test(f) })
+  for (const f of ['books.css', 'books.js', 'delete-account.js']) await writeFile(join(DEST, f), addressed(await readFile(join(OUT, f), 'utf8')))
+  for (const f of ['_headers', '_redirects', 'robots.txt']) await cp(join(HERE, 'ink', f), join(DEST, f))
+} else if (existsSync(manifest)) for (const f of JSON.parse(await readFile(manifest, 'utf8'))) await rm(join(DEST, f), { force: true })
 const written = []
-const put = async (rel, text) => { await mkdir(dirname(join(OUT, rel)), { recursive: true }); await writeFile(join(OUT, rel), text); written.push(rel) }
+const put = async (rel, text) => {
+  const out = addressed(text)
+  if (INK && /\/nicety\/|butterfly\.farm\/nicety/.test(out)) throw new Error(`${rel} still names the old address`)
+  await mkdir(dirname(join(DEST, rel)), { recursive: true }); await writeFile(join(DEST, rel), out); written.push(rel)
+}
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
 for (const [rel, text] of accountFiles) await put(rel, text)
 await put('img/strip.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${shelf.books.length * 10} 60" preserveAspectRatio="none">${hueOrder(shelf.books).map((b, i) => { const h = 34 + [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7) % 24; return `<rect x="${i * 10 + 0.6}" y="${60 - h}" width="8.8" height="${h}" rx="1" fill="${b.color}"/>` }).join('')}</svg>`)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
   ...pages.filter((p) => p.listed).map((p) => p.path),
 ].map((p) => `<url><loc>${SITE}${p}</loc></url>`).join('\n')}\n</urlset>\n`)
-await writeFile(manifest, JSON.stringify(written))
-await writeFile(join(HERE, '.posters.json'), JSON.stringify(posters))
+if (!INK) {
+  await writeFile(manifest, JSON.stringify(written))
+  await writeFile(join(HERE, '.posters.json'), JSON.stringify(posters))
+}
 console.log(`Nicety: ${pages.length} pages (${books.size} Books, ${[...books.values()].reduce((n, b) => n + b.passages.length, 0)} passages, ${writers.size} writers).`)

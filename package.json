@@ -9,7 +9,10 @@
     "lint": "oxlint",
     "preview": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
-    "nicety": "node nicety/build.mjs"
+    "nicety": "node nicety/build.mjs",
+    "ink": "NICETY_AT=ink node nicety/build.mjs",
+    "ink:preview": "npm run ink && node nicety/ink/preview.mjs",
+    "ink:deploy": "npm run ink && wrangler deploy -c nicety/ink/wrangler.jsonc"
   },
   "dependencies": {
     "react": "^19.2.7",

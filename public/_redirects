@@ -4,6 +4,7 @@
 /hong-kong/* /hk/:splat 301
 /hongkong/* /hk/:splat 301
 
-# Nicety's page on why it is free is gone: what it asked for is on Support.
-/nicety/why /nicety/support/ 302
-/nicety/why/ /nicety/support/ 302
+# Nicety has its own address. Its old ones go to the same page there for good: the app, the stores and other people's
+# links name them, so these two lines stay.
+/nicety https://nicety.ink/ 301
+/nicety/* https://nicety.ink/:splat 301
