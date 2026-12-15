@@ -33,7 +33,7 @@ const PLOTS: readonly Plot[] = [
     name: 'Nicety',
     href: '/nicety/',
     kind: 'First seedling',
-    note: 'A hundred classic books, one passage at a time.',
+    note: 'Grow your vocabulary by reading classic books, one passage at a time.',
     // shown once a visitor has brought it rain and light
     thanks: 'Thank you for the rain and the light.',
     go: 'Start reading',
