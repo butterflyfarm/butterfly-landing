@@ -74,7 +74,6 @@
   .mus{position:relative;width:42px;height:42px;padding:0;border-radius:50%;border:1px solid rgba(255,196,128,.4);background:rgba(9,20,28,.84);color:#b9c6cf;font:inherit;font-size:20px;line-height:1;cursor:pointer;touch-action:manipulation;flex:none}
   .mus::after{content:"";position:absolute;left:9px;right:9px;top:50%;height:2px;margin-top:-1px;border-radius:1px;background:currentColor;transform:rotate(-45deg)}
   .mus.on{color:#fff4df;background:rgba(255,176,84,.42);border-color:rgba(255,206,140,.7)} .mus.on::after{display:none}
-  #drv #dMus{border-radius:50%;color:#b9c6cf;font-size:20px;pointer-events:auto} #drv #dMus.on{color:#fff4df;background:rgba(255,176,84,.42);border-color:rgba(255,206,140,.7)}
   #mNow[hidden]{display:none} #mName{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;letter-spacing:.01em;text-transform:none;color:#ffd9a8} #mName::before{content:"♪ "} #mName.nx{opacity:.55} #more #bNext{flex:0 0 auto}
   #bQ::before{content:"Detail: "}
   #tourS{position:fixed;z-index:7;left:50%;top:max(12px,env(safe-area-inset-top));transform:translate(-50%,-8px);max-width:calc(100vw - 150px);display:flex;align-items:center;gap:10px;padding:9px 12px 9px 16px;border-radius:20px;
@@ -106,7 +105,7 @@
   #ride .rgo2{padding:11px 14px;border-radius:16px;border:1px solid rgba(255,196,128,.45);background:rgba(255,190,110,.1);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}   /* (the whole line from its first stop, whichever stop is chosen above) */
   @media (max-width:560px){#rideDirs button em{display:none}}
   /* a ride (the tram, a bus): Drive as it is, on a fixed route. The steering and the buttons a driver needs are put away; the strip names the next stop */
-  body.busride #dTop,body.busride #dHorn{display:none !important} body.busride #tramS{display:flex}
+  body.busride #dTop,body.busride #dHorn,body.busride #dMus,body.busride #drv #dAuto{display:none !important} body.busride #tramS{display:flex}
   body.busride #dJoy i{transform:none !important}   /* (on a ride a hold is the accelerator and nothing steers: the ring shows the hold, its knob stays put) */
   body.busride #tClock{top:calc(max(12px,env(safe-area-inset-top)) + 64px)} body.busride #tPanel{top:calc(max(12px,env(safe-area-inset-top)) + 52px)}
   @media (max-width:560px){body.busride #tClock{top:calc(max(12px,env(safe-area-inset-top)) + 104px)} body.busride #tPanel{top:calc(max(12px,env(safe-area-inset-top)) + 92px)} body.busride #mini{transform:translateY(34px)}}   /* (the little map clear of the strip, which takes two lines on a phone) */
@@ -391,7 +390,16 @@
   #dFx{position:fixed;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
   #drv #dHorn{position:fixed;z-index:6;right:calc(max(14px,env(safe-area-inset-right)) + 9px);bottom:calc(max(18px,env(safe-area-inset-bottom)) + 12px);width:66px;height:66px;border-radius:50%;padding:0;
     border:2px solid rgba(255,196,128,.55);background:rgba(9,20,28,.9);color:#f3d9b4;touch-action:none;user-select:none;-webkit-user-select:none;box-shadow:0 4px 16px rgba(0,0,0,.45);-webkit-backdrop-filter:none;backdrop-filter:none}
-  #dHorn b{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+  /* the music above the horn and Auto beside it, the same size: Auto is there once a destination is chosen */
+  #drv #dMus,#drv #dAuto{position:fixed;z-index:6;right:calc(max(14px,env(safe-area-inset-right)) + 9px);bottom:calc(max(18px,env(safe-area-inset-bottom)) + 92px);width:66px;height:66px;border-radius:50%;padding:0;
+    border:2px solid rgba(255,196,128,.55);background:rgba(9,20,28,.9);color:#f3d9b4;font-size:30px;pointer-events:auto;touch-action:manipulation;user-select:none;-webkit-user-select:none;box-shadow:0 4px 16px rgba(0,0,0,.45);-webkit-backdrop-filter:none;backdrop-filter:none}
+  #drv #dMus:not(.on){color:#b9c6cf} #drv #dMus::after{left:15px;right:15px} #drv #dMus.on{color:#241405;background:rgba(255,176,84,.95);border-color:rgba(255,220,170,.9)}
+  #drv #dAuto{display:none;right:calc(max(14px,env(safe-area-inset-right)) + 89px);bottom:calc(max(18px,env(safe-area-inset-bottom)) + 12px);border-color:rgba(140,215,255,.7);color:#d6f0ff} body.navving #drv #dAuto{display:grid;place-items:center;font-size:11px;line-height:1}
+  /* the hint keeps clear of those buttons: above them on an upright phone, between the edges on a wide one */
+  @media (orientation:portrait) and (max-width:700px){body.driving:not(.busride):not(.cruising) #hint#hint{bottom:calc(max(18px,env(safe-area-inset-bottom)) + 172px)}}
+  @media (orientation:landscape) and (max-height:520px){body.driving:not(.busride):not(.cruising) #hint#hint{max-width:calc(100vw - 270px)}}
+  #drv #dAuto.on{background:rgba(64,170,220,.95);border-color:#d6f3ff;color:#fff}
+  #dHorn b,#dAuto b{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
   #drv #dHorn.hot{background:rgba(255,176,84,.95);color:#241405}
   #drv #dHorn.pop{animation:hornPop .32s cubic-bezier(.2,1.5,.4,1)}
   #dHorn::after{content:'';position:absolute;inset:-2px;border-radius:50%;border:3px solid rgba(255,206,140,.95);opacity:0;pointer-events:none}
@@ -404,7 +412,7 @@
   #dCombo em{font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#fff4df;margin-top:2px}
   #dCombo.pop b{animation:cbPop .22s ease-out}
   @keyframes cbPop{from{transform:scale(1.35)}to{transform:scale(1)}}
-  body.garage #dHorn,body.garage #dCombo,body.garage #dFx,body.navopen #dHorn{display:none}
+  body.garage #dHorn,body.garage #dCombo,body.garage #dFx,body.navopen #dHorn,body.garage #drv #dMus,body.navopen #drv #dMus,body.garage #drv #dAuto,body.navopen #drv #dAuto{display:none}
   #mini{position:fixed;z-index:6;left:max(12px,env(safe-area-inset-left));top:calc(max(10px,env(safe-area-inset-top)) + 54px);width:156px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;touch-action:manipulation}
   #mmC{display:block;width:156px;height:156px;border-radius:50%;box-shadow:0 2px 12px rgba(0,0,0,.55)}
   #mmD{max-width:100%;padding:3px 9px;border-radius:9px;background:rgba(9,20,28,.66);color:#fff4df;font-size:10px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -525,8 +533,8 @@
 <div id="bigs"><button id="bigDrive" class="big" type="button" aria-label="Drive around Hong Kong Island"><i><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="24" cy="24" r="4.5" fill="currentColor"/><path d="M8 21.5c5-2.6 10.4-3.6 16-3.6s11 1 16 3.6M24 28.5v11.5M20 26l-9.5 9M28 26l9.5 9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></i><span><b>Drive</b><em>Every street on the island</em></span></button><button id="bPlaces" class="big sm" type="button" aria-label="Places: search, fly or drive anywhere on the island"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 4.2a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6Z"/></svg></i><span><b>Places</b><em>Search, fly or drive there</em></span></button><button id="bRide" class="big" type="button" aria-label="Ride: the tram, a bus or a minibus along its real route"><i><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M6.5 4.5h11a2 2 0 0 1 2 2v9.5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2V6.500a2 2 0 0 1 2-2ZM4.500 11.500h15M4.500 8h15M8 18l-1 2.500M16 18l1 2.500M8 15h.010M16 15h.010"/></svg></i><span><b>Ride</b><em>The tram, buses and minibuses</em></span></button><button id="bCruise" class="big" type="button" aria-label="Cruise: a junk or a yacht round the island's shore"><i><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M2.500 17.500h19l-2.300 3.500H4.800L2.500 17.500ZM12 3v12M12 4.500l6.500 10H12M10 7.500l-4.800 7H10"/></svg></i><span><b>Cruise</b><em>A junk or a yacht round the shore</em></span></button><button id="bTour" class="big sm" type="button" aria-label="Tour: a flight round the island"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></i><span><b>Tour</b><em>Sit back and watch</em></span></button><button id="bReset" class="big sm" type="button" aria-label="Whole island: back to the full view"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></i><span><b>Island</b><em>The whole view</em></span></button></div>
 <div id="drv"><div id="dTop"><button id="dExit" title="Stop driving (Esc)" aria-label="Stop driving">✕</button><button id="dNavB" title="Go somewhere" aria-label="Navigate"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 1 7 7c0 4.9-5.6 11.2-6.3 12a1 1 0 0 1-1.4 0C10.6 20.2 5 13.9 5 9a7 7 0 0 1 7-7zm0 4.2A2.8 2.8 0 1 0 12 11.8 2.8 2.8 0 0 0 12 6.2z"/></svg></button><button id="dCar" title="Change vehicle (G)" aria-label="Change vehicle"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M5 11l1.5-4.2A2 2 0 0 1 8.4 5.5h7.2a2 2 0 0 1 1.9 1.3L19 11h.5A1.5 1.5 0 0 1 21 12.5V17h-2v1.5a1 1 0 0 1-2 0V17H7v1.5a1 1 0 0 1-2 0V17H3v-4.5A1.5 1.5 0 0 1 4.5 11zm2.2 0h9.6l-1.1-3.2a.5.5 0 0 0-.5-.3H8.8a.5.5 0 0 0-.5.3zM6.5 15a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6zm11 0a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6z"/></svg></button><button id="dHelp" type="button" title="Controls" aria-label="Controls">?</button>
   <div id="dInfo"><span id="dSt"></span><span id="dNx"><i id="dArr">↑</i><b id="dNxD"></b><em id="dNxN"></em></span><span id="dGo"><i>➤</i><em></em></span></div>
-  <div id="dSide"><div id="dSpdBox"><b id="dSpd">0</b><small>km/h</small><i id="dFlow" title="Earned speed: it builds while you keep going fast, and from near misses, drifts, jumps and knocks"><u></u></i></div><button id="dU" title="Turn round on the spot (U)">U-turn</button><button id="dMus" class="mus" type="button" aria-pressed="false" title="Music, on or off" aria-label="Music, on or off">♪</button></div></div>
-  <canvas id="dFx" aria-hidden="true"></canvas><div id="dInd" aria-hidden="true"></div><div id="dTurn"><button id="dTL" type="button" title="Turn left at the next junction" aria-label="Turn left at the next junction">◀</button><button id="dTR" type="button" title="Turn right at the next junction" aria-label="Turn right at the next junction">▶</button></div><button id="dHorn" title="Horn: traffic ahead jumps aside (H)" aria-label="Horn"><b>Horn</b></button><div id="dCombo" aria-live="off"><b id="dComboN"></b><em>combo</em></div>
+  <div id="dSide"><div id="dSpdBox"><b id="dSpd">0</b><small>km/h</small><i id="dFlow" title="Earned speed: it builds while you keep going fast, and from near misses, drifts, jumps and knocks"><u></u></i></div><button id="dU" title="Turn round on the spot (U)">U-turn</button></div></div>
+  <canvas id="dFx" aria-hidden="true"></canvas><div id="dInd" aria-hidden="true"></div><div id="dTurn"><button id="dTL" type="button" title="Turn left at the next junction" aria-label="Turn left at the next junction">◀</button><button id="dTR" type="button" title="Turn right at the next junction" aria-label="Turn right at the next junction">▶</button></div><button id="dHorn" title="Horn: traffic ahead jumps aside (H)" aria-label="Horn"><b>Horn</b></button><button id="dMus" class="mus" type="button" aria-pressed="false" title="Music, on or off" aria-label="Music, on or off">♪</button><button id="dAuto" type="button" aria-pressed="false" title="Auto: the car drives itself to the destination (P)" aria-label="Auto drive"><b>Auto</b></button><div id="dCombo" aria-live="off"><b id="dComboN"></b><em>combo</em></div>
   <div id="mini" title="Tap for the whole island"><canvas id="mmC"></canvas><span id="mmD"></span></div><div id="isle"><div class="ic"><div class="ih"><b>Hong Kong Island</b><button id="isleGo" type="button">Choose destination</button><button id="isleX" type="button" aria-label="Close the map">✕</button></div><canvas id="isleC" aria-label="Map of Hong Kong Island: where you are, your route, and the places to drive to"></canvas></div></div><div id="dJoy"><i></i></div><div id="dTun"></div><div id="dMsg"></div>
   <div id="dash" data-step="a" role="dialog" aria-label="Random run"><div class="dc">
     <div id="dashA" class="ds"><b class="dh">Random run</b>
@@ -2586,8 +2594,8 @@ renderer.info.autoReset = false; renderer.toneMapping = THREE.ACESFilmicToneMapp
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(36, 1, 50, 160000);
 const QUALS = [
-  { name: 'Low', dpr: 1, msaa: 0, bloom: false, traffic: .35, detail: .55, pcf: 0, refl: 0, ao: false, sh: 2048 },
-  { name: 'Medium', dpr: 1.5, msaa: 2, bloom: true, traffic: .7, detail: .8, pcf: 1, refl: .35, ao: true, sh: 2048 },
+  { name: 'Low', dpr: 1.5, msaa: 2, bloom: false, traffic: .35, detail: .55, pcf: 0, refl: 0, ao: false, sh: 2048 },
+  { name: 'Medium', dpr: 1.6, msaa: 2, bloom: true, traffic: .7, detail: .8, pcf: 1, refl: .35, ao: true, sh: 2048 },
   { name: 'High', dpr: 2, msaa: 4, bloom: true, traffic: 1, detail: 1, pcf: 1, refl: .5, ao: true, sh: 4096 },
 ];
 let qi = 2, Q = QUALS[qi];
@@ -3027,7 +3035,21 @@ function trafSet(A, B, data, W, rows, tex) {
   const S = { A: g.attributes.aA.array, B: g.attributes.aB.array, data, W, rows, aH, mesh: m, hash: null, rowInst: null, i: TRAFS.length }; TRAFS.push(S); trafDetail(DRIVE.on); return S;
 }
 /* the full bodies are drawn only while driving; from the map view each vehicle is its hull alone, as a plain box (a fifth of the vertices) */
-function trafDetail(on) { for (const S of TRAFS) S.mesh.geometry.setDrawRange(0, on ? Infinity : 36); }
+function trafDetail(on) { for (const S of TRAFS) { if (!S.full) S.full = S.mesh.geometry; S.full.setDrawRange(0, 36); S.mesh.geometry = on ? trafNearGeo(S) : S.full; S.nT = -9; } if (on) trafNear(); }
+/* while driving only the vehicles within 1.6 km of the car are handed to the graphics chip: all 27,000 of the island were worked out for every picture, two
+   fifths of everything drawn, and from the street nearly none of them can be seen. The list is made again once a second, and at once when one is hit */
+const NEARV = { R: 1600, cap: 9000 };
+function trafNearGeo(S) { if (S.near) return S.near; const f = S.full, g = S.near = new THREE.InstancedBufferGeometry(); for (const k of ['position', 'normal', 'aPt']) g.setAttribute(k, f.getAttribute(k)); g.setIndex(f.index);
+  const n = Math.min(NEARV.cap, S.A.length / 4); for (const [k, w] of [['aA', 4], ['aB', 4], ['aH', 1]]) g.setAttribute(k, new THREE.InstancedBufferAttribute(new Float32Array(n * w), w).setUsage(THREE.DynamicDrawUsage)); g.instanceCount = 0; return g; }
+function trafNear() {
+  const car = DRIVE.car, T = ST.t, cx = car ? car.x : cam.tx, cz = car ? car.z : cam.tz, R2 = NEARV.R * NEARV.R, uT = DYN.uTraffic.value;
+  for (const S of TRAFS) { if (!S.near || S.mesh.geometry !== S.near || (T - S.nT < 1 && T >= S.nT && S.hV === S.aH.version)) continue; S.nT = T; S.hV = S.aH.version;
+    const { A, B, data, W, near: g } = S, H = S.aH.array, a = g.attributes.aA, b = g.attributes.aB, h = g.attributes.aH, cap = h.count; let n = 0;
+    for (let k = 0, o = 0; k < H.length && n < cap; k++, o += 4) { if (!H[k]) { if (B[o + 1] >= uT) continue;
+        const tt = A[o + 1] + T * A[o + 2], t = tt - Math.floor(tt), cnt = B[o + 3], i = Math.min(((B[o + 2] > 0 ? t : 1 - t) * (cnt - 1)) | 0, cnt - 2), q = (A[o] * W + i) * 4, dx = data[q] - cx, dz = data[q + 2] - cz; if (dx * dx + dz * dz > R2) continue; }
+      const m = n * 4; a.array[m] = A[o]; a.array[m + 1] = A[o + 1]; a.array[m + 2] = A[o + 2]; a.array[m + 3] = A[o + 3]; b.array[m] = B[o]; b.array[m + 1] = B[o + 1]; b.array[m + 2] = B[o + 2]; b.array[m + 3] = B[o + 3]; h.array[n++] = H[k]; }
+    g.instanceCount = n; a.needsUpdate = b.needsUpdate = h.needsUpdate = true; }
+}
 function makeTraffic() {
   const W = 512, pieces = [];
   for (const r of ROADS) { for (let s = 0; s < r.n - 12; s += W - 1) pieces.push({ r, s, cnt: Math.min(W, r.n - s) }); }
@@ -3997,7 +4019,7 @@ async function busPlan(B) {
   const stops = B.ln.stops, sAt = []; { let s = 0; for (const q of stops) { const r = near(q[0], q[1], Math.max(0, s - 30), s + 2500); s = r[1]; sAt.push(s); } }
   /* the junction of the street map nearest the path just after the boarding stop: the bus is put down there */
   const s0 = sAt[B.from]; let node = -1, nd = 60, sN = s0; N.forEach((q, i) => { if (!q.adj.length || Math.abs(q.x - stops[B.from][0]) > 260 || Math.abs(q.z - stops[B.from][1]) > 260) return; const r = near(q.x, q.z, s0 - 20, s0 + 160); if (r[0] < 9 && r[1] - s0 + r[0] * 4 < nd + 400 && (node < 0 || r[1] < sN)) { node = i; sN = r[1]; } });
-  const rail = !!B.ln.rail; if (node < 0 && !rail) return false;
+  const rail = !!B.ln.rail, walk = !rail && node >= 0; let u0;
   const total = cum[np - 1], legs = []; let steps = [], prev = -1, s = sN, k = B.from + 1, tick = performance.now(), first = null, skip1 = false, turned = false;
   if (rail) {
     /* a tram keeps to its rails, and the street map does not have them: in a wide street it has the carriageways either side of them, and through part
@@ -4014,7 +4036,8 @@ async function busPlan(B) {
       N.push({ x: xs[n], z: zs[n], adj: [e.i], core: true }); N[pn].adj.push(e.i); E.push(e); const st = { c: e.i, d: 1, nd: pn }; legs.push({ stop: j, steps: [st], goal: e.b }); if (!first) first = st; pn = e.b; }
     k = stops.length;
   }
-  for (let guard = 0; !rail && guard < 6000 && k < stops.length; guard++) {
+  const lastSt = a => { let t = a[a.length - 1]; for (let g = legs.length - 1; !t && g >= 0; g--) t = legs[g].steps[legs[g].steps.length - 1]; return t || first; };
+  for (let guard = 0; walk && guard < 6000 && k < stops.length; guard++) {
     if (performance.now() - tick > 6) { await b3dBreath(); tick = performance.now(); if (DRIVE.bus !== B) return false; }
     /* of the roads leaving this junction, the one that keeps closest to the path ahead */
     const sH = Math.max(s, near(N[node].x, N[node].z, s - 12, s + 90)[1]); let best = -1, bsc = 15, bS = s; for (const c of N[node].adj) { const e = E[c]; if (c === prev || e.dead || e.a === e.b) continue; const fwd = e.a === node; if (!fwd && e.ow) continue; let sc = 0, far = s;
@@ -4022,24 +4045,40 @@ async function busPlan(B) {
       /* and it must get on along the path: a short cross street that happens to end on the path (a tram's rails lie some metres from the carriageway's middle in a wide street) is not the way on */
       if (far < s - 2) sc += 30; else sc += clamp(1 - (far - sH) / Math.min(e.L, 40), 0, 1) * 12; if (sc < bsc) { bsc = sc; best = c; bS = far; } }
     if (best < 0) {   /* the street map has no such road here (a bus lane, a terminus): find the way to the path 160 m on by the ordinary route finder, and carry on from there */
-      let tS = Math.min(total, s + 160), ti = 0; while (ti < np - 2 && cum[ti + 1] < tS) ti++; const q = prev >= 0 ? prev : N[node].adj[0], qd = E[q].b === node ? 1 : -1; let r = navRoute(q, qd, qd > 0 ? E[q].L - .2 : .2, P[ti * 2], P[ti * 2 + 1]);
+      let tS = Math.min(total, s + 160), ti = 0; while (ti < np - 2 && cum[ti + 1] < tS) ti++; const bk = skip1 ? lastSt([]) : null, q = prev >= 0 ? prev : bk ? bk.c : N[node].adj[0], qd = (E[q].b === node) !== !!bk ? 1 : -1, qu = E[q].b === node ? E[q].L - .2 : .2; let r = navRoute(q, qd, qu, P[ti * 2], P[ti * 2 + 1]);   /* (just turned round: it faces back along the road it came by) */
       if (r && !r.turn && r.steps.reduce((a, st) => a + E[st.c].L, 0) > 900) r = { turn: true, steps: [] };   /* (a way round of a kilometre to reach a spot 160 m off is no way: the line turns back here) */
       if ((!r || r.turn) && tS < total && !turned) {   /* the line doubles back here (the end of a spur, or a roundabout the street map has as a plain junction): a stretch ends here, at a turning place that is no stop, and the bus sets off again facing the other way on the road it came by */
         legs.push({ stop: -1, x: N[node].x, z: N[node].z, steps, goal: node, turn: true }); steps = []; s += 3; prev = -1; skip1 = turned = true; continue; }
       /* still no way on: the street map may lack a longer stretch of what the bus runs on (a bus lane, a flyover of its own). The route finder is asked for the
          path farther on, a way round of not much more than the stretch it leaves out; only if that fails too does the line end here */
-      if ((!r || r.turn || !r.steps.length) && tS < total) { for (const ahead of [400, 800, 1400]) { if (s + ahead >= total) break; let tj = 0; while (tj < np - 2 && cum[tj + 1] < s + ahead) tj++; const rr = navRoute(q, qd, qd > 0 ? E[q].L - .2 : .2, P[tj * 2], P[tj * 2 + 1]);
+      if ((!r || r.turn || !r.steps.length) && tS < total) { for (const ahead of [400, 800, 1400]) { if (s + ahead >= total) break; let tj = 0; while (tj < np - 2 && cum[tj + 1] < s + ahead) tj++; const rr = navRoute(q, qd, qu, P[tj * 2], P[tj * 2 + 1]);
           if (rr && !rr.turn && rr.steps.length && rr.steps.reduce((a, st) => a + E[st.c].L, 0) < ahead * 2 + 600) { r = rr; tS = s + ahead; break; } } }
       if (!r || r.turn || !r.steps.length || tS >= total) { B.brk = [Math.round(s), Math.round(total), Math.round(N[node].x), Math.round(N[node].z)]; break; }
-      turned = false; for (const st of r.steps) { steps.push(st); if (!first) first = st; } const l = r.steps[r.steps.length - 1]; prev = l.c; node = l.d > 0 ? E[l.c].b : E[l.c].a; s = Math.max(s + 20, near(N[node].x, N[node].z, s, tS + 200)[1]); }
-    else { const e = E[best], d = e.a === node ? 1 : -1, st = { c: best, d, nd: node }; if (skip1) skip1 = false; else steps.push(st); if (!first) first = st; prev = best; node = d > 0 ? e.b : e.a; s = Math.max(s, bS); turned = false; }
+      turned = skip1 = false; for (const st of r.steps) { steps.push(st); if (!first) first = st; } const l = r.steps[r.steps.length - 1]; prev = l.c; node = l.d > 0 ? E[l.c].b : E[l.c].a; s = Math.max(s + 20, near(N[node].x, N[node].z, s, tS + 200)[1]); }
+    else { const e = E[best], d = e.a === node ? 1 : -1, st = { c: best, d, nd: node }; if (skip1) { skip1 = false; const l = legs[legs.length - 1], t = lastSt(l.steps); if (t && t.c !== best) { legs.pop(); steps = l.steps; steps.push(st); } }   /* (it turned round, so it stands on this road already. If the way on is another road after all, there was no turning: it drives on) */ else steps.push(st); if (!first) first = st; prev = best; node = d > 0 ? e.b : e.a; s = Math.max(s, bS); turned = false; }
     while (k < stops.length && s >= sAt[k] - 4) { legs.push({ stop: k, steps, goal: node }); steps = []; k++; }
+  }
+  /* where the line's own path cannot be followed on the street map (a bus lane or a terminus it lacks, or no junction by the stop), the bus goes on from
+     stop to stop by the ordinary route finder, as a driver sent another way would; a stop that cannot be got to, or only by a long way round, is passed over.
+     (It used to say that no road was found, at one stop in eleven, or to end the ride before the end of the line) */
+  if (!rail && k < stops.length) {
+    let q = prev, qd = 1, u = 0;
+    if (q < 0 && legs.length && legs[legs.length - 1].turn) { const l = legs.pop(); steps = l.steps; const t = lastSt(steps); q = t ? t.c : -1; }   /* (it had just turned round, and found no way on from there either: as if it had not) */
+    if (q >= 0) { qd = E[q].b === node ? 1 : -1; u = qd > 0 ? E[q].L - .2 : .2; }
+    for (let pass = 0; pass < 2; pass++) { if (pass) { if (q < 0 || legs.length) break; q = -1; steps = []; first = null; }   /* (from a one-way road with no way out of it: once more, from where the bus was put down) */
+    for (let j = k; j < stops.length; j++) { await b3dBreath(); if (DRIVE.bus !== B) return false; const X = stops[j][0], Z = stops[j][1], far = r => r.steps.reduce((a, st) => a + E[st.c].L, 0); let r = null;
+      if (q < 0) {   /* (not under way yet: from where it was put down, whichever way along that road is the quicker) */
+        const c = DRIVE.car, e = E[c.e], o = [1, -1].filter(d => d > 0 || !e.ow).map(d => [d, navRoute(c.e, d, c.u, X, Z)]).filter(w => w[1] && !w[1].turn).sort((a, b) => a[1].secs - b[1].secs)[0]; if (!o || (j < stops.length - 1 && far(o[1]) > Math.hypot(c.x - X, c.z - Z) * 4 + 2500)) continue;
+        q = c.e; qd = o[0]; u = u0 = c.u; r = o[1]; first = { c: q, d: qd, nd: qd > 0 ? e.a : e.b }; steps = [first]; node = qd > 0 ? e.b : e.a; }
+      else { r = navRoute(q, qd, u, X, Z); if (!r || ((j < stops.length - 1 || legs.length) && far(r) > Math.hypot(N[node].x - X, N[node].z - Z) * 4 + 2500)) continue; if (r.turn) { legs.push({ stop: -1, x: N[node].x, z: N[node].z, steps, goal: node, turn: true }); steps = []; } }
+      for (const st of r.steps) steps.push(st); if (r.steps.length) { const l = r.steps[r.steps.length - 1]; q = l.c; qd = l.d; node = qd > 0 ? E[q].b : E[q].a; u = qd > 0 ? E[q].L - .2 : .2; } legs.push({ stop: j, steps, goal: node }); steps = []; } if (legs.some(l => l.stop >= k)) break; }
+    k = stops.length; B.byRoute = true;
   }
   while (legs.length && legs[legs.length - 1].stop < 0) legs.pop();   /* (a turning place with nothing after it) */
   if (steps.length && k < stops.length) legs.push({ stop: stops.length - 1, steps, goal: node });   /* (what was walked beyond the last stop reached: on to the end of the line) */
   if (!legs.length || !first) return false;
   /* the bus put on its first road, facing the way it will go */
-  const car = DRIVE.car, e = E[first.c]; car.e = first.c; car.d = first.d; car.u = first.d > 0 ? Math.min(2, e.L / 2) : Math.max(e.L - 2, e.L / 2); car.v = 0; car.yaw = dTan(e, car.u) + (car.d < 0 ? PI : 0); car.yC = undefined; DRIVE.camY = DRIVE.camG = undefined; DRIVE.queue = []; DRIVE.lock = null; DRIVE.req = null;
+  const car = DRIVE.car, e = E[first.c]; car.e = first.c; car.d = first.d; car.u = u0 !== undefined ? u0 : first.d > 0 ? Math.min(2, e.L / 2) : Math.max(e.L - 2, e.L / 2); car.v = 0; car.yaw = dTan(e, car.u) + (car.d < 0 ? PI : 0); car.yC = undefined; DRIVE.camY = DRIVE.camG = undefined; DRIVE.queue = []; DRIVE.lock = null; DRIVE.req = null;
   if (rail) car.lat = 1.6;
   legs[0].steps = legs[0].steps.slice(1); B.legs = legs; B.km = (total - sN) / 1000; return true;
 }
@@ -5240,10 +5279,11 @@ const AUTO_KMH = [150, 140, 110, 100, 90, 80, 65, 45, 40];   /* self-driving cru
 /* the self-driving pace: fast. Flat out for the road, braking hard and late only for bends, the turn at the next junction and the
    destination. It does not yield to traffic: anything in the way gets knocked flying. After arriving it stops and stays there */
 function autoPilot(car, e, plan, vmax, V, dt) {
-  const BUS = DRIVE.bus, sp = car.v, LAT = BUS ? 2.6 : 8, DEC = BUS ? 2.4 : 7, cruise = BUS ? Math.min(vmax * .95, AUTO_KMH[e.c] / 3.6 * .62, 15) : Math.min(vmax * .95, AUTO_KMH[e.c] / 3.6); let vt = cruise;   /* (left to itself a ride keeps a bus's pace and takes its bends gently; the accelerator is the passenger's) */   /* (a bus takes its bends and its stops gently, and keeps a bus's pace) */
+  const BUS = DRIVE.bus, sp = car.v, LAT = BUS ? 2.6 : 3.6, DEC = BUS ? 2.4 : 3.4, cruise = BUS ? Math.min(vmax * .95, AUTO_KMH[e.c] / 3.6 * .62, 15) : Math.min(vmax * .95, AUTO_KMH[e.c] / 3.6 * .7); let vt = cruise;   /* (left to itself a ride keeps a bus's pace and takes its bends gently; the accelerator is the passenger's) */   /* (a bus takes its bends and its stops gently, and keeps a bus's pace) */
   if (BUS && !DRIVE.nav && !DRIVE.autoStop) { if (BUS.legs && BUS.wait && ST.t > BUS.wait && BUS.li < BUS.legs.length) { BUS.vt = undefined; BUS.acc = 0; if (BUS.board && ST.t < BUS.board + 12 && !b3dSettled(car.x, car.z)) return { thr: 0, brk: 1 };   /* (not before the buildings round the first stop are in, or twelve seconds) */ BUS.board = 0; BUS.wait = 0; busRun(BUS); } return { thr: 0, brk: 1 }; }
-  if (DRIVE.autoStop) { if (sp < .5) { DRIVE.autoStop = false; if (BUS) { BUS.wait = BUS.held ? 1e12 : ST.t + (BUS.turning ? .8 : .3); return { thr: 0, brk: 1 }; }   /* (stopped because it was asked to: it waits to be told to go on) */ setAuto(false); return { thr: 0, brk: 0 }; } return BUS ? { thr: 0, brk: 0, acc: BUS.acc = lerp(BUS.acc || 0, -clamp(sp * 1.2, 1.2, 3.2), 1 - Math.exp(-dt * 5)) } : { thr: 0, brk: sp > 4 ? 1 : 0 }; }   /* (arrived: the car stops and stays where it is, the wheel handed back. Nothing is chosen for you and no screen comes up: the pin button is there for the next place) */
+  if (DRIVE.autoStop) { if (sp < .5) { DRIVE.autoStop = false; if (BUS) { BUS.wait = BUS.held ? 1e12 : ST.t + (BUS.turning ? .8 : .3); return { thr: 0, brk: 1 }; }   /* (stopped because it was asked to: it waits to be told to go on) */ setAuto(false); return { thr: 0, brk: 0 }; } const Y = BUS || car; return { thr: 0, brk: 0, acc: Y.acc = lerp(Y.acc || 0, -clamp(sp * 1.2, 1.2, BUS ? 3.2 : 4.5), 1 - Math.exp(-dt * 5)) }; }   /* (arrived: the car stops and stays where it is, the wheel handed back. Nothing is chosen for you and no screen comes up: the pin button is there for the next place) */
   if (!DRIVE.nav) return { thr: 0, brk: 0 };
+  if (!BUS && DRIVE.nav.turn) { if (sp < 1.2) { dUturn(); return { thr: 0, brk: 0, acc: car.acc = 0 }; } return { thr: 0, brk: 0, acc: car.acc = lerp(car.acc || 0, -4, 1 - Math.exp(-dt * 5)) }; }   /* (the way is back the other way: it stops and turns round) */
   /* bends on this road up to 90 m ahead: the speed each one allows (sideways grip LAT), less what there is room to brake off before it */
   /* (the way ahead runs on through the planned turn and along the road it leaves by: a corner just past the junction is seen in time,
      and no turn is taken faster than the tyres would hold) */
@@ -5257,7 +5297,7 @@ function autoPilot(car, e, plan, vmax, V, dt) {
   /* the destination */
   const left = navLeft(); vt = Math.min(vt, Math.sqrt(2 * (BUS ? 2.2 : 5) * Math.max(0, left - 6)) + 2);
   /* a ride keeps its distance from the vehicle ahead (not on Fast, which is full speed whatever is in the way) */
-  if (BUS && !BUS.boost && NT.on && NT.pGap && NT.pGap[0] < 90) vt = Math.min(vt, Math.sqrt(Math.max(0, NT.pGap[1]) ** 2 + 4.4 * Math.max(0, NT.pGap[0] - 3)));
+  if (!(BUS && BUS.boost) && NT.on && NT.pGap && NT.pGap[0] < 90) vt = !BUS ? Math.min(vt, (g => g > 0 ? Math.sqrt(Math.max(0, NT.pGap[1]) ** 2 + 5 * g) : Math.max(0, NT.pGap[1] * (1 + g * .12)))(NT.pGap[0] - 3.5 - sp * .4)) : Math.min(vt, Math.sqrt(Math.max(0, NT.pGap[1]) ** 2 + 4.4 * Math.max(0, NT.pGap[0] - 3)));
   const clear = vt >= cruise - .5;   /* nothing ahead to slow for: a car running over its cruising speed (after a burst of boost) coasts down and does not brake */
   /* a ride is not driven by pedals pressed all the way or not at all: that gave a bus the full throttle (12 m/s2) and the full brake (11 m/s2) of the game
      in turn, a lurch at every bend and a shiver at cruising speed. It is given the acceleration itself: towards the speed wanted, gently, within what a bus does */
@@ -5265,12 +5305,15 @@ function autoPilot(car, e, plan, vmax, V, dt) {
      acceleration itself changes over a quarter of a second, not in a frame) */
   if (BUS) { const g = BUS.gear ?? 2; if (g === 0) vt = 0; else if (g === 1) vt = Math.min(vt, 5.5);   /* (the handle: Hold, Slow) */
     const vs = BUS.vt = BUS.vt === undefined || vt < BUS.vt ? vt : BUS.vt + (vt - BUS.vt) * (1 - Math.exp(-dt * 1.5)); return { thr: 0, brk: 0, acc: BUS.acc = lerp(BUS.acc || 0, clamp((vs - sp) * 1.4, -3.2, 2.4), 1 - Math.exp(-dt * 5)) }; }
-  if (sp < vt - .5) return { thr: 1, brk: 0 };
-  if (sp > vt + 1.5) return { thr: 0, brk: clear ? 0 : 1 };
-  return { thr: .5, brk: 0 };
+  /* Auto drives a car the same way, a little brisker; held up for six seconds, it sounds the horn and the way clears */
+  const vs = car.vtA = car.vtA === undefined || vt < car.vtA ? vt : car.vtA + (vt - car.vtA) * (1 - Math.exp(-dt * 2)); car.jam = sp < .5 && vt < 1 && left > 12 ? (car.jam || 0) + dt : 0; if (sp > 3) car.jamN = 0;
+  /* held up for six seconds it sounds the horn; for twelve, and whatever stands in front fades away: no trip ends in a knot */
+  if (car.jam > 6) { car.jam = 0; car.jamN = (car.jamN || 0) + 1; if (car.jamN > 1 && !BUS) { const b = NT.P.block; if (b && !b.isP) b.die = true; for (const o of NT.cars) if (Math.hypot(o.x - car.x, o.z - car.z) < (o.len + DRIVE.V.len) / 2 + .5 && Math.abs(o.y - car.y) < 3) o.die = true; } dHorn(); }
+  return { thr: 0, brk: 0, acc: car.acc = lerp(car.acc || 0, clamp((vs - sp) * (vs < sp - 1 ? 2.6 : 1.6), -9, 3.6), 1 - Math.exp(-dt * (vs < sp - 1.5 ? 12 : 5))) };
 }
-/* (the pilot: only ever on for a ride's bus, minibus or tram, which keeps to its route by itself. A car is always driven) */
-function setAuto(on) { DRIVE.auto = !!on; }
+/* (the pilot: always on for a ride's bus, minibus or tram; for a car only when Auto is pressed, which can be done once there is a destination) */
+function setAuto(on) { DRIVE.auto = !!on; const c = DRIVE.car; if (c) { c.acc = 0; c.vtA = undefined; c.jam = c.jamN = 0; } const b = document.getElementById('dAuto'); if (b) { const a = DRIVE.auto && !DRIVE.bus; b.classList.toggle('on', a); b.setAttribute('aria-pressed', a ? 'true' : 'false'); } }
+function dAutoTap() { if (!DRIVE.on || DRIVE.garage || DRIVE.bus || !DRIVE.nav) return; const on = !DRIVE.auto; DRIVE.autoStop = false; DRIVE.joy = null; dJoyDraw(); setAuto(on); dMsg(on ? 'Auto: driving to ' + DRIVE.nav.dest.name + (COARSE ? '. Slide to take over' : '. Steer to take over') : 'You are driving', on ? 3.5 : 0); }
 const dPos = (e, u) => { const f = clamp(u / e.st, 0, e.n - 1e-4), i = Math.floor(f), t = f - i; return [lerp(e.xs[i], e.xs[i + 1], t), lerp(e.ys[i], e.ys[i + 1], t), lerp(e.zs[i], e.zs[i + 1], t)]; };
 const dTan = (e, u) => { const i = clamp(Math.floor(u / e.st), 0, e.n - 1); return Math.atan2(e.zs[i + 1] - e.zs[i], e.xs[i + 1] - e.xs[i]); };
 const wrapA = a => ((a % TAU) + TAU + PI) % TAU - PI;
@@ -5451,7 +5494,7 @@ function navCheck() {
 }
 /* Skip: the rest of the journey left out. The car is put down on the last road of the route, at the point nearest the destination, and has arrived
    (no best time is kept for a journey that was not driven) */
-function navArrive() { const R = DRIVE.nav; if (!R) return; if (DRIVE.bus) { busArrive(); return; } DRIVE.lastDest = R.dest.id; const tm = runFinish(R); dMsg('You have arrived: ' + R.dest.name + tm, tm ? 5 : 3); navStop(); }
+function navArrive() { const R = DRIVE.nav; if (!R) return; if (DRIVE.bus) { busArrive(); return; } DRIVE.lastDest = R.dest.id; const tm = runFinish(R); dMsg('You have arrived: ' + R.dest.name + tm, tm ? 5 : 3); if (DRIVE.auto) DRIVE.autoStop = true; navStop(); }
 function navLeft() { const R = DRIVE.nav, car = DRIVE.car, E = DRIVE.E; if (!R) return 0; const e = E[car.e]; let m = car.d > 0 ? e.L - car.u : car.u; for (let k = R.k; k < R.steps.length; k++) m += E[R.steps[k].c].L; return m; }
 /* the route as moving chevrons on the road, in the lane you drive in */
 function navMesh() {
@@ -5535,29 +5578,75 @@ function freeFind(x, z, y, cur, hwid) { const FH = freeHash(), E = DRIVE.E, gx =
       if (sc < best) { best = sc; const l = Math.sqrt(l2); F.e = e.i; F.i = i; F.t = t; F.qx = qx; F.qz = qz; F.y = yy; F.over = over; F.tx = bx / l; F.tz = bz / l; } } }
   return best < 1e8 ? F : null; }
 const flowAdd = x => { DRIVE.flow = clamp((DRIVE.flow || 0) + x, 0, 1); };
+/* help at corners. The thumb held to a side as a junction comes up means "turn there": the car picks the road that side (the route's own, if there is a
+   route that way), brakes to what the corner can be taken at, goes round into the left-hand lane of it, and straightens up. The thumb let back to the
+   middle or put the other way ends it at once; nothing is ever turned into that the thumb does not ask for, and with no road that side it only steers */
+
+function turnFind(car, side, hard, sp) {
+  const E = DRIVE.E, e = E[car.e]; if (e.rail) return null; let best = null;
+  const room = Math.max(0, sp * sp - 56) / 15 + 9 + e.hw;   /* (as far off as the braking needs, and a little) */
+  for (const beh of [false, true]) {
+    const nd = (car.d > 0) !== beh ? e.b : e.a, left = (car.d > 0) !== beh ? e.L - car.u : car.u; if (left > (beh ? 7 : room)) continue;
+    const hh = beh ? car.fh : car.d > 0 ? dTan(e, e.L - .01) : dTan(e, 0) + PI, na = DRIVE.nav ? navAhead(nd) : null;
+    for (const p of dPaths(car.e, nd, hh)) { const ex = E[p.exit], r = wrapA(p.rel) * side, onR = !!(na && na[0] && na[0].c === p.steps[0].c && na.some(q => q.c === p.exit)); if (ex.rail || ex.L < 6 && DRIVE.N[p.far].adj.length < 2 || r < (onR ? .35 : .6) || r > 2.5) continue;
+      if (ex.c >= 7 && !onR && !hard) continue;   /* (into a lane or a drive only with the thumb right over) */
+      const sc = Math.abs(r - 1.5) + (onR ? -3 : 0) + (p.against ? 1.2 : 0) + (ex.c >= 7 ? .6 : 0) + (beh ? .3 : 0) + p.steps.length * .05; if (!best || sc < best.sc) best = { sc, p, nd, left: beh ? -left : left, r }; } }
+  return best;
+}
+/* the line it follows: along this road, round, and 45 m up the other */
+function turnLine(car, B, side) {
+  const E = DRIVE.E, pts = [], add = (e, u, d, lat) => { const p = dPos(e, clamp(u, 0, e.L)), h = dTan(e, clamp(u, 0, e.L - .01)) + (d < 0 ? PI : 0); pts.push([p[0] + Math.sin(h) * lat, p[2] - Math.cos(h) * lat]); };
+  const e = E[car.e], ex = E[B.p.exit], lx = laneOf(ex), st = B.p.steps, sq = Math.sin(Math.min(B.r, PI / 2)), keep = side < 0 ? Math.max(car.lat, laneOf(e) * .8) : Math.min(car.lat, laneOf(e) * .2), end = B.left - (side < 0 ? lx + 3.5 : 2.5) * sq;
+  pts.push([car.x, car.z]); for (let q = 3; q < end; q += 3) add(e, car.u + q * car.d, car.d, lerp(car.lat, keep, Math.min(1, q / 12)));
+  const n1 = pts.length; for (let k = 0; k < st.length - 1; k++) { const m = E[st[k].c]; for (let q = 2; q < m.L - 1; q += 3) add(m, st[k].d > 0 ? q : m.L - q, st[k].d, 0); }
+  const last = st[st.length - 1], q0 = st.length > 1 ? 2 : (side < 0 ? Math.max(0, keep) + 3.5 : 4) * sq; for (let q = Math.min(q0, ex.L * .6); q < Math.min(ex.L, 48); q += 3) add(ex, last.d > 0 ? q : ex.L - q, last.d, lx);
+  return { pts, n1 };
+}
+function turnGuide(car, steer, sp, dt) {
+  const T = ST.t, side = Math.sign(steer); let G = car.tg;
+  if (G && (steer * G.side < (G.done ? .02 : .1) || car.fly || car.v < 0 || T - G.t > 9)) { if (!G.done && steer * G.side >= 0) car.tgOut = T + 1.4; G = car.tg = null; }
+  if (!G) { car.tgH = Math.abs(steer) > .3 && sp > 1 && !car.fly ? (car.tgH || 0) + dt : 0; if (car.tgH < .07 || car.tgWait === side) { if (Math.abs(steer) < .15 || car.tgWait !== side) car.tgWait = 0; return null; }
+    if (T < (car.tgT || 0)) return null; car.tgT = T + .08; const B = turnFind(car, side, Math.abs(steer) > .75, sp); if (!B) return null;
+    const ln = turnLine(car, B, side); if (ln.pts.length < 3) return null; G = car.tg = { side, t: T, pts: ln.pts, i: 0, exit: B.p.exit, d: B.p.steps[B.p.steps.length - 1].d, r: B.r, e0: car.e, plan: { nd: B.nd, left: Math.max(0, B.left), path: B.p, choices: 2 }, done: 0 }; }
+  /* where along the line it is, and the point a little ahead that it steers for */
+  const P = G.pts; let i = G.i, bd = 1e9; for (let k = G.i; k < Math.min(P.length, G.i + 6); k++) { const d = Math.hypot(P[k][0] - car.x, P[k][1] - car.z); if (d < bd) { bd = d; i = k; } } G.i = i; if (bd > 9) { car.tg = null; return null; }
+  const LA = clamp(sp * .62, 4.5, 11); let k = i, s = 0, px = P[i][0], pz = P[i][1]; while (k < P.length - 1 && s < LA) { const a = P[k], b = P[k + 1], l = Math.hypot(b[0] - a[0], b[1] - a[1]); const t = l > 0 ? Math.min(1, (LA - s) / l) : 1; px = lerp(a[0], b[0], t); pz = lerp(a[1], b[1], t); s += l; k++; }
+  const al = wrapA(Math.atan2(pz - car.z, px - car.x) - car.fh), D = Math.max(3.5, Math.hypot(px - car.x, pz - car.z));
+  G.w = clamp(2 * Math.sin(clamp(al, -1.5, 1.5)) / D * sp, -1.5, 1.5);
+  /* how fast: the bend still to come, read off the line */
+  let left = 1e9, acc = 0; for (let m = i; m < P.length - 2 && acc < 60; m++) { const a = P[m], b = P[m + 1], c = P[m + 2], h1 = Math.atan2(b[1] - a[1], b[0] - a[0]), h2 = Math.atan2(c[1] - b[1], c[0] - b[0]); if (Math.abs(wrapA(h2 - h1)) > .22) { left = Math.max(0, acc - 3); break; } acc += Math.hypot(b[0] - a[0], b[1] - a[1]); }
+  const vc = G.r > 1.9 ? 6 : G.r > 1.15 ? 7.5 : G.r > .8 ? 10 : 13; G.v = left < 1e8 ? Math.sqrt(vc * vc + 15 * left) : Math.abs(al) > .3 ? vc + 1 : 99;
+  /* round, and pointing up the new road: it is held straight for a moment while the thumb comes back, and the same push does not turn it again */
+  const ex = DRIVE.E[G.exit]; if (car.e === G.exit && Math.abs(wrapA(dTan(ex, clamp(car.u, 0, ex.L - .01)) + (G.d < 0 ? PI : 0) - car.fh)) < .16) { G.done += dt; if (G.done > .7 || i >= P.length - 3) { car.tg = null; car.tgWait = G.side; car.tgOut = T + .8; return null; } }
+  else if (i >= P.length - 2) { car.tg = null; car.tgWait = G.side; return null; }
+  return G;
+}
 function freeStep(car, V, steer, dt) {
   const E = DRIVE.E, T = ST.t; let e = E[car.e];
   /* (put down somewhere, or turned round, by something else: the place and the heading are taken from the road) */
-  { const K = car.fk; if (!K || K[0] !== car.e || K[1] !== car.u || K[2] !== car.d || K[3] !== car.lat) { const p = dPos(e, car.u), h = dTan(e, car.u) + (car.d < 0 ? PI : 0); car.x = p[0] + Math.sin(h) * car.lat; car.z = p[2] - Math.cos(h) * car.lat; car.y = p[1]; car.fh = h; car.fw = car.wh = 0; car.g8 = 0; } }
+  { const K = car.fk; if (!K || K[0] !== car.e || K[1] !== car.u || K[2] !== car.d || K[3] !== car.lat) { const p = dPos(e, car.u), h = dTan(e, car.u) + (car.d < 0 ? PI : 0), x = p[0] + Math.sin(h) * car.lat, z = p[2] - Math.cos(h) * car.lat;
+      if (car.rail && Math.hypot(x - car.x, z - car.z) < 8 && Math.abs(wrapA(car.h - h)) < 1.2) car.fh = car.h; else { car.x = x; car.z = z; car.y = p[1]; car.fh = h; }   /* (taken over from Auto: from exactly where it is) */
+      car.fw = car.wh = 0; car.g8 = 0; car.tg = null; car.tgWait = 0; } car.rail = false; }
   const sp = Math.abs(car.v), sg = car.v < 0 ? -1 : 1, DR = DRIVE.drift || (DRIVE.drift = { t: 0, off: 0, ang: 0, dir: 0 });
   /* steering: the stick says where the wheel should be, and the wheel goes there at its own pace. Turning it in is unhurried (a third of a second to full lock at a crawl,
      .7 s from 90 km/h); letting it back to the middle is quick (.2 s); and from one side to the other it comes back through the middle first and is then
      turned in again, so a flick from left to right is a gentle S and not a snap */
   const was0 = car.wh || 0, back = steer * was0 < 0 || Math.abs(steer) < Math.abs(was0);
   if (back) { const to = steer * was0 < 0 ? 0 : steer; car.wh = was0 + clamp(to - was0, -5 * dt, 5 * dt); } else { const r = lerp(3, 1.4, clamp(sp / 25, 0, 1)) * dt; car.wh = was0 + clamp(steer - was0, -r, r); }
-  const wh = car.wh;
+  const wh = car.wh, TGd = turnGuide(car, steer, sp, dt);
   /* the wheel held hard over for a moment at speed, the tail steps out and it turns tighter: hold that for a push of speed on the way out */
-  car.hard = Math.abs(wh) > .9 && Math.abs(steer) > .9 && sp > 16 ? (car.hard || 0) + dt : 0;
-  const wantD = sg > 0 && !car.fly && (DR.t > 0 ? sp > 11 && steer * DR.dir > .6 : car.hard > .3);
+  car.hard = !TGd && Math.abs(wh) > .9 && Math.abs(steer) > .9 && sp > 16 ? (car.hard || 0) + dt : 0;
+  const wantD = sg > 0 && !car.fly && !TGd && (DR.t > 0 ? sp > 11 && steer * DR.dir > .6 : car.hard > .3);
   if (wantD) { DR.t += dt; DR.off = 0; DR.dir = Math.sign(wh); }
   else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 1.5 + g * 1.5; flowAdd(.06 * g); if (g >= 1.5) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
   DR.ang = lerp(DR.ang, wantD ? DR.dir * Math.min(.5, .15 + DR.t * .4) : 0, 1 - Math.exp(-dt * (wantD ? 3 : 4)));
   /* how fast it turns: no tighter than a circle of 6 m, and no harder than 1 g sideways (57 degrees a second at 36 km/h, 23 at 90). It takes a moment to
      settle into a turn, as a thing with weight does, and less to come out of one */
-  const wmax = Math.min(sp / 6, V.grip * .87 * (DR.t > 0 ? 1.5 : 1) / Math.max(sp, 2)); let wt = wh * wmax;
+  const wmax = Math.min(sp / 6, V.grip * .87 * (DR.t > 0 ? 1.5 : 1) / Math.max(sp, 2)); let wt = TGd ? TGd.w : wh * wmax;
   /* with the wheel in the middle the car quietly lines itself up with the road it is on, if it is within 20 degrees of it (its heading only: not its side) */
-  if (Math.abs(wh) < .05 && !steer && sp > 3 && sg > 0) { const er = wrapA(dTan(e, clamp(car.u + sp * .35 * car.d, 0, e.L)) + (car.d < 0 ? PI : 0) - car.fh); if (Math.abs(er) < .35) wt += clamp(er * 1.8, -.7 * wmax, .7 * wmax); }
-  if (car.fly) wt = 0; car.fw = car.fw || 0; car.fw = lerp(car.fw, wt, 1 - Math.exp(-dt * (Math.abs(wt) > Math.abs(car.fw) && wt * car.fw >= 0 ? 6 : 8))); car.fh = wrapA(car.fh + car.fw * sg * dt);
+  const out = ST.t < (car.tgOut || 0);   /* (just round a corner it helps from farther off, and more) */
+  if (!TGd && Math.abs(wh) < (out ? .3 : .05) && !steer && sp > 3 && sg > 0) { const er = wrapA(dTan(e, clamp(car.u + sp * .35 * car.d, 0, e.L)) + (car.d < 0 ? PI : 0) - car.fh); if (Math.abs(er) < (out ? .9 : .35)) wt += clamp(er * (out ? 2.6 : 1.8), -(out ? 1 : .7) * wmax, (out ? 1 : .7) * wmax); }
+  if (car.fly) wt = 0; car.fw = car.fw || 0; car.fw = lerp(car.fw, wt, 1 - Math.exp(-dt * (Math.abs(wt) > Math.abs(car.fw) && wt * car.fw >= 0 ? TGd ? 9 : 6 : TGd ? 10 : 8))); car.fh = wrapA(car.fh + car.fw * sg * dt);
   /* the move, and the edge of the road */
   let nx = car.x + Math.cos(car.fh) * car.v * dt, nz = car.z + Math.sin(car.fh) * car.v * dt, slide = DR.t > 0 ? 3 : 0;
   const hwid = Math.max(.3, V.wid / 2 - .35); let F = freeFind(nx, nz, car.y, car.e, hwid);
@@ -5565,7 +5654,7 @@ function freeStep(car, V, steer, dt) {
   if (F && F.over > 0) {
     const d = Math.hypot(nx - F.qx, nz - F.qz) || 1, ux = (nx - F.qx) / d, uz = (nz - F.qz) / d; nx -= ux * F.over; nz -= uz * F.over;
     const hx = Math.cos(car.fh) * sg, hz = Math.sin(car.fh) * sg, into = hx * ux + hz * uz;   /* (how squarely it runs at the edge: 1 is head on) */
-    if (into > 0 && sp > .3) { const tx = -uz, tz = ux, s = hx * tx + hz * tz >= 0 ? 1 : -1, ht = Math.atan2(tz * s, tx * s) + (sg < 0 ? PI : 0);
+    if (into > 0 && sp > .3 && !(TGd && into < .85)) { const tx = -uz, tz = ux, s = hx * tx + hz * tz >= 0 ? 1 : -1, ht = Math.atan2(tz * s, tx * s) + (sg < 0 ? PI : 0);
       { const ka = wrapA(ht - car.fh) * (2.5 + into * 4.5); car.fh = wrapA(car.fh + clamp(ka, -1.7, 1.7) * Math.min(dt, .1)); }   /* (turned along it, never swung: 100 degrees a second at the most) */ car.v *= Math.exp(-dt * (.6 + into * into * 8)); slide = Math.max(slide, into * sp);
       if (into > .72 && sp > 9 && (car.wallT || 0) < T) { car.wallT = T + .8; car.v *= .4; DRIVE.flow = 0; sfxOne('hit', clamp(sp / 20, .4, 1)); if (navigator.vibrate) try { navigator.vibrate(22); } catch (err) { /* not allowed */ } }
       else if (sp > 4 && into > .12) sfxOne('kerb', Math.min(1, into * sp / 9)); }
@@ -5588,7 +5677,10 @@ function driveStep(dt) {
   const kt = (keys.ArrowUp || keys.KeyW ? 1 : 0), kb = (keys.ArrowDown || keys.KeyS ? 1 : 0), ks = (keys.ArrowRight || keys.KeyD ? 1 : 0) - (keys.ArrowLeft || keys.KeyA ? 1 : 0);
   const G0 = DRIVE.garage, RD = !!DRIVE.bus   /* (on a ride nobody steers or brakes: a hold is the accelerator, and only while the vehicle is on its way) */, V = DRIVE.V || VEHICLES[0], j = G0 ? null : DRIVE.joy, steer = G0 || RD ? 0 : clamp(ks + (j ? j.steer : 0), -1, 1);
   let thr = G0 ? 0 : RD ? (DRIVE.nav && !DRIVE.autoStop && (kt || DRIVE.bus.boost) ? 1 : 0) : Math.max(kt, j ? j.thr : 0), brk = G0 || RD ? 0 : Math.max(kb, j ? j.brk : 0);
-  const FREE = !G0 && !RD;   /* (you drive: the car goes where it is steered. A ride and the garage keep the rails) */
+  /* Auto: the car drives itself to the destination, on the same rails as a ride, until the wheel is taken: a key, or a thumb that slides or rests */
+  if (DRIVE.auto && !RD && !G0) { const J = DRIVE.joy; if (J) J.held = (J.held || 0) + dt; if (kt || kb || ks || (J && (J.held > .35 || Math.hypot(J.dx || 0, J.dy || 0) > 14))) { DRIVE.autoStop = false; setAuto(false); dMsg('You are driving'); } else { thr = brk = 0; if (!DRIVE.nav && !DRIVE.autoStop) setAuto(false); } }
+  const AU = DRIVE.auto && !RD && !G0, FREE = !G0 && !RD && !AU;   /* (you drive: the car goes where it is steered. A ride, Auto and the garage keep the rails) */
+  if (AU && car.v < 0) car.v = 0;
   let plan = G0 ? null : dPlan(); if (RD) { const had = DRIVE.req; dRequest(steer, dt, plan); if (DRIVE.req !== had) plan = dPlan(); } else DRIVE.req = null; DRIVE.plan0 = plan;
   /* in the last metres before the node (7 m, or 0.4 s of driving) the choice is fixed; a new steer can still change it. It was 25 m: at town speeds
      nearly two seconds in which taking the stick back changed nothing */
@@ -5606,9 +5698,9 @@ function driveStep(dt) {
   /* the pedal: how far up the thumb is says what speed is asked for (a key is the whole pedal). Under that speed the car pulls, well over it it eases off */
   /* (a thumb just resting asks for a town speed, 60 km/h, whatever the vehicle could do. And the further the wheel is over, the lower the speed that is held:
      a turn slows the car to what it can be taken at, as a driver would) */
-  const wh2 = FREE ? (car.wh || 0) ** 2 : 0, rest = Math.min(.4 * vmax, 17), vc = lerp(vmax, DRIVE.drift && DRIVE.drift.t > 0 ? 15 : 8.5, wh2);
-  const vt = FREE ? Math.min(vc, thr <= .4 ? thr / .4 * rest : rest + (thr - .4) / .6 * (vmax - rest)) : thr * vmax, dem = FREE ? clamp((vt - car.v) / 2.5, 0, 1) : thr;
-  const ease = !FREE ? 0 : car.v > vc + 1 ? 2 + 6 * wh2 : thr > 0 && car.v > vt + 1.5 ? 2.5 : 0;
+  const TG = FREE ? car.tg : null, wh2 = FREE && !TG ? (car.wh || 0) ** 2 : 0, rest = Math.min(.4 * vmax, 17), vc = lerp(vmax, DRIVE.drift && DRIVE.drift.t > 0 ? 15 : 8.5, wh2);
+  const vt = FREE ? Math.min(vc, TG && TG.v || 99, thr <= .4 ? thr / .4 * rest : rest + (thr - .4) / .6 * (vmax - rest)) : thr * vmax, dem = FREE ? clamp((vt - car.v) / 2.5, 0, 1) : thr;
+  const ease = !FREE ? 0 : TG && car.v > TG.v + .3 ? clamp((car.v - TG.v) * 4, 2, 9) : car.v > vc + 1 ? 2 + 6 * wh2 : thr > 0 && car.v > vt + 1.5 ? 2.5 : 0;
   let a = dem * (car.v < vmax ? V.acc * (1 - car.v / (vmax * 1.08)) + .6 : -2) - ease - grade * 9.8 * .55 - V.acc * .45 / (V.top * V.top) * car.v * Math.abs(car.v) - (car.v > 0 ? .35 : car.v < 0 ? -.35 : 0);
   DRIVE.stopT = brk && (Math.abs(car.v) < .5 || (FREE && car.v < 0)) ? (DRIVE.stopT || 0) + dt : 0;   /* (you drive: held on, the brake backs the car up to 25 km/h) */
   if (brk) a = car.v > .4 ? -11 : RD ? -car.v / Math.max(dt, .001) : DRIVE.stopT > .6 && car.v > (FREE ? -7 : -4) ? -3.2 : car.v < -.4 ? 0 : -car.v / Math.max(dt, .001);   /* brake to a stop; keep holding to back up (a ride held at its stop stands still: it backed slowly away from it) */
@@ -5618,7 +5710,7 @@ function driveStep(dt) {
   car.v += a * dt; if (rideA !== undefined) { if (car.v < 0) car.v = 0; } else if (!thr && !brk && Math.abs(car.v) < .35) car.v = 0;
   let h0, kap, sp, g8, slide, DR;
   if (FREE) { const r = freeStep(car, V, steer, dt); h0 = r.h0; kap = r.kap; sp = r.sp; g8 = r.g8; slide = r.slide; DR = r.DR; e = r.e; }
-  else { const r = (() => {
+  else { car.rail = true; const r = (() => {
   /* along the road, through junctions */
   let du = car.v * dt * car.d; car.u += du; let hops = 0;
   while ((car.u > e.L || car.u < 0) && hops++ < 4) {
@@ -5638,7 +5730,7 @@ function driveStep(dt) {
   const lim = Math.max(e.hw - V.wid / 2 - .15, .2), lane = e.ow || e.c >= 7 || e.lanes < 2 && e.c >= 6 ? 0 : Math.min(e.hw * .5, lim), sp = Math.abs(car.v);
   /* drift: steer hard into a bend at speed (the self-driving car does it by itself) and the tail steps out; hold it for a burst of speed on the way out */
   const DR = DRIVE.drift || (DRIVE.drift = { t: 0, off: 0, ang: 0, dir: 0 });
-  const bend = Math.abs(kap) > .011 && sp > 13 && !car.fly && !G0, wantD = bend && !RD && (DRIVE.auto ? Math.abs(kap) > .02 : Math.abs(steer) > .5 && Math.sign(steer) === Math.sign(kap));   /* (not a ride: a bus that steps its tail out 11 degrees in a bend and leaves it with a burst of speed and a kick of the view is a jolt, not a ride) */
+  const bend = Math.abs(kap) > .011 && sp > 13 && !car.fly && !G0, wantD = bend && !RD && !AU && Math.abs(steer) > .5 && Math.sign(steer) === Math.sign(kap);   /* (not a ride: a bus that steps its tail out 11 degrees in a bend and leaves it with a burst of speed and a kick of the view is a jolt, not a ride) */
   if (wantD) { DR.t += dt; DR.off = 0; DR.dir = Math.sign(kap); }
   else if (DR.t > 0 && (DR.off += dt) > .22) { if (DR.t > .7) { const g = Math.min(DR.t, 2.5); car.v += 2.5 + g * 2.5; DRIVE.boost = Math.min(1, DRIVE.boost + .1 * g); if (g >= 1.5 && !DRIVE.auto) dMsg('Drift ' + g.toFixed(1) + ' s'); } DR.t = 0; }
   DR.ang = lerp(DR.ang, wantD ? DR.dir * Math.min(.6, .22 + DR.t * .5) : 0, 1 - Math.exp(-dt * (wantD ? 5 : 7)));
@@ -5677,7 +5769,7 @@ function driveStep(dt) {
     DRIVE.mesh.renderOrder = 27; gh.geometry = DRIVE.mesh.geometry; gh.visible = !G0;
     if (G0) { if (DRIVE.roadGhost) DRIVE.roadGhost.visible = false; } else if (ST.t - RG.t > .1 || RG.e !== car.e) { RG.e = car.e; dRoadGhost(plan); } }
   M.setPosition(car.x, yD + (e.br ? .14 : .32), car.z); DRIVE.ghost.matrix.copy(M); DRIVE.ghost.matrixWorldNeedsUpdate = true;   /* road surfaces are drawn just above the height profile (0.3 m, 0.12 m on decks) */ DRIVE.mesh.matrixWorldNeedsUpdate = true;
-  ntStep(dt, G0); if (!G0) { crashStep(); propStep(dt, car, V, sp, h0); }
+  trafNear(); ntStep(dt, G0); if (!G0) { crashStep(); propStep(dt, car, V, sp, h0); }
   /* the combo runs out a couple of seconds after the last knock */
   if (DRIVE.comboT > 0 && (DRIVE.comboT -= dt) <= 0) { if (DRIVE.combo >= 8) dMsg('Combo ×' + DRIVE.combo); DRIVE.combo = 0; }
   
@@ -5689,7 +5781,7 @@ function driveStep(dt) {
      the nose be up to some 15 degrees off it in a turn, and turns at no more than 60 degrees a second (a turn on the spot excepted): a view that swings
      with every move of the wheel is what makes people ill */
   else { const ra = wrapA(dTan(e, clamp(car.u + 14 * car.d, 0, e.L)) + (car.d < 0 ? PI : 0) - h0), lk = car.v > 3 && Math.abs(ra) < .6 ? ra * .3 : 0; DRIVE.look = lerp(DRIVE.look || 0, lk, 1 - Math.exp(-dt * 2));
-    const w = 3, err = wrapA(h0 + DRIVE.look + PI - cam.az), sdt = Math.min(dt, .05), cap = 1.05 + clamp((Math.abs(err) - 1) * 1.2, 0, 1.3), ff = clamp(car.fw * (car.v < 0 ? -1 : 1), -1, 1) * .5;
+    const w = 3, err = wrapA(h0 + DRIVE.look + PI - cam.az), sdt = Math.min(dt, .05), cap = 1.05 + clamp((Math.abs(err) - 1) * 1.2, 0, 1.3), ff = clamp(FREE ? car.fw * (car.v < 0 ? -1 : 1) : kap * sp, -1, 1) * .5;
     DRIVE.azV = clamp((DRIVE.azV || 0) + (err * w * w + 2 * w * (ff - DRIVE.azV)) * sdt, -cap, cap); cam.az += DRIVE.azV * sdt; }
   const fwd = G0 ? 0 : V.len * .6, big = V.h > 2.4, ch = cam.az - PI, chx = Math.cos(ch), chz = Math.sin(ch);
   car.yC = car.yC === undefined || !dt || Math.abs(yD - car.yC) > 30 ? yD : car.yC + (yD - car.yC) * (1 - Math.exp(-dt * (car.fly ? 4 : 8)));
@@ -5709,8 +5801,8 @@ function driveStep(dt) {
   cam.fov = lerp(cam.fov, G0 ? 46 : 60 + Math.min(sp, 36) / 36 * 4, 1 - Math.exp(-dt * (G0 ? 2.5 : 1)));   /* (a steady field of view: four degrees wider at speed, slowly, and no jolts. Nor does the view shake, at speed or on a knock) */
   cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0;
   if (!G0) { dTrails(dt, car, V, sp, yD); dFx(dt, sp, BK); }
-  dTurnArrow(null, dt);   /* (there is no turn to show: the car goes where it is steered, and a route to a destination has its own ribbon on the road) */
-  sfxDrive(dt, G0 ? null : { sp, thr, brk, V, slide, drift: DR.t > 0, air: !!car.fly, boost: BK });
+  dTurnArrow(FREE && car.tg && car.tg.e0 === car.e && !car.tg.done ? car.tg.plan : null, dt);   /* (the corner the car is being helped round; a route to a destination has its own ribbon on the road) */
+  sfxDrive(dt, G0 || RD ? null : { sp, thr, brk, V, slide, drift: DR.t > 0, air: !!car.fly, boost: BK });
   /* the next junction, as a nav app would show it */
   { const P = plan || dPlan(); DRIVE.plan = P && P.path && P.left < 120 && (FREE ? DRIVE.nav : P.choices > 1 || P.queued || Math.abs(P.path.rel) > .5 || DRIVE.nav) ?   /* (steered freely, only a route to a destination has a next turn to show) */ { c: P.path.exit, rel: P.path.rel } : null; DRIVE.planLeft = P ? P.left : 0; }
   if (DRIVE.dash) dashStep(dt, car);
@@ -6083,19 +6175,19 @@ const _ntL = [1e9, 0];
 /* (the car you drive is no part of the traffic's manners: nobody gives way to it, waits for it at a junction or stops for it as it crosses or comes the other
    way. Only one that stands still in their way, or goes ahead of them in their own lane, is braked for. It is marked `free`; a ride is traffic like the rest) */
 function ntLead(a) {
-  const E = DRIVE.E, e = E[a.e]; let gap = 1e9, lv = 0, src = 0; a.block = null; const hwid = o => (a.wid + o.wid) / 2 + .25;
+  const E = DRIVE.E, e = E[a.e]; let gap = 1e9, lv = 0, src = 0, qu = false; a.block = null; const hwid = o => (a.wid + o.wid) / 2 + .25;
   const L0 = NT.by.get(a.e); if (L0) for (const o of L0) { if (o === a) continue; const s = (o.u - a.u) * a.d; if (s <= 0 || s > 80) continue; const same = o.d === a.d; if (o.free && !same && Math.abs(o.v) > 2) continue;
-    if (Math.abs((same ? o.lat : -o.lat) - a.lat) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); if (Math.abs(o.v) < .4) a.block = o; } } }
+    if (Math.abs((same ? o.lat : -o.lat) - a.lat) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); qu = same && !o.isP; if (Math.abs(o.v) < .4) a.block = o; } } }
   const rem = a.d > 0 ? e.L - a.u : a.u;
   if (rem < 70 && a.next) { const L1 = NT.by.get(a.next.c), e1 = E[a.next.c]; if (L1) for (const o of L1) { if (o === a) continue; const s = rem + (a.next.d > 0 ? o.u : e1.L - o.u); if (s > 80) continue; const same = o.d === a.next.d; if (o.free && !same && Math.abs(o.v) > 2) continue;
-      if (Math.abs((same ? o.lat : -o.lat) - (a.latN ?? a.lat)) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); if (Math.abs(o.v) < .4) a.block = o; } } } }
+      if (Math.abs((same ? o.lat : -o.lat) - (a.latN ?? a.lat)) < hwid(o)) { const g = s - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = same ? Math.max(0, o.v) : -Math.abs(o.v); qu = same && !o.isP; if (Math.abs(o.v) < .4) a.block = o; } } } }
   /* whatever else stands in the way, wherever it is on the map: a wreck, a body sliding by, a vehicle crossing */
   const hx = Math.cos(a.yaw), hz = Math.sin(a.yaw); for (const o of NT.all) { if (o === a || (!o.mode && o.e === a.e) || (o.free && Math.abs(o.v) > 2)) continue;
     /* (two that stand in each other's way on roads that run together: the elder goes; and one held up a quarter of a minute stops minding the others) */
     if (!o.mode && !o.isP && !a.isP && ((o.block === a && a.id < o.id) || a.stuck > 8)) continue;
     const dx = o.x - a.x, dz = o.z - a.z; if (Math.abs(dx) > 28 || Math.abs(dz) > 28 || Math.abs(o.y - a.y) > 3) continue;
     const f = dx * hx + dz * hz, l = dx * hz - dz * hx, reach = (a.len + o.len) / 2; if (f < reach * .4 || f > reach + 3 + Math.abs(a.v) * 1.1 || Math.abs(l) > hwid(o)) continue;
-    const g = f - reach; if (g < gap) { gap = g; src = o.mode || o.isP ? 0 : 1; lv = o.mode ? o.vx * hx + o.vz * hz : o.v * Math.cos(o.yaw - a.yaw); if (Math.abs(lv) < .4) { a.block = o; a.blockL = l; } } }
+    const g = f - reach; if (g < gap) { gap = g; qu = false; src = o.mode || o.isP ? 0 : 1; lv = o.mode ? o.vx * hx + o.vz * hz : o.v * Math.cos(o.yaw - a.yaw); if (Math.abs(lv) < .4) { a.block = o; a.blockL = l; } } }
   /* and along the way it will actually take, round the corner too: three points 5, 9 and 13 m on are looked at for anything standing there (the driven
      car waiting by a junction, a wreck). Straight ahead alone let a turning vehicle sweep through them */
   if (!a.isP) { const reachV = 5 + Math.abs(a.v) * 1.3; for (let k = 0; k < 3; k++) { const sA = 5 + k * 4; if (sA > reachV + 4) break; let ee = e, uu, la = a.lat, dd = a.d;
@@ -6103,7 +6195,7 @@ function ntLead(a) {
       const p = dPos(ee, uu), h = dTan(ee, uu) + (dd < 0 ? PI : 0), fx = p[0] + Math.sin(h) * la, fz = p[2] - Math.cos(h) * la;
       for (const o of NT.all) { if (o === a || (!o.mode && !o.isP) || (o.isP && (o.e === a.e || Math.abs(o.v) > (o.free ? 2 : 3)))) continue;
         const dx = fx - o.x, dz = fz - o.z; if (Math.abs(dx) > 9 || Math.abs(dz) > 9 || Math.abs(o.y - p[1]) > 3) continue; const ox = Math.cos(o.yaw), oz = Math.sin(o.yaw);
-        if (Math.abs(dx * ox + dz * oz) < o.len / 2 + .8 && Math.abs(dx * oz - dz * ox) < (o.wid + a.wid) / 2 + .2) { const g = Math.max(0, sA - a.len / 2 - 2); if (g < gap) { gap = g; lv = 0; a.block = o; a.blockL = (o.x - a.x) * hz - (o.z - a.z) * hx; } } } } }
+        if (Math.abs(dx * ox + dz * oz) < o.len / 2 + .8 && Math.abs(dx * oz - dz * ox) < (o.wid + a.wid) / 2 + .2) { const g = Math.max(0, sA - a.len / 2 - 2); if (g < gap) { gap = g; lv = 0; qu = false; a.block = o; a.blockL = (o.x - a.x) * hz - (o.z - a.z) * hx; } } } } }
   /* giving way: a vehicle that turns, or comes out of a lesser road, waits at the line while anything else is within about three seconds of the junction */
   a.yield = -1;
   /* (a vehicle already inside a big junction, on one of its short pieces, clears it: it neither gives way nor waits there, or a roundabout locks solid) */
@@ -6114,18 +6206,21 @@ function ntLead(a) {
     const g = rem - a.next.stop - a.len / 2; let go = (tk.edge === a.e && T < tk.until) || g < -.5 || a.inC === C;   /* (one already over the line clears the junction: it does not stop in its mouth) */
     /* (its turn is over and the junction is empty: the next approach takes it; the same one again only if nobody else has asked) */
     if (!go && T >= tk.until && tk.inside === 0 && !(NT.pC0 === C || NT.pC1 === C) && !(tk.edge === a.e && T - tk.want < 1.5)) { tk.edge = a.e; tk.until = T + 6; go = true; }
-    if (!go) { if (tk.edge !== a.e) tk.want = T; if (g < gap) { gap = g; lv = 0; src = 2; } } else if (g < 0) a.inC = C; }
+    if (!go) { if (tk.edge !== a.e) tk.want = T; if (g < gap) { gap = g; lv = 0; src = 2; qu = false; } } else if (g < 0) a.inC = C; }
   if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 9 + a.v * a.v / 5 && (a.next.rel > .5 || e.c > a.next.minC) && a.wait < 5) { const nd = a.next.nd; let threat = false;
     for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if (o.free || (o.d > 0 ? e2.b : e2.a) !== nd || o.yield === nd) continue; const dn = o.d > 0 ? e2.L - o.u : o.u; if (dn < 55 && dn / Math.max(Math.abs(o.v), 2) < 3.2) { threat = true; break; } } if (threat) break; }
-    if (threat) { a.yield = nd; const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; } } }
+    if (threat) { a.yield = nd; const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; qu = false; } } }
   /* merging: of two vehicles coming by different roads into the same lane of the same road, the one nearer the junction leads the other */
   if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 60) { const nd = a.next.nd; for (const c of DRIVE.N[nd].adj) { if (c === a.e) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c];
       for (const o of L2) { if (o.free || !o.next || o.next.nd !== nd || o.next.c !== a.next.c || Math.abs((o.latN ?? 0) - (a.latN ?? 0)) >= hwid(o)) continue; const ro = o.d > 0 ? e2.L - o.u : o.u; if (ro > rem || (ro === rem && o.u > a.u)) continue;
-        const g = rem - ro - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = Math.max(0, o.v); src = 2; } } } }
+        const g = rem - ro - (o.len + a.len) / 2; if (g < gap) { gap = g; lv = Math.max(0, o.v); src = 2; qu = false; } } } }
   /* and nobody drives into a junction while a vehicle that came in by another road is still crossing it */
   if (!a.isP && !inBox && a.next && a.next.C < 0 && rem < 7 + a.next.stop + a.v * a.v / 6 && a.wait < 6) { const nd = a.next.nd; let busy = false;
     for (const c of DRIVE.N[nd].adj) { if (c === a.e || c === a.next.c) continue; const L2 = NT.by.get(c); if (!L2) continue; const e2 = E[c]; for (const o of L2) { if (o.free || (o.d > 0 ? e2.a : e2.b) !== nd) continue; if ((o.d > 0 ? o.u : e2.L - o.u) < a.next.stop + 1 + o.len / 2) { busy = true; break; } } if (busy) break; }
-    if (busy) { const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; } } }
+    if (busy) { const g = rem - a.next.stop - a.len / 2; if (g < gap) { gap = g; lv = 0; src = 2; qu = false; } } }
+  /* a knot: a few vehicles at a junction, each waiting for another of them, and everybody behind them for good. The one at the head of its queue, after a
+     quarter of a minute, fades out, and the rest get going. (Not one held up by the car you are driving yourself: that one waits, or goes round) */
+  if (!a.isP && a.wait > 15 && !qu && gap < 8 && !(a.block && a.block.isP && (NT.P.free || NT.P.still < 6))) a.die = true;
   a.src = src; _ntL[0] = gap; _ntL[1] = lv; return _ntL;
 }
 /* the road deck or the ground under a loose body: the highest deck that is not above it (so a car under a flyover stays under it, and one knocked off a
@@ -6144,7 +6239,7 @@ function ntStep(dt, G0) {
   if (NT.px !== undefined && Math.hypot(car.x - NT.px, car.z - NT.pz) > 60) NT.fill = T + .6; NT.px = car.x; NT.pz = car.z;
   DYN.uSim.value.set(car.x, car.z, R);
   const ph = car.h ?? car.yaw, pfx = Math.cos(ph), pfz = Math.sin(ph), cy = car.fly ? car.fly.y : car.y, P = NT.P;
-  P.free = !DRIVE.bus; P.e = car.e; P.d = car.d; P.u = car.u; P.lat = car.lat; P.v = car.v; P.len = V.len; P.wid = V.wid; P.x = car.x; P.y = cy; P.z = car.z; P.yaw = car.yaw; P.still = Math.abs(car.v) < .5 ? (P.still || 0) + dt : 0;
+  P.free = !DRIVE.bus && !DRIVE.auto; P.e = car.e; P.d = car.d; P.u = car.u; P.lat = car.lat; P.v = car.v; P.len = V.len; P.wid = V.wid; P.x = car.x; P.y = cy; P.z = car.z; P.yaw = car.yaw; P.still = Math.abs(car.v) < .5 ? (P.still || 0) + dt : 0;
   { const pe = E[car.e], mov = !G0 && !P.free && P.still < 3; NT.pC0 = mov && (pe.L < SHORT || car.u < 14) ? NT.cl[pe.a] : -2; NT.pC1 = mov && (pe.L < SHORT || pe.L - car.u < 14) ? NT.cl[pe.b] : -2; } P.m = V.mass || (V.mass = Math.max(.9, V.len * V.wid * V.h * .11));
   /* who is here: those gone beyond the ring leave; new ones join at its edge */
   const want = Math.round(NT.cap * clamp(DYN.uTraffic.value / .7, 0, 1)), fill = T < NT.fill;
@@ -6224,6 +6319,8 @@ function ntStep(dt, G0) {
         continue; }
       let nx = a.x - car.x, nz = a.z - car.z; const d = Math.hypot(nx, nz) || 1; nx /= d; nz /= d; const avx = a.mode ? a.vx : hx * a.v, avz = a.mode ? a.vz : hz * a.v, vr = (pvx - avx) * nx + (pvz - avz) * nz;
       if (vr < .4) { a.imm = T + .1; continue; }
+      /* (Auto is a careful driver: a touch at town speed stops the other one, and throws nobody about) */
+      if (DRIVE.auto && !DRIVE.bus && vr < 7 && !a.mode) { a.v = 0; a.imm = T + 1.5; car.v = Math.min(car.v, 2); NT.stats.touch = (NT.stats.touch || 0) + 1; continue; }
       const mp = P.m, J = 1.3 * vr * mp * a.m / (mp + a.m), dva = J / a.m, latN = nx * hz - nz * hx, heavy = a.m > 4;
       if (vr > NT_FLY) {
         /* at speed it is thrown: up, forward and to the side it was struck on, tumbling, the further the faster you came and the longer the combo; a bus
@@ -6298,27 +6395,33 @@ function dHorn() {
 /* ---------- the sounds of driving, all made here (no files): the horn, bell and chimes; a motor's soft hum that glides up through four gears; the wind;
    tyres that hiss in a drift or a slide; a thump from a kerb, a landing or a knock; the rush of a boost. Sound in More puts them all
    off (kept in `hk-sfx`); a phone's silent switch mutes them too. They begin with the touch that starts a drive, and stop when the page is hidden ---------- */
-const SFX = { ac: null, on: true, eng: null, gear: 0, last: {} };
+const SFX = { ac: null, on: true, eng: null, mot: null, still: 0, gear: 0, last: {} };
 function sfxWake() { if (!SFX.on || document.hidden) return null; try { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; const ac = SFX.ac || (SFX.ac = new AC()); if (ac.state !== 'running') ac.resume(); return ac; } catch (e) { return null; } }
-function sfxEngine(ac) {
+/* (two parts: the way out and a stretch of noise, kept, which the knocks use too; and the motor, which exists only while your car is moving: made when it
+   sets off, taken away when it stands. Nothing hums at a standstill, in the garage, on the map or on a ride) */
+function sfxBase(ac) {
   const out = ac.createGain(); out.gain.value = 1; out.connect(ac.destination);
   const nb = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate), d = nb.getChannelData(0); let r = 20261215; for (let i = 0; i < d.length; i++) { r = (r * 1664525 + 1013904223) >>> 0; d[i] = r / 2147483648 - 1; }
-  const noise = ac.createBufferSource(); noise.buffer = nb; noise.loop = true; noise.start();
+  SFX.eng = { out, nb };
+}
+function sfxMotor(ac) {
+  const { out, nb } = SFX.eng, noise = ac.createBufferSource(); noise.buffer = nb; noise.loop = true; noise.start();
   /* the motor: a soft hum, four pure tones (the note, its octave, and a little of the two above) under a low-pass at 900 Hz. The first try was saw and
      square waves: a buzz, and harsh from a phone's small speaker. The octave carries it there, where the note itself is too low to be heard */
   const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 900; lp.Q.value = .5; const eg = ac.createGain(); eg.gain.value = 0; lp.connect(eg); eg.connect(out);
   const o = [.5, .42, .12, .05].map(v => { const q = ac.createOscillator(), g = ac.createGain(); q.type = 'sine'; q.frequency.value = 80; g.gain.value = v; q.connect(g); g.connect(lp); q.start(); return q; });
   const wl = ac.createBiquadFilter(); wl.type = 'lowpass'; wl.frequency.value = 500; const wg = ac.createGain(); wg.gain.value = 0; noise.connect(wl); wl.connect(wg); wg.connect(out);
   const q1 = ac.createBiquadFilter(); q1.type = 'bandpass'; q1.frequency.value = 1000; q1.Q.value = 3.5; const qg = ac.createGain(); qg.gain.value = 0; noise.connect(q1); q1.connect(qg); qg.connect(out);
-  SFX.eng = { out, noise, nb, lp, eg, o, wl, wg, qg, q1 };
+  SFX.mot = { noise, lp, eg, o, wl, wg, qg, q1 };
 }
-/* every frame of a drive (st null: no drive, or the start screen: silence). The note: speed as a share of the vehicle's top, cut into four gears,
+function sfxMotorOff() { const E = SFX.mot, ac = SFX.ac; if (!E || !ac) return; SFX.mot = null; const T = ac.currentTime; for (const g of [E.eg, E.wg, E.qg]) { g.gain.cancelScheduledValues(T); g.gain.setTargetAtTime(0, T, .06); } for (const q of [...E.o, E.noise]) q.stop(T + .4); setTimeout(() => { for (const g of [E.eg, E.wg, E.qg]) g.disconnect(); }, 600); }
+/* every frame of a drive (st null: no drive, a ride, or the start screen: silence). The note: speed as a share of the vehicle's top, cut into four gears,
    each gliding from a low note to one not quite an octave above; a long vehicle's is lower; the tram and the steel truck have a higher, fainter hum.
    Quiet when cruising, fuller under power. The tyres are a soft hiss in a drift or a slide, not a squeal */
 function sfxDrive(dt, st) {
-  const ac = SFX.ac, E = SFX.eng; if (!ac || ac.state !== 'running' || !SFX.on) return; if (!E) { if (st) sfxEngine(ac); return; }
+  const ac = SFX.ac; if (!ac) return; if (!st || !SFX.on) { sfxMotorOff(); return; } if (ac.state !== 'running') return;
+  SFX.still = st.sp < .4 ? SFX.still + dt : 0; if (SFX.still > .5) { sfxMotorOff(); return; } if (!SFX.mot) { if (st.sp < .4) return; if (!SFX.eng) sfxBase(ac); sfxMotor(ac); } const E = SFX.mot;
   const T = ac.currentTime, set = (p, v, k) => p.setTargetAtTime(v, T, k || .06);
-  if (!st) { set(E.eg.gain, 0, .08); set(E.wg.gain, 0, .08); set(E.qg.gain, 0, .05); return; }
   const V = st.V, x = st.sp / (V.top * 1.05), GR = [0, .17, .4, .7, 9]; let g = SFX.gear; while (g < 3 && x > GR[g + 1]) g++; while (g > 0 && x < GR[g] * .88) g--; SFX.gear = g;
   const rpm = clamp(.15 + .85 * (x - GR[g] * .88) / ((g < 3 ? GR[g + 1] : 1.25) - GR[g] * .88), .1, 1.1), elec = V.id === 'tram' || V.id === 'cyber', big = V.len > 7, load = st.air ? .5 : st.thr ? 1 : st.brk ? .15 : .35;
   const f = elec ? 110 + st.sp * 5 : (big ? 55 : V.id === 'super' ? 82 : 68) * (1 + .85 * rpm), lvl = elec ? (.004 + .008 * load) * clamp(st.sp / 6, .2, 1) : (.009 + .02 * load) * (.75 + .25 * rpm) + st.boost * .006;
@@ -6328,7 +6431,7 @@ function sfxDrive(dt, st) {
 }
 /* a single sound: kerb, land, hit (thumps), boost (a rush). Not more often than every 0.18 s each */
 function sfxOne(kind, vol = 1) {
-  const ac = SFX.ac, E = SFX.eng; if (!ac || ac.state !== 'running' || !SFX.on || !E) return; const T = ac.currentTime; if (T - (SFX.last[kind] || -9) < .18) return; SFX.last[kind] = T;
+  const ac = SFX.ac; if (!ac || ac.state !== 'running' || !SFX.on) return; if (!SFX.eng) sfxBase(ac); const E = SFX.eng, T = ac.currentTime; if (T - (SFX.last[kind] || -9) < .18) return; SFX.last[kind] = T;
   try { const g = ac.createGain(); g.connect(E.out);
     if (kind === 'boost') { const n = ac.createBufferSource(), f = ac.createBiquadFilter(); n.buffer = E.nb; f.type = 'bandpass'; f.Q.value = 1.2; f.frequency.setValueAtTime(350, T); f.frequency.exponentialRampToValueAtTime(2600, T + .45); g.gain.setValueAtTime(0, T); g.gain.linearRampToValueAtTime(.09 * vol, T + .08); g.gain.exponentialRampToValueAtTime(.001, T + .8); n.connect(f); f.connect(g); n.start(T); n.stop(T + .85); return; }
     const f0 = kind === 'land' ? 70 : kind === 'hit' ? 120 : 95, len = kind === 'land' ? .22 : .13, o = ac.createOscillator(); o.type = 'sine'; o.frequency.setValueAtTime(f0, T); o.frequency.exponentialRampToValueAtTime(f0 * .45, T + len);
@@ -6446,7 +6549,7 @@ async function enterDrive0() {
   { const far = cam.dist > 2600; let saved = null; try { saved = localStorage.getItem('hk-start'); } catch (e) { /* storage blocked */ }
     DRIVE.hereXZ = far ? null : [cam.tx, cam.tz]; DRIVE.started = false; dSpawn(cam.tx, cam.tz); DRIVE.on = true; DRIVE.pendingStart = far ? (STARTS.some(q => q.id === saved) ? saved : 'pier') : 'here'; } DRIVE.zoom = 0; DRIVE.labelsWas = LABELS.on; LABELS.on = false; cam.fly = null; cam.tour = null;
 
-  document.body.classList.add('driving'); DYN.uNoNear.value = 12; trafDetail(qi > 0); U.uDrv.value = 1;   /* (at the lowest quality the traffic keeps its plain shapes: half the triangles of 27,000 vehicles) */ cam.dist = 30; openGarage(); dStart(DRIVE.pendingStart);
+  document.body.classList.add('driving'); DYN.uNoNear.value = 12; trafDetail(true); U.uDrv.value = 1; cam.dist = 30; openGarage(); dStart(DRIVE.pendingStart);
 }
 function exitDrive() {
   if (!DRIVE.on) return; dashOff(); DRIVE.on = false; DRIVE.joy = null; dJoyDraw(); LABELS.on = DRIVE.labelsWas; document.body.classList.remove('driving', 'garage', 'busride'); DRIVE.garage = false; if (DRIVE.bus) { if (DRIVE.bus.prevVi !== undefined) DRIVE.vi = DRIVE.bus.prevVi; DRIVE.bus = null; if (DRIVE.gmb) minibusLivery(false); DRIVE.autoStop = false; DRIVE.auto = false; } if (DRIVE.ghost) DRIVE.ghost.visible = false; if (DRIVE.roadGhost) DRIVE.roadGhost.visible = false; if (DRIVE.turnM) { DRIVE.turnM.visible = false; TA.key = ''; TA.a = 0; } sfxDrive(0, null); ntOff(); setTimeout(() => { if (!DRIVE.on && !DRIVE.entering && SFX.ac) SFX.ac.suspend(); }, 500); if (DRIVE.veil) DRIVE.veil.visible = false; if (DRIVE.mesh) DRIVE.mesh.visible = false; DYN.uNoNear.value = 0; trafDetail(false); U.uDrv.value = 0; for (let i = 0; i < HITN; i++) hitFree(i); for (const k of [...PROPS.spots.keys()]) propDrop(k); if (TRL.mesh) { TRL.hist.length = 0; TRL.mesh.visible = false; } dFx(0, 0, 0); DRIVE.boosting = false; DRIVE.combo = 0; DRIVE.run = null; if (DRIVE.car) DRIVE.car.fly = null; navStop(); navClose(); setAuto(false); DRIVE.autoStop = false;
@@ -6539,8 +6642,8 @@ function initDrive() {
   const H = DRIVE.hud, q = id => document.getElementById(id); Object.assign(H, { rs: document.querySelector('#rideSpd b'), spd: q('dSpd'), st: q('dSt'), nx: q('dNx'), arr: q('dArr'), nxd: q('dNxD'), nxn: q('dNxN'), tun: q('dTun'), msg: q('dMsg'), joy: q('dJoy'), flow: document.querySelector('#dFlow u'), combo: q('dCombo'), comboN: q('dComboN') });
   { { const hb = q('dHorn'); hb.addEventListener('pointerdown', e => { e.preventDefault(); dHorn(); }); hb.addEventListener('keydown', e => { if (e.code === 'Enter' || e.code === 'Space') { e.preventDefault(); if (!e.repeat) dHorn(); } }); } }
   q('dNavB').onclick = () => openDest(); q('navX').onclick = navClose;
-  q('bigDrive').onclick = () => enterDrive(); q('bigDrive').classList.add('ready'); q('dExit').onclick = exitDrive; q('dU').onclick = dUturn;
-  addEventListener('keydown', e => { if (!DRIVE.on) return; if (e.code === 'KeyU' && !DRIVE.garage) dUturn(); if (e.code === 'KeyH' && !DRIVE.garage && !e.repeat) dHorn(); if (e.code === 'KeyG' && !DRIVE.garage && !DRIVE.bus) openGarage(); if (e.code === 'Space' && DRIVE.bus && !e.repeat) busBoost(); if (e.code === 'Escape') exitDrive(); });
+  q('bigDrive').onclick = () => enterDrive(); q('bigDrive').classList.add('ready'); q('dExit').onclick = exitDrive; q('dU').onclick = dUturn; q('dAuto').onclick = e => { e.stopPropagation(); dAutoTap(); };
+  addEventListener('keydown', e => { if (!DRIVE.on) return; if (e.code === 'KeyU' && !DRIVE.garage) dUturn(); if (e.code === 'KeyP' && !e.repeat) dAutoTap(); if (e.code === 'KeyH' && !DRIVE.garage && !e.repeat) dHorn(); if (e.code === 'KeyG' && !DRIVE.garage && !DRIVE.bus) openGarage(); if (e.code === 'Space' && DRIVE.bus && !e.repeat) busBoost(); if (e.code === 'Escape') exitDrive(); });
   initGarage(); initMini();
 }
 
@@ -6700,7 +6803,7 @@ function helpPic(m) {
 }
 function helpShow(m, then) {
   const T = { drive: 'Driving', run: 'Random run', ride: 'Riding', cruise: 'Cruising', map: 'The map' }, k = COARSE;
-  const L = { drive: k ? ['<b>Hold</b> anywhere and <b>slide sideways</b> to steer.', '<b>Slide up</b> for more speed, <b>down</b> to brake; keep holding down to reverse. Let go to coast.', 'Go anywhere on the road, either way. The kerb turns you along it and costs speed.', 'The blue bar under the speed is <b>earned speed</b>: it grows while you keep going fast, and from near misses, drifts, jumps and knocks.', '<b>Horn</b> clears the traffic ahead.'] : ['<b>←</b> <b>→</b> steer. <b>↑</b> or <b>W</b> drives; <b>↓</b> or <b>S</b> brakes, then reverses.', 'Go anywhere on the road, either way. The kerb turns you along it and costs speed.', 'The blue bar under the speed is <b>earned speed</b>: it grows while you keep going fast, and from near misses, drifts, jumps and knocks.', '<b>H</b> sounds the horn, <b>U</b> turns round, <b>Esc</b> leaves.'],
+  const L = { drive: k ? ['<b>Hold</b> anywhere and <b>slide sideways</b> to steer. Keep it there at a corner and the car slows and takes it.', '<b>Slide up</b> for more speed, <b>down</b> to brake; keep holding down to reverse. Let go to coast.', 'Go anywhere on the road, either way. The kerb turns you along it and costs speed.', 'The blue bar under the speed is <b>earned speed</b>: it grows while you keep going fast, and from near misses, drifts, jumps and knocks.', '<b>Horn</b> clears the traffic ahead. With a destination chosen, <b>Auto</b> drives you there; slide to take over.'] : ['<b>←</b> <b>→</b> steer. <b>↑</b> or <b>W</b> drives; <b>↓</b> or <b>S</b> brakes, then reverses.', 'Go anywhere on the road, either way. The kerb turns you along it and costs speed.', 'The blue bar under the speed is <b>earned speed</b>: it grows while you keep going fast, and from near misses, drifts, jumps and knocks.', '<b>H</b> sounds the horn, <b>U</b> turns round, <b>Esc</b> leaves.'],
     run: k ? ['<b>No route is shown.</b> The arrow, the dot on the small map and the pillar of light point to where you are going.', '<b>Hold</b> to drive, <b>slide sideways</b> or tap ◀ ▶ to turn at the next junction, <b>pull back</b> to brake.', 'The clock starts when you close this.'] : ['<b>No route is shown.</b> The arrow, the dot on the small map and the pillar of light point to where you are going.', '<b>↑</b> drives, <b>← →</b> turn at the next junction, <b>↓</b> brakes, <b>Space</b> boosts.', 'The clock starts when you close this.'],
     ride: ['Nothing to steer: it follows its own route.', 'The <b>handle</b> sets the speed: Hold, Slow, the line\'s own pace, Fast' + (k ? '.' : ' (Space: Fast, or back).'), 'The strip is the <b>line</b>: tap a stop to jump there.', '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom.', '<b>Stop</b> asks for the next stop; <b>Get off</b> ends the ride.'],
     cruise: ['Nothing to steer: the boat keeps its course round the island.', 'The <b>handle</b> sets the speed: Hold, Slow, Cruise, Fast' + (k ? '.' : ' (Space: Fast, or back).'), 'The strip is the <b>course</b>: tap a place to jump there.', '<b>Drag</b> to look round; ' + (k ? 'pinch' : 'scroll') + ' to zoom; two quick taps put the view back.'],
@@ -6727,7 +6830,7 @@ function initHelp() {
 const COARSE = matchMedia('(pointer: coarse)').matches;
 const ctlHint = { el: null, tm: 0, first: false, focusShown: false,
   show(parts, ms) { const el = this.el || (this.el = document.getElementById('hint')); if (!el) return; const ui = document.getElementById('ui'), r = ui && ui.getBoundingClientRect();
-    el.style.bottom = r && innerWidth > 760 ? (innerHeight - r.top + 10) + 'px' : ''; el.innerHTML = parts.map(s => '<span>' + s + '</span>').join(' '); el.classList.add('show'); clearTimeout(this.tm); this.tm = setTimeout(() => el.classList.remove('show'), ms); },
+    el.style.bottom = r && innerWidth > 760 && !(document.body.classList.contains('driving') && !DRIVE.bus) ? (innerHeight - r.top + 10) + 'px' : ''; el.innerHTML = parts.map(s => '<span>' + s + '</span>').join(' '); el.classList.add('show'); clearTimeout(this.tm); this.tm = setTimeout(() => el.classList.remove('show'), ms); },
   hide() { clearTimeout(this.tm); if (this.el) this.el.classList.remove('show'); },
   intro() { let seen = false; try { seen = localStorage.getItem('hk-controls') === '1'; } catch (e) { /* storage blocked */ } if (seen) return; this.first = true;
     this.show(COARSE ? ['Drag to move', 'Twist to turn', 'Two fingers up to tilt', 'Double-tap to zoom'] : ['Drag to move', 'Right- or Shift-drag to turn and tilt', 'Scroll to zoom'], 15000); },
@@ -7266,15 +7369,19 @@ function buildComposer() {
   composer.addPass(new OutputPass());
   sizeReflection(s.x, s.y);
 }
-let forced = null, drs = 1, drsUp = 0;
+let forced = null;
+/* how the picture is made lighter when a device cannot keep up, best first: the quality and the dots to a screen point. The costly extras go (the glow, the
+   water's reflection, the soft shading) while the picture itself stays sharp: never under 1.1 dots to a point, and its edges are always smoothed */
+const LADDER = [[2, 2], [2, 1.6], [1, 1.6], [1, 1.35], [0, 1.5], [0, 1.3], [0, 1.1]], LAD = { i: 0, dpr: 2, bad: 0, mid: 0, up: 0, skip: 0, upT: -1e9, upI: -1, block: 0, hold: 90, f: [] };
+function ladSet(i) { LAD.i = clamp(i, 0, LADDER.length - 1); const [q, d] = LADDER[LAD.i]; LAD.dpr = d; LAD.bad = LAD.mid = LAD.up = 0; LAD.skip = 2; if (q !== qi) setQuality(q); else resize(); frame(0); }   /* (a resize empties the picture: it is drawn again at once, or the empty one is shown for a frame, a flash of the whole screen) */
 function resize() {
-  const w = forced ? forced.w : innerWidth, h = forced ? forced.h : innerHeight, dpr = forced ? forced.dpr : Math.max(Math.min(devicePixelRatio || 1, 2, Q.dpr) * drs, Math.min(devicePixelRatio || 1, .9));   /* (never under 0.9 of a screen point: below that the picture is plainly blocky) */
+  const w = forced ? forced.w : innerWidth, h = forced ? forced.h : innerHeight, dpr = forced ? forced.dpr : Math.min(devicePixelRatio || 1, LAD.dpr);
   renderer.setPixelRatio(dpr); renderer.setSize(w, h, !forced); camera.aspect = w / h; camera.updateProjectionMatrix(); buildComposer();
 }
 addEventListener('resize', resize);
 function setQuality(i, manual) { qi = clamp(i, 0, 2); Q = QUALS[qi]; U.uDetail.value = Q.detail;
-  if (SH.nearRT && SH.nearRT.width !== Q.sh) { SH.nearRT.dispose(); SH.nearRT = SH.mk(Q.sh, Q.sh, THREE.UnsignedIntType); U.uShNear.value = SH.nearRT.depthTexture; U.uShRes.value.z = U.uShRes.value.w = Q.sh; SH.nearDirty = true; } document.getElementById('bQ').textContent = Q.name; if (manual) { drs = 1; drsUp = 0; userQ = true; } if (DRIVE.on) trafDetail(qi > 0); resize(); }
-let autoQ = true, userQ = false, lowQ = 0;   /* (userQ: the quality was chosen by hand, and is left alone; lowQ: half-seconds in a row well under 30 a second at the smallest picture) */
+  if (SH.nearRT && SH.nearRT.width !== Q.sh) { SH.nearRT.dispose(); SH.nearRT = SH.mk(Q.sh, Q.sh, THREE.UnsignedIntType); U.uShNear.value = SH.nearRT.depthTexture; U.uShRes.value.z = U.uShRes.value.w = Q.sh; SH.nearDirty = true; } document.getElementById('bQ').textContent = Q.name; if (manual) { userQ = true; LAD.i = LADDER.findIndex(r => r[0] === qi); LAD.dpr = LADDER[LAD.i][1]; LAD.bad = LAD.mid = LAD.up = 0; LAD.skip = 2; } resize(); }
+let autoQ = true, userQ = false;   /* (userQ: the quality was chosen by hand, and is left alone: only the dots to a point may then change) */
 
 const ST = { t: 0, frame: 0, fps: 60, paused: false, ft: [], traffic: .7 };
 const hooks = [], _sz = new THREE.Vector2();   // per-frame updaters added by later sections
@@ -7293,11 +7400,23 @@ function frame(dt) {
   composer.render();
   ST.frame++;
 }
-let lastT = 0, slowAcc = 0, fastAcc = 0, fpsAcc = 0, fpsN = 0, wAcc = 0;
+let lastT = 0, fpsAcc = 0, fpsN = 0, wAcc = 0;
 /* A phone in Low Power Mode holds a page to 30 pictures a second whatever it does. Seen from here that looks just like a graphics chip that cannot keep
-   up, and the answer to that (a smaller picture) then only blurs the view for nothing. So when the rate sits at 30 with the page's own work well inside a
-   frame, the smaller picture is tried once: if the rate does not rise, it is the phone's limit and not the picture, and the full picture comes back and stays */
-const CAP = { on: false, tried: false, probe: 0, n: 0, low: 0 };
+   up, and the answer to that (a lighter picture) then only spoils the view for nothing. So when the rate sits at 30 a light picture is tried once, for
+   two seconds: if the rate does not rise, it is the phone's limit and not the picture, the good picture comes back, and 30 counts as full speed */
+const CAP = { on: false, tried: -1e9, probe: 0, from: 0 };
+/* twice a second: is the picture too heavy, or is there room for a better one? It goes by the middle one of the gaps between pictures, so a stumble while
+   streets and buildings load does not count (it used to, and the picture, made smaller for it, never grew back). Under 27 a second it goes down a step;
+   for the sake of 60 only as far as the fourth. After eight good seconds it tries a step up, and if that is too much leaves it for a minute and a half, then for longer */
+function ladStep(fps) {
+  const L = LAD, T = performance.now() / 1000, can = i => i >= 0 && i < LADDER.length && (!userQ || LADDER[i][0] === qi), down = n => { let i = L.i + n; while (n > 0 && !can(i)) { n--; i = L.i + n; } if (!n) { L.bad = L.mid = 0; return; } if (L.upI === L.i && T - L.upT < 12) { L.block = T + L.hold; L.hold = Math.min(L.hold * 3, 900); } ladSet(i); };
+  if (L.skip > 0) { L.skip--; return; } const at30 = fps > 27 && fps < 34;
+  if (CAP.probe) { if (--CAP.probe) return; if (at30) { CAP.on = true; ladSet(CAP.from); } else ladSet(Math.min(CAP.from + 1, 3)); return; }
+  if (CAP.on && fps > 40) CAP.on = false;
+  if (fps < 27) { L.mid = L.up = 0; if (++L.bad >= 3) down(fps < 18 ? 2 : 1); }
+  else if (!CAP.on && fps < 50) { L.bad = L.up = 0; if (++L.mid < 3) return; if (at30 && T - CAP.tried > 120 && !userQ) { CAP.tried = T; CAP.from = L.i; if (L.i >= 5) { CAP.on = true; return; } ladSet(5); CAP.probe = 3; } else if (L.i < 3) down(1); else L.mid = 0; }
+  else { L.bad = L.mid = 0; if (++L.up >= 16 && L.i > 0 && can(L.i - 1) && T > L.block) { L.upT = T; L.upI = L.i - 1; ladSet(L.i - 1); } }
+}
 /* The readout (add ?perf to the address): how many pictures a second, how much of each frame is the page's own work, how small the picture has been made,
    the longest gap between pictures lately and what was going on then, and what that says is the limit. ?perf=30 also holds the page to 30 a second, to
    see what a phone in Low Power Mode does (any number: ?perf=20 shows what a device too slow for the scene gets) */
@@ -7311,26 +7430,16 @@ function perfNote(now, gap, work) {
   const by = {}; for (const q of PERF.st) by[q[1]] = (by[q[1]] || 0) + 1; const bl = Object.entries(by).map(([k, v]) => v + ' ' + k).join(', ');
   const now2 = now; while (B3D.steps.length && now2 - B3D.steps[0][0] > 30000) B3D.steps.shift(); let ls = null; for (const q of B3D.steps) if (!ls || q[1] > ls[1]) ls = q;
   const verdict = CAP.on || (med > 30.5 && med < 36.5 && avgW < 15) ? (CAP.on ? 'Held at 30 a second by the phone, not by this page (Low Power Mode does this)' : 'At 30 a second: the phone\'s own limit, or the graphics chip (being tested)') : med > 21 && avgW < med * .5 ? 'The graphics chip is the limit here' : med > 21 ? 'The processor is the limit here' : 'Keeping up';
-  PERF.el.textContent = Math.round(1000 / med) + ' pictures a second · picture size ' + Math.round(drs * 100) + '% · ' + Q.name + '\npage work ' + avgW.toFixed(1) + ' ms of each ' + med.toFixed(0) + ' ms\nlongest gap, last 5 s: ' + Math.round(worst[1]) + ' ms' + (worst[3] ? ' (' + worst[3] + ')' : '') + '\ngaps over 80 ms, last 30 s: ' + PERF.st.length + (bl ? ' (' + bl + ')' : '') + (ls ? '\nslowest loading step, last 30 s: ' + Math.round(ls[1]) + ' ms (' + ls[2] + ')' : '') + '\n' + verdict;
+  PERF.el.textContent = Math.round(1000 / med) + ' pictures a second · ' + Math.min(devicePixelRatio || 1, LAD.dpr) + ' dots to a point · ' + Q.name + '\npage work ' + avgW.toFixed(1) + ' ms of each ' + med.toFixed(0) + ' ms\nlongest gap, last 5 s: ' + Math.round(worst[1]) + ' ms' + (worst[3] ? ' (' + worst[3] + ')' : '') + '\ngaps over 80 ms, last 30 s: ' + PERF.st.length + (bl ? ' (' + bl + ')' : '') + (ls ? '\nslowest loading step, last 30 s: ' + Math.round(ls[1]) + ' ms (' + ls[2] + ')' : '') + '\n' + verdict;
 }
 function loop(now) {
   requestAnimationFrame(loop);
   if (PERF.cap && now - lastT < 1000 / PERF.cap - 3) return;
   const gap = now - lastT, dt = Math.min(gap / 1000, .1); lastT = now; if (ST.paused) return;
   const w0 = performance.now(); frame(dt); const work = performance.now() - w0; if (PERF.on) perfNote(now, gap, work);
-  /* dynamic resolution inside the DPR clamp: shed pixels before anything else when the frame rate sags */
-  if (dt < .09 && !document.hidden) { fpsAcc += dt; fpsN++; wAcc += work; }
+  if (document.hidden || gap > 1000) LAD.f.length = 0; else { LAD.f.push(gap); fpsAcc += gap / 1000; fpsN++; wAcc += work; }
   if (fpsAcc > .5) { ST.fps = fpsN / fpsAcc; ST.work = wAcc / fpsN; fpsAcc = 0; fpsN = 0; wAcc = 0;
-    if (autoQ && !forced && ST.t > 2) {
-      const at30 = ST.fps > 26.5 && ST.fps < 33.5 && ST.work < 15; if (ST.fps > 45) { CAP.on = false; CAP.tried = false; }
-      if (CAP.probe) { if (!--CAP.probe && at30) { CAP.on = true; drs = 1; resize(); frame(0); } }   /* (still 30 with the smaller picture: the phone's limit. Otherwise the smaller picture did help, and stays) */
-      else if (CAP.on) { if (ST.fps < 24) { if (++CAP.low >= 3) { CAP.on = false; CAP.low = 0; } } else CAP.low = 0; }   /* (the full picture is kept unless the rate falls well under 30) */
-      else if (at30 && !CAP.tried) { if (++CAP.n >= 2) { CAP.tried = true; CAP.n = 0; if (drs > .62) { CAP.probe = 3; drs = .6; resize(); frame(0); } else { CAP.on = true; drs = 1; resize(); frame(0); } } }
-      else if (ST.fps < 53) { CAP.n = 0; fastAcc = 0; if (++slowAcc >= 3 && drs > .62) { drs = Math.max(.6, drs - (ST.fps < 40 ? .2 : .1)); slowAcc = 0; lowQ = 0; resize(); frame(0); }
-        /* (the smallest picture, and still under 26 a second for two seconds: the graphics chip cannot draw this at this quality. Down one level, which
-           takes away whole passes over the scene (the water's reflection, the soft shadows, the glow), and some of the picture's size is given back) */
-        else if (drs <= .62 && ST.fps < 26 && qi > 0 && !userQ) { if (++lowQ >= 4) { lowQ = 0; slowAcc = 0; drs = .8; drsUp = 0; setQuality(qi - 1); frame(0); } } else lowQ = 0; }   /* (a resize empties the picture: it is drawn again at once, or the empty one is shown for a frame, a flash of the whole screen) */
-      else { CAP.n = 0; slowAcc = 0; if (ST.fps > 58.5 && drs < 1 && drsUp < 2 && ++fastAcc > 40) { drs = Math.min(1, drs + .1); drsUp++; fastAcc = 0; resize(); frame(0); } } } }
+    LAD.f.sort((x, y) => x - y); const med = LAD.f.length ? LAD.f[LAD.f.length >> 1] : 0; LAD.f.length = 0; if (med && autoQ && !forced && ST.t > 2) ladStep(1000 / med); }
 }
 
 async function boot() {
@@ -7370,14 +7479,14 @@ async function boot() {
   hooks.push(() => { DYN.uTraffic.value = ST.traffic * Q.traffic; DYN.uPx.value = 2 * Math.tan(camera.fov * RAD / 2) / renderer.getDrawingBufferSize(_sz).y; });
   requestAnimationFrame(t => { lastT = t; loop(t); bootDone(); }); setTimeout(bootDone, 1500);   /* (the screen lifts once the first picture is drawn; the timer is for a tab in the background) */
 }
-window.__hk = { CRUISE, MUSIC, musicTest, musicFns: { mPlay, mNext }, M_SONGS, SFX, TA, NT, NT_KINDS, sfxFns: { sfxDrive, sfxOne }, RIDE, busPlanTest: async (ln, from) => { if (!DRIVE.on || !DRIVE.ready || !DRIVE.car) return null; const keep = DRIVE.bus, B = DRIVE.bus = { ln, from, li: 0, legs: null, wait: 0, at: from, hudT: 0, shown: '' }, s0 = ln.stops[from]; let ok = false; try { DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); ok = await busPlan(B); } catch (e) { B.err = String(e && e.message || e); } railOff(); DRIVE.bus = keep; return { ok, legs: B.legs ? B.legs.map(l => l.stop) : null, brk: B.brk || null, err: B.err || null }; }, sd: (x, z) => sdAt(x, z), cruisePath: () => cruisePath(),
+window.__hk = { CRUISE, MUSIC, musicTest, musicFns: { mPlay, mNext }, M_SONGS, SFX, TA, NT, NT_KINDS, sfxFns: { sfxDrive, sfxOne }, RIDE, busPlanTest: async (ln, from) => { if (!DRIVE.on || !DRIVE.ready || !DRIVE.car) return null; const keep = DRIVE.bus, B = DRIVE.bus = { ln, from, li: 0, legs: null, wait: 0, at: from, hudT: 0, shown: '' }, s0 = ln.stops[from]; let ok = false; try { DRIVE.hereXZ = [s0[0], s0[1]]; dStart('here'); ok = await busPlan(B); } catch (e) { B.err = String(e && e.message || e); } railOff(); DRIVE.bus = keep; return { ok, legs: B.legs ? B.legs.map(l => l.stop) : null, brk: B.brk || null, byRoute: !!B.byRoute, steps: B.legs ? B.legs.map(l => l.steps.map(q => [q.c, q.d])) : null, err: B.err || null }; }, sd: (x, z) => sdAt(x, z), cruisePath: () => cruisePath(),
   THREE, TRAMS, TOD, TOUR, LABELS, HAND, GOVX, setTime, startTour, stopTour, viewHash, flyTo, scene, camera, renderer, cam, U, ST, L, ROADS, DAMS, LAKES, LL, SH, STATS, BI, FA, G, SITES, PATHS, CITY, get GEO() { return GEO; },
   get terr() { return terr; }, QUALS, resize, get composer() { return composer; }, get scenePass() { return scenePass; }, NEAR, hooks, hAt: (x, z) => hAt(x, z), pick: (x, y) => pickGround(x, y), GS, FOCUS, DRIVE, keys, HIT, PROPS, TRAFS, B3D, dPlan, navStart, navRoute, navPlaces, dPaths, get TRAF() { return TRAF; }, trafAt, goPreset, setLight, setQuality,
   pose(o) { userInput(); Object.assign(cam, o); cam.vaz = cam.vpol = cam.vx = cam.vz = cam.vzoom = 0; placeCamera(0); },
   at(lat, lon, dist, azDeg, polDeg, fov) { const p = LL(lat, lon); this.pose({ tx: p[0], tz: p[1], dist, az: azDeg * RAD, pol: polDeg * RAD, fov: fov || 36, ty: 0 }); },
   step(n = 1, dt = 1 / 60) { for (let i = 0; i < n; i++) frame(dt); },
   bench(n = 60) { const gl = renderer.getContext(), px = new Uint8Array(4); frame(1 / 60); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); const t = performance.now(); for (let i = 0; i < n; i++) frame(1 / 60); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); const ms = (performance.now() - t) / n; return { ms: +ms.toFixed(2), fps: +(1000 / ms).toFixed(0) }; },
-  renderAt(w, h, dpr) { forced = w ? { w, h, dpr: dpr || 1 } : null; resize(); }, get drs() { return drs; },
+  renderAt(w, h, dpr) { forced = w ? { w, h, dpr: dpr || 1 } : null; resize(); }, LAD, CAP, get drs() { return LAD.dpr; },
   info() { const i = renderer.info; return { fps: +ST.fps.toFixed(1), calls: i.render.calls, tris: i.render.triangles, nodes: terr.count, timing: ST.timing, q: Q.name, buf: renderer.getDrawingBufferSize(new THREE.Vector2()).toArray() }; },
 };
 boot().catch(e => { console.error(e); window.__hk.err = String(e && e.stack || e); bootFail(); });
