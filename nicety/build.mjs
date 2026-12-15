@@ -1024,6 +1024,7 @@ ${print('delete-account', ' beside', '7em')}
 </section>
 <section data-step="choose" hidden>
 <h2 tabindex="-1">Sign in to the account you want to delete</h2>
+<p>Apple and Google keep separate notebooks in Nicety, so choose the one you use in the app.</p>
 <p class="signin"><button type="button" data-with="apple">${APPLE}Sign in with Apple</button><button type="button" data-with="google">${GOOGLE}Sign in with Google</button></p>
 <p class="aside">Nothing is deleted until you confirm it.</p>
 </section>
