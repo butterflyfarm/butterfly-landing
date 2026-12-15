@@ -947,7 +947,7 @@ function accountPage(backend) {
 }
 // The pages of plain text. Their words are kept in nicety/pages/, and are not this file's to change.
 for (const [name, title, description] of [
-  ['privacy', 'Nicety Privacy Policy', 'Nicety collects nothing about you unless you send us a note: no account, no analytics, ads or tracking.'],
+  ['privacy', 'Nicety Privacy Policy', 'Nicety keeps what you do in the app on your phone. An account is optional, and you can delete it at any time.'],
   ['support', 'Nicety Support', 'Help with Nicety, the vocabulary app for iPhone and Android. Write to us from this page.'],
 ]) {
   let words = (await readFile(join(HERE, 'pages', `${name}.html`), 'utf8')).replace(/<!--[\s\S]*?-->\n?/, '')
