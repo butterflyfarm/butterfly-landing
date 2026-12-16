@@ -126,16 +126,18 @@ cite { font-style: italic; }
 .app-band :focus-visible { outline-color: var(--accent); }
 @media (prefers-color-scheme: dark) { .app-band { --paper: #231B15; } }
 
-/* today's Book, on its cloth: its line, its cover, the way in */
+/* today's passage, on its Book's cloth: its line, its cover, the way in */
 .front { max-width: 80rem; margin: 0 auto; }
 .today { width: calc(100% - 2 * var(--side)); max-width: 34rem; margin: 0.4rem auto 0; padding: 1.1rem 1.3rem 1.3rem; border-radius: 1.4rem; background: var(--hall); color: var(--on); box-shadow: 0 1.6rem 2.4rem -1.4rem rgb(var(--shade) / 0.6); }
 .today .label { color: var(--onsoft); }
 .today blockquote { margin: 0.45rem 0 0; font: 400 clamp(1.5rem, 6.6vw, 2.125rem)/1.14 var(--poster); letter-spacing: -0.012em; text-wrap: balance; }
+.today .len1 { font-size: clamp(1.3125rem, 5.6vw, 1.75rem); line-height: 1.2; }
+.today .len2 { font-size: clamp(1.1875rem, 5vw, 1.5rem); line-height: 1.26; }
 .today blockquote a, .band blockquote a { text-decoration: none; }
 .today mark, .band mark { color: inherit; font-weight: inherit; padding-bottom: 0.03em; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 0.07em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .today :focus-visible, .band :focus-visible { outline-color: var(--on); }
 .hero .find { margin-top: 0.2rem; }
-/* a hand of covers under the opening words, where the page is wide enough to have room beside today's Book */
+/* a hand of covers under the opening words, where the page is wide enough to have room beside today's passage */
 .fan { display: none; }
 @media (min-width: 56em) {
   .fan { display: flex; margin: 1.5rem 0 0 0.5rem; }

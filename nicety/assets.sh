@@ -12,14 +12,14 @@ SRC=$NICETY/build/web-books
 
 # The data, as written (never edited here).
 rm -rf nicety/data && mkdir -p nicety/data/books nicety/data/writers
-cp $SRC/shelf.json $SRC/app.json $SRC/FORMAT.md nicety/data/
+cp $SRC/shelf.json $SRC/app.json $SRC/today.json $SRC/FORMAT.md nicety/data/
 cp $SRC/books/*.json nicety/data/books/
 cp $SRC/writers/*.json nicety/data/writers/
 # Pictures, at the size they were made (covers 720 by 900, portraits 400 by 500): the JPEG as given, for browsers
 # without AVIF, and AVIF at the widths nicety/build.mjs names (SHAPES there).
 picture() { # source, destination folder, widths
   local id=${1:t:r}
-  [[ $2/$id.jpg -nt $1 ]] && return
+  cmp -s $1 $2/$id.jpg && return # the same picture, only written again
   cp $1 $2/$id.jpg
   for w in ${@:3}; do sips -s format avif -s formatOptions 62 --resampleWidth $w $1 --out $2/$id-$w.avif >/dev/null; done
 }

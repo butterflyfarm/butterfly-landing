@@ -330,15 +330,31 @@ function lineOf(s) {
 }
 const kOf = (id) => `k${shelf.books.findIndex((b) => b.id === id)}`
 
-/** Today's Book, on its cloth: its line, its cover and the way in. Written as a function that stands alone, because
- *  the shelf's page carries it too, to set out the Book of the day (the page as built shows the first). */
-/** The day's number, the same for every reader: it turns at midnight in Vancouver. */
-const VANCOUVER_DAY = "(function(){var p={};new Intl.DateTimeFormat('en-CA',{timeZone:'America/Vancouver',year:'numeric',month:'numeric',day:'numeric'}).formatToParts(new Date()).forEach(function(x){p[x.type]=+x.value});return Date.UTC(p.year,p.month-1,p.day)/864e5})()"
-const TODAY = (t) => `<h2 id="today-h" class="label">Today’s Book</h2>
-<blockquote><a href="/nicety/${t[0]}/${t[3]}/">${t[4]}</a></blockquote>
+/** Today's passage (data/today.json, the app's own calendar: the same passage on the same day in both). The day turns
+ *  at one hour UTC for every visitor, whatever their time zone. The shelf's page carries the next DAYS_HELD days, so
+ *  that the passage is there at once; a page built longer ago than that asks for the day's hundred (today/<n>.json). */
+const calendar = JSON.parse(await readFile(join(HERE, 'data/today.json'), 'utf8'))
+const DAYS_HELD = 120, DAYS_A_FILE = 100
+const bookAt = new Map(shelf.books.map((b, i) => [b.id, i]))
+/** A day as the page holds it: its Book's place on the shelf, the passage's code, its line, and how large it is set. */
+const dayRows = calendar.days.map((at) => {
+  const l = calendar.lines[at], i = bookAt.get(l.book)
+  if (!books.get(l.book)?.passages.some((p) => p.code === l.code)) throw new Error(`Today's passage ${l.book}/${l.code} has no page`)
+  const lines = l.text.trim().split(/\n+/).map((x) => x.trim()), longest = Math.max(...lines.map((x) => x.length))
+  return [i, l.code, lines.map((x) => rich(x, { forms: l.mark })).join('<br>'), l.text.length > 190 ? 2 : l.text.length > 120 || (lines.length > 1 && longest > 32) ? 1 : 0]
+})
+const firstHeld = Math.floor((Date.now() - calendar.turns_at_utc_hour * 36e5) / 864e5) - calendar.first - 1 // a day back, for a slow clock
+const placeOf = (n) => ((n % dayRows.length) + dayRows.length) % dayRows.length
+const held = Array.from({ length: DAYS_HELD }, (_, k) => dayRows[placeOf(firstHeld + k)])
+/** The visitor's day, as a place in the calendar, for the page's scripts. */
+const DAY_NOW = `Math.floor((Date.now()-${calendar.turns_at_utc_hour}*36e5)/864e5)-${calendar.first}`
+/** Set out on its Book's cloth: its line, its cover and the way in. Written as a function that stands alone, because
+ *  the shelf's page carries it too. `b`: the Book's id, title and writer; `r`: a row of dayRows. */
+const TODAY = (b, r) => `<h2 id="today-h" class="label">Today’s passage</h2>
+<blockquote class="len${r[3]}"><a href="/nicety/${b[0]}/${r[1]}/">${r[2]}</a></blockquote>
 <div class="today-book">
-<a class="bk" href="/nicety/${t[0]}/"><span class="stand"><picture><source type="image/avif" srcset="/nicety/img/covers/${t[0]}-360.avif 360w, /nicety/img/covers/${t[0]}-720.avif 720w" sizes="9em"><img src="/nicety/img/covers/${t[0]}.jpg" width="720" height="900" alt="" fetchpriority="high"></picture></span><span class="sr">${t[1]}, by ${t[2]}</span></a>
-<p><cite>${t[1]}</cite> <span class="w">${t[2]}</span> <a class="pill" href="/nicety/${t[0]}/${t[3]}/">Read this passage</a></p>
+<a class="bk" href="/nicety/${b[0]}/"><span class="stand"><picture><source type="image/avif" srcset="/nicety/img/covers/${b[0]}-360.avif 360w, /nicety/img/covers/${b[0]}-720.avif 720w" sizes="9em"><img src="/nicety/img/covers/${b[0]}.jpg" width="720" height="900" alt="" fetchpriority="high"></picture></span><span class="sr">${b[1]}, by ${b[2]}</span></a>
+<p><cite>${b[1]}</cite> <span class="w">${b[2]}</span> <a class="pill" href="/nicety/${b[0]}/${r[1]}/">Read this passage</a></p>
 </div>`
 
 /** How the spines stand by color: around the wheel from red, the grays and creams last, light to dark. */
@@ -382,35 +398,29 @@ const shelves = (() => {
     const b = strong.find((x) => !taken.has(x.id) && near.has(x.id)) ?? strong.find((x) => !taken.has(x.id))
     if (b) { bands.set(r.id, b); taken.add(b.id) }
   })
-  // every Book has its day; one whose line is on a band is shown that day by another, chosen by hand in today.json,
-  // so that no line is on the page twice
-  const other = new Map(), chosen = JSON.parse(readFileSync(join(HERE, 'today.json'), 'utf8')).lines
-  for (const id of taken) {
-    const c = chosen[id], p = c && books.get(id).passages.find((x) => x.code === c.code)
-    const html = p && p.code !== lines.get(id).code && p.text.includes(c.text) ? rich(c.text, { forms: p.marked }) : ''
-    if (html.includes('<mark>')) other.set(id, { code: p.code, html })
-    else console.log(`Nicety: today.json has no sound second line for ${id}; it has no day.`)
-  }
-  const days = shelf.books.filter((b) => lines.has(b.id) && (!taken.has(b.id) || other.has(b.id)))
-  return { rows, lines, bands, days, other }
+  return { rows, lines, bands }
 })()
 
-/** Today's Book's cover is asked for before the stylesheet: the page learns which Book it is only from the day,
- *  and a script further down would wait for the stylesheet before asking. */
+/** Today's cover is asked for before the stylesheet: the page learns which it is only from the day, and a script
+ *  further down would wait for the stylesheet before asking. */
 function todayFirst() {
-  const ids = shelves.days.map((b) => b.id)
-  return ids.length ? `<script>(function(){var D=${JSON.stringify(ids)},b='/nicety/img/covers/'+D[${VANCOUVER_DAY}%D.length],l=document.createElement('link');l.rel='preload';l.as='image';l.type='image/avif';l.imageSrcset=b+'-360.avif 360w, '+b+'-720.avif 720w';l.imageSizes='9em';l.fetchPriority='high';document.head.appendChild(l)})()</script>\n` : ''
+  return `<script>(function(){var D=${JSON.stringify(held.map((r) => shelf.books[r[0]].id))},d=D[${DAY_NOW}-(${firstHeld})];if(!d)return;var b='/nicety/img/covers/'+d,l=document.createElement('link');l.rel='preload';l.as='image';l.type='image/avif';l.imageSrcset=b+'-360.avif 360w, '+b+'-720.avif 720w';l.imageSizes='9em';l.fetchPriority='high';document.head.appendChild(l)})()</script>\n`
 }
 
 function shelfPage(notice = '') {
   const open = shelf.books.filter((b) => b.published)
   const list = (ids) => { const t = ids.map((b) => `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>`); return t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0] }
-  const { rows, lines, bands, days, other } = shelves
-  const day = (b) => { const l = other.get(b.id) ?? lines.get(b.id); return [b.id, esc(b.title), esc(b.writer), l.code, l.html, kOf(b.id)] }
-  const today = days.length ? `<section class="today ${kOf(days[0].id)}" aria-labelledby="today-h">
-<noscript>${TODAY(day(days[0]))}</noscript></section>
-<script>(function(){var T=${JSON.stringify(days.map(day)).replace(/</g, '\\u003c')},i=${VANCOUVER_DAY}%T.length,s=document.currentScript.previousElementSibling;s.className='today '+T[i][5];s.innerHTML=(${TODAY.toString()})(T[i])})()</script>` : ''
-  const band = (b) => { const l = lines.get(b.id); return `<figure class="band ${kOf(b.id)}"><blockquote><a href="/nicety/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
+  const { rows, lines, bands } = shelves
+  const named = shelf.books.map((b) => [b.id, esc(b.title), esc(b.writer)]), json = (x) => JSON.stringify(x).replace(/</g, '\\u003c')
+  const first = held[1]
+  // a line that also stands on a band further down gives the band's place up for the day
+  const today = `<section class="today k${first[0]}" aria-labelledby="today-h">
+<noscript>${TODAY(named[first[0]], first)}</noscript></section>
+<script>(function(){var B=${json(named)},T=${json(held)},n=${DAY_NOW},L=${dayRows.length},s=document.currentScript.previousElementSibling,w=${TODAY.toString()};
+function set(r){s.className='today k'+r[0];s.innerHTML=w(B[r[0]],r)+'<style>.b-'+r[1]+'{display:none}</style>'}
+var r=T[n-(${firstHeld})];if(r)return set(r);
+n=(n%L+L)%L;fetch('/nicety/today/'+Math.floor(n/${DAYS_A_FILE})+'.json').then(function(a){return a.json()}).then(function(a){set(a[n%${DAYS_A_FILE}])}).catch(function(){set(T[n%T.length])})})()</script>`
+  const band = (b) => { const l = lines.get(b.id); return `<figure class="band b-${l.code} ${kOf(b.id)}"><blockquote><a href="/nicety/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
   const rank = (sorted) => new Map(sorted.map((b, i) => [b.id, i]))
   const byColor = hueOrder(shelf.books), color = rank(byColor), date = rank([...shelf.books].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title)))
   const writer = rank([...shelf.books].sort((a, b) => a.writer_sort.localeCompare(b.writer_sort) || a.year - b.year))
@@ -451,11 +461,11 @@ ${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), wr
 </div>
 </aside>`
 }
-/** Each Book's cloth, by its place in the shelf's list: for today's Book, the bands and the spines. At night the
- *  cloths laid out large (today's Book, the bands) are deepened, as a Book's own page is; a spine, like a cover,
+/** Each Book's cloth, by its place in the shelf's list: for today's passage, the bands and the spines. At night the
+ *  cloths laid out large (today's passage, the bands) are deepened, as a Book's own page is; a spine, like a cover,
  *  keeps its color. */
 const shelfCss = () => {
-  const large = new Set([...shelves.days, ...shelves.bands.values()].map((b) => b.id))
+  const large = new Set([...dayRows.map((r) => shelf.books[r[0]].id), ...[...shelves.bands.values()].map((b) => b.id)])
   const of = (dark) => shelf.books.map((b, i) => { const l = hallLook(dark, b.color); return !dark || large.has(b.id) ? `${dark ? ':not(li)' : ''}.k${i}{--hall:${l.hall};--on:${l.on};--onsoft:${l.onsoft}}` : '' }).join('')
   return `<style>${of(false)}@media (prefers-color-scheme:dark){${of(true)}}</style>`
 }
@@ -552,7 +562,7 @@ const buyAt = (b) => {
   if (shop.asin[b.id]) return `https://${shop.amazon.store}/dp/${shop.asin[b.id]}${tag ? `?${tag}` : ''}`
   return `https://${shop.amazon.store}/s?k=${encodeURIComponent(`${b.title} ${b.writer?.name ?? b.writer}`).replace(/%20/g, '+')}&i=stripbooks${tag ? `&${tag}` : ''}`
 }
-const whole = (b) => `<p class="whole-links">${shop.free[b.id] ? `<a href="${esc(shop.free[b.id])}" rel="noopener">Free online</a> <span aria-hidden="true">·</span> ` : ''}<a href="${esc(buyAt(b))}" rel="sponsored noopener">In print (paid link)</a></p>`
+const whole = (b) => `<p class="whole-links">${shop.free[b.id] ? `<a href="${esc(shop.free[b.id])}" rel="noopener">Free online</a> <span aria-hidden="true">·</span> ` : ''}<a href="${esc(buyAt(b))}" rel="sponsored noopener">In print (#ad)</a></p>`
 
 function noteForm(page, about, open = 'Write to us about this page') {
   if (!NOTES) return ''
@@ -1139,6 +1149,7 @@ const put = async (rel, text) => {
 }
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
 for (const [rel, text] of accountFiles) await put(rel, text)
+for (let i = 0; i < dayRows.length; i += DAYS_A_FILE) await put(`today/${i / DAYS_A_FILE}.json`, JSON.stringify(dayRows.slice(i, i + DAYS_A_FILE)))
 await put('img/strip.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${shelf.books.length * 10} 60" preserveAspectRatio="none">${hueOrder(shelf.books).map((b, i) => { const h = 34 + [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7) % 24; return `<rect x="${i * 10 + 0.6}" y="${60 - h}" width="8.8" height="${h}" rx="1" fill="${b.color}"/>` }).join('')}</svg>`)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
   ...pages.filter((p) => p.listed).map((p) => p.path),

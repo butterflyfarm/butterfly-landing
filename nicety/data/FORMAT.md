@@ -25,6 +25,12 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
 - `covers/<id>.jpg`, `writers/<id>.jpg`: every Book's cover and every shelf writer's portrait, published or not, at
   the masters' full size: a cover is 720 by 900, a portrait 400 by 500. There is nothing larger: a cover is lettered art
   made at that size.
+- `today.json` (16 Dec 2026): today's passage, the same in the app and on the site. `lines`: each featured passage, its `book`,
+  its `code` (to link to), the `text` to show (verse with its line breaks; no marks for italics) and `mark`, the forms of
+  the taught word in it, where it has them. `days`: for each day in order, the place in `lines` of its passage. The day's
+  number is whole days since 1 January 1970 counted from 09:00 UTC (`turns_at_utc_hour`), summer and winter, for every
+  visitor wherever they are: `n = Math.floor((Date.now() - turns_at_utc_hour * 36e5) / 864e5)`, and its passage is
+  `lines[days[(((n - first) % days.length) + days.length) % days.length]]`. Do not go by any time zone. A page already open is not changed under its reader.
 - `app.json`: samples of what the app adds, for the app's page (see *The app's samples*).
 
 ## A Book
@@ -44,7 +50,7 @@ at a glance; chosen by rule), and `passages` in reading order.
 - `number`: its place in the Book (*Passage 3 of 51*); `previous`, `next`: neighbouring codes, or null.
 - `title`: the taught word, as the Book's contents list it; `part`: where it falls in the work (*Act I, Scene I*, a
   story's title, a chapter), or null (40 of 4,045).
-- `opening`: the passage's opening as the app shows it (Nicety's `lib/opening.ts`): verse as its first whole lines (four
+- `opening`: the passage's opening (`app/tools/web-book-notes.cjs`): verse as its first whole lines (four
   at most, the first stanza, with “…” on a line of its own where more follow), prose cut at a clause or a word end with
   “…”, a short passage whole; `opening_is_verse` says which. For a contents list and a page's title.
 - `context`: what the reader needs before the quotation, shown first; or null where the quotation needs none (549 of
@@ -65,12 +71,14 @@ at a glance; chosen by rule), and `passages` in reading order.
   `register`, `meaning` (the short meaning line; the lead's is the sense in this passage), `definition` (the card's
   full definition; use for the lead's *The word in full*). None of these is empty.
 - `explanation`: the editor's note under the quotation, for the lead word.
-- `fine_points`: each distinction the passage belongs to, as the app's *A fine point*: `words` in order (`met`: the
+- `fine_points`: each distinction the passage belongs to or, where it belongs to none, its words' own comparisons, the
+  lead word's first, each once, as the app's *A fine point* (16 Dec 2026). `own`: true where the passage names the
+  distinction, false where it came from a word. Each has: `words` in order (`met`: the
   one in this passage), `gloss` (a general line), `parting` (how the words part), `test` (one or two questions that pick
   the word, as written), `test_read` (the test as the app reads it, Nicety's `lib/fine-point.ts`: `rungs`, each a
   `question` and the `answer` that picks a word, then `rest`, the editor's closing remark, always shown, set a little
   smaller and upright; or null, and then set `test` whole as written), `overlap` (where the words meet, or null), `id`.
-  `fine_points` is empty for most passages.
+  `fine_points` is empty for about one passage in ten. A comparison whose distinction no longer has the word is left out.
 
 ## The app's samples
 

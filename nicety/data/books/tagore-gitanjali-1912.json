@@ -2163,7 +2163,47 @@
     }
    ],
    "explanation": "A plaintive tune has a sadness in it that seems to ask for sympathy. The singer calls himself a novice, a beginner among masters, yet the king can pick out his one sad little strain in all the music of the world. Twice we hear that the king stood at the cottage door. The third time he “stopped” there, with a flower for the singer.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "sadness-and-grief/k/mournful+doleful+lugubrious",
+     "gloss": "sorrow felt or shown, especially heavy gloom, and sadness often heard in a cry or a plea",
+     "parting": "Mournful, lugubrious and plaintive can all describe sorrow you can see or hear, and the same howl can be any of the three. Mournful is the plain word, and it can name the feeling itself as well as how it looks or sounds: a mournful tone, a mournful call, a mournful widower. Lugubrious is the rarer word and often suggests more gloom than the occasion calls for. Used of a long face, a slow voice or a dog’s howl, it can sound a little comic. Writers often use the word with amusement, though it can describe genuine sorrow too. Plaintive often brings out the sadness in a cry, a tune or a voice, sometimes with a suggestion of pleading, and it can describe an expression too: a plaintive look.",
+     "test": "The plain word for sorrow felt or expressed? *Mournful*. Looking or sounding deeply gloomy, sometimes comically so? *Lugubrious*. A soft cry that sounds sad and tender? *Mournful* or *plaintive*.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "mournful",
+       "met": false
+      },
+      {
+       "word": "lugubrious",
+       "met": false
+      },
+      {
+       "word": "plaintive",
+       "met": true
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "The plain word for sorrow felt or expressed?",
+        "answer": "Mournful"
+       },
+       {
+        "question": "Looking or sounding deeply gloomy, sometimes comically so?",
+        "answer": "Lugubrious"
+       },
+       {
+        "question": "A soft cry that sounds sad and tender?",
+        "answer": "Mournful or plaintive"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 28,
    "previous": "3824ed1c",
    "next": "700d14a5",

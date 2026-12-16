@@ -1492,7 +1492,43 @@
     }
    ],
    "explanation": "A Philistine has little appreciation for art. Wilde gives his Philistine a simple way to judge Wainewright. Count the works he produced. That leaves out what the young man took the most trouble over, the kind of person he could become.",
-   "fine_points": [],
+   "fine_points": [
+    {
+     "id": "knowledge-and-learning/r/philistine+uncultured",
+     "gloss": "indifference, hostility or little feeling for the arts, and a lack of cultural refinement",
+     "parting": "Someone with no feeling for the arts can be called a philistine or uncultured, though philistine makes the sharper, more specific charge. Philistine is the more formal word, and it works as both a noun and an adjective. It can criticize indifference, hostility or a failure to understand art and ideas, whatever education a person has had. Uncultured is the plainer judgment that someone lacks refinement, taste or education, without saying whether they scorn what they lack.",
+     "test": "Showing little appreciation for the arts? Philistine or uncultured. Making the more specific charge of indifference or hostility to the arts? Philistine. Lack of cultural refinement or education? Uncultured.",
+     "overlap": null,
+     "words": [
+      {
+       "word": "philistine",
+       "met": true
+      },
+      {
+       "word": "uncultured",
+       "met": false
+      }
+     ],
+     "own": false,
+     "test_read": {
+      "rungs": [
+       {
+        "question": "Showing little appreciation for the arts?",
+        "answer": "Philistine or uncultured"
+       },
+       {
+        "question": "Making the more specific charge of indifference or hostility to the arts?",
+        "answer": "Philistine"
+       },
+       {
+        "question": "Lack of cultural refinement or education?",
+        "answer": "Uncultured"
+       }
+      ],
+      "rest": ""
+     }
+    }
+   ],
    "number": 19,
    "previous": "3501bcb5",
    "next": "eaef917d",
