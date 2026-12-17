@@ -567,6 +567,7 @@ const NOTES = notes.deployed || process.env.NICETY_NOTES === '1'
  *  and writer; `tag` is the Associates tracking ID. What the studio earns from it is said on Support. These are plain
  *  links: nothing is fetched from either site. */
 const shop = JSON.parse(await readFile(join(HERE, 'bookshop.json'), 'utf8'))
+for (const k of ['free', 'asin']) for (const id of Object.keys(shop[k])) if (!shelf.books.some((b) => b.id === id)) throw new Error(`nicety/bookshop.json names no Book: ${id}`)
 const buyAt = (b) => {
   const tag = shop.amazon.tag ? `tag=${encodeURIComponent(shop.amazon.tag)}` : ''
   if (shop.asin[b.id]) return `https://${shop.amazon.store}/dp/${shop.asin[b.id]}${tag ? `?${tag}` : ''}`

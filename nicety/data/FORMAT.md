@@ -17,7 +17,7 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
   and a speaker's name opening a verse line is left out. The order of `books` is the app's shelf: approachable first
   (ease of reading, fame and balance), then rearranged within four places so neighbouring spines differ in colour. It
   is a fair guide to which Books lead a subject, not a strict ranking by fame.
-- `books/<id>.json`: a Book.
+- `books/<id>.json`: a Book, by its address. Wherever a Book is named (`id` on the shelf, a writer's `books` and `published`, a `book` beside a `code`, a cover's name), it is by its address.
 - `writers/<id>.json`: a writer of a published Book: `name`, `dates`, `translator` (the translator's name, a string,
   where the app credits the writer's Books in translation; else null),
   `intro` (two paragraphs, separated by a blank line), `portrait`, `books` (all their Books), `published` (those written
@@ -40,7 +40,7 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
 
 ## A Book
 
-`id` (the address: `/nicety/<id>/`), `title`, `writer` (`id`, `name`), `year`, `date` (show `date` where present, else
+`id` (the Book's address, `/nicety/<id>/`: from Nicety's `data/web-book-addresses.json`, 18 Dec 2026; its title in lower case with hyphens, without a leading The, A or An, a year or a translator, and the writer's surname first where two Books share a title, as `dickinson-poems`. It is not the app's own id for the Book, which these files never show), `title`, `writer` (`id`, `name`), `year`, `date` (show `date` where present, else
 `year`), `translator` (a string, the translator's name, or null), `about` (the description; it hides the ending),
 `reading_note` (how to read the passages: their forms and spellings), `cover`, `color` (the cover's colour, `#RRGGBB`,
 from which the app tints the Book's pages: `bookLook` in Nicety's `app/src/lib/looks.ts`), `invitation` (the codes of
