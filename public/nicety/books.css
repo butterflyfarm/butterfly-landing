@@ -99,6 +99,14 @@ cite { font-style: italic; }
 .foot nav a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; color: var(--soft); }
 .foot p { margin: 0.5rem 0 0; }
 .foot p a { text-decoration: none; }
+/* which English: the one in use is underlined, as a page's own name is in the bar at the top */
+.english { margin: 0.9rem 0 1.1rem; }
+.english .set { margin: 0; }
+.english .set + p { margin: 0; font-size: 0.875rem; }
+.english button { -webkit-appearance: none; appearance: none; min-height: 2.75rem; margin: 0; padding: 0 0.6rem; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-underline-offset: 0.4em; text-decoration-thickness: 1px; }
+[data-en="american"] .english [data-set="american"], [data-en="british"] .english [data-set="british"] { color: var(--ink); text-decoration-line: underline; }
+.world .english button { color: var(--onsoft); }
+[data-en="american"] .world .english [data-set="american"], [data-en="british"] .world .english [data-set="british"] { color: var(--on); }
 
 /* ---- a Book as a thing: its cover over the edges of its pages */
 .stand img { display: block; width: 100%; height: auto; }
@@ -481,6 +489,7 @@ details[open] > summary::after { content: "\2212"; }
 .pairs .p + .o + .p, .pairs .p + .p { margin-top: 0.9em; }
 .headword { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 1rem; margin: 0.35rem 0 0; }
 .headword dfn { min-width: 0; overflow-wrap: anywhere; font: italic 400 clamp(2.5rem, 10vw, 3.25rem)/1.1 var(--display); color: var(--accent); }
+:root:not([data-en]) .english { display: none; }
 .pron { font: 400 1.0625rem/1.2 "Lucida Grande", "Segoe UI", "Noto Sans", system-ui, sans-serif; color: var(--soft); white-space: nowrap; }
 .pos { margin: 0.3rem 0 0; font: 400 0.9375rem/1.5 var(--sans); color: var(--faint); }
 .gloss { margin: 0.55rem 0 0; font-size: 1.1875rem; line-height: 1.45; }
@@ -925,7 +934,7 @@ body.k-app {
 @media (prefers-color-scheme: dark) { .account-steps { --danger: #F2A196; --danger-on: #2A0C08; } }
 
 @media print {
-  .top, .foot nav, .onward, .app-line, .skip, details > summary::after { display: none; }
+  .top, .foot nav, .english, .onward, .app-line, .skip, details > summary::after { display: none; }
   body, body.room { background: #fff; color: #000; }
   body::before { display: none; }
 }

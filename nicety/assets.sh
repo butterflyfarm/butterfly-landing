@@ -11,10 +11,14 @@ NICETY=${NICETY:-$HOME/Projects/nicety2}
 SRC=$NICETY/build/web-books
 
 # The data, as written (never edited here).
-rm -rf nicety/data && mkdir -p nicety/data/books nicety/data/writers
+rm -rf nicety/data && mkdir -p nicety/data/{,british/}{books,writers}
 cp $SRC/shelf.json $SRC/app.json $SRC/today.json $SRC/FORMAT.md nicety/data/
 cp $SRC/books/*.json nicety/data/books/
 cp $SRC/writers/*.json nicety/data/writers/
+# the same in British English
+cp $SRC/british/{shelf,app}.json nicety/data/british/
+cp $SRC/british/books/*.json nicety/data/british/books/
+cp $SRC/british/writers/*.json nicety/data/british/writers/
 # Pictures, at the size they were made (covers 720 by 900, portraits 400 by 500): the JPEG as given, for browsers
 # without AVIF, and AVIF at the widths nicety/build.mjs names (SHAPES there).
 picture() { # source, destination folder, widths

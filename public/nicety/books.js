@@ -244,6 +244,21 @@
       })
     }
   }
+  // Which English: the words change where they stand (nicety/english.mjs), the button touched keeps its place on the
+  // screen, and the choice is kept in this browser.
+  const english = [...d.querySelectorAll('.english button')]
+  const press = () => { for (const b of english) b.setAttribute('aria-pressed', String(b.dataset.set === d.documentElement.dataset.en)) }
+  press()
+  for (const b of english) b.addEventListener('click', () => {
+    try { localStorage.setItem('nicety-english', b.dataset.set) } catch { /* it holds for this page */ }
+    const was = b.getBoundingClientRect().top
+    window.nicetyEnglish(b.dataset.set === 'british'); press()
+    scrollBy({ top: b.getBoundingClientRect().top - was, behavior: 'instant' })
+  })
+  // chosen on another page or in another tab
+  const again = () => { window.nicetyEnglish(); press() }
+  addEventListener('storage', (e) => { if (e.key === 'nicety-english') again() })
+  addEventListener('pageshow', (e) => { if (e.persisted) again() })
   // A note to the studio, about this page: unfolded where it stands, and sent only when Send is pressed, to Nicety's
   // own function and nowhere else. If it does not go, what was written stays.
   const write = d.querySelector('.write')

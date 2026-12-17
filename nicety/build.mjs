@@ -3,14 +3,21 @@
 // listed in public/nicety/.generated.json, so a page that has gone is taken away at the next run.
 //
 //   node nicety/build.mjs
+import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync } from 'node:fs'
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { dirname, join, resolve } from 'node:path'
+import { tmpdir } from 'node:os'
 import { fileURLToPath } from 'node:url'
+import { HEAD as ENGLISH, both } from './english.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
-const DATA = join(HERE, 'data')
+// The pages are made twice, in American and in British English, and written as one (english.mjs): the run that writes
+// them first has another make the British ones and hand them over in a file (NICETY_BRITISH).
+const BRITISH = !!process.env.NICETY_BRITISH
+const DATA = join(HERE, BRITISH ? 'data/british' : 'data')
+const NOW = +(process.env.NICETY_NOW ?? Date.now())
 const OUT = resolve(HERE, '../public/nicety')
 const SITE = 'https://butterfly.farm'
 // The same pages at two addresses. As written here they stand under butterfly.farm/nicety/; with NICETY_AT=ink they are
@@ -251,9 +258,10 @@ function page({ path, title, description, world, kind, head = '', early = '', ma
   const url = SITE + canonical
   const paper = stage ? { light: { paper: stage }, dark: { paper: stage } } : world ?? ROOM
   return `<!doctype html>
-<html lang="en">
+<html lang="en-US">
 <head>
 <meta charset="utf-8">
+${ENGLISH}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -292,6 +300,8 @@ ${main}
 <nav aria-label="More">
 <a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
 </nav>
+<div class="english"><p class="set" role="group" aria-label="English"><button type="button" data-set="american" aria-pressed="true">American</button> <span aria-hidden="true">·</span> <button type="button" data-set="british" aria-pressed="false">British</button></p>
+<p>Quotations keep their original wording.</p></div>
 <p>© 2026 <a href="${STUDIO}">Butterfly Farm Studio</a> Limited</p>
 </footer>
 </body>
@@ -343,7 +353,7 @@ const dayRows = calendar.days.map((at) => {
   const lines = l.text.trim().split(/\n+/).map((x) => x.trim()), longest = Math.max(...lines.map((x) => x.length))
   return [i, l.code, lines.map((x) => rich(x, { forms: l.mark })).join('<br>'), l.text.length > 190 ? 2 : l.text.length > 120 || (lines.length > 1 && longest > 32) ? 1 : 0]
 })
-const firstHeld = Math.floor((Date.now() - calendar.turns_at_utc_hour * 36e5) / 864e5) - calendar.first - 1 // a day back, for a slow clock
+const firstHeld = Math.floor((NOW - calendar.turns_at_utc_hour * 36e5) / 864e5) - calendar.first - 1 // a day back, for a slow clock
 const placeOf = (n) => ((n % dayRows.length) + dayRows.length) % dayRows.length
 const held = Array.from({ length: DAYS_HELD }, (_, k) => dayRows[placeOf(firstHeld + k)])
 /** The visitor's day, as a place in the calendar, for the page's scripts. */
@@ -446,7 +456,7 @@ ${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}
 <div class="wall-head">
 <h2 id="wall-h">${shelf.books.length === 100 ? 'All hundred' : `All ${shelf.books.length}`}</h2>
 <a class="as-list" href="/nicety/books/">As a list</a>
-<div class="sort" role="group" aria-label="Arrange the spines" hidden><button type="button" data-sort="color" aria-pressed="true">By color</button><button type="button" data-sort="date" aria-pressed="false">By date</button><button type="button" data-sort="writer" aria-pressed="false">By writer</button></div>
+<div class="sort" role="group" aria-label="Arrange the spines" hidden><button type="button" data-sort="color" aria-pressed="true">By ${BRITISH ? 'colour' : 'color'}</button><button type="button" data-sort="date" aria-pressed="false">By date</button><button type="button" data-sort="writer" aria-pressed="false">By writer</button></div>
 </div>
 <ul class="spines">
 ${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), writer: writer.get(b.id) })).join('\n')}
@@ -1129,6 +1139,19 @@ if (process.env.NICETY_REHEARSE === '1' || account.deployed || process.env.NICET
     head: `<script src="/nicety/delete-account.js?v=${await assetHash('delete-account.js')}" defer></script>`,
     main: accountPage(`/nicety/${name}?v=${createHash('sha1').update(code).digest('hex').slice(0, 8)}`),
   }), false)
+}
+
+if (BRITISH) {
+  await writeFile(process.env.NICETY_BRITISH, JSON.stringify(pages.map((p) => [p.path, p.html])))
+  process.exit()
+}
+{
+  const file = join(tmpdir(), `nicety-british-${process.pid}.json`)
+  execFileSync(process.execPath, [fileURLToPath(import.meta.url)], { env: { ...process.env, NICETY_BRITISH: file, NICETY_NOW: String(NOW) }, stdio: ['ignore', 'ignore', 'inherit'] })
+  const british = new Map(JSON.parse(await readFile(file, 'utf8')))
+  await rm(file)
+  if (british.size !== pages.length) throw new Error('The two Englishes have not the same pages')
+  for (const p of pages) p.html = both(p.html, british.get(p.path), p.path)
 }
 
 // take away what the last run wrote, then write

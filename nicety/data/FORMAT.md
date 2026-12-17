@@ -31,6 +31,11 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
   number is whole days since 1 January 1970 counted from 09:00 UTC (`turns_at_utc_hour`), summer and winter, for every
   visitor wherever they are: `n = Math.floor((Date.now() - turns_at_utc_hour * 36e5) / 864e5)`, and its passage is
   `lines[days[(((n - first) % days.length) + days.length) % days.length]]`. Do not go by any time zone. A page already open is not changed under its reader.
+- `british/` (17 Dec 2026): the same `books/`, `writers/`, `shelf.json` and `app.json` from the app's British copy, for a switch between
+  American and British English. Same Books, passages, addresses and shape, so a page's two versions pair by `code` and by
+  position. It has no pictures and no `today.json`: those are the same in both. What differs is the editor's text (spelling), the taught
+  words' spelling and `pronunciation`. A quotation is never changed: in the app the switch says “Quotations
+  keep their original wording.”
 - `app.json`: samples of what the app adds, for the app's page (see *The app's samples*).
 
 ## A Book
@@ -67,7 +72,8 @@ at a glance; chosen by rule), and `passages` in reading order.
 - `plain_english`: a paraphrase of hard verse or prose, or null. Behind a control (*Plain English*), never shown in
   place of the original. `plain_english_groups`, where present, pairs each stretch of the original with its paraphrase
   for a side-by-side view.
-- `words`: the taught words, the lead first (`lead: true`): `word`, `pronunciation` (IPA, American), `part_of_speech`,
+- `words`: the taught words, the lead first (`lead: true`): `word`, `pronunciation` (IPA, in the English of the folder; printed on the site, never
+  spoken there: the user, 17 Dec 2026), `part_of_speech`,
   `register`, `meaning` (the short meaning line; the lead's is the sense in this passage), `definition` (the card's
   full definition; use for the lead's *The word in full*). None of these is empty.
 - `explanation`: the editor's note under the quotation, for the lead word.
@@ -171,8 +177,8 @@ On a passage: `part`, `context`, `turns`, `plain_english`, `plain_english_groups
 - **A line that opens with spaces is indented on purpose:** the edition indents it (a short line of a sonnet's close,
   a turned line, a song's refrain). Keep the step; do not trim it (577 such lines across the Books).
 - `*word*` is italic (a word cited as a word, a title, a foreign phrase). There is no other markup.
-- Quotes and apostrophes are curly; the em dash has no spaces. Spelling is the printing's in quotations and American in
-  the editor's text.
+- Quotes and apostrophes are curly; the em dash has no spaces. Spelling is the printing's in quotations; in the editor's text
+  it is American, or British in `british/`.
 - Every text is complete: show it whole, never cut it to a length.
 
 ## Order of a passage page (as in the app)
