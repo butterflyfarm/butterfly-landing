@@ -1,20 +1,11 @@
-// Nicety's pages work without this. It adds the shelf's arrangements and its spines' covers, and the arrow keys
-// between a Book's passages. Nothing is stored but the shelf's arrangement, for the visit, in this browser.
+// Nicety's pages work without this. It adds the shelf's spines' covers, and the arrow keys between a Book's passages.
+// Nothing is stored but the reader's choice of English, in this browser.
 (() => {
   const d = document
-  // The shelf. Its spines stand by color, by date or by writer, and a spine touched tips out to show its cover:
+  // The shelf. Its spines stand by color, and a spine touched tips out to show its cover:
   // under a finger the first touch shows it and the second opens the Book; a mouse or the keyboard shows it in passing.
   const wall = d.querySelector('.spines')
   if (wall) {
-    const sort = d.querySelector('.sort')
-    const by = (how) => {
-      for (const b of sort.children) b.setAttribute('aria-pressed', String(b.dataset.sort === how))
-      wall.append(...[...wall.children].sort((a, b) => a.dataset[how] - b.dataset[how]))
-      try { sessionStorage.setItem('nicety-shelf', how) } catch {}
-    }
-    sort.hidden = false
-    sort.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b && b.getAttribute('aria-pressed') !== 'true') { shut(); by(b.dataset.sort) } })
-    try { const kept = sessionStorage.getItem('nicety-shelf'); if (kept === 'date' || kept === 'writer') by(kept) } catch {}
     let out = null, finger = false
     const shut = () => { if (!out) return; out.classList.remove('out'); out.querySelector('.face').hidden = true; out = null }
     const tip = (li) => {
@@ -30,7 +21,9 @@
     wall.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li && finger && e.detail && li !== out && li.querySelector('.face')) { e.preventDefault(); tip(li) } })
     wall.addEventListener('pointerover', (e) => { const li = e.pointerType === 'mouse' && e.target.closest('li'); if (li) tip(li) })
     wall.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') shut() })
-    wall.addEventListener('focusin', (e) => { const li = e.target.closest('li'); if (li && e.target.matches(':focus-visible')) tip(li) })
+    // :focus-visible throws in WebKit before 15.4; there a focus is taken as seen
+    const seen = (el) => { try { return el.matches(':focus-visible') } catch { return true } }
+    wall.addEventListener('focusin', (e) => { const li = e.target.closest('li'); if (li && seen(e.target)) tip(li) })
     wall.addEventListener('focusout', () => { if (!finger) shut() })
     d.addEventListener('click', (e) => { if (!e.target.closest('.spines')) shut() })
     d.addEventListener('keydown', (e) => { if (e.key === 'Escape') shut() })
@@ -146,8 +139,8 @@
         box.append(back, on); m.append(box)
       }
       const set = () => { const p = at(); measure(); if (S) row.scrollLeft = Math.round(p) * S.step; lay(); ends() }
-      new ResizeObserver(set).observe(m)
-      calm.addEventListener('change', set)
+      if (window.ResizeObserver) new ResizeObserver(set).observe(m); else addEventListener('resize', set)
+      if (calm.addEventListener) calm.addEventListener('change', set); else calm.addListener?.(set)
     }
   }
   // A question from a quiz, answered as the app answers it: the choices shuffled, the word that fits set in the
@@ -235,12 +228,12 @@
     if (book && quiz) {
       const ask = book.querySelector('.quiz-all'), know = book.querySelector('[data-know]')
       quiz.hidden = true; ask.hidden = false
-      ask.firstElementChild.addEventListener('click', () => { ask.hidden = true; quiz.hidden = false; quiz.querySelector('.choices button').focus({ preventScroll: true }) })
+      ask.firstElementChild.addEventListener('click', () => { ask.hidden = true; quiz.hidden = false; const b = quiz.querySelector('.choices button'); b.focus({ preventScroll: true }); quiz.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }) })
       know.addEventListener('click', () => {
         book.querySelector('[data-learning]').textContent = '1'; book.querySelector('[data-known]').textContent = '1'
         const row = book.querySelector('[data-saved="quizzed"]'); row.classList.add('known')
         row.querySelector('.tag').insertAdjacentHTML('afterend', ' <span class="tag is">Known</span>')
-        know.parentElement.hidden = true
+        know.parentElement.hidden = true; row.tabIndex = -1; row.focus()
       })
     }
   }

@@ -141,6 +141,8 @@ cite { font-style: italic; }
    it: a passage longer or shorter than the last then moves only the card's foot */
 .front { position: relative; box-sizing: border-box; min-height: calc(100svh - 4rem); display: flex; flex-direction: column; justify-content: flex-start; padding-top: clamp(0rem, 4svh, 2.5rem); padding-bottom: 3.5rem; }
 .notice + .front { min-height: 0; }
+/* until the introduction stands beside the card, it keeps the card's width, so the two line up */
+@media (max-width: 55.99em) { .front .hero { width: 100%; max-width: calc(34rem + 2 * var(--side)); margin-inline: auto; } }
 /* at the foot of the first screen, the way down to the shelves */
 .to-shelves { position: absolute; left: 50%; bottom: 0.5rem; translate: -50% 0; display: flex; flex-direction: column; align-items: center; gap: 0.3rem; padding: 0.5rem 1rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--soft); text-decoration: none; white-space: nowrap; }
 .to-shelves svg { width: 1rem; height: 0.625rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
@@ -171,7 +173,7 @@ cite { font-style: italic; }
 .days button:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
 .days [aria-disabled="true"] { opacity: 0.3; cursor: default; }
 .days [aria-disabled="true"]:hover { background: none; }
-.find-one a, .as-list { display: inline-flex; align-items: center; min-height: 2.75rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.45em; }
+.find-one a { display: inline-flex; align-items: center; min-height: 2.75rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.45em; }
 /* every writer, as a wall of portraits */
 .index.people { max-width: calc(64rem + 2 * var(--side)); }
 /* the writers down the centuries: a brass line carrying the years they were born, their faces turn about either side */
@@ -245,7 +247,6 @@ cite { font-style: italic; }
 .door a:hover .t { text-decoration-color: currentColor; }
 .find-one { max-width: 80rem; margin: 1.75rem auto 0; padding: 0 var(--side); color: var(--soft); font-size: 1.0625rem; }
 .find-one a { display: inline; min-height: 0; padding: 0.7rem 0; font: inherit; letter-spacing: 0; text-transform: none; }
-.as-list { margin-right: auto; margin-left: 1.25rem; }
 .today-book { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto auto; align-items: end; gap: 0 1.1rem; margin-top: 1.1rem; }
 .today-book .bk { grid-row: 1 / span 2; width: clamp(6rem, 27vw, 7.5rem); padding: 0; rotate: -2.5deg; }
 .today .stand { padding: 0; }
@@ -332,10 +333,6 @@ cite { font-style: italic; }
 /* all the Books, spines out: each in its cloth, ten to a shelf on a phone so that a hundred fill their shelves */
 .wall { margin-top: 3rem; }
 .wall-head { flex-wrap: wrap; justify-content: space-between; }
-.sort { display: flex; gap: 1.25rem; }
-.sort button { -webkit-appearance: none; appearance: none; min-height: 2.75rem; margin: 0; padding: 0; border: 0; background: none; color: var(--faint); cursor: pointer; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; }
-.sort button[aria-pressed="true"] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.5em; }
-.sort button:hover { color: var(--ink); }
 .spines {
   --row: 11.25rem; --gap: 2.2rem;
   list-style: none; display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); column-gap: 2px; row-gap: var(--gap);
@@ -604,7 +601,7 @@ details.fine + .fine, .fine + details.fine { margin-top: 1rem; }
 .test + p { padding-top: 0.8rem; border-top: 1px solid var(--hairline); margin-top: 0; }
 .onward { margin-top: 2.5rem; text-align: center; }
 /* the way on: an outlined card that names the next passage's word */
-.next-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; column-gap: 1rem; width: min(100% - 2 * var(--side), var(--measure)); margin: 0 auto; padding: 1rem 1.1rem 1.1rem 1.4rem; border: 1.5px solid var(--accent); border-radius: 1.25rem; text-align: left; text-decoration: none; color: var(--ink); transition: background-color 0.2s; }
+.next-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; column-gap: 1rem; width: min(100% - 2 * var(--side), var(--measure)); margin: 0 auto; padding: 1rem 1.1rem 1.1rem 1.4rem; border: 1.5px solid var(--accent); border-radius: 1.25rem; text-align: left; text-decoration: none; color: var(--ink); transition: background-color 0.2s; }
 .next-card > * { grid-column: 2; }
 .next-card .nc { grid-column: 1; grid-row: 1 / span 3; width: 3.1rem; height: auto; rotate: -3deg; border-radius: 1px 3px 3px 1px; box-shadow: 0 0.4rem 0.7rem -0.2rem rgb(0 0 0 / 0.45); }
 /* at a Book's end, three covers to choose among */
@@ -613,7 +610,8 @@ details.fine + .fine, .fine + details.fine { margin-top: 1rem; }
 .ncs img + img { margin-left: -1.1rem; }
 .end + .next-card { margin-top: 1.5rem; }
 .next-card .nl { font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
-.next-card .nw { margin-top: 0.3rem; font: italic 400 1.75rem/1.2 var(--display); color: var(--accent); }
+.next-card .nw { margin-top: 0.3rem; font: italic 400 clamp(1.375rem, 7.2vw, 1.75rem)/1.2 var(--display); color: var(--accent); overflow-wrap: anywhere; }
+@media (max-width: 22.5em) { .next-card { column-gap: 0.75rem; padding-left: 1.1rem; padding-right: 0.9rem; } }
 .next-card .ng { margin-top: 0.2rem; font-size: 1.0625rem; line-height: 1.45; }
 .next-card .go { grid-column: 3; grid-row: 1 / span 3; font: 400 1.75rem/1 var(--serif); color: var(--accent); }
 .next-card:hover { background: var(--surface); }
@@ -658,8 +656,8 @@ details.fine + .fine, .fine + details.fine { margin-top: 1rem; }
 .their .tc img { display: block; width: 100%; height: auto; border-radius: 2px 4px 4px 2px; box-shadow: 1.5px 1.5px 0 var(--edge-a), 3px 3px 0 var(--edge-b), 0 0.9rem 1.3rem -0.6rem rgb(var(--shade) / 0.6); }
 .their li:nth-child(odd) .tc { rotate: -2deg; }
 .their li:nth-child(even) .tc { rotate: 1.5deg; }
-.their li > a, .their .t { font-size: 1.3125rem; line-height: 1.3; text-decoration: none; }
-.their li > a:hover { color: var(--accent); }
+.their li > div > a, .their .t { font-size: 1.3125rem; line-height: 1.3; text-decoration: none; }
+.their li > div > a:hover { color: var(--accent); }
 .their .meta { display: block; margin-top: 0.15rem; font: 400 0.9375rem/1.5 var(--sans); color: var(--faint); }
 .their p { margin: 0.35rem 0 0; font-size: 1.0625rem; color: var(--soft); }
 
@@ -868,7 +866,7 @@ body.k-app {
 }
 /* Plain English beside the original, where there is room for both */
 @media (min-width: 64em) {
-  .pairs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.9em 2.5rem; width: min(92vw, 60rem); margin: 0.5rem 0 0 50%; translate: -50% 0; padding: 1.5rem 1.75rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.7rem; }
+  .pairs { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0.9em 2.5rem; width: min(calc(92vw / var(--z, 1)), 60rem); margin: 0.5rem 0 0 50%; translate: -50% 0; padding: 1.5rem 1.75rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.7rem; }
   .pairs .o { display: block; font-size: 1.125rem; line-height: 1.6; color: var(--soft); }
   .pairs .p { margin-top: 0 !important; padding-left: 0; border-left: 0; }
 }
@@ -1087,8 +1085,8 @@ body.k-app {
 
 
 /* a note form that stands open under its own heading: no second frame around it */
-.note-form.plain { margin-top: 0; padding: 0; border: 0; border-radius: 0; background: none; }
-.note-form.plain textarea { margin-top: 0.4rem; }
+.note-form.bare { margin-top: 0; padding: 0; border: 0; border-radius: 0; background: none; }
+.note-form.bare textarea { margin-top: 0.4rem; }
 
 /* the app's page: its first line says when, and on a wide screen the opening words give way to the question */
 .eyebrow span { white-space: nowrap; }

@@ -395,12 +395,12 @@ function hueOrder(list) {
 /** A Book's spine: its cloth, its title down the back, and a height of its own. */
 /** A Book's title as its spine carries it. */
 const spineTitle = (b) => b.title.replace(/\s*[,;:(].*$/, '')
-function spine(b, rank) {
+function spine(b) {
   const short = spineTitle(b), hash = [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7)
   const tall = 86 + hash % 15
   const inner = `<span class="st${short.length > 24 ? ' long' : ''}" aria-hidden="true">${esc(short)}</span><span class="sr">${esc(b.title)}, by ${esc(b.writer)}${b.published ? '' : ' (not yet here)'}</span>`
     + (b.published ? `<span class="face" hidden><img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></span>` : '')
-  return `<li class="${kOf(b.id)}" style="--t:${tall}%" data-color="${rank.color}" data-date="${rank.date}" data-writer="${rank.writer}">${b.published ? `<a class="spine bk" href="/nicety/books/${b.id}/">${inner}</a>` : `<span class="spine soon">${inner}</span>`}</li>`
+  return `<li class="${kOf(b.id)}" style="--t:${tall}%">${b.published ? `<a class="spine bk" href="/nicety/books/${b.id}/">${inner}</a>` : `<span class="spine soon">${inner}</span>`}</li>`
 }
 
 /** What the shelf's page shows: each subject's Books (those that have not yet led a shelf first, so every shelf
@@ -451,14 +451,16 @@ function shelfPage(notice = '') {
   // above the card, off it, and the first screen is set from its top, so a longer or shorter passage moves only the
   // card's foot: never the controls under the reader's finger. The shelves begin below the first screen, and a passage
   // too long for what is left of it is set a little smaller (to seven tenths at least), so the page does not grow.
+  // On opening, and when the window changes width, the first screen is balanced about the day's passage as it then
+  // stands; turning to another day moves nothing above the card's foot.
   const chevron = (d) => `<svg viewBox="0 0 10 16" aria-hidden="true"><path d="${d}"/></svg>`
   const today = `<section class="today-wrap" aria-labelledby="today-h">
 <div class="today-head"><h2 id="today-h" class="label" aria-live="polite">Today’s passage</h2><p class="days" hidden><button type="button" class="die" aria-label="A passage at random"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" rx="3.5"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="9" cy="9" r="1.3"/><circle cx="12.4" cy="12.4" r="1.3"/></svg></button><button type="button" data-step="-1" aria-label="An earlier day’s passage">${chevron('M7.5 1.5 1.5 8l6 6.5')}</button><button type="button" data-step="1" aria-label="A later day’s passage" aria-disabled="true">${chevron('M2.5 1.5 8.5 8l-6 6.5')}</button></p></div>
 <div class="today k${first[0]}"><div class="today-day"><noscript>${TODAY(named[first[0]], first)}</noscript></div></div></section>
 <script>(function(){var B=${json(named)},T=${json(held)},now=${DAY_NOW},lo=Math.max(0,now-7),L=${dayRows.length},F=${firstHeld},Z=${calendar.first},A=${DAYS_A_FILE},w=${TODAY.toString()},
-W=document.currentScript.previousElementSibling,s=W.querySelector('.today'),head=W.querySelector('h2'),day=s.querySelector('.today-day'),nav=W.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,chanced=false,aim=null,aimC=false,turn=0,files={},going=null,
+W=document.currentScript.previousElementSibling,s=W.querySelector('.today'),head=W.querySelector('h2'),day=s.querySelector('.today-day'),nav=W.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,chanced=false,aim=null,aimC=false,turn=0,files={},going=null,undo=null,
 still=matchMedia('(prefers-reduced-motion: reduce)'),E='cubic-bezier(0.2, 0.8, 0.2, 1)'
-function row(n){var r=T[n-F];if(r)return Promise.resolve(r);var m=(n%L+L)%L,k=Math.floor(m/A);files[k]=files[k]||fetch('/nicety/today/'+k+'.json').then(function(a){if(!a.ok)throw a;return a.json()});return files[k].then(function(a){return a[m%A]})}
+function row(n){var r=T[n-F];if(r)return Promise.resolve(r);var m=(n%L+L)%L,k=Math.floor(m/A);files[k]=files[k]||fetch('/nicety/today/'+k+'.json').then(function(a){if(!a.ok)throw a;return a.json()}).catch(function(e){delete files[k];throw e});return files[k].then(function(a){return a[m%A]})}
 function iso(n){return new Date((Z+n)*864e5).toISOString().slice(0,10)}
 function name(n){var k=now-n;return k<1?'Today’s passage':k<2?'Yesterday’s passage':(['Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][k-2]||k)+' days ago'}
 function asked(){var m=/^#(\\d{4}-\\d\\d-\\d\\d)$/.exec(location.hash),n=m?Math.round(Date.parse(m[1])/864e5)-Z:NaN;return n>=0&&n<now?n:now}
@@ -466,33 +468,40 @@ function fill(r){var d=document.createElement('div');d.className='today-day';d.i
 function fit(){var q=day.querySelector('blockquote'),f=W.parentNode,c=getComputedStyle(f),room=parseFloat(c.minHeight);if(!q||!room)return;q.style.fontSize=''
 var lim=f.getBoundingClientRect().top+room-parseFloat(c.paddingBottom),px=parseFloat(getComputedStyle(q).fontSize),k=px,least=Math.max(16,px*0.7)
 while(s.getBoundingClientRect().bottom>lim+0.5&&k>least){k=Math.max(least,k*0.94);q.style.fontSize=k+'px'}}
+function poise(){var f=W.parentNode,c;f.style.paddingTop='';c=getComputedStyle(f);var room=parseFloat(c.minHeight);if(!room)return
+var free=f.getBoundingClientRect().top+room-parseFloat(c.paddingBottom)-Math.max(W.getBoundingClientRect().bottom,f.firstElementChild.getBoundingClientRect().bottom);if(free>1)f.style.paddingTop=parseFloat(c.paddingTop)+free/2+'px'}
 function mark(n,r,label){shown=n;chanced=!!label;s.className='today k'+r[0];head.textContent=label||name(n);back.setAttribute('aria-disabled',chanced||n<=lo);on.setAttribute('aria-disabled',!chanced&&n>=now);fit()}
 function put(n,r,label){if(going)going();var d=fill(r);day.replaceWith(d);day=d;mark(n,r,label)}
 function turnTo(n,r,dir,label){if(going)going();if(still.matches||!s.animate)return put(n,r,label)
 var d=fill(r),old=day,h0=s.getBoundingClientRect().height,x=dir*28,y=dir?0:12,live=[],over=false
 function go(k){live.push(k);return k.finished}
-function swap(){if(day!==old)return;d.removeAttribute('style');old.replaceWith(d);day=d;mark(n,r,label)}
+function swap(){undo=null;if(day!==old)return;d.removeAttribute('style');old.replaceWith(d);day=d;mark(n,r,label)}
 function stop(){live.forEach(function(k){k.cancel()});live=[]}
 going=function(){over=true;stop();swap();s.style.overflow='';going=null}
+undo=function(){over=true;stop();if(day!==d)d.remove();s.style.overflow='';going=undo=null}
 d.style.cssText='position:absolute;inset:0 0 auto;visibility:hidden;pointer-events:none';s.appendChild(d)
 Promise.race([d.querySelector('img').decode().catch(function(){}),new Promise(function(f){setTimeout(f,600)})]).then(function(){if(over)return
 return Promise.all([go(old.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translate('+-x+'px,'+-y/2+'px)'}],{duration:160,easing:'ease-in',fill:'forwards'})),go(head.animate([{opacity:1},{opacity:0}],{duration:120,fill:'forwards'}))]).then(function(){if(over)return
 stop();swap();var h1=s.getBoundingClientRect().height;s.style.overflow='clip'
 go(s.animate([{height:h0+'px'},{height:h1+'px'}],{duration:340,easing:E}));go(head.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'}))
 return go(d.animate([{opacity:0,transform:'translate('+x+'px,'+y+'px)'},{opacity:1,transform:'none'}],{duration:380,delay:40,easing:E,fill:'backwards'})).then(function(){if(!over){s.style.overflow='';going=null}})})}).catch(function(){})}
-function show(n,how,dir){aim=n;aimC=false;if(n===shown&&!chanced)return;var my=++turn;row(n).then(function(r){if(my!==turn)return;dir==null?put(n,r):turnTo(n,r,dir);if(how){var u=n===now?location.pathname+location.search:'#'+iso(n);if(u!==location.pathname+location.search+location.hash)history[how](null,'',u)}},function(){if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
+function show(n,how,dir){aim=n;aimC=false;var my=++turn;if(n===shown&&!chanced){if(undo)undo();return}
+row(n).then(function(r){if(my!==turn)return;dir==null?put(n,r):turnTo(n,r,dir);if(how){var u=n===now?location.pathname+location.search:'#'+iso(n);if(u!==(n===now?location.pathname+location.search+location.hash:location.hash))history[how](null,'',u)}},function(){if(my!==turn)return;aim=shown;aimC=chanced;if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
 function step(k){if(aim==null)return;if(aimC)return k>0&&show(now,'pushState',1);var n=aim+k;if(n<=now&&(k>0||n>=lo))show(n,'pushState',k)}
 function chance(){var c=((aim||0)%L+L)%L,m=Math.floor(Math.random()*(L-1)),my=++turn;if(m>=c)m++;aim=m;aimC=true
 if(!still.matches&&die.animate)die.animate([{transform:'rotate(0)'},{transform:'rotate(1turn)'}],{duration:520,easing:E})
-row(m).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){if(my===turn)turnTo(m,r,0,'A passage at random')})}
+row(m).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){if(my!==turn)return;turnTo(m,r,0,'A passage at random');if(location.hash&&/^#\\d/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)})}
 var r=T[now-F];if(r)put(now,r);show(asked());nav.hidden=false
-var wide=innerWidth;addEventListener('resize',function(){if(innerWidth!==wide){wide=innerWidth;fit()}});if(document.fonts)document.fonts.ready.then(fit)
+function settle(){poise();fit()}settle()
+var wide=innerWidth;addEventListener('resize',function(){if(innerWidth!==wide){wide=innerWidth;settle()}});if(document.fonts)document.fonts.ready.then(settle)
 nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b===die)chance();else if(b)step(+b.getAttribute('data-step'))})
 W.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
 var x,y;s.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
 s.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))step(dx>0?-1:1)},{passive:true})
 function back2(){if(/^#[^0-9]/.test(location.hash))return;var n=asked();show(n,null,n<aim?-1:1)}
-addEventListener('popstate',back2);addEventListener('hashchange',back2)})()</script>`
+addEventListener('popstate',back2);addEventListener('hashchange',back2)
+function fresh(){var t=${DAY_NOW},was=now;if(t===now)return;now=t;lo=Math.max(0,now-7);if(shown===was&&!chanced&&!location.hash)show(now,null,1);else if(shown!=null&&!chanced){head.textContent=name(shown);back.setAttribute('aria-disabled',shown<=lo);on.setAttribute('aria-disabled',shown>=now)}}
+document.addEventListener('visibilitychange',function(){if(!document.hidden)fresh()});addEventListener('pageshow',function(e){if(e.persisted)fresh()})})()</script>`
   // a way to the writers' timeline: five faces on a short brass line, oldest first, each with the year they were born,
   // the line dotted where the centuries leap
   const DOOR = ['homer', 'plato', 'william-shakespeare', 'jane-austen', 'virginia-woolf']
@@ -503,10 +512,8 @@ addEventListener('popstate',back2);addEventListener('hashchange',back2)})()</scr
     return `<li${leap ? ` class="${leap}"` : ''}>${portrait(id, w.name, { sizes: '5.5rem' })}<span class="dot"></span><span class="yr">${esc(bornOf(w).text)}</span></li>`
   }).join('')}</ol><span class="t">The writers, from Homer to Fitzgerald</span></a></aside>`
   const band = (b) => { const l = lines.get(b.id); return `<figure class="band b-${l.code} ${kOf(b.id)}"><blockquote><a href="/nicety/books/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
-  const rank = (sorted) => new Map(sorted.map((b, i) => [b.id, i]))
-  const byColor = hueOrder(shelf.books), color = rank(byColor), date = rank([...shelf.books].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title)))
-  const writer = rank([...shelf.books].sort((a, b) => a.writer_sort.localeCompare(b.writer_sort) || a.year - b.year))
-  let eager = 3
+  const byColor = hueOrder(shelf.books)
+  let eager = 0 // the shelves stand below the first screen: none of their covers is wanted early
   return `${notice ? `<p class="notice" role="status">${print('gone', ' small', '6em')}<span>${notice}</span></p>` : ''}
 <div class="front">
 <div class="hero">
@@ -517,23 +524,21 @@ ${today}
 <a class="to-shelves" href="#shelves">Find a Book<svg viewBox="0 0 16 10" aria-hidden="true"><path d="M1.5 1.75 8 8.25l6.5-6.5"/></svg></a>
 </div>
 ${allPublished ? '' : `<p class="shelf-note">Open to read now: ${list(open)}. The other ${shelf.books.length - open.length} are on their way.</p>`}
-${rows.map((r, i) => `<section class="mood"${i ? '' : ' id="shelves"'} aria-labelledby="m-${r.id}">
+<section class="wall" id="shelves" aria-labelledby="wall-h">
+<div class="wall-head">
+<h2 id="wall-h">${shelf.books.length === 100 ? 'All hundred' : `All ${shelf.books.length}`}</h2>
+</div>
+<ul class="spines">
+${byColor.map((b) => spine(b)).join('\n')}
+</ul>
+</section>
+${rows.map((r) => `<section class="mood" aria-labelledby="m-${r.id}">
 <div class="mood-head"><h2 id="m-${r.id}">${esc(r.title)}</h2><p>${r.books.length} ${r.books.length === 1 ? 'Book' : 'Books'}</p></div>
 <ul class="row">
 ${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}">${standing(b, { sizes: '(min-width: 40em) 11em, 38vw', eager: eager-- > 0, bare: true })}</li>`).join('\n')}
 </ul>
 </section>${bands.has(r.id) ? `\n${band(bands.get(r.id))}` : ''}`).join('\n')}
-<section class="wall" aria-labelledby="wall-h">
-<div class="wall-head">
-<h2 id="wall-h">${shelf.books.length === 100 ? 'All hundred' : `All ${shelf.books.length}`}</h2>
-<a class="as-list" href="/nicety/books/">As a list</a>
-<div class="sort" role="group" aria-label="Arrange the spines" hidden><button type="button" data-sort="color" aria-pressed="true">By ${BRITISH ? 'colour' : 'color'}</button><button type="button" data-sort="date" aria-pressed="false">By date</button><button type="button" data-sort="writer" aria-pressed="false">By writer</button></div>
-</div>
-<ul class="spines">
-${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), writer: writer.get(b.id) })).join('\n')}
-</ul>
 <p class="find-one">Looking for a particular Book? <a href="/nicety/books/">Find it by title or writer.</a></p>
-</section>
 ${door}
 <aside class="app-band" aria-labelledby="app-h">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="" loading="lazy" decoding="async">
@@ -652,7 +657,7 @@ function noteForm(page, about, open = 'Write to us about this page') {
   if (!NOTES) return ''
   return `<section class="write" data-endpoint="${esc(notes.endpoint)}"${page ? ` data-page="${esc(JSON.stringify(page))}"` : ''} hidden>
 ${open ? `<p class="write-open"><button type="button" aria-expanded="false" aria-controls="note-form">${open}</button></p>` : ''}
-<form id="note-form" class="note-form${open ? '' : ' plain'}" novalidate${open ? ' hidden' : ' aria-label="A note to us"'}>
+<form id="note-form" class="note-form${open ? '' : ' bare'}" novalidate${open ? ' hidden' : ' aria-label="A note to us"'}>
 ${open ? `<h2 class="label">A note to us</h2>
 <p class="write-about">${about ? `${about} ` : ''}We read every note and are grateful for each one.</p>` : ''}
 <label class="sr" for="note-text">Your note</label>
@@ -982,7 +987,7 @@ const DUSK = '#17110D'
 
 const pages = [] // { path, html, listed }
 const add = (path, html, listed = true) => pages.push({ path, html, listed })
-const describe = 'Read the best passages from a hundred classic Books. Each teaches a word, and shows how words like irony and sarcasm differ. Free to read, from Nicety.'
+const describe = 'Read the best passages from a hundred classic Books. Each passage teaches a word. Fine points explore the differences between similar words. Free to read, from Nicety.'
 
 add('/nicety/', page({
   path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(), early: todayFirst(),
@@ -1052,7 +1057,7 @@ function posterLines(p) {
   return { html: rich(s, { forms: p.marked, stage: !!p.turns?.length }).replace(/\n+/g, '<br>'), verse }
 }
 
-const askedOf = new Set()
+const askedOf = new Set(), toldOf = new Set()
 const sameTitle = new Set(shelf.books.map((b) => b.title).filter((t, i, all) => all.indexOf(t) !== i))
 for (const b of books.values()) {
   const world = worldStyle(b.id)
@@ -1085,9 +1090,10 @@ for (const b of books.values()) {
     const whole1 = !short.includes('…') || KEEP.has(p.code) || askedOf.has(asked) // a word taught twice in a Book: the second by its line
     if (!whole1) askedOf.add(asked)
     const meaning = plain(lead.meaning), gloss = `${lead.word}: ${meaning.length > 80 ? clip(meaning, 80) : `${meaning.replace(/[.]$/, '')}.`}`
-    const told = whole1
-      ? `${gloss} Read the passage from ${b.title} by ${b.writer.name}, with a note on the word${p.plain_english ? ' and a plain English version' : ''}.`
-      : `${inMarks(excerpt(p, 100))} ${b.writer.name}, ${b.title}. ${gloss}`
+    const plainly = `${gloss} Read the passage from ${b.title} by ${b.writer.name}, with a note on the word${p.plain_english ? ' and a plain English version' : ''}.`
+    // a word taught twice in a Book would give two pages the same description: the second leads with its line
+    const told = whole1 && !toldOf.has(plainly) ? plainly : `${inMarks(excerpt(p, 100))} ${b.writer.name}, ${b.title}. ${gloss}`
+    toldOf.add(told)
     const links = `${p.previous ? `\n<link rel="prev" href="${at}${p.previous}/">` : ''}${p.next ? `\n<link rel="next" href="${at}${p.next}/">` : ''}`
       + (p.next ? `\n<script type="speculationrules">{"prefetch":[{"urls":["${at}${p.next}/"]}]}</script>` : '')
     add(path, page({
