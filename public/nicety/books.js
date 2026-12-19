@@ -2,27 +2,27 @@
 // Nothing is stored but the reader's choice of English, in this browser.
 (() => {
   const d = document
-  // The Library: one view at a time, chosen in its bar; what is typed there, or a mood chosen, lists the Books (and
+  // The Library: one view at a time, chosen in its bar; what is typed there lists the Books (and
   // writers) that answer it in place of the view: each word typed must begin a word of a Book's title, its writer's
-  // name or one of its moods. Enter opens the one Book left.
+  // name. Enter opens the one Book left.
   const lib = d.querySelector('.library')
   if (lib) {
-    const find = lib.querySelector('#find'), say = lib.querySelector('.lib-count'), moods = lib.querySelector('.lib-moods'), bar = lib.querySelector('.lib-bar')
+    const find = lib.querySelector('#find'), say = lib.querySelector('.lib-count'), bar = lib.querySelector('.lib-bar')
     const found = lib.querySelector('.lib-found'), list = found.querySelector('ul'), none = found.querySelector('.lib-none')
     const parts = { shelf: lib.querySelector('#lib-shelf'), time: lib.querySelector('#lib-time'), index: lib.querySelector('#lib-index') }
-    const tabs = [...lib.querySelectorAll('.lib-views a')], entries = [...lib.querySelectorAll('.ix li')]
-    const calm = matchMedia('(prefers-reduced-motion: reduce)'), small = matchMedia('(max-width: 39.99em)')
+    const tabs = [...lib.querySelectorAll('.lib-views a')], entries = [...lib.querySelectorAll('.ix li[data-find]')]
+    const calm = matchMedia('(prefers-reduced-motion: reduce)')
     const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').trim()
-    let view = lib.dataset.view, mood = '', searching = false
+    let view = lib.dataset.view, searching = false
     const lay = () => {
       for (const [k, el] of Object.entries(parts)) el.hidden = searching || k !== view
+      if (!searching && view === 'shelf') allEnds()
       for (const t of tabs) if (!searching && t.dataset.view === view) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current')
       if (!searching && view === 'time') hang()
-      if (!searching && view === 'index') letters()
     }
     // a view chosen from below the bar's place begins under the bar, not where the last left the page
     const top = () => { if (lib.getBoundingClientRect().top < 0) (searching ? found : parts[view]).scrollIntoView({ block: 'start' }) }
-    const choose = (v) => { view = v; if (searching) { find.value = ''; mood = ''; press() } narrow(); top() }
+    const choose = (v) => { view = v; if (searching) find.value = ''; narrow(); top() }
     for (const t of tabs) t.addEventListener('click', (e) => { e.preventDefault(); choose(t.dataset.view); history.replaceState(null, '', t.hash) })
     const fromHash = () => { const h = location.hash; const v = h === '#lib-shelf' ? 'shelf' : h === '#lib-time' ? 'time' : h === '#lib-index' || /^#ix-/.test(h) ? 'index' : null; if (v) view = v }
     // the list of what answers the bar
@@ -40,10 +40,10 @@
     }
     const narrow = () => {
       const q = fold(find.value).split(' ').filter(Boolean)
-      searching = q.length > 0 || !!mood
+      searching = q.length > 0
       let n = 0
       if (searching) {
-        const hits = entries.filter((li) => li.dataset.b ? (!mood || li.dataset.tags.split(' ').includes(mood)) && q.every((w) => li.dataset.find.includes(' ' + w)) : q.length && !mood && q.every((w) => li.dataset.find.includes(' ' + w)))
+        const hits = entries.filter((li) => q.every((w) => li.dataset.find.includes(' ' + w)))
         n = hits.filter((li) => li.dataset.b).length
         list.replaceChildren(...hits.map(row))
         none.hidden = hits.length > 0
@@ -53,7 +53,6 @@
       lay()
       return n
     }
-    const press = () => { for (const x of moods.children) x.setAttribute('aria-pressed', String(x.dataset.mood === mood)) }
     find.addEventListener('input', () => { const was = searching; narrow(); if (searching !== was) top() })
     find.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter') return
@@ -61,26 +60,28 @@
       const links = [...list.querySelectorAll('a')]
       if (narrow() === 1 && links.length === 1) links[0].click(); else find.blur()
     })
-    moods.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; mood = b.dataset.mood === mood ? '' : b.dataset.mood; press(); narrow(); top() })
-    // the shelf: a shelf of the bookcase touched lays its Books out below; a spine touched is marked among them
-    const ledges = [...lib.querySelectorAll('.ledge')]
-    const open = (i, spine) => {
-      ledges.forEach((b, k) => { b.setAttribute('aria-expanded', String(k === i)); d.getElementById(b.getAttribute('aria-controls')).hidden = k !== i })
-      const flat = d.getElementById(ledges[i].getAttribute('aria-controls'))
-      for (const x of flat.querySelectorAll('.at')) x.classList.remove('at')
-      if (spine >= 0) { const li = flat.children[spine]; li.classList.add('at'); li.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' }) }
+    // the shelf: each mood's row moved along by its arrows, a screen at a time, the arrow at an end resting
+    const rowsOf = [...lib.querySelectorAll('.mood-row')]
+    const ends = (row) => {
+      const ol = row.querySelector('.covers'), [back, on] = row.querySelectorAll('[data-go]')
+      back.disabled = ol.scrollLeft < 4; on.disabled = ol.scrollLeft + ol.clientWidth > ol.scrollWidth - 4
     }
-    ledges.forEach((b, i) => b.addEventListener('click', (e) => { const m = e.target.closest('.mini'); open(i, m ? [...m.parentElement.children].indexOf(m) : -1) }))
-    open(Math.max(0, ledges.findIndex((b) => b.getAttribute('aria-expanded') === 'true')), -1)
-    // A to Z: on a phone, one letter at a time, chosen by the letters at its head
-    let letter = lib.querySelector('.az a')?.hash.slice(4)
-    const letters = () => {
-      const one = small.matches ? letter : null
-      for (const g of lib.querySelectorAll('.ix-l')) g.hidden = !!one && g.id !== `ix-${one}`
-      for (const a of lib.querySelectorAll('.az a')) if (one && a.hash === `#ix-${one}`) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current')
+    for (const row of rowsOf) {
+      const ol = row.querySelector('.covers'), go = row.querySelector('.mood-go')
+      go.hidden = false
+      go.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) ol.scrollBy({ left: +b.dataset.go * ol.clientWidth * 0.85, behavior: calm.matches ? 'auto' : 'smooth' }) })
+      ol.addEventListener('scroll', () => ends(row), { passive: true })
     }
-    lib.querySelector('.az').addEventListener('click', (e) => { const a = e.target.closest('a'); if (!a || !small.matches) return; e.preventDefault(); letter = a.hash.slice(4); letters() })
-    if (small.addEventListener) small.addEventListener('change', letters)
+    const allEnds = () => rowsOf.forEach(ends)
+    addEventListener('resize', allEnds)
+    // A to Z: by Book or by writer
+    const ixSw = parts.index.querySelector('.ix-switch')
+    ixSw.hidden = false
+    ixSw.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return
+      for (const x of ixSw.children) x.setAttribute('aria-pressed', String(x === b))
+      for (const l of parts.index.querySelectorAll('.ix-list')) l.hidden = l.dataset.list !== b.dataset.list
+    })
     // The line of years, hung as the app hangs it (lib/book-timeline.ts there): the newest at the head, the pictures of
     // a year together about one height, turn about to left and right of one line that carries each year once, a dotted
     // break where the centuries leap, and the line ending in a bead level with the oldest. Two of a year stand side by
@@ -165,7 +166,7 @@
     // the bar's height, for the places it leads to: each comes to rest just under it
     const tall = () => lib.style.setProperty('--bar', `${bar.offsetHeight}px`)
     tall(); if (window.ResizeObserver) new ResizeObserver(tall).observe(bar); else addEventListener('resize', tall)
-    find.parentElement.hidden = moods.hidden = false
+    find.parentElement.hidden = false
     lib.classList.add('live')
     fromHash()
     narrow() // a box the browser filled again on the way back

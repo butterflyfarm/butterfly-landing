@@ -203,11 +203,7 @@ cite { font-style: italic; }
 .band figcaption { padding-right: clamp(5.5rem, 15vw, 11rem); }
 @media (min-width: 56em) { .band blockquote { padding-right: 11rem; } }
 
-  position: relative; display: flex; align-items: flex-start; justify-content: center; width: 100%; height: var(--t); padding: 1rem 0 0; border-radius: 2px 2px 0 0;
-  background: linear-gradient(90deg, rgb(0 0 0 / 0.22), rgb(0 0 0 / 0) 22%, rgb(255 255 255 / 0.13) 48%, rgb(0 0 0 / 0) 74%, rgb(0 0 0 / 0.26)) var(--hall); color: var(--on); text-decoration: none;
-}
-
-/* ---- the Library: a bar with a search, the moods and its three views; one view shown at a time */
+/* ---- the Library: a bar with a search and its three views; one view shown at a time */
 .library { margin-top: 3rem; }
 .k-library .library { margin-top: 1.25rem; }
 .lib-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1rem; max-width: 80rem; margin: 0 auto; padding: 0 var(--side); }
@@ -225,10 +221,6 @@ cite { font-style: italic; }
 .lib-views a { display: grid; place-items: center; min-height: 2.5rem; padding: 0 1.15rem; border-radius: 999px; font: 600 0.75rem/1 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--soft); text-decoration: none; white-space: nowrap; }
 .lib-views a:hover { color: var(--ink); }
 .lib-views a[aria-current] { background: var(--ink); color: var(--paper); }
-.lib-moods { display: flex; flex-wrap: wrap; gap: 0 1.15rem; max-width: 80rem; margin: 0.4rem auto 0; padding: 0 var(--side); }
-.lib-moods button { -webkit-appearance: none; appearance: none; flex: none; min-height: 2.5rem; margin: 0; padding: 0.3rem 0 0.2rem; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--soft); font: italic 400 1.0625rem/1.2 var(--display); white-space: nowrap; cursor: pointer; }
-.lib-moods button:hover { color: var(--ink); }
-.lib-moods button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--accent); }
 .lib-part, .lib-found { max-width: 80rem; margin: 1.75rem auto 0; padding: 0 var(--side); scroll-margin-top: calc(var(--bar, 0px) + 0.75rem); }
 .library:not(.live) .lib-part + .lib-part { margin-top: 3rem; }
 .part-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; }
@@ -244,34 +236,52 @@ cite { font-style: italic; }
 .lib-found a:hover .fn { text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
 .lib-none { margin: 1rem 0 0; font: italic 400 1.25rem/1.4 var(--display); color: var(--soft); }
 
-/* the shelf: a little bookcase of the hundred by color, five shelves of twenty; the one chosen laid out below it,
-   each Book on its side, its title across */
-.case-wrap, .flat { max-width: 64rem; margin-inline: auto; }
-.bookcase { margin: 0; padding: 0; list-style: none; }
-.ledge { -webkit-appearance: none; appearance: none; position: relative; display: block; width: 100%; margin: 0; padding: 0.7rem 0 0; border: 0; background: none; cursor: pointer; }
-.minis { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); column-gap: 2px; align-items: end; height: var(--mh, 4.75rem); padding-bottom: 0.55rem;
-  background: var(--ledge) 0 100% / 100% 0.55rem no-repeat; }
-.ledge::after { content: ""; position: absolute; left: 0; right: 0; bottom: -0.9rem; height: 0.9rem; background: linear-gradient(rgb(var(--shade) / 0.28), rgb(var(--shade) / 0)); pointer-events: none; }
-.mini { position: relative; display: flex; justify-content: center; height: var(--t); overflow: hidden; border-radius: 2px 2px 0 0;
-  background: linear-gradient(90deg, rgb(0 0 0 / 0.22), rgb(0 0 0 / 0) 22%, rgb(255 255 255 / 0.13) 48%, rgb(0 0 0 / 0) 74%, rgb(0 0 0 / 0.26)) var(--hall); color: var(--on); }
-.mt { display: none; }
-.live .ledge[aria-expanded="false"] .minis { filter: saturate(0.85) brightness(0.97); }
-.ledge[aria-expanded="true"] .minis { background-image: linear-gradient(#E3C57F, #B58E45 40%, #8D6527); }
-.ledge:focus-visible { outline-offset: 4px; }
-.flat { display: grid; gap: 3px; margin-top: 1.75rem; padding: 0; list-style: none; }
-.flat li { width: calc(100% - var(--in, 0%)); margin-left: var(--off, 0%); }
-.flat li:nth-child(3n + 2) { --in: 4%; --off: 3%; }
-.flat li:nth-child(4n + 3) { --in: 7%; --off: 1%; }
-.flat li:nth-child(5n + 1) { --in: 2%; }
-.flat a, .flat li > span { position: relative; display: flex; align-items: center; gap: 1rem; min-height: 3.1rem; padding: 0.55rem 1.25rem 0.55rem 1.35rem; border-radius: 2px;
-  background: linear-gradient(rgb(255 255 255 / 0.16), rgb(255 255 255 / 0) 30%, rgb(0 0 0 / 0) 60%, rgb(0 0 0 / 0.18)) var(--hall); color: var(--on); text-decoration: none; box-shadow: 0 1px 1px rgb(var(--shade) / 0.3); }
-.flat a::before, .flat a::after, .flat li > span::before, .flat li > span::after { content: ""; position: absolute; top: 0; bottom: 0; width: 0; border-left: 1px solid currentColor; opacity: 0.35; }
-.flat a::before, .flat li > span::before { left: 0.55rem; }
-.flat a::after, .flat li > span::after { right: 0.55rem; }
-.flat cite { flex: 1; min-width: 0; font: 400 1.0625rem/1.2 var(--serif); font-style: normal; }
-.flat .lw { flex: none; font: 600 0.6875rem/1 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.8; }
-.flat a:hover { translate: 0.35rem 0; }
-.flat li.at a { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--accent); }
+/* the shelf: a ledge for each mood, a print of things from its Books standing at its head, its Books stood on it face
+   out in the light of a lamp above; they run on past the edge of the page, and fade there */
+.mood-row + .mood-row { margin-top: 2.5rem; }
+.mood-head { display: flex; align-items: baseline; gap: 0.75rem; }
+.mood-head h4 { margin: 0; font: italic 400 1.5rem/1.2 var(--display); }
+.mood-n { font: 600 0.6875rem/1 var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--faint); }
+.ledge { position: relative; height: 0.85rem; margin: 0 calc(-1 * var(--side)); background: linear-gradient(var(--ledge-a), var(--ledge-b) 35%, var(--ledge-c)); box-shadow: 0 0.15rem 0 rgb(var(--shade) / 0.16), 0 0.9rem 1.1rem -0.6rem rgb(var(--shade) / 0.45); }
+.ledge::before { content: ""; position: absolute; left: 0; right: 0; top: -0.3rem; height: 0.3rem; background: linear-gradient(var(--ledge-b), var(--ledge-a)); opacity: 0.9; }
+/* the print: on its card, as the site's other prints are, smaller than the Books beside it */
+.covers .mood-print { flex: none; width: 5.5rem; margin-right: 0.15rem; scroll-snap-align: start; }
+.mood-print > span { display: block; padding: 0.25rem; background: #F7EFDC; border: 1px solid #C9B88F; border-radius: 0.3rem; box-shadow: 0.3rem 0.2rem 0.7rem -0.3rem rgb(var(--shade) / 0.5); }
+.mood-print img { display: block; width: 100%; height: auto; border-radius: 0.15rem; }
+.mood-go { display: none; gap: 0.4rem; margin-left: auto; align-self: center; }
+.mood-go button { -webkit-appearance: none; appearance: none; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; margin: 0; padding: 0 0 0.15rem; border: 1px solid var(--rule); border-radius: 50%; background: var(--paper); color: var(--ink); font: 400 1.375rem/1 var(--serif); cursor: pointer; box-shadow: 0 0.2rem 0.35rem rgb(var(--shade) / 0.2); }
+.mood-go button:hover:not(:disabled) { background: var(--surface); }
+.mood-go button:disabled { opacity: 0; pointer-events: none; }
+@media (hover: hover) and (pointer: fine) { .mood-go:not([hidden]) { display: flex; } }
+.covers { display: flex; align-items: flex-end; gap: 1.1rem; margin: 0 calc(-1 * var(--side)); padding: 1.4rem var(--side) 0.35rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--side); scrollbar-width: none; list-style: none;
+  background: radial-gradient(ellipse 45% 48% at 28% 52%, rgb(var(--glow) / 0.8), transparent), radial-gradient(ellipse 40% 45% at 82% 55%, rgb(var(--glow) / 0.55), transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 calc(var(--side) - 0.4rem), #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(90deg, transparent, #000 calc(var(--side) - 0.4rem), #000 calc(100% - 3rem), transparent); }
+.covers::-webkit-scrollbar { display: none; }
+.covers li { flex: none; width: calc(6.5rem * var(--s, 1)); scroll-snap-align: start; }
+.covers li:last-child { margin-right: 2rem; }
+.covers a, .covers .soon { display: block; color: var(--ink); text-decoration: none; }
+.mc { position: relative; display: block; margin-left: 5px; transform-origin: 50% 100%; }
+.mc img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 1px 3px 3px 1px; background: var(--hall, var(--tint)); box-shadow: 0.35rem 0.1rem 0.6rem -0.2rem rgb(var(--shade) / 0.45), 0 0.05rem 0.15rem rgb(var(--shade) / 0.25); }
+/* its thickness: the edge of its boards, in its own colour, turning away to the left */
+.mc::before { content: ""; position: absolute; top: 2px; bottom: 0; left: -5px; width: 5px; border-radius: 2px 0 0 2px; background: linear-gradient(90deg, rgb(0 0 0 / 0.45), rgb(0 0 0 / 0.15)) , var(--hall, var(--tint)); transform: skewY(-24deg); transform-origin: 100% 100%; }
+.mc::after { content: ""; position: absolute; inset: 0; border-radius: 1px 3px 3px 1px; background: linear-gradient(90deg, rgb(0 0 0 / 0.26), rgb(255 255 255 / 0.18) 3.5%, rgb(0 0 0 / 0) 9%); pointer-events: none; }
+.covers .soon { opacity: 0.7; }
+.covers a:hover .mc, .covers a:focus-visible .mc, .covers a:active .mc { transform: perspective(40rem) rotateX(-9deg) translateY(-0.2rem); }
+.covers a:focus-visible { outline: none; }
+.covers a:focus-visible img { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (min-width: 56em) {
+  .covers { gap: 1.6rem; padding-top: 1.75rem; }
+  .covers li { width: calc(9.5rem * var(--s, 1)); }
+  .mood-head h4 { font-size: 1.75rem; }
+  .covers .mood-print { width: 8rem; }
+  .ledge { height: 1rem; }
+}
+@media (min-width: 80rem) {
+  .covers { margin-inline: calc(-1 * (50vw - 40rem + var(--side))); padding-inline: calc(50vw - 40rem + var(--side)); }
+  .ledge { margin-inline: calc(-1 * (50vw - 40rem + var(--side))); }
+  .covers { scroll-padding-inline: calc(50vw - 40rem + var(--side)); -webkit-mask-image: linear-gradient(90deg, transparent, #000 calc(50vw - 40rem + var(--side) - 0.4rem), #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(90deg, transparent, #000 calc(50vw - 40rem + var(--side) - 0.4rem), #000 calc(100% - 3rem), transparent); }
+}
+@media (prefers-reduced-motion: no-preference) { .mc { transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1); } }
 
 /* the line of years, as the app hangs it: brass down the middle, the years on it, the pictures either side */
 .tl-wall { position: relative; max-width: 60rem; margin: 1.5rem auto 0; }
@@ -320,16 +330,13 @@ cite { font-style: italic; }
 .ix-l li { padding: 0.2rem 0 0.2rem 1rem; text-indent: -1rem; font-size: 1.0625rem; line-height: 1.35; break-inside: avoid; }
 .ix-l a { color: var(--ink); text-decoration: none; }
 .ix-l a:hover { text-decoration: underline; text-decoration-color: var(--uline); text-underline-offset: 0.18em; }
+.ix-of { margin: 0.1rem 0 0.35rem; padding: 0; list-style: none; }
+.ix-of li { padding: 0.05rem 0 0.05rem 1rem; font-size: 0.9375rem; color: var(--soft); }
+.ix-of a { color: var(--soft); }
+.ix-list .az { margin-top: 0.9rem; }
 .ix-d { margin-left: 0.2rem; font: 400 0.8125rem/1.3 var(--sans); color: var(--faint); }
 .k-library .app-band, .library + .app-band { margin-top: 4rem; }
-@media (min-width: 40em) {
-  .minis { --mh: 7.5rem; }
-  .mt { display: block; max-height: calc(100% - 0.7rem); margin-top: 0.55rem; overflow: hidden; writing-mode: vertical-rl; text-orientation: sideways; white-space: nowrap; text-overflow: ellipsis; font: 400 0.75rem/1.1 var(--serif); }
-  .flat { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(10, auto); grid-auto-flow: column; column-gap: 3rem; }
-}
 @media (min-width: 56em) {
-  .minis { --mh: 9.5rem; column-gap: 3px; }
-  .mt { font-size: 0.875rem; }
   .tl-year { font-size: 1.0625rem; }
   .tl-name { font-size: 1.0625rem; }
 }
@@ -337,15 +344,13 @@ cite { font-style: italic; }
   .lib-find { flex-basis: 100%; max-width: none; }
   .lib-views { flex: 1 1 100%; margin-left: 0; }
   .lib-views a { flex: 1; padding: 0 0.5rem; }
-  .lib-moods { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--side), #000 calc(100% - 2rem), transparent); mask-image: linear-gradient(90deg, transparent, #000 var(--side), #000 calc(100% - 2rem), transparent); }
-  .lib-moods::-webkit-scrollbar { display: none; }
   .tl-wall.hung { margin-inline: calc(-1 * var(--side)); }
   .ix-l li { font-size: 1rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .flat a, .tl-wall li > :first-child { transition: translate 0.2s, rotate 0.25s, scale 0.25s; }
+  .tl-wall li > :first-child { transition: translate 0.2s, rotate 0.25s, scale 0.25s; }
 }
-@media print { .lib-bar, .lib-moods, .tl-switch { display: none; } }
+@media print { .lib-bar, .tl-switch, .mood-go { display: none; } .covers { flex-wrap: wrap; overflow: visible; } }
 
 .case { list-style: none; margin: 0.5rem calc(-1 * var(--side)) 0; padding: 0 var(--side); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow-x: clip; }
 .bk { display: block; min-width: 0; padding: 0 clamp(0.45rem, 1.5vw, 1.1rem); text-decoration: none; }
