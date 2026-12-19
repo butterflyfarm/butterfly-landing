@@ -370,6 +370,8 @@
   let touched = null
   d.addEventListener('click', (e) => { touched = e.target.closest?.('a.bk') ?? null }, true)
   addEventListener('pageswap', (e) => {
+    // a change the browser skips is let go quietly
+    for (const p of ['ready', 'finished', 'updateCallbackDone']) e.viewTransition?.[p]?.catch(() => {})
     const to = e.viewTransition && e.activation?.entry?.url
     if (!to) return
     if (next && next.href === to) return e.viewTransition.types.add('onward')

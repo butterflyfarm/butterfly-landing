@@ -36,8 +36,10 @@ body { display: flex; flex-direction: column; padding: 62px 84px 50px; backgroun
 .q p.verse span { display: block; }
 .q p.verse.long { text-wrap: wrap; }
 .q p.verse.long span { padding-left: 1em; text-indent: -1em; }
-.q p.hang { text-indent: -0.43em; }
-.q br { display: block; content: ""; margin-top: 0.28em; }
+/* prose: each paragraph a block, a little apart, its opening quotation mark hung in the margin */
+.q p.prose span { display: block; }
+.q p.prose span + span { margin-top: 0.28em; }
+.q p.prose span.hang { text-indent: -0.43em; }
 mark { background: none; color: inherit; text-decoration: underline; text-decoration-color: var(--onsoft); text-decoration-thickness: 0.045em; text-underline-offset: 0.13em; }
 i { font-family: Italic; }
 .foot { display: flex; justify-content: space-between; align-items: baseline; gap: 48px; padding-top: 26px; }
@@ -74,7 +76,7 @@ window.set = async (p) => {
     if (!fits(b.querySelector('.mid'), b.querySelector('.mid'), 92, 36)) throw new Error('No room for ' + p.title)
   } else {
     b.className = ''
-    b.innerHTML = '<div class="q"><p class="' + (p.verse ? 'verse' : '') + (/^[“‘]/.test(p.html) ? ' hang' : '') + '">' + (p.verse ? p.html.split('<br>').map((l) => '<span>' + l + '</span>').join('') : p.html) + '</p></div><div class="foot"><p class="credit">' + p.writer + '<span>·</span><cite>' + p.work + '</cite></p><p class="nicety">nicety.</p></div>'
+    b.innerHTML = '<div class="q"><p class="' + (p.verse ? 'verse' : 'prose') + '">' + p.html.split('<br>').map((l) => '<span' + (!p.verse && /^[“‘]/.test(l) ? ' class="hang"' : '') + '>' + l + '</span>').join('') + '</p></div><div class="foot"><p class="credit">' + p.writer + '<span>·</span><cite>' + p.work + '</cite></p><p class="nicety">nicety.</p></div>'
     const q = b.querySelector('.q p'), box = b.querySelector('.q')
     // verse keeps each line a line while that leaves it large enough to read; a longer line turns, hung
     if (!(p.verse ? fits(q, box, 104, 50) || (q.classList.add('long'), fits(q, box, 70, 34)) : fits(q, box, 112, 34))) throw new Error('No room for ' + p.file)

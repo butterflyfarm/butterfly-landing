@@ -40,7 +40,7 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
 
 ## A Book
 
-`id` (the Book's address, `/nicety/<id>/`: from Nicety's `data/web-book-addresses.json`, 18 Dec 2026; its title in lower case with hyphens, without a leading The, A or An, a year or a translator, and the writer's surname first where two Books share a title, as `dickinson-poems`. It is not the app's own id for the Book, which these files never show), `title`, `writer` (`id`, `name`), `year`, `date` (show `date` where present, else
+`id` (the Book's address: from Nicety's `data/web-book-addresses.json`, 18 Dec 2026; the writer's surname, then the title in lower case with hyphens, without a leading The, A or An, a year or a translator, shortened where readers commonly shorten it, as `carroll-alice-in-wonderland`. It is not the app's own id for the Book, which these files never show), `title`, `writer` (`id`, `name`), `year`, `date` (show `date` where present, else
 `year`), `translator` (a string, the translator's name, or null), `about` (the description; it hides the ending),
 `reading_note` (how to read the passages: their forms and spellings), `cover`, `color` (the cover's colour, `#RRGGBB`,
 from which the app tints the Book's pages: `bookLook` in Nicety's `app/src/lib/looks.ts`), `invitation` (the codes of

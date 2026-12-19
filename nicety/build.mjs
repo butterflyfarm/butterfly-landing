@@ -33,8 +33,6 @@ const addressed = (text) => !INK ? text : text.replaceAll('butterfly.farm/nicety
  *  `url`: the App Store address, with App Store Connect's campaign values (`pt` the provider, `ct` named by the place
  *  the link stands), which count installs from the site and track nobody on it. `play`: the Google Play address. */
 const STORE = { url: null, pt: null, play: null }
-/** Names under /nicety/ that are not Books. */
-const RESERVED = ['app', 'writers', 'privacy', 'support', 'auth', 'delete-account', 'img', 'fonts', 'why', 'gone', 'search', 'sitemap.xml', 'words', 'books']
 /** The Books shown in hand at the top of the shelf, where they are published. */
 
 const json = async (path) => JSON.parse(await readFile(join(DATA, path), 'utf8'))
@@ -46,7 +44,6 @@ const books = new Map()
 for (const b of shelf.books.filter((b) => b.published)) books.set(b.id, await json(`books/${b.id}.json`))
 const writers = new Map()
 for (const f of await readdir(join(DATA, 'writers'))) if (f.endsWith('.json')) { const w = await json(`writers/${f}`); writers.set(w.id, w) }
-for (const b of shelf.books) if (RESERVED.includes(b.id)) throw new Error(`A Book's id is a reserved address: ${b.id}`)
 const allPublished = shelf.books.every((b) => b.published)
 
 // ---------------------------------------------------------------- text
@@ -69,6 +66,25 @@ const plain = (s) => s.replace(/\*([^*]+)\*/g, '$1')
 const paragraphs = (text, cls = '') => text.split(/\n{2,}/).map((p) => `<p${cls ? ` class="${cls}"` : ''}>${rich(p)}</p>`).join('\n')
 /** An opening quotation mark hangs in the margin, as on the app's page. */
 const hang = (html) => html.replace(/^([“‘])/, '<span class="hq">$1</span>')
+/** A writer's published Books, oldest first. */
+const publishedBy = (w) => w.books.map((id) => shelf.books.find((b) => b.id === id)).filter((b) => b?.published).sort((a, b) => a.year - b.year)
+/** The year a writer was born, from their dates (1775–1817, c. 428–348 BC, c. 4 BC–AD 65); where they have none, the
+ *  year of their first Book, marked about. */
+function bornOf(w) {
+  const m = /^(c\. )?(\d+)( BC)?/.exec(w.dates ?? '')
+  // BC at the end of the dates belongs to both years (c. 428–348 BC), unless the second is AD (c. 4 BC–AD 65)
+  const bc = m && (m[3] || (/BC$/.test(w.dates) && !/AD/.test(w.dates)))
+  if (m) return { year: bc ? -m[2] : +m[2], text: `${m[1] ?? ''}${m[2]}${bc ? ' BC' : ''}` }
+  const y = publishedBy(w)[0].year
+  return { year: y, text: `c. ${y < 0 ? `${-y} BC` : y < 1000 ? `AD ${y}` : y}` }
+}
+
+/** A short quotation set in a line of its own: its paragraphs (a blank line between them in the text) set a little
+ *  apart, as spans, and the lines of verse within one kept close. */
+const paras = (text, set) => {
+  const p = text.trim().split(/\n{2,}/).map((b) => b.split('\n').map((x) => set(x.trim())).join('<br>'))
+  return p.length > 1 ? p.map((x) => `<span class="para">${x}</span>`).join('') : p[0]
+}
 const hasVerse = (text) => text.split(/\n{2,}/).some((b) => b.includes('\n'))
 /** A line of verse: the edition's indent (spaces at its head) is kept as a step in. */
 function verseLine(l, opts) {
@@ -219,8 +235,9 @@ const assetHash = async (name) => createHash('sha1').update(addressed(await read
 const CSS = `/nicety/books.css?v=${await assetHash('books.css')}`
 const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
 /** The arriving page's half of a change of page, in the head since it must be heard before the page is first drawn:
- *  a leaf comes in from the side it was turned from, and a Book put back goes to its own place on the shelf. */
-const REVEAL = `<script>addEventListener('pagereveal',function(e){var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back');else{var a=[].find.call(document.querySelectorAll('a.bk[href="'+new URL(f.url).pathname+'"] img'),function(i){var r=i.getBoundingClientRect();return i.offsetParent&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth});if(a){var c=function(){a.style.viewTransitionName=''};a.style.viewTransitionName='cover';e.viewTransition.finished.then(c,c)}}})</script>`
+ *  a leaf comes in from the side it was turned from, and a Book put back goes to its own place on the shelf. A change
+ *  the browser skips (the page is hidden, or drawn already) is let go quietly. */
+const REVEAL = `<script>addEventListener('pagereveal',function(e){var v=e.viewTransition,q=function(){};if(v){v.ready.catch(q);v.finished.catch(q);v.updateCallbackDone.catch(q)}var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back');else{var a=[].find.call(document.querySelectorAll('a.bk[href="'+new URL(f.url).pathname+'"] img'),function(i){var r=i.getBoundingClientRect();return i.offsetParent&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth});if(a){var c=function(){a.style.viewTransitionName=''};a.style.viewTransitionName='cover';e.viewTransition.finished.then(c,c)}}})</script>`
 /** The cuts of the typefaces a page shows first, fetched at once so its words are set in them from the start. */
 const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
 
@@ -290,7 +307,7 @@ ${REVEAL}
 <a class="skip" href="#main">Skip to the reading</a>
 <header class="top">
 <a class="wordmark" href="/nicety/" aria-label="Nicety: the shelf">nicety.</a>
-<nav aria-label="Nicety"><a href="/nicety/"${kind === 'shelf' ? ' aria-current="page"' : ''}>Read online</a><a href="/nicety/app/"${kind === 'app' ? ' aria-current="page"' : ''}>The app</a></nav>
+<nav aria-label="Nicety"><a href="/nicety/"${kind === 'shelf' ? ' aria-current="page"' : ''}>Read online</a><a href="/nicety/app/"${kind === 'app' ? ' aria-current="page"' : ''}>Try the app</a></nav>
 </header>
 <main id="main">
 ${main}
@@ -298,7 +315,7 @@ ${main}
 <footer class="foot">
 <div class="strip" aria-hidden="true"></div>
 <nav aria-label="More">
-<a href="/nicety/">Read online</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
+<a href="/nicety/">Read online</a><a href="/nicety/writers/">Writers</a><a href="/nicety/app/">The app</a><a href="/nicety/privacy/">Privacy</a><a href="/nicety/support/">Support</a>
 </nav>
 <div class="english"><p class="set" role="group" aria-label="English"><button type="button" data-set="american" aria-pressed="true">American</button> <span aria-hidden="true">·</span> <button type="button" data-set="british" aria-pressed="false">British</button></p>
 <p>Quotations keep their original wording.</p></div>
@@ -322,7 +339,7 @@ function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, 
   const cover = `<span class="stand">${picture('covers', b.id, { sizes, eager })}</span>`
   const cap = bare ? `<span class="sr">${esc(b.title)}, by ${esc(b.writer)}${b.published ? '' : ' (not yet here)'}</span>`
     : `<span class="cap"><span class="t">${esc(b.title)}</span> <span class="w">${esc(b.writer)}</span>${b.published ? '' : ' <span class="sr">(not yet here)</span>'}</span>`
-  return b.published ? `<a class="bk" href="/nicety/${b.id}/">${cover}${cap}</a>` : `<div class="bk soon">${cover}${cap}</div>`
+  return b.published ? `<a class="bk" href="/nicety/books/${b.id}/">${cover}${cap}</a>` : `<div class="bk soon">${cover}${cap}</div>`
 }
 
 /** The line a Book is shown by on the shelf: Nicety's choice (`line` in shelf.json), quoted from one passage, with
@@ -351,20 +368,19 @@ const dayRows = calendar.days.map((at) => {
   const l = calendar.lines[at], i = bookAt.get(l.book)
   if (!books.get(l.book)?.passages.some((p) => p.code === l.code)) throw new Error(`Today's passage ${l.book}/${l.code} has no page`)
   const lines = l.text.trim().split(/\n+/).map((x) => x.trim()), longest = Math.max(...lines.map((x) => x.length))
-  return [i, l.code, lines.map((x) => rich(x, { forms: l.mark })).join('<br>'), l.text.length > 190 ? 2 : l.text.length > 120 || (lines.length > 1 && longest > 32) ? 1 : 0]
+  return [i, l.code, paras(l.text, (x) => rich(x, { forms: l.mark })), l.text.length > 190 ? 2 : l.text.length > 120 || (lines.length > 1 && longest > 32) ? 1 : 0]
 })
 const firstHeld = Math.floor((NOW - calendar.turns_at_utc_hour * 36e5) / 864e5) - calendar.first - 1 // a day back, for a slow clock
 const placeOf = (n) => ((n % dayRows.length) + dayRows.length) % dayRows.length
 const held = Array.from({ length: DAYS_HELD }, (_, k) => dayRows[placeOf(firstHeld + k)])
 /** The visitor's day, as a place in the calendar, for the page's scripts. */
 const DAY_NOW = `Math.floor((Date.now()-${calendar.turns_at_utc_hour}*36e5)/864e5)-${calendar.first}`
-/** Set out on its Book's cloth: its line, its cover and the way in. Written as a function that stands alone, because
+/** Set out on its Book's cloth: its line, its cover and the way in (the day it is for stands above, in the card's head). Written as a function that stands alone, because
  *  the shelf's page carries it too. `b`: the Book's id, title and writer; `r`: a row of dayRows. */
-const TODAY = (b, r) => `<h2 id="today-h" class="label">Today’s passage</h2>
-<blockquote class="len${r[3]}"><a href="/nicety/${b[0]}/${r[1]}/">${r[2]}</a></blockquote>
+const TODAY = (b, r) => `<blockquote class="len${r[3]}"><a href="/nicety/books/${b[0]}/${r[1]}/">${r[2]}</a></blockquote>
 <div class="today-book">
-<a class="bk" href="/nicety/${b[0]}/"><span class="stand"><picture><source type="image/avif" srcset="/nicety/img/covers/${b[0]}-360.avif 360w, /nicety/img/covers/${b[0]}-720.avif 720w" sizes="9em"><img src="/nicety/img/covers/${b[0]}.jpg" width="720" height="900" alt="" fetchpriority="high"></picture></span><span class="sr">${b[1]}, by ${b[2]}</span></a>
-<p><cite>${b[1]}</cite> <span class="w">${b[2]}</span> <a class="pill" href="/nicety/${b[0]}/${r[1]}/">Read this passage</a></p>
+<a class="bk" href="/nicety/books/${b[0]}/"><span class="stand"><picture><source type="image/avif" srcset="/nicety/img/covers/${b[0]}-360.avif 360w, /nicety/img/covers/${b[0]}-720.avif 720w" sizes="9em"><img src="/nicety/img/covers/${b[0]}.jpg" width="720" height="900" alt="" fetchpriority="high"></picture></span><span class="sr">${b[1]}, by ${b[2]}</span></a>
+<p><cite>${b[1]}</cite> <span class="w">${b[2]}</span> <a class="pill" href="/nicety/books/${b[0]}/${r[1]}/">Read this passage</a></p>
 </div>`
 
 /** How the spines stand by color: around the wheel from red, the grays and creams last, light to dark. */
@@ -384,7 +400,7 @@ function spine(b, rank) {
   const tall = 86 + hash % 15
   const inner = `<span class="st${short.length > 24 ? ' long' : ''}" aria-hidden="true">${esc(short)}</span><span class="sr">${esc(b.title)}, by ${esc(b.writer)}${b.published ? '' : ' (not yet here)'}</span>`
     + (b.published ? `<span class="face" hidden><img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></span>` : '')
-  return `<li class="${kOf(b.id)}" style="--t:${tall}%" data-color="${rank.color}" data-date="${rank.date}" data-writer="${rank.writer}">${b.published ? `<a class="spine bk" href="/nicety/${b.id}/">${inner}</a>` : `<span class="spine soon">${inner}</span>`}</li>`
+  return `<li class="${kOf(b.id)}" style="--t:${tall}%" data-color="${rank.color}" data-date="${rank.date}" data-writer="${rank.writer}">${b.published ? `<a class="spine bk" href="/nicety/books/${b.id}/">${inner}</a>` : `<span class="spine soon">${inner}</span>`}</li>`
 }
 
 /** What the shelf's page shows: each subject's Books (those that have not yet led a shelf first, so every shelf
@@ -419,18 +435,47 @@ function todayFirst() {
 
 function shelfPage(notice = '') {
   const open = shelf.books.filter((b) => b.published)
-  const list = (ids) => { const t = ids.map((b) => `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>`); return t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0] }
+  const list = (ids) => { const t = ids.map((b) => `<a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a>`); return t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0] }
   const { rows, lines, bands } = shelves
   const named = shelf.books.map((b) => [b.id, esc(b.title), esc(b.writer)]), json = (x) => JSON.stringify(x).replace(/</g, '\\u003c')
   const first = held[1]
   // a line that also stands on a band further down gives the band's place up for the day
+  // The card names a day by how far back it is (Yesterday’s passage, Two days ago), never by its date: the day turns at
+  // the same moment everywhere, so a date would be a day out for much of the world for much of the day.
+  // The past week's days are a step away (the arrows; a swipe or an arrow key on the card), and each day has its own
+  // address (#2026-12-16) that can be sent, opens that day for as long as the calendar has run, and that the browser's
+  // Back returns through. Later than today there is nothing to see. The die opens a passage from any day of the
+  // calendar, its lines chosen to stand alone; the day it is on is fetched only then.
+  const chevron = (d) => `<svg viewBox="0 0 10 16" aria-hidden="true"><path d="${d}"/></svg>`
   const today = `<section class="today k${first[0]}" aria-labelledby="today-h">
-<noscript>${TODAY(named[first[0]], first)}</noscript></section>
-<script>(function(){var B=${json(named)},T=${json(held)},n=${DAY_NOW},L=${dayRows.length},s=document.currentScript.previousElementSibling,w=${TODAY.toString()};
-function set(r){s.className='today k'+r[0];s.innerHTML=w(B[r[0]],r)+'<style>.b-'+r[1]+'{display:none}</style>'}
-var r=T[n-(${firstHeld})];if(r)return set(r);
-n=(n%L+L)%L;fetch('/nicety/today/'+Math.floor(n/${DAYS_A_FILE})+'.json').then(function(a){return a.json()}).then(function(a){set(a[n%${DAYS_A_FILE}])}).catch(function(){set(T[n%T.length])})})()</script>`
-  const band = (b) => { const l = lines.get(b.id); return `<figure class="band b-${l.code} ${kOf(b.id)}"><blockquote><a href="/nicety/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
+<div class="today-head"><h2 id="today-h" class="label" aria-live="polite">Today’s passage</h2><p class="days" hidden><button type="button" class="die" aria-label="A passage at random"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" rx="3.5"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="9" cy="9" r="1.3"/><circle cx="12.4" cy="12.4" r="1.3"/></svg></button><button type="button" data-step="-1" aria-label="An earlier day’s passage">${chevron('M7.5 1.5 1.5 8l6 6.5')}</button><button type="button" data-step="1" aria-label="A later day’s passage" aria-disabled="true">${chevron('M2.5 1.5 8.5 8l-6 6.5')}</button></p></div>
+<div class="today-day"><noscript>${TODAY(named[first[0]], first)}</noscript></div></section>
+<script>(function(){var B=${json(named)},T=${json(held)},now=${DAY_NOW},lo=Math.max(0,now-7),L=${dayRows.length},F=${firstHeld},Z=${calendar.first},A=${DAYS_A_FILE},w=${TODAY.toString()},
+s=document.currentScript.previousElementSibling,head=s.querySelector('h2'),day=s.querySelector('.today-day'),nav=s.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,turn=0,files={}
+function row(n){var r=T[n-F];if(r)return Promise.resolve(r);var m=(n%L+L)%L,k=Math.floor(m/A);files[k]=files[k]||fetch('/nicety/today/'+k+'.json').then(function(a){if(!a.ok)throw a;return a.json()});return files[k].then(function(a){return a[m%A]})}
+function iso(n){return new Date((Z+n)*864e5).toISOString().slice(0,10)}
+function name(n){var k=now-n;return k<1?'Today’s passage':k<2?'Yesterday’s passage':(['Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][k-2]||k)+' days ago'}
+function asked(){var m=/^#(\\d{4}-\\d\\d-\\d\\d)$/.exec(location.hash),n=m?Math.round(Date.parse(m[1])/864e5)-Z:NaN;return n>=0&&n<now?n:now}
+function put(n,r){shown=n;s.className='today k'+r[0];day.innerHTML=w(B[r[0]],r)+'<style>.b-'+r[1]+'{display:none}</style>';head.textContent=name(n);back.setAttribute('aria-disabled',n<=lo);on.setAttribute('aria-disabled',n>=now)}
+function show(n,how){if(n===shown)return;var my=++turn;row(n).then(function(r){if(my!==turn)return;put(n,r);if(how)history[how](null,'',n===now?location.pathname+location.search:'#'+iso(n))},function(){if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
+function step(k){var n=shown+k;if(shown!=null&&n<=now&&(k>0||n>=lo))show(n,'pushState')}
+function chance(){var n=Math.floor(Math.random()*L);row(n).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){location.href='/nicety/books/'+B[r[0]][0]+'/'+r[1]+'/'})}
+var r=T[now-F];if(r)put(now,r);show(asked());nav.hidden=false
+nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b===die)chance();else if(b)step(+b.getAttribute('data-step'))})
+s.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
+var x,y;s.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
+s.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))step(dx>0?-1:1)},{passive:true})
+addEventListener('popstate',function(){show(asked())});addEventListener('hashchange',function(){show(asked())})})()</script>`
+  // a way to the writers' timeline: five faces on a short brass line, oldest first, each with the year they were born,
+  // the line dotted where the centuries leap
+  const DOOR = ['homer', 'plato', 'william-shakespeare', 'jane-austen', 'virginia-woolf']
+  for (const id of DOOR) if (!writers.has(id)) throw new Error(`The home page's line of writers names one not on the shelf: ${id}`)
+  const door = `<aside class="door"><a href="/nicety/writers/"><ol class="door-line" aria-hidden="true">${DOOR.map((id, i) => {
+    const w = writers.get(id), at = bornOf(w).year, next = DOOR[i + 1] && bornOf(writers.get(DOOR[i + 1])).year, last = i && bornOf(writers.get(DOOR[i - 1])).year
+    const leap = [next !== undefined && next - at >= 300 ? 'leap-on' : '', i && at - last >= 300 ? 'leap-in' : ''].filter(Boolean).join(' ')
+    return `<li${leap ? ` class="${leap}"` : ''}>${portrait(id, w.name, { sizes: '5.5rem' })}<span class="dot"></span><span class="yr">${esc(bornOf(w).text)}</span></li>`
+  }).join('')}</ol><span class="t">The writers, from Homer to Fitzgerald</span></a></aside>`
+  const band = (b) => { const l = lines.get(b.id); return `<figure class="band b-${l.code} ${kOf(b.id)}"><blockquote><a href="/nicety/books/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
   const rank = (sorted) => new Map(sorted.map((b, i) => [b.id, i]))
   const byColor = hueOrder(shelf.books), color = rank(byColor), date = rank([...shelf.books].sort((a, b) => a.year - b.year || a.title.localeCompare(b.title)))
   const writer = rank([...shelf.books].sort((a, b) => a.writer_sort.localeCompare(b.writer_sort) || a.year - b.year))
@@ -438,10 +483,8 @@ n=(n%L+L)%L;fetch('/nicety/today/'+Math.floor(n/${DAYS_A_FILE})+'.json').then(fu
   return `${notice ? `<p class="notice" role="status">${print('gone', ' small', '6em')}<span>${notice}</span></p>` : ''}
 <div class="front">
 <div class="hero">
-<h1>${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a finer vocabulary, one passage at a time.</h1>
+<h1><span class="long">${shelf.books.length === 100 ? 'A hundred' : shelf.books.length} classic Books and a</span><span class="short">A</span> finer vocabulary, one passage at a time.</h1>
 <p>Each passage teaches a word worth knowing. Fine points show how words like <i>irony</i> and <i>sarcasm</i> differ.</p>
-<p class="find"><a href="/nicety/books/">Find a Book</a></p>
-<div class="fan" aria-hidden="true">${[7, 27, 47, 67, 87].map((k) => byColor[Math.min(k, byColor.length - 1)]).map((b) => `<img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async">`).join('')}</div>
 </div>
 ${today}
 </div>
@@ -461,7 +504,9 @@ ${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}
 <ul class="spines">
 ${byColor.map((b) => spine(b, { color: color.get(b.id), date: date.get(b.id), writer: writer.get(b.id) })).join('\n')}
 </ul>
+<p class="find-one">Looking for a particular Book? <a href="/nicety/books/">Find it by title or writer.</a></p>
 </section>
+${door}
 <aside class="app-band" aria-labelledby="app-h">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="" loading="lazy" decoding="async">
 <div>
@@ -493,7 +538,7 @@ function bookPage(b, notice = '') {
   const parts = []
   for (const p of P) { if (parts.at(-1)?.part !== p.part) parts.push({ part: p.part, items: [] }); parts.at(-1).items.push(p) }
   const eachItsOwn = parts.length === P.length // a Book of sonnets: every passage is its own part
-  const entry = (p) => `<li id="p-${p.code}"><a href="/nicety/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(excerpt(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
+  const entry = (p) => `<li id="p-${p.code}"><a href="/nicety/books/${b.id}/${p.code}/"><span class="n">${p.number}</span><span class="o">${eachItsOwn && p.part ? `<span class="pt">${esc(p.part)}</span> ` : ''}${esc(excerpt(p))}</span><span class="wd">${esc(p.title)}</span></a></li>`
   const rows = (b.invitation ?? []).map((code) => P.find((p) => p.code === code)).filter(Boolean)
   const w = writers.get(b.writer.id)
   const date = titleDate(b)
@@ -504,7 +549,7 @@ ${notice ? `<p class="notice" role="status">${print('gone', ' small', '6em')}<sp
 <div class="title-page">
 <h1>${esc(b.title)}</h1>
 ${byline(b)}
-<p><a class="pill" href="/nicety/${b.id}/${P[0].code}/">Begin reading</a></p>
+<p><a class="pill" href="/nicety/books/${b.id}/${P[0].code}/">Begin reading</a></p>
 <p class="counts">${date ? `<span class="date">${esc(date)}</span> <span aria-hidden="true">·</span> ` : ''}<a href="#thread-h">${count(P.length, 'passage')}</a></p>
 </div>
 </header>
@@ -520,7 +565,7 @@ ${eachItsOwn || parts.length === 1 ? `<ol class="entries">${P.map(entry).join('\
 </section>
 ${rows.length ? `<aside class="keep" aria-labelledby="keep-h">
 <h2 id="keep-h" class="label">From the app’s notebook</h2>
-<ul>${rows.map((p) => `<li><span class="kw">${esc(p.words[0].word)}</span><span class="km">${rich(p.words[0].meaning)}</span><span class="kq">${rich(p.opening.trim()).replace(/\n/g, '<br>')}</span></li>`).join('')}</ul>
+<ul>${rows.map((p) => `<li><span class="kw">${esc(p.words[0].word)}</span><span class="km">${rich(p.words[0].meaning)}</span><span class="kq">${paras(p.opening, (x) => rich(x))}</span></li>`).join('')}</ul>
 <p>In ${invite('book', 'the Nicety app', 'the Nicety app')} you can save words like these and quiz yourself on them.${LIVE ? '' : ' Coming soon for iPhone and Android.'}</p>
 </aside>` : ''}
 ${w ? `<section class="writer-note" aria-labelledby="writer-h">
@@ -599,7 +644,7 @@ ${open ? `<h2 class="label">A note to us</h2>
 function passagePage(b, p) {
   const lead = p.words.find((w) => w.lead) ?? p.words[0]
   const others = p.words.filter((w) => w !== lead)
-  const at = `/nicety/${b.id}/`
+  const at = `/nicety/books/${b.id}/`
   const wordNote = (w, first) => `<div class="entry${first ? ' lead' : ''}">
 <p class="headword"><dfn>${esc(w.word)}</dfn>${w.pronunciation ? ` <span class="pron">/${esc(w.pronunciation)}/</span>` : ''}</p>
 ${w.part_of_speech || w.register ? `<p class="pos">${[w.part_of_speech, w.register].filter(Boolean).map(esc).join(' · ')}</p>` : ''}
@@ -687,12 +732,13 @@ ${w.dates ? `<p class="dates">${esc(w.dates)}</p>` : ''}
 <div class="intro">
 ${paragraphs(w.intro)}
 </div>
-${said ? `<figure class="band wband"><blockquote><a href="/nicety/${said.b.id}/${said.l.code}/">${said.l.html}</a></blockquote><figcaption><cite>${esc(said.b.title)}</cite></figcaption><img class="band-cover" src="/nicety/img/covers/${said.b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>
+${said ? `<figure class="band wband"><blockquote><a href="/nicety/books/${said.b.id}/${said.l.code}/">${said.l.html}</a></blockquote><figcaption><cite>${esc(said.b.title)}</cite></figcaption><img class="band-cover" src="/nicety/img/covers/${said.b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>
 <style>.wband{--hall:${said.look.light.hall};--on:${said.look.light.on};--onsoft:${said.look.light.onsoft}}@media (prefers-color-scheme:dark){.wband{--hall:${said.look.dark.hall};--on:${said.look.dark.on};--onsoft:${said.look.dark.onsoft}}}</style>` : ''}
 <section aria-labelledby="books-h">
 <h2 id="books-h" class="label">Books</h2>
-<ul class="their">${theirs.map((b) => `<li>${b.published ? `<a class="tc" href="/nicety/${b.id}/" tabindex="-1" aria-hidden="true">${picture('covers', b.id, { sizes: '8em' })}</a>` : `<span class="tc">${picture('covers', b.id, { sizes: '8em' })}</span>`}<div>${b.published ? `<a href="/nicety/${b.id}/">${esc(b.title)}</a>` : `<span class="t">${esc(b.title)}</span>`} <span class="meta">${esc(b.date ?? b.year)}${b.translator ? ` · translated by ${esc(b.translator)}` : ''} · ${count(b.passages, 'passage')}${b.published ? '' : ' · soon'}</span>${books.has(b.id) ? `<p>${esc(firstSentence(books.get(b.id).about))}</p>` : ''}</div></li>`).join('\n')}</ul>
+<ul class="their">${theirs.map((b) => `<li>${b.published ? `<a class="tc" href="/nicety/books/${b.id}/" tabindex="-1" aria-hidden="true">${picture('covers', b.id, { sizes: '8em' })}</a>` : `<span class="tc">${picture('covers', b.id, { sizes: '8em' })}</span>`}<div>${b.published ? `<a href="/nicety/books/${b.id}/">${esc(b.title)}</a>` : `<span class="t">${esc(b.title)}</span>`} <span class="meta">${esc(b.date ?? b.year)}${b.translator ? ` · translated by ${esc(b.translator)}` : ''} · ${count(b.passages, 'passage')}${b.published ? '' : ' · soon'}</span>${books.has(b.id) ? `<p>${esc(firstSentence(books.get(b.id).about))}</p>` : ''}</div></li>`).join('\n')}</ul>
 </section>
+<p class="all-writers"><a href="/nicety/writers/">All the writers</a></p>
 </article>`
 }
 
@@ -912,7 +958,7 @@ const describe = 'Read the best passages from a hundred classic Books. Each teac
 
 add('/nicety/', page({
   path: '/nicety/', kind: 'shelf', title: 'Nicety: classic Books and a finer vocabulary, one passage at a time', description: describe, main: shelfPage(), early: todayFirst(),
-  head: shelfCss() + ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Nicety', url: `${SITE}/nicety/`, publisher: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` } }),
+  head: '<link rel="alternate" type="application/atom+xml" title="Nicety: today’s passage" href="/nicety/feed.xml">\n' + shelfCss() + ld({ '@context': 'https://schema.org', '@type': 'WebSite', name: 'Nicety', url: `${SITE}/nicety/`, publisher: { '@type': 'Organization', name: 'Butterfly Farm Studio Limited', url: `${SITE}/` } }),
 }))
 add('/nicety/gone/', page({
   path: '/nicety/gone/', canonical: '/nicety/', noindex: true, kind: 'shelf', title: 'Page not found | Nicety', description: describe,
@@ -984,7 +1030,7 @@ for (const b of books.values()) {
   const world = worldStyle(b.id)
   const cloth = { hall: world.light.hall, on: world.light.on, onsoft: world.light.onsoft }
   const bookPoster = poster(`${b.id}.jpg`, { kind: 'book', ...cloth, cover: b.id, title: esc(b.title), writer: esc(b.writer.name), counts: `${count(b.passages.length, 'passage')} · ${count(new Set(b.passages.flatMap((p) => p.words.map((w) => w.word))).size, 'word')}` }) ?? bookImage(b.id)
-  const at = `/nicety/${b.id}/`
+  const at = `/nicety/books/${b.id}/`
   const wordOf = (p) => (p.words.find((w) => w.lead) ?? p.words[0]).word
   const about = `Read ${b.passages.length} passages from ${b.title} by ${b.writer.name}${b.translator ? `, translated by ${b.translator}` : ''}. Each teaches a word, from “${wordOf(b.passages[0])}” to “${wordOf(b.passages.at(-1))}”.`
   const bookLd = ld({
@@ -1030,6 +1076,54 @@ for (const w of writers.values()) {
   add(path, page({
     path, kind: 'writer-page', title: `${w.name}${w.dates ? ` (${w.dates})` : ''} | Nicety`, description: ((t) => `A short life of ${w.name}, and passages to read from ${t.length > 4 ? `${t.slice(0, 3).join(', ')} and ${t.length - 3} more Books` : t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0]}.`)(w.books.map((id) => shelf.books.find((b) => b.id === id)).filter((b) => b?.published).map((b) => b.title)),
     ...(w.portrait ? { image: `/nicety/img/writers/${w.id}.jpg` } : {}), main: writerPage(w), head: crumbs(['Nicety', '/nicety/'], [w.name, path]),
+  }))
+}
+// Every writer down the centuries: a line carrying the years they were born, newest at the head, with each writer's face,
+// dates and Books hung from it, turn about to left and right on a computer and all to its right on a phone; a break in
+// the line where the centuries leap. A row of letters at the head finds a writer by surname.
+{
+  const sortOf = (w) => shelf.books.find((b) => w.books.includes(b.id))?.writer_sort ?? w.name
+  const all = [...writers.values()].map((w) => ({ w, born: bornOf(w), books: publishedBy(w) })).filter((x) => x.books.length)
+    .sort((a, b) => b.born.year - a.born.year || sortOf(a.w).localeCompare(sortOf(b.w)))
+  const CENTURIES = ['', 'a century', 'two centuries', 'three centuries', 'four centuries', 'five centuries', 'six centuries', 'seven centuries', 'eight centuries', 'nine centuries', 'ten centuries', 'eleven centuries', 'twelve centuries']
+  // each writer takes two rows of the grid, the next starting one row down on the other side, so the two sides interleave
+  let row = 1, side = 0, lastYear = null
+  const items = []
+  for (const [i, x] of all.entries()) {
+    const gap = i ? all[i - 1].born.year - x.born.year : 0
+    if (gap >= 300) {
+      row++
+      items.push(`<li class="leap" aria-hidden="true" style="grid-row:${row}"><span>${CENTURIES[Math.floor(gap / 100)] ?? 'centuries'}</span></li>`)
+      row++; side = 0
+    }
+    const year = x.born.text === lastYear ? '' : `<span class="yr">${esc(x.born.text)}</span>`
+    lastYear = x.born.text
+    const books = x.books.map((b) => `<li><a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a> <span class="by">${esc(b.date ?? String(b.year))}</span></li>`).join('')
+    items.push(`<li id="${x.w.id}" class="${side ? 'r' : 'l'}" style="grid-row:${row} / span 2">${year}<a class="who" href="/nicety/writers/${x.w.id}/">${portrait(x.w.id, x.w.name, { sizes: '6rem' })}<span class="nm">${esc(x.w.name)}</span><span class="dt">${esc(x.w.dates ?? '')}</span></a><ul class="wb">${books}</ul></li>`)
+    row++; side = 1 - side
+  }
+  // by surname, at the foot: the letters at the head go to their group there, and each name to the writer's page
+  const byLetter = new Map()
+  for (const x of [...all].sort((a, b) => sortOf(a.w).localeCompare(sortOf(b.w)))) {
+    const l = sortOf(x.w).normalize('NFD')[0].toUpperCase()
+    byLetter.set(l, [...(byLetter.get(l) ?? []), x.w])
+  }
+  const letters = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l) => byLetter.has(l) ? `<a href="#az-${l}">${l}</a>` : `<span>${l}</span>`).join('')
+  const index = [...byLetter].map(([l, ws]) => `<div id="az-${l}"><h3>${l}</h3><ul>${ws.map((w) => `<li><a href="/nicety/writers/${w.id}/">${esc(w.name)}</a></li>`).join('')}</ul></div>`).join('\n')
+  add('/nicety/writers/', page({
+    path: '/nicety/writers/', kind: 'index', title: 'Writers | Nicety',
+    description: `The ${all.length} writers of Nicety’s hundred Books, from ${all.at(-1).w.name} to ${all[0].w.name}, each with a short life.`,
+    main: `<article class="index people">
+<h1>Writers</h1>
+<nav class="az" aria-label="Writers by surname">${letters}</nav>
+<ol class="line">
+${items.join('\n')}
+</ol>
+<section class="by-name" aria-labelledby="by-name-h">
+<h2 id="by-name-h" class="label">By surname</h2>
+${index}
+</section>
+</article>`,
   }))
 }
 
@@ -1112,7 +1206,7 @@ for (const [name, title, description] of [
   const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase()
   const key = (b) => fold(b.title).replace(/^(the|an|a) /, '')
   const list = [...shelf.books].sort((a, b) => key(a).localeCompare(key(b)))
-  const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}"><img class="tcov" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span>${b.published ? `<a href="/nicety/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></span></li>`
+  const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}"><img class="tcov" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span>${b.published ? `<a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></span></li>`
   add('/nicety/books/', page({
     path: '/nicety/books/', kind: 'index', title: 'Find a Book | Nicety',
     description: `All ${shelf.books.length} Books on Nicety by title, from ${list[0].title} to ${list.at(-1).title}, each with its writer.`,
@@ -1174,6 +1268,8 @@ const put = async (rel, text) => {
 for (const p of pages) await put(p.path.slice('/nicety/'.length) + 'index.html', p.html)
 for (const [rel, text] of accountFiles) await put(rel, text)
 for (let i = 0; i < dayRows.length; i += DAYS_A_FILE) await put(`today/${i / DAYS_A_FILE}.json`, JSON.stringify(dayRows.slice(i, i + DAYS_A_FILE)))
+// what nicety/ink/worker.js needs to write the feed of the days' passages
+await put('today/about.json', JSON.stringify({ first: calendar.first, hour: calendar.turns_at_utc_hour, length: dayRows.length, perFile: DAYS_A_FILE, at: '/nicety/books/', books: shelf.books.map((b) => [b.id, b.title, b.writer]) }))
 await put('img/strip.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${shelf.books.length * 10} 60" preserveAspectRatio="none">${hueOrder(shelf.books).map((b, i) => { const h = 34 + [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7) % 24; return `<rect x="${i * 10 + 0.6}" y="${60 - h}" width="8.8" height="${h}" rx="1" fill="${b.color}"/>` }).join('')}</svg>`)
 await put('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[
   ...pages.filter((p) => p.listed).map((p) => p.path),

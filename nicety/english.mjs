@@ -73,6 +73,6 @@ function under(e){if(e.nodeType===3)return text(e);if(e.nodeType!==1)return;if(e
 function name(){h.lang=gb?'en-GB':'en-US';h.setAttribute('data-en',gb?'british':'american')}
 gb=want();name()
 if(gb){var o=new MutationObserver(function(l){l.forEach(function(m){if(m.type==='characterData')text(m.target);else m.addedNodes.forEach(under)})});o.observe(h,{childList:true,subtree:true,characterData:true});document.addEventListener('DOMContentLoaded',function(){o.disconnect();if(gb)under(h)})}
-window.nicetyEnglish=function(b){if(b==null)b=want();if(b===gb)return;gb=b;name();if(gb)return under(h)
+window.nicetyEnglish=function(b){if(b==null)b=want();if(b===gb)return;gb=b;name();document.dispatchEvent(new Event('nicety-english'));if(gb)return under(h)
 document.querySelectorAll('[data-gb]').forEach(function(e){var n=e.firstChild;if(was.has(n)){n.data=was.get(n);was.delete(n)}})
 document.querySelectorAll('[data-gb-a]').forEach(function(e){var o=old.get(e);for(var k in o)e.setAttribute(k,o[k]);old.delete(e)})}})()</script>`
