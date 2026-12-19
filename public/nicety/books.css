@@ -137,6 +137,15 @@ cite { font-style: italic; }
 
 /* today's passage, on its Book's cloth: its line, its cover, the way in */
 .front { max-width: 80rem; margin: 0 auto; }
+/* the first screen holds the introduction and today's passage alone, centred, and the shelves begin below it: a
+   passage longer or shorter than the last then moves nothing else in view */
+.front { position: relative; box-sizing: border-box; min-height: calc(100svh - 4rem); display: flex; flex-direction: column; justify-content: center; padding-bottom: 4rem; }
+.notice + .front { min-height: 0; }
+/* at the foot of the first screen, the way down to the shelves */
+.onward { position: absolute; left: 50%; bottom: 0.5rem; translate: -50% 0; display: flex; flex-direction: column; align-items: center; gap: 0.3rem; padding: 0.5rem 1rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; color: var(--soft); text-decoration: none; white-space: nowrap; }
+.onward svg { width: 1rem; height: 0.625rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.onward:hover { color: var(--ink); }
+#shelves { scroll-margin-top: 1rem; }
 .today { position: relative; width: calc(100% - 2 * var(--side)); max-width: 34rem; margin: 0.4rem auto 0; padding: 1.1rem 1.3rem 1.3rem; border-radius: 1.4rem; background: var(--hall); color: var(--on); box-shadow: 0 1.6rem 2.4rem -1.4rem rgb(var(--shade) / 0.6); }
 .today .label { color: var(--onsoft); }
 .today blockquote { margin: 0.45rem 0 0; font: 400 clamp(1.5rem, 6.6vw, 2.125rem)/1.14 var(--poster); letter-spacing: -0.012em; text-wrap: balance; }
@@ -826,7 +835,7 @@ body.k-app {
 
 /* ---- wider than a phone */
 @media (min-width: 56em) {
-  .front { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); align-items: center; gap: 0 2rem; padding: 1.5rem var(--side) 1rem 0; }
+  .front { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); align-items: center; align-content: center; gap: 0 2rem; padding: 1.5rem var(--side) 4.5rem 0; }
   .front .today { width: 100%; margin: 0; padding: 1.5rem 1.75rem 1.75rem; }
   .spines { --row: 13rem; }
   .st { font-size: 0.9375rem; }
@@ -881,6 +890,8 @@ body.k-app {
   .spines li.out .spine { translate: 0 -0.35rem; }
   .spines li.out .face { translate: calc(-50% + var(--shift, 0px)) 0.35rem; }
   .steps li { transition: background 0.4s; }
+  html:has(.onward) { scroll-behavior: smooth; }
+  .onward svg { animation: nudge 2.4s ease-in-out 1.2s 2; }
   /* the card takes on the next Book's cloth as its passage comes in */
   .today { transition: background-color 0.45s ease, color 0.45s ease; }
   .told, .quiz .why { transition: opacity 0.2s; }
@@ -903,6 +914,7 @@ body.k-app {
 }
 @keyframes tip { from { transform: scaleX(0.3); opacity: 0.5; } }
 @keyframes rise { from { opacity: 0; transform: translateY(0.5rem); } }
+@keyframes nudge { 0%, 100% { translate: 0 0; } 50% { translate: 0 0.3rem; } }
 @keyframes turn-off-left { to { opacity: 0; transform: translateX(-7%); } }
 @keyframes turn-on-right { from { opacity: 0; transform: translateX(9%); } }
 @keyframes turn-off-right { to { opacity: 0; transform: translateX(7%); } }

@@ -447,7 +447,8 @@ function shelfPage(notice = '') {
   // Back returns through. Later than today there is nothing to see. The die puts a passage from any day of the
   // calendar in the card, its lines chosen to stand alone; the day it is on is fetched only then. A day turned to
   // slides in the way it was turned, once its cover is ready, and the card grows or shrinks to it; a passage from the
-  // die rises in place. None of it moves where the reader prefers no motion.
+  // die rises in place. None of it moves where the reader prefers no motion. The card stands alone in the first screen
+  // (the shelves begin below it), so a longer or shorter passage moves nothing else in view.
   const chevron = (d) => `<svg viewBox="0 0 10 16" aria-hidden="true"><path d="${d}"/></svg>`
   const today = `<section class="today k${first[0]}" aria-labelledby="today-h">
 <div class="today-head"><h2 id="today-h" class="label" aria-live="polite">Today’s passage</h2><p class="days" hidden><button type="button" class="die" aria-label="A passage at random"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" rx="3.5"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="9" cy="9" r="1.3"/><circle cx="12.4" cy="12.4" r="1.3"/></svg></button><button type="button" data-step="-1" aria-label="An earlier day’s passage">${chevron('M7.5 1.5 1.5 8l6 6.5')}</button><button type="button" data-step="1" aria-label="A later day’s passage" aria-disabled="true">${chevron('M2.5 1.5 8.5 8l-6 6.5')}</button></p></div>
@@ -484,7 +485,7 @@ nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b==
 s.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
 var x,y;s.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
 s.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))step(dx>0?-1:1)},{passive:true})
-function back2(){var n=asked();show(n,null,n<aim?-1:1)}
+function back2(){if(/^#[^0-9]/.test(location.hash))return;var n=asked();show(n,null,n<aim?-1:1)}
 addEventListener('popstate',back2);addEventListener('hashchange',back2)})()</script>`
   // a way to the writers' timeline: five faces on a short brass line, oldest first, each with the year they were born,
   // the line dotted where the centuries leap
@@ -507,9 +508,10 @@ addEventListener('popstate',back2);addEventListener('hashchange',back2)})()</scr
 <p>Each passage teaches a word worth knowing. Fine points show how words like <i>irony</i> and <i>sarcasm</i> differ.</p>
 </div>
 ${today}
+<a class="onward" href="#shelves">Find a Book<svg viewBox="0 0 16 10" aria-hidden="true"><path d="M1.5 1.75 8 8.25l6.5-6.5"/></svg></a>
 </div>
 ${allPublished ? '' : `<p class="shelf-note">Open to read now: ${list(open)}. The other ${shelf.books.length - open.length} are on their way.</p>`}
-${rows.map((r) => `<section class="mood" aria-labelledby="m-${r.id}">
+${rows.map((r, i) => `<section class="mood"${i ? '' : ' id="shelves"'} aria-labelledby="m-${r.id}">
 <div class="mood-head"><h2 id="m-${r.id}">${esc(r.title)}</h2><p>${r.books.length} ${r.books.length === 1 ? 'Book' : 'Books'}</p></div>
 <ul class="row">
 ${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}">${standing(b, { sizes: '(min-width: 40em) 11em, 38vw', eager: eager-- > 0, bare: true })}</li>`).join('\n')}
