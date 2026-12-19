@@ -137,7 +137,7 @@ cite { font-style: italic; }
 
 /* today's passage, on its Book's cloth: its line, its cover, the way in */
 .front { max-width: 80rem; margin: 0 auto; }
-.today { width: calc(100% - 2 * var(--side)); max-width: 34rem; margin: 0.4rem auto 0; padding: 1.1rem 1.3rem 1.3rem; border-radius: 1.4rem; background: var(--hall); color: var(--on); box-shadow: 0 1.6rem 2.4rem -1.4rem rgb(var(--shade) / 0.6); }
+.today { position: relative; width: calc(100% - 2 * var(--side)); max-width: 34rem; margin: 0.4rem auto 0; padding: 1.1rem 1.3rem 1.3rem; border-radius: 1.4rem; background: var(--hall); color: var(--on); box-shadow: 0 1.6rem 2.4rem -1.4rem rgb(var(--shade) / 0.6); }
 .today .label { color: var(--onsoft); }
 .today blockquote { margin: 0.45rem 0 0; font: 400 clamp(1.5rem, 6.6vw, 2.125rem)/1.14 var(--poster); letter-spacing: -0.012em; text-wrap: balance; }
 .today .len1 { font-size: clamp(1.3125rem, 5.6vw, 1.75rem); line-height: 1.2; }
@@ -881,6 +881,8 @@ body.k-app {
   .spines li.out .spine { translate: 0 -0.35rem; }
   .spines li.out .face { translate: calc(-50% + var(--shift, 0px)) 0.35rem; }
   .steps li { transition: background 0.4s; }
+  /* the card takes on the next Book's cloth as its passage comes in */
+  .today { transition: background-color 0.45s ease, color 0.45s ease; }
   .told, .quiz .why { transition: opacity 0.2s; }
   /* each step of the app's page comes up as it is reached, and tomorrow's passage arrives on the lock screen */
   .live .act > :not(.word-sheet) { transition: opacity 0.6s, transform 0.7s cubic-bezier(0.2, 0.8, 0.2, 1); }

@@ -444,28 +444,48 @@ function shelfPage(notice = '') {
   // the same moment everywhere, so a date would be a day out for much of the world for much of the day.
   // The past week's days are a step away (the arrows; a swipe or an arrow key on the card), and each day has its own
   // address (#2026-12-16) that can be sent, opens that day for as long as the calendar has run, and that the browser's
-  // Back returns through. Later than today there is nothing to see. The die opens a passage from any day of the
-  // calendar, its lines chosen to stand alone; the day it is on is fetched only then.
+  // Back returns through. Later than today there is nothing to see. The die puts a passage from any day of the
+  // calendar in the card, its lines chosen to stand alone; the day it is on is fetched only then. A day turned to
+  // slides in the way it was turned, once its cover is ready, and the card grows or shrinks to it; a passage from the
+  // die rises in place. None of it moves where the reader prefers no motion.
   const chevron = (d) => `<svg viewBox="0 0 10 16" aria-hidden="true"><path d="${d}"/></svg>`
   const today = `<section class="today k${first[0]}" aria-labelledby="today-h">
 <div class="today-head"><h2 id="today-h" class="label" aria-live="polite">Today’s passage</h2><p class="days" hidden><button type="button" class="die" aria-label="A passage at random"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" rx="3.5"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="9" cy="9" r="1.3"/><circle cx="12.4" cy="12.4" r="1.3"/></svg></button><button type="button" data-step="-1" aria-label="An earlier day’s passage">${chevron('M7.5 1.5 1.5 8l6 6.5')}</button><button type="button" data-step="1" aria-label="A later day’s passage" aria-disabled="true">${chevron('M2.5 1.5 8.5 8l-6 6.5')}</button></p></div>
 <div class="today-day"><noscript>${TODAY(named[first[0]], first)}</noscript></div></section>
 <script>(function(){var B=${json(named)},T=${json(held)},now=${DAY_NOW},lo=Math.max(0,now-7),L=${dayRows.length},F=${firstHeld},Z=${calendar.first},A=${DAYS_A_FILE},w=${TODAY.toString()},
-s=document.currentScript.previousElementSibling,head=s.querySelector('h2'),day=s.querySelector('.today-day'),nav=s.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,turn=0,files={}
+s=document.currentScript.previousElementSibling,head=s.querySelector('h2'),day=s.querySelector('.today-day'),nav=s.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,chanced=false,aim=null,aimC=false,turn=0,files={},going=null,
+still=matchMedia('(prefers-reduced-motion: reduce)'),E='cubic-bezier(0.2, 0.8, 0.2, 1)'
 function row(n){var r=T[n-F];if(r)return Promise.resolve(r);var m=(n%L+L)%L,k=Math.floor(m/A);files[k]=files[k]||fetch('/nicety/today/'+k+'.json').then(function(a){if(!a.ok)throw a;return a.json()});return files[k].then(function(a){return a[m%A]})}
 function iso(n){return new Date((Z+n)*864e5).toISOString().slice(0,10)}
 function name(n){var k=now-n;return k<1?'Today’s passage':k<2?'Yesterday’s passage':(['Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][k-2]||k)+' days ago'}
 function asked(){var m=/^#(\\d{4}-\\d\\d-\\d\\d)$/.exec(location.hash),n=m?Math.round(Date.parse(m[1])/864e5)-Z:NaN;return n>=0&&n<now?n:now}
-function put(n,r){shown=n;s.className='today k'+r[0];day.innerHTML=w(B[r[0]],r)+'<style>.b-'+r[1]+'{display:none}</style>';head.textContent=name(n);back.setAttribute('aria-disabled',n<=lo);on.setAttribute('aria-disabled',n>=now)}
-function show(n,how){if(n===shown)return;var my=++turn;row(n).then(function(r){if(my!==turn)return;put(n,r);if(how)history[how](null,'',n===now?location.pathname+location.search:'#'+iso(n))},function(){if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
-function step(k){var n=shown+k;if(shown!=null&&n<=now&&(k>0||n>=lo))show(n,'pushState')}
-function chance(){var n=Math.floor(Math.random()*L);row(n).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){location.href='/nicety/books/'+B[r[0]][0]+'/'+r[1]+'/'})}
+function fill(r){var d=document.createElement('div');d.className='today-day';d.innerHTML=w(B[r[0]],r)+'<style>.b-'+r[1]+'{display:none}</style>';return d}
+function mark(n,r,label){shown=n;chanced=!!label;s.className='today k'+r[0];head.textContent=label||name(n);back.setAttribute('aria-disabled',chanced||n<=lo);on.setAttribute('aria-disabled',!chanced&&n>=now)}
+function put(n,r,label){if(going)going();var d=fill(r);day.replaceWith(d);day=d;mark(n,r,label)}
+function turnTo(n,r,dir,label){if(going)going();if(still.matches||!s.animate)return put(n,r,label)
+var d=fill(r),old=day,h0=s.getBoundingClientRect().height,x=dir*28,y=dir?0:12,live=[],over=false
+function go(k){live.push(k);return k.finished}
+function swap(){if(day!==old)return;d.removeAttribute('style');old.replaceWith(d);day=d;mark(n,r,label)}
+function stop(){live.forEach(function(k){k.cancel()});live=[]}
+going=function(){over=true;stop();swap();s.style.overflow='';going=null}
+d.style.cssText='position:absolute;inset:0 0 auto;visibility:hidden;pointer-events:none';s.appendChild(d)
+Promise.race([d.querySelector('img').decode().catch(function(){}),new Promise(function(f){setTimeout(f,600)})]).then(function(){if(over)return
+return Promise.all([go(old.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translate('+-x+'px,'+-y/2+'px)'}],{duration:160,easing:'ease-in',fill:'forwards'})),go(head.animate([{opacity:1},{opacity:0}],{duration:120,fill:'forwards'}))]).then(function(){if(over)return
+stop();swap();var h1=s.getBoundingClientRect().height;s.style.overflow='clip'
+go(s.animate([{height:h0+'px'},{height:h1+'px'}],{duration:340,easing:E}));go(head.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'}))
+return go(d.animate([{opacity:0,transform:'translate('+x+'px,'+y+'px)'},{opacity:1,transform:'none'}],{duration:380,delay:40,easing:E,fill:'backwards'})).then(function(){if(!over){s.style.overflow='';going=null}})})}).catch(function(){})}
+function show(n,how,dir){aim=n;aimC=false;if(n===shown&&!chanced)return;var my=++turn;row(n).then(function(r){if(my!==turn)return;dir==null?put(n,r):turnTo(n,r,dir);if(how){var u=n===now?location.pathname+location.search:'#'+iso(n);if(u!==location.pathname+location.search+location.hash)history[how](null,'',u)}},function(){if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
+function step(k){if(aim==null)return;if(aimC)return k>0&&show(now,'pushState',1);var n=aim+k;if(n<=now&&(k>0||n>=lo))show(n,'pushState',k)}
+function chance(){var c=((aim||0)%L+L)%L,m=Math.floor(Math.random()*(L-1)),my=++turn;if(m>=c)m++;aim=m;aimC=true
+if(!still.matches&&die.animate)die.animate([{transform:'rotate(0)'},{transform:'rotate(1turn)'}],{duration:520,easing:E})
+row(m).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){if(my===turn)turnTo(m,r,0,'A passage at random')})}
 var r=T[now-F];if(r)put(now,r);show(asked());nav.hidden=false
 nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b===die)chance();else if(b)step(+b.getAttribute('data-step'))})
 s.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
 var x,y;s.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
 s.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))step(dx>0?-1:1)},{passive:true})
-addEventListener('popstate',function(){show(asked())});addEventListener('hashchange',function(){show(asked())})})()</script>`
+function back2(){var n=asked();show(n,null,n<aim?-1:1)}
+addEventListener('popstate',back2);addEventListener('hashchange',back2)})()</script>`
   // a way to the writers' timeline: five faces on a short brass line, oldest first, each with the year they were born,
   // the line dotted where the centuries leap
   const DOOR = ['homer', 'plato', 'william-shakespeare', 'jane-austen', 'virginia-woolf']
