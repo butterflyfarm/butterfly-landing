@@ -92,6 +92,8 @@ cite { font-style: italic; }
 .top nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font: 600 0.8125rem/1 var(--sans); letter-spacing: 0.16em; text-transform: uppercase; text-decoration: none; color: var(--soft); }
 .top nav a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.5em; }
 .top nav a:hover, .foot nav a:hover { color: var(--accent); }
+/* on a narrow phone the two still go beside the wordmark */
+@media (max-width: 26.5em) { .top nav { gap: 0 0.9rem; } .top nav a { font-size: 0.75rem; letter-spacing: 0.1em; } }
 .strip { height: 2.6rem; max-width: 46rem; margin: 0 auto 0.9rem; background: url(/nicety/img/strip.svg) 50% 100% / 100% 100% no-repeat; border-bottom: 3px solid var(--ledge-b, #DDB781); opacity: 0.9; }
 .k-app .strip, .world .strip { border-bottom-color: rgb(127 127 127 / 0.5); }
 .foot { padding: 1rem var(--side) 3rem; text-align: center; color: var(--faint); font: 400 0.9375rem/1.5 var(--sans); }
@@ -231,6 +233,12 @@ cite { font-style: italic; }
 .lib-found li a, .lib-found li > span { display: grid; grid-template-columns: 3rem minmax(0, 1fr); column-gap: 1rem; align-items: center; padding: 0.6rem 0; border-bottom: 1px solid var(--hairline); color: var(--ink); text-decoration: none; }
 .lib-found img { grid-row: 1 / span 2; display: block; width: 3rem; height: 3.75rem; object-fit: cover; border-radius: 1px 3px 3px 1px; background: var(--tint); box-shadow: 0 0.35rem 0.6rem -0.2rem rgb(var(--shade) / 0.6); }
 .lib-found .who img { height: 3rem; border-radius: 50%; object-position: 50% 22%; }
+.lib-found li a { grid-template-columns: auto minmax(0, 1fr); }
+/* a row opened: its cover grown in it, its pages at the edge, the title beside it larger */
+.lib-found li.open img { width: 8rem; height: 10rem; box-shadow: 0 0 0 1.25px #F7EBD0, 2.5px 2px 0 var(--edge-a), 4.5px 3.5px 0 var(--edge-b), 0.4rem 0.6rem 1.2rem -0.3rem rgb(var(--shade) / 0.55); }
+.lib-found li.open.who img { width: 7rem; height: 7rem; box-shadow: 0 0.5rem 1rem -0.3rem rgb(var(--shade) / 0.5); }
+.lib-found li.open .fn { font-size: 1.625rem; }
+.lib-found li.open a { padding: 1rem 0; }
 .lib-found .fn { align-self: end; font: 400 1.25rem/1.2 var(--display); }
 .lib-found .fd { align-self: start; margin-top: 0.15rem; font: 400 0.8125rem/1.4 var(--sans); color: var(--faint); }
 .lib-found a:hover .fn { text-decoration: underline; text-decoration-color: var(--uline); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
@@ -259,6 +267,10 @@ cite { font-style: italic; }
 .covers::-webkit-scrollbar { display: none; }
 .covers li { flex: none; width: calc(6.5rem * var(--s, 1)); scroll-snap-align: start; }
 .covers li:last-child { margin-right: 2rem; }
+/* a cover drawn forward: larger, still on its ledge, its pages at its edge and a deeper shadow under it */
+.covers li.out { width: calc(6.5rem * 1.75); }
+.covers li.out .mc img { box-shadow: 0 0 0 1.25px #F7EBD0, 2.5px 2px 0 var(--edge-a), 4.5px 3.5px 0 var(--edge-b), 0.4rem 0.2rem 1rem -0.2rem rgb(var(--shade) / 0.55), 0 0.15rem 0.3rem rgb(var(--shade) / 0.3); }
+.covers li.out a:hover .mc { transform: none; }
 .covers a, .covers .soon { display: block; color: var(--ink); text-decoration: none; }
 .mc { position: relative; display: block; transform-origin: 50% 100%; }
 .mc img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 1px 3px 3px 1px; background: var(--hall, var(--tint)); box-shadow: 0.35rem 0.1rem 0.6rem -0.2rem rgb(var(--shade) / 0.45), 0 0.05rem 0.15rem rgb(var(--shade) / 0.25); }
@@ -270,6 +282,7 @@ cite { font-style: italic; }
 @media (min-width: 56em) {
   .covers { gap: 1.6rem; padding-top: 1.75rem; }
   .covers li { width: calc(9.5rem * var(--s, 1)); }
+  .covers li.out { width: calc(9.5rem * 1.75); }
   .mood-head h4 { font-size: 1.75rem; }
   .covers .mood-print { width: 8rem; }
   .ledge { height: 1rem; }
@@ -301,19 +314,23 @@ cite { font-style: italic; }
 /* a cover or a face risen where it stands, as the app's rise (components/risen-cover.tsx there): straight, over the
    rest, a pale edge about it and a deep shadow under it, at night the lamp's light about it as well */
 .risen { position: absolute; z-index: 30; }
+:root { --spring: cubic-bezier(0.2, 1.12, 0.32, 1); } /* a little past, and back: the app's spring, near enough */
 .risen > a { display: block; color: #2B2119; text-decoration: none; }
 .risen .mc::after { border-radius: 3px; }
 .risen img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; background: var(--hall, var(--tint));
-  box-shadow: 0 0 0 1.25px #F7EBD0, 0 5px 10px rgb(58 36 14 / 0.4), 0 22px 40px 6px rgb(58 36 14 / 0.55); }
-@media (prefers-color-scheme: dark) { body.room .risen img { box-shadow: 0 0 0 1.25px #F7EBD0, 0 0 44px 4px rgb(255 206 128 / 0.34), 0 6px 12px rgb(0 0 0 / 0.6), 0 22px 40px 4px rgb(0 0 0 / 0.8); } }
+  box-shadow: 0 0 0 1.25px #F7EBD0, 2.5px 2px 0 var(--edge-a), 4.5px 3.5px 0 var(--edge-b), 0 8px 14px rgb(58 36 14 / 0.35), 0 26px 44px 6px rgb(58 36 14 / 0.5); }
+@media (prefers-color-scheme: dark) { body.room .risen img { box-shadow: 0 0 0 1.25px #F7EBD0, 2.5px 2px 0 var(--edge-a), 4.5px 3.5px 0 var(--edge-b), 0 0 44px 4px rgb(255 206 128 / 0.34), 0 6px 12px rgb(0 0 0 / 0.6), 0 22px 40px 4px rgb(0 0 0 / 0.8); } }
 /* a face rises as a card, its name and dates beneath it at their own size, so that nothing of it runs into the names about it */
 .risen.face > a { padding: 0.45rem 0.45rem 0.6rem; border-radius: 0.35rem; background: #F7EFDC; box-shadow: 0 0 0 1px #C9B88F, 0 5px 10px rgb(58 36 14 / 0.35), 0 22px 40px 6px rgb(58 36 14 / 0.5); }
 .risen.face img { box-shadow: none; border-radius: 2px; }
 .risen.face .tl-name { margin-top: 0.5rem; font: 400 1.125rem/1.2 var(--display); text-align: center; color: #2B2119; }
 .risen.face .rd { display: block; margin-top: 0.15rem; font: 400 0.8125rem/1.3 var(--sans); text-align: center; color: #6C5B46; }
 @media (prefers-reduced-motion: no-preference) {
-  .risen { transition: left 0.38s cubic-bezier(0.25, 1.15, 0.4, 1), top 0.38s cubic-bezier(0.25, 1.15, 0.4, 1), width 0.38s cubic-bezier(0.25, 1.15, 0.4, 1), rotate 0.38s ease; }
-  .risen:not(.up) { transition-timing-function: cubic-bezier(0.3, 0.7, 0.3, 1); transition-duration: 0.28s; }
+  .risen { transition: left 0.5s var(--spring), top 0.5s var(--spring), width 0.5s var(--spring), rotate 0.45s ease; }
+  .risen:not(.up) { transition-timing-function: cubic-bezier(0.3, 0.7, 0.3, 1); transition-duration: 0.3s; }
+  .covers li { transition: width 0.5s var(--spring); }
+  .covers li .mc img, .lib-found img { transition: width 0.5s var(--spring), height 0.5s var(--spring), box-shadow 0.4s ease; }
+  .lib-found .fn { transition: font-size 0.4s ease; }
 }
 .tl-decor { position: absolute; inset: 0; pointer-events: none; }
 .tl-line { position: absolute; left: calc(50% - 1px); width: 2px; border-radius: 1px; background: linear-gradient(90deg, #8D6527, #E3C57F 45%, #9A7130); }
@@ -569,6 +586,12 @@ details > summary::-webkit-details-marker { display: none; }
 details > summary::after { content: "+"; font-size: 1rem; letter-spacing: 0; }
 details[open] > summary::after { content: "\2212"; }
 .plain { margin-top: 0.5rem; }
+/* beside Plain English, as the app has its Listen there: the passage is heard only in the app */
+.under { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; margin-top: 0.5rem; }
+.under > details { grid-area: 1 / 1 / 2 / 3; margin-top: 0; }
+.under > .listen { grid-area: 1 / 2; position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); text-decoration: none; }
+.under > .listen:hover { text-decoration: underline; text-decoration-color: var(--uline); text-underline-offset: 0.25em; }
+.under > .listen:only-child { grid-column: 1 / 3; }
 .plain .p { font-size: 1.125rem; line-height: 1.6; }
 .plain > .p { padding-left: 1rem; border-left: 2px solid var(--rule); }
 .plain .v + .v { margin-top: 0.9em; }

@@ -75,34 +75,37 @@
     }
     const allEnds = () => rowsOf.forEach(ends)
     addEventListener('resize', allEnds)
-    // A cover on the shelf or the line, or a writer's face, clicked or touched, rises where it stands, as the app's do
-    // (components/risen-cover.tsx there): it grows about its own middle and straightens, over the rest, with a pale
-    // edge and a deep shadow; clicked again it opens its page. On the line it keeps to its own side, clear of the years.
-    // A click anywhere else, Escape, or the shelf or page moving on puts it back. From the keyboard a cover opens at once.
-    // It is drawn again over the page, so that a shelf that scrolls sideways does not cut it off; a face rises as a card
-    // with its name and dates at their own size beneath it.
+    // A Book or a writer clicked or touched is lifted where it is, as the app's covers are, and clicked again opens
+    // its page; a click anywhere else, or Escape, puts it back. From the keyboard a link opens at once.
+    //   On the shelf the cover is drawn forward in its row: it grows, standing on its ledge, its neighbours move aside
+    //     and the shelf grows taller to hold it, and the row moves just enough for the whole of it to be seen.
+    //   Among what was found its row opens: the cover (or the face) grows in it, the title beside it, the rows below
+    //     moving down.
+    //   On the line it rises where it hangs, as the app's (components/risen-cover.tsx there): it grows about its own
+    //     middle and straightens, over the rest, keeping to its own side, clear of the years. It is drawn again over the
+    //     page; a face rises as a card with its name and dates at their own size beneath it.
     let risen = null
+    const LINE = '.tl-wall.hung li > a', SHELF = '.covers li > a', FOUND = '.lib-found li > a'
+    const putBack = () => { for (const li of lib.querySelectorAll('.covers li.out, .lib-found li.open')) li.classList.remove('out', 'open') }
     const fall = () => {
+      putBack()
       if (!risen) return
       const { card, from, home } = risen
       risen = null
       Object.assign(card.style, home)
       card.classList.remove('up')
       const gone = () => { card.remove(); from.style.visibility = '' }
-      if (calm.matches) gone(); else { card.addEventListener('transitionend', gone, { once: true }); setTimeout(gone, 600) }
+      if (calm.matches) gone(); else { card.addEventListener('transitionend', gone, { once: true }); setTimeout(gone, 700) }
     }
     const rise = (a) => {
-      const li = a.closest('li'), img = a.querySelector('img'), onLine = !!li.closest('.tl-wall'), face = !!li.closest('.tl-writers')
+      const li = a.closest('li'), img = a.querySelector('img'), face = !!li.closest('.tl-writers')
       const r = img.getBoundingClientRect(), w = img.offsetWidth, h = img.offsetHeight, cx = r.left + r.width / 2, cy = r.top + r.height / 2
-      // how large, and where: the line's side of it, or the window
-      let least = 12, most = innerWidth - 12
-      if (onLine) {
-        const box = wall.getBoundingClientRect(), middle = box.left + box.width / 2, at = li.dataset.at ?? '', clear = (at.length <= 4 ? 20 : at.length <= 7 ? 30 : 38) + 4
-        ;[least, most] = li.dataset.side === 'l' ? [box.left + 16, middle - clear] : [middle + clear, box.right - 16]
-      }
-      const W = Math.round(Math.min(w * (onLine ? 2.3 : 1.9), most - least, onLine ? 330 : 300)), H = Math.round(W * h / w), more = face ? 64 : 0
+      // how large, and where: on its own side of the line, clear of the years
+      const box = wall.getBoundingClientRect(), middle = box.left + box.width / 2, at = li.dataset.at ?? '', clear = (at.length <= 4 ? 20 : at.length <= 7 ? 30 : 38) + 4
+      const [least, most] = li.dataset.side === 'l' ? [box.left + 16, middle - clear] : [middle + clear, box.right - 16]
+      const W = Math.round(Math.min(w * 2.3, most - least, 330)), H = Math.round(W * h / w), more = face ? 64 : 0
       const x = Math.max(least, Math.min(most - W, cx - W / 2))
-      const top = (bar.getBoundingClientRect().bottom > 0 ? bar.getBoundingClientRect().bottom : 0) + 10
+      const top = Math.max(0, bar.getBoundingClientRect().bottom) + 10
       const y = Math.max(top, Math.min(innerHeight - 10 - H - more, cy - H / 2))
       const card = d.createElement('div'), copy = a.cloneNode(true)
       card.className = `risen${face ? ' face' : ''}`
@@ -110,7 +113,8 @@
       copy.setAttribute('tabindex', '-1'); copy.setAttribute('aria-hidden', 'true')
       card.append(copy)
       if (face) { const dates = d.createElement('span'); dates.className = 'rd'; dates.textContent = (a.getAttribute('aria-label') ?? '').split(', ').slice(1).join(', '); copy.append(dates) }
-      const home = { left: `${r.left + scrollX + (r.width - w) / 2}px`, top: `${r.top + scrollY + (r.height - h) / 2}px`, width: `${w}px`, rotate: getComputedStyle(a).rotate === 'none' ? '0deg' : getComputedStyle(a).rotate }
+      const turned = getComputedStyle(a).rotate
+      const home = { left: `${r.left + scrollX + (r.width - w) / 2}px`, top: `${r.top + scrollY + (r.height - h) / 2}px`, width: `${w}px`, rotate: turned === 'none' ? '0deg' : turned }
       Object.assign(card.style, home)
       d.body.append(card)
       const from = li.firstElementChild; from.style.visibility = 'hidden'
@@ -119,17 +123,26 @@
       card.classList.add('up')
       Object.assign(card.style, { left: `${x + scrollX}px`, top: `${y + scrollY}px`, width: `${W}px`, rotate: '0deg' })
     }
+    const lift = (li, cls) => {
+      li.classList.add(cls)
+      if (cls !== 'out') return
+      // once it has grown, the row and the page move no more than they must for the whole of it to be seen
+      const show = () => li.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' })
+      if (calm.matches) show(); else setTimeout(show, 420)
+    }
     lib.addEventListener('click', (e) => {
-      const a = e.target.closest('.covers li > a, .tl-wall.hung li > a')
+      const a = e.target.closest(`${LINE}, ${SHELF}, ${FOUND}`)
       if (!a || e.detail === 0) return
-      e.preventDefault(); fall(); rise(a)
+      const li = a.closest('li')
+      if (li.classList.contains('out') || li.classList.contains('open')) return // the second click opens it
+      e.preventDefault(); fall()
+      if (a.matches(LINE)) rise(a); else lift(li, a.matches(SHELF) ? 'out' : 'open')
     })
-    d.addEventListener('click', (e) => { if (risen && !risen.card.contains(e.target) && !e.target.closest('.covers li > a, .tl-wall.hung li > a')) fall() })
+    d.addEventListener('click', (e) => { if (!e.target.closest(`${LINE}, ${SHELF}, ${FOUND}, .risen`)) fall() })
     addEventListener('keydown', (e) => { if (e.key === 'Escape') fall() })
-    addEventListener('resize', fall)
+    addEventListener('resize', () => { if (risen) fall() })
     // a page left with a cover risen is found again with it in its place
-    addEventListener('pagehide', () => { if (!risen) return; risen.card.remove(); risen.from.style.visibility = ''; risen = null })
-    for (const ol of lib.querySelectorAll('.covers')) ol.addEventListener('scroll', fall, { passive: true })
+    addEventListener('pagehide', () => { putBack(); if (!risen) return; risen.card.remove(); risen.from.style.visibility = ''; risen = null })
     let scrolledFrom = 0
     addEventListener('scroll', () => { if (!risen) { scrolledFrom = scrollY; return } if (Math.abs(scrollY - scrolledFrom) > innerHeight * 0.6) fall() }, { passive: true })
     // A to Z: by Book or by writer

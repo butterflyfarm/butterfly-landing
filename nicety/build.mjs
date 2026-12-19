@@ -307,7 +307,7 @@ ${REVEAL}
 <a class="skip" href="#main">Skip to the reading</a>
 <header class="top">
 <a class="wordmark" href="/nicety/" aria-label="Nicety: the shelf">nicety.</a>
-<nav aria-label="Nicety"><a href="/nicety/"${kind === 'shelf' ? ' aria-current="page"' : ''}>Read online</a><a href="/nicety/app/"${kind === 'app' ? ' aria-current="page"' : ''}>Try the app</a></nav>
+<nav aria-label="Nicety"><a href="/nicety/"${kind === 'shelf' ? ' aria-current="page"' : ''}>Read online</a><a href="/nicety/app/"${kind === 'app' ? ' aria-current="page"' : ''}>More in the app</a></nav>
 </header>
 <main id="main">
 ${main}
@@ -571,7 +571,7 @@ const appBand = `<aside class="app-band" aria-labelledby="app-h">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="" loading="lazy" decoding="async">
 <div>
 <h2 id="app-h" class="label">The Nicety app</h2>
-<p>The app adds ${ADDS}.</p>
+<p>In the app, every passage is read aloud, and there are ${ADDS}.</p>
 <p class="app-ways"><a class="pill" href="/nicety/app/">Try a lesson</a> ${stores('shelf') ?? `<span>${SOON}</span>`}</p>
 </div>
 </aside>`
@@ -752,7 +752,7 @@ ${p.context ? `<p class="context">${rich(p.context)}</p>` : ''}
 ${quotation(p, true)}
 </blockquote>
 <p class="credit">${credit}</p>
-${pe || ''}
+<div class="under">${pe || ''}<a class="listen" href="${storeHref('listen')}">Listen in the app</a></div>
 ${wordSheet(lead, '<a href="#word-h">The note on this word</a>')}
 </div>
 <div class="sheet notes">
@@ -878,7 +878,7 @@ function appPage() {
   const few = shelf.books.filter((b) => b.published).slice(0, 5)
   return `<article class="lesson">
 <h1 class="eyebrow">Nicety for iPhone and Android${LIVE ? '' : ' <span>· Coming soon</span>'}</h1>
-<p class="thesis">The app has the ${T.books === 100 ? 'hundred' : num(T.books)} Books you can read here, and far more: ${T.lessons === 100 ? 'a hundred' : num(T.lessons)} lessons, a notebook, and over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions. Try a little of it.</p>
+<p class="thesis">The app has the ${T.books === 100 ? 'hundred' : num(T.books)} Books you can read here, every passage read aloud, and far more: ${T.lessons === 100 ? 'a hundred' : num(T.lessons)} lessons, a notebook, and over ${num(Math.floor((T.words + T.distinctions) / 1000) * 1000)} words and distinctions. Try a little of it.</p>
 <ol class="steps" aria-hidden="true" hidden>${'<li></li>'.repeat(9)}</ol><script>if('IntersectionObserver' in window)document.currentScript.previousElementSibling.hidden=false</script>
 
 <section class="act a-ask" id="ask" aria-labelledby="ask-h">
