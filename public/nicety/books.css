@@ -260,10 +260,8 @@ cite { font-style: italic; }
 .covers li { flex: none; width: calc(6.5rem * var(--s, 1)); scroll-snap-align: start; }
 .covers li:last-child { margin-right: 2rem; }
 .covers a, .covers .soon { display: block; color: var(--ink); text-decoration: none; }
-.mc { position: relative; display: block; margin-left: 5px; transform-origin: 50% 100%; }
+.mc { position: relative; display: block; transform-origin: 50% 100%; }
 .mc img { position: relative; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 1px 3px 3px 1px; background: var(--hall, var(--tint)); box-shadow: 0.35rem 0.1rem 0.6rem -0.2rem rgb(var(--shade) / 0.45), 0 0.05rem 0.15rem rgb(var(--shade) / 0.25); }
-/* its thickness: the edge of its boards, in its own colour, turning away to the left */
-.mc::before { content: ""; position: absolute; top: 2px; bottom: 0; left: -5px; width: 5px; border-radius: 2px 0 0 2px; background: linear-gradient(90deg, rgb(0 0 0 / 0.45), rgb(0 0 0 / 0.15)) , var(--hall, var(--tint)); transform: skewY(-24deg); transform-origin: 100% 100%; }
 .mc::after { content: ""; position: absolute; inset: 0; border-radius: 1px 3px 3px 1px; background: linear-gradient(90deg, rgb(0 0 0 / 0.26), rgb(255 255 255 / 0.18) 3.5%, rgb(0 0 0 / 0) 9%); pointer-events: none; }
 .covers .soon { opacity: 0.7; }
 .covers a:hover .mc, .covers a:focus-visible .mc, .covers a:active .mc { transform: perspective(40rem) rotateX(-9deg) translateY(-0.2rem); }
@@ -296,14 +294,27 @@ cite { font-style: italic; }
 .tl-wall.hung li { position: absolute; }
 .tl-wall.hung li > :first-child { rotate: var(--tilt, 0deg); }
 .tl-wall.hung .tl-say { display: none; }
-@media (hover: hover) { .tl-wall.hung li > a:hover { rotate: 0deg; scale: 1.5; } .tl-wall.hung li:hover { z-index: 3; } }
-.tl-wall.hung li > a:focus-visible { rotate: 0deg; scale: 1.5; }
-.tl-wall.hung li:focus-within { z-index: 3; }
-.tl-wall.hung li.up { z-index: 3; }
-.tl-wall.hung li.up > :first-child { rotate: 0deg; scale: 2.1; }
-.tl-wall.hung li[data-side="l"] > :first-child { transform-origin: 0 50%; }
-.tl-wall.hung li[data-side="r"] > :first-child { transform-origin: 100% 50%; }
-.tl-wall.hung li.up img { box-shadow: 0 1.2rem 2rem -0.6rem rgb(var(--shade) / 0.7), 0 0.2rem 0.5rem rgb(var(--shade) / 0.3); }
+.tl-wall.hung li:hover, .tl-wall.hung li:focus-within { z-index: 3; }
+@media (hover: hover) { .tl-wall.hung li > a:hover { rotate: 0deg; translate: 0 -0.2rem; } }
+.tl-wall.hung li > a:focus-visible { rotate: 0deg; }
+
+/* a cover or a face risen where it stands, as the app's rise (components/risen-cover.tsx there): straight, over the
+   rest, a pale edge about it and a deep shadow under it, at night the lamp's light about it as well */
+.risen { position: absolute; z-index: 30; }
+.risen > a { display: block; color: #2B2119; text-decoration: none; }
+.risen .mc::after { border-radius: 3px; }
+.risen img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 3px; background: var(--hall, var(--tint));
+  box-shadow: 0 0 0 1.25px #F7EBD0, 0 5px 10px rgb(58 36 14 / 0.4), 0 22px 40px 6px rgb(58 36 14 / 0.55); }
+@media (prefers-color-scheme: dark) { body.room .risen img { box-shadow: 0 0 0 1.25px #F7EBD0, 0 0 44px 4px rgb(255 206 128 / 0.34), 0 6px 12px rgb(0 0 0 / 0.6), 0 22px 40px 4px rgb(0 0 0 / 0.8); } }
+/* a face rises as a card, its name and dates beneath it at their own size, so that nothing of it runs into the names about it */
+.risen.face > a { padding: 0.45rem 0.45rem 0.6rem; border-radius: 0.35rem; background: #F7EFDC; box-shadow: 0 0 0 1px #C9B88F, 0 5px 10px rgb(58 36 14 / 0.35), 0 22px 40px 6px rgb(58 36 14 / 0.5); }
+.risen.face img { box-shadow: none; border-radius: 2px; }
+.risen.face .tl-name { margin-top: 0.5rem; font: 400 1.125rem/1.2 var(--display); text-align: center; color: #2B2119; }
+.risen.face .rd { display: block; margin-top: 0.15rem; font: 400 0.8125rem/1.3 var(--sans); text-align: center; color: #6C5B46; }
+@media (prefers-reduced-motion: no-preference) {
+  .risen { transition: left 0.38s cubic-bezier(0.25, 1.15, 0.4, 1), top 0.38s cubic-bezier(0.25, 1.15, 0.4, 1), width 0.38s cubic-bezier(0.25, 1.15, 0.4, 1), rotate 0.38s ease; }
+  .risen:not(.up) { transition-timing-function: cubic-bezier(0.3, 0.7, 0.3, 1); transition-duration: 0.28s; }
+}
 .tl-decor { position: absolute; inset: 0; pointer-events: none; }
 .tl-line { position: absolute; left: calc(50% - 1px); width: 2px; border-radius: 1px; background: linear-gradient(90deg, #8D6527, #E3C57F 45%, #9A7130); }
 .tl-bead { position: absolute; left: calc(50% - 3.5px); width: 7px; height: 7px; border-radius: 50%; background: linear-gradient(90deg, #8D6527, #E3C57F 45%, #9A7130); }

@@ -15,6 +15,7 @@
     const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').trim()
     let view = lib.dataset.view, searching = false
     const lay = () => {
+      fall()
       for (const [k, el] of Object.entries(parts)) el.hidden = searching || k !== view
       if (!searching && view === 'shelf') allEnds()
       for (const t of tabs) if (!searching && t.dataset.view === view) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current')
@@ -74,6 +75,63 @@
     }
     const allEnds = () => rowsOf.forEach(ends)
     addEventListener('resize', allEnds)
+    // A cover on the shelf or the line, or a writer's face, clicked or touched, rises where it stands, as the app's do
+    // (components/risen-cover.tsx there): it grows about its own middle and straightens, over the rest, with a pale
+    // edge and a deep shadow; clicked again it opens its page. On the line it keeps to its own side, clear of the years.
+    // A click anywhere else, Escape, or the shelf or page moving on puts it back. From the keyboard a cover opens at once.
+    // It is drawn again over the page, so that a shelf that scrolls sideways does not cut it off; a face rises as a card
+    // with its name and dates at their own size beneath it.
+    let risen = null
+    const fall = () => {
+      if (!risen) return
+      const { card, from, home } = risen
+      risen = null
+      Object.assign(card.style, home)
+      card.classList.remove('up')
+      const gone = () => { card.remove(); from.style.visibility = '' }
+      if (calm.matches) gone(); else { card.addEventListener('transitionend', gone, { once: true }); setTimeout(gone, 600) }
+    }
+    const rise = (a) => {
+      const li = a.closest('li'), img = a.querySelector('img'), onLine = !!li.closest('.tl-wall'), face = !!li.closest('.tl-writers')
+      const r = img.getBoundingClientRect(), w = img.offsetWidth, h = img.offsetHeight, cx = r.left + r.width / 2, cy = r.top + r.height / 2
+      // how large, and where: the line's side of it, or the window
+      let least = 12, most = innerWidth - 12
+      if (onLine) {
+        const box = wall.getBoundingClientRect(), middle = box.left + box.width / 2, at = li.dataset.at ?? '', clear = (at.length <= 4 ? 20 : at.length <= 7 ? 30 : 38) + 4
+        ;[least, most] = li.dataset.side === 'l' ? [box.left + 16, middle - clear] : [middle + clear, box.right - 16]
+      }
+      const W = Math.round(Math.min(w * (onLine ? 2.3 : 1.9), most - least, onLine ? 330 : 300)), H = Math.round(W * h / w), more = face ? 64 : 0
+      const x = Math.max(least, Math.min(most - W, cx - W / 2))
+      const top = (bar.getBoundingClientRect().bottom > 0 ? bar.getBoundingClientRect().bottom : 0) + 10
+      const y = Math.max(top, Math.min(innerHeight - 10 - H - more, cy - H / 2))
+      const card = d.createElement('div'), copy = a.cloneNode(true)
+      card.className = `risen${face ? ' face' : ''}`
+      for (const k of li.classList) if (/^k\d+$/.test(k)) card.classList.add(k) // its colour, behind a cover still coming
+      copy.setAttribute('tabindex', '-1'); copy.setAttribute('aria-hidden', 'true')
+      card.append(copy)
+      if (face) { const dates = d.createElement('span'); dates.className = 'rd'; dates.textContent = (a.getAttribute('aria-label') ?? '').split(', ').slice(1).join(', '); copy.append(dates) }
+      const home = { left: `${r.left + scrollX + (r.width - w) / 2}px`, top: `${r.top + scrollY + (r.height - h) / 2}px`, width: `${w}px`, rotate: getComputedStyle(a).rotate === 'none' ? '0deg' : getComputedStyle(a).rotate }
+      Object.assign(card.style, home)
+      d.body.append(card)
+      const from = li.firstElementChild; from.style.visibility = 'hidden'
+      risen = { card, from, home }
+      card.getBoundingClientRect()
+      card.classList.add('up')
+      Object.assign(card.style, { left: `${x + scrollX}px`, top: `${y + scrollY}px`, width: `${W}px`, rotate: '0deg' })
+    }
+    lib.addEventListener('click', (e) => {
+      const a = e.target.closest('.covers li > a, .tl-wall.hung li > a')
+      if (!a || e.detail === 0) return
+      e.preventDefault(); fall(); rise(a)
+    })
+    d.addEventListener('click', (e) => { if (risen && !risen.card.contains(e.target) && !e.target.closest('.covers li > a, .tl-wall.hung li > a')) fall() })
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') fall() })
+    addEventListener('resize', fall)
+    // a page left with a cover risen is found again with it in its place
+    addEventListener('pagehide', () => { if (!risen) return; risen.card.remove(); risen.from.style.visibility = ''; risen = null })
+    for (const ol of lib.querySelectorAll('.covers')) ol.addEventListener('scroll', fall, { passive: true })
+    let scrolledFrom = 0
+    addEventListener('scroll', () => { if (!risen) { scrolledFrom = scrollY; return } if (Math.abs(scrollY - scrolledFrom) > innerHeight * 0.6) fall() }, { passive: true })
     // A to Z: by Book or by writer
     const ixSw = parts.index.querySelector('.ix-switch')
     ixSw.hidden = false
@@ -149,18 +207,6 @@
       hang()
     }
     sw.hidden = false
-    // a picture touched rises where it hangs, over the rest, and touched again opens its page; a touch on the bare wall
-    // puts it back (a mouse has it rise as it passes, and opens it at once)
-    let finger = false
-    wall.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' })
-    const fall = () => { for (const x of wall.querySelectorAll('li.up')) x.classList.remove('up') }
-    wall.addEventListener('click', (e) => {
-      const li = e.target.closest('li')
-      if (!li) { fall(); return }
-      if (!finger || li.classList.contains('up') || !wall.classList.contains('hung')) return
-      e.preventDefault(); fall(); li.classList.add('up')
-    })
-    addEventListener('keydown', (e) => { if (e.key === 'Escape') fall() })
     sw.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) showLine(b.dataset.line) })
     if (window.ResizeObserver) new ResizeObserver(() => { if (!parts.time.hidden) hang() }).observe(wall); else addEventListener('resize', () => { if (!parts.time.hidden) hang() })
     // the bar's height, for the places it leads to: each comes to rest just under it
