@@ -449,7 +449,8 @@ function shelfPage(notice = '') {
   // slides in the way it was turned, once its cover is ready, and the card grows or shrinks to it; a passage from the
   // die rises in place. None of it moves where the reader prefers no motion. The day's name and the controls stand
   // above the card, off it, and the first screen is set from its top, so a longer or shorter passage moves only the
-  // card's foot: never the controls under the reader's finger. The shelves begin below the first screen.
+  // card's foot: never the controls under the reader's finger. The shelves begin below the first screen, and a passage
+  // too long for what is left of it is set a little smaller (to seven tenths at least), so the page does not grow.
   const chevron = (d) => `<svg viewBox="0 0 10 16" aria-hidden="true"><path d="${d}"/></svg>`
   const today = `<section class="today-wrap" aria-labelledby="today-h">
 <div class="today-head"><h2 id="today-h" class="label" aria-live="polite">Today’s passage</h2><p class="days" hidden><button type="button" class="die" aria-label="A passage at random"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" rx="3.5"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="9" cy="9" r="1.3"/><circle cx="12.4" cy="12.4" r="1.3"/></svg></button><button type="button" data-step="-1" aria-label="An earlier day’s passage">${chevron('M7.5 1.5 1.5 8l6 6.5')}</button><button type="button" data-step="1" aria-label="A later day’s passage" aria-disabled="true">${chevron('M2.5 1.5 8.5 8l-6 6.5')}</button></p></div>
@@ -462,7 +463,10 @@ function iso(n){return new Date((Z+n)*864e5).toISOString().slice(0,10)}
 function name(n){var k=now-n;return k<1?'Today’s passage':k<2?'Yesterday’s passage':(['Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][k-2]||k)+' days ago'}
 function asked(){var m=/^#(\\d{4}-\\d\\d-\\d\\d)$/.exec(location.hash),n=m?Math.round(Date.parse(m[1])/864e5)-Z:NaN;return n>=0&&n<now?n:now}
 function fill(r){var d=document.createElement('div');d.className='today-day';d.innerHTML=w(B[r[0]],r)+'<style>.b-'+r[1]+'{display:none}</style>';return d}
-function mark(n,r,label){shown=n;chanced=!!label;s.className='today k'+r[0];head.textContent=label||name(n);back.setAttribute('aria-disabled',chanced||n<=lo);on.setAttribute('aria-disabled',!chanced&&n>=now)}
+function fit(){var q=day.querySelector('blockquote'),f=W.parentNode,c=getComputedStyle(f),room=parseFloat(c.minHeight);if(!q||!room)return;q.style.fontSize=''
+var lim=f.getBoundingClientRect().top+room-parseFloat(c.paddingBottom),px=parseFloat(getComputedStyle(q).fontSize),k=px,least=Math.max(16,px*0.7)
+while(s.getBoundingClientRect().bottom>lim+0.5&&k>least){k=Math.max(least,k*0.94);q.style.fontSize=k+'px'}}
+function mark(n,r,label){shown=n;chanced=!!label;s.className='today k'+r[0];head.textContent=label||name(n);back.setAttribute('aria-disabled',chanced||n<=lo);on.setAttribute('aria-disabled',!chanced&&n>=now);fit()}
 function put(n,r,label){if(going)going();var d=fill(r);day.replaceWith(d);day=d;mark(n,r,label)}
 function turnTo(n,r,dir,label){if(going)going();if(still.matches||!s.animate)return put(n,r,label)
 var d=fill(r),old=day,h0=s.getBoundingClientRect().height,x=dir*28,y=dir?0:12,live=[],over=false
@@ -482,6 +486,7 @@ function chance(){var c=((aim||0)%L+L)%L,m=Math.floor(Math.random()*(L-1)),my=++
 if(!still.matches&&die.animate)die.animate([{transform:'rotate(0)'},{transform:'rotate(1turn)'}],{duration:520,easing:E})
 row(m).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){if(my===turn)turnTo(m,r,0,'A passage at random')})}
 var r=T[now-F];if(r)put(now,r);show(asked());nav.hidden=false
+var wide=innerWidth;addEventListener('resize',function(){if(innerWidth!==wide){wide=innerWidth;fit()}});if(document.fonts)document.fonts.ready.then(fit)
 nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b===die)chance();else if(b)step(+b.getAttribute('data-step'))})
 W.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
 var x,y;s.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
@@ -509,7 +514,7 @@ addEventListener('popstate',back2);addEventListener('hashchange',back2)})()</scr
 <p>Each passage teaches a word worth knowing. Fine points show how words like <i>irony</i> and <i>sarcasm</i> differ.</p>
 </div>
 ${today}
-<a class="onward" href="#shelves">Find a Book<svg viewBox="0 0 16 10" aria-hidden="true"><path d="M1.5 1.75 8 8.25l6.5-6.5"/></svg></a>
+<a class="to-shelves" href="#shelves">Find a Book<svg viewBox="0 0 16 10" aria-hidden="true"><path d="M1.5 1.75 8 8.25l6.5-6.5"/></svg></a>
 </div>
 ${allPublished ? '' : `<p class="shelf-note">Open to read now: ${list(open)}. The other ${shelf.books.length - open.length} are on their way.</p>`}
 ${rows.map((r, i) => `<section class="mood"${i ? '' : ' id="shelves"'} aria-labelledby="m-${r.id}">
