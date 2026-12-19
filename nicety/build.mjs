@@ -447,14 +447,15 @@ function shelfPage(notice = '') {
   // Back returns through. Later than today there is nothing to see. The die puts a passage from any day of the
   // calendar in the card, its lines chosen to stand alone; the day it is on is fetched only then. A day turned to
   // slides in the way it was turned, once its cover is ready, and the card grows or shrinks to it; a passage from the
-  // die rises in place. None of it moves where the reader prefers no motion. The card stands alone in the first screen
-  // (the shelves begin below it), so a longer or shorter passage moves nothing else in view.
+  // die rises in place. None of it moves where the reader prefers no motion. The day's name and the controls stand
+  // above the card, off it, and the first screen is set from its top, so a longer or shorter passage moves only the
+  // card's foot: never the controls under the reader's finger. The shelves begin below the first screen.
   const chevron = (d) => `<svg viewBox="0 0 10 16" aria-hidden="true"><path d="${d}"/></svg>`
-  const today = `<section class="today k${first[0]}" aria-labelledby="today-h">
+  const today = `<section class="today-wrap" aria-labelledby="today-h">
 <div class="today-head"><h2 id="today-h" class="label" aria-live="polite">Today’s passage</h2><p class="days" hidden><button type="button" class="die" aria-label="A passage at random"><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="1.5" y="1.5" width="15" height="15" rx="3.5"/><circle cx="5.6" cy="5.6" r="1.3"/><circle cx="9" cy="9" r="1.3"/><circle cx="12.4" cy="12.4" r="1.3"/></svg></button><button type="button" data-step="-1" aria-label="An earlier day’s passage">${chevron('M7.5 1.5 1.5 8l6 6.5')}</button><button type="button" data-step="1" aria-label="A later day’s passage" aria-disabled="true">${chevron('M2.5 1.5 8.5 8l-6 6.5')}</button></p></div>
-<div class="today-day"><noscript>${TODAY(named[first[0]], first)}</noscript></div></section>
+<div class="today k${first[0]}"><div class="today-day"><noscript>${TODAY(named[first[0]], first)}</noscript></div></div></section>
 <script>(function(){var B=${json(named)},T=${json(held)},now=${DAY_NOW},lo=Math.max(0,now-7),L=${dayRows.length},F=${firstHeld},Z=${calendar.first},A=${DAYS_A_FILE},w=${TODAY.toString()},
-s=document.currentScript.previousElementSibling,head=s.querySelector('h2'),day=s.querySelector('.today-day'),nav=s.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,chanced=false,aim=null,aimC=false,turn=0,files={},going=null,
+W=document.currentScript.previousElementSibling,s=W.querySelector('.today'),head=W.querySelector('h2'),day=s.querySelector('.today-day'),nav=W.querySelector('.days'),die=nav.children[0],back=nav.children[1],on=nav.children[2],shown=null,chanced=false,aim=null,aimC=false,turn=0,files={},going=null,
 still=matchMedia('(prefers-reduced-motion: reduce)'),E='cubic-bezier(0.2, 0.8, 0.2, 1)'
 function row(n){var r=T[n-F];if(r)return Promise.resolve(r);var m=(n%L+L)%L,k=Math.floor(m/A);files[k]=files[k]||fetch('/nicety/today/'+k+'.json').then(function(a){if(!a.ok)throw a;return a.json()});return files[k].then(function(a){return a[m%A]})}
 function iso(n){return new Date((Z+n)*864e5).toISOString().slice(0,10)}
@@ -482,7 +483,7 @@ if(!still.matches&&die.animate)die.animate([{transform:'rotate(0)'},{transform:'
 row(m).catch(function(){return T[Math.floor(Math.random()*T.length)]}).then(function(r){if(my===turn)turnTo(m,r,0,'A passage at random')})}
 var r=T[now-F];if(r)put(now,r);show(asked());nav.hidden=false
 nav.addEventListener('click',function(e){var b=e.target.closest('button');if(b===die)chance();else if(b)step(+b.getAttribute('data-step'))})
-s.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
+W.addEventListener('keydown',function(e){if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}})
 var x,y;s.addEventListener('touchstart',function(e){x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true})
 s.addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))step(dx>0?-1:1)},{passive:true})
 function back2(){if(/^#[^0-9]/.test(location.hash))return;var n=asked();show(n,null,n<aim?-1:1)}
