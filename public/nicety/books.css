@@ -263,14 +263,14 @@ cite { font-style: italic; }
 .mood-go button:hover:not(:disabled) { background: var(--surface); }
 .mood-go button:disabled { opacity: 0; pointer-events: none; }
 @media (hover: hover) and (pointer: fine) { .mood-go:not([hidden]) { display: flex; } }
-.covers { --w: 6.5rem; --grow: 1.4; display: flex; align-items: flex-end; gap: 1.1rem; margin: 0 calc(-1 * var(--side)); padding: calc(var(--w) * 1.25 * (var(--grow) - 0.9) + 0.4rem) var(--side) 0.35rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--side); scrollbar-width: none; list-style: none;
+.covers { --w: 6.5rem; --grow: 1.2; display: flex; align-items: flex-end; gap: 1.1rem; margin: 0 calc(-1 * var(--side)); padding: calc(var(--w) * 1.25 * (var(--grow) - 0.97) + 0.3rem) var(--side) 0.35rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--side); scrollbar-width: none; list-style: none;
   background: radial-gradient(ellipse 45% 48% at 28% 52%, rgb(var(--glow) / 0.8), transparent), radial-gradient(ellipse 40% 45% at 82% 55%, rgb(var(--glow) / 0.55), transparent);
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 calc(var(--side) - 0.4rem), #000 calc(100% - 3rem), transparent); mask-image: linear-gradient(90deg, transparent, #000 calc(var(--side) - 0.4rem), #000 calc(100% - 3rem), transparent); }
 .covers::-webkit-scrollbar { display: none; }
 .covers li { flex: none; width: calc(var(--w) * var(--s, 1)); scroll-snap-align: start; }
 .covers li:last-child { margin-right: 2rem; }
 /* a cover drawn forward: larger, still on its ledge, its pages at its edge and a deeper shadow under it */
-/* the room above every row is the room a cover drawn forward takes: the shelf does not move */
+/* the room above every row is the room a cover drawn forward takes over the row's tallest (each row has one of 0.97 or more): the shelf does not move */
 .covers li.out { width: calc(var(--w) * var(--grow)); margin-top: calc(var(--w) * 1.25 * (var(--s, 1) - var(--grow))); }
 .covers li.out .mc img { box-shadow: 0 0 0 1.25px #F7EBD0, 2.5px 2px 0 var(--edge-a), 4.5px 3.5px 0 var(--edge-b), 0.4rem 0.2rem 1rem -0.2rem rgb(var(--shade) / 0.55), 0 0.15rem 0.3rem rgb(var(--shade) / 0.3); }
 .covers li.out a:hover .mc { transform: none; }
