@@ -28,120 +28,115 @@
     d.addEventListener('click', (e) => { if (!e.target.closest('.spines')) shut() })
     d.addEventListener('keydown', (e) => { if (e.key === 'Escape') shut() })
     addEventListener('pageshow', (e) => { if (e.persisted) shut() })
-    // A shelf too long for the screen. Its Books stand spine out, and the ones in front of the reader are turned to
-    // face them; going along the shelf (a swipe, a drag, the arrows at its ends, the Tab key, a touch on a spine)
-    // turns the next ones out and the last ones back. The row's sideways scroll says how far along the reader is,
-    // and this sets each Book's place and turn from it. Where less motion is asked for, and on a touch screen, the shelf is a
-    // plain row.
-    const calm = matchMedia('(prefers-reduced-motion: reduce)'), mouse = matchMedia('(hover: hover) and (pointer: fine)').matches
-    for (const m of d.querySelectorAll('.mood')) {
-      const row = m.querySelector('.row'), head = m.querySelector('.mood-head'), items = [...row.children], n = items.length
-      const bks = items.map((li) => li.querySelector('.bk'))
-      const sps = items.map((li) => { const sp = d.createElement('span'), st = d.createElement('span'); sp.className = 'sp'; sp.setAttribute('aria-hidden', 'true'); st.className = 'st'; st.textContent = li.dataset.spine; sp.append(st); li.prepend(sp); return sp })
-      const was = items.map(() => ({}))
-      let S = null, rest = 0, held = false, drag = null
-      const plain = () => {
-        S = null; row.classList.remove('turns')
-        for (const [i, li] of items.entries()) { li.style.transform = bks[i].style.transform = bks[i].style.filter = bks[i].style.opacity = ''; li.classList.remove('far'); was[i] = {} }
+  }
+  // The Library. What is typed in its bar, and the mood chosen there, leave lit on the shelf and the line the Books
+  // that answer both, with their writers, and narrow the index to them: each word typed must begin a word of a
+  // Book's title, its writer's name or one of its moods. Enter opens the one Book left, or goes to the index.
+  const lib = d.querySelector('.library')
+  if (lib) {
+    const bar = lib.querySelector('.lib-bar'), find = lib.querySelector('#find'), say = lib.querySelector('.lib-count'), moods = lib.querySelector('.lib-moods')
+    const entries = [...lib.querySelectorAll('.ix li[data-b]')], none = lib.querySelector('.ix-none')
+    const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').trim()
+    const marks = new Map() // a Book's number: everything on the page that stands for it
+    for (const el of lib.querySelectorAll('[data-b]')) { const k = el.dataset.b; marks.set(k, [...(marks.get(k) ?? []), el]) }
+    const people = [...lib.querySelectorAll('[data-w]')]
+    let mood = ''
+    // On a phone the index shows one letter at a time, chosen by the letters at its head, until the bar narrows it.
+    const small = matchMedia('(max-width: 39.99em)')
+    let letter = lib.querySelector('.az a')?.hash.slice(4)
+    lib.querySelector('.az').addEventListener('click', (e) => {
+      const a = e.target.closest('a'); if (!a || !small.matches || find.value.trim() || mood) return
+      e.preventDefault(); letter = a.hash.slice(4); narrow()
+    })
+    if (small.addEventListener) small.addEventListener('change', () => narrow())
+    const set = (el, on) => { el.classList.toggle('off', !on); if (el.closest('.ix')) el.hidden = !on; else el.inert = !on }
+    const narrow = () => {
+      const q = fold(find.value).split(' ').filter(Boolean), lit = new Set()
+      for (const li of entries) if ((!mood || li.dataset.tags.split(' ').includes(mood)) && q.every((w) => li.dataset.find.includes(' ' + w))) lit.add(li.dataset.b)
+      const all = !q.length && !mood
+      for (const [k, els] of marks) for (const el of els) set(el, all || lit.has(k))
+      for (const p of people) set(p, all || p.dataset.bs.split(' ').some((k) => lit.has(k)))
+      const one = all && small.matches ? letter : null // on a phone, the letter chosen
+      for (const g of lib.querySelectorAll('.ix-l')) g.hidden = !g.querySelector('li:not([hidden])') || (one && g.id !== `ix-${one}`)
+      for (const a of lib.querySelectorAll('.az a')) {
+        a.classList.toggle('off', !all && !d.getElementById(a.hash.slice(1)).querySelector('li:not([hidden])'))
+        if (one && a.hash === `#ix-${one}`) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current')
       }
-      const measure = () => {
-        m.style.removeProperty('--w'); row.style.removeProperty('--s'); row.classList.add('turns')
-        const pad = parseFloat(getComputedStyle(head).paddingLeft), port = row.clientWidth, use = port - 2 * pad
-        // widths as laid out, to the fraction of a pixel: six Books that fill a shelf exactly do fit it
-        const W = parseFloat(getComputedStyle(bks[0]).width), s = parseFloat(getComputedStyle(sps[0]).width), g = parseFloat(getComputedStyle(row).columnGap) || 0, sg = 2
-        const fits = Math.floor((use + g + 1) / (W + g))
-        if (calm.matches || !W || n <= fits) return plain()
-        // a Book or two too many: every cover stands out, a little smaller
-        const small = (use - (n - 1) * g) / n - 0.05
-        if (small >= 0.82 * W) { plain(); m.style.setProperty('--w', `${small}px`); return }
-        // under a finger the Books stay as they are and the row is simply drawn along: Books turning beneath a
-        // moving thumb were hard on the eye (the user, 15 Dec 2026: "makes dizzy")
-        if (!mouse) return plain()
-        // a shelf that can show all its Books at once: as many covers as it can, and spines of the width that
-        // fills it from end to end, so nothing on it shifts but the Books that turn
-        let k = 0, wide = 0
-        for (let c = fits; c >= Math.max(2, fits - 2) && !k; c--) {
-          const each = (use - c * W - (c - 1) * g - (g + sg) / 2 - (n - c - 1) * sg) / (n - c)
-          if (each >= 0.8 * s && each <= 1.8 * s) { k = c; wide = each }
-        }
-        // a longer one: as many covers as leave room for five spines, and the rest stand beyond its ends
-        if (!k) k = Math.max(Math.min(2, fits), Math.min(fits, Math.floor((use - 5 * (s + sg) + g) / (W + g))))
-        if (wide) row.style.setProperty('--s', `${wide}px`)
-        S = { W, g, s: wide || s, sg, pad, port, use, k, whole: wide > 0, last: n - k, step: W + g, room: use - (k * (W + g) - g) }
-        row.style.setProperty('--port', `${port}px`); row.style.setProperty('--track', `${port + S.last * S.step}px`)
-      }
-      const at = () => S ? Math.min(S.last, Math.max(0, row.scrollLeft / S.step)) : 0
-      const lay = () => {
-        if (!S) return
-        const { W, g, sg, pad, port, use, k, last, room, whole } = S
-        // a scroll comes to rest a fraction of a pixel off: that near a Book, the shelf is at it
-        const here = at(), p = Math.abs(here - Math.round(here)) < 0.02 ? Math.round(here) : here, L = pad + room * p / last
-        const turned = (i) => { const off = i < p ? p - i : i > p + k - 1 ? i - (p + k - 1) : 0; return off >= 1 ? 0 : 1 - off }
-        const half = (t) => (sg + (g - sg) * t) / 2
-        // on a shelf shown whole, the spines take up exactly what the covers leave, whichever Books are turning
-        let s = S.s, x
-        if (whole) {
-          let taken = 0, spines = 0
-          for (let i = 0; i < n; i++) { const t = turned(i); taken += W * t + 2 * half(t); spines += 1 - t }
-          s = (use - taken + half(turned(0)) + half(turned(n - 1))) / spines
-          x = pad - half(turned(0))
-        } else x = L - p * (s + sg) - g / 2 // the first cover's edge is the page's margin
-        for (let i = 0; i < n; i++) {
-          const off = i < p ? p - i : i > p + k - 1 ? i - (p + k - 1) : 0, t = turned(i)
-          const w = s + (W - s) * t, e = s + sg + (W + g - s - sg) * t, turn = Math.cos(t * Math.PI / 2), back = turn * s
-          const o = was[i], far = off > 4, li = `translate3d(${(x + (e - w) / 2).toFixed(1)}px,0,0)`
-          if (o.li !== li) items[i].style.transform = o.li = li
-          if (o.t !== t || o.s !== s) {
-            o.t = t; o.s = s
-            sps[i].style.transform = `scaleX(${(turn * s / S.s).toFixed(4)})`
-            bks[i].style.transform = `translate3d(${back.toFixed(1)}px,0,0) scaleX(${Math.max(0.0001, (w - back) / W).toFixed(4)})`
-            bks[i].style.filter = t > 0 && t < 1 ? `brightness(${(0.7 + 0.3 * t).toFixed(2)})` : ''
-            bks[i].style.opacity = t ? '' : 0 // a cover turned away casts nothing
-            sps[i].style.filter = t > 0 && t < 1 ? `brightness(${(0.72 + 0.28 * turn).toFixed(2)})` : ''
-          }
-          if (o.far !== far) items[i].classList.toggle('far', o.far = far)
-          x += e
-        }
-        // the ends are in shade where Books stand beyond them
-        const l = !whole && p * (s + sg) > L + 1 ? 1 : 0, r = !whole && (last - p) * (s + sg) > port - (L + k * (W + g) - g) + 1 ? 1 : 0
-        if (S.l !== l) row.style.setProperty('--more-l', S.l = l)
-        if (S.r !== r) row.style.setProperty('--more-r', S.r = r)
-      }
-      const go = (p) => row.scrollTo({ left: Math.min(S.last, Math.max(0, Math.round(p))) * S.step, behavior: calm.matches ? 'auto' : 'smooth' })
-      // let go between two Books, the shelf settles on the nearer
-      const settle = () => { clearTimeout(rest); rest = setTimeout(() => { if (!S || held) return; const to = Math.round(at()) * S.step; if (Math.abs(to - row.scrollLeft) > 1) row.scrollTo({ left: to, behavior: 'smooth' }) }, 140) }
-      let ends = () => {}
-      row.addEventListener('scroll', () => { lay(); settle(); ends() }, { passive: true })
-      row.addEventListener('touchstart', () => { held = true }, { passive: true })
-      for (const up of ['touchend', 'touchcancel']) row.addEventListener(up, () => { held = false; settle() }, { passive: true })
-      // a spine touched is turned out; a Book reached with the Tab key is turned out before it is opened
-      row.addEventListener('click', (e) => {
-        if (drag?.moved) { e.preventDefault(); drag = null; return }
-        const li = S && !e.target.closest('a') && e.target.closest('li'); if (li) go(items.indexOf(li) - Math.floor((S.k - 1) / 2))
-      })
-      row.addEventListener('focusin', (e) => { const i = S ? items.indexOf(e.target.closest('li')) : -1, p = at(); if (i >= 0 && (i < p - 0.01 || i > p + S.k - 0.99)) go(i < p ? i : i - S.k + 1) })
-      // with a mouse the shelf is drawn along by hand, or by a button at each end
-      if (mouse) {
-        row.addEventListener('dragstart', (e) => e.preventDefault())
-        row.addEventListener('pointerdown', (e) => { drag = S && e.pointerType === 'mouse' && e.button === 0 ? { x: e.clientX, left: row.scrollLeft, moved: false } : null })
-        row.addEventListener('pointermove', (e) => {
-          if (!drag || !(e.buttons & 1)) return
-          if (!drag.moved && Math.abs(e.clientX - drag.x) < 5) return
-          if (!drag.moved) { drag.moved = held = true; row.setPointerCapture(e.pointerId) }
-          row.scrollLeft = drag.left - (e.clientX - drag.x)
-        })
-        for (const up of ['pointerup', 'pointercancel']) row.addEventListener(up, () => { if (drag?.moved) { held = false; settle(); setTimeout(() => { drag = null }) } else drag = null })
-        const box = d.createElement('div'); box.className = 'along'; box.setAttribute('aria-hidden', 'true')
-        // one press brings on as many Books as the shelf shows whole
-        const turn = () => { const [a, b] = items, one = b.getBoundingClientRect().left - a.getBoundingClientRect().left, pad = parseFloat(getComputedStyle(row).paddingLeft); return one * Math.max(1, Math.floor((row.clientWidth - 2 * pad + one - a.offsetWidth + 1) / one)) }
-        const [back, on] = [['‹', -1], ['›', 1]].map(([t, way]) => { const b = d.createElement('button'); b.type = 'button'; b.tabIndex = -1; b.textContent = t; b.addEventListener('click', () => S ? go(at() + way * S.k) : row.scrollBy({ left: way * turn(), behavior: calm.matches ? 'auto' : 'smooth' })); return b })
-        ends = () => { box.hidden = row.scrollWidth <= row.clientWidth + 4; back.disabled = row.scrollLeft < 4; on.disabled = row.scrollLeft > row.scrollWidth - row.clientWidth - 4 }
-        box.append(back, on); m.append(box)
-      }
-      const set = () => { const p = at(); measure(); if (S) row.scrollLeft = Math.round(p) * S.step; lay(); ends() }
-      if (window.ResizeObserver) new ResizeObserver(set).observe(m); else addEventListener('resize', set)
-      if (calm.addEventListener) calm.addEventListener('change', set); else calm.addListener?.(set)
+      say.textContent = all ? '' : lit.size ? `${lit.size} ${lit.size === 1 ? 'Book' : 'Books'}` : ''
+      none.hidden = all || lit.size > 0
+      lib.classList.toggle('narrowed', !all)
+      rove.reset()
+      return lit
     }
+    // the line of years: the Books, or the writers, a switch between them; one stop for the Tab key, the arrow keys
+    // along it, and a line under it naming what is pointed at (under a finger, the first touch names it and the
+    // second opens it)
+    const tl = lib.querySelector('.tl'), cap = tl.querySelector('.tl-cap'), scroll = tl.querySelector('.tl-scroll'), sw = tl.querySelector('.tl-switch')
+    const lists = { books: tl.querySelector('.tl-books'), writers: tl.querySelector('.tl-writers') }
+    let view = lib.dataset.view || 'books', picked = null, finger = false
+    const items = () => [...lists[view].querySelectorAll('li:not(.off) > :is(a, span)')]
+    const plainCap = () => { cap.innerHTML = cap.dataset[view]; cap.classList.remove('named') }
+    const name = (a) => {
+      cap.textContent = ''
+      const t = d.createElement(a.href ? 'a' : 'span'); if (a.href) { t.href = a.href; t.tabIndex = -1 }
+      t.textContent = a.dataset.t; if (view === 'books') { const c = d.createElement('cite'); c.append(t); cap.append(c) } else cap.append(t)
+      cap.append(` · ${a.dataset.s}`); cap.classList.add('named')
+    }
+    const point = (a) => { if (picked) picked.parentElement.classList.remove('at'); picked = a; if (a) { a.parentElement.classList.add('at'); name(a) } else plainCap() }
+    const rove = {
+      reset() { const all = items(); for (const a of lists[view].querySelectorAll('a, span')) a.tabIndex = -1; if (all[0]) all[0].tabIndex = 0; if (picked && picked.parentElement.classList.contains('off')) point(null) },
+      to(a) { for (const x of lists[view].querySelectorAll('[tabindex="0"]')) x.tabIndex = -1; a.tabIndex = 0; a.focus({ preventScroll: true }); a.scrollIntoView({ block: 'nearest', inline: 'nearest' }) },
+    }
+    const show = (v) => {
+      view = v; point(null)
+      for (const [k, ol] of Object.entries(lists)) ol.hidden = k !== v
+      for (const b of sw.children) b.setAttribute('aria-pressed', String(b.dataset.view === v))
+      rove.reset(); latest()
+    }
+    // on a narrow screen the line opens at its latest years, where most of the Books are, its last one at the edge
+    function latest() {
+      const last = lists[view].lastElementChild; if (!last || scroll.scrollWidth <= scroll.clientWidth) return
+      scroll.scrollLeft += last.getBoundingClientRect().right - scroll.getBoundingClientRect().right + parseFloat(getComputedStyle(scroll).paddingRight)
+    }
+    sw.hidden = false
+    sw.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) show(b.dataset.view) })
+    for (const ol of Object.values(lists)) {
+      ol.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' }, true)
+      ol.addEventListener('pointerover', (e) => { const a = e.pointerType === 'mouse' && e.target.closest('li')?.firstElementChild; if (a) point(a) })
+      ol.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && d.activeElement?.parentElement?.parentElement !== ol) point(null) })
+      ol.addEventListener('click', (e) => { const a = e.target.closest('li')?.firstElementChild; if (a && finger && e.detail && a !== picked) { e.preventDefault(); point(a) } })
+      ol.addEventListener('focusin', (e) => { if (e.target.parentElement?.parentElement === ol) point(e.target) })
+      ol.addEventListener('keydown', (e) => {
+        const all = items(), i = all.indexOf(e.target); if (i < 0) return
+        const to = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: all.length - 1 }[e.key]
+        if (to === undefined) return
+        e.preventDefault(); if (all[Math.max(0, Math.min(all.length - 1, to))]) rove.to(all[Math.max(0, Math.min(all.length - 1, to))])
+      })
+    }
+    d.addEventListener('click', (e) => { if (picked && !e.target.closest('.tl')) point(null) })
+    find.parentElement.hidden = moods.hidden = false
+    bar.classList.add('live')
+    find.addEventListener('input', narrow)
+    find.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return
+      e.preventDefault()
+      const lit = narrow(), one = lit.size === 1 && entries.find((li) => lit.has(li.dataset.b))?.querySelector('a')
+      if (one) one.click(); else if (find.value.trim() || mood) lib.querySelector('#lib-index').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    })
+    moods.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return
+      mood = b.dataset.mood === mood ? '' : b.dataset.mood
+      for (const x of moods.children) x.setAttribute('aria-pressed', String(x.dataset.mood === mood))
+      narrow()
+    })
+    // the bar's height, for the places it leads to: each comes to rest just under it
+    const tall = () => lib.style.setProperty('--bar', `${bar.offsetHeight}px`)
+    tall(); if (window.ResizeObserver) new ResizeObserver(tall).observe(bar); else addEventListener('resize', tall)
+    show(view)
+    narrow() // a box the browser filled again on the way back
+    addEventListener('pageshow', (e) => { if (e.persisted) narrow() })
+    // /writers/ opens at the writers' line
+    if (lib.dataset.view && !location.hash) tl.scrollIntoView({ block: 'start' })
   }
   // A question from a quiz, answered as the app answers it: the choices shuffled, the word that fits set in the
   // blank, the reason given whichever was chosen. Nothing is kept.
@@ -322,16 +317,6 @@
       at += +b.dataset.size; root.style.setProperty('--z', steps[at]); set()
       try { at === 1 ? localStorage.removeItem('nicety-text') : localStorage.setItem('nicety-text', steps[at]) } catch { /* the size holds for this page */ }
     })
-  }
-  // Find a Book: the list narrows to the titles and writers that hold what is typed.
-  const find = d.getElementById('find')
-  if (find) {
-    const rows = [...d.querySelectorAll('.titles li')], none = d.querySelector('.find-none')
-    const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().trim()
-    const narrow = () => { const q = fold(find.value).split(/\s+/).filter(Boolean); let n = 0; for (const li of rows) { const on = q.every((w) => li.dataset.find.includes(w)); li.hidden = !on; n += on }; none.hidden = n > 0 }
-    find.parentElement.hidden = false
-    find.addEventListener('input', narrow)
-    narrow() // a box the browser filled again on the way back
   }
   const next = d.querySelector('a[rel=next]'), prev = d.querySelector('a[rel=prev]')
   // The taught word's sheet: closed by its own link to the note; where a browser has no such sheets, the word goes

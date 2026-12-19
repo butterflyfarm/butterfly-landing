@@ -239,7 +239,7 @@ const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
  *  the browser skips (the page is hidden, or drawn already) is let go quietly. */
 const REVEAL = `<script>addEventListener('pagereveal',function(e){var v=e.viewTransition,q=function(){};if(v){v.ready.catch(q);v.finished.catch(q);v.updateCallbackDone.catch(q)}var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back');else{var a=[].find.call(document.querySelectorAll('a.bk[href="'+new URL(f.url).pathname+'"] img'),function(i){var r=i.getBoundingClientRect();return i.offsetParent&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth});if(a){var c=function(){a.style.viewTransitionName=''};a.style.viewTransitionName='cover';e.viewTransition.finished.then(c,c)}}})</script>`
 /** The cuts of the typefaces a page shows first, fetched at once so its words are set in them from the start. */
-const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
+const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], library: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
 
 const LIVE = Boolean(STORE.url || STORE.play)
 const appleHref = (ct) => `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8`
@@ -333,15 +333,6 @@ const crumbs = (...items) => ld({
 
 // ---------------------------------------------------------------- the shelf
 
-/** A Book standing on the shelf: its cover, and its name under the ledge (`bare`: the cover alone, its name for
- *  screen readers, where the cover's own lettering is large enough to read). */
-function standing(b, { sizes = '(min-width: 75em) 12em, (min-width: 56em) 18vw, (min-width: 37em) 22vw, (min-width: 30em) 30vw, 45vw', eager = false, bare = false } = {}) {
-  const cover = `<span class="stand">${picture('covers', b.id, { sizes, eager })}</span>`
-  const cap = bare ? `<span class="sr">${esc(b.title)}, by ${esc(b.writer)}${b.published ? '' : ' (not yet here)'}</span>`
-    : `<span class="cap"><span class="t">${esc(b.title)}</span> <span class="w">${esc(b.writer)}</span>${b.published ? '' : ' <span class="sr">(not yet here)</span>'}</span>`
-  return b.published ? `<a class="bk" href="/nicety/books/${b.id}/">${cover}${cap}</a>` : `<div class="bk soon">${cover}${cap}</div>`
-}
-
 /** The line a Book is shown by on the shelf: Nicety's choice (`line` in shelf.json), quoted from one passage, with
  *  the word that passage teaches marked in it. The lines are there for their words, and Nicety chooses them so;
  *  a Book whose line holds no taught word is one Nicety has let stand (the build names it), and it is kept out of
@@ -400,32 +391,113 @@ function spine(b) {
   const tall = 86 + hash % 15
   const inner = `<span class="st${short.length > 24 ? ' long' : ''}" aria-hidden="true">${esc(short)}</span><span class="sr">${esc(b.title)}, by ${esc(b.writer)}${b.published ? '' : ' (not yet here)'}</span>`
     + (b.published ? `<span class="face" hidden><img src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></span>` : '')
-  return `<li class="${kOf(b.id)}" style="--t:${tall}%">${b.published ? `<a class="spine bk" href="/nicety/books/${b.id}/">${inner}</a>` : `<span class="spine soon">${inner}</span>`}</li>`
+  return `<li class="${kOf(b.id)}" data-b="${bookAt.get(b.id)}" style="--t:${tall}%">${b.published ? `<a class="spine bk" href="/nicety/books/${b.id}/">${inner}</a>` : `<span class="spine soon">${inner}</span>`}</li>`
 }
 
-/** What the shelf's page shows: each subject's Books (those that have not yet led a shelf first, so every shelf
- *  opens on other covers), the Books whose lines stand between the shelves, and the Books of the day. */
-const shelves = (() => {
-  const led = new Set(), order = new Map(shelf.books.map((b, i) => [b.id, i]))
-  const rows = shelf.tags.map((t) => {
-    const all = shelf.books.filter((b) => b.tags.includes(t.id)).sort((a, b) => led.has(a.id) - led.has(b.id) || order.get(a.id) - order.get(b.id))
-    all.slice(0, 4).forEach((b) => led.add(b.id))
-    return { ...t, books: all }
-  })
-  const lines = new Map(shelf.books.map((b) => [b.id, lineOf(b)]).filter(([, l]) => l))
-  // a band after every second shelf: the strongest line not yet used from a Book on one of the two shelves above
-  // it, else the strongest left
-  const bands = new Map(), taken = new Set()
-  // the strongest first, as Nicety ranks them; then the rest, the shortest first
-  const strong = shelf.books.filter((b) => lines.get(b.id)?.worded).sort((a, b) => (lines.get(a.id).band ?? 99) - (lines.get(b.id).band ?? 99) || lines.get(a.id).length - lines.get(b.id).length)
-  rows.forEach((r, i) => {
-    if (i % 2 === 0) return
-    const near = new Set([...rows[i - 1].books, ...r.books].map((b) => b.id))
-    const b = strong.find((x) => !taken.has(x.id) && near.has(x.id)) ?? strong.find((x) => !taken.has(x.id))
-    if (b) { bands.set(r.id, b); taken.add(b.id) }
-  })
-  return { rows, lines, bands }
+/** The line each Book is known by, where it has one: a writer's page sets one large. */
+const shelves = { lines: new Map(shelf.books.map((b) => [b.id, lineOf(b)]).filter(([, l]) => l)) }
+
+// ---------------------------------------------------------------- the Library
+// Every Book three ways, under one bar: the shelf, by color; a line of years, with the Books where they were written
+// or their writers where they were born; and an index, the titles and the writers in one alphabet, as at the back of a
+// book. What is typed in the bar, or a mood chosen there, leaves lit on the shelf and the line only the Books that
+// answer it (and their writers), and narrows the index to them; nothing moves. The bar stays at the head of the
+// screen while the Library is on it. The home page carries it below today's passage, and /books/ and /writers/ carry
+// it alone, /writers/ with its writers on the line.
+const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase()
+const findable = (s) => ` ${fold(s).replace(/[^\p{L}\p{N}']+/gu, ' ').trim()}`
+const sortOf = (w) => shelf.books.find((b) => w.books.includes(b.id))?.writer_sort ?? w.name
+/** Where a year stands on the line, as a share of its length: the centuries before 450 drawn close, a break where
+ *  the shelf has nothing for a thousand years, and the room given to the years that hold the most Books. */
+const YEARS = [[-800, 450, 0, 11], [1450, 1700, 13.5, 30], [1700, 1790, 30, 38], [1790, 1935, 38, 100]]
+const along = (y) => { const [a, b, p, q] = YEARS.find(([, to]) => y <= to) ?? YEARS.at(-1); return p + (Math.min(Math.max(y, a), b) - a) / (b - a) * (q - p) }
+/** Things that would stand on top of one another on the line are stacked: each on the lowest tier with room for it,
+ *  measured at the line’s narrowest (66rem, less its ends). The writers’ faces stack closer than the Books, a little
+ *  over one another, so that the two take the same height. */
+function tiers(items, width, gap) {
+  const ends = []
+  return items.map((it) => { const from = it.x / 100 * 1024 - width / 2; let t = ends.findIndex((e) => e + gap <= from); if (t < 0) t = ends.length; ends[t] = from + width; return t })
+}
+const LIB = (() => {
+  const named = [...writers.values()].map((w) => ({ w, born: bornOf(w), books: w.books.filter((id) => bookAt.has(id)) })).filter((x) => x.books.length)
+  // the Books by when they were written
+  const byYear = [...shelf.books].sort((a, b) => a.year - b.year || fold(a.title).localeCompare(fold(b.title))).map((b) => ({ b, x: along(b.year) }))
+  const SPINE = 10, STEP_B = 37
+  tiers(byYear, SPINE, 2).forEach((t, i) => { byYear[i].t = t })
+  // the writers by when they were born
+  const byBirth = named.sort((a, b) => a.born.year - b.born.year || fold(sortOf(a.w)).localeCompare(fold(sortOf(b.w)))).map((x) => ({ ...x, x: along(x.born.year) }))
+  const FACE = 28, STEP_W = 23
+  tiers(byBirth, FACE, 2).forEach((t, i) => { byBirth[i].t = t })
+  const tall = Math.max((Math.max(...byYear.map((x) => x.t)) * STEP_B + 34), Math.max(...byBirth.map((x) => x.t)) * STEP_W + FACE) + 6
+  return { byYear, byBirth, tall: tall / 16, named, steps: [STEP_B, STEP_W] }
 })()
+function library({ view = 'books', top = 'h2' } = {}) {
+  const { byYear, byBirth, tall, named, steps: [stepB, stepW] } = LIB
+  const W = view === 'writers'
+  const rem = (px) => `${+(px / 16).toFixed(4)}rem`
+  const dateOf = (b) => titleDate(b) || ''
+  const books = byYear.map(({ b, x, t }) => {
+    const label = `${b.title}, ${b.writer}, ${dateOf(b)}`
+    const inner = `data-t="${esc(b.title)}" data-s="${esc(`${b.writer} · ${dateOf(b)}`)}" aria-label="${esc(label)}" tabindex="-1"`
+    return `<li class="${kOf(b.id)}" data-b="${bookAt.get(b.id)}" style="--x:${x.toFixed(3)}%;--y:${rem(t * stepB)}">${b.published ? `<a href="/nicety/books/${b.id}/" ${inner}></a>` : `<span ${inner}></span>`}</li>`
+  }).join('\n')
+  const faces = byBirth.map(({ w, x, t, books: ids }) => {
+    const titles = ids.map((id) => shelf.books[bookAt.get(id)].title)
+    const face = existsSync(join(OUT, 'img/writers', `${w.id}.jpg`)) ? picture('writers', w.id, { sizes: '2rem' }) : `<span class="plate-initial">${esc(w.name[0])}</span>`
+    return `<li data-w="${w.id}" data-bs="${ids.map((id) => bookAt.get(id)).join(' ')}" style="--x:${x.toFixed(3)}%;--y:${rem(t * stepW)}"><a href="/nicety/writers/${w.id}/" data-t="${esc(w.name)}" data-s="${esc([w.dates, titles.join(', ')].filter(Boolean).join(' · '))}" aria-label="${esc(`${w.name}${w.dates ? `, ${w.dates}` : ''}`)}" tabindex="-1">${face}</a></li>`
+  }).join('\n')
+  const ticks = [[-800, '800 BC'], [0, 'AD 1'], [400, '400'], [1500, '1500'], [1600, '1600'], [1700, '1700'], [1750, '1750'], [1800, '1800'], [1850, '1850'], [1900, '1900']]
+  const axis = `<div class="tl-axis" aria-hidden="true">${ticks.map(([y, t]) => `<span style="--x:${along(y).toFixed(3)}%">${t}</span>`).join('')}<i class="tl-leap" style="--a:${YEARS[0][3]}%;--b:${YEARS[1][2]}%"></i></div>`
+  const first = (list, f) => [f(list[0]), f(list.at(-1))]
+  const [b0, b1] = first(byYear, (x) => `<cite>${esc(x.b.title)}</cite>`), [w0, w1] = first(byBirth, (x) => esc(x.w.name))
+  const moodName = new Map(shelf.tags.map((t) => [t.id, t.title]))
+  // the index: titles (their articles set aside) and writers (by surname) in one alphabet
+  const key = (s) => fold(s).replace(/^(the|an|a) /, '').replace(/^[^\p{L}\p{N}]+/u, '')
+  const entries = [
+    ...shelf.books.map((b) => ({ k: key(b.title), html: `<li data-b="${bookAt.get(b.id)}" data-find="${esc(findable(`${b.title} ${b.writer} ${b.tags.map((t) => moodName.get(t)).join(' ')}`))}" data-tags="${b.tags.join(' ')}">${b.published ? `<a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="ix-d">${esc(b.writer)}, ${esc(dateOf(b))}</span></li>` })),
+    ...named.map(({ w, books: ids }) => ({ k: key(sortOf(w)), html: `<li class="ix-w" data-w="${w.id}" data-bs="${ids.map((id) => bookAt.get(id)).join(' ')}"><a href="/nicety/writers/${w.id}/">${esc(sortOf(w))}</a>${w.dates ? ` <span class="ix-d">${esc(w.dates)}</span>` : ''}</li>` })),
+  ].sort((a, b) => a.k.localeCompare(b.k))
+  const groups = new Map()
+  for (const e of entries) { const l = e.k[0].toUpperCase(); groups.set(l, [...(groups.get(l) ?? []), e]) }
+  const letters = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l) => groups.has(l) ? `<a href="#ix-${l}">${l}</a>` : `<span>${l}</span>`).join('')
+  const press = (on) => `aria-pressed="${on}"`
+  return `<section class="library" id="shelves" aria-labelledby="lib-h"${W ? ' data-view="writers"' : ''}>
+<div class="lib-head"><${top} id="lib-h">The Library</${top}><p>${count(shelf.books.length, 'Book')} · ${named.length} writers</p></div>
+<div class="lib-bar">
+<div class="lib-row">
+<p class="lib-find" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span class="lib-count" role="status"></span></p>
+<nav class="lib-parts" aria-label="The Library"><a href="#lib-shelf">Shelf</a><a href="#lib-time">Timeline</a><a href="#lib-index">Index</a></nav>
+</div>
+<p class="lib-moods" role="group" aria-label="Moods" hidden><button type="button" data-mood="" ${press(true)}>All</button>${shelf.tags.map((t) => `<button type="button" data-mood="${t.id}" ${press(false)}>${esc(t.title)}</button>`).join('')}</p>
+</div>
+<div class="lib-part" id="lib-shelf">
+<h3 class="label sr">Shelf</h3>
+<ul class="spines">
+${hueOrder(shelf.books).map((b) => spine(b)).join('\n')}
+</ul>
+</div>
+<div class="lib-part tl" id="lib-time">
+<div class="part-head"><h3 class="label">Timeline</h3><p class="tl-switch" role="group" aria-label="The timeline" hidden><button type="button" data-view="books" ${press(!W)}>By Book</button><button type="button" data-view="writers" ${press(W)}>By writer</button></p></div>
+<div class="tl-scroll"><div class="tl-in" style="--tall:${tall.toFixed(3)}rem">
+<ol class="tl-books" aria-label="The Books, by when they were written"${W ? ' hidden' : ''}>
+${books}
+</ol>
+<ol class="tl-writers" aria-label="The writers, by when they were born"${W ? '' : ' hidden'}>
+${faces}
+</ol>
+${axis}
+</div></div>
+<p class="tl-cap" aria-hidden="true" data-books="${esc(`${shelf.books.length} Books, from ${b0} to ${b1}`)}" data-writers="${esc(`${named.length} writers, from ${w0} to ${w1}`)}">${W ? `${named.length} writers, from ${w0} to ${w1}` : `${shelf.books.length} Books, from ${b0} to ${b1}`}</p>
+</div>
+<div class="lib-part ix" id="lib-index">
+<div class="part-head"><h3 class="label">Index</h3><nav class="az" aria-label="The index by letter">${letters}</nav></div>
+<p class="ix-none" hidden>No Book or writer by that name.</p>
+<div class="ix-cols">
+${[...groups].map(([l, es]) => `<div class="ix-l" id="ix-${l}"><h4 aria-hidden="true">${l}</h4><ul>${es.map((e) => e.html).join('')}</ul></div>`).join('\n')}
+</div>
+</div>
+</section>`
+}
 
 /** Today's cover is asked for before the stylesheet: the page learns which it is only from the day, and a script
  *  further down would wait for the stylesheet before asking. */
@@ -436,8 +508,7 @@ function todayFirst() {
 function shelfPage(notice = '') {
   const open = shelf.books.filter((b) => b.published)
   const list = (ids) => { const t = ids.map((b) => `<a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a>`); return t.length > 1 ? `${t.slice(0, -1).join(', ')} and ${t.at(-1)}` : t[0] }
-  const { rows, lines, bands } = shelves
-  const named = shelf.books.map((b) => [b.id, esc(b.title), esc(b.writer)]), json = (x) => JSON.stringify(x).replace(/</g, '\\u003c')
+    const named = shelf.books.map((b) => [b.id, esc(b.title), esc(b.writer)]), json = (x) => JSON.stringify(x).replace(/</g, '\\u003c')
   const first = held[1]
   // a line that also stands on a band further down gives the band's place up for the day
   // The card names a day by how far back it is (Yesterday’s passage, Two days ago), never by its date: the day turns at
@@ -502,18 +573,6 @@ function back2(){if(/^#[^0-9]/.test(location.hash))return;var n=asked();show(n,n
 addEventListener('popstate',back2);addEventListener('hashchange',back2)
 function fresh(){var t=${DAY_NOW},was=now;if(t===now)return;now=t;lo=Math.max(0,now-7);if(shown===was&&!chanced&&!location.hash)show(now,null,1);else if(shown!=null&&!chanced){head.textContent=name(shown);back.setAttribute('aria-disabled',shown<=lo);on.setAttribute('aria-disabled',shown>=now)}}
 document.addEventListener('visibilitychange',function(){if(!document.hidden)fresh()});addEventListener('pageshow',function(e){if(e.persisted)fresh()})})()</script>`
-  // a way to the writers' timeline: five faces on a short brass line, oldest first, each with the year they were born,
-  // the line dotted where the centuries leap
-  const DOOR = ['homer', 'plato', 'william-shakespeare', 'jane-austen', 'virginia-woolf']
-  for (const id of DOOR) if (!writers.has(id)) throw new Error(`The home page's line of writers names one not on the shelf: ${id}`)
-  const door = `<aside class="door"><a href="/nicety/writers/"><ol class="door-line" aria-hidden="true">${DOOR.map((id, i) => {
-    const w = writers.get(id), at = bornOf(w).year, next = DOOR[i + 1] && bornOf(writers.get(DOOR[i + 1])).year, last = i && bornOf(writers.get(DOOR[i - 1])).year
-    const leap = [next !== undefined && next - at >= 300 ? 'leap-on' : '', i && at - last >= 300 ? 'leap-in' : ''].filter(Boolean).join(' ')
-    return `<li${leap ? ` class="${leap}"` : ''}>${portrait(id, w.name, { sizes: '5.5rem' })}<span class="dot"></span><span class="yr">${esc(bornOf(w).text)}</span></li>`
-  }).join('')}</ol><span class="t">The writers, from Homer to Fitzgerald</span></a></aside>`
-  const band = (b) => { const l = lines.get(b.id); return `<figure class="band b-${l.code} ${kOf(b.id)}"><blockquote><a href="/nicety/books/${b.id}/${l.code}/">${l.html}</a></blockquote><figcaption><cite>${esc(b.title)}</cite> · ${esc(b.writer)}</figcaption><img class="band-cover" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"></figure>` }
-  const byColor = hueOrder(shelf.books)
-  let eager = 0 // the shelves stand below the first screen: none of their covers is wanted early
   return `${notice ? `<p class="notice" role="status">${print('gone', ' small', '6em')}<span>${notice}</span></p>` : ''}
 <div class="front">
 <div class="hero">
@@ -524,23 +583,10 @@ ${today}
 <a class="to-shelves" href="#shelves">Find a Book<svg viewBox="0 0 16 10" aria-hidden="true"><path d="M1.5 1.75 8 8.25l6.5-6.5"/></svg></a>
 </div>
 ${allPublished ? '' : `<p class="shelf-note">Open to read now: ${list(open)}. The other ${shelf.books.length - open.length} are on their way.</p>`}
-<section class="wall" id="shelves" aria-labelledby="wall-h">
-<div class="wall-head">
-<h2 id="wall-h">${shelf.books.length === 100 ? 'All hundred' : `All ${shelf.books.length}`}</h2>
-</div>
-<ul class="spines">
-${byColor.map((b) => spine(b)).join('\n')}
-</ul>
-</section>
-${rows.map((r) => `<section class="mood" aria-labelledby="m-${r.id}">
-<div class="mood-head"><h2 id="m-${r.id}">${esc(r.title)}</h2><p>${r.books.length} ${r.books.length === 1 ? 'Book' : 'Books'}</p></div>
-<ul class="row">
-${r.books.map((b) => `<li class="${kOf(b.id)}" data-spine="${esc(spineTitle(b))}">${standing(b, { sizes: '(min-width: 40em) 11em, 38vw', eager: eager-- > 0, bare: true })}</li>`).join('\n')}
-</ul>
-</section>${bands.has(r.id) ? `\n${band(bands.get(r.id))}` : ''}`).join('\n')}
-<p class="find-one">Looking for a particular Book? <a href="/nicety/books/">Find it by title or writer.</a></p>
-${door}
-<aside class="app-band" aria-labelledby="app-h">
+${library()}
+${appBand}`
+}
+const appBand = `<aside class="app-band" aria-labelledby="app-h">
 <img src="/nicety/img/icon-book.png" width="120" height="120" alt="" loading="lazy" decoding="async">
 <div>
 <h2 id="app-h" class="label">The Nicety app</h2>
@@ -548,12 +594,11 @@ ${door}
 <p class="app-ways"><a class="pill" href="/nicety/app/">Try a lesson</a> ${stores('shelf') ?? `<span>${SOON}</span>`}</p>
 </div>
 </aside>`
-}
-/** Each Book's cloth, by its place in the shelf's list: for today's passage, the bands and the spines. At night the
- *  cloths laid out large (today's passage, the bands) are deepened, as a Book's own page is; a spine, like a cover,
+/** Each Book's cloth, by its place in the shelf's list: for today's passage and the spines. At night the
+ *  cloths laid out large (today's passage) are deepened, as a Book's own page is; a spine, like a cover,
  *  keeps its color. */
 const shelfCss = () => {
-  const large = new Set([...dayRows.map((r) => shelf.books[r[0]].id), ...[...shelves.bands.values()].map((b) => b.id)])
+  const large = new Set(dayRows.map((r) => shelf.books[r[0]].id))
   const of = (dark) => shelf.books.map((b, i) => { const l = hallLook(dark, b.color); return !dark || large.has(b.id) ? `${dark ? ':not(li)' : ''}.k${i}{--hall:${l.hall};--on:${l.on};--onsoft:${l.onsoft}}` : '' }).join('')
   return `<style>${of(false)}@media (prefers-color-scheme:dark){${of(true)}}</style>`
 }
@@ -995,7 +1040,7 @@ add('/nicety/', page({
 }))
 add('/nicety/gone/', page({
   path: '/nicety/gone/', canonical: '/nicety/', noindex: true, kind: 'shelf', title: 'Page not found | Nicety', description: describe,
-  main: shelfPage('We couldn’t find that page. <a href="/nicety/books/">Find a Book</a> by title or writer, or browse the shelves below.'), head: shelfCss(), early: todayFirst(),
+  main: shelfPage('We couldn’t find that page. Every Book is in <a href="#shelves">the Library</a> below.'), head: shelfCss(), early: todayFirst(),
 }), false)
 add('/nicety/app/', page({
   path: '/nicety/app/', kind: 'app', title: 'Nicety: Words & Nuance, for iPhone and Android',
@@ -1112,54 +1157,12 @@ for (const w of writers.values()) {
     ...(w.portrait ? { image: `/nicety/img/writers/${w.id}.jpg` } : {}), main: writerPage(w), head: crumbs(['Nicety', '/nicety/'], [w.name, path]),
   }))
 }
-// Every writer down the centuries: a line carrying the years they were born, newest at the head, with each writer's face,
-// dates and Books hung from it, turn about to left and right on a computer and all to its right on a phone; a break in
-// the line where the centuries leap. A row of letters at the head finds a writer by surname.
-{
-  const sortOf = (w) => shelf.books.find((b) => w.books.includes(b.id))?.writer_sort ?? w.name
-  const all = [...writers.values()].map((w) => ({ w, born: bornOf(w), books: publishedBy(w) })).filter((x) => x.books.length)
-    .sort((a, b) => b.born.year - a.born.year || sortOf(a.w).localeCompare(sortOf(b.w)))
-  const CENTURIES = ['', 'a century', 'two centuries', 'three centuries', 'four centuries', 'five centuries', 'six centuries', 'seven centuries', 'eight centuries', 'nine centuries', 'ten centuries', 'eleven centuries', 'twelve centuries']
-  // each writer takes two rows of the grid, the next starting one row down on the other side, so the two sides interleave
-  let row = 1, side = 0, lastYear = null
-  const items = []
-  for (const [i, x] of all.entries()) {
-    const gap = i ? all[i - 1].born.year - x.born.year : 0
-    if (gap >= 300) {
-      row++
-      items.push(`<li class="leap" aria-hidden="true" style="grid-row:${row}"><span>${CENTURIES[Math.floor(gap / 100)] ?? 'centuries'}</span></li>`)
-      row++; side = 0
-    }
-    const year = x.born.text === lastYear ? '' : `<span class="yr">${esc(x.born.text)}</span>`
-    lastYear = x.born.text
-    const books = x.books.map((b) => `<li><a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a> <span class="by">${esc(b.date ?? String(b.year))}</span></li>`).join('')
-    items.push(`<li id="${x.w.id}" class="${side ? 'r' : 'l'}" style="grid-row:${row} / span 2">${year}<a class="who" href="/nicety/writers/${x.w.id}/">${portrait(x.w.id, x.w.name, { sizes: '6rem' })}<span class="nm">${esc(x.w.name)}</span><span class="dt">${esc(x.w.dates ?? '')}</span></a><ul class="wb">${books}</ul></li>`)
-    row++; side = 1 - side
-  }
-  // by surname, at the foot: the letters at the head go to their group there, and each name to the writer's page
-  const byLetter = new Map()
-  for (const x of [...all].sort((a, b) => sortOf(a.w).localeCompare(sortOf(b.w)))) {
-    const l = sortOf(x.w).normalize('NFD')[0].toUpperCase()
-    byLetter.set(l, [...(byLetter.get(l) ?? []), x.w])
-  }
-  const letters = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l) => byLetter.has(l) ? `<a href="#az-${l}">${l}</a>` : `<span>${l}</span>`).join('')
-  const index = [...byLetter].map(([l, ws]) => `<div id="az-${l}"><h3>${l}</h3><ul>${ws.map((w) => `<li><a href="/nicety/writers/${w.id}/">${esc(w.name)}</a></li>`).join('')}</ul></div>`).join('\n')
-  add('/nicety/writers/', page({
-    path: '/nicety/writers/', kind: 'index', title: 'Writers | Nicety',
-    description: `The ${all.length} writers of Nicety’s hundred Books, from ${all.at(-1).w.name} to ${all[0].w.name}, each with a short life.`,
-    main: `<article class="index people">
-<h1>Writers</h1>
-<nav class="az" aria-label="Writers by surname">${letters}</nav>
-<ol class="line">
-${items.join('\n')}
-</ol>
-<section class="by-name" aria-labelledby="by-name-h">
-<h2 id="by-name-h" class="label">By surname</h2>
-${index}
-</section>
-</article>`,
-  }))
-}
+// The writers: the Library with its writers on the line, and the page opened there.
+add('/nicety/writers/', page({
+  path: '/nicety/writers/', kind: 'library', title: 'Writers | Nicety', head: shelfCss(),
+  description: `The ${LIB.named.length} writers of Nicety’s hundred Books, from ${LIB.byBirth[0].w.name} to ${LIB.byBirth.at(-1).w.name}, each with a short life.`,
+  main: `${library({ view: 'writers', top: 'h1' })}\n${appBand}`,
+}))
 
 // ---- deleting an account (/nicety/delete-account/)
 // The one page that signs a reader in, and only so that they can delete their account: Google Play requires a way to
@@ -1235,25 +1238,12 @@ for (const [name, title, description] of [
   add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${head}${words}</article>` }))
 }
 
-// Every Book by its title, for a reader who came for one: a plain list, and a box that narrows it.
-{
-  const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase()
-  const key = (b) => fold(b.title).replace(/^(the|an|a) /, '')
-  const list = [...shelf.books].sort((a, b) => key(a).localeCompare(key(b)))
-  const row = (b) => `<li data-find="${esc(fold(`${b.title} ${b.writer}`))}"><img class="tcov" src="/nicety/img/covers/${b.id}-360.avif" width="360" height="450" alt="" loading="lazy" decoding="async"><span>${b.published ? `<a href="/nicety/books/${b.id}/"><cite>${esc(b.title)}</cite></a>` : `<cite>${esc(b.title)}</cite>`} <span class="w">${esc(b.writer)}</span></span></li>`
-  add('/nicety/books/', page({
-    path: '/nicety/books/', kind: 'index', title: 'Find a Book | Nicety',
-    description: `All ${shelf.books.length} Books on Nicety by title, from ${list[0].title} to ${list.at(-1).title}, each with its writer.`,
-    main: `<article class="index">
-<h1>Find a Book</h1>
-<p class="find-box" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false"></p>
-<div role="status"><p class="find-none" hidden>No Book or writer by that name.</p></div>
-<ul class="titles">
-${list.map(row).join('\n')}
-</ul>
-</article>`,
-  }))
-}
+// Every Book, for a reader who came for one: the Library alone.
+add('/nicety/books/', page({
+  path: '/nicety/books/', kind: 'library', title: 'The Library | Nicety', head: shelfCss(),
+  description: `All ${shelf.books.length} Books on Nicety: on a shelf by color, on a line of years, and by title and writer.`,
+  main: `${library({ top: 'h1' })}\n${appBand}`,
+}))
 
 const accountFiles = []
 if (process.env.NICETY_REHEARSE === '1' || account.deployed || process.env.NICETY_ACCOUNT === '1') {
