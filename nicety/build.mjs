@@ -394,7 +394,7 @@ const shelves = { lines: new Map(shelf.books.map((b) => [b.id, lineOf(b)]).filte
 //     finger, the wheel or its arrows.
 //   The line of years, as the app hangs it (lib/book-timeline.ts there): the covers, newest at the head, turn about to
 //     left and right of a brass line that carries the years; or the writers' portraits at the years they were born.
-//   A to Z: the titles, or the writers with their Books, in the order of the alphabet.
+//   Find: the titles, or the writers with their Books, in the order of the alphabet, narrowed by what is typed.
 // What is typed puts the Books (and writers) that answer it in a list under the bar, in place of
 // the view. Without the script the three views stand one after another.
 // The home page carries the Library below today's passage; /books/ and /writers/ carry it alone, /writers/ opened at
@@ -439,20 +439,21 @@ function library({ view = 'shelf', line = 'books', top = 'h2' } = {}) {
     for (const e of [...entries].sort((a, b) => a.k.localeCompare(b.k))) { const l = e.k[0].toUpperCase(); groups.set(l, [...(groups.get(l) ?? []), e]) }
     return `<nav class="az" aria-label="By letter">${[...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map((l) => groups.has(l) ? `<a href="#ix-${id}-${l}">${l}</a>` : `<span>${l}</span>`).join('')}</nav>
 <div class="ix-cols">
-${[...groups].map(([l, es]) => `<div class="ix-l" id="ix-${id}-${l}"><h4 aria-hidden="true">${l}</h4><ul>${es.map((e) => e.html).join('')}</ul></div>`).join('\n')}
+${[...groups].map(([l, es]) => `<div class="ix-l" id="ix-${id}-${l}"><h4 aria-hidden="true">${l}</h4><ul class="rows">${es.map((e) => e.html).join('')}</ul></div>`).join('\n')}
 </div>`
   }
-  const byTitle = alphabet('b', shelf.books.map((b) => ({ k: key(b.title), html: `<li data-b="${b.id}" data-find="${esc(findable(`${b.title} ${b.writer}`))}">${titled(b)} <span class="ix-d">${esc(b.writer)}, ${esc(dateOf(b))}</span></li>` })))
-  const byWriter = alphabet('w', named.map(({ w, books: ids }) => ({ k: key(sortOf(w)), html: `<li class="ix-w" data-w="${w.id}" data-find="${esc(findable(`${w.name} ${sortOf(w)}`))}"><a href="/nicety/writers/${w.id}/">${esc(sortOf(w))}</a>${w.dates ? ` <span class="ix-d">${esc(w.dates)}</span>` : ''}<ul class="ix-of">${ids.map((id) => shelf.books.find((b) => b.id === id)).filter(Boolean).sort((a, b) => a.year - b.year).map((b) => `<li>${titled(b)}</li>`).join('')}</ul></li>` })))
+  // each a row as the search's are: the cover (or the face), the title (or the name), and who and when
+  const thumb = (kind, id) => `<img src="/nicety/img/${kind}/${id}-${kind === 'covers' ? 360 : 400}.avif" width="${kind === 'covers' ? 360 : 400}" height="${kind === 'covers' ? 450 : 500}" alt="" loading="lazy" decoding="async">`
+  const rowOf = (href, pic, name, more) => `${href ? `<a href="${href}">` : '<span>'}${pic}<span class="fn">${name}</span><span class="fd">${more}</span>${href ? '</a>' : '</span>'}`
+  const byTitle = alphabet('b', shelf.books.map((b) => ({ k: key(b.title), html: `<li data-b="${b.id}" data-find="${esc(findable(`${b.title} ${b.writer}`))}">${rowOf(b.published && `/nicety/books/${b.id}/`, thumb('covers', b.id), `<cite>${esc(b.title)}</cite>`, `${esc(b.writer)}, ${esc(dateOf(b))}`)}</li>` })))
+  const byWriter = alphabet('w', named.map(({ w, books: ids }) => ({ k: key(sortOf(w)), html: `<li class="who" data-w="${w.id}" data-find="${esc(findable(`${w.name} ${sortOf(w)} ${ids.map((id) => shelf.books.find((b) => b.id === id)?.title ?? '').join(' ')}`))}">${rowOf(`/nicety/writers/${w.id}/`, existsSync(join(OUT, 'img/writers', `${w.id}.jpg`)) ? thumb('writers', w.id) : `<span class="wi" aria-hidden="true">${esc(w.name[0])}</span>`, esc(sortOf(w)), esc(w.dates ?? ''))}<ul class="ix-of">${ids.map((id) => shelf.books.find((b) => b.id === id)).filter(Boolean).sort((a, b) => a.year - b.year).map((b) => `<li>${titled(b)}</li>`).join('')}</ul></li>` })))
   const I = view === 'index' && line === 'writers'
-  const VIEWS = [['shelf', 'Shelf'], ['time', 'Time'], ['index', 'A–Z']]
+  const VIEWS = [['shelf', 'Shelf'], ['time', 'Time'], ['index', 'Find']]
   return `<section class="library" id="shelves" aria-labelledby="lib-h" data-view="${view}">
 <div class="lib-head"><${top} id="lib-h">The Library</${top}><p>${count(shelf.books.length, 'Book')} · ${named.length} writers</p></div>
 <div class="lib-bar">
-<p class="lib-find" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span class="lib-count" role="status"></span></p>
 <nav class="lib-views" aria-label="The Library">${VIEWS.map(([id, t]) => `<a href="#lib-${id}" data-view="${id}">${t}</a>`).join('')}</nav>
 </div>
-<div class="lib-found" hidden><ul></ul><p class="lib-none" hidden>No Book or writer by that name.</p></div>
 <div class="lib-part" id="lib-shelf">
 <h3 class="sr">Shelf</h3>
 ${rows}
@@ -469,13 +470,14 @@ ${faces}
 </div>
 </div>
 <div class="lib-part ix" id="lib-index">
-<div class="part-head"><h3 class="label">A–Z</h3><p class="tl-switch ix-switch" role="group" aria-label="A to Z" hidden><button type="button" data-list="books" ${press(!I)}>By Book</button><button type="button" data-list="writers" ${press(I)}>By writer</button></p></div>
+<div class="part-head find-head"><h3 class="sr">Find</h3><p class="lib-find" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span class="lib-count" role="status"></span></p><p class="tl-switch ix-switch" role="group" aria-label="List" hidden><button type="button" data-list="books" ${press(!I)}>By Book</button><button type="button" data-list="writers" ${press(I)}>By writer</button></p></div>
 <div class="ix-list" data-list="books"${I ? ' hidden' : ''}>
 ${byTitle}
 </div>
 <div class="ix-list" data-list="writers"${I ? '' : ' hidden'}>
 ${byWriter}
 </div>
+<p class="lib-none" hidden>No Book or writer by that name.</p>
 </div>
 </section>`
 }

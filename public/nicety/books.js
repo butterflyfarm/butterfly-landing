@@ -2,64 +2,58 @@
 // Nothing is stored but the reader's choice of English, in this browser.
 (() => {
   const d = document
-  // The Library: one view at a time, chosen in its bar; what is typed there lists the Books (and
-  // writers) that answer it in place of the view: each word typed must begin a word of a Book's title, its writer's
-  // name. Enter opens the one Book left.
+  // The Library: one view at a time, chosen in its bar. In Find, what is typed narrows the list from A to Z where it
+  // stands, by Book or by writer: each word typed must begin a word of a Book's title or its writer's name (a writer
+  // answers to the titles of their Books too). Enter opens the one left.
   const lib = d.querySelector('.library')
   if (lib) {
     const find = lib.querySelector('#find'), say = lib.querySelector('.lib-count'), bar = lib.querySelector('.lib-bar')
-    const found = lib.querySelector('.lib-found'), list = found.querySelector('ul'), none = found.querySelector('.lib-none')
     const parts = { shelf: lib.querySelector('#lib-shelf'), time: lib.querySelector('#lib-time'), index: lib.querySelector('#lib-index') }
+    const none = parts.index.querySelector('.lib-none')
     const tabs = [...lib.querySelectorAll('.lib-views a')], entries = [...lib.querySelectorAll('.ix li[data-find]')]
     const calm = matchMedia('(prefers-reduced-motion: reduce)')
     const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').trim()
-    let view = lib.dataset.view, searching = false
+    let view = lib.dataset.view
     const lay = () => {
       fall()
-      for (const [k, el] of Object.entries(parts)) el.hidden = searching || k !== view
-      if (!searching && view === 'shelf') allEnds()
-      for (const t of tabs) if (!searching && t.dataset.view === view) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current')
-      if (!searching && view === 'time') hang()
+      for (const [k, el] of Object.entries(parts)) el.hidden = k !== view
+      if (view === 'shelf') allEnds()
+      for (const t of tabs) if (t.dataset.view === view) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current')
+      if (view === 'time') hang()
     }
     // a view chosen from below the bar's place begins under the bar, not where the last left the page
-    const top = () => { if (lib.getBoundingClientRect().top < 0) (searching ? found : parts[view]).scrollIntoView({ block: 'start' }) }
-    const choose = (v) => { view = v; if (searching) find.value = ''; narrow(); top() }
+    const top = () => { if (lib.getBoundingClientRect().top < 0) parts[view].scrollIntoView({ block: 'start' }) }
+    const choose = (v) => {
+      view = v; lay(); top()
+      // with a keyboard to hand, Find is ready to be typed in
+      if (v === 'index' && matchMedia('(hover: hover) and (pointer: fine)').matches) find.focus({ preventScroll: true })
+    }
     for (const t of tabs) t.addEventListener('click', (e) => { e.preventDefault(); choose(t.dataset.view); history.replaceState(null, '', t.hash) })
     const fromHash = () => { const h = location.hash; const v = h === '#lib-shelf' ? 'shelf' : h === '#lib-time' ? 'time' : h === '#lib-index' || /^#ix-/.test(h) ? 'index' : null; if (v) view = v }
-    // the list of what answers the bar
-    const rows = new Map()
-    const row = (li) => {
-      if (rows.has(li)) return rows.get(li)
-      const out = d.createElement('li'), a = li.querySelector('a') ?? d.createElement('span'), to = d.createElement(a.href ? 'a' : 'span'), img = d.createElement('img')
-      if (a.href) to.href = a.href
-      img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 360; img.height = 450
-      const name = d.createElement('span'), more = d.createElement('span')
-      if (li.dataset.b) { img.src = `/nicety/img/covers/${li.dataset.b}-360.avif`; const c = d.createElement('cite'); c.textContent = li.querySelector('cite').textContent; name.append(c) }
-      else { img.src = `/nicety/img/writers/${li.dataset.w}-400.avif`; out.className = 'who'; name.textContent = a.textContent }
-      name.className = 'fn'; more.className = 'fd'; more.textContent = li.querySelector('.ix-d')?.textContent ?? ''
-      to.append(img, name, more); out.append(to); rows.set(li, out); return out
-    }
+    const shown = () => parts.index.querySelector('.ix-list:not([hidden])')
+    // the list narrowed where it stands: the letters with nothing left go, from the list and from its row of letters
     const narrow = () => {
+      fall()
       const q = fold(find.value).split(' ').filter(Boolean)
-      searching = q.length > 0
-      let n = 0
-      if (searching) {
-        const hits = entries.filter((li) => q.every((w) => li.dataset.find.includes(' ' + w)))
-        n = hits.filter((li) => li.dataset.b).length
-        list.replaceChildren(...hits.map(row))
-        none.hidden = hits.length > 0
+      for (const li of entries) li.hidden = q.length > 0 && !q.every((w) => li.dataset.find.includes(' ' + w))
+      for (const g of parts.index.querySelectorAll('.ix-l')) {
+        const empty = !g.querySelector('.rows > li:not([hidden])')
+        g.hidden = empty
+        const to = parts.index.querySelector(`.az a[href="#${g.id}"]`)
+        if (to) { to.classList.toggle('none', empty); if (empty) to.setAttribute('aria-hidden', 'true'); else to.removeAttribute('aria-hidden') }
       }
-      found.hidden = !searching
-      say.textContent = searching && n ? `${n} ${n === 1 ? 'Book' : 'Books'}` : ''
-      lay()
+      const list = shown(), n = list.querySelectorAll('.rows > li:not([hidden])').length, books = list.dataset.list === 'books'
+      none.hidden = !q.length || n > 0
+      parts.index.classList.toggle('asking', q.length > 0) // its row of letters is for the whole list
+      say.textContent = q.length && n ? `${n} ${books ? (n === 1 ? 'Book' : 'Books') : (n === 1 ? 'writer' : 'writers')}` : ''
       return n
     }
-    find.addEventListener('input', () => { const was = searching; narrow(); if (searching !== was) top() })
+    find.addEventListener('input', narrow)
     find.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter') return
       e.preventDefault()
-      const links = [...list.querySelectorAll('a')]
-      if (narrow() === 1 && links.length === 1) links[0].click(); else find.blur()
+      const left = [...shown().querySelectorAll('.rows > li:not([hidden]) > a')]
+      if (left.length === 1) left[0].click(); else find.blur()
     })
     // the shelf: each mood's row moved along by its arrows, a screen at a time, the arrow at an end resting
     const rowsOf = [...lib.querySelectorAll('.mood-row')]
@@ -79,14 +73,14 @@
     // its page; a click anywhere else, or Escape, puts it back. From the keyboard a link opens at once.
     //   On the shelf the cover is drawn forward in its row: it grows, standing on its ledge, its neighbours move aside
     //     and the shelf grows taller to hold it, and the row moves just enough for the whole of it to be seen.
-    //   Among what was found its row opens: the cover (or the face) grows in it, the title beside it, the rows below
+    //   In Find its row opens: the cover (or the face) grows in it, the title beside it, the rows below
     //     moving down.
     //   On the line it rises where it hangs, as the app's (components/risen-cover.tsx there): it grows about its own
     //     middle and straightens, over the rest, keeping to its own side, clear of the years. It is drawn again over the
     //     page; a face rises as a card with its name and dates at their own size beneath it.
     let risen = null
-    const LINE = '.tl-wall.hung li > a', SHELF = '.covers li > a', FOUND = '.lib-found li > a'
-    const putBack = () => { for (const li of lib.querySelectorAll('.covers li.out, .lib-found li.open')) li.classList.remove('out', 'open') }
+    const LINE = '.tl-wall.hung li > a', SHELF = '.covers li > a', FOUND = '.rows > li > a'
+    const putBack = () => { for (const li of lib.querySelectorAll('.covers li.out, .rows > li.open')) li.classList.remove('out', 'open') }
     const fall = () => {
       putBack()
       if (!risen) return
@@ -126,8 +120,12 @@
     const lift = (li, cls) => {
       li.classList.add(cls)
       if (cls !== 'out') return
-      // once it has grown, the row and the page move no more than they must for the whole of it to be seen
-      const show = () => li.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' })
+      // once it has grown, the row moves along no more than it must for the whole of it to be seen; the page stays
+      const show = () => {
+        const ol = li.parentElement, box = ol.getBoundingClientRect(), at = li.getBoundingClientRect(), fade = 48
+        const by = at.left < box.left + 16 ? at.left - box.left - 16 : at.right > box.right - fade ? at.right - box.right + fade : 0
+        if (by) ol.scrollBy({ left: by, behavior: calm.matches ? 'auto' : 'smooth' })
+      }
       if (calm.matches) show(); else setTimeout(show, 420)
     }
     lib.addEventListener('click', (e) => {
@@ -145,13 +143,14 @@
     addEventListener('pagehide', () => { putBack(); if (!risen) return; risen.card.remove(); risen.from.style.visibility = ''; risen = null })
     let scrolledFrom = 0
     addEventListener('scroll', () => { if (!risen) { scrolledFrom = scrollY; return } if (Math.abs(scrollY - scrolledFrom) > innerHeight * 0.6) fall() }, { passive: true })
-    // A to Z: by Book or by writer
+    // Find: by Book or by writer
     const ixSw = parts.index.querySelector('.ix-switch')
     ixSw.hidden = false
     ixSw.addEventListener('click', (e) => {
       const b = e.target.closest('button'); if (!b) return
       for (const x of ixSw.children) x.setAttribute('aria-pressed', String(x === b))
       for (const l of parts.index.querySelectorAll('.ix-list')) l.hidden = l.dataset.list !== b.dataset.list
+      narrow()
     })
     // The line of years, hung as the app hangs it (lib/book-timeline.ts there): the newest at the head, the pictures of
     // a year together about one height, turn about to left and right of one line that carries each year once, a dotted
@@ -228,9 +227,9 @@
     find.parentElement.hidden = false
     lib.classList.add('live')
     fromHash()
-    narrow() // a box the browser filled again on the way back
+    lay(); narrow() // a box the browser filled again on the way back
     addEventListener('pageshow', (e) => { if (e.persisted) narrow() })
-    addEventListener('hashchange', () => { fromHash(); narrow() })
+    addEventListener('hashchange', () => { fromHash(); lay() })
     // /writers/ opens at the writers' line
     if (lib.dataset.view === 'time' && !location.hash) parts.time.scrollIntoView({ block: 'start' })
   }
