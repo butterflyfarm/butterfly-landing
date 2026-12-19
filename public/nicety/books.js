@@ -1,142 +1,178 @@
-// Nicety's pages work without this. It adds the shelf's spines' covers, and the arrow keys between a Book's passages.
+// Nicety's pages work without this. It adds the Library's views and search, and the arrow keys between a Book's passages.
 // Nothing is stored but the reader's choice of English, in this browser.
 (() => {
   const d = document
-  // The shelf. Its spines stand by color, and a spine touched tips out to show its cover:
-  // under a finger the first touch shows it and the second opens the Book; a mouse or the keyboard shows it in passing.
-  const wall = d.querySelector('.spines')
-  if (wall) {
-    let out = null, finger = false
-    const shut = () => { if (!out) return; out.classList.remove('out'); out.querySelector('.face').hidden = true; out = null }
-    const tip = (li) => {
-      if (li === out) return
-      shut()
-      const face = li.querySelector('.face'); if (!face) return
-      out = li; li.classList.add('out'); face.hidden = false
-      // the cover stays on the page, however near the edge its spine stands
-      const at = li.getBoundingClientRect(), half = face.offsetWidth / 2, mid = at.left + at.width / 2, edge = 8
-      li.style.setProperty('--shift', `${Math.max(edge + half - mid, Math.min(0, innerWidth - edge - half - mid))}px`)
-    }
-    wall.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' }, true)
-    wall.addEventListener('click', (e) => { const li = e.target.closest('li'); if (li && finger && e.detail && li !== out && li.querySelector('.face')) { e.preventDefault(); tip(li) } })
-    wall.addEventListener('pointerover', (e) => { const li = e.pointerType === 'mouse' && e.target.closest('li'); if (li) tip(li) })
-    wall.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') shut() })
-    // :focus-visible throws in WebKit before 15.4; there a focus is taken as seen
-    const seen = (el) => { try { return el.matches(':focus-visible') } catch { return true } }
-    wall.addEventListener('focusin', (e) => { const li = e.target.closest('li'); if (li && seen(e.target)) tip(li) })
-    wall.addEventListener('focusout', () => { if (!finger) shut() })
-    d.addEventListener('click', (e) => { if (!e.target.closest('.spines')) shut() })
-    d.addEventListener('keydown', (e) => { if (e.key === 'Escape') shut() })
-    addEventListener('pageshow', (e) => { if (e.persisted) shut() })
-  }
-  // The Library. What is typed in its bar, and the mood chosen there, leave lit on the shelf and the line the Books
-  // that answer both, with their writers, and narrow the index to them: each word typed must begin a word of a
-  // Book's title, its writer's name or one of its moods. Enter opens the one Book left, or goes to the index.
+  // The Library: one view at a time, chosen in its bar; what is typed there, or a mood chosen, lists the Books (and
+  // writers) that answer it in place of the view: each word typed must begin a word of a Book's title, its writer's
+  // name or one of its moods. Enter opens the one Book left.
   const lib = d.querySelector('.library')
   if (lib) {
-    const bar = lib.querySelector('.lib-bar'), find = lib.querySelector('#find'), say = lib.querySelector('.lib-count'), moods = lib.querySelector('.lib-moods')
-    const entries = [...lib.querySelectorAll('.ix li[data-b]')], none = lib.querySelector('.ix-none')
+    const find = lib.querySelector('#find'), say = lib.querySelector('.lib-count'), moods = lib.querySelector('.lib-moods'), bar = lib.querySelector('.lib-bar')
+    const found = lib.querySelector('.lib-found'), list = found.querySelector('ul'), none = found.querySelector('.lib-none')
+    const parts = { shelf: lib.querySelector('#lib-shelf'), time: lib.querySelector('#lib-time'), index: lib.querySelector('#lib-index') }
+    const tabs = [...lib.querySelectorAll('.lib-views a')], entries = [...lib.querySelectorAll('.ix li')]
+    const calm = matchMedia('(prefers-reduced-motion: reduce)'), small = matchMedia('(max-width: 39.99em)')
     const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').trim()
-    const marks = new Map() // a Book's number: everything on the page that stands for it
-    for (const el of lib.querySelectorAll('[data-b]')) { const k = el.dataset.b; marks.set(k, [...(marks.get(k) ?? []), el]) }
-    const people = [...lib.querySelectorAll('[data-w]')]
-    let mood = ''
-    // On a phone the index shows one letter at a time, chosen by the letters at its head, until the bar narrows it.
-    const small = matchMedia('(max-width: 39.99em)')
-    let letter = lib.querySelector('.az a')?.hash.slice(4)
-    lib.querySelector('.az').addEventListener('click', (e) => {
-      const a = e.target.closest('a'); if (!a || !small.matches || find.value.trim() || mood) return
-      e.preventDefault(); letter = a.hash.slice(4); narrow()
-    })
-    if (small.addEventListener) small.addEventListener('change', () => narrow())
-    const set = (el, on) => { el.classList.toggle('off', !on); if (el.closest('.ix')) el.hidden = !on; else el.inert = !on }
+    let view = lib.dataset.view, mood = '', searching = false
+    const lay = () => {
+      for (const [k, el] of Object.entries(parts)) el.hidden = searching || k !== view
+      for (const t of tabs) if (!searching && t.dataset.view === view) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current')
+      if (!searching && view === 'time') hang()
+      if (!searching && view === 'index') letters()
+    }
+    // a view chosen from below the bar's place begins under the bar, not where the last left the page
+    const top = () => { if (lib.getBoundingClientRect().top < 0) (searching ? found : parts[view]).scrollIntoView({ block: 'start' }) }
+    const choose = (v) => { view = v; if (searching) { find.value = ''; mood = ''; press() } narrow(); top() }
+    for (const t of tabs) t.addEventListener('click', (e) => { e.preventDefault(); choose(t.dataset.view); history.replaceState(null, '', t.hash) })
+    const fromHash = () => { const h = location.hash; const v = h === '#lib-shelf' ? 'shelf' : h === '#lib-time' ? 'time' : h === '#lib-index' || /^#ix-/.test(h) ? 'index' : null; if (v) view = v }
+    // the list of what answers the bar
+    const rows = new Map()
+    const row = (li) => {
+      if (rows.has(li)) return rows.get(li)
+      const out = d.createElement('li'), a = li.querySelector('a') ?? d.createElement('span'), to = d.createElement(a.href ? 'a' : 'span'), img = d.createElement('img')
+      if (a.href) to.href = a.href
+      img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 360; img.height = 450
+      const name = d.createElement('span'), more = d.createElement('span')
+      if (li.dataset.b) { img.src = `/nicety/img/covers/${li.dataset.b}-360.avif`; const c = d.createElement('cite'); c.textContent = li.querySelector('cite').textContent; name.append(c) }
+      else { img.src = `/nicety/img/writers/${li.dataset.w}-400.avif`; out.className = 'who'; name.textContent = a.textContent }
+      name.className = 'fn'; more.className = 'fd'; more.textContent = li.querySelector('.ix-d')?.textContent ?? ''
+      to.append(img, name, more); out.append(to); rows.set(li, out); return out
+    }
     const narrow = () => {
-      const q = fold(find.value).split(' ').filter(Boolean), lit = new Set()
-      for (const li of entries) if ((!mood || li.dataset.tags.split(' ').includes(mood)) && q.every((w) => li.dataset.find.includes(' ' + w))) lit.add(li.dataset.b)
-      const all = !q.length && !mood
-      for (const [k, els] of marks) for (const el of els) set(el, all || lit.has(k))
-      for (const p of people) set(p, all || p.dataset.bs.split(' ').some((k) => lit.has(k)))
-      const one = all && small.matches ? letter : null // on a phone, the letter chosen
-      for (const g of lib.querySelectorAll('.ix-l')) g.hidden = !g.querySelector('li:not([hidden])') || (one && g.id !== `ix-${one}`)
-      for (const a of lib.querySelectorAll('.az a')) {
-        a.classList.toggle('off', !all && !d.getElementById(a.hash.slice(1)).querySelector('li:not([hidden])'))
-        if (one && a.hash === `#ix-${one}`) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current')
+      const q = fold(find.value).split(' ').filter(Boolean)
+      searching = q.length > 0 || !!mood
+      let n = 0
+      if (searching) {
+        const hits = entries.filter((li) => li.dataset.b ? (!mood || li.dataset.tags.split(' ').includes(mood)) && q.every((w) => li.dataset.find.includes(' ' + w)) : q.length && !mood && q.every((w) => li.dataset.find.includes(' ' + w)))
+        n = hits.filter((li) => li.dataset.b).length
+        list.replaceChildren(...hits.map(row))
+        none.hidden = hits.length > 0
       }
-      say.textContent = all ? '' : lit.size ? `${lit.size} ${lit.size === 1 ? 'Book' : 'Books'}` : ''
-      none.hidden = all || lit.size > 0
-      lib.classList.toggle('narrowed', !all)
-      rove.reset()
-      return lit
+      found.hidden = !searching
+      say.textContent = searching && n ? `${n} ${n === 1 ? 'Book' : 'Books'}` : ''
+      lay()
+      return n
     }
-    // the line of years: the Books, or the writers, a switch between them; one stop for the Tab key, the arrow keys
-    // along it, and a line under it naming what is pointed at (under a finger, the first touch names it and the
-    // second opens it)
-    const tl = lib.querySelector('.tl'), cap = tl.querySelector('.tl-cap'), scroll = tl.querySelector('.tl-scroll'), sw = tl.querySelector('.tl-switch')
-    const lists = { books: tl.querySelector('.tl-books'), writers: tl.querySelector('.tl-writers') }
-    let view = lib.dataset.view || 'books', picked = null, finger = false
-    const items = () => [...lists[view].querySelectorAll('li:not(.off) > :is(a, span)')]
-    const plainCap = () => { cap.innerHTML = cap.dataset[view]; cap.classList.remove('named') }
-    const name = (a) => {
-      cap.textContent = ''
-      const t = d.createElement(a.href ? 'a' : 'span'); if (a.href) { t.href = a.href; t.tabIndex = -1 }
-      t.textContent = a.dataset.t; if (view === 'books') { const c = d.createElement('cite'); c.append(t); cap.append(c) } else cap.append(t)
-      cap.append(` · ${a.dataset.s}`); cap.classList.add('named')
-    }
-    const point = (a) => { if (picked) picked.parentElement.classList.remove('at'); picked = a; if (a) { a.parentElement.classList.add('at'); name(a) } else plainCap() }
-    const rove = {
-      reset() { const all = items(); for (const a of lists[view].querySelectorAll('a, span')) a.tabIndex = -1; if (all[0]) all[0].tabIndex = 0; if (picked && picked.parentElement.classList.contains('off')) point(null) },
-      to(a) { for (const x of lists[view].querySelectorAll('[tabindex="0"]')) x.tabIndex = -1; a.tabIndex = 0; a.focus({ preventScroll: true }); a.scrollIntoView({ block: 'nearest', inline: 'nearest' }) },
-    }
-    const show = (v) => {
-      view = v; point(null)
-      for (const [k, ol] of Object.entries(lists)) ol.hidden = k !== v
-      for (const b of sw.children) b.setAttribute('aria-pressed', String(b.dataset.view === v))
-      rove.reset(); latest()
-    }
-    // on a narrow screen the line opens at its latest years, where most of the Books are, its last one at the edge
-    function latest() {
-      const last = lists[view].lastElementChild; if (!last || scroll.scrollWidth <= scroll.clientWidth) return
-      scroll.scrollLeft += last.getBoundingClientRect().right - scroll.getBoundingClientRect().right + parseFloat(getComputedStyle(scroll).paddingRight)
-    }
-    sw.hidden = false
-    sw.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) show(b.dataset.view) })
-    for (const ol of Object.values(lists)) {
-      ol.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' }, true)
-      ol.addEventListener('pointerover', (e) => { const a = e.pointerType === 'mouse' && e.target.closest('li')?.firstElementChild; if (a) point(a) })
-      ol.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && d.activeElement?.parentElement?.parentElement !== ol) point(null) })
-      ol.addEventListener('click', (e) => { const a = e.target.closest('li')?.firstElementChild; if (a && finger && e.detail && a !== picked) { e.preventDefault(); point(a) } })
-      ol.addEventListener('focusin', (e) => { if (e.target.parentElement?.parentElement === ol) point(e.target) })
-      ol.addEventListener('keydown', (e) => {
-        const all = items(), i = all.indexOf(e.target); if (i < 0) return
-        const to = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: all.length - 1 }[e.key]
-        if (to === undefined) return
-        e.preventDefault(); if (all[Math.max(0, Math.min(all.length - 1, to))]) rove.to(all[Math.max(0, Math.min(all.length - 1, to))])
-      })
-    }
-    d.addEventListener('click', (e) => { if (picked && !e.target.closest('.tl')) point(null) })
-    find.parentElement.hidden = moods.hidden = false
-    bar.classList.add('live')
-    find.addEventListener('input', narrow)
+    const press = () => { for (const x of moods.children) x.setAttribute('aria-pressed', String(x.dataset.mood === mood)) }
+    find.addEventListener('input', () => { const was = searching; narrow(); if (searching !== was) top() })
     find.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter') return
       e.preventDefault()
-      const lit = narrow(), one = lit.size === 1 && entries.find((li) => lit.has(li.dataset.b))?.querySelector('a')
-      if (one) one.click(); else if (find.value.trim() || mood) lib.querySelector('#lib-index').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+      const links = [...list.querySelectorAll('a')]
+      if (narrow() === 1 && links.length === 1) links[0].click(); else find.blur()
     })
-    moods.addEventListener('click', (e) => {
-      const b = e.target.closest('button'); if (!b) return
-      mood = b.dataset.mood === mood ? '' : b.dataset.mood
-      for (const x of moods.children) x.setAttribute('aria-pressed', String(x.dataset.mood === mood))
-      narrow()
+    moods.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; mood = b.dataset.mood === mood ? '' : b.dataset.mood; press(); narrow(); top() })
+    // the shelf: a shelf of the bookcase touched lays its Books out below; a spine touched is marked among them
+    const ledges = [...lib.querySelectorAll('.ledge')]
+    const open = (i, spine) => {
+      ledges.forEach((b, k) => { b.setAttribute('aria-expanded', String(k === i)); d.getElementById(b.getAttribute('aria-controls')).hidden = k !== i })
+      const flat = d.getElementById(ledges[i].getAttribute('aria-controls'))
+      for (const x of flat.querySelectorAll('.at')) x.classList.remove('at')
+      if (spine >= 0) { const li = flat.children[spine]; li.classList.add('at'); li.scrollIntoView({ block: 'nearest', behavior: calm.matches ? 'auto' : 'smooth' }) }
+    }
+    ledges.forEach((b, i) => b.addEventListener('click', (e) => { const m = e.target.closest('.mini'); open(i, m ? [...m.parentElement.children].indexOf(m) : -1) }))
+    open(Math.max(0, ledges.findIndex((b) => b.getAttribute('aria-expanded') === 'true')), -1)
+    // A to Z: on a phone, one letter at a time, chosen by the letters at its head
+    let letter = lib.querySelector('.az a')?.hash.slice(4)
+    const letters = () => {
+      const one = small.matches ? letter : null
+      for (const g of lib.querySelectorAll('.ix-l')) g.hidden = !!one && g.id !== `ix-${one}`
+      for (const a of lib.querySelectorAll('.az a')) if (one && a.hash === `#ix-${one}`) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current')
+    }
+    lib.querySelector('.az').addEventListener('click', (e) => { const a = e.target.closest('a'); if (!a || !small.matches) return; e.preventDefault(); letter = a.hash.slice(4); letters() })
+    if (small.addEventListener) small.addEventListener('change', letters)
+    // The line of years, hung as the app hangs it (lib/book-timeline.ts there): the newest at the head, the pictures of
+    // a year together about one height, turn about to left and right of one line that carries each year once, a dotted
+    // break where the centuries leap, and the line ending in a bead level with the oldest. Two of a year stand side by
+    // side, a third across the line; down either side one stands close to the line and the next far out, each leaning
+    // the other way.
+    const tl = parts.time, wall = tl.querySelector('.tl-wall'), sw = tl.querySelector('.tl-switch')
+    const lines = { books: tl.querySelector('.tl-books'), writers: tl.querySelector('.tl-writers') }
+    let line = lines.writers.hidden ? 'books' : 'writers', hungAt = null
+    const CENTURIES = ['', 'one century', 'two centuries', 'three centuries', 'four centuries', 'five centuries', 'six centuries', 'seven centuries', 'eight centuries', 'nine centuries', 'ten centuries', 'eleven centuries', 'twelve centuries', 'thirteen centuries', 'fourteen centuries', 'fifteen centuries']
+    const halfWidth = (t) => (t.length <= 4 ? 20 : t.length <= 7 ? 30 : 38)
+    function hang() {
+      const width = wall.clientWidth, ol = lines[line]
+      if (!width || hungAt === `${line} ${width}`) return
+      hungAt = `${line} ${width}`
+      const big = width >= 640, SHAPE = 1.25, WIDEST = big ? 136 : 84, BETWEEN = big ? 14 : 10, AIR = big ? 16 : 12, EDGE = 16, STEP = 0.64, DROP = big ? 26 : 18
+      const YH = 13, CLEAR = 4, ARM = 10, LEAP_YEARS = 300, LEAP = 97, NAME = line === 'writers' ? (big ? 44 : 38) : 0
+      const items = [...ol.children], groups = []
+      for (const li of items) { const last = groups.at(-1); if (last && last[0].dataset.year === li.dataset.year && last[0].dataset.at === li.dataset.at) last.push(li); else groups.push([li]) }
+      const middle = width / 2, w = Math.min(WIDEST, Math.floor((middle - EDGE - halfWidth('1813') - CLEAR - ARM - BETWEEN) / 2)), h = Math.round(w * SHAPE) + NAME
+      const decor = d.createElement('div'); decor.className = 'tl-decor'; decor.setAttribute('aria-hidden', 'true')
+      const put = (cls, css, text) => { const e = d.createElement('span'); e.className = cls; Object.assign(e.style, css); if (text) e.textContent = text; decor.append(e); return e }
+      let y = 12, from = 0
+      const foot = { left: 0, right: 0 }
+      const draw = (to) => { if (to > from) put('tl-line', { top: `${from}px`, height: `${to - from}px` }) }
+      groups.forEach((group, i) => {
+        const before = groups[i - 1]?.[0], year = +group[0].dataset.year
+        if (before && +before.dataset.year - year >= LEAP_YEARS) {
+          const c = Math.round((+before.dataset.year - year) / 100), head = Math.max(foot.left, foot.right) + AIR
+          draw(head)
+          put('tl-leap', { top: `${head + 6}px`, height: `${LEAP - AIR - 12}px` }, CENTURIES[c] ?? `${c} centuries`)
+          from = head + LEAP - AIR; y = head + LEAP; foot.left = foot.right = y - AIR
+        }
+        const text = group[0].dataset.at, clear = halfWidth(text) + CLEAR, left = i % 2 === 0
+        const near = group.filter((_, n) => n % 4 < 2), far = group.filter((_, n) => n % 4 >= 2)
+        const sides = [{ left, of: near }, { left: !left, of: far }].filter(({ of }) => of.length)
+        const drop = near.length > 1 ? DROP : 0
+        const head = Math.max(y, ...sides.map((s) => foot[s.left ? 'left' : 'right'] + AIR)), centre = head + (Math.round(w * SHAPE) + drop) / 2
+        for (const side of sides) {
+          const across = side.of.length * w + (side.of.length - 1) * BETWEEN, spare = Math.max(0, middle - EDGE - clear - ARM - across)
+          const pair = side.of.length > 1, wide = i % 4 === 1 || i % 4 === 2, some = (i * 53 % 11) / 10
+          const out = pair ? spare : Math.round(spare * (wide ? 0.8 + 0.2 * some : 0.2 * some)), x = side.left ? middle - clear - ARM - out - across : middle + clear + ARM + out
+          side.of.forEach((li, n) => {
+            const lower = pair && n === (i >> 1) % 2, lean = pair ? 2 + (i * 41 % 3) * 0.6 : 2.6 + (i * 41 % 5) * 0.55
+            Object.assign(li.style, { left: `${x + n * (w + BETWEEN)}px`, top: `${head + (pair ? (lower ? drop : 0) : drop / 2)}px`, width: `${w}px` })
+            li.dataset.side = side.left ? 'l' : 'r'
+            li.style.setProperty('--tilt', `${(lean * ((pair ? n === 0 : wide === side.left) ? -1 : 1)).toFixed(2)}deg`)
+          })
+          foot[side.left ? 'left' : 'right'] = head + (pair ? h + drop : h + drop / 2)
+          const arm = side.left ? { x: x + w - 2, width: middle - clear - (x + w - 2) } : { x: middle + clear, width: x + across - w + 2 - middle - clear }
+          put('tl-arm', { top: `${centre}px`, left: `${arm.x}px`, width: `${arm.width}px` })
+        }
+        put('tl-year', { top: `${centre - YH}px` }, text)
+        draw(centre - YH); from = centre + YH
+        y = head + Math.round(w * SHAPE * STEP + drop / 2) + (NAME ? Math.round(NAME * 0.5) : 0)
+      })
+      const end = Math.max(foot.left, foot.right)
+      draw(end); put('tl-bead', { top: `${end - 3.5}px` })
+      wall.querySelector('.tl-decor')?.remove(); wall.prepend(decor)
+      wall.style.height = `${end + 8}px`; wall.classList.add('hung')
+    }
+    const showLine = (v) => {
+      line = v; hungAt = null; fall()
+      for (const [k, ol] of Object.entries(lines)) ol.hidden = k !== v
+      for (const b of sw.children) b.setAttribute('aria-pressed', String(b.dataset.line === v))
+      hang()
+    }
+    sw.hidden = false
+    // a picture touched rises where it hangs, over the rest, and touched again opens its page; a touch on the bare wall
+    // puts it back (a mouse has it rise as it passes, and opens it at once)
+    let finger = false
+    wall.addEventListener('pointerdown', (e) => { finger = e.pointerType !== 'mouse' })
+    const fall = () => { for (const x of wall.querySelectorAll('li.up')) x.classList.remove('up') }
+    wall.addEventListener('click', (e) => {
+      const li = e.target.closest('li')
+      if (!li) { fall(); return }
+      if (!finger || li.classList.contains('up') || !wall.classList.contains('hung')) return
+      e.preventDefault(); fall(); li.classList.add('up')
     })
+    addEventListener('keydown', (e) => { if (e.key === 'Escape') fall() })
+    sw.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) showLine(b.dataset.line) })
+    if (window.ResizeObserver) new ResizeObserver(() => { if (!parts.time.hidden) hang() }).observe(wall); else addEventListener('resize', () => { if (!parts.time.hidden) hang() })
     // the bar's height, for the places it leads to: each comes to rest just under it
     const tall = () => lib.style.setProperty('--bar', `${bar.offsetHeight}px`)
     tall(); if (window.ResizeObserver) new ResizeObserver(tall).observe(bar); else addEventListener('resize', tall)
-    show(view)
+    find.parentElement.hidden = moods.hidden = false
+    lib.classList.add('live')
+    fromHash()
     narrow() // a box the browser filled again on the way back
     addEventListener('pageshow', (e) => { if (e.persisted) narrow() })
+    addEventListener('hashchange', () => { fromHash(); narrow() })
     // /writers/ opens at the writers' line
-    if (lib.dataset.view && !location.hash) tl.scrollIntoView({ block: 'start' })
+    if (lib.dataset.view === 'time' && !location.hash) parts.time.scrollIntoView({ block: 'start' })
   }
   // A question from a quiz, answered as the app answers it: the choices shuffled, the word that fits set in the
   // blank, the reason given whichever was chosen. Nothing is kept.
@@ -340,7 +376,7 @@
   // while the note has words in it, folded away or not.
   const writing = (el) => !!el.closest?.('.write, input, textarea, select, [contenteditable]') || !!d.querySelector('.note-form textarea')?.value.trim()
   // A browser that cannot read AVIF is given the JPEG kept beside each picture.
-  const jpeg = (i) => { if (/-360\.avif$/.test(i.src)) i.src = i.src.replace(/-360\.avif$/, '.jpg') }
+  const jpeg = (i) => { if (/-(360|400)\.avif$/.test(i.src)) i.src = i.src.replace(/-(360|400)\.avif$/, '.jpg') }
   d.addEventListener('error', (e) => { if (e.target.tagName === 'IMG') jpeg(e.target) }, true)
   for (const i of d.images) if (i.complete && i.currentSrc && !i.naturalWidth) jpeg(i)
   // Leaving a page: a leaf goes the way it is turned, and a Book taken down is the one cover drawn apart, so that
