@@ -271,7 +271,10 @@ function portrait(id, name, opts, cls = '') {
   return `<span class="frame${cls}">${inside}</span>`
 }
 
-function page({ path, title, description, world, kind, head = '', early = '', main, image, noindex = false, canonical = path, stage, imageAlt }) {
+// Safari's own banner, Get or Open, where a link from the app may land: a Book, a passage, a friend's key (the app opens
+// these itself where it is installed: nicety/ink/well-known/apple-app-site-association)
+const APP_STORE_ID = '6835113201'
+function page({ path, title, description, world, kind, head = '', early = '', main, image, noindex = false, canonical = path, stage, imageAlt, banner = kind === 'title' || kind === 'leaf' }) {
   const url = SITE + canonical
   const paper = stage ? { light: { paper: stage }, dark: { paper: stage } } : world ?? ROOM
   return `<!doctype html>
@@ -282,7 +285,7 @@ ${ENGLISH}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${url}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}
+<link rel="canonical" href="${url}">${noindex ? '\n<meta name="robots" content="noindex">' : ''}${banner ? `\n<meta name="apple-itunes-app" content="app-id=${APP_STORE_ID}">` : ''}
 ${kind === 'leaf' ? `<script>try{var z=+localStorage.getItem('nicety-text');if(z>=0.8&&z<=1.6)document.documentElement.style.setProperty('--z',z)}catch(e){}</script>
 ` : ''}<meta name="theme-color" content="${(kind !== 'leaf' && paper.light.hall) || paper.light.paper}" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="${(kind !== 'leaf' && paper.dark.hall) || paper.dark.paper}" media="(prefers-color-scheme: dark)">
@@ -1221,6 +1224,19 @@ for (const [name, title, description] of [
   add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${head}${words}</article>` }))
 }
 
+// A friend's passages, shared from the app's Settings (https://nicety.ink/with/#<key>/<number a day>): with the app the
+// link opens it; without, this says what the link is. It reads nothing from the address: the key stays after the #.
+add('/nicety/with/', page({
+  path: '/nicety/with/', kind: 'text', noindex: true, banner: true, title: 'The same passages | Nicety',
+  description: 'A friend has shared the passages they get from Nicety.',
+  main: `<article class="text with">
+<h1>The same passages</h1>
+<p class="lede">A friend has shared the passages they get from Nicety.</p>
+<p>Nicety can send you a short passage from one of its Books up to four times a day. Open this link on a phone with Nicety to get the same passages as your friend, at the same times.</p>
+<p class="app-ways">${stores('with', ' class="pill"') ?? `<a class="pill" href="/nicety/app/">Try a lesson</a> <span>${SOON}</span>`}</p>
+</article>`,
+}), false)
+
 // Every Book, for a reader who came for one: the Library alone.
 add('/nicety/books/', page({
   path: '/nicety/books/', kind: 'library', title: 'The Library | Nicety', head: shelfCss(),
@@ -1265,6 +1281,8 @@ if (INK) {
   await cp(OUT, DEST, { recursive: true, filter: (f) => !made.test(f) })
   for (const f of ['books.css', 'books.js', 'delete-account.js']) await writeFile(join(DEST, f), addressed(await readFile(join(OUT, f), 'utf8')))
   for (const f of ['_headers', '_redirects', 'robots.txt']) await cp(join(HERE, 'ink', f), join(DEST, f))
+  // the file that lets the app open its links (served before the Worker, which answers any other /.well-known/ with not-found)
+  await cp(join(HERE, 'ink', 'well-known'), join(DEST, '.well-known'), { recursive: true })
 } else if (existsSync(manifest)) for (const f of JSON.parse(await readFile(manifest, 'utf8'))) await rm(join(DEST, f), { force: true })
 const written = []
 const put = async (rel, text) => {

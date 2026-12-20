@@ -134,6 +134,8 @@ cite { font-style: italic; }
 .app-ways { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.1rem; margin-top: 1rem; font: 400 0.9375rem/1.4 var(--sans); color: var(--soft); }
 .app-ways .pill { min-height: 2.75rem; padding: 0.4rem 1.4rem; background: var(--accent); color: #17110D; font-size: 0.8125rem; letter-spacing: 0.16em; box-shadow: none; }
 .app-ways > a:not(.pill) { color: var(--accent); }
+.with .app-ways .pill { color: var(--paper); } /* on the page's own paper, not the band's dark */
+.with .app-ways { margin-top: 1.75rem; }
 .app-band :focus-visible { outline-color: var(--accent); }
 @media (prefers-color-scheme: dark) { .app-band { --paper: #231B15; } }
 

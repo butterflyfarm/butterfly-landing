@@ -1,6 +1,6 @@
 // nicety.ink: Nicety's pages at the root of their own address. Files are served first; this answers only what no file
 // does, as worker/index.js does for the farm.
-//   /.well-known/… and /auth/…   plain not-found: kept free, never a page
+//   /.well-known/… and /auth/…   plain not-found: kept free, never a page (the app's own file there is served before this)
 //   /feed.xml                    the passages of the last seven days, newest first, for a feed reader
 //   /books/<book>/<gone passage>/  the Book's page, saying the passage has left it
 //   anything else                the shelf, saying the page is gone
