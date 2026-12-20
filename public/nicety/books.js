@@ -28,8 +28,16 @@
       // with a keyboard to hand, Find is ready to be typed in
       if (v === 'index' && matchMedia('(hover: hover) and (pointer: fine)').matches) find.focus({ preventScroll: true })
     }
-    for (const t of tabs) t.addEventListener('click', (e) => { e.preventDefault(); choose(t.dataset.view); history.replaceState(null, '', t.hash) })
-    const fromHash = () => { const h = location.hash; const v = h === '#lib-shelf' ? 'shelf' : h === '#lib-time' ? 'time' : h === '#lib-index' || /^#ix-/.test(h) ? 'index' : null; if (v) view = v }
+    const plainClick = (e) => !e.button && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey
+    // a day's passage keeps its address; otherwise the view chosen is the address
+    for (const t of tabs) t.addEventListener('click', (e) => { if (!plainClick(e)) return; e.preventDefault(); choose(t.dataset.view); if (!/^#\d/.test(location.hash)) history.replaceState(null, '', t.hash) })
+    const fromHash = () => {
+      const h = location.hash, v = h === '#lib-shelf' ? 'shelf' : h === '#lib-time' ? 'time' : h === '#lib-index' || /^#ix-/.test(h) ? 'index' : null
+      if (v) view = v
+      // a letter of one list shows that list
+      const of = /^#ix-([bw])-/.exec(h)?.[1]
+      if (of) { const b = ixSw.querySelector(`[data-list="${of === 'b' ? 'books' : 'writers'}"]`); if (b && b.getAttribute('aria-pressed') !== 'true') b.click() }
+    }
     const shown = () => parts.index.querySelector('.ix-list:not([hidden])')
     // the list narrowed where it stands: the letters with nothing left go, from the list and from its row of letters
     const narrow = () => {
@@ -50,7 +58,7 @@
     }
     find.addEventListener('input', narrow)
     find.addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter') return
+      if (e.key !== 'Enter' || e.isComposing || e.keyCode === 229) return
       e.preventDefault()
       const left = [...shown().querySelectorAll('.rows > li:not([hidden]) > a')]
       if (left.length === 1) left[0].click(); else find.blur()
@@ -122,6 +130,7 @@
       if (cls !== 'out') return
       // once it has grown, the row moves along no more than it must for the whole of it to be seen; the page stays
       const show = () => {
+        if (!li.classList.contains('out')) return
         const ol = li.parentElement, box = ol.getBoundingClientRect(), at = li.getBoundingClientRect(), fade = 48
         const by = at.left < box.left + 16 ? at.left - box.left - 16 : at.right > box.right - fade ? at.right - box.right + fade : 0
         if (by) ol.scrollBy({ left: by, behavior: calm.matches ? 'auto' : 'smooth' })
@@ -130,7 +139,7 @@
     }
     lib.addEventListener('click', (e) => {
       const a = e.target.closest(`${LINE}, ${SHELF}, ${FOUND}`)
-      if (!a || e.detail === 0) return
+      if (!a || e.detail === 0 || !plainClick(e)) return
       const li = a.closest('li')
       if (li.classList.contains('out') || li.classList.contains('open')) return // the second click opens it
       e.preventDefault(); fall()
@@ -169,7 +178,7 @@
       const big = width >= 640, SHAPE = 1.25, WIDEST = big ? 136 : 84, BETWEEN = big ? 14 : 10, AIR = big ? 16 : 12, EDGE = 16, STEP = 0.64, DROP = big ? 26 : 18
       const YH = 13, CLEAR = 4, ARM = 10, LEAP_YEARS = 300, LEAP = 97, NAME = line === 'writers' ? (big ? 44 : 38) : 0
       const items = [...ol.children], groups = []
-      for (const li of items) { const last = groups.at(-1); if (last && last[0].dataset.year === li.dataset.year && last[0].dataset.at === li.dataset.at) last.push(li); else groups.push([li]) }
+      for (const li of items) { const last = groups[groups.length - 1]; if (last && last[0].dataset.year === li.dataset.year && last[0].dataset.at === li.dataset.at) last.push(li); else groups.push([li]) }
       const middle = width / 2, w = Math.min(WIDEST, Math.floor((middle - EDGE - halfWidth('1813') - CLEAR - ARM - BETWEEN) / 2)), h = Math.round(w * SHAPE) + NAME
       const decor = d.createElement('div'); decor.className = 'tl-decor'; decor.setAttribute('aria-hidden', 'true')
       const put = (cls, css, text) => { const e = d.createElement('span'); e.className = cls; Object.assign(e.style, css); if (text) e.textContent = text; decor.append(e); return e }
@@ -199,7 +208,9 @@
             li.dataset.side = side.left ? 'l' : 'r'
             li.style.setProperty('--tilt', `${(lean * ((pair ? n === 0 : wide === side.left) ? -1 : 1)).toFixed(2)}deg`)
           })
-          foot[side.left ? 'left' : 'right'] = head + (pair ? h + drop : h + drop / 2)
+          // a name that runs to more lines than allowed for keeps the next pictures clear of it
+          const tallest = Math.max(...side.of.map((li, n) => (pair ? (n === (i >> 1) % 2 ? drop : 0) : drop / 2) + (NAME ? li.firstElementChild.offsetHeight : 0)))
+          foot[side.left ? 'left' : 'right'] = head + Math.max(pair ? h + drop : h + drop / 2, tallest)
           const arm = side.left ? { x: x + w - 2, width: middle - clear - (x + w - 2) } : { x: middle + clear, width: x + across - w + 2 - middle - clear }
           put('tl-arm', { top: `${centre}px`, left: `${arm.x}px`, width: `${arm.width}px` })
         }
@@ -220,16 +231,26 @@
     }
     sw.hidden = false
     sw.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) showLine(b.dataset.line) })
+    // names are measured, so again once the typefaces have come
+    if (d.fonts) d.fonts.ready.then(() => { hungAt = null; if (parts.time.hidden) return; if (risen) fall(); hang() })
     if (window.ResizeObserver) new ResizeObserver(() => { if (!parts.time.hidden) hang() }).observe(wall); else addEventListener('resize', () => { if (!parts.time.hidden) hang() })
     // the bar's height, for the places it leads to: each comes to rest just under it
     const tall = () => lib.style.setProperty('--bar', `${bar.offsetHeight}px`)
     tall(); if (window.ResizeObserver) new ResizeObserver(tall).observe(bar); else addEventListener('resize', tall)
     find.parentElement.hidden = false
     lib.classList.add('live')
+    // a letter asked for in the address, once its list is shown
+    const toLetter = () => {
+      if (!/^#ix-/.test(location.hash)) return
+      const g = d.getElementById(location.hash.slice(1))
+      if (g?.hidden) { find.value = ''; narrow() } // a letter asked for is shown whatever was being looked for
+      g?.scrollIntoView({ block: 'start' })
+    }
     fromHash()
     lay(); narrow() // a box the browser filled again on the way back
+    toLetter()
     addEventListener('pageshow', (e) => { if (e.persisted) narrow() })
-    addEventListener('hashchange', () => { fromHash(); lay() })
+    addEventListener('hashchange', () => { fromHash(); lay(); toLetter() })
     // /writers/ opens at the writers' line
     if (lib.dataset.view === 'time' && !location.hash) parts.time.scrollIntoView({ block: 'start' })
   }

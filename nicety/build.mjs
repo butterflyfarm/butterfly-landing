@@ -50,7 +50,7 @@ const allPublished = shelf.books.every((b) => b.published)
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-/** The data's one markup, *italic*, as HTML. `forms`: the taught word's forms to mark. `stage`: bracketed spans are
+/** The data's markup, *italic* (and _italic_, as some of the texts write it), as HTML. `forms`: the taught word's forms to mark. `stage`: bracketed spans are
  *  stage directions (italic, the brackets upright). */
 function rich(text, { forms, stage, sheet } = {}) {
   let s = text
@@ -59,10 +59,11 @@ function rich(text, { forms, stage, sheet } = {}) {
     const any = [...forms].sort((a, b) => b.length - a.length).map(escRe).join('|')
     s = s.replace(new RegExp(`(?<![\\p{L}\\p{N}])(${any})(?![\\p{L}\\p{N}])`, 'giu'), '\u0001$1\u0002')
   }
-  return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>')
+  return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(UNDER, '$1<em>$2</em>').replace(UNDER_IN, '<em>$1</em>')
     .replaceAll('\u0001', sheet ? '<mark><button type="button" popovertarget="word-sheet">' : '<mark>').replaceAll('\u0002', sheet ? '</button></mark>' : '</mark>').replaceAll('\u0003', '<i class="sd">').replaceAll('\u0004', '</i>')
 }
-const plain = (s) => s.replace(/\*([^*]+)\*/g, '$1')
+const UNDER = /(^|[^\p{L}\p{N}_])_(?=\S)([^_\n]+?)(?<=\S)_/gu, UNDER_IN = /(?<=\p{L})_(\p{L}+)_(?![\p{L}\p{N}_])/gu // Par_don_
+const plain = (s) => s.replace(/\*([^*]+)\*/g, '$1').replace(UNDER, '$1$2').replace(UNDER_IN, '$1')
 const paragraphs = (text, cls = '') => text.split(/\n{2,}/).map((p) => `<p${cls ? ` class="${cls}"` : ''}>${rich(p)}</p>`).join('\n')
 /** An opening quotation mark hangs in the margin, as on the app's page. */
 const hang = (html) => html.replace(/^([“‘])/, '<span class="hq">$1</span>')
@@ -106,8 +107,8 @@ function opening(p) {
   const s = p.opening_is_verse ? whole.split('\n')[0].trim() : (whole.match(new RegExp(`^.{12,}?${NOT_SHORT}[.!?…]["”’]?(?=\\s|$)`))?.[0] ?? whole)
   return closed(s.replace(/[,;:—]$/, ''))
 }
-/** A full stop after one of these ends no sentence. */
-const NOT_SHORT = String.raw`(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|Capt|Rev|Hon|vs|etc|i\.e|e\.g))`
+/** A full stop after one of these ends no sentence: nor after an initial (a question after one may). */
+const NOT_SHORT = String.raw`(?<!\b(?:Mr|Mrs|Ms|Dr|St|Messrs|Mme|Mlle|M|Esq|Col|Capt|Rev|Hon|vs|etc|i\.e|e\.g))(?!(?<=\b[A-HJ-Z])\.)`
 /** Close a quotation left open, so the line reads as a line. */
 const closed = (s) => (s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0) ? s + '”' : s
 
@@ -239,7 +240,7 @@ const JS = `/nicety/books.js?v=${await assetHash('books.js')}`
  *  the browser skips (the page is hidden, or drawn already) is let go quietly. */
 const REVEAL = `<script>addEventListener('pagereveal',function(e){var v=e.viewTransition,q=function(){};if(v){v.ready.catch(q);v.finished.catch(q);v.updateCallbackDone.catch(q)}var f=window.navigation&&navigation.activation&&navigation.activation.from;if(!e.viewTransition||!f)return;var at=function(r){var l=document.querySelector('link[rel='+r+']');return l&&l.href===f.url};if(at('prev'))e.viewTransition.types.add('onward');else if(at('next'))e.viewTransition.types.add('back');else{var a=[].find.call(document.querySelectorAll('a.bk[href="'+new URL(f.url).pathname+'"] img'),function(i){var r=i.getBoundingClientRect();return i.offsetParent&&r.bottom>0&&r.top<innerHeight&&r.right>0&&r.left<innerWidth});if(a){var c=function(){a.style.viewTransitionName=''};a.style.viewTransitionName='cover';e.viewTransition.finished.then(c,c)}}})</script>`
 /** The cuts of the typefaces a page shows first, fetched at once so its words are set in them from the start. */
-const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], library: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], writer: ['Newsreader-N48-400'] }
+const FACES = { all: ['Newsreader-N16-400', 'Newsreader-N24-400i', 'NicetySans-600'], shelf: ['Newsreader-N72-380'], library: ['Newsreader-N72-380'], title: ['Newsreader-N72-380'], leaf: ['Newsreader-N16-560'], app: ['Newsreader-N72-380'], 'writer-page': ['Newsreader-N48-400'] }
 
 const LIVE = Boolean(STORE.url || STORE.play)
 const appleHref = (ct) => `${STORE.url}?${STORE.pt ? `pt=${STORE.pt}&` : ''}ct=${ct}&mt=8`
@@ -357,16 +358,18 @@ const kOf = (id) => `k${shelf.books.findIndex((b) => b.id === id)}`
 const calendar = JSON.parse(await readFile(join(HERE, 'data/today.json'), 'utf8'))
 const DAYS_HELD = 120, DAYS_A_FILE = 100
 const bookAt = new Map(shelf.books.map((b, i) => [b.id, i]))
-/** A day as the page holds it: its Book's place on the shelf, the passage's code, its line, and how large it is set. */
+/** A day as the page holds it: its Book's place on the shelf, the passage's code, its line, how large it is set, and
+ *  the word the passage teaches (for the feed, as the line may not hold it). */
 const dayRows = calendar.days.map((at) => {
   const l = calendar.lines[at], i = bookAt.get(l.book)
-  if (!books.get(l.book)?.passages.some((p) => p.code === l.code)) throw new Error(`Today's passage ${l.book}/${l.code} has no page`)
+  const leaf = books.get(l.book)?.passages.find((p) => p.code === l.code)
+  if (!leaf) throw new Error(`Today's passage ${l.book}/${l.code} has no page`)
   const lines = l.text.trim().split(/\n+/).map((x) => x.trim()), longest = Math.max(...lines.map((x) => x.length))
-  return [i, l.code, paras(l.text, (x) => rich(x, { forms: l.mark })), l.text.length > 190 ? 2 : l.text.length > 120 || (lines.length > 1 && longest > 32) ? 1 : 0]
+  return [i, l.code, paras(l.text, (x) => rich(x, { forms: l.mark })), l.text.length > 190 ? 2 : l.text.length > 120 || (lines.length > 1 && longest > 32) ? 1 : 0, (leaf.words.find((w) => w.lead) ?? leaf.words[0]).word]
 })
 const firstHeld = Math.floor((NOW - calendar.turns_at_utc_hour * 36e5) / 864e5) - calendar.first - 1 // a day back, for a slow clock
 const placeOf = (n) => ((n % dayRows.length) + dayRows.length) % dayRows.length
-const held = Array.from({ length: DAYS_HELD }, (_, k) => dayRows[placeOf(firstHeld + k)])
+const held = Array.from({ length: DAYS_HELD }, (_, k) => dayRows[placeOf(firstHeld + k)].slice(0, 4)) // the word is the feed's
 /** The visitor's day, as a place in the calendar, for the page's scripts. */
 const DAY_NOW = `Math.floor((Date.now()-${calendar.turns_at_utc_hour}*36e5)/864e5)-${calendar.first}`
 /** Set out on its Book's cloth: its line, its cover and the way in (the day it is for stands above, in the card's head). Written as a function that stands alone, because
@@ -528,11 +531,12 @@ while(s.getBoundingClientRect().bottom>lim+0.5&&k>least){k=Math.max(least,k*0.94
 function poise(){var f=W.parentNode,c;f.style.paddingTop='';c=getComputedStyle(f);var room=parseFloat(c.minHeight);if(!room)return
 var free=f.getBoundingClientRect().top+room-parseFloat(c.paddingBottom)-Math.max(W.getBoundingClientRect().bottom,f.firstElementChild.getBoundingClientRect().bottom);if(free>1)f.style.paddingTop=parseFloat(c.paddingTop)+free/2+'px'}
 function mark(n,r,label){shown=n;chanced=!!label;s.className='today k'+r[0];head.textContent=label||name(n);back.setAttribute('aria-disabled',chanced||n<=lo);on.setAttribute('aria-disabled',!chanced&&n>=now);fit()}
-function put(n,r,label){if(going)going();var d=fill(r);day.replaceWith(d);day=d;mark(n,r,label)}
+function held(o){var a=document.activeElement,q='a[href],button,[tabindex]';if(!a||!o.contains(a))return function(){};var i=Array.prototype.indexOf.call(o.querySelectorAll(q),a);return function(d){var t=d.querySelectorAll(q)[i]||d.querySelector(q);if(t)t.focus({preventScroll:true})}}
+function put(n,r,label){if(going)going();var d=fill(r),k=held(day);day.replaceWith(d);day=d;k(d);mark(n,r,label)}
 function turnTo(n,r,dir,label){if(going)going();if(still.matches||!s.animate)return put(n,r,label)
 var d=fill(r),old=day,h0=s.getBoundingClientRect().height,x=dir*28,y=dir?0:12,live=[],over=false
 function go(k){live.push(k);return k.finished}
-function swap(){undo=null;if(day!==old)return;d.removeAttribute('style');old.replaceWith(d);day=d;mark(n,r,label)}
+function swap(){undo=null;if(day!==old)return;var k=held(old);d.removeAttribute('style');old.replaceWith(d);day=d;k(d);mark(n,r,label)}
 function stop(){live.forEach(function(k){k.cancel()});live=[]}
 going=function(){over=true;stop();swap();s.style.overflow='';going=null}
 undo=function(){over=true;stop();if(day!==d)d.remove();s.style.overflow='';going=undo=null}
@@ -540,10 +544,11 @@ d.style.cssText='position:absolute;inset:0 0 auto;visibility:hidden;pointer-even
 Promise.race([d.querySelector('img').decode().catch(function(){}),new Promise(function(f){setTimeout(f,600)})]).then(function(){if(over)return
 return Promise.all([go(old.animate([{opacity:1,transform:'none'},{opacity:0,transform:'translate('+-x+'px,'+-y/2+'px)'}],{duration:160,easing:'ease-in',fill:'forwards'})),go(head.animate([{opacity:1},{opacity:0}],{duration:120,fill:'forwards'}))]).then(function(){if(over)return
 stop();swap();var h1=s.getBoundingClientRect().height;s.style.overflow='clip'
-go(s.animate([{height:h0+'px'},{height:h1+'px'}],{duration:340,easing:E}));go(head.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'}))
+go(s.animate([{height:h0+'px'},{height:h1+'px'}],{duration:340,easing:E})).catch(function(){});go(head.animate([{opacity:0},{opacity:1}],{duration:260,easing:'ease-out'})).catch(function(){})
 return go(d.animate([{opacity:0,transform:'translate('+x+'px,'+y+'px)'},{opacity:1,transform:'none'}],{duration:380,delay:40,easing:E,fill:'backwards'})).then(function(){if(!over){s.style.overflow='';going=null}})})}).catch(function(){})}
-function show(n,how,dir){aim=n;aimC=false;var my=++turn;if(n===shown&&!chanced){if(undo)undo();return}
-row(n).then(function(r){if(my!==turn)return;dir==null?put(n,r):turnTo(n,r,dir);if(how){var u=n===now?location.pathname+location.search:'#'+iso(n);if(u!==(n===now?location.pathname+location.search+location.hash:location.hash))history[how](null,'',u)}},function(){if(my!==turn)return;aim=shown;aimC=chanced;if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
+function addr(n,how){var u=n===now?location.pathname+location.search:'#'+iso(n);if(u!==(n===now?location.pathname+location.search+location.hash:location.hash))history[how](null,'',u)}
+function show(n,how,dir){aim=n;aimC=false;var my=++turn;if(n===shown&&!chanced){if(undo)undo();if(how&&/^#\\d/.test(location.hash))addr(n,how);return}
+row(n).then(function(r){if(my!==turn)return;dir==null?put(n,r):turnTo(n,r,dir);if(how)addr(n,how)},function(){if(my!==turn)return;aim=shown;aimC=chanced;if(n===now&&shown==null)put(n,T[(n%T.length+T.length)%T.length])})}
 function step(k){if(aim==null)return;if(aimC)return k>0&&show(now,'pushState',1);var n=aim+k;if(n<=now&&(k>0||n>=lo))show(n,'pushState',k)}
 function chance(){var c=((aim||0)%L+L)%L,m=Math.floor(Math.random()*(L-1)),my=++turn;if(m>=c)m++;aim=m;aimC=true
 if(!still.matches&&die.animate)die.animate([{transform:'rotate(0)'},{transform:'rotate(1turn)'}],{duration:520,easing:E})
@@ -658,9 +663,9 @@ function quotation(p, sheet = false) {
   if (p.turns?.length) return p.turns.map((t) => `<div class="turn"><p class="speaker">${esc(t.speaker)}</p>\n${body(t.body, verse, opts)}</div>`).join('\n')
   return body(p.text, verse, opts)
 }
-/** A paraphrase's lines; a line that is only a name and a colon is its speaker. */
-function paraphrase(text) {
-  return text.replace(/^\n+|\s+$/g, '').split(/\n{2,}/).map((block) => `<p class="v">${block.split('\n').map((l) => /^[\p{Lu}][\p{L} .’'-]{0,30}:$/u.test(l) ? `<span class="speaker">${esc(l.slice(0, -1))}</span>` : verseLine(l)).join('\n')}</p>`).join('\n')
+/** A paraphrase's lines; a line that is only one of the passage's speakers and a colon is that speaker. */
+function paraphrase(text, said = []) {
+  return text.replace(/^\n+|\s+$/g, '').split(/\n{2,}/).map((block) => `<p class="v">${block.split('\n').map((l) => /:$/.test(l) && said.includes(l.slice(0, -1)) ? `<span class="speaker">${esc(l.slice(0, -1))}</span>` : verseLine(l)).join('\n')}</p>`).join('\n')
 }
 
 /** A note to the studio, written on the page it is about: the app's *A note to us*, sent by the page's own script to
@@ -737,7 +742,7 @@ ${open ? '</section>' : '</details>'}`
   const speaks = said.length ? new RegExp(`^(?:${said.map(escRe).join('|')}): `) : /(?!)/
   const pe = p.plain_english && `<details class="plain">
 <summary>Plain English</summary>
-${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.map((g) => `<div class="o" aria-hidden="true">${body(g.original.replace(/^\n+|\s+$/g, '').replace(speaks, ''), true)}</div><div class="p">${paraphrase(g.paraphrase)}</div>`).join('\n')}</div>` : `<div class="p">${paraphrase(p.plain_english)}</div>`}
+${p.plain_english_groups?.length ? `<div class="pairs">${p.plain_english_groups.map((g) => `<div class="o" aria-hidden="true">${body(g.original.replace(/^\n+|\s+$/g, '').replace(speaks, ''), true)}</div><div class="p">${paraphrase(g.paraphrase, said)}</div>`).join('\n')}</div>` : `<div class="p">${paraphrase(p.plain_english, said)}</div>`}
 </details>`
   const credit = [esc(p.credit.writer), `<cite>${esc(p.credit.work)}</cite>`, p.part && !/^[^a-z]+$/.test(p.part) ? esc(p.part) : null, p.credit.translator ? `tr. ${esc(p.credit.translator)}` : null].filter(Boolean).join(', ')
   const size = hasVerse(p.text) || p.turns?.length ? '' : p.text.length <= 150 ? ' short' : p.text.length <= 330 ? ' middling' : ''
@@ -1084,6 +1089,7 @@ function posterLines(p) {
   } else if (!verse) s = blocks.map((b) => b.replace(/\s*\n\s*/g, ' ')).join('\n')
   // a sentence cut short inside its italics closes them
   if ((s.match(/\*/g)?.length ?? 0) % 2) s += '*'
+  if ((s.match(/_/g)?.length ?? 0) % 2) s += '_'
   if ((s.match(/“/g)?.length ?? 0) > (s.match(/”/g)?.length ?? 0)) s += '”'
   return { html: rich(s, { forms: p.marked, stage: !!p.turns?.length }).replace(/\n+/g, '<br>'), verse }
 }
@@ -1099,7 +1105,7 @@ for (const b of books.values()) {
   const about = `Read ${b.passages.length} passages from ${b.title} by ${b.writer.name}${b.translator ? `, translated by ${b.translator}` : ''}. Each teaches a word, from “${wordOf(b.passages[0])}” to “${wordOf(b.passages.at(-1))}”.`
   const bookLd = ld({
     '@context': 'https://schema.org', '@type': 'Book', name: b.title, author: { '@type': 'Person', name: b.writer.name },
-    ...(b.year ? { datePublished: String(b.year) } : {}), url: SITE + at, image: SITE + bookImage(b.id),
+    ...(b.year && !/BC.*AD/.test(b.date ?? '') ? { datePublished: String(b.year) } : {}), url: SITE + at, image: SITE + bookImage(b.id),
   }) + crumbs(['Nicety', '/nicety/'], [b.title, at])
   add(at, page({ path: at, kind: 'title', world, title: `${b.title}, by ${b.writer.name} | Nicety`, description: about, image: bookPoster, main: bookPage(b), head: bookLd }))
   add(`${at}left/`, page({

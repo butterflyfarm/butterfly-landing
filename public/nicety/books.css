@@ -53,7 +53,7 @@ body.room {
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 body {
-  margin: 0; overflow-x: clip; background: var(--paper); color: var(--ink);
+  margin: 0; overflow-x: clip; overflow-wrap: break-word; background: var(--paper); color: var(--ink);
   font: 400 1.125rem/1.6 var(--serif); font-variant-numeric: oldstyle-nums;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
@@ -175,7 +175,8 @@ cite { font-style: italic; }
 .days .die circle { fill: currentColor; stroke: none; }
 .days .die { margin-right: 0.25rem; }
 .days button:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
-.days [aria-disabled="true"] { opacity: 0.3; cursor: default; }
+.days [aria-disabled="true"] { border-color: color-mix(in srgb, currentColor 9%, transparent); cursor: default; }
+.days [aria-disabled="true"] svg { opacity: 0.3; }
 .days [aria-disabled="true"]:hover { background: none; }
 .all-writers { margin: 2rem 0 0; text-align: center; }
 .today-book { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto auto; align-items: end; gap: 0 1.1rem; margin-top: 1.1rem; }
@@ -384,23 +385,16 @@ cite { font-style: italic; }
 }
 @media print { .lib-bar, .tl-switch, .mood-go { display: none; } .covers { flex-wrap: wrap; overflow: visible; } }
 
-.case { list-style: none; margin: 0.5rem calc(-1 * var(--side)) 0; padding: 0 var(--side); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow-x: clip; }
 .bk { display: block; min-width: 0; padding: 0 clamp(0.45rem, 1.5vw, 1.1rem); text-decoration: none; }
 .stand { position: relative; display: flex; align-items: flex-end; padding-top: 2rem; }
 .stand > * { display: block; width: 100%; transform-origin: 50% 100%; }
 /* the ledge runs the width of the case under every row */
 .stand::after { content: ""; position: absolute; left: -100vw; right: -100vw; top: 100%; height: 0.7rem; background: var(--ledge); box-shadow: 0 0.7rem 0.9rem -0.35rem rgb(var(--shade) / 0.45); }
-.cap { display: block; padding: 1.5rem 0 0.6rem; text-align: center; }
-.cap .t { display: block; font: 400 1.0625rem/1.25 var(--serif); color: var(--ink); text-wrap: balance; }
-.cap .w, .cap .n { display: block; margin-top: 0.35rem; font: 600 0.75rem/1.35 var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--faint); }
 /* a Book not yet written out for the web: on the shelf, a little further back */
 .bk.soon .stand > * { opacity: 0.7; }
-.bk.soon .cap .t { color: var(--soft); }
 a.bk:hover .t, a.portrait:hover .n { color: var(--accent); }
 
-/* by writer: a portrait in its gilt frame on the ledge, the writer's Books beside it */
-.by-writer { display: flex; flex-wrap: wrap; --w: clamp(5.2rem, 23vw, 8.25rem); }
-.cap .n { color: var(--accent); }
+/* a portrait in its gilt frame */
 .frame { display: block; padding: 0.22rem; background: #E9DFC8; border: 0.26rem solid #C9A85C; box-shadow: inset 0 0 0 1px #3B2C1A, 0 0.9rem 1.3rem -0.6rem rgb(var(--shade) / 0.6); }
 .frame img { display: block; width: 100%; height: auto; }
 
@@ -591,11 +585,11 @@ details > summary::after { content: "+"; font-size: 1rem; letter-spacing: 0; }
 details[open] > summary::after { content: "\2212"; }
 .plain { margin-top: 0.5rem; }
 /* beside Plain English, as the app has its Listen there: the passage is heard only in the app */
-.under { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: start; margin-top: 0.5rem; }
-.under > details { grid-area: 1 / 1 / 2 / 3; margin-top: 0; }
-.under > .listen { grid-area: 1 / 2; position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); text-decoration: none; }
+.under { display: flex; flex-wrap: wrap; align-items: start; column-gap: 1.25rem; margin-top: 0.5rem; }
+.under > details { flex: 1 1 auto; min-width: 0; margin-top: 0; }
+.under > .listen { margin-left: auto; position: relative; display: inline-flex; align-items: center; min-height: 2.75rem; font: 600 0.75rem/1.5 var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); text-decoration: none; }
 .under > .listen:hover { text-decoration: underline; text-decoration-color: var(--uline); text-underline-offset: 0.25em; }
-.under > .listen:only-child { grid-column: 1 / 3; }
+.under > .listen:only-child { margin-left: 0; }
 .plain .p { font-size: 1.125rem; line-height: 1.6; }
 .plain > .p { padding-left: 1rem; border-left: 2px solid var(--rule); }
 .plain .v + .v { margin-top: 0.9em; }
@@ -617,7 +611,7 @@ details[open] > summary::after { content: "\2212"; }
 .entry:not(.lead) dfn { font-size: 2rem; }
 .fine { margin-top: 2.5rem; padding: 1.4rem 1.5rem 1.1rem; background: var(--surface); border: 1px solid var(--hairline); border-radius: 0.7rem; }
 .fine p { margin: 0.8rem 0 0; font-size: 1.0625rem; line-height: 1.6; }
-.close-words { font: 400 1.5rem/1.3 var(--display) !important; margin-top: 0.4rem !important; }
+.close-words { min-width: 0; overflow-wrap: anywhere; font: 400 1.5rem/1.3 var(--display) !important; margin-top: 0.4rem !important; }
 .close-words b { font-weight: 400; font-style: italic; color: var(--accent); }
 .close-words i { font-style: normal; color: var(--faint); }
 details.fine { padding: 0; }
@@ -672,12 +666,10 @@ details.fine + .fine, .fine + details.fine { margin-top: 1rem; }
 .intro { margin-top: 2rem; }
 .intro p { margin: 0 0 1em; font-size: 1.1875rem; line-height: 1.65; }
 .writer section { margin-top: 3rem; }
-.case.small { display: flex; flex-wrap: wrap; }
-.case.small > div { width: clamp(7.5rem, 33%, 9.5rem); }
 .their { list-style: none; margin: 1.5rem 0 0; padding: 0; }
 .wband { margin: 2.5rem calc(-1 * var(--side)) 0.5rem; padding: 2rem var(--side) 2.2rem; border-radius: 0; }
 .wband blockquote { font-size: clamp(1.5rem, 6.4vw, 2.25rem); }
-@media (min-width: 44em) { .wband { margin-inline: -4rem; padding-inline: 4rem; border-radius: 1rem; } .wband .band-cover { right: 2rem; } }
+@media (min-width: 44em) { .wband { margin-inline: -4rem; padding-inline: 4rem; border-radius: 1rem; } .wband .band-cover { right: 2rem; } .wband blockquote { padding-right: clamp(3rem, 13vw - 1rem, 8.5rem); } }
 /* a print on its own cream card, the same by day and by night */
 .print { display: block; width: 9rem; margin: 0 0 1.4rem; padding: 0.3rem; background: #F7EFDC; border: 1px solid #C9B88F; border-radius: 0.35rem; box-shadow: 0 0.9rem 1.4rem -0.7rem rgb(var(--shade) / 0.6); rotate: -1.5deg; }
 .print img { display: block; width: 100%; height: auto; border-radius: 0.15rem; }
@@ -874,16 +866,10 @@ body.k-app {
   .front .today-wrap { width: 100%; margin: 0; }
   .front .today { padding: 1.5rem 1.75rem 1.75rem; }
 }
-@media (min-width: 30em) { .case { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 37em) { .case { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (min-width: 56em) { .case { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
-@media (min-width: 75em) { .case { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
-.case.small { display: flex; }
 @media (max-width: 30em) {
   .entries a { grid-template-columns: 1.9rem minmax(0, 1fr); }
   .entries .wd { grid-column: 2; grid-row: 1; text-align: left; }
   .entries .o { grid-column: 2; grid-row: 2; }
-  .cap .t { font-size: 1rem; }
 }
 /* Plain English beside the original, where there is room for both */
 @media (min-width: 64em) {
@@ -960,9 +946,9 @@ body.k-app {
 .kinds button:hover { border-color: var(--accent); }
 .kinds [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 /* The outline of a thing to type in or to choose: plain enough to be seen as one (3 to 1 on every Book's paper). */
-.note-form textarea, .note-form input[type=email], .kinds button, .tabs button, .choices button, .pill.quiet { border-color: var(--faint); }
+.note-form textarea, .note-form input[type=email], .lib-find input, .kinds button, .tabs button, .choices button, .pill.quiet { border-color: var(--faint); }
 @supports (color: color-mix(in srgb, red, blue)) {
-  .note-form textarea, .note-form input[type=email], .kinds button, .tabs button, .choices button, .pill.quiet { border-color: color-mix(in srgb, var(--ink) 60%, var(--paper)); }
+  .note-form textarea, .note-form input[type=email], .lib-find input, .kinds button, .tabs button, .choices button, .pill.quiet { border-color: color-mix(in srgb, var(--ink) 60%, var(--paper)); }
 }
 .kinds button:hover, .tabs button:hover, .choices button:hover, .pill.quiet:hover { border-color: var(--accent); }
 .kinds [aria-pressed="true"], .tabs [aria-pressed="true"] { border-color: var(--ink); }
@@ -1023,8 +1009,9 @@ body.k-app {
 
 @media print {
   .top, .foot nav, .english, .onward, .to-shelves, .app-line, .skip, details > summary::after { display: none; }
-  body, body.room { background: #fff; color: #000; }
   body::before { display: none; }
+  /* black on white, whatever the Book's or the page's colours */
+  *, *::before, *::after { background: transparent !important; color: #000 !important; box-shadow: none !important; text-shadow: none !important; }
 }
 
 #note-form { scroll-margin-top: 1.5rem; }

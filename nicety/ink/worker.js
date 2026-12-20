@@ -46,7 +46,7 @@ async function feed(env, url, method) {
   const when = (n) => new Date((about.first + n) * 864e5 + about.hour * 36e5).toISOString()
   const entries = days.map(([n, r]) => {
     const [id, title, writer] = about.books[r[0]], link = `${site}${about.at}${id}/${r[1]}/`
-    const word = (/<mark>(.*?)<\/mark>/.exec(r[2])?.[1] ?? '').replace(/<[^>]+>/g, '')
+    const word = r[4] ?? (/<mark>(.*?)<\/mark>/.exec(r[2])?.[1] ?? '').replace(/<[^>]+>/g, '')
     const day = new Date((about.first + n) * 864e5).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
     const line = r[2].replace(/<\/span><span class="para">/g, '</p><p>').replace(/<\/?span[^>]*>/g, '')
     const html = `<blockquote><p>${line}</p></blockquote><p>${xml(writer)}, <cite>${xml(title)}</cite></p><p><a href="${link}">Read this passage</a></p>`
