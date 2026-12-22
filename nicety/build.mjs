@@ -296,7 +296,7 @@ ${kind === 'leaf' ? `<script>try{var z=+localStorage.getItem('nicety-text');if(z
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}${image ?? `/nicety/img/link-preview${INK ? '-ink' : ''}.jpg`}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt)}">` : ''}${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta property="og:image" content="${SITE}${image ?? `/nicety/img/link-preview${INK ? '-ink' : ''}.jpg`}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt.replace(/\s*\n\s*/g, ' '))}">` : ''}${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
 <meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
