@@ -1231,7 +1231,10 @@ for (const [name, title, description] of [
 }
 
 // A friend's passages, shared from the app's Settings (https://nicety.ink/with/#<key>/<number a day>): with the app the
-// link opens it; without, this says what the link is. It reads nothing from the address: the key stays after the #.
+// link opens it; without, this says what the link is. A chat app's own browser never hands the link to the app, so on a
+// phone the page offers to open it there: nicety://with/ and the page's # unchanged, which the app reads (lib/web-links.ts,
+// linkedPath) and asks about before taking. The page cannot tell whether the app is installed, so the ways to get it stay
+// beside. Nothing is read from the address but in the page: the key stays after the #, which no server is sent.
 add('/nicety/with/', page({
   path: '/nicety/with/', kind: 'text', noindex: true, banner: true, title: 'The same passages | Nicety',
   description: 'A friend has shared the passages they get from Nicety.',
@@ -1240,6 +1243,7 @@ add('/nicety/with/', page({
 <p class="lede">A friend has shared the passages they get from Nicety.</p>
 <p>Nicety can send you a short passage from one of its Books up to four times a day. Open this link on a phone with Nicety to get the same passages as your friend, at the same times.</p>
 <p class="app-ways">${stores('with', ' class="pill"') ?? `<a class="pill" href="/nicety/app/">Try a lesson</a> <span>${SOON}</span>`}</p>
+<script>(function(){var h=location.hash,w=document.querySelector('.with .app-ways');if(!w||h.length<2||!/iPhone|iPod|Android/.test(navigator.userAgent))return;var a=document.createElement('a');a.className='pill';a.href='nicety://with/'+h;a.textContent='Open in Nicety';[].forEach.call(w.querySelectorAll('.pill'),function(p){p.classList.remove('pill')});w.insertBefore(a,w.firstChild)})()</script>
 </article>`,
 }), false)
 
