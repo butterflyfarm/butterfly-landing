@@ -394,13 +394,16 @@ function hueOrder(list) {
 const shelves = { lines: new Map(shelf.books.map((b) => [b.id, lineOf(b)]).filter(([, l]) => l)) }
 
 // ---------------------------------------------------------------- the Library
-// Every way to a Book under one bar: a search, the moods, and three views of the hundred, one shown at a time.
-//   The shelf: a ledge for each mood, a print of things from its Books at its head (nicety/moods/), and the Books
-//     stood on it face out in the app's order (as the app shows them when a mood is chosen), moved along by a
+// Every way to a Book under one bar: a search, the shelves, and three views of the hundred, one shown at a time.
+//   The shelf: a ledge for each of the app's shelves, by form (novels, plays, poetry…; 23 Dec 2026, as the app has
+//     them), a print of things from its Books at its head (nicety/moods/), and the Books stood on it face out in the
+//     order the app gives (`books` of each shelf in shelf.json, its first three chosen by hand), moved along by a
 //     finger, the wheel or its arrows.
 //   The line of years, as the app hangs it (lib/book-timeline.ts there): the covers, newest at the head, turn about to
 //     left and right of a brass line that carries the years; or the writers' portraits at the years they were born.
-//   Find: the titles, or the writers with their Books, in the order of the alphabet, narrowed by what is typed.
+//   Find: the titles, or the writers with their Books, in the order of the alphabet, narrowed by what is typed: as
+//     the app finds (lib/library-views.ts, finds), a word beginning a title's or writer's word, or from its fourth
+//     letter a word of the kinds of book it is (`finds` in shelf.json: *mystery*, *love story*).
 // What is typed puts the Books (and writers) that answer it in a list under the bar, in place of
 // the view. Without the script the three views stand one after another.
 // The home page carries the Library below today's passage; /books/ and /writers/ carry it alone, /writers/ opened at
@@ -413,13 +416,13 @@ const lineYear = (b) => { const era = b.year < 0 ? `${-b.year} BC` : b.year < 10
 const LIB = (() => {
   const named = [...writers.values()].map((w) => ({ w, born: bornOf(w), books: w.books.filter((id) => bookAt.has(id)) })).filter((x) => x.books.length)
   const born = [...named].sort((a, b) => a.born.year - b.born.year)
-  return { eldest: born[0].w.name, youngest: born.at(-1).w.name, named, moods: shelf.tags.map((t) => ({ ...t, books: shelf.books.filter((b) => b.tags.includes(t.id)) })) }
+  return { eldest: born[0].w.name, youngest: born.at(-1).w.name, named, moods: shelf.tags.map((t) => ({ ...t, books: t.books.map((id) => shelf.books.find((b) => b.id === id)).filter(Boolean) })) }
 })()
 function library({ view = 'shelf', line = 'books', top = 'h2' } = {}) {
   const { named, moods } = LIB
   const dateOf = (b) => titleDate(b) || ''
   const press = (on) => `aria-pressed="${on}"`
-  // the shelf: a row of covers for each mood
+  // the shelf: a row of covers for each of the app's shelves
   const cover = (b) => { const label = esc(`${b.title}, ${b.writer}`); const hash = [...b.id].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 997, 7); return `<li class="${kOf(b.id)}" style="--s:${(0.92 + (hash % 9) / 100).toFixed(2)}">${b.published ? `<a href="/nicety/books/${b.id}/" aria-label="${label}">` : `<span class="soon" role="img" aria-label="${label}">`}<span class="mc">${picture('covers', b.id, { sizes: '(min-width: 56em) 9.5rem, 6.5rem' })}</span>${b.published ? '</a>' : '</span>'}</li>` }
   const rows = moods.map((m) => `<section class="mood-row" aria-labelledby="mood-${m.id}">
 <div class="mood-head"><h4 id="mood-${m.id}">${esc(m.title)}</h4><span class="mood-n">${count(m.books.length, 'Book')}</span><span class="mood-go" hidden><button type="button" data-go="-1" aria-label="Back along ${esc(m.title)}">‹</button><button type="button" data-go="1" aria-label="On along ${esc(m.title)}">›</button></span></div>
@@ -451,8 +454,8 @@ ${[...groups].map(([l, es]) => `<div class="ix-l" id="ix-${id}-${l}"><h4 aria-hi
   // each a row as the search's are: the cover (or the face), the title (or the name), and who and when
   const thumb = (kind, id) => `<img src="/nicety/img/${kind}/${id}-${kind === 'covers' ? 360 : 400}.avif" width="${kind === 'covers' ? 360 : 400}" height="${kind === 'covers' ? 450 : 500}" alt="" loading="lazy" decoding="async">`
   const rowOf = (href, pic, name, more) => `${href ? `<a href="${href}">` : '<span>'}${pic}<span class="fn">${name}</span><span class="fd">${more}</span>${href ? '</a>' : '</span>'}`
-  const byTitle = alphabet('b', shelf.books.map((b) => ({ k: key(b.title), html: `<li data-b="${b.id}" data-find="${esc(findable(`${b.title} ${b.writer}`))}">${rowOf(b.published && `/nicety/books/${b.id}/`, thumb('covers', b.id), `<cite>${esc(b.title)}</cite>`, `${esc(b.writer)}, ${esc(dateOf(b))}`)}</li>` })))
-  const byWriter = alphabet('w', named.map(({ w, books: ids }) => ({ k: key(sortOf(w)), html: `<li class="who" data-w="${w.id}" data-find="${esc(findable(`${w.name} ${sortOf(w)} ${ids.map((id) => shelf.books.find((b) => b.id === id)?.title ?? '').join(' ')}`))}">${rowOf(`/nicety/writers/${w.id}/`, existsSync(join(OUT, 'img/writers', `${w.id}.jpg`)) ? thumb('writers', w.id) : `<span class="wi" aria-hidden="true">${esc(w.name[0])}</span>`, esc(sortOf(w)), esc(w.dates ?? ''))}<ul class="ix-of">${ids.map((id) => shelf.books.find((b) => b.id === id)).filter(Boolean).sort((a, b) => a.year - b.year).map((b) => `<li>${titled(b)}</li>`).join('')}</ul></li>` })))
+  const byTitle = alphabet('b', shelf.books.map((b) => ({ k: key(b.title), html: `<li data-b="${b.id}" data-find="${esc(findable(`${b.title} ${b.writer}`))}" data-kinds="${esc(findable(b.finds ?? ''))}">${rowOf(b.published && `/nicety/books/${b.id}/`, thumb('covers', b.id), `<cite>${esc(b.title)}</cite>`, `${esc(b.writer)}, ${esc(dateOf(b))}`)}</li>` })))
+  const byWriter = alphabet('w', named.map(({ w, books: ids }) => ({ k: key(sortOf(w)), html: `<li class="who" data-w="${w.id}" data-find="${esc(findable(`${w.name} ${sortOf(w)} ${ids.map((id) => shelf.books.find((b) => b.id === id)?.title ?? '').join(' ')}`))}" data-kinds="${esc(findable(ids.map((id) => shelf.books.find((b) => b.id === id)?.finds ?? '').join(' ')))}">${rowOf(`/nicety/writers/${w.id}/`, existsSync(join(OUT, 'img/writers', `${w.id}.jpg`)) ? thumb('writers', w.id) : `<span class="wi" aria-hidden="true">${esc(w.name[0])}</span>`, esc(sortOf(w)), esc(w.dates ?? ''))}<ul class="ix-of">${ids.map((id) => shelf.books.find((b) => b.id === id)).filter(Boolean).sort((a, b) => a.year - b.year).map((b) => `<li>${titled(b)}</li>`).join('')}</ul></li>` })))
   const I = view === 'index' && line === 'writers'
   const VIEWS = [['shelf', 'Shelf'], ['time', 'Time'], ['index', 'Find']]
   return `<section class="library" id="shelves" aria-labelledby="lib-h" data-view="${view}">
@@ -476,7 +479,7 @@ ${faces}
 </div>
 </div>
 <div class="lib-part ix" id="lib-index">
-<div class="part-head find-head"><h3 class="sr">Find</h3><p class="lib-find" hidden><label class="sr" for="find">A title or a writer</label><input id="find" type="search" placeholder="A title or a writer" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span class="lib-count" role="status"></span></p><p class="tl-switch ix-switch" role="group" aria-label="List" hidden><button type="button" data-list="books" ${press(!I)}>By Book</button><button type="button" data-list="writers" ${press(I)}>By writer</button></p></div>
+<div class="part-head find-head"><h3 class="sr">Find</h3><p class="lib-find" hidden><label class="sr" for="find">A title, a writer or a kind of book</label><input id="find" type="search" placeholder="A title, a writer, a mystery" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><span class="lib-count" role="status"></span></p><p class="tl-switch ix-switch" role="group" aria-label="List" hidden><button type="button" data-list="books" ${press(!I)}>By Book</button><button type="button" data-list="writers" ${press(I)}>By writer</button></p></div>
 <div class="ix-list" data-list="books"${I ? ' hidden' : ''}>
 ${byTitle}
 </div>
@@ -1250,7 +1253,7 @@ add('/nicety/with/', page({
 // Every Book, for a reader who came for one: the Library alone.
 add('/nicety/books/', page({
   path: '/nicety/books/', kind: 'library', title: 'The Library | Nicety', head: shelfCss(),
-  description: `All ${shelf.books.length} Books on Nicety: by mood, down the years, and from A to Z.`,
+  description: `All ${shelf.books.length} Books on Nicety: shelf by shelf, down the years, and from A to Z.`,
   main: `${library({ top: 'h1' })}\n${appBand}`,
 }))
 

@@ -12,6 +12,7 @@
     const none = parts.index.querySelector('.lib-none')
     const tabs = [...lib.querySelectorAll('.lib-views a')], entries = [...lib.querySelectorAll('.ix li[data-find]')]
     const calm = matchMedia('(prefers-reduced-motion: reduce)')
+    const JOINING = new Set(['a', 'an', 'the', 'of', 'for', 'about', 'and', 'book', 'books'])
     const fold = (s) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/[‘’]/g, "'").toLowerCase().replace(/[^\p{L}\p{N}']+/gu, ' ').trim()
     let view = lib.dataset.view
     const lay = () => {
@@ -43,7 +44,13 @@
     const narrow = () => {
       fall()
       const q = fold(find.value).split(' ').filter(Boolean)
-      for (const li of entries) li.hidden = q.length > 0 && !q.every((w) => li.dataset.find.includes(' ' + w))
+      // as the app finds (lib/library-views.ts): every word begins a word of the title or writer, or, from its fourth
+      // letter, of the kinds of book it is; joining words alone ask for no kind
+      const kind = q.filter((w) => !JOINING.has(w))
+      for (const li of entries) {
+        const named = (w) => li.dataset.find.includes(' ' + w)
+        li.hidden = q.length > 0 && !q.every(named) && !(kind.length > 0 && kind.every((w) => named(w) || (w.length >= 4 && li.dataset.kinds.includes(' ' + w))))
+      }
       for (const g of parts.index.querySelectorAll('.ix-l')) {
         const empty = !g.querySelector('.rows > li:not([hidden])')
         g.hidden = empty

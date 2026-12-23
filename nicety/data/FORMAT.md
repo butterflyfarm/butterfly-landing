@@ -8,7 +8,9 @@ Nicety's `docs/notes/2026-12-14-website-nicety-page-draft.md`.
 
 - `shelf.json`: `books`, every Book on the app's shelf in the shelf's order (`id`, `title`, `writer_id`, `writer`,
   `writer_sort` for an A–Z by surname, `year`, `date` to show where present, `translator`, `color`, `passages`, `tags`,
-  and `published`: whether its pages are written here); `tags`, the shelves a Book can be found on (`id`, `title`).
+  and `published`: whether its pages are written here); `tags`, the Library's shelves in order (`id`, `title`, and `books`: its
+  Books' ids in the order they stand on it; since 23 Dec 2026 a shelf is a form and a Book stands on one, so its own
+  `tags` holds one). A Book's `finds` is the kinds of book Find knows it as (*mystery detective story*; may be empty).
   List an unpublished Book on the shelf only if the site wants to show what is coming.
   Each Book has `line`: its one line for the shelf (`code`, the passage it is quoted from, to link to; `text`, whole
   sentences or whole verse lines from that passage, verse with its line breaks, at most about 125 characters, `*word*`
