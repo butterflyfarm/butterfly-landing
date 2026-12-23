@@ -275,6 +275,8 @@ function portrait(id, name, opts, cls = '') {
 // Safari's own banner, Get or Open, where a link from the app may land: a Book, a passage, a friend's key (the app opens
 // these itself where it is installed: nicety/ink/well-known/apple-app-site-association)
 const APP_STORE_ID = '6835113201'
+/** the picture a friend's invitation shows in a chat, 1200 by 630 (nicety/invitation.mjs): a new name when it is redrawn */
+const READ_WITH_ME = '/nicety/img/read-with-me.jpg'
 function page({ path, title, description, world, kind, head = '', early = '', main, image, noindex = false, canonical = path, stage, imageAlt, banner = kind === 'title' || kind === 'leaf' }) {
   const url = SITE + canonical
   const paper = stage ? { light: { paper: stage }, dark: { paper: stage } } : world ?? ROOM
@@ -296,8 +298,8 @@ ${kind === 'leaf' ? `<script>try{var z=+localStorage.getItem('nicety-text');if(z
 <meta property="og:url" content="${url}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
-<meta property="og:image" content="${SITE}${image ?? `/nicety/img/link-preview${INK ? '-ink' : ''}.jpg`}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt.replace(/\s*\n\s*/g, ' '))}">` : ''}${image && !image.includes('/posters/') ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
-<meta name="twitter:card" content="${image && !image.includes('/posters/') ? 'summary' : 'summary_large_image'}">
+<meta property="og:image" content="${SITE}${image ?? `/nicety/img/link-preview${INK ? '-ink' : ''}.jpg`}">${imageAlt ? `\n<meta property="og:image:alt" content="${esc(imageAlt.replace(/\s*\n\s*/g, ' '))}">` : ''}${image && !image.includes('/posters/') && image !== READ_WITH_ME ? '' : '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">'}
+<meta name="twitter:card" content="${image && !image.includes('/posters/') && image !== READ_WITH_ME ? 'summary' : 'summary_large_image'}">
 <link rel="icon" type="image/png" href="/nicety/img/icon-book.png">
 <link rel="apple-touch-icon" href="/nicety/img/icon-book.png">
 ${early}${[...FACES.all, ...(FACES[kind] ?? [])].map((f) => `<link rel="preload" as="font" type="font/woff2" href="/nicety/fonts/${f}.woff2" crossorigin>`).join('\n')}
@@ -1233,22 +1235,46 @@ for (const [name, title, description] of [
   add(`/nicety/${name}/`, page({ path: `/nicety/${name}/`, kind: 'text', title, description, main: `<article class="text">\n${head}${words}</article>` }))
 }
 
-// A friend's passages, shared from the app's Settings (https://nicety.ink/with/#<key>/<number a day>): with the app the
-// link opens it; without, this says what the link is. A chat app's own browser never hands the link to the app, so on a
-// phone the page offers to open it there: nicety://with/ and the page's # unchanged, which the app reads (lib/web-links.ts,
-// linkedPath) and asks about before taking. The page cannot tell whether the app is installed, so the ways to get it stay
-// beside. Nothing is read from the address but in the page: the key stays after the #, which no server is sent.
-add('/nicety/with/', page({
-  path: '/nicety/with/', kind: 'text', noindex: true, banner: true, title: 'The same passages | Nicety',
-  description: 'A friend has shared the passages they get from Nicety.',
-  main: `<article class="text with">
-<h1>The same passages</h1>
-<p class="lede">A friend has shared the passages they get from Nicety.</p>
-<p>Nicety can send you a short passage from one of its Books up to four times a day. Open this link on a phone with Nicety to get the same passages as your friend, at the same times.</p>
-<p class="app-ways">${stores('with', ' class="pill"') ?? `<a class="pill" href="/nicety/app/">Try a lesson</a> <span>${SOON}</span>`}</p>
-<script>(function(){var h=location.hash,w=document.querySelector('.with .app-ways');if(!w||h.length<2||!/iPhone|iPod|Android/.test(navigator.userAgent))return;var a=document.createElement('a');a.className='pill';a.href='nicety://with/'+h;a.textContent='Open in Nicety';[].forEach.call(w.querySelectorAll('.pill'),function(p){p.classList.remove('pill')});w.insertBefore(a,w.firstChild)})()</script>
+// **A friend's invitation to read together** (22 Dec 2026; user, of Astra's suggestions for the key's invitation, "Build",
+// by way of Nicety's session): a link shared from the app's Settings, https://nicety.ink/with/#<key>/<number a day>.
+// With the app the link opens it; a chat app's own browser never hands it over, so here the page reads the # in the
+// browser (as the app does, lib/shared-key.ts readSharedKeyLink) and shows the key, how often, and on a phone
+// nicety://with/ with the # unchanged, which the app asks about before taking. The key is never sent anywhere: what
+// comes after the # stays in the browser, and the preview a chat shows (READ_WITH_ME, nicety/invitation.mjs) is the
+// same for every key. Without the script, or without a key, the page says what the invitation is.
+{
+  const sample = books.get('austen-pride-and-prejudice')?.passages.find((x) => x.code === '6122fb81')
+  const word = sample && (sample.words.find((w) => w.lead) ?? sample.words[0])
+  const get = LIVE
+    ? `<a class="pill" href="${storeHref('with')}"${STORE.url && STORE.play ? ` data-apple="${appleHref('with')}" data-play="${STORE.play}"` : ''}>Get Nicety free</a>`
+    : `<a class="pill" href="/nicety/app/">Try a lesson</a> <span>${SOON}</span>`
+  add('/nicety/with/', page({
+    path: '/nicety/with/', kind: 'text', noindex: true, banner: true, title: 'Read with me? · Nicety', image: READ_WITH_ME,
+    imageAlt: 'Read with me? Over a hare and a badger sitting back to back, each reading a red book.',
+    description: 'A friend has invited you to read the same short passages from classic books, at the same time. Free on iPhone and Android.',
+    main: `<article class="text with">
+<h1>Read with me?</h1>
+<p class="lede" id="with-ask">A friend has invited you to read the same short passages from classic books, at the same time.</p>
+<div class="with-key" hidden>
+<p class="with-label">Shared key</p>
+<p class="with-word" id="with-key"></p>
+<p><button type="button" class="with-copy" aria-live="polite" hidden>Copy key</button></p>
+<p>You’ll both receive the same passages at the same time.</p>
+</div>
+<p class="app-ways">${get}</p>
+<p class="with-after" hidden>Getting Nicety first? Come back to this invitation once it’s installed, as the store won’t bring the key with it.</p>
+${sample ? `<figure class="with-sample" aria-label="A passage as it arrives">
+<p class="from"><img src="/nicety/img/icon-book.png" width="40" height="40" alt=""><span>Nicety</span><span>now</span></p>
+<blockquote>${rich(sample.text, { forms: sample.marked })}</blockquote>
+<p class="meaning"><b>${esc(word.word)}</b> ${esc(word.meaning)}</p>
+<figcaption>${esc(sample.credit.writer)}, <cite>${esc(sample.credit.work)}</cite></figcaption>
+</figure>
+` : ''}<p>Read whenever you like. There’s no need to keep up.</p>
+<p>Your friend can’t see whether you’ve read a passage.</p>
+<script>(function(){var d=document,q=function(s){return d.querySelector(s)},h=location.hash.slice(1),at=h.lastIndexOf('/'),n=at<0?'':h.slice(at+1),key;try{key=decodeURIComponent((at<0?h:h.slice(0,at)).replace(/-/g,' ')).replace(/\\s+/g,' ').trim()}catch(e){return}if(!key||key.length>60)return;var c=/^[1-4]$/.test(n)?+n:0;q('#with-ask').textContent=c?'Your friend has invited you to share '+['one passage','two passages','three passages','four passages'][c-1]+' a day.':'Your friend has invited you to read the same passages.';q('#with-key').textContent=key;q('.with-key').hidden=false;q('.with-after').hidden=false;var copy=q('.with-copy');if(navigator.clipboard){copy.hidden=false;copy.onclick=function(){navigator.clipboard.writeText(key).then(function(){copy.textContent='Copied';setTimeout(function(){copy.textContent='Copy key'},2000)},function(){})}}var ua=navigator.userAgent,w=q('.with .app-ways'),g=w.querySelector('[data-play]');if(!/iPhone|iPod|Android/.test(ua))return;if(g)g.href=/Android/.test(ua)?g.dataset.play:g.dataset.apple;var a=d.createElement('a');a.className='pill';a.href='nicety://with/'+location.hash;a.textContent='Open in Nicety';[].forEach.call(w.querySelectorAll('.pill'),function(p){p.classList.remove('pill')});w.insertBefore(a,w.firstChild)})()</script>
 </article>`,
-}), false)
+  }), false)
+}
 
 // Every Book, for a reader who came for one: the Library alone.
 add('/nicety/books/', page({
